@@ -431,6 +431,24 @@ async function main() {
       assert.equal(R.Produtos.obter(prod.id).status, antes, 'o teste devolve o curso ao estado anterior');
     }
   });
+  await t('RETIRAR DA VITRINE: pausado volta a rascunho, some da loja e quem está matriculado continua com acesso', async () => {
+    const R = require('./repo-conteudo');
+    const prod = R.Marketplace.porSlug('gestao-de-temporada-na-pratica');
+    const dono = { comoPapel: 'produtor', producerId: prod.producer_id };
+    assert.throws(() => R.Produtos.transicionar(prod.id, 'rascunho', dono), /não permitida/, 'publicado não vai direto a rascunho');
+    const matriculados = R.Matriculas.doProduto(prod.id).filter((m) => m.status === 'ativa');
+    R.Produtos.transicionar(prod.id, 'pausado', dono);
+    R.Produtos.transicionar(prod.id, 'rascunho', dono);
+    try {
+      assert.ok(!(await req('GET', '/academy/marketplace')).texto.includes('/academy/cursos/gestao-de-temporada-na-pratica'), 'sai da vitrine');
+      assert.equal((await req('GET', '/academy/cursos/gestao-de-temporada-na-pratica')).st, 404, 'página pública fora do ar');
+      for (const m of matriculados) assert.ok(R.temAcesso(m.user_id, prod.id), 'quem já tinha acesso continua com ele');
+    } finally {
+      R.Produtos.transicionar(prod.id, 'em_revisao', dono);
+      R.Produtos.transicionar(prod.id, 'aprovado', { comoPapel: 'admin' });
+      R.Produtos.transicionar(prod.id, 'publicado', dono);
+    }
+  });
   await t('página do produtor por slug', async () => {
     const r = await req('GET', '/academy/produtores/cursos-da-maria');
     assert.equal(r.st, 200); assert.ok(r.texto.includes('Gestão de Temporada'));

@@ -128,7 +128,7 @@ const MIMES_PERMITIDOS = {
 // fluxo editorial: quem pode levar de onde para onde
 const STATUS_PRODUTO = ['rascunho', 'em_revisao', 'aprovado', 'rejeitado', 'publicado', 'pausado', 'suspenso', 'removido'];
 const TRANSICOES = {
-  produtor: { rascunho: ['em_revisao'], rejeitado: ['em_revisao'], aprovado: ['publicado'], publicado: ['pausado'], pausado: ['publicado'] },
+  produtor: { rascunho: ['em_revisao'], rejeitado: ['em_revisao'], aprovado: ['publicado'], publicado: ['pausado'], pausado: ['publicado', 'rascunho'] },
   admin: { em_revisao: ['aprovado', 'rejeitado'], aprovado: ['suspenso', 'removido'], rejeitado: ['removido'], publicado: ['suspenso', 'removido'], pausado: ['suspenso', 'removido'], suspenso: ['aprovado', 'removido'] },
 };
 

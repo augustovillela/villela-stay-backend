@@ -923,7 +923,7 @@
     if (FILA_PID !== pid) { FILA = []; FILA_PID = pid; } // trocou de produto: fila não viaja junto
     api('GET', '/produtor/produtos/' + pid).then(function (d) {
       var p = d.produto;
-      var acoes = { rascunho: [['em_revisao', '📤 Enviar para revisão']], rejeitado: [['em_revisao', '📤 Reenviar para revisão']], aprovado: [['publicado', '🟢 Publicar']], publicado: [['pausado', '⏸️ Pausar']], pausado: [['publicado', '🟢 Republicar']] }[p.status] || [];
+      var acoes = { rascunho: [['em_revisao', '📤 Enviar para revisão']], rejeitado: [['em_revisao', '📤 Reenviar para revisão']], aprovado: [['publicado', '🟢 Publicar']], publicado: [['pausado', '⏸️ Pausar']], pausado: [['publicado', '🟢 Republicar'], ['rascunho', '🗄️ Retirar da vitrine']] }[p.status] || [];
       var sec = function (ico, titulo, dica, corpo, rodape) {
         return '<div class="pr-sec"><header>' + prIco(ico) + '<h3>' + titulo + '</h3>' +
           (dica ? '<span class="dica">' + dica + '</span>' : '') + '</header>' +
@@ -1108,6 +1108,7 @@
       if (el('b-salvar2')) el('b-salvar2').onclick = salvar;
       Array.prototype.forEach.call(document.querySelectorAll('[data-st]'), function (b) {
         b.onclick = function () {
+          if (b.getAttribute('data-st') === 'rascunho' && !window.confirm('Retirar da vitrine? O curso volta a rascunho e a página pública sai do ar. Conteúdo, preço e acesso de quem já está matriculado ficam como estão. Para vender de novo, é preciso reenviar para revisão.')) return;
           api('POST', '/produtor/produtos/' + pid + '/status', { status: b.getAttribute('data-st') })
             .then(function () { vProduto(pid); }).catch(function (e) { falha('e-msg', e); });
         };
