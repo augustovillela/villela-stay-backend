@@ -1,0 +1,438 @@
+{
+ "_nota": "Gerado por dados/cursos/vdc-eletricista/blog/elBL_figuras.py (posicao e figura aberta conferidas a mao). \"secao\" e \"apos\" ancoram o desenho no artigo; \"aberta\": true = camada publica.",
+ "_hub": [
+  "I-01",
+  "I-05",
+  "I-23",
+  "I-29",
+  "I-37"
+ ],
+ "01-a-eletrica-da-chacara": [
+  {
+   "id": "I-02",
+   "arq": "eletricista-na-pratica-fig-01-02.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "Mapa elétrico começado de longe: o quadro fechado, o croqui no caderno, em pé e no chão seco, e as colunas ainda vazias, com U e F a levantar",
+   "aberta": true,
+   "secao": "O mapa elétrico",
+   "apos": "Ponto é o lugar onde a energia é usada ou comandada, como uma tomada o"
+  }
+ ],
+ "02-do-poste-a-tomada": [
+  {
+   "id": "I-01",
+   "arq": "eletricista-na-pratica-fig-01-01.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "O caminho da energia em quatro paradas: ramal de ligação, padrão de entrada e medidor, quadro de distribuição com a tampa, circuitos e pontos. É um mapa de caminho, não um desenho de ligação",
+   "aberta": true,
+   "secao": "O caminho completo e os nomes na tomada",
+   "apos": "A palavra circuito tem um segundo sentido, o da física: o caminho comp"
+  },
+  {
+   "id": "I-08",
+   "arq": "eletricista-na-pratica-fig-03-02.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "O circuito como um laço, fechado e aberto, e a tomada de três contatos com o terra no meio. Desenho de conceito, não de ligação",
+   "aberta": false,
+   "secao": "O caminho completo e os nomes na tomada",
+   "apos": "Na tomada do padrão brasileiro, o guia do Inmetro sobre plugues e toma"
+  }
+ ],
+ "03-choque-e-fogo": [
+  {
+   "id": "I-03",
+   "arq": "eletricista-na-pratica-fig-02-01.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "Pessoa caída junto a um aparelho: não tocar nela e pedir socorro, SAMU 192 ou Bombeiros 193. O disjuntor geral só se desliga se for possível em segurança, seco e sem se aproximar do perigo. Se não der, telefone e fique afastado; com energia solar, bateria, gerador, mais de um quadro ou outra alimentação, não conte com o geral",
+   "aberta": false,
+   "secao": "Se alguém levar um choque: não tocar e interromper",
+   "apos": "O primeiro passo: não toque na pessoa nem nos fios enquanto a corrente"
+  },
+  {
+   "id": "I-04",
+   "arq": "eletricista-na-pratica-fig-02-02.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "Faísca numa tomada e fogo: não tocar, sair e ligar 193, sem jogar água. O disjuntor geral só se desliga se for possível em segurança, seco e sem se aproximar do perigo. Se não der, telefone e fique afastado; com energia solar, bateria, gerador, mais de um quadro ou outra alimentação, não conte com o geral",
+   "aberta": true,
+   "secao": "Faísca numa tomada",
+   "apos": "Sobrecarga é exigir da instalação mais do que ela foi feita para levar"
+  }
+ ],
+ "04-sinais-de-perigo": [
+  {
+   "id": "I-05",
+   "arq": "eletricista-na-pratica-fig-02-03.webp",
+   "w": 1200,
+   "h": 594,
+   "legenda": "Sinais para reconhecer de longe, sem tocar. Em todos, a decisão é a mesma: pare de usar e chame",
+   "aberta": true,
+   "secao": "Os sinais que pedem parada",
+   "apos": "Há os sinais de cheiro e de vista: cheiro de queimado, em especial qua"
+  },
+  {
+   "id": "I-06",
+   "arq": "eletricista-na-pratica-fig-02-04.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "O que cabe ao proprietário: fotografar de longe, conversar com o eletricista e manter as pessoas afastadas",
+   "aberta": false,
+   "secao": "O que fazer ao ver um sinal",
+   "apos": "Viu um sinal? Pare de usar o ponto ou o aparelho. Não toque na parte d"
+  }
+ ],
+ "05-tensao-e-corrente": [
+  {
+   "id": "I-07",
+   "arq": "eletricista-na-pratica-fig-03-01.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "Tensão, corrente, resistência e potência comparadas com a água. É só comparação: a eletricidade não aparece",
+   "aberta": true,
+   "secao": "Resistência e o calor",
+   "apos": "Resistência é a dificuldade que um material opõe à corrente. Ao vencê-"
+  }
+ ],
+ "06-as-protecoes": [
+  {
+   "id": "I-09",
+   "arq": "eletricista-na-pratica-fig-03-03.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "Quatro nomes para perguntar ao eletricista: disjuntor, DR, DPS e terra. Não conte com um para fazer o serviço do outro",
+   "aberta": true,
+   "secao": "Uma proteção não faz o serviço de outra",
+   "apos": "Disjuntor é a chave de proteção que desliga o circuito quando a corren"
+  }
+ ],
+ "07-material-e-profissional": [
+  {
+   "id": "I-10",
+   "arq": "eletricista-na-pratica-fig-04-01.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "A lista do eletricista comparada com as embalagens, na mesa seca. Se o plugue não entra na tomada, não force: pergunte",
+   "aberta": false,
+   "secao": "Antes de comprar e quando o item chega",
+   "apos": "Comprar antes da visita costuma gerar sobra, falta ou peça errada. Se "
+  }
+ ],
+ "08-selo-e-manuais": [
+  {
+   "id": "I-11",
+   "arq": "eletricista-na-pratica-fig-04-02.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "O que conferir na peça nova, fora da parede: selo, dados estampados, nota fiscal, manual, garantia e foto da etiqueta",
+   "aberta": true,
+   "secao": "O que vem estampado",
+   "apos": "Segundo o mesmo guia, plugues, tomadas e adaptadores devem trazer esta"
+  }
+ ],
+ "09-inspecionar-sem-abrir": [
+  {
+   "id": "I-12",
+   "arq": "eletricista-na-pratica-fig-05-01.webp",
+   "w": 1200,
+   "h": 543,
+   "legenda": "Quatro sinais vistos a distância: marca escura, plástico derretido, umidade e isolação rachada. Pare de usar e chame",
+   "aberta": true,
+   "secao": "Os sinais e a conduta",
+   "apos": "Cheiro de queimado, marca escura, plástico derretido ou estalo pedem u"
+  },
+  {
+   "id": "I-13",
+   "arq": "eletricista-na-pratica-fig-05-02.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "Percurso de inspeção da Chácara-Modelo: na casa, os pontos internos e secos; do 2 ao 8, olhar de fora e contratar. Padrão e quadro com posição a levantar",
+   "aberta": false,
+   "secao": "O percurso de ponta a ponta",
+   "apos": "Escolha um dia claro e seco e avise quem está na casa. Dentro, vá cômo"
+  }
+ ],
+ "10-o-mapa-eletrico": [
+  {
+   "id": "I-14",
+   "arq": "eletricista-na-pratica-fig-05-03.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "O quadro visto de frente, com a tampa interna, e a folha de posições ao lado. O circuito, quem preenche é o eletricista",
+   "aberta": true,
+   "secao": "A coluna do circuito é do eletricista",
+   "apos": "O terceiro campo é o circuito, isto é, qual disjuntor. Circuito é o co"
+  },
+  {
+   "id": "I-15",
+   "arq": "eletricista-na-pratica-fig-05-04.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "Duas páginas do mapa elétrico: um ponto sem sinal visto, com campo para a data, e um ponto com marca escura, com foto e a decisão de parar de usar",
+   "aberta": false,
+   "secao": "O mapa da Chácara-Modelo",
+   "apos": "Tensão, número de fases, quadros, proteções e aterramento da Chácara-M"
+  }
+ ],
+ "11-o-que-cobrar": [
+  {
+   "id": "I-16",
+   "arq": "eletricista-na-pratica-fig-06-01.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "A conversa antes do serviço, fora da área de trabalho, com a folha das sete providências, o mapa e as fotos",
+   "aberta": false,
+   "secao": "As sete providências",
+   "apos": "Aqui está o centro do assunto. As sete providências, cada uma com a su"
+  },
+  {
+   "id": "I-17",
+   "arq": "eletricista-na-pratica-fig-06-02.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "Durante o serviço, avisar quem está em casa para esperar. Ninguém religa sem a liberação do eletricista",
+   "aberta": true,
+   "secao": "Desligado, e que continue desligado",
+   "apos": "Na primeira pergunta, você quer saber o alcance. Fica a casa toda sem "
+  }
+ ],
+ "12-a-comprovacao": [
+  {
+   "id": "I-18",
+   "arq": "eletricista-na-pratica-fig-06-03.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "O eletricista mostra o próprio instrumento e explica. O proprietário só anota: não toca no aparelho nem em ponto algum",
+   "aberta": true,
+   "secao": "As perguntas sobre a comprovação",
+   "apos": "As perguntas são cinco: o senhor vai verificar antes de pôr a mão? O i"
+  }
+ ],
+ "13-emendas-malfeitas": [
+  {
+   "id": "I-19",
+   "arq": "eletricista-na-pratica-fig-07-01.webp",
+   "w": 1200,
+   "h": 543,
+   "legenda": "Emendas e cabos malfeitos, vistos a distância. Em todos, pare de usar e chame",
+   "aberta": true,
+   "secao": "Os sinais que se veem de fora",
+   "apos": "São sinais: fio com emenda aparente, enrolada em fita ou em qualquer o"
+  },
+  {
+   "id": "I-20",
+   "arq": "eletricista-na-pratica-fig-07-02.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "Diante de um cabo danificado: ficar a vários passos, manter a criança afastada, anotar e mandar a foto ao eletricista",
+   "aberta": false,
+   "secao": "O que informar antes de chamar",
+   "apos": "Diga onde o fio está, de onde parece vir e para onde vai, o que ele al"
+  }
+ ],
+ "14-tomada-com-problema": [
+  {
+   "id": "I-21",
+   "arq": "eletricista-na-pratica-fig-07-03.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "Tomada com marca escura, fotografada a um braço de distância: não use, não retire, chame",
+   "aberta": true,
+   "secao": "Os sinais vistos de fora",
+   "apos": "São sinais: marca escura ou plástico deformado; cheiro; estalo ao liga"
+  },
+  {
+   "id": "I-22",
+   "arq": "eletricista-na-pratica-fig-07-04.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "O recebimento da tomada trocada: o eletricista explica e mostra a peça retirada; o proprietário registra",
+   "aberta": false,
+   "secao": "Antes, durante e a entrega",
+   "apos": "Na hora de receber, olhe sem balançar nem puxar. A peça está inteira, "
+  }
+ ],
+ "15-interruptor-que-falha": [
+  {
+   "id": "I-23",
+   "arq": "eletricista-na-pratica-fig-07-05.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "Interruptor que falha: anotar o sintoma e a luz comandada, a um passo e em piso seco, e avisar o eletricista",
+   "aberta": true,
+   "secao": "O que informar e perguntar",
+   "apos": "Informe que luz ele comanda, se há outro interruptor para a mesma luz,"
+  },
+  {
+   "id": "I-24",
+   "arq": "eletricista-na-pratica-fig-07-06.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "No recebimento, quem aciona a tecla é o eletricista; o proprietário observa, com a folha de registro",
+   "aberta": false,
+   "secao": "Receber e guardar",
+   "apos": "Terminado o serviço, confira de fora: a tecla assenta e responde, a pl"
+  }
+ ],
+ "16-interruptor-paralelo": [
+  {
+   "id": "I-25",
+   "arq": "eletricista-na-pratica-fig-07-07.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "Corredor com um interruptor em cada ponta e uma luz no meio: planta sem fios e a anotação do que se observa",
+   "aberta": true,
+   "secao": "O que anotar do uso comum",
+   "apos": "É o caso do corredor do começo. Antes de chamar, anote o que acontece "
+  }
+ ],
+ "17-luminarias": [
+  {
+   "id": "I-26",
+   "arq": "eletricista-na-pratica-fig-07-08.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "Luminária quebrada fotografada do chão, sem escada, e depois a nova, entregue com o manual",
+   "aberta": true,
+   "secao": "O que informar, visto do chão",
+   "apos": "Anote onde a luminária está e a altura aproximada que se vê do chão. N"
+  }
+ ],
+ "18-o-chuveiro-eletrico": [
+  {
+   "id": "I-27",
+   "arq": "eletricista-na-pratica-fig-07-09.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "Chuveiro: manual e garantia mostrados do lado de fora. Com formigamento, cheiro ou desarme no banho, não use e chame",
+   "aberta": true,
+   "secao": "Manual, garantia e quem chamar",
+   "apos": "No chuveiro, o manual do seu aparelho manda. Guarde-o inteiro, em port"
+  }
+ ],
+ "19-o-quadro-por-fora": [
+  {
+   "id": "I-28",
+   "arq": "eletricista-na-pratica-fig-08-01.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "O que se observa no quadro, de frente e a distância: identificação, marca escura e umidade. A tampa interna fica no lugar. O disjuntor geral só se desliga se for possível em segurança, seco e sem se aproximar do perigo. Se não der, telefone e fique afastado; com energia solar, bateria, gerador, mais de um quadro ou outra alimentação, não conte com o geral",
+   "aberta": true,
+   "secao": "O que se registra sem tocar",
+   "apos": "Anote onde o quadro está e se o caminho até ele está livre. Registre s"
+  }
+ ],
+ "20-aterramento-dr-e-dps": [
+  {
+   "id": "I-29",
+   "arq": "eletricista-na-pratica-fig-08-02.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "Disjuntor, DR, DPS e aterramento, cada um com uma pergunta ao eletricista: há, onde está, como foi verificado",
+   "aberta": true,
+   "secao": "Os quatro nomes",
+   "apos": "O aterramento é a ligação intencional com a terra. O condutor de prote"
+  },
+  {
+   "id": "I-30",
+   "arq": "eletricista-na-pratica-fig-08-03.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "Proprietário e eletricista conferem a lista de circuitos e de pendências diante do quadro fechado",
+   "aberta": false,
+   "secao": "Contratar a avaliação e receber",
+   "apos": "Entregue a quem for orçar as fotos do quadro fechado, o mapa, o regist"
+  }
+ ],
+ "21-piscina-e-bombas": [
+  {
+   "id": "I-31",
+   "arq": "eletricista-na-pratica-fig-09-01.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "A área da piscina e a casa de máquinas vistas de fora: o que anotar de longe, sem tocar em nada",
+   "aberta": true,
+   "secao": "As perguntas sobre a piscina",
+   "apos": "Este curso não traz requisito, distância nem método para a instalação "
+  }
+ ],
+ "22-externa-solar-e-gerador": [
+  {
+   "id": "I-32",
+   "arq": "eletricista-na-pratica-fig-09-02.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "Jardim e portão: fotografar de longe os pontos externos. Extensão atravessando a grama não fica",
+   "aberta": false,
+   "secao": "Luz externa, jardim e portão",
+   "apos": "Poste de jardim, arandela de muro, refletor, tomada de área gourmet, m"
+  },
+  {
+   "id": "I-33",
+   "arq": "eletricista-na-pratica-fig-09-03.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "Rede, painéis solares e gerador podem alimentar o quadro. A pergunta ao eletricista: o que continua com tensão?",
+   "aberta": true,
+   "secao": "Energia solar e bateria",
+   "apos": "Para a segurança da casa, o ponto é outro. Onde há geração própria ou "
+  }
+ ],
+ "24-contratar-e-receber": [
+  {
+   "id": "I-34",
+   "arq": "eletricista-na-pratica-fig-10-01.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "A folha de escopo e aceite, com os sete itens, ao lado do mapa elétrico e das fotos de pontos fechados",
+   "aberta": false,
+   "secao": "Os sete itens do escopo e aceite",
+   "apos": "O primeiro item é serviço e pontos: o que se quer e em quais linhas do"
+  },
+  {
+   "id": "I-35",
+   "arq": "eletricista-na-pratica-fig-10-02.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "O recebimento diante do quadro fechado: o profissional mostra a identificação dos circuitos e o proprietário marca o aceite",
+   "aberta": true,
+   "secao": "Receber item por item",
+   "apos": "Percorra o aceite item por item. Pergunte o que cada teste mostrou e p"
+  }
+ ],
+ "25-projeto-integrador": [
+  {
+   "id": "I-36",
+   "arq": "eletricista-na-pratica-fig-11-01.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "O mapa elétrico da Chácara-Modelo: pontos numerados e, em letras, os campos que ainda dependem de levantamento",
+   "aberta": false,
+   "secao": "O exemplo em letras",
+   "apos": "Tensão, número de fases, posição do quadro, proteções e aterramento (a"
+  },
+  {
+   "id": "I-37",
+   "arq": "eletricista-na-pratica-fig-11-02.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "Quem faz o quê nos pontos do exemplo: de um lado, o que se observa e registra; do outro, o que se contrata e confere",
+   "aberta": true,
+   "secao": "Os nove entregáveis",
+   "apos": "No segundo estão a folha de emergência, a folha de materiais, com as n"
+  },
+  {
+   "id": "I-38",
+   "arq": "eletricista-na-pratica-fig-11-03.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "A folha de emergência, em parede seca, com os telefones e o lugar do disjuntor geral, que só se desliga se for possível em segurança, seco e sem se aproximar do perigo. Se não der, telefone e fique afastado; com energia solar, bateria, gerador, mais de um quadro ou outra alimentação, não conte com o geral",
+   "aberta": false,
+   "secao": "A folha de emergência",
+   "apos": "Enquanto o eletricista não mostrar a cada adulto qual é o disjuntor ge"
+  }
+ ]
+}

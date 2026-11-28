@@ -27,6 +27,7 @@ const SERIES = {
   'decoracao-de-interiores-na-pratica': 'Decoração de Interiores na Prática',
   'horta-na-pratica': 'Horta na Prática',
   'pintura-na-pratica': 'Pintura na Prática',
+  'eletricista-na-pratica': 'Eletricista na Prática',
   'a-mao-e-o-fogo': 'A Mão e o Fogo',
   'gastronomia-villela-table': 'Gastronomia Villela Table',
 };

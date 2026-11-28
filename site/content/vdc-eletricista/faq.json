@@ -1,0 +1,127 @@
+{
+"01-a-eletrica-da-chacara": [
+ ["Preciso abrir o quadro para começar o mapa elétrico?", "Não. A primeira página se faz de memória e, depois, olhando sem tocar nem abrir, em local seco e de longe. O que não se sabe fica escrito como pergunta."],
+ ["Esta série ensina a consertar ou trocar alguma peça elétrica?", "Não. Ela não ensina a instalar, consertar nem trocar nada: serviço elétrico é do eletricista. O papel de quem lê é observar, anotar, parar de usar, chamar, contratar e receber."],
+ ["Este conteúdo teve revisão técnica?", "Não. Ele não passou por revisão de eletricista, engenheiro, técnico de segurança ou advogado, e não substitui o profissional habilitado nem a distribuidora."]
+],
+"02-do-poste-a-tomada": [
+ ["Por onde a energia passa até chegar à tomada?", "Pelo ramal de ligação, pelo padrão de entrada com o medidor, pelo quadro de distribuição e pelos circuitos com seus pontos. É um mapa de caminho, não um desenho de ligação, e nenhum trecho é para o leitor mexer."],
+ ["A quem perguntar sobre o fio que vem da rua?", "À distribuidora, que é a empresa que entrega a energia na região. Para o que está dentro da propriedade, o eletricista. Não se aproxime de fio da rede."],
+ ["Desligar a chave principal deixa a propriedade inteira sem energia?", "Não conte com isso. O medidor, a entrada e a fiação que chega se tratam como energizados, e com energia solar, bateria, gerador, mais de um quadro ou outra alimentação pode haver tensão por outro caminho."]
+],
+"03-choque-e-fogo": [
+ ["O que fazer primeiro quando alguém está levando um choque?", "Não toque na pessoa nem nos fios enquanto a corrente não for interrompida. Ao disjuntor geral, só se for possível em segurança, seco e sem se aproximar do perigo; se não der, telefone, e com outra alimentação não conte com o geral. Ligue para o SAMU, 192, ou os Bombeiros, 193."],
+ ["Pode jogar água em fogo que começou numa tomada?", "Não. Avise todos que estão na casa, saiam e ligue para os Bombeiros. Água não entra, mesmo que o fogo pareça pequeno."],
+ ["E se houver um fio caído no chão?", "Não se aproxime, mantenha pessoas e animais longe e ligue para a distribuidora. Não tente erguer, empurrar nem cobrir o fio: ele pode estar energizado sem fazer barulho."]
+],
+"04-sinais-de-perigo": [
+ ["Quais sinais pedem que se pare de usar?", "Cheiro de queimado, marca escura, plástico derretido, estalo, faísca, choque ou formigamento, disjuntor que desarmou, capa de fio gasta e água perto de um ponto. Não é preciso saber a causa para parar de usar e chamar."],
+ ["O disjuntor desarmou. Posso ligar de novo?", "Neste curso, não é para você religar. Anote o que estava ligado na hora e chame o eletricista."],
+ ["Se não há nenhum sinal, a instalação está em ordem?", "Não dá para concluir isso. Defeito escondido não aparece, e a anotação só diz que naquele dia nada foi visto. Quem avalia é o profissional."]
+],
+"05-tensao-e-corrente": [
+ ["Qual é a diferença entre tensão, corrente e potência?", "Tensão é o que empurra, corrente é o movimento da carga pelo condutor e potência é a rapidez com que um aparelho usa energia. A comparação com a água ajuda a conversar, e tem limite: a eletricidade não aparece."],
+ ["Apagar no interruptor desliga o ponto?", "Não. Apagar no interruptor nunca conta como desligar: pode haver tensão com a lâmpada apagada, e pelo lado de fora ninguém sabe como a ligação foi feita."],
+ ["Com esses nomes já posso escolher o fio ou o disjuntor?", "Não. Os nomes servem para entender e perguntar. A escolha de fio, disjuntor ou ligação é do eletricista."]
+],
+"06-as-protecoes": [
+ ["Uma proteção faz o trabalho de outra?", "Não conte com isso. Disjuntor, fusível, DR, DPS e aterramento têm cada um o seu limite, e nenhum cobre a falta do outro."],
+ ["Ter disjuntor significa estar protegido contra choque?", "Não. Não conte com o disjuntor para proteger uma pessoa de choque nem para resolver a causa de um desarme."],
+ ["O que perguntar ao eletricista sobre as proteções?", "Quais proteções existem na sua instalação, onde estão, que parte da casa cada uma alcança e o que fazer se uma delas desarmar. Vale pedir a resposta por escrito."]
+],
+"07-material-e-profissional": [
+ ["O plugue não entra na tomada. Posso usar um adaptador?", "Não force, não altere o pino e não improvise com adaptador. Avise o eletricista de qual é o aparelho, o que diz a etiqueta e onde você quer usá-lo."],
+ ["Quem deve comprar o material: eu ou o eletricista?", "Pode ser um ou outro, desde que fique combinado por escrito. Se for você, peça a ele a lista com as características de cada item e não complete por conta própria."],
+ ["Posso comprar uma peça parecida com a antiga?", "Peça parecida não é peça igual. Duas peças com a mesma frente podem servir a usos diferentes, e quem diz o que cada ponto pede é o eletricista, no local."]
+],
+"08-selo-e-manuais": [
+ ["O selo na embalagem quer dizer que a peça serve para a minha casa?", "Não. O selo fala do produto, e não do ponto onde ele vai ficar. Quem diz o que o ponto pede é o eletricista."],
+ ["Tomada com lugar para o pino do meio tem aterramento?", "Os três furos não mostram isso. Eles dizem que a peça tem lugar para o pino, e não que existe condutor de proteção ligado a ela. Quem verifica é o eletricista."],
+ ["Quais papéis guardar de um material elétrico?", "A nota fiscal que identifique o item, o manual inteiro, o termo de garantia e uma linha na folha de materiais, com foto da etiqueta."]
+],
+"09-inspecionar-sem-abrir": [
+ ["O que é inspecionar sem abrir?", "É olhar, ouvir, perceber cheiro, ler e anotar, só do chão e em local seco. Não se retira espelho, não se puxa tomada, não se desrosqueia luminária e a tampa interna do quadro fica no lugar."],
+ ["Posso encostar a mão para sentir se está quente?", "Não. Não se procura calor, folga ou vibração com a mão. Havendo sinal de perigo, pare de usar, afaste-se e chame."],
+ ["A inspeção prova que o resto está bom?", "Não. Esse olhar pode achar um problema, e não mostra o que está dentro da parede, da caixa ou do quadro."]
+],
+"10-o-mapa-eletrico": [
+ ["O que é o mapa elétrico?", "É um caderno em que cada ponto da propriedade ganha uma linha: onde fica, o que alimenta, o que se viu, quem faz o serviço, o que está pendente e a data."],
+ ["Quem diz qual disjuntor alimenta cada ponto?", "O eletricista. Até que ele preencha, a coluna do circuito fica com um ponto de interrogação, e não se descobre isso acionando nada."],
+ ["Posso escrever no mapa que um ponto está seguro?", "Não. Escreva o que foi percebido ou que nenhum sinal foi visto naquela data. A vista não declara instalação alguma segura."]
+],
+"11-o-que-cobrar": [
+ ["O que informar ao eletricista antes da visita?", "O que você percebeu, onde, desde quando e com que frequência, com fotos feitas de longe, e se há energia solar, bateria, gerador, mais de um quadro ou outra alimentação. Se não souber, escreva que não sabe."],
+ ["O proprietário ajuda segurando peça, escada ou lanterna?", "Não. Você prepara a visita, avisa a casa, pergunta, acompanha de longe e recebe. Não entra na área de trabalho nem liga ou desliga nada a pedido."],
+ ["Está chovendo ou há infiltração. O serviço acontece assim mesmo?", "Água no local é motivo para adiar. Conte ao eletricista antes do dia, inclusive sobre o vazamento que só aparece quando chove."]
+],
+"12-a-comprovacao": [
+ ["Luz apagada quer dizer que não há tensão?", "Não. Luz apagada é uma aparência. Quem responde se há tensão é a verificação do profissional, com o instrumento dele."],
+ ["O proprietário precisa saber usar o instrumento de teste?", "Não. A aula é para acompanhar, não para fazer. Você pergunta, observa de longe e não pede para segurar nem experimentar o aparelho."],
+ ["Que resposta não aceitar como comprovação?", "A mão, uma lâmpada improvisada ou um aparelho que parou de funcionar. Se for isso que ouvir ou vir, peça explicação antes que o serviço continue."]
+],
+"13-emendas-malfeitas": [
+ ["Que sinais de fio malfeito se veem de fora?", "Emenda aparente, capa rachada, esfarelada ou derretida, metal à mostra, fio pendurado e fio passando por lugar molhado ou pelo caminho. Em todos, pare de usar e chame."],
+ ["Uma emenda antiga que sempre funcionou pode ficar?", "O costume de anos não torna aceitável o que está à vista. Não toque, deixe de usar e chame o eletricista."],
+ ["O que contar ao eletricista sobre o trecho?", "Onde o fio está, o que ele alimenta, se fica ao tempo, desde quando está assim e se há outra alimentação, com foto feita de longe."]
+],
+"14-tomada-com-problema": [
+ ["A tomada escureceu. Basta trocar a frente?", "Quem muda só a frente pode devolver a aparência e deixar a causa onde estava. Pare de usar, não retire a peça e pergunte ao eletricista pela causa."],
+ ["Como pedir o serviço de uma tomada?", "Contando o que acontece, onde, desde quando, em que ocasião e o que está ligado ali, com foto feita de longe."],
+ ["A tomada parou de funcionar. Então está sem energia?", "Não dá para concluir. Uma tomada pode não funcionar e continuar com tensão. Deixe de usar e chame."]
+],
+"15-interruptor-que-falha": [
+ ["Preciso saber qual peça quebrou para chamar o eletricista?", "Não. Descreva o que acontece, sem adivinhar o motivo. A luz que não acende pode ter outras causas além do interruptor, e procurar a causa é trabalho dele."],
+ ["Posso acionar várias vezes para ver se o defeito volta?", "Havendo sinal de perigo, não. Não repita o toque nem toque na parte danificada: pare de usar e chame."],
+ ["Quero trocar por um interruptor com sensor ou controle por celular. É a mesma coisa?", "Não é a mesma peça. Avise antes e mostre o manual ao eletricista antes de comprar, para que ele diga se o ponto recebe."]
+],
+"16-interruptor-paralelo": [
+ ["O que é interruptor paralelo?", "É o interruptor que trabalha em conjunto com outro para comandar a mesma luz de dois lugares, como as duas pontas de um corredor. O pedido precisa dizer isso."],
+ ["A posição da tecla mostra se há tensão na luminária?", "Não. Com dois comandos, a posição da tecla não informa se a luz deveria estar acesa nem se há tensão."],
+ ["O que anotar antes de chamar?", "Qual lugar não comanda, quando falha, como a luz reage e desde quando, pelo uso comum da casa, sem provocar a falha."]
+],
+"17-luminarias": [
+ ["A luminária está pendurada pelos fios. Devo segurar até alguém chegar?", "Não. Deixe de usar, mantenha todos fora do alcance e chame. Não sustente, não empurre de volta e não fique embaixo."],
+ ["Como informar o problema sem subir em escada?", "Do chão: o lugar, a altura que se vê, se fica ao tempo ou perto de água, os sinais percebidos e uma foto de baixo, com a aproximação da câmera."],
+ ["Quem escolhe o efeito de luz faz também a parte elétrica?", "Não. O efeito pode vir de quem cuida da decoração ou do jardim; a parte elétrica continua com o eletricista, e lugar novo é ponto novo."]
+],
+"18-o-chuveiro-eletrico": [
+ ["Senti um formigamento no chuveiro. O que fazer?", "Encerre o uso, não toque de novo para conferir, avise a casa para ninguém tomar banho ali e chame o eletricista."],
+ ["Posso trocar a resistência por conta própria?", "Este curso não ensina: o serviço se contrata. Leia o manual e o termo de garantia para saber quem o fabricante manda chamar."],
+ ["Como saber se o chuveiro tem aterramento?", "Não se descobre olhando. É pergunta ao eletricista, com pedido de que ele explique como verificou e deixe a resposta por escrito."]
+],
+"19-o-quadro-por-fora": [
+ ["O que dá para registrar no quadro sem tocar?", "Onde ele está, se o caminho está livre, se há água, ferrugem, inseto, marca escura ou buraco na tampa e se há identificação à vista. A tampa interna fica no lugar."],
+ ["O número escrito no disjuntor mostra se ele é o certo?", "Não. Copiar o que está escrito não diz se a proteção serve. Quem avalia e identifica os circuitos é o eletricista."],
+ ["Um disjuntor vive desarmando. Posso pôr um maior?", "Não. A proteção não se reforça. Não é para você rearmar: anote quando desarmou e o que estava ligado e entregue o registro ao eletricista."]
+],
+"20-aterramento-dr-e-dps": [
+ ["Como saber se a casa tem DR, DPS e aterramento?", "Perguntando a quem examina a instalação. Para cada um, a anotação diz há, não há ou não sei, e quem informou."],
+ ["O DR dispensa os outros cuidados?", "Não. Ele se soma a outras medidas e não dispensa nada do que o profissional faz antes de mexer."],
+ ["Posso usar o neutro ou um cano como terra?", "Não: são práticas recusadas pelo material consultado. Se uma delas aparecer à vista, não desfaça por conta própria; deixe de usar o ponto, anote e chame."]
+],
+"21-piscina-e-bombas": [
+ ["Alguém sentiu choque na água da piscina. O que fazer?", "É emergência: ninguém entra e ninguém toca em quem está na água antes de a corrente ser interrompida. Ao disjuntor geral, só se for possível em segurança, seco e sem se aproximar do perigo; se não der, telefone. Com outra alimentação, não conte com o geral."],
+ ["Posso olhar a bomba por dentro da casa de máquinas?", "Não abra caixa nem toque em equipamento. Olhe de fora, em piso seco, anote o que está à vista e chame o profissional."],
+ ["O que perguntar sobre a elétrica da piscina?", "De qual quadro e circuito saem a bomba, a luz e as tomadas da área, que proteções existem, o que cada uma faz e onde se desliga numa emergência."]
+],
+"22-externa-solar-e-gerador": [
+ ["Com energia solar, desligar a chave da casa basta?", "Não conte com isso. Com solar, bateria, gerador, mais de um quadro ou outra alimentação, pode continuar havendo tensão, inclusive numa emergência. Pergunte ao profissional o que continua com tensão e peça por escrito."],
+ ["Posso podar o galho que encosta na fiação?", "Não. A poda perto da rede é serviço de profissional preparado. Pergunte à distribuidora ou à prefeitura a quem pedir."],
+ ["Extensão atravessando o jardim é um problema?", "Sim. Quando a extensão vira instalação permanente, está faltando um ponto. O pedido ao eletricista é de um ponto adequado."]
+],
+"23-manutencao": [
+ ["Que manutenção elétrica o proprietário faz?", "Observar sem tocar nem abrir, anotar, tirar do uso o que está estranho e chamar. A revisão da instalação é trabalho do eletricista."],
+ ["De quanto em quanto tempo chamar o eletricista?", "No intervalo que ele indicar para a sua instalação. Anote a resposta e consulte também o que pede o manual de cada aparelho."],
+ ["O que anotar quando a ronda não encontra nada?", "Que nenhum sinal foi visto naquela data. Isso não declara o ponto em ordem, porque a vista não mostra o que há por dentro."]
+],
+"24-contratar-e-receber": [
+ ["Como comparar propostas de eletricistas?", "Enviando a mesma folha de escopo a todos e colocando lado a lado o que cada proposta inclui e exclui, quem responde, que material entra e como se faz o aceite."],
+ ["O que perguntar sobre quem assina pelo serviço?", "Quem responde tecnicamente, a formação, o conselho e o número do registro, e se o serviço pede projeto e documento de responsabilidade técnica."],
+ ["A luz acendeu. Já posso dar o serviço por recebido?", "Luz acesa não basta. Percorra o aceite item por item, peça o registro dos testes e escreva cada pendência com responsável e data combinada."]
+],
+"25-projeto-integrador": [
+ ["O que se entrega no projeto integrador?", "Um caderno com o mapa elétrico, os sinais vistos, o quadro de quem faz, a folha de emergência e as demais páginas, com data. Nenhum serviço na instalação é entregável."],
+ ["E se eu não souber um dado da minha instalação?", "Escreva uma pergunta ou marque como pendente, com o nome de quem vai levantar. Não invente nem preencha de memória, e não toque nem abra nada para completar."],
+ ["Concluir o curso permite trabalhar como eletricista?", "Não. O curso não forma, não dá habilitação e não autoriza ninguém. Serviço elétrico é do eletricista."]
+]
+}

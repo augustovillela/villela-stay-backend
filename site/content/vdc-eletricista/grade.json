@@ -1,0 +1,207 @@
+{
+ "titulo": "Eletricista na Prática",
+ "subtitulo": "Entender, inspecionar e contratar bem a elétrica da chácara",
+ "total": 25,
+ "aulas": [
+  {
+   "n": 1,
+   "titulo": "A elétrica da chácara",
+   "sub": "O que há de elétrico na propriedade, o que ainda falta saber e a primeira página do mapa, sem abrir nem tocar em nada.",
+   "capitulos": "Elementos iniciais (O aviso; Apresentação); capítulo 1 (O que a energia faz numa chácara; A elétrica da Chácara-Modelo; O que está a levantar; O mapa elétrico)",
+   "gravada": false,
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "titulo": "Do poste à tomada",
+   "sub": "O caminho da energia em quatro paradas, os nomes que aparecem na conversa e a quem perguntar sobre cada trecho.",
+   "capitulos": "Capítulo 1 (Do poste à tomada; A quem perguntar sobre cada trecho); capítulo 3 (O circuito; Fase, neutro e condutor de proteção)",
+   "gravada": false,
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "titulo": "Choque e fogo",
+   "sub": "Aula de leitura sobre emergência: não virar a segunda vítima, chamar o socorro e o que nunca fazer com fogo e fio caído.",
+   "capitulos": "Capítulo 2 (O que o choque faz; Se alguém levar um choque; Faísca, cheiro de queimado e fogo; Fio caído e rede; O plano de emergência)",
+   "gravada": false,
+   "tem_artigo": true
+  },
+  {
+   "n": 4,
+   "titulo": "Sinais de perigo e quando parar",
+   "sub": "Os avisos que pedem parar de usar e chamar, o que é seu e o que se contrata, sem tocar nem abrir nada.",
+   "capitulos": "Capítulo 2 (Sinais de perigo; Você faz × Você contrata; Quem não recebe tarefa elétrica; Pare de usar e chame)",
+   "gravada": false,
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "titulo": "Tensão, corrente, potência e circuito",
+   "sub": "Os nomes que ajudam a conversar com o eletricista, sem escolher fio nem disjuntor.",
+   "capitulos": "Capítulo 3 (Tensão, corrente e resistência; Potência e energia; O circuito; O interruptor não desliga a instalação)",
+   "gravada": false,
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "titulo": "As proteções",
+   "sub": "Disjuntor, fusível, DR, DPS e aterramento: o que dá para dizer de cada um e para o que não contar com eles.",
+   "capitulos": "Capítulo 3 (Quando a corrente passa do limite; As proteções: para o que não contar com elas)",
+   "gravada": false,
+   "tem_artigo": true
+  },
+  {
+   "n": 7,
+   "titulo": "Materiais e ferramentas do profissional",
+   "sub": "Quem fornece o material, o que fazer quando o plugue não entra e o que observar de longe no que o eletricista traz.",
+   "capitulos": "Capítulo 4 (Quem escolhe e quem compra; O plugue que não entra; Extensões, adaptadores e o T; O que o eletricista traz)",
+   "gravada": false,
+   "tem_artigo": true
+  },
+  {
+   "n": 8,
+   "titulo": "Selo, embalagem e manuais",
+   "sub": "O que ler na embalagem e na peça fora da parede, onde procurar o selo e que papéis guardar.",
+   "capitulos": "Capítulo 4 (O selo; O que ler na peça e na embalagem; Interruptor, luminária, chuveiro e demais materiais; Manual, nota e garantia; O registro dos materiais)",
+   "gravada": false,
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "titulo": "Inspecionar sem abrir",
+   "sub": "Olhar, ouvir, perceber cheiro, ler e anotar, só do chão e em local seco, sabendo o que a vista não mostra.",
+   "capitulos": "Capítulo 5 (O que é inspecionar sem abrir; Os sinais de perigo; Hábitos; As etiquetas; O quadro, só pela frente; Do lado de fora, de longe)",
+   "gravada": false,
+   "tem_artigo": true
+  },
+  {
+   "n": 10,
+   "titulo": "O mapa elétrico",
+   "sub": "Uma linha por ponto, dez campos, o circuito preenchido pelo eletricista e quatro grupos de providência.",
+   "capitulos": "Capítulo 5 (O mapa elétrico; Como preencher; O mapa da Chácara-Modelo; O que fazer com o mapa; Quando olhar de novo)",
+   "gravada": false,
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "titulo": "Antes de mexerem: o que cobrar",
+   "sub": "O seu lugar durante o serviço, o que mandar antes da visita e as sete providências que se perguntam e se observam de longe.",
+   "capitulos": "Capítulo 6 (O seu lugar durante o serviço; Antes da visita; A lista do que cobrar; Desligar e garantir que continue desligado; Água no local)",
+   "gravada": false,
+   "tem_artigo": true
+  },
+  {
+   "n": 12,
+   "titulo": "Como o profissional comprova que não há tensão",
+   "sub": "Para acompanhar, não para fazer: por que desligado não basta, o que perguntar, o que não aceitar e o registro que fica.",
+   "capitulos": "Capítulo 6 (Comprovar que não há tensão; De onde vem esta ordem; Fechar, religar e testar; Quando o serviço para no meio; O registro que fica)",
+   "gravada": false,
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "titulo": "Emendas e conexões: reconhecer o que está malfeito",
+   "sub": "Os sinais que se veem de fora, o que informar e perguntar e o que conferir depois, sem tocar em fio nenhum.",
+   "capitulos": "Capítulo 7 (Por que uma troca pequena é serviço; O que você não consegue conferir; Emendas e conexões)",
+   "gravada": false,
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "titulo": "Tomada com problema: o que pedir e conferir",
+   "sub": "Descrever o que aconteceu, perguntar pela causa e conferir de fora o serviço contratado.",
+   "capitulos": "Capítulo 7 (O que vale para todos os serviços; Tomada com problema); capítulo 4 (O plugue que não entra)",
+   "gravada": false,
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "titulo": "Interruptor que falha",
+   "sub": "Descrever o sintoma sem concluir a causa, pedir a peça certa e receber com o eletricista acionando.",
+   "capitulos": "Capítulo 7 (Interruptor que falha); capítulo 3 (O interruptor não desliga a instalação)",
+   "gravada": false,
+   "tem_artigo": true
+  },
+  {
+   "n": 16,
+   "titulo": "Interruptor paralelo: entender e pedir",
+   "sub": "Uma luz comandada de dois lugares: o que anotar do uso comum e o que pedir na proposta.",
+   "capitulos": "Capítulo 7 (Interruptor paralelo: entender e pedir); capítulo 3 (Interruptor simples e paralelo)",
+   "gravada": false,
+   "tem_artigo": true
+  },
+  {
+   "n": 17,
+   "titulo": "Luminárias",
+   "sub": "O que se vê do chão, o que informar, o que perguntar sobre a fixação e como conferir de baixo.",
+   "capitulos": "Capítulo 7 (Luminárias); capítulo 4 (Interruptor, luminária, chuveiro e demais materiais)",
+   "gravada": false,
+   "tem_artigo": true
+  },
+  {
+   "n": 18,
+   "titulo": "O chuveiro elétrico",
+   "sub": "Os sinais que encerram o uso, quem chamar, a garantia e o que perguntar antes e depois.",
+   "capitulos": "Capítulo 7 (O chuveiro elétrico); capítulo 4 (Interruptor, luminária, chuveiro e demais materiais; Manual, nota e garantia)",
+   "gravada": false,
+   "tem_artigo": true
+  },
+  {
+   "n": 19,
+   "titulo": "O quadro por fora",
+   "sub": "Observar o quadro de frente, registrar o que está à vista e o que anotar quando um disjuntor desarma.",
+   "capitulos": "Capítulo 8 (O quadro, visto por fora; Quando o disjuntor desarma)",
+   "gravada": false,
+   "tem_artigo": true
+  },
+  {
+   "n": 20,
+   "titulo": "Aterramento, DR e DPS",
+   "sub": "O que perguntar sobre cada proteção, por que três furos não provam nada e como contratar a avaliação.",
+   "capitulos": "Capítulo 8 (Três proteções e o aterramento; DR; DPS; Aterramento; Como contratar a avaliação)",
+   "gravada": false,
+   "tem_artigo": true
+  },
+  {
+   "n": 21,
+   "titulo": "Piscina, bombas e área molhada",
+   "sub": "Aula de leitura: o que observar de longe, quando parar de usar e as perguntas para contratar onde há água.",
+   "capitulos": "Capítulo 9 (Por que este capítulo inteiro é de contratar; Área molhada; Piscina e casa de máquinas; Poço, bomba e pressurizador)",
+   "gravada": false,
+   "tem_artigo": true
+  },
+  {
+   "n": 22,
+   "titulo": "Luz externa, solar e gerador",
+   "sub": "O que está ao tempo, perto da rede ou tem outra fonte de energia, e as perguntas por escrito.",
+   "capitulos": "Capítulo 9 (Luz externa, jardim e portão; Perto da rede da rua; Energia solar; Gerador)",
+   "gravada": false,
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "titulo": "Manutenção",
+   "sub": "A ronda de observação, as ocasiões do calendário e o caderno de visitas.",
+   "capitulos": "Capítulo 10 (Manutenção que cabe a você; O calendário; O registro que fica); capítulo 5 (Quando olhar de novo)",
+   "gravada": false,
+   "tem_artigo": true
+  },
+  {
+   "n": 24,
+   "titulo": "Contratar e receber",
+   "sub": "Escopo igual para todos, propostas comparadas pelo que dizem e aceite item por item.",
+   "capitulos": "Capítulo 10 (Quem responde pelo serviço; Escopo e aceite; Propostas que se comparam; Roteiro: contratar e receber)",
+   "gravada": false,
+   "tem_artigo": true
+  },
+  {
+   "n": 25,
+   "titulo": "Projeto integrador e próximos passos",
+   "sub": "Juntar as páginas num mapa elétrico que outra pessoa entenda, sem dado inventado e sem serviço feito por você.",
+   "capitulos": "Capítulo 11 (Projeto integrador; Rubrica; Gabaritos; Para onde seguir)",
+   "gravada": false,
+   "tem_artigo": true
+  }
+ ]
+}
