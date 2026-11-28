@@ -1,5 +1,5 @@
 {
-  "coletadoEm": "2026-11-28T10:30:18.312Z",
+  "coletadoEm": "2026-11-28T19:28:33.907Z",
   "series": {
     "piscineiro-na-pratica": {
       "curso_url": "https://academia.villelastay.com.br/academy/cursos/piscineiro-na-pratica",
@@ -1957,6 +1957,286 @@
           "duracao_seg": 42,
           "video_url": "https://academia.villelastay.com.br/academy/api/amostras/EtmjWQWlF8hj/video.mp4?v=1",
           "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/EtmjWQWlF8hj/capa.jpg?v=1",
+          "visto_em": "2026-11-28"
+        }
+      }
+    },
+    "a-mao-e-o-fogo": {
+      "curso_url": "https://academia.villelastay.com.br/academy/cursos/a-mao-e-o-fogo-formacao-em-gastronomia",
+      "amostras": {
+        "1": {
+          "id": "v8PxFwhANzAH",
+          "aula": 1,
+          "aula_titulo": "Aula 01 — A cozinha profissional e a praça organizada",
+          "titulo": "Mise en place é pôr tudo no lugar antes do fogo.",
+          "ponte": "No curso, a praça, a ficha técnica, o rendimento e o custo.",
+          "duracao_seg": 41,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/v8PxFwhANzAH/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/v8PxFwhANzAH/capa.jpg?v=1",
+          "visto_em": "2026-11-28"
+        },
+        "2": {
+          "id": "1Dt-mbyUkws4",
+          "aula": 2,
+          "aula_titulo": "Aula 02 — Segurança dos alimentos",
+          "titulo": "Segurança dos alimentos começa nas mãos.",
+          "ponte": "A aula completa vai do recebimento à etiqueta e aos alergênicos.",
+          "duracao_seg": 42,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/1Dt-mbyUkws4/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/1Dt-mbyUkws4/capa.jpg?v=1",
+          "visto_em": "2026-11-28"
+        },
+        "3": {
+          "id": "w7XP8YNn6JZ0",
+          "aula": 3,
+          "aula_titulo": "Aula 03 — Ferramentas, equipamentos e a faca",
+          "titulo": "A chaira alinha o fio; quem refaz o fio é a pedra.",
+          "ponte": "No curso, o que comprar, a balança, o forno e a empunhadura.",
+          "duracao_seg": 36,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/w7XP8YNn6JZ0/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/w7XP8YNn6JZ0/capa.jpg?v=1",
+          "visto_em": "2026-11-28"
+        },
+        "4": {
+          "id": "Cijl3q74iyny",
+          "aula": 4,
+          "aula_titulo": "Aula 04 — Os cortes clássicos de legumes",
+          "titulo": "Todo corte regular começa por esquadrejar o legume.",
+          "ponte": "A aula inteira percorre os cortes clássicos, com as medidas.",
+          "duracao_seg": 36,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/Cijl3q74iyny/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/Cijl3q74iyny/capa.jpg?v=1",
+          "visto_em": "2026-11-28"
+        },
+        "5": {
+          "id": "A9bMIyUN7KLw",
+          "aula": 5,
+          "aula_titulo": "Aula 05 — Porcionar, desossar e filetar",
+          "titulo": "Na carne, procure o caminho que a peça já tem.",
+          "ponte": "No curso, cítricos, frango em oito e filé de peixe.",
+          "duracao_seg": 36,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/A9bMIyUN7KLw/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/A9bMIyUN7KLw/capa.jpg?v=1",
+          "visto_em": "2026-11-28"
+        },
+        "6": {
+          "id": "6F_vYHqxLAET",
+          "aula": 6,
+          "aula_titulo": "Aula 06 — Fundos, caldos e clarificação",
+          "titulo": "Um bom fundo começa em água fria e fogo brando.",
+          "ponte": "A aula completa trata de fundos, redução, consommé e dashi.",
+          "duracao_seg": 38,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/6F_vYHqxLAET/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/6F_vYHqxLAET/capa.jpg?v=1",
+          "visto_em": "2026-11-28"
+        },
+        "7": {
+          "id": "6-myP7gwO3oG",
+          "aula": 7,
+          "aula_titulo": "Aula 07 — Molhos, emulsões e ligações",
+          "titulo": "Roux: gordura e farinha, e a cor muda o resultado.",
+          "ponte": "No curso, os molhos-mãe, as emulsões e os consertos.",
+          "duracao_seg": 39,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/6-myP7gwO3oG/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/6-myP7gwO3oG/capa.jpg?v=1",
+          "visto_em": "2026-11-28"
+        },
+        "8": {
+          "id": "6dgHIOUJQYbr",
+          "aula": 8,
+          "aula_titulo": "Aula 08 — Calor seco: assar, grelhar, saltear e fritar",
+          "titulo": "As duas leis do dourado: secar e não encher a panela.",
+          "ponte": "A aula inteira vai do saltear à fritura, com o ponto no termômetro.",
+          "duracao_seg": 36,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/6dgHIOUJQYbr/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/6dgHIOUJQYbr/capa.jpg?v=1",
+          "visto_em": "2026-11-28"
+        },
+        "9": {
+          "id": "ekyNy0vvrtEj",
+          "aula": 9,
+          "aula_titulo": "Aula 09 — Calor úmido, combinado e de precisão",
+          "titulo": "O braseado em ordem: dourar, molhar até a metade e tampar.",
+          "ponte": "No curso, o calor úmido, a pressão e as técnicas de precisão.",
+          "duracao_seg": 41,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/ekyNy0vvrtEj/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/ekyNy0vvrtEj/capa.jpg?v=1",
+          "visto_em": "2026-11-28"
+        },
+        "10": {
+          "id": "bq5z_-AkDWBB",
+          "aula": 10,
+          "aula_titulo": "Aula 10 — Vegetais, grãos, massas e proteínas vegetais",
+          "titulo": "Raiz começa em água fria; verde entra na água fervendo.",
+          "ponte": "A aula completa trata de vegetais, grãos, feijões e cozinha vegetal.",
+          "duracao_seg": 38,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/bq5z_-AkDWBB/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/bq5z_-AkDWBB/capa.jpg?v=1",
+          "visto_em": "2026-11-28"
+        },
+        "11": {
+          "id": "nlTallsWNde_",
+          "aula": 11,
+          "aula_titulo": "Aula 11 — Carnes: corte, método e ponto",
+          "titulo": "O corte da carne escolhe o método de cocção.",
+          "ponte": "No curso, o ponto no termômetro, o descanso e a segurança.",
+          "duracao_seg": 37,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/nlTallsWNde_/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/nlTallsWNde_/capa.jpg?v=1",
+          "visto_em": "2026-11-28"
+        },
+        "12": {
+          "id": "0NB6meOnfBfY",
+          "aula": 12,
+          "aula_titulo": "Aula 12 — Aves, coelho e caça de origem legal",
+          "titulo": "Peito e coxa são carnes diferentes na mesma ave.",
+          "ponte": "A aula inteira ensina a amarrar, assar, medir e guardar.",
+          "duracao_seg": 46,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/0NB6meOnfBfY/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/0NB6meOnfBfY/capa.jpg?v=1",
+          "visto_em": "2026-11-28"
+        },
+        "13": {
+          "id": "MXrnxtja1-rr",
+          "aula": 13,
+          "aula_titulo": "Aula 13 — Peixes e frutos do mar",
+          "titulo": "Como reconhecer um peixe fresco na hora da compra.",
+          "ponte": "No curso, filés, pontos, frutos do mar e o peixe cru.",
+          "duracao_seg": 39,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/MXrnxtja1-rr/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/MXrnxtja1-rr/capa.jpg?v=1",
+          "visto_em": "2026-11-28"
+        },
+        "14": {
+          "id": "PfG6JsZwsbsJ",
+          "aula": 14,
+          "aula_titulo": "Aula 14 — Cozinha fria: saladas, terrines e conservas",
+          "titulo": "Vinagrete, maionese e o que fazer quando talha.",
+          "ponte": "A aula completa trata de saladas, canapés, terrines e conservas.",
+          "duracao_seg": 50,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/PfG6JsZwsbsJ/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/PfG6JsZwsbsJ/capa.jpg?v=1",
+          "visto_em": "2026-11-28"
+        },
+        "15": {
+          "id": "-vUsj8uezZLm",
+          "aula": 15,
+          "aula_titulo": "Aula 15 — Sopas, ovos, massas frescas e risotos",
+          "titulo": "Clara e gema não coagulam juntas.",
+          "ponte": "No curso, sopas, ovos, massa fresca e risoto.",
+          "duracao_seg": 39,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/-vUsj8uezZLm/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/-vUsj8uezZLm/capa.jpg?v=1",
+          "visto_em": "2026-11-28"
+        },
+        "16": {
+          "id": "lioc7nTRbeHi",
+          "aula": 16,
+          "aula_titulo": "Aula 16 — Os clássicos e as cozinhas da Europa",
+          "titulo": "Prato de panela: tudo pronto antes de acender o fogo.",
+          "ponte": "A aula inteira percorre os clássicos e as cozinhas da Europa.",
+          "duracao_seg": 35,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/lioc7nTRbeHi/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/lioc7nTRbeHi/capa.jpg?v=1",
+          "visto_em": "2026-11-28"
+        },
+        "17": {
+          "id": "ON4vjpvblPbd",
+          "aula": 17,
+          "aula_titulo": "Aula 17 — Ásia: arroz, fermentados e equilíbrio",
+          "titulo": "Dashi: a alga sai antes de a água ferver.",
+          "ponte": "No curso, arroz, wok, pastas, especiarias e o equilíbrio de sabores.",
+          "duracao_seg": 36,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/ON4vjpvblPbd/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/ON4vjpvblPbd/capa.jpg?v=1",
+          "visto_em": "2026-11-28"
+        },
+        "18": {
+          "id": "Nt3e2vSRCtbu",
+          "aula": 18,
+          "aula_titulo": "Aula 18 — África, Oriente Médio, Américas e Oceania",
+          "titulo": "Como o tagine cozinha devagar com o próprio vapor.",
+          "ponte": "A aula completa viaja pela África, Oriente Médio, Américas e Oceania.",
+          "duracao_seg": 38,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/Nt3e2vSRCtbu/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/Nt3e2vSRCtbu/capa.jpg?v=1",
+          "visto_em": "2026-11-28"
+        },
+        "19": {
+          "id": "hseM0CP4aLXm",
+          "aula": 19,
+          "aula_titulo": "Aula 19 — Brasil: Norte e Nordeste",
+          "titulo": "Da mandioca saem farinha, goma e tucupi.",
+          "ponte": "No curso, as cozinhas do Norte e do Nordeste.",
+          "duracao_seg": 36,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/hseM0CP4aLXm/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/hseM0CP4aLXm/capa.jpg?v=1",
+          "visto_em": "2026-11-28"
+        },
+        "20": {
+          "id": "qytdnek95Kxs",
+          "aula": 20,
+          "aula_titulo": "Aula 20 — Brasil: Centro-Oeste, Sudeste e Sul",
+          "titulo": "Pequi se raspa com os dentes, sem morder.",
+          "ponte": "A aula inteira passa pelo Centro-Oeste, pelo Sudeste e pelo Sul.",
+          "duracao_seg": 37,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/qytdnek95Kxs/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/qytdnek95Kxs/capa.jpg?v=1",
+          "visto_em": "2026-11-28"
+        },
+        "21": {
+          "id": "HMfzvSPvrBeA",
+          "aula": 21,
+          "aula_titulo": "Aula 21 — Confeitaria: açúcar, merengues, cremes e massas",
+          "titulo": "Três merengues, três maneiras de levar o açúcar às claras.",
+          "ponte": "No curso, caldas, cremes e as massas da confeitaria.",
+          "duracao_seg": 36,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/HMfzvSPvrBeA/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/HMfzvSPvrBeA/capa.jpg?v=1",
+          "visto_em": "2026-11-28"
+        },
+        "22": {
+          "id": "CP_rdGM38GKF",
+          "aula": 22,
+          "aula_titulo": "Aula 22 — Montagens, chocolate, gelados e sobremesas",
+          "titulo": "Temperar o chocolate dá brilho e estalo.",
+          "ponte": "A aula completa trata de montagens, chocolate, gelados e sobremesas.",
+          "duracao_seg": 35,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/CP_rdGM38GKF/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/CP_rdGM38GKF/capa.jpg?v=1",
+          "visto_em": "2026-11-28"
+        },
+        "23": {
+          "id": "u_GKqY3TFrk_",
+          "aula": 23,
+          "aula_titulo": "Aula 23 — Pão: farinha, fermentação e forno de casa",
+          "titulo": "Autólise e dobras: menos sova e a mesma estrutura.",
+          "ponte": "No curso, farinha, levain, dobras, modelagem e o forno de casa.",
+          "duracao_seg": 45,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/u_GKqY3TFrk_/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/u_GKqY3TFrk_/capa.jpg?v=1",
+          "visto_em": "2026-11-28"
+        },
+        "24": {
+          "id": "LbfVyXouncIK",
+          "aula": 24,
+          "aula_titulo": "Aula 24 — Pães, pizza, folhados e quitandas",
+          "titulo": "Pão de queijo começa escaldando o polvilho.",
+          "ponte": "A aula inteira percorre pães, pizza, folhados e quitandas.",
+          "duracao_seg": 44,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/LbfVyXouncIK/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/LbfVyXouncIK/capa.jpg?v=1",
+          "visto_em": "2026-11-28"
+        },
+        "25": {
+          "id": "TwTNIERsVNab",
+          "aula": 25,
+          "aula_titulo": "Aula 25 — Do prato ao menu: o seu projeto final",
+          "titulo": "Textura nova não cozinha: e como montar o prato.",
+          "ponte": "No curso, o projeto final: um menu de três pratos.",
+          "duracao_seg": 44,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/TwTNIERsVNab/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/TwTNIERsVNab/capa.jpg?v=1",
           "visto_em": "2026-11-28"
         }
       }

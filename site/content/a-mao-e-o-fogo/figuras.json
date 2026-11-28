@@ -1,0 +1,809 @@
+{
+ "_nota": "Quadros das videoaulas; gerado por _academy/figuras_blog.py",
+ "_hub": [
+  "F-01-3",
+  "F-06-2",
+  "F-13-1",
+  "F-21-2"
+ ],
+ "01-a-praca-organizada": [
+  {
+   "id": "F-01-1",
+   "arq": "a-mao-e-o-fogo-fig-01-01.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Brigada: cargo é o nome no contrato, função é o que se faz no turno",
+   "aberta": false,
+   "secao": "Brigada: o trabalho dividido em setores",
+   "apos": "Numa operação pequena, cargo e função se misturam. Cargo é o nome no c"
+  },
+  {
+   "id": "F-01-2",
+   "arq": "a-mao-e-o-fogo-fig-01-02.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Alergia na comanda: dita e escrita",
+   "aberta": false,
+   "secao": "Mesmo sozinho, a regra vale",
+   "apos": "Alergia é dita com ênfase e escrita na comanda. Repetir não é formalid"
+  },
+  {
+   "id": "F-01-3",
+   "arq": "a-mao-e-o-fogo-fig-01-03.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Rendimento em três pesagens: bruto, líquido e cozido",
+   "aberta": true,
+   "secao": "Pese sempre que puder",
+   "apos": "Dividindo o peso bruto pelo líquido, você tem o fator de correção. É e"
+  }
+ ],
+ "02-seguranca-dos-alimentos": [
+  {
+   "id": "F-02-1",
+   "arq": "a-mao-e-o-fogo-fig-02-01.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Quem cozinha: uniforme, cabelo coberto e sem adornos",
+   "aberta": false,
+   "secao": "Quem cozinha",
+   "apos": "Quem cozinha usa uniforme limpo, cabelo preso e coberto, unhas curtas "
+  },
+  {
+   "id": "F-02-2",
+   "arq": "a-mao-e-o-fogo-fig-02-02.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Não lave carne nem frango na pia: os respingos espalham bactérias",
+   "aberta": true,
+   "secao": "A segurança começa na porta",
+   "apos": "E não lave carne nem frango na pia. Os respingos espalham bactérias pe"
+  },
+  {
+   "id": "F-02-3",
+   "arq": "a-mao-e-o-fogo-fig-02-03.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Panela grande esfria devagar: divida em recipientes rasos com água e gelo",
+   "aberta": false,
+   "secao": "Resfriar: de 60 a 10 °C em até 2 horas",
+   "apos": "Panela grande esfriando na bancada é das falhas mais perigosas que exi"
+  }
+ ],
+ "03-ferramentas-e-faca": [
+  {
+   "id": "F-03-1",
+   "arq": "a-mao-e-o-fogo-fig-03-01.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "A pedra refaz o fio, com o ângulo sempre igual",
+   "aberta": false,
+   "secao": "Outras facas, quando o preparo pedir",
+   "apos": "Quem refaz o fio é a pedra de afiar, que desgasta o aço. O que importa"
+  },
+  {
+   "id": "F-03-2",
+   "arq": "a-mao-e-o-fogo-fig-03-02.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Empunhadura em pinça",
+   "aberta": true,
+   "secao": "Empunhadura em pinça",
+   "apos": "Como segurar: o polegar e a lateral do indicador pegam a própria lâmin"
+  },
+  {
+   "id": "F-03-3",
+   "arq": "a-mao-e-o-fogo-fig-03-03.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "A outra mão em garra: a lâmina não sobe acima dos nós dos dedos",
+   "aberta": false,
+   "secao": "A outra mão: em garra",
+   "apos": "E a lâmina não sobe acima dos nós dos dedos."
+  }
+ ],
+ "04-cortes-classicos": [
+  {
+   "id": "F-04-1",
+   "arq": "a-mao-e-o-fogo-fig-04-01.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Julienne: lâminas, escada e corte no comprimento",
+   "aberta": true,
+   "secao": "Esquadrejar: um bloco de faces planas",
+   "apos": "A mão de apoio continua em garra, como vimos na aula passada. Pontas d"
+  },
+  {
+   "id": "F-04-2",
+   "arq": "a-mao-e-o-fogo-fig-04-02.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Cebola em cubos finos, com a raiz preservada",
+   "aberta": false,
+   "secao": "Cebola em cubos finos",
+   "apos": "Se ficou líquido acumulado na tábua, a faca esmagou em vez de deslizar"
+  },
+  {
+   "id": "F-04-3",
+   "arq": "a-mao-e-o-fogo-fig-04-03.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Tomate concassé, passo a passo",
+   "aberta": false,
+   "secao": "Tomate concassé: sem pele, sem sementes",
+   "apos": "Você faz um corte raso em xis na base e mergulha em água fervente por "
+  }
+ ],
+ "05-porcionar-e-desossar": [
+  {
+   "id": "F-05-1",
+   "arq": "a-mao-e-o-fogo-fig-05-01.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "A fibra da carne: cortar contra ela deixa a mordida macia",
+   "aberta": true,
+   "secao": "Comece pela fibra",
+   "apos": "Antes de fatiar uma peça assada, olhe para onde correm as linhas."
+  },
+  {
+   "id": "F-05-2",
+   "arq": "a-mao-e-o-fogo-fig-05-02.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Suprême de cítrico: o gomo limpo",
+   "aberta": false,
+   "secao": "Suprême de cítrico: o gomo limpo",
+   "apos": "Corte as duas pontas, apoie a fruta e tire a casca de cima para baixo,"
+  },
+  {
+   "id": "F-05-3",
+   "arq": "a-mao-e-o-fogo-fig-05-03.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "A perna do frango: abrir o quadril antes de cortar",
+   "aberta": false,
+   "secao": "Outros cortes, o mesmo princípio",
+   "apos": "Com o peito para cima, puxe a perna e corte a pele. Dobre a perna para"
+  }
+ ],
+ "06-fundos-e-caldos": [
+  {
+   "id": "F-06-1",
+   "arq": "a-mao-e-o-fogo-fig-06-01.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Fundo de legumes: pedaços pequenos e pouco tempo",
+   "aberta": false,
+   "secao": "Cada fundo tem o seu relógio",
+   "apos": "O fundo de legumes é o mais rápido, e passar muito de uma hora deixa o"
+  },
+  {
+   "id": "F-06-2",
+   "arq": "a-mao-e-o-fogo-fig-06-02.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "O método do fundo: água fria, espuma fora e só então os vegetais",
+   "aberta": true,
+   "secao": "Prepare os ossos",
+   "apos": "Junte um amarrado de ervas, que costuma ter salsa, tomilho e louro, e "
+  },
+  {
+   "id": "F-06-3",
+   "arq": "a-mao-e-o-fogo-fig-06-03.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Coar sem apertar os sólidos",
+   "aberta": false,
+   "secao": "Tirar os sólidos",
+   "apos": "Depois, passe o líquido com a concha por uma peneira fina, sem despeja"
+  }
+ ],
+ "07-molhos-e-emulsoes": [
+  {
+   "id": "F-07-1",
+   "arq": "a-mao-e-o-fogo-fig-07-01.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Os molhos-mãe e alguns derivados",
+   "aberta": true,
+   "secao": "Os molhos-mãe",
+   "apos": "Do béchamel com queijo nasce o Mornay. Do holandês com estragão, o béa"
+  },
+  {
+   "id": "F-07-2",
+   "arq": "a-mao-e-o-fogo-fig-07-02.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "O ponto nappe, testado no dorso da colher",
+   "aberta": false,
+   "secao": "Como se faz cada um",
+   "apos": "E como saber se está no ponto? Mergulhe uma colher, retire e passe o d"
+  },
+  {
+   "id": "F-07-3",
+   "arq": "a-mao-e-o-fogo-fig-07-03.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Maionese talhada tem volta",
+   "aberta": false,
+   "secao": "Emulsão: óleo e água juntos",
+   "apos": "Se uma maionese talhar, comece num pote limpo com um pouco de mostarda"
+  }
+ ],
+ "08-calor-seco": [
+  {
+   "id": "F-08-1",
+   "arq": "a-mao-e-o-fogo-fig-08-01.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "O calor chega de três jeitos: contato, fluido e ondas",
+   "aberta": true,
+   "secao": "Calor seco: sem água como meio",
+   "apos": "Cada método dá um resultado. O mesmo legume salteado, assado e frito m"
+  },
+  {
+   "id": "F-08-2",
+   "arq": "a-mao-e-o-fogo-fig-08-02.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Calor direto e indireto",
+   "aberta": false,
+   "secao": "Calor direto e indireto",
+   "apos": "Há dois jeitos de posicionar o calor."
+  },
+  {
+   "id": "F-08-3",
+   "arq": "a-mao-e-o-fogo-fig-08-03.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Termômetro, descanso e fatia contra a fibra",
+   "aberta": false,
+   "secao": "Peças grossas na grelha",
+   "apos": "Ponha o termômetro no centro, sem tocar o osso. E dê o descanso: de ci"
+  }
+ ],
+ "09-calor-umido-e-precisao": [
+  {
+   "id": "F-09-1",
+   "arq": "a-mao-e-o-fogo-fig-09-01.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "No vapor, o alimento não toca a água",
+   "aberta": true,
+   "secao": "Clara muito líquida?",
+   "apos": "No vapor, o alimento não toca a água. Tampa fechada, poucas camadas. E"
+  },
+  {
+   "id": "F-09-2",
+   "arq": "a-mao-e-o-fogo-fig-09-02.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Panela de pressão: conferir antes e esperar a pressão baixar",
+   "aberta": false,
+   "secao": "Panela de pressão",
+   "apos": "A panela de pressão eleva a temperatura da água e encurta o cozimento."
+  },
+  {
+   "id": "F-09-3",
+   "arq": "a-mao-e-o-fogo-fig-09-03.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Fermentação com sal: vegetal submerso",
+   "aberta": false,
+   "secao": "Não vai servir na hora?",
+   "apos": "A fermentação com sal é antiga e deliciosa. Bactérias transformam açúc"
+  }
+ ],
+ "10-vegetais-e-graos": [
+  {
+   "id": "F-10-1",
+   "arq": "a-mao-e-o-fogo-fig-10-01.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "A cor do vegetal tem regras",
+   "aberta": true,
+   "secao": "Safra e nomes",
+   "apos": "A cor tem regras. O verde sofre com calor longo e com ácido: muita águ"
+  },
+  {
+   "id": "F-10-2",
+   "arq": "a-mao-e-o-fogo-fig-10-02.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Glacear até sobrar um verniz brilhante",
+   "aberta": false,
+   "secao": "Assar",
+   "apos": "E há o glaceado: pouco líquido, manteiga, um toque de açúcar e sal, at"
+  },
+  {
+   "id": "F-10-3",
+   "arq": "a-mao-e-o-fogo-fig-10-03.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Grãos: cozimento por absorção ou em muita água",
+   "aberta": false,
+   "secao": "Boa salada: base, contraste, ligação",
+   "apos": "Passamos aos grãos. Existem dois caminhos. Na absorção, o grão recebe "
+  }
+ ],
+ "11-carnes": [
+  {
+   "id": "F-11-1",
+   "arq": "a-mao-e-o-fogo-fig-11-01.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "A carne magra perde água quando passa do ponto",
+   "aberta": false,
+   "secao": "Duas ideias para a aula inteira",
+   "apos": "A carne magra é sobretudo água e proteína. Com o calor, as proteínas s"
+  },
+  {
+   "id": "F-11-2",
+   "arq": "a-mao-e-o-fogo-fig-11-02.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Selar: secar, aquecer e deixar quieto até soltar",
+   "aberta": false,
+   "secao": "Tempo e ácido",
+   "apos": "Para selar, seque, aqueça bem a frigideira e deixe a peça quieta até s"
+  },
+  {
+   "id": "F-11-3",
+   "arq": "a-mao-e-o-fogo-fig-11-03.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Depois do fogo, descanso e fatia contra a fibra",
+   "aberta": true,
+   "secao": "Depois do fogo: descanso",
+   "apos": "Depois do fogo, o descanso: poucos minutos para um bife, de quinze a t"
+  }
+ ],
+ "12-aves-e-caca": [
+  {
+   "id": "F-12-1",
+   "arq": "a-mao-e-o-fogo-fig-12-01.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Duas carnes na mesma ave: peito e coxa",
+   "aberta": true,
+   "secao": "Um cuidado especial",
+   "apos": "O peito é um músculo pouco usado nas aves de criação: pouco colágeno, "
+  },
+  {
+   "id": "F-12-2",
+   "arq": "a-mao-e-o-fogo-fig-12-02.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Abrir a ave retirando a coluna",
+   "aberta": false,
+   "secao": "Tábua e marinada",
+   "apos": "Se você quer pele crocante e menos tempo, abra a ave. Corte com tesour"
+  },
+  {
+   "id": "F-12-3",
+   "arq": "a-mao-e-o-fogo-fig-12-03.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Confit: submerso em gordura, sem ferver",
+   "aberta": false,
+   "secao": "Angola e peru",
+   "apos": "O confit nasceu para conservar: sal e aromáticos, depois cozimento len"
+  }
+ ],
+ "13-peixes-e-frutos-do-mar": [
+  {
+   "id": "F-13-1",
+   "arq": "a-mao-e-o-fogo-fig-13-01.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Peixe perto de zero grau, sobre gelo e sem ficar mergulhado",
+   "aberta": true,
+   "secao": "No filé",
+   "apos": "Em casa, o peixe fica perto de zero grau, sobre gelo, com furos para a"
+  },
+  {
+   "id": "F-13-2",
+   "arq": "a-mao-e-o-fogo-fig-13-02.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Selar com a pele para baixo",
+   "aberta": false,
+   "secao": "Magros, gordos, redondo e chato",
+   "apos": "Para selar com a pele, seque muito bem, faça riscos rasos para ela não"
+  },
+  {
+   "id": "F-13-3",
+   "arq": "a-mao-e-o-fogo-fig-13-03.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "O ponto do camarão: em C, não em O",
+   "aberta": false,
+   "secao": "Cru em casa?",
+   "apos": "Na frigideira muito quente, em uma camada, um a dois minutos de cada l"
+  }
+ ],
+ "14-cozinha-fria": [
+  {
+   "id": "F-14-1",
+   "arq": "a-mao-e-o-fogo-fig-14-01.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "A salada montada em camadas e blocos",
+   "aberta": false,
+   "secao": "Mais derivados",
+   "apos": "Monte em camadas e blocos, deixando cada ingrediente aparecer. E tempe"
+  },
+  {
+   "id": "F-14-2",
+   "arq": "a-mao-e-o-fogo-fig-14-02.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "O canapé em quatro partes",
+   "aberta": true,
+   "secao": "Batata e frango",
+   "apos": "O canapé tem quatro partes: uma base, uma barreira que impede a base d"
+  },
+  {
+   "id": "F-14-3",
+   "arq": "a-mao-e-o-fogo-fig-14-03.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Chutney: reduzir até a colher abrir um caminho no fundo",
+   "aberta": false,
+   "secao": "Ferramentas de conservar",
+   "apos": "Chutney é fruta ou legume reduzido com açúcar, vinagre e especiarias, "
+  }
+ ],
+ "15-sopas-ovos-e-massas": [
+  {
+   "id": "F-15-1",
+   "arq": "a-mao-e-o-fogo-fig-15-01.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Ovos cozidos: o tempo muda a gema",
+   "aberta": true,
+   "secao": "Clara e gema não coagulam juntas",
+   "apos": "Para ovos cozidos, ponha na água já fervendo, com cuidado, e conte o t"
+  },
+  {
+   "id": "F-15-2",
+   "arq": "a-mao-e-o-fogo-fig-15-02.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Ovo poché, passo a passo",
+   "aberta": false,
+   "secao": "Mexido cremoso",
+   "apos": "O poché, que vimos no calor úmido: água quase sem ferver, um pouco de "
+  },
+  {
+   "id": "F-15-3",
+   "arq": "a-mao-e-o-fogo-fig-15-03.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Risoto: concha por concha",
+   "aberta": false,
+   "secao": "Simples já é um prato",
+   "apos": "Depois, caldo quente em conchas, mexendo. A próxima concha só entra qu"
+  }
+ ],
+ "16-europa-e-classicos": [
+  {
+   "id": "F-16-1",
+   "arq": "a-mao-e-o-fogo-fig-16-01.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Planejar de trás para a frente, da hora de servir até a véspera",
+   "aberta": true,
+   "secao": "Registrado, internacional, transformado",
+   "apos": "Pense no prato por componentes e planeje de trás para a frente. Marque"
+  },
+  {
+   "id": "F-16-2",
+   "arq": "a-mao-e-o-fogo-fig-16-02.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Coq au vin em etapas",
+   "aberta": false,
+   "secao": "Antes da primeira panela",
+   "apos": "O coq au vin é frango no vinho: doure o bacon e o frango, os vegetais,"
+  },
+  {
+   "id": "F-16-3",
+   "arq": "a-mao-e-o-fogo-fig-16-03.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Paella em camada fina",
+   "aberta": false,
+   "secao": "Carbonara",
+   "apos": "A paella se faz em camada fina, na maior frigideira que couber no fogã"
+  }
+ ],
+ "17-asia": [
+  {
+   "id": "F-17-1",
+   "arq": "a-mao-e-o-fogo-fig-17-01.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "A técnica da wok, na ordem de entrada",
+   "aberta": false,
+   "secao": "Uma história longa",
+   "apos": "A primeira técnica é a da wok. Tudo cortado e medido antes. Wok muito "
+  },
+  {
+   "id": "F-17-2",
+   "arq": "a-mao-e-o-fogo-fig-17-02.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Dashi, o caldo de base",
+   "aberta": true,
+   "secao": "Em casa",
+   "apos": "O dashi é o caldo japonês de base. Limpe a alga com um pano, sem lavar"
+  },
+  {
+   "id": "F-17-3",
+   "arq": "a-mao-e-o-fogo-fig-17-03.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "O equilíbrio entre salgado, doce, ácido e picante",
+   "aberta": false,
+   "secao": "Mofo ou cheiro podre?",
+   "apos": "Na Tailândia, o Norte, o Nordeste e o Sul são bem distintos. E o equil"
+  }
+ ],
+ "18-africa-e-americas": [
+  {
+   "id": "F-18-1",
+   "arq": "a-mao-e-o-fogo-fig-18-01.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Misturas de especiarias: tostar, esfriar e moer",
+   "aberta": false,
+   "secao": "Hospitalidade",
+   "apos": "A primeira técnica é a das misturas de especiarias. Toste as especiari"
+  },
+  {
+   "id": "F-18-2",
+   "arq": "a-mao-e-o-fogo-fig-18-02.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Nixtamalização: só com cal de grau alimentício",
+   "aberta": false,
+   "secao": "Matrizes africanas no Brasil",
+   "apos": "A nixtamalização cozinha o milho com cal alimentar, solta a película e"
+  },
+  {
+   "id": "F-18-3",
+   "arq": "a-mao-e-o-fogo-fig-18-03.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Tortillas em casa com farinha nixtamalizada",
+   "aberta": true,
+   "secao": "Tortillas em casa",
+   "apos": "Em casa, a farinha nixtamalizada faz tortillas: massa macia com água m"
+  }
+ ],
+ "19-norte-e-nordeste": [
+  {
+   "id": "F-19-1",
+   "arq": "a-mao-e-o-fogo-fig-19-01.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Peixe em folha de bananeira sobre a brasa",
+   "aberta": true,
+   "secao": "Montar um tacacá",
+   "apos": "Para o peixe em folha de bananeira, passe a folha rápido na chama para"
+  },
+  {
+   "id": "F-19-2",
+   "arq": "a-mao-e-o-fogo-fig-19-02.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "A massa do acarajé",
+   "aberta": false,
+   "secao": "Acarajé",
+   "apos": "A massa leva o feijão demolhado e sem casca, batido bastante com cebol"
+  },
+  {
+   "id": "F-19-3",
+   "arq": "a-mao-e-o-fogo-fig-19-03.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Cuscuz de flocão e tapioca",
+   "aberta": false,
+   "secao": "Pernambuco, Alagoas, Sergipe",
+   "apos": "Cuscuz de flocão: umedeça com água salgada, deixe descansar e leve ao "
+  }
+ ],
+ "20-centro-sudeste-e-sul": [
+  {
+   "id": "F-20-1",
+   "arq": "a-mao-e-o-fogo-fig-20-01.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "O cuidado com o pequi",
+   "aberta": false,
+   "secao": "Goiás e Mato Grosso",
+   "apos": "O pequi pede cuidado: cozinhe os caroços inteiros e, à mesa, raspe a p"
+  },
+  {
+   "id": "F-20-2",
+   "arq": "a-mao-e-o-fogo-fig-20-02.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Sudeste: muitas cozinhas",
+   "aberta": false,
+   "secao": "Sudeste: muitas cozinhas",
+   "apos": "No Sudeste convivem a cozinha caipira do interior paulista, a mineira "
+  },
+  {
+   "id": "F-20-3",
+   "arq": "a-mao-e-o-fogo-fig-20-03.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Churrasco com segurança: zona forte e zona branda",
+   "aberta": true,
+   "secao": "Churrasco com segurança",
+   "apos": "No churrasco, nunca use álcool líquido sobre a brasa."
+  }
+ ],
+ "21-bases-da-confeitaria": [
+  {
+   "id": "F-21-1",
+   "arq": "a-mao-e-o-fogo-fig-21-01.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Calda quente: os cuidados para não se queimar",
+   "aberta": false,
+   "secao": "Para escalar",
+   "apos": "E cuidado: calda quente gruda e continua queimando. Panela alta, manga"
+  },
+  {
+   "id": "F-21-2",
+   "arq": "a-mao-e-o-fogo-fig-21-02.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Creme de alto risco: resfriar depressa",
+   "aberta": true,
+   "secao": "Alto risco: resfrie depressa",
+   "apos": "Creme com leite e ovos é alimento de alto risco."
+  },
+  {
+   "id": "F-21-3",
+   "arq": "a-mao-e-o-fogo-fig-21-03.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Massa folhada: as camadas de massa e manteiga",
+   "aberta": false,
+   "secao": "Massa choux",
+   "apos": "A folhada alterna camadas de massa e manteiga, por dobras, com descans"
+  }
+ ],
+ "22-montagens-e-chocolate": [
+  {
+   "id": "F-22-1",
+   "arq": "a-mao-e-o-fogo-fig-22-01.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Entremet montado invertido no aro",
+   "aberta": true,
+   "secao": "Bolo em camadas",
+   "apos": "O entremet se monta invertido, dentro de um aro com folha de acetato: "
+  },
+  {
+   "id": "F-22-2",
+   "arq": "a-mao-e-o-fogo-fig-22-02.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Chocolate: a água é inimiga",
+   "aberta": false,
+   "secao": "Sensível",
+   "apos": "E a água é inimiga. Uma gota endurece o chocolate derretido numa massa"
+  },
+  {
+   "id": "F-22-3",
+   "arq": "a-mao-e-o-fogo-fig-22-03.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "O açúcar e a textura dos gelados",
+   "aberta": false,
+   "secao": "Cada um com a sua hora",
+   "apos": "Gelados. O açúcar baixa o ponto de congelamento e mantém parte da água"
+  }
+ ],
+ "23-metodo-do-pao": [
+  {
+   "id": "F-23-1",
+   "arq": "a-mao-e-o-fogo-fig-23-01.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Dobras em vez de sova na massa muito hidratada",
+   "aberta": false,
+   "secao": "Sem batedeira",
+   "apos": "Em massa muito hidratada, em vez de sovar, faça dobras: estique um lad"
+  },
+  {
+   "id": "F-23-2",
+   "arq": "a-mao-e-o-fogo-fig-23-02.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Vapor primeiro, depois calor seco",
+   "aberta": true,
+   "secao": "Teste do toque",
+   "apos": "O vapor no começo mantém a casca flexível para o pão crescer; depois o"
+  },
+  {
+   "id": "F-23-3",
+   "arq": "a-mao-e-o-fogo-fig-23-03.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Água no forno pede cuidado",
+   "aberta": false,
+   "secao": "Água no forno: cuidado",
+   "apos": "Se usar água numa assadeira, seja de metal e com a água quente, braços"
+  }
+ ],
+ "24-paes-e-pizza": [
+  {
+   "id": "F-24-1",
+   "arq": "a-mao-e-o-fogo-fig-24-01.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Pão de forma: abrir, enrolar e acomodar",
+   "aberta": true,
+   "secao": "Escalar",
+   "apos": "O pão de leite e o pão de forma são os mais generosos para começar. No"
+  },
+  {
+   "id": "F-24-2",
+   "arq": "a-mao-e-o-fogo-fig-24-02.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Pão de queijo, passo a passo",
+   "aberta": false,
+   "secao": "Congelar",
+   "apos": "Pão de queijo. Ferva leite, gordura e sal e escalde os polvilhos, mexe"
+  },
+  {
+   "id": "F-24-3",
+   "arq": "a-mao-e-o-fogo-fig-24-03.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "Ler os sinais do pão que saiu do forno",
+   "aberta": false,
+   "secao": "Rendimento",
+   "apos": "Quando algo der errado, leia os sinais. Miolo denso, faltou fermentar."
+  }
+ ],
+ "25-prato-menu-e-servico": [
+  {
+   "id": "F-25-1",
+   "arq": "a-mao-e-o-fogo-fig-25-01.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "A montagem do prato, passo a passo",
+   "aberta": true,
+   "secao": "Géis, espumas e pós",
+   "apos": "Agora a montagem. Desenhe o prato no papel. Aqueça ou resfrie a louça."
+  },
+  {
+   "id": "F-25-2",
+   "arq": "a-mao-e-o-fogo-fig-25-02.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "As regras de ordem de um menu",
+   "aberta": false,
+   "secao": "Imagem de IA",
+   "apos": "As regras são simples. Do leve ao intenso, do ácido ao rico, do salgad"
+  },
+  {
+   "id": "F-25-3",
+   "arq": "a-mao-e-o-fogo-fig-25-03.webp",
+   "w": 1200,
+   "h": 620,
+   "legenda": "A ficha técnica fecha o círculo",
+   "aberta": false,
+   "secao": "Harmonizar",
+   "apos": "E a ficha técnica fecha o círculo. Ela diz quanto pesar, em que ordem,"
+  }
+ ]
+}

@@ -37,12 +37,16 @@ const SERIES = [
   'decoracao-de-interiores-na-pratica',
   'horta-na-pratica',
   'pintura-na-pratica',
+  'a-mao-e-o-fogo',
 ];
+// série do blog cujo endereço difere do curso na Academy
+const SLUG_CURSO = { 'a-mao-e-o-fogo': 'a-mao-e-o-fogo-formacao-em-gastronomia' };
 const URL_OK = /^https:\/\/academia\.villelastay\.com\.br\/academy\/api\/amostras\/[A-Za-z0-9_-]+\/(video\.mp4|capa\.jpg)\?v=\d+$/;
 const limpo = s => String(s == null ? '' : s).replace(/\s+/g, ' ').trim();
 
 async function serie(slug, antes, hoje) {
-  const r = await fetch(`${ACADEMY}/academy/api/cursos/${slug}/amostras`, { headers: UA });
+  const curso = SLUG_CURSO[slug] || slug;
+  const r = await fetch(`${ACADEMY}/academy/api/cursos/${curso}/amostras`, { headers: UA });
   if (!r.ok) throw new Error(`respondeu ${r.status}`);
   const j = await r.json();
   if (!j || !Array.isArray(j.amostras)) throw new Error('resposta sem a lista "amostras"');
@@ -66,7 +70,7 @@ async function serie(slug, antes, hoje) {
       visto_em: (velha && velha.id === a.id && velha.visto_em) || hoje,
     };
   }
-  return { curso_url: (j.curso && j.curso.url) || `${ACADEMY}/academy/cursos/${slug}`, amostras };
+  return { curso_url: (j.curso && j.curso.url) || `${ACADEMY}/academy/cursos/${curso}`, amostras };
 }
 
 (async () => {

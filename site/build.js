@@ -9760,17 +9760,18 @@ ${pnArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       .replace(/&([a-z]+);/gi, (m, n) => ENTS[n.toLowerCase()] !== undefined ? ENTS[n.toLowerCase()] : m);
     const mfCss = fs.readFileSync(path.join(MF_DIR, 'artigo.css'), 'utf8');
     const mfGrade = mfLe('grade.json'), mfFaq = mfLe('faq.json');
+    const mfFigs = vdcFiguras(MF_DIR, 'a-mao-e-o-fogo');
     mfArtigos = fs.readdirSync(MF_DIR).filter(f => /^\d\d-.+\.html$/.test(f)).sort().map(f => {
       const raw = fs.readFileSync(path.join(MF_DIR, f), 'utf8');
       const meta = JSON.parse(raw.match(/^<!--META (.*?) -->/)[1]);
-      const corpo = raw.replace(/^<!--META .*? -->\r?\n?/, '');
       const chave = f.replace(/\.html$/, '');
+      const corpo = vdcFigInserir(raw.replace(/^<!--META .*? -->\r?\n?/, ''), mfFigs.porArtigo[chave] || [], 'a-mao-e-o-fogo', f, mfTexto);
       if (/class="apoio"|Do livro:/.test(corpo)) throw new Error(`[mao-e-fogo] ${chave} traz capítulo do livro`);
       const secoes = corpo.split(/(?=<h2>)/).map(x => x.trim()).filter(Boolean).map(h => {
         const m = h.match(/^<h2>(.*?)<\/h2>/);
         return { titulo: m ? mfTexto(m[1]) : 'Abertura', html: h };
       });
-      const tam = x => x.html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().length;
+      const tam = x => x.html.replace(/<figure[\s\S]*?<\/figure>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().length;
       const porParte = Math.max(1500, Math.ceil(secoes.reduce((n, x) => n + tam(x), 0) / 5));
       const grupos = [];
       for (const x of secoes) {
@@ -9784,6 +9785,7 @@ ${pnArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       const slug = `a-mao-e-o-fogo-${chave}`;
       return {
         ...meta, chave, slug, faq, secoes: grupos,
+        figAberta: (mfFigs.porArtigo[chave] || []).find(x => x.aberta) || null,
         tituloTexto: mfTexto(meta.titulo), subtituloTexto: mfTexto(meta.subtitulo),
         indice: meta.indice.map(mfTexto),
         min: parseInt((meta.meta.match(/Leitura de (\d+) min/) || [])[1], 10) || 10,
@@ -9793,12 +9795,14 @@ ${pnArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     const mfTotal = mfGrade.total;
     if (mfArtigos.length !== mfTotal) throw new Error(`[mao-e-fogo] ${mfArtigos.length} artigos para ${mfTotal} aulas`);
 
+    vdcFigTravas('a-mao-e-o-fogo', mfArtigos, mfFigs, []);
+    const mfAmo = vdcAmoPreparar('a-mao-e-o-fogo', mfArtigos, MF_CURSO, []);
     const mfAnuncio = (min = false) => `<a class="cap-ad cap-ad-curso cap-ad-mf${min ? ' cap-ad-min' : ''}" href="${MF_CURSO}" target="_blank" rel="noopener">
         <img class="cap-ad-capa-mf" src="/blog-img/a-mao-e-o-fogo-1.jpg" alt="Capa do curso A Mão e o Fogo" width="1920" height="1080" loading="lazy" decoding="async">
         <span class="cap-ad-txt"><strong>Curso A Mão e o Fogo</strong><span>25 videoaulas animadas, com artigo em PDF, quiz e audiobook. A aula 1 é grátis.</span></span>
         <span class="cap-ad-btn">Conhecer o curso →</span></a>`;
     const MF_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, () => `var ads=[${JSON.stringify(mfAnuncio(true))}];`);
-    const MF_CSS = `${mfCss}${CAP_CSS_EXTRA}
+    const MF_CSS = `${mfCss}${CAP_CSS_EXTRA}${VDC_FIG_CSS}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 @media (max-width:640px){.cap-corpo li,.cap-corpo p{overflow-wrap:anywhere}}
@@ -9821,7 +9825,7 @@ ${pnArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       const ant = mfArtigos[i - 1], prox = mfArtigos[i + 1];
       const dados = Buffer.from(JSON.stringify({ secoes: a.secoes.map(x => ({ t: x.titulo, h: x.html })) }), 'utf8').toString('base64');
       const lds = [{
-        '@context': 'https://schema.org', '@type': 'BlogPosting', headline: a.tituloTexto, description: a.descricao, ...serieImagem('a-mao-e-o-fogo').ld,
+        '@context': 'https://schema.org', '@type': 'BlogPosting', headline: a.tituloTexto, description: a.descricao, ...vdcLdImagem(serieImagem('a-mao-e-o-fogo').ld, a.figAberta),
         abstract: a.subtituloTexto, url, mainEntityOfPage: url, inLanguage: 'pt-BR', datePublished: MF_PUBLICADO_EM, dateModified: capHojeISO,
         author: { '@type': 'Person', name: 'Augusto Villela' }, publisher: { '@id': ORG_ID },
         isPartOf: { '@type': 'Blog', '@id': `${SITE_URL}/a-mao-e-o-fogo/#serie` },
@@ -9838,6 +9842,7 @@ ${pnArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
         '@context': 'https://schema.org', '@type': 'FAQPage',
         mainEntity: a.faq.map(([q, r]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: r } })),
       }];
+      lds.push(...vdcAmoLd(a, url));
       const corpo = `
 <div class="cap cap-artigo">
   <header class="cap-hero"><div class="in">
@@ -9849,6 +9854,8 @@ ${pnArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   <div class="cap-faixa">${mfAnuncio()}</div>
   <section class="cap-publico">
     <div class="cap-resumo"><h2>Resumo da aula</h2>${a.resumo_html}</div>
+    ${vdcAmoHtml(a)}
+    ${a.figAberta ? vdcFigHtml(a.figAberta, 1) : ''}
     <div class="cap-indice"><h2>Neste artigo</h2><ol>${a.indice.map(x => `<li>${esc(x)}</li>`).join('')}</ol></div>
   </section>
   <div class="cap-progresso"><i id="cap-prog"></i></div>
@@ -9905,6 +9912,8 @@ ${pnArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>A Mão e o Fogo</span></nav>
   <div class="cap-faixa">${mfAnuncio()}</div>
+  ${vdcAmoHub(mfArtigos)}
+  ${vdcFigHub(mfFigs, mfArtigos)}
   <section class="cap-sumario-hub">
     <h2>Índice da série</h2>
     <p>As ${mfTotal} aulas do curso, na ordem.</p>
@@ -9916,6 +9925,8 @@ ${pnArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       { caminho: '/a-mao-e-o-fogo/', semIdiomas: true, ...serieImagem('a-mao-e-o-fogo').og, extraHead: `<style>${MF_CSS}</style>` + mfHubLd.map(mfLd).join('') }
     ));
 
+    vdcConfereImagens('a-mao-e-o-fogo', [...mfArtigos.map(a => path.join(od, 'blog', `${a.slug}.html`)), path.join(od, 'a-mao-e-o-fogo', 'index.html')]);
+    vdcConfereVideos('a-mao-e-o-fogo', mfArtigos, od, path.join(od, 'a-mao-e-o-fogo', 'index.html'));
     MF_PATHS = ['/a-mao-e-o-fogo/', ...mfArtigos.map(a => a.caminho)];
     MF_LLMS = `## Blog: A Mão e o Fogo (${mfArtigos.length} artigos, em português)
 
@@ -9926,7 +9937,7 @@ Curso on-line (25 aulas na Villela Academy): ${MF_CURSO.split('?')[0]}
 
 ${mfArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
-    console.log(`Blog A Mão e o Fogo: hub + ${mfArtigos.length} de ${mfTotal} artigos`);
+    console.log(`Blog A Mão e o Fogo: hub + ${mfArtigos.length} de ${mfTotal} artigos + ${Object.values(mfFigs.porArtigo).flat().length} figuras + ${mfAmo.total} amostra(s)`);
   }
 
 
