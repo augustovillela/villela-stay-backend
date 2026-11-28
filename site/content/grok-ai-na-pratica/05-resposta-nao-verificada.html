@@ -1,0 +1,104 @@
+<!--META {"arquivo": "05-resposta-nao-verificada", "modulo": "05", "titulo": "Resposta firme não é resposta verificada", "subtitulo": "Por que o assistente pode afirmar algo falso com segurança, como separar fato de palpite, o protocolo das três perguntas e a conferência na fonte.", "meta": "<span>Augusto Villela</span><span>Leitura de 5 min</span><span>Aula 5 de 25</span><span>Livro: Capítulo 7</span>", "descricao": "Por que o assistente pode afirmar algo falso com segurança, como separar fato de palpite, o protocolo das três perguntas e a conferência na fonte.", "gravada": true, "resumo_html": "<ul>\n<li>O tom seguro de um texto não diz nada sobre ele estar certo. Quem decide é a fonte que você abriu.</li>\n<li>Isso não pede que você confira cada vírgula, pede proporção.</li>\n<li>Quanto mais caro for o erro, mais fundo vale ir.</li>\n</ul>", "aplicar_html": "<ol><li>Peça ao Grok três livros sobre um assunto que interessa a você, com autor e ano.</li><li>Procure cada um num catálogo, conte quantos existem de fato e anote o tipo de erro: título errado, autor trocado ou livro inexistente.</li><li>Faça as três perguntas e veja se a avaliação do próprio Grok ajudou a achar o problema.</li></ol>", "indice": ["A alucinação", "Por que ele erra", "Quando o risco aumenta", "Três gavetas", "As três perguntas", "Tem certeza? ajuda pouco", "Conferir é sair da conversa", "Dois testes registrados no livro", "Sinais e áreas de risco", "Rafael, do jeito certo"]} -->
+<aside class="editorial-note"><strong>Como usar este artigo:</strong> ele acompanha a videoaula e reproduz, por escrito, o raciocínio apresentado em cada cena. Leia como orientação de método. Confirme regras de plataforma, legislação, preços e condições nas fontes oficiais vigentes antes de aplicar. A decisão continua humana. Curso independente, sem vínculo com a empresa responsável pelo Grok.</aside>
+
+<p>Pense no Rafael, um personagem inventado: técnico de enfermagem no Recife, estudando para concurso. Ele pede ao Grok um resumo da legislação sobre um tema do edital. Imagine que a resposta venha organizada, com número de lei, número de artigo e até um trecho entre aspas. Ele copia tudo para o caderno e estuda por dois dias.</p>
+<p>No sábado, num grupo de estudos, uma colega pergunta de onde ele tirou aquele artigo. Rafael vai procurar. O artigo existe, mas diz outra coisa. O número da lei estava certo; o conteúdo era inventado: plausível, bem escrito e falso.</p>
+<h2>A alucinação</h2>
+<p class="lead">É uma resposta falsa apresentada com toda a cara de verdade.</p>
+<ul class="pontos"><li>Ninguém consegue eliminar</li><li>Dá para reduzir e, principalmente, flagrar a tempo</li><li>A organização do texto não prova nada</li></ul>
+<p>Se a resposta viesse confusa, o Rafael talvez desconfiasse na hora. Ela veio organizada, e foi a organização que deu a ele a sensação de coisa conferida.</p>
+<div class="transicao"><span class="rot">Na fala do professor</span><p>A ideia desta aula cabe numa frase: resposta firme não é resposta verificada.</p></div>
+<h2>Por que ele erra</h2>
+<p class="lead">O modelo gera o texto mais provável a partir do que aprendeu.</p>
+<ul class="pontos"><li>O mais provável costuma ser o correto, mas nem sempre</li><li>Quando não sabe, raramente diz não sei</li><li>Pela aparência, não se separa o certo do inventado</li></ul>
+<p>Um modelo de linguagem não consulta uma enciclopédia. O texto certo e o texto inventado saem com a mesma gramática, o mesmo tom e a mesma segurança.</p>
+<p>Pode acontecer até com uma referência inteira: autor, título e ano, tudo plausível, para uma obra que não existe.</p>
+<h2>Quando o risco aumenta</h2>
+<p class="lead">Três situações pedem mais atenção.</p>
+<ul class="pontos"><li>Detalhe específico: número, data, artigo, nome pouco conhecido</li><li>Assunto recente, posterior ao que o modelo aprendeu</li><li>Pergunta que já presume uma resposta</li></ul>
+<p>Pedir três estudos sobre algo, por exemplo, assume que eles existem.</p>
+<p>A busca na internet ajuda com a desatualização, mas não elimina a alucinação, porque o modelo ainda pode resumir mal a página que encontrou. Fonte citada não é fonte conferida. A documentação da API, lida em 20/11/2026, informa que o modelo não tem acesso a dados em tempo real sem as ferramentas de busca na Web ou no X.</p>
+<h2>Três gavetas</h2>
+<p class="lead">Separe o que está escrito antes de usar.</p>
+<ul class="pontos"><li>Fato: o que se confere numa fonte</li><li>Interpretação: a leitura que o Grok faz dos fatos</li><li>Palpite: o que ele completou sem base</li></ul>
+<p>A norma foi publicada em tal ano é algo que se confere. Isso sugere uma tendência é leitura. Um provavelmente solto no meio do texto já pede atenção.</p>
+<p>Você pode pedir ao próprio Grok que faça essa separação, sem tratar a marcação como garantia. Ela é uma estimativa do modelo, que pode rotular um palpite como fato. Serve para saber onde olhar.</p>
+<h2>As três perguntas</h2>
+<p class="lead">Faça, nesta ordem, depois de qualquer resposta que importe.</p>
+<ul class="pontos"><li>De onde veio?</li><li>O que pode estar errado?</li><li>Qual é o grau de confiança em cada ponto?</li></ul>
+<p>Na primeira, dê uma saída honesta: quando não houver fonte, que ele diga que não há. Na segunda, peça os pontos mais frágeis. Na terceira, peça o caminho para confirmar o que vier com confiança média ou baixa.</p>
+<p>Essas perguntas mudam o seu papel: você deixa de receber um texto pronto e passa a examinar partes. Uma frase grande vira várias afirmações pequenas, e cada uma pode ser testada.</p>
+<h2>Tem certeza? ajuda pouco</h2>
+<p class="lead">O modelo costuma confirmar ou mudar a resposta só porque você duvidou.</p>
+<ul class="pontos"><li>Peça a lista de cada afirmação, com a fonte</li><li>Peça que não defenda o que respondeu antes</li><li>Confira as de confiança baixa e uma de confiança alta</li></ul>
+<p>Listar as afirmações quebra o texto em partes conferíveis. Aceitar a resposta sem fonte abre uma saída honesta. Não defender a resposta reduz a tendência de justificar o erro.</p>
+<p>Se uma afirmação marcada como de confiança alta estiver errada, desconfie do conjunto inteiro. O texto completo do pedido está no material de apoio.</p>
+<h2>Conferir é sair da conversa</h2>
+<p class="lead">O Grok serve para achar e explicar; o texto que vale é o da fonte.</p>
+<ul class="pontos"><li>Referência: título exato em catálogo, biblioteca ou site da publicação</li><li>Número: origem, ano, unidade e conta refeita</li><li>Lei: leitura na fonte oficial</li></ul>
+<p>Se não achar a obra em dois lugares, trate como inexistente. Se achar, abra e leia o trecho. Datas pedem duas fontes e a distinção entre a data de publicação e a data em que a regra passou a valer. Contar palavras e letras também pode dar errado: se o limite importa, conte você.</p>
+<p>Duas páginas que repetem a mesma notícia não são duas fontes se uma copiou a outra. Procure quem apurou por conta própria: um órgão oficial, um veículo que investigou, um documento original. Um link na tela também não é prova: ele pode existir e dizer outra coisa.</p>
+<h2>Dois testes registrados no livro</h2>
+<p class="lead">Um teste não prova que será sempre assim.</p>
+<ul class="pontos"><li>Um número de norma veio com segurança e sem ressalva</li><li>Sobre uma empresa pouco conhecida, ele disse não saber</li><li>Os dois testes são de 21/11/2026, no plano Gratuito</li></ul>
+<p>No primeiro, o autor perguntou o número de uma resolução eleitoral de 2024 sobre inteligência artificial e pediu que, sem certeza, o Grok dissesse que não tinha. Veio um número, que não foi conferido e por isso não é repetido aqui.</p>
+<p>No segundo, sem pesquisa, perguntou sobre uma empresa pequena e pouco conhecida. O Grok respondeu que não sabia, sem inventar. É o comportamento que se quer.</p>
+<h2>Sinais e áreas de risco</h2>
+<p class="lead">A confiança do texto não é a confiança do fato.</p>
+<ul class="pontos"><li>Precisão demais sem origem e detalhe que muda</li><li>Link que não abre ou leva a outro assunto</li><li>Citação perfeita demais que nenhuma busca encontra</li></ul>
+<p>Também pede atenção o tom muito confiante sobre um assunto obscuro. Em saúde, direito e finanças, o cuidado sobe: a resposta é o começo de uma conversa com um profissional habilitado, nunca o ponto de chegada.</p>
+<p>Não decida tratamento nem dose com base numa conversa. Desconfie de promessa de rendimento garantido. Uma lei citada pode ter sido revogada. Nessas áreas, o protocolo é só o primeiro filtro.</p>
+<h2>Rafael, do jeito certo</h2>
+<p class="lead">O que vai para o caderno é o texto da fonte.</p>
+<ul class="pontos"><li>Pedir pesquisa, norma, artigo e endereço oficial</li><li>Mandar escrever não encontrei quando for o caso</li><li>Abrir cada endereço, ler e anotar a data</li></ul>
+<p>No exemplo, Rafael pede pesquisa, exige o nome da norma, o artigo e o endereço oficial. Depois abre cada endereço e lê. Para o caderno, copia o texto da fonte, e não o resumo do Grok, e anota a data em que conferiu.</p>
+
+<section class="apoio"><h2>Material de apoio</h2>
+<h3>As situações de risco (cap. 7)</h3>
+<ul class="check"><li><strong>Detalhe específico</strong> (números, datas, artigos, nomes próprios raros). Exemplo: "Qual o número do decreto que…?"</li><li><strong>Assunto recente</strong> (pode ser posterior ao que o modelo aprendeu). Exemplo: uma regra que mudou mês passado.</li><li><strong>Pedido que pressupõe resposta</strong> (a pergunta já "assume" que algo existe). Exemplo: "Cite três estudos de 2024 sobre…"</li></ul>
+<h3>Quadro datado: dados em tempo real e data de corte (documentação oficial lida em 20/11/2026)</h3>
+<p>A documentação da API diz que o modelo não tem acesso a dados em tempo real sem as ferramentas de busca na Web ou no X. A data de corte de conhecimento do Grok 4.7, segundo a página de modelos, é maio de 2026. Para assuntos recentes, ligue a pesquisa ao vivo e confira as fontes que ela mostrar.</p>
+<h3>Fato, interpretação ou palpite (cap. 7)</h3>
+<pre>Reescreva sua resposta anterior marcando cada afirmação com [FATO], [INTERPRETAÇÃO] ou [PALPITE].
+Para cada [FATO], diga que tipo de fonte eu usaria para conferir. Se você não tiver certeza de um
+fato, marque-o como [PALPITE].</pre>
+<h3>Limite honesto</h3>
+<p>Essa marcação é uma estimativa do próprio modelo: ele pode rotular um palpite como fato. Use-a para saber onde olhar, não como garantia.</p>
+<h3>Pergunta 1: de onde veio? (cap. 7)</h3>
+<pre>Quais fontes sustentam cada ponto importante da sua resposta? Dê o nome do documento ou da página
+e, se puder, o endereço. Se você não tiver fonte para algo, diga &quot;sem fonte&quot;.</pre>
+<h3>Pergunta 2: o que pode estar errado? (cap. 7)</h3>
+<pre>Quais afirmações da sua resposta têm maior risco de estar erradas ou desatualizadas? Liste as três
+mais frágeis e diga por quê.</pre>
+<h3>Pergunta 3: qual o seu grau de confiança? (cap. 7)</h3>
+<pre>Para cada afirmação principal, dê um grau de confiança (alto, médio, baixo) e o motivo. Quando
+for médio ou baixo, diga como eu confirmo.</pre>
+<h3>Protocolo anti-alucinação: prompt básico, quase inútil (cap. 7)</h3>
+<pre>Tem certeza?</pre>
+<h3>Protocolo anti-alucinação: prompt aprimorado (cap. 7)</h3>
+<pre>Releia sua resposta anterior e faça três coisas: (1) liste cada afirmação factual (número, data,
+nome, lei, citação); (2) para cada uma, dê a fonte ou diga &quot;sem fonte&quot;; (3) classifique a
+confiança em alta, média ou baixa e diga como eu confirmo as de média e baixa. Não defenda a
+resposta anterior: se encontrar erro, diga.</pre>
+<h3>Saída esperada, como revisar e como adaptar</h3>
+<p><strong>Saída esperada.</strong> Tabela com as afirmações, fonte, confiança e forma de conferir; algumas marcadas "sem fonte" ou "baixa".</p>
+<p><strong>Como revisar.</strong> Escolha as de confiança baixa <strong>e uma de confiança alta</strong> (para testar o modelo) e confira todas na fonte oficial. Se uma "alta" estava errada, desconfie do conjunto.</p>
+<p><strong>Como adaptar.</strong> Para pesquisa acadêmica, acrescente "cite apenas obras que você tem certeza de que existem"; para saúde, direito e finanças, o protocolo é só o primeiro filtro — procure o profissional (capítulo 33).</p>
+<h3>Como conferir (cap. 7)</h3>
+<ul class="check"><li><strong>Citações e referências</strong>: procure o título exato no Google Acadêmico, no catálogo da biblioteca ou no site da publicação; se não achar em dois lugares, trate como inexistente; se achar, abra e leia o trecho citado.</li><li><strong>Datas</strong>: cheque em duas fontes; publicação e vigência podem ser diferentes.</li><li><strong>Números</strong>: pergunte de onde vem, qual o ano e qual a unidade; refaça o cálculo que importa.</li><li><strong>Leis e normas</strong>: leia o texto na fonte oficial (Planalto, diários oficiais, sites dos tribunais).</li><li><strong>Fontes independentes</strong>: um órgão oficial, um veículo que apurou por conta própria, um documento primário.</li></ul>
+<h3>Sinais de resposta inventada (cap. 7)</h3>
+<ul class="check"><li><strong>Precisão demais, sem origem.</strong> "Segundo o estudo de 2023 da Universidade X, 63,7%…" sem endereço.</li><li><strong>Citação perfeita demais.</strong> Aspas longas que nenhuma busca encontra.</li><li><strong>Detalhe que muda quando você pergunta de novo.</strong> Pergunte duas vezes; se os números variam, nenhum é confiável.</li><li><strong>Mudança de resposta só porque você duvidou.</strong> Quem muda ao primeiro "tem certeza?" não estava seguro antes.</li><li><strong>Link que não abre ou leva a outro assunto.</strong> Confira todos.</li><li><strong>Tom confiante em assunto obscuro.</strong> Confiança do texto não é confiança do fato.</li></ul>
+<h3>Onde a confiança cega faz mal (cap. 7)</h3>
+<ul class="check"><li><strong>Números e cálculos</strong>: erro de conta, unidade trocada. Regra: refazer em calculadora ou planilha.</li><li><strong>Leis e normas</strong>: artigo inventado, lei revogada. Regra: ler a fonte oficial.</li><li><strong>Saúde</strong>: dose, interação, diagnóstico. Regra: nunca decidir tratamento por IA; procurar profissional.</li><li><strong>Finanças</strong>: rentabilidade "garantida", regra tributária desatualizada. Regra: conferir com profissional e fonte oficial.</li><li><strong>Notícias de última hora</strong>: boato tratado como fato. Regra: fonte primária e mais de uma fonte independente.</li></ul>
+<h3>Demonstração do Rafael: pesquisa de normas, com a pesquisa na Web ligada (cap. 7)</h3>
+<pre>Pesquise e resuma as regras sobre [tema] vigentes hoje no Brasil. Para cada regra: o nome da
+norma, o artigo e o endereço da fonte oficial. Se não encontrar fonte oficial, diga &quot;não
+encontrei&quot;. Não cite artigo de memória.</pre>
+<h3>Exercício independente (cap. 7)</h3>
+<p>Escolha uma pergunta de fato da sua área (um prazo, uma regra, um valor). Pergunte duas vezes em conversas separadas e compare. Depois confira na fonte oficial e escreva em cinco linhas onde o Grok acertou, onde errou e que sinal teria avisado você.</p>
+<h3>Erros comuns (cap. 7)</h3>
+<ul class="check"><li><strong>Perguntar "tem certeza?" e aceitar o "sim".</strong></li><li><strong>Copiar citação para um trabalho sem abrir a fonte.</strong></li><li><strong>Tratar link como prova.</strong> Link existe; o que ele diz é o que importa.</li><li><strong>Pedir "cite fontes" sem conferir.</strong> Fontes inventadas são comuns.</li><li><strong>Confiar em conta e contagem.</strong> Refaça.</li><li><strong>Usar a resposta do Grok como texto de lei, receita médica ou parecer.</strong></li></ul>
+<h3>Checklist de confiança (cap. 7)</h3>
+<ul class="check"><li>Separei o que é fato, interpretação e palpite?</li><li>Pedi fonte para cada afirmação importante?</li><li>Abri as fontes e li o trecho?</li><li>Conferi datas, números e nomes em fonte independente?</li><li>Refiz contas importantes?</li><li>A área é de risco (saúde, direito, finanças)? Se sim, procurei o profissional?</li><li>Anotei a data em que conferi?</li></ul>
+</section>
+<p class="fontes"><strong>No livro:</strong> Capítulo 7.</p>

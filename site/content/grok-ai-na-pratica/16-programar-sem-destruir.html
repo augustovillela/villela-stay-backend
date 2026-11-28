@@ -1,0 +1,137 @@
+<!--META {"arquivo": "16-programar-sem-destruir", "modulo": "16", "titulo": "Programar sem destruir arquivos", "subtitulo": "Como pedir, revisar e testar código gerado pelo Grok: cópia de segurança, passos pequenos, modo de simulação, cuidados básicos de segurança e com agentes de código.", "meta": "<span>Augusto Villela</span><span>Leitura de 5 min</span><span>Aula 16 de 25</span><span>Livro: Capítulo 20</span>", "descricao": "Como pedir, revisar e testar código gerado pelo Grok: cópia de segurança, passos pequenos, modo de simulação, cuidados básicos de segurança e com agentes de código.", "gravada": true, "resumo_html": "<ul>\n<li>O Grok acelera quem sabe conferir: escreve rascunhos, explica, sugere testes e ajuda a ler erros.</li>\n<li>Ele também pode inventar funções, usar versões antigas e deixar falhas de segurança.</li>\n<li>Trabalhe em passos pequenos e reversíveis, com cópia, simulação, comparação e testes.</li>\n</ul>", "aplicar_html": "<ol><li>Escolha uma pasta sem importância e faça uma cópia dela.</li><li>Peça um script pequeno com modo de simulação e leia cada linha com a ajuda do Grok.</li><li>Rode só o ensaio, sem aplicar, e confira a saída item por item.</li></ol>", "indice": ["O rascunho que parecia pronto", "O que dá para esperar", "Pedir bem e pedir testes", "Explicar, corrigir, refatorar e ler logs", "O método: passos pequenos que dá para desfazer", "O modo de simulação e o conserto do Bruno", "Segurança básica, mesmo num projeto pequeno", "Agentes de código no terminal"]} -->
+<aside class="editorial-note"><strong>Como usar este artigo:</strong> ele acompanha a videoaula e reproduz, por escrito, o raciocínio apresentado em cada cena. Leia como orientação de método. Confirme regras de plataforma, legislação, preços e condições nas fontes oficiais vigentes antes de aplicar. A decisão continua humana. Curso independente, sem vínculo com a empresa responsável pelo Grok.</aside>
+
+<p>Pense no Bruno, um analista de suporte de Campinas que inventei para este exemplo. Ele está aprendendo a programar e precisa renomear trezentos arquivos de relatório.</p>
+<p>Ele pede um programinha ao Grok. O código chega limpo, comentado e convincente, e o Bruno roda direto na pasta de trabalho. Havia um erro de lógica: quando dois arquivos acabavam com o mesmo nome, um era gravado por cima do outro. Duas semanas de relatórios se perderam, e não havia cópia.</p>
+<h2>O rascunho que parecia pronto</h2>
+<p class="lead">Código gerado é o rascunho de um colega apressado, não uma ferramenta testada.</p>
+<ul class="pontos"><li>O modelo gera o código mais provável para o pedido</li><li>O pedido dizia apenas para renomear</li><li>Nunca execute sem revisar, testar e entender</li></ul>
+<p>Repare no tamanho do estrago para um pedido tão simples. Ninguém estava mexendo num sistema complicado: eram só nomes de arquivo. Não é preciso imaginar má vontade da ferramenta. O problema estava no pedido e, principalmente, no processo que deixou o resto passar.</p>
+<p>Mesmo que você não programe, esta aula serve. Basta alguém oferecer um comando “para colar e rodar” para o cuidado valer para você. Um script é um programinha curto que faz uma tarefa, e tarefa que mexe em muitos arquivos de uma vez também erra em muitos de uma vez.</p>
+<div class="transicao"><span class="rot">Na fala do professor</span><p>Nunca execute um código gerado sem revisar, testar e entender o que ele faz.</p></div>
+<h2>O que dá para esperar</h2>
+<p class="lead">A ferramenta acelera quem sabe conferir e vira risco para quem só copia e cola.</p>
+<ul class="pontos"><li>Costuma ajudar a explicar, rascunhar, testar e ler erros</li><li>Pode inventar funções e usar bibliotecas antigas</li><li>Quanto menos você entende, mais devagar deve ir</li></ul>
+<p>O Grok costuma ajudar a explicar um código desconhecido, a escrever rascunhos, a sugerir testes e a ler mensagens de erro.</p>
+<p>Ele também pode inventar funções que não existem, usar versões antigas de uma biblioteca e deixar falhas de segurança difíceis de ver. Biblioteca, aqui, é um pacote de código pronto que outra pessoa escreveu.</p>
+<h2>Pedir bem e pedir testes</h2>
+<p class="lead">Diga o ambiente, mostre exemplos e escreva o que não pode acontecer de jeito nenhum.</p>
+<ul class="pontos"><li>Linguagem e sistema que você usa</li><li>Exemplos do que entra e do que deve sair</li><li>Proibições: não sobrescrever, não apagar, não enviar</li></ul>
+<p>No exemplo do livro, a tarefa é limpar números de telefone escritos de jeitos diferentes. O pedido bom mostra um número que deve ser aceito e outro que deve ser recusado, e assim o comportamento fica combinado.</p>
+<p>Peça junto os testes. Teste é um pedaço de código que verifica se outro funciona. Depois acrescente casos seus, daqueles estranhos que só quem conhece o trabalho imagina. Se um teste falhar, entenda o motivo antes de corrigir. Quando o assunto envolver dados pessoais, nunca use dados reais para testar.</p>
+<p>Pergunte ainda o que ficou ambíguo no pedido. A resposta mostra onde o modelo precisou supor alguma coisa.</p>
+<h2>Explicar, corrigir, refatorar e ler logs</h2>
+<p class="lead">Antes de mudar, entenda o código, confirme a causa e esconda o que é sensível.</p>
+<ul class="pontos"><li>Peça a explicação antes de rodar, sem alterar nada</li><li>Confirme a causa antes de aplicar a correção</li><li>Apague senhas e dados pessoais antes de colar logs</li></ul>
+<p>Se você recebeu um código e não entende, peça a explicação antes de rodar e pergunte o que pode dar errado. Com mensagens de erro, peça a causa mais provável, outras possibilidades e um jeito de confirmar qual é a verdadeira. Só depois vem a correção. Isso evita aceitar a primeira mudança que faz o erro sumir e esconde o problema.</p>
+<p>Há também a refatoração, que é arrumar o código sem mudar o que ele faz. A ordem é testar antes, mudar aos poucos e testar de novo. Sem teste, é torcida.</p>
+<p>E atenção ao colar registros do sistema, os chamados logs. Eles podem carregar senhas, chaves de acesso e dados de pessoas. Apague ou substitua tudo isso antes.</p>
+<h2>O método: passos pequenos que dá para desfazer</h2>
+<p class="lead">Cópia antes, uma mudança por vez, comparação, teste e só então o próximo passo.</p>
+<ul class="pontos"><li>Faça cópia de segurança antes de mudar</li><li>Peça uma mudança por vez e compare antes e depois</li><li>Teste e só então avance, ou desfaça</li></ul>
+<p>Este é o método que salva o Bruno. Nunca peça o sistema inteiro refeito de uma vez. Parece lento, mas desfazer um passo pequeno é fácil.</p>
+<p>O mesmo vale para quem consulta banco de dados. Antes de um comando que altera ou apaga, veja primeiro quais linhas seriam atingidas e trabalhe numa cópia.</p>
+<h2>O modo de simulação e o conserto do Bruno</h2>
+<p class="lead">O programa mostra o que faria sem fazer nada e só altera quando você manda aplicar.</p>
+<ul class="pontos"><li>Simulação por padrão, aplicação só de propósito</li><li>Nome que já existe é pulado, com aviso</li><li>Ensaiar numa cópia pequena revela armadilhas</li></ul>
+<p>Para programas que mexem em arquivos, peça um modo de simulação. No exemplo, o Bruno copia vinte arquivos para uma pasta de teste, roda a simulação e lê a saída linha por linha.</p>
+<p>Ali ele percebe uma armadilha: no Windows, o nome do arquivo não distingue maiúsculas de minúsculas, e uma troca só de letra pode surpreender. Ele pede a correção e roda a simulação de novo. Depois faz cópia da pasta verdadeira e só no fim manda aplicar.</p>
+<p>O código desse exemplo está no material de apoio. Ele foi escrito para ensino e não foi executado, então trate como qualquer outro: leia e teste na sua cópia.</p>
+<h2>Segurança básica, mesmo num projeto pequeno</h2>
+<p class="lead">Segredo fora do código, entrada conferida e biblioteca verificada.</p>
+<ul class="pontos"><li>Senha ou chave não fica escrita no código</li><li>O que o usuário digita precisa ser conferido</li><li>Registro não guarda senha nem dado pessoal</li></ul>
+<p>Biblioteca desconhecida pede que você veja quem fez e onde está documentada. E tudo o que envia informação por um formulário pede cuidado com privacidade.</p>
+<p>Você pode pedir que o Grok faça uma revisão só de segurança. Use como segunda leitura: se ele não achar nada, isso não prova que está seguro. Quando o código mexe com dados de outras pessoas, chame alguém da área para revisar.</p>
+<p>Em sistemas maiores, o Grok pode apontar onde há risco de vazamento ou o que está complicado sem necessidade. Receba como provocação, porque ele não conhece a sua equipe nem o seu orçamento.</p>
+<h2>Agentes de código no terminal</h2>
+<p class="lead">Um programa que lê, edita e roda comandos pede projeto de teste, permissão mínima e versão guardada.</p>
+<ul class="pontos"><li>Confira a página oficial, digitada por você</li><li>Comece num projeto de teste, sem senhas nem dados pessoais</li><li>Leia cada pedido de autorização</li></ul>
+<p>Agentes de código são programas que leem arquivos, editam e rodam comandos guiados por um modelo. A documentação oficial descreve um deles, o Grok Build, que funciona no terminal, a tela de comandos do computador. O quadro datado está no material de apoio.</p>
+<p>Antes de instalar qualquer ferramenta assim, desconfie de comando que baixa e executa algo na hora. Dê o mínimo de permissão, guarde uma versão do projeto antes de cada tarefa e depois compare o que mudou. Se você usa acesso pago por chave, defina um teto de gasto.</p>
+<div class="transicao"><span class="rot">Na fala do professor</span><p>Quanto mais o agente age sozinho, mais precisa de aprovação, registro e limite.</p></div>
+
+<section class="apoio"><h2>Material de apoio</h2>
+<h3>Antes de usar o código desta página</h3>
+<p><strong>Regra do capítulo:</strong> nunca execute código gerado sem revisá-lo, testá-lo e compreender seus efeitos. Os trechos de código do capítulo 20 foram escritos para ensino e não foram executados.</p>
+<h3>Pedir uma função com testes (cap. 20)</h3>
+<pre>Python 3.11, sem bibliotecas externas. Escreva a função limpar_telefone(texto) que recebe
+telefones brasileiros em formatos variados e devolve só os dígitos, com DDD, ou None se for
+inválido (menos de 10 ou mais de 11 dígitos). Exemplos: &quot;(61) 99999-1234&quot; -&gt; &quot;61999991234&quot;;
+&quot;99999-1234&quot; -&gt; None; &quot;abc&quot; -&gt; None. Depois escreva 8 testes com pytest, incluindo casos de
+borda (vazio, só espaços, número com +55). Explique em 3 linhas as decisões que você tomou e
+o que ficou ambíguo.</pre>
+<h3>Explicar um código (cap. 20)</h3>
+<pre>Explique este código linha a linha para quem está aprendendo [linguagem]. Aponte o que ele faz,
+o que pode dar errado e o que eu deveria testar. Não altere nada.
+[colar código]</pre>
+<h3>Corrigir um erro (cap. 20)</h3>
+<pre>Recebi este erro: [mensagem completa]. Meu código: [trecho relevante]. Versão: [linguagem/lib].
+Explique a causa mais provável, as 2 hipóteses alternativas e como eu confirmo qual é a
+verdadeira antes de mudar o código. Só então sugira a correção.</pre>
+<h3>Ler um log (cap. 20)</h3>
+<pre>Abaixo está um trecho de log. Resuma o que aconteceu em ordem cronológica, aponte a primeira linha
+que indica falha e as que parecem consequência. Não proponha correção ainda. Marque o que pode
+conter dado sensível.
+[colar log sem senhas, tokens nem dados pessoais]</pre>
+<h3>Refatorar sem mudar o comportamento (cap. 20)</h3>
+<pre>Refatore a função abaixo para ficar mais legível, sem mudar o comportamento. Faça mudanças
+pequenas, liste cada uma e diga quais testes eu devo rodar para confirmar que nada mudou.
+[colar código e testes]</pre>
+<h3>Consulta em banco de dados (cap. 20)</h3>
+<pre>Tenho as tabelas: [descrever com colunas]. Escreva uma consulta que [objetivo]. Explique cada
+cláusula. Se for UPDATE ou DELETE, escreva primeiro o SELECT que mostra as linhas afetadas.</pre>
+<h3>Revisão de segurança de código (cap. 20)</h3>
+<pre>Revise este código só do ponto de vista de segurança. Procure: segredos no código, injeção
+(SQL, comando, caminho de arquivo), entrada não validada, dados pessoais em log, dependências
+suspeitas e permissões excessivas. Para cada achado: linha, risco, exemplo de como seria
+explorado em uma frase e correção mínima. Se não encontrar nada em uma categoria, diga
+&quot;nada encontrado&quot;. Lembre que esta revisão não substitui revisão humana nem testes.
+[colar código]</pre>
+<h3>Revisão de arquitetura (cap. 20)</h3>
+<pre>Descrevo abaixo a arquitetura do meu sistema: [componentes, fluxo de dados, onde ficam os dados,
+quem acessa]. Aponte: pontos únicos de falha, onde há risco de vazamento, o que dificultaria
+crescer 10 vezes, o que eu estaria complicando sem necessidade. Para cada ponto, diga o que
+confirmaria o problema (um teste, uma métrica). Pergunte o que não estiver claro.</pre>
+<h3>Injeção de SQL: o que evitar e o que fazer (cap. 20, código não executado)</h3>
+<pre># PERIGOSO: o texto do usuário vira parte do comando.
+cursor.execute(&quot;SELECT * FROM clientes WHERE email = &#x27;&quot; + email + &quot;&#x27;&quot;)
+
+# SEGURO: o banco recebe o valor separado do comando.
+cursor.execute(&quot;SELECT * FROM clientes WHERE email = ?&quot;, (email,))</pre>
+<h3>Script de renomeação com simulação por padrão (cap. 20, código não executado)</h3>
+<pre># renomear.py — simulação por padrão; só altera com --aplicar
+from pathlib import Path
+import sys
+
+if len(sys.argv) &lt; 2:
+    raise SystemExit(&quot;Uso: python renomear.py PASTA [--aplicar]&quot;)
+pasta = Path(sys.argv[1])
+if not pasta.is_dir():
+    raise SystemExit(&quot;Pasta não encontrada: &quot; + str(pasta))
+aplicar = &quot;--aplicar&quot; in sys.argv
+
+destinos = set()                                   # nomes novos já usados nesta rodada
+for arquivo in sorted(pasta.glob(&quot;*.txt&quot;)):
+    novo = arquivo.with_name(arquivo.stem.lower().replace(&quot; &quot;, &quot;_&quot;) + arquivo.suffix)
+    if novo.name == arquivo.name:
+        continue                                   # nada a mudar
+    chave = novo.name.lower()                      # Windows não diferencia caixa
+    if chave in destinos or (novo.exists() and chave != arquivo.name.lower()):
+        print(&quot;PULA (destino já existe ou repetido):&quot;, novo.name)   # NUNCA sobrescreve
+        continue
+    destinos.add(chave)
+    print(arquivo.name, &quot;-&gt;&quot;, novo.name)
+    if aplicar:
+        arquivo.rename(novo)</pre>
+<h3>Como testar o script</h3>
+<p>Rode primeiro numa <strong>cópia</strong> da pasta e <strong>sem</strong> <code>--aplicar</code>. Em computadores com Windows, os nomes de arquivo não distinguem maiúsculas de minúsculas, e uma troca só de caixa pode se comportar de forma inesperada. O script trata o caso, mas teste com os seus arquivos.</p>
+<h3>Grok Build: quadro datado (leitura oficial em 20/11/2026)</h3>
+<ul class="check"><li><strong>O que é:</strong> agente de programação que roda no terminal.</li><li><strong>Plataformas:</strong> macOS, Linux e Windows.</li><li><strong>Comando:</strong> <code>grok</code>.</li><li><strong>Entrada:</strong> login pelo navegador ou chave de API.</li><li><strong>Situação:</strong> beta desde maio de 2026, segundo as notas de versão.</li><li>Confira em <code>docs.x.ai/build/overview</code> antes de instalar.</li></ul>
+<h3>Cuidados antes de instalar uma ferramenta de linha de comando (cap. 20)</h3>
+<ul class="check"><li><strong>Comandos do tipo <code>curl … | bash</code> ou <code>irm … | iex</code> baixam e executam um script na hora.</strong> Se você não confia plenamente na origem, <strong>baixe o script, leia-o</strong> e só então rode. Confirme que o endereço é o da documentação oficial, digitado por você — não de um link recebido.</li><li><strong>Use primeiro num projeto de teste</strong>, não no repositório da empresa.</li><li><strong>Agentes de código leem e alteram arquivos.</strong> Antes de abrir um projeto, remova ou proteja <code>.env</code>, chaves e arquivos com dados pessoais (capítulo 31).</li><li><strong>Dê as menores permissões possíveis.</strong> Se a ferramenta pedir autorização para executar comandos ou editar arquivos, <strong>leia cada pedido</strong>.</li><li><strong>Faça o commit antes</strong> e revise o <em>diff</em> depois de cada tarefa.</li><li><strong>Defina um teto de gasto</strong>, se estiver usando a API por chave (capítulo 21).</li></ul>
+<h3>Checklist (cap. 20)</h3>
+<ul class="check"><li>Entendi o que o código faz, linha a linha?</li><li>Rodei primeiro em cópia e, se possível, em modo de simulação?</li><li>Tenho cópia de segurança ou commit antes da mudança?</li><li>Revi o <em>diff</em> depois de cada alteração?</li><li>Escrevi pelo menos dois testes meus?</li><li>Não há segredos nem dados pessoais no código, nos logs ou no prompt?</li><li>Conferi que as bibliotecas e funções existem na documentação oficial?</li><li>Li cada pedido de permissão do agente?</li></ul>
+<h3>Erros comuns (cap. 20)</h3>
+<ul class="check"><li><strong>Rodar código sem ler, testar e entender.</strong></li><li><strong>Rodar na pasta real, sem cópia.</strong></li><li><strong>Pedir "refaça tudo" em vez de um passo pequeno.</strong></li><li><strong>Colar log ou código com chaves, senhas e dados pessoais.</strong></li><li><strong>Aceitar a primeira correção que faz o erro sumir.</strong></li><li><strong>Usar biblioteca ou função sugerida sem conferir se existe.</strong></li><li><strong>Confundir "não achou falha de segurança" com "é seguro".</strong></li><li><strong>Instalar ferramenta de linha de comando por comando copiado de página desconhecida.</strong></li><li><strong>Deixar um agente de código solto no repositório da empresa.</strong></li></ul>
+</section>
+<p class="fontes"><strong>No livro:</strong> Capítulo 20.</p>

@@ -18,6 +18,7 @@ const SERIES = {
   'conexoes-de-sucesso': 'Conexões de Sucesso',
   'segunda-onda-da-ia': 'A Segunda Onda da IA',
   'google-ai': 'Google AI na Prática',
+  'grok-ai': 'Grok AI na Prática',
   'homem-contemporaneo': 'O Homem Contemporâneo',
   'homem-essencial': 'O Homem Essencial',
   'piscineiro-na-pratica': 'Piscineiro na Prática',

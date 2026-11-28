@@ -1,0 +1,87 @@
+<!--META {"arquivo": "17-api-e-aplicacoes", "modulo": "17", "titulo": "API e aplicações (panorama)", "subtitulo": "O que muda quando um programa conversa com o Grok: chave, custo, armazenamento, ferramentas, chamada de função, aprovação humana e quando não construir.", "meta": "<span>Augusto Villela</span><span>Leitura de 5 min</span><span>Aula 17 de 25</span><span>Livro: Capítulos 21, 22 e 23</span>", "descricao": "O que muda quando um programa conversa com o Grok: chave, custo, armazenamento, ferramentas, chamada de função, aprovação humana e quando não construir.", "gravada": true, "resumo_html": "<ul>\n<li>A API permite que um programa converse com o Grok, com cobrança por uso e chave própria.</li>\n<li>A chave fica guardada, o gasto tem teto e conteúdo sensível pede armazenamento desligado.</li>\n<li>O modelo pede a função e o seu programa decide se executa.</li>\n</ul>", "aplicar_html": "<ol><li>Escolha uma aplicação que você gostaria de ter; não precisa escrever código.</li><li>Numa folha, escreva que dados entram, qual é o pior erro possível e como alguém o perceberia.</li><li>Anote quem responde pelo resultado e quando você desligaria o sistema.</li></ol>", "indice": ["A janela da cozinha", "Conta, memória e privacidade", "A chave e o limite de gasto", "Começar pequeno e desconfiar da resposta", "Ligue só a ferramenta que o problema exige", "Formato certo não é conteúdo certo", "A escada das aplicações e o reembolso", "Material interno e várias pessoas usando", "Precisa mesmo construir?"]} -->
+<aside class="editorial-note"><strong>Como usar este artigo:</strong> ele acompanha a videoaula e reproduz, por escrito, o raciocínio apresentado em cada cena. Leia como orientação de método. Confirme regras de plataforma, legislação, preços e condições nas fontes oficiais vigentes antes de aplicar. A decisão continua humana. Curso independente, sem vínculo com a empresa responsável pelo Grok.</aside>
+
+<p>Imagine a chave da sua casa colada no portão, com fita adesiva, à vista de quem passa. Você não faria isso. Mas muita gente faz o equivalente quando começa a programar com inteligência artificial.</p>
+<p>Essa outra chave é a chave de API, a senha do seu programa: quem estiver com ela gasta o seu dinheiro. Você não precisa saber programar para acompanhar esta aula. A ideia é entender o que muda, quanto custa e onde mora o risco.</p>
+<h2>A janela da cozinha</h2>
+<p class="lead">Uma API é a porta pela qual um programa conversa com outro.</p>
+<ul class="pontos"><li>Quem faz o pedido é o seu programa</li><li>Quem responde pelo pedido é você</li><li>A cozinha é a mesma; mudam quem pede e como</li></ul>
+<p>Pense no Bruno, um personagem do livro, que trabalha no suporte de uma empresa em Campinas e está aprendendo a programar. Um dia o chefe pergunta se o Grok consegue classificar sozinho os chamados que chegam toda semana. Digitar um por um no aplicativo não resolve: um programa precisa conversar com o Grok.</p>
+<p>Pense num restaurante. O aplicativo é o salão, onde você senta e faz o pedido. A API é a janela da cozinha, que recebe o pedido já escrito num formato combinado.</p>
+<div class="transicao"><span class="rot">Na fala do professor</span><p>Com a API, quem faz o pedido é o seu programa, e quem responde por ele é você.</p></div>
+<h2>Conta, memória e privacidade</h2>
+<p class="lead">A API é cobrada por uso, não lembra a conversa como o aplicativo e guarda respostas por um período.</p>
+<ul class="pontos"><li>Cobrança pela quantidade de texto e por ferramentas</li><li>Não suponha que a assinatura do aplicativo cobre</li><li>Com conteúdo sensível, desligue o armazenamento</li></ul>
+<p>Seu programa precisa reenviar o histórico ou ligar um pedido ao anterior. Por isso, conversa longa tende a custar mais.</p>
+<p>Pela documentação oficial lida em 20/11/2026, as respostas ficam armazenadas por 30 dias, e o armazenamento vem ligado por padrão. Dá para desligar em cada pedido, com <code>store=False</code> em Python ou <code>"store": false</code> em JSON. Os preços daquela leitura estão no material de apoio.</p>
+<h2>A chave e o limite de gasto</h2>
+<p class="lead">A chave fica fora do código, e o limite de gasto vem antes do primeiro teste.</p>
+<ul class="pontos"><li>Nunca no código, em mensagem ou em captura de tela</li><li>Se vazar, troque na hora</li><li>Quem conversa com o Grok é o seu servidor</li></ul>
+<p>Guarde a chave fora do programa, num lugar que só o seu sistema lê. Apagar o arquivo não basta quando ela vaza, porque o histórico do projeto pode continuar guardando a chave antiga.</p>
+<p>Não coloque a chave no que roda no navegador ou no celular das pessoas: se o usuário consegue ver o código, consegue ver a chave. E antes do primeiro teste, defina um limite de gasto. Um programa repete um pedido muito mais depressa do que você, e um laço esquecido continua rodando enquanto você dorme.</p>
+<h2>Começar pequeno e desconfiar da resposta</h2>
+<p class="lead">Amostra curta, consumo lido a cada chamada e conferência à mão antes do volume.</p>
+<ul class="pontos"><li>Teste com um texto curto e poucos itens</li><li>O que o modelo não sabe vai para uma pessoa</li><li>Nunca execute como código o que voltou</li></ul>
+<p>No exemplo, o Bruno separa uma amostra de chamados, confere à mão e compara com a classificação. Quando o modelo marca que não sabe, o caso vai para uma pessoa.</p>
+<p>Trate o que volta como não confiável e confira o formato. Leia quanto cada chamada consumiu antes de soltar um volume grande.</p>
+<h2>Ligue só a ferramenta que o problema exige</h2>
+<p class="lead">Várias ferramentas têm preço próprio, além do texto.</p>
+<ul class="pontos"><li>Busca na Web, busca no X, código e arquivos</li><li>Saiba como é cobrado antes de ligar</li><li>O modelo pede a função; o seu programa executa</li></ul>
+<p>Imagine que o Bruno, empolgado, ligue várias ferramentas de uma vez num teste. No fim do dia, a conta mostra um valor que ele não esperava.</p>
+<p>A chamada de função merece explicação, porque o nome engana. O modelo não executa nada: ele diz qual função gostaria de usar e com quais dados. Quem executa é o seu programa, que pode conferir o pedido antes, recusar ou perguntar a uma pessoa.</p>
+<h2>Formato certo não é conteúdo certo</h2>
+<p class="lead">Formato fixo, busca filtrada, cálculo por código e lote ajudam, mas não substituem a conferência.</p>
+<ul class="pontos"><li>Resposta em formato fixo ainda precisa ser conferida</li><li>Abra as fontes, mesmo com endereços filtrados</li><li>Lote custa menos e não serve para urgência</li></ul>
+<p>Pense numa lista de despesas, com descrição, valor e categoria. Você pode pedir esse formato para outro programa ler, mas a ficha pode vir toda preenchida e com um valor errado dentro.</p>
+<p>Na busca na Web, dá para limitar os endereços consultados, o que ajuda quando você quer fontes oficiais. A execução de código é útil para cálculos que o modelo faria mal de cabeça, mas não garante que o método escolhido é o certo. Para um volume grande sem pressa, existe o envio em lote, que processa depois.</p>
+<h2>A escada das aplicações e o reembolso</h2>
+<p class="lead">Cada degrau traz um risco próprio, e a ação que mexe em dinheiro espera um sim humano.</p>
+<ul class="pontos"><li>No atendimento, o risco é prometer o que não se cumpre</li><li>No relatório, o programa faz a conta e o Grok redige</li><li>No reembolso, o assistente só propõe</li></ul>
+<p>O livro monta uma escada que começa num bate-papo simples, passa por assistente de estudos e atendimento e chega a um agente com ferramentas.</p>
+<p>Pense num assistente que o Bruno monta para cuidar de pedidos. Consultar a situação ele faz livremente, porque só lê. Reembolsar é outra história: na tela aparece a pergunta se você autoriza, e o dinheiro só sai com um sim de uma pessoa. Com um não, o reembolso é recusado, e o programa guarda o que já foi reembolsado para não pagar duas vezes.</p>
+<p>No teste registrado no livro em 22/11/2026, com dados fictícios, o esboço rodou nos dois caminhos, autorizado e negado, depois de um pequeno complemento. Isso não o deixa pronto para uso de verdade. Repare que a segurança não depende de o modelo se comportar bem: ela está escrita no programa.</p>
+<div class="transicao"><span class="rot">Na fala do professor</span><p>O assistente só propõe. O dinheiro só sai com um sim de uma pessoa.</p></div>
+<h2>Material interno e várias pessoas usando</h2>
+<p class="lead">Piloto pequeno, perguntas fora do material e proteções quando o uso cresce.</p>
+<ul class="pontos"><li>Use só o material e avise quando a resposta não estiver nele</li><li>Cada pessoa se identifica e há teto de gasto</li><li>O registro não guarda texto sensível</li></ul>
+<p>No exemplo do livro, o Bruno monta um assistente para as políticas internas de uma empresa, sem dados pessoais. Uma colega testa várias perguntas, algumas fora do material de propósito. Imagine que uma citação saia errada: ele ajusta a regra e só depois faz um piloto pequeno, com revisão toda semana.</p>
+<p>Quando várias pessoas vão usar a aplicação, entram identificação, teto de gasto e um registro de quem pediu, quando, quanto custou e se deu erro.</p>
+<h2>Precisa mesmo construir?</h2>
+<p class="lead">Se a tarefa é ocasional, um pedido bem escrito no aplicativo resolve.</p>
+<ul class="pontos"><li>Erro grave e sem volta: não automatize</li><li>Dados de terceiros sem base legal: não</li><li>Sem alguém que responda, não está pronto</li></ul>
+<p>Antes de subir qualquer degrau, faça uma pergunta honesta. O programa pede em seu lugar, mas a responsabilidade não vai junto. A chave fica guardada, o gasto tem teto e a ação que mexe em dinheiro espera o seu sim.</p>
+
+<section class="apoio"><h2>Material de apoio</h2>
+<h3>Preços da API: quadro datado (leitura oficial em 20/11/2026)</h3>
+<ul class="check"><li><code>grok-4.7</code>: contexto de 500 mil tokens; US$ 2,00 de entrada, US$ 0,50 de entrada em cache e US$ 6,00 de saída por 1 milhão de tokens.</li><li><code>grok-4.3</code>: contexto de 1 milhão de tokens; US$ 1,25 de entrada e US$ 2,50 de saída por 1 milhão de tokens.</li><li>Valores para prompts abaixo de 200 mil tokens; acima disso o preço dobra. Processamento prioritário custa 2×.</li><li>Confira a página oficial antes de usar (<code>docs.x.ai/developers/models</code> e <code>/developers/pricing</code>): preços mudam.</li></ul>
+<h3>Custo adicional de recursos, além dos tokens (leitura oficial em 20/11/2026)</h3>
+<ul class="check"><li>Busca na Web: US$ 5 por mil chamadas; até 5 domínios permitidos ou excluídos.</li><li>Busca no X: US$ 5 por mil publicações lidas; US$ 10 por mil perfis.</li><li>Execução de código: US$ 5 por mil chamadas; sem acesso à rede.</li><li>Coleções e busca em arquivos: US$ 2,50 por mil chamadas, mais armazenamento por GiB/dia.</li><li>Lote: 20% de desconto; resultado em até cerca de 24 horas.</li><li>Geração de imagem: US$ 0,02 a US$ 0,04 por imagem; vídeo: US$ 0,02 a US$ 0,08 por segundo, conforme o modelo.</li><li>Preços e limites mudam: confira as páginas oficiais antes de usar.</li></ul>
+<h3>Chave e limite de gasto (cap. 21)</h3>
+<p>Pela documentação lida em 21/11/2026, a chave se cria na página <strong>API Keys</strong> do console de desenvolvedor (<code>console.x.ai</code>), e o limite de gasto fica na área de cobrança. Confira a tela vigente, inclusive como revogar uma chave.</p>
+<p>Práticas gerais do livro: guarde a chave em variável de ambiente ou em arquivo <code>.env</code> fora do controle de versão; use uma chave por projeto; se vazar, revogue e crie outra.</p>
+<h3>O que o autor testou (22/11/2026)</h3>
+<p>No capítulo 21, os exemplos de primeira chamada em Python, JavaScript e curl foram executados e funcionaram. No capítulo 23, os projetos 1 a 5 e 7, o agente com aprovação e o controle de custo rodaram com dados fictícios (os dois últimos depois de um pequeno complemento de teste). Nenhum deve ir para produção sem teste, revisão e leitura da página oficial.</p>
+<h3>Depurar um erro sem vazar a chave (cap. 21)</h3>
+<pre>Estou chamando uma API de IA em Python e recebi o erro abaixo. Antes de eu colar o código, me
+diga que informações costumam ser necessárias para diagnosticar esse tipo de erro. Depois eu
+envio o trecho — **com a chave substituída por &quot;XXXX&quot;**. Explique a causa provável em linguagem
+simples, dê no máximo duas correções, e diga como eu confirmo que funcionou.
+Erro: [colar a mensagem de erro, sem chave]</pre>
+<h3>Extração com esquema (cap. 22)</h3>
+<pre>Extraia as despesas do texto abaixo. Para cada uma: descrição, valor numérico em reais (sem
+símbolo) e categoria entre &quot;alimentação&quot;, &quot;transporte&quot;, &quot;material&quot; ou &quot;não sei&quot;. Não deduza
+valores que não aparecem: se faltar, use null. Texto: [colar]</pre>
+<h3>Os dez degraus (cap. 23)</h3>
+<ul class="check"><li>1. Chatbot simples. Risco: custo crescente com o histórico.</li><li>2. Assistente de estudos. Risco: invenção fora do material.</li><li>3. Resumidor de documentos. Risco: documento enorme e dado sensível.</li><li>4. Gerador de relatórios. Risco: número inventado.</li><li>5. Assistente de atendimento. Risco: prometer o que a empresa não cumpre.</li><li>6. Analisador de dados. Risco: conclusão sem base.</li><li>7. Gerador de conteúdo. Risco: texto enganoso ou copiado.</li><li>8. Aplicação multimodal. Risco: dado pessoal em imagem.</li><li>9. Agente com ferramentas. Risco: ação irreversível.</li><li>10. Aplicação com autenticação, logs e custo. Risco: vazamento e gasto.</li></ul>
+<h3>Quando não construir (cap. 23)</h3>
+<ul class="check"><li><strong>Um prompt bem escrito no aplicativo resolve?</strong> Se a tarefa é ocasional, o aplicativo basta.</li><li><strong>O erro do modelo causa dano grave e irreversível?</strong> (decisão de crédito, diagnóstico, demissão): não automatize.</li><li><strong>Dados de terceiros entram no fluxo?</strong> Sem base legal e proteção, não.</li><li><strong>Quem responde pelo resultado?</strong> Se ninguém, não está pronto.</li></ul>
+<h3>Checklist da primeira chamada (cap. 21)</h3>
+<ul class="check"><li>Chave em variável de ambiente, não no código?</li><li><code>.env</code> no <code>.gitignore</code>?</li><li>Teto de gasto definido, se disponível?</li><li>Testei com poucos itens e modelo barato?</li><li>Li <code>usage</code> e calculei o custo?</li><li>Decidi sobre <code>store</code> conforme a sensibilidade do dado?</li><li>Tratei 401 e 429?</li><li>Registro não guarda segredos?</li></ul>
+<h3>Checklist de recursos avançados (cap. 22)</h3>
+<ul class="check"><li>O recurso que vou usar consta na documentação oficial?</li><li>Sei o custo adicional dele?</li><li>Valido os argumentos antes de executar função?</li><li>Testei com poucos itens e li o <code>usage</code>?</li><li>Defini teto de gasto no meu programa?</li><li>Guardei imagens e resultados antes de o endereço expirar?</li><li>Reli as notas de versão do mês?</li></ul>
+<h3>Checklist de aplicações (cap. 23)</h3>
+<ul class="check"><li>O problema precisa de uma aplicação, ou o aplicativo basta?</li><li>Defini as regras fixas e a saída "não sei / vou passar para uma pessoa"?</li><li>Testei casos fáceis, difíceis e maliciosos?</li><li>Há teto de gasto e limite de entrada?</li><li>O registro guarda metadados, não conteúdo sensível?</li><li>Ações que escrevem ou enviam exigem confirmação humana?</li><li>A chave está só no servidor?</li><li>Alguém responde pelo resultado?</li></ul>
+<h3>Desafio: a ficha de risco (cap. 23)</h3>
+<p>Escreva a <strong>ficha de risco de uma página</strong> de uma das aplicações: quem usa, que dados entram, o pior erro possível, como seria detectado, quem responde e quando você desligaria o sistema.</p>
+</section>
+<p class="fontes"><strong>No livro:</strong> Capítulos 21, 22 e 23.</p>

@@ -1,0 +1,352 @@
+{
+ "01-o-que-e-o-grok": [
+  [
+   "O que é o Grok e por que ele pode errar com tanta segurança?",
+   "O Grok é um assistente de inteligência artificial apoiado num modelo de linguagem, um programa treinado com muito texto para prever o que vem a seguir. Ele gera o texto mais provável, não copia de uma enciclopédia. Por isso a frase pode sair bem escrita, no tom de quem sabe, com um fato errado lá dentro. Pensar mais antes de responder ajuda em cálculo e planejamento, mas não garante acerto. A conferência continua sendo sua."
+  ],
+  [
+   "Qual é a diferença entre modelo, aplicativo, API e agente?",
+   "O modelo é o motor, o sistema treinado que gera as respostas. O aplicativo é o carro pronto, com tela e histórico. A API é a porta pela qual um programa conversa com o modelo. O agente é o sistema que, além de responder, age: usa ferramentas e cumpre vários passos para chegar a um objetivo. Nem tudo que existe numa porta existe na outra, e quanto mais um sistema age sozinho, mais alguém precisa acompanhar."
+  ],
+  [
+   "Como saber se o Grok é a melhor ferramenta para a minha tarefa?",
+   "Troque a pergunta sobre qual é a melhor IA por outra: qual ferramenta serve a esta tarefa, com este custo e este risco. Dê um peso a cada critério antes de olhar comparações prontas. Depois faça o seu teste: o mesmo pedido em todas as ferramentas, avaliação sem saber de onde veio cada resposta e os mesmos fatos conferidos no original. Uma resposta bonita com um fato errado perde de uma simples com tudo certo."
+  ]
+ ],
+ "02-acesso-seguro-e-tela": [
+  [
+   "Como acessar o Grok com segurança?",
+   "O Grok de conversa se acessa pelo navegador, pelo aplicativo do celular ou por dentro do X. Digite você mesmo o endereço oficial, grok.com, em vez de seguir link ou anúncio. No celular, use o botão indicado na própria página oficial. Link recebido por mensagem, anúncio chamativo e vídeo prometendo acesso especial não são porta de entrada. Senha e código de verificação só vão no site ou no aplicativo oficial, nunca dentro de uma conversa."
+  ],
+  [
+   "Usar o Grok sem conta é anônimo? O que digito pode treinar os modelos?",
+   "Sem conta não quer dizer anônimo. Na leitura registrada no artigo, os Termos de Serviço diziam que, onde permitido, quem usa sem entrar autoriza a empresa a usar os dados para desenvolver produtos e treinar modelos. As páginas oficiais, porém, divergem entre si: a tela inicial do site ainda avisava o contrário. Suponha que o conteúdo pode ser usado, leia a política e os termos vigentes e não envie o que não pode vazar."
+  ],
+  [
+   "O que conferir nas configurações de privacidade antes de começar?",
+   "Veja as chaves de treino dos modelos, de memória, de compartilhamento de conversas e de uso dos seus dados do X na personalização, e decida cada uma. Não presuma o estado: olhe a sua conta e anote a data. Lembre que a conversa privada, onde disponível, não transforma em segredo o que você digitou. E compartilhar uma conversa cria um link público, que buscadores podem encontrar, então releia tudo antes e saiba onde revogar."
+  ]
+ ],
+ "03-como-conversar": [
+  [
+   "Por que o Grok responde de forma genérica ao meu pedido?",
+   "Porque ele responde ao que está escrito na conversa e preenche o que você não disse. Um pedido como me ajuda com a redação não informa quem você é, qual é o tema, onde está a dificuldade nem o que você quer no fim. O preenchimento mais provável é a resposta genérica. Dê contexto, aquilo que só você sabe. Se a resposta vier fraca, pergunte o que faltou no pedido e ajuste."
+  ],
+  [
+   "Quais são as seis partes de um bom pedido?",
+   "Contexto, objetivo, dados, restrições, formato e critérios de qualidade. Pense em três pares: quem é você e o que quer no fim; que material entrega e o que não pode acontecer; como quer receber a resposta e como vai saber se ficou boa. A fórmula serve para quando o resultado importa. Para uma pergunta curta, como saber a hora em outra cidade, uma linha resolve. Escrever assim leva um pouco mais de tempo e costuma poupar tentativas."
+  ],
+  [
+   "O que fazer quando não sei quais informações dar ao Grok?",
+   "Peça que ele faça perguntas antes de responder e espere as suas respostas. É talvez o pedido mais útil de todos. Em tarefa grande, avance um passo por vez, com cada resposta alimentando o próximo. Se o objetivo é aprender, peça que ele não entregue a resposta pronta, faça uma pergunta de cada vez e só depois dê uma dica. Trate a primeira resposta como rascunho e confira antes de usar."
+  ]
+ ],
+ "04-a-tecnica-certa": [
+  [
+   "Como escolher a técnica de prompt certa para cada tarefa?",
+   "Olhe para o verbo do trabalho: separar, comparar ou criticar. Classificar e extrair pedem uma saída honesta para a dúvida. Comparar pede critérios definidos antes do resultado. Criticar pede que as falhas apareçam com todas as letras. Pergunta curta pode ir direto, e uma voz específica pede exemplos variados. Combinar técnicas é normal, cada pedido fazendo um serviço, e nenhuma delas dispensa a sua revisão. Escolha pelo problema, não pela moda."
+  ],
+  [
+   "Pedir ao Grok que atue como médico ou advogado torna a resposta confiável?",
+   "Não. Pedir um papel ajuda no estilo, no vocabulário e no ponto de vista, mas papel dá voz, não dá conhecimento. Uma resposta escrita no tom de um especialista continua podendo estar errada. Use o papel para a forma e faça a conferência para o conteúdo. Em saúde e direito, o que a ferramenta entrega não substitui um profissional habilitado, mesmo quando soa técnico e seguro."
+  ],
+  [
+   "Como pedir classificação e extração de dados sem receber invenção?",
+   "Na classificação, informe as categorias e inclua a opção não sei, senão o item duvidoso vai parar em qualquer lugar. Na extração, diga quais campos quer, mande escrever não consta quando a informação não aparecer e peça o trecho de origem de cada valor. Depois procure cada trecho no documento: se ele não existir, o dado é suspeito. Antes de colar material de terceiros, retire os dados que não precisam estar ali."
+  ]
+ ],
+ "05-resposta-nao-verificada": [
+  [
+   "O que é alucinação em um assistente como o Grok?",
+   "É uma resposta falsa apresentada com toda a cara de verdade. O modelo gera o texto mais provável a partir do que aprendeu, e o certo e o inventado saem com a mesma gramática e a mesma segurança. Ninguém consegue eliminar o problema, mas dá para reduzir e flagrar a tempo. O risco aumenta com números, datas, artigos de lei, nomes pouco conhecidos, assuntos recentes e perguntas que já presumem uma resposta."
+  ],
+  [
+   "Perguntar “tem certeza?” ajuda a descobrir um erro?",
+   "Ajuda pouco, porque o modelo costuma confirmar ou mudar a resposta só porque você duvidou. Melhor é fazer três perguntas: de onde veio, o que pode estar errado e qual é o grau de confiança em cada ponto. Peça a lista de cada afirmação factual com a fonte, aceite que ele diga sem fonte e peça que não defenda o que respondeu antes. Depois confira você mesmo na fonte."
+  ],
+  [
+   "Como conferir uma informação que o Grok me deu?",
+   "Saia da conversa. Referência se procura pelo título exato em catálogo, biblioteca ou site da publicação; se não achar em dois lugares, trate como inexistente. Número pede origem, ano, unidade e conta refeita. Lei se lê na fonte oficial. Um link na tela não é prova: ele pode existir e dizer outra coisa. Confira com proporção: quanto mais caro for o erro, mais fundo vale ir."
+  ]
+ ],
+ "06-pesquisa-na-web": [
+  [
+   "Quando devo pedir ao Grok que pesquise na Web?",
+   "Quando o assunto é recente, quando você precisa de fonte e data, quando algo pode ter mudado ou quando quer comparar páginas ou lojas. Sem pesquisa, o modelo só sabe o que aprendeu até a data de corte e pode descrever uma regra antiga com a mesma firmeza. Para um tema conceitual e estável, a conversa simples costuma bastar. Não presuma que a busca rodou sozinha: peça e veja se as fontes apareceram."
+  ],
+  [
+   "Com a pesquisa ligada, posso confiar no resumo?",
+   "Não sem abrir as fontes. O modelo pode resumir mal o que encontra, errar um prazo ou apoiar uma frase numa página que fala de outra coisa. Abra cada endereço e ache o trecho que sustenta a afirmação. Se a fonte não abrir ou disser outra coisa, descarte aquele ponto. Preço se confere na página oficial, e em legislação vale o texto oficial, com a verificação de que a norma continua em vigor."
+  ],
+  [
+   "Como pedir uma pesquisa que eu consiga verificar?",
+   "Feche a pergunta, em vez de pedir que ele fale sobre um tema. Peça fonte primária, como a lei, a decisão ou o comunicado oficial, com endereço e data de acesso. Peça também a separação entre fato em fonte primária, notícia e opinião, além do que não foi confirmado e do que mudaria a conclusão. Se não houver fonte, que ele escreva sem fonte. Anote a data e marque quando vai reverificar."
+  ]
+ ],
+ "07-a-conversa-no-x": [
+  [
+   "A busca no X mostra o que realmente aconteceu?",
+   "Não. Ela mostra o que se diz, quem diz e onde procurar a verdade. Um resumo dizendo que muitos usuários relatam um problema informa sobre a conversa, não quantos casos houve, quando nem por quê. Curtida mede atenção, não veracidade, e quem posta não representa todo mundo. Para o fato central, procure a fonte primária, como o documento ou o órgão responsável. Sem ela, o fato não está confirmado."
+  ],
+  [
+   "Como separar fato de boato numa conversa nas redes?",
+   "Classifique cada publicação como relato de testemunha, notícia ou comunicado, opinião, campanha ou ruído. Depois pergunte quem publicou primeiro, qual é a fonte original, de quando e de onde é a imagem ou o vídeo, quem ganha com aquilo circulando e se há desmentido oficial. Frases iguais em muitos perfis e contas vazias são sinais que pedem cautela, mas sugerem e não provam. Não acuse ninguém com base em suposição."
+  ],
+  [
+   "Posso usar publicações de outras pessoas num relatório?",
+   "Com cuidado, porque publicação pública continua sendo dado de pessoa, e a Lei Geral de Proteção de Dados não deixa de valer. Antes de colar publicações para o Grok classificar, retire nomes de perfis e qualquer dado pessoal. Troque nomes por perfil A e perfil B, não monte dossiê de gente comum, deixe menores de fora e não classifique pessoas por religião, saúde ou opinião política. Trate proporções e sentimento como estimativas."
+  ]
+ ],
+ "08-raciocinar-e-decidir": [
+  [
+   "O Grok pode decidir por mim entre duas opções?",
+   "O melhor uso dele não é o de oráculo, e sim o de parceiro de pensamento. Entregue o problema inteiro, com seus números, limites e planos, e peça que organize a decisão, mostre premissas escondidas, compare alternativas e aponte riscos. Quando ele diz que um risco é alto, isso é impressão, não cálculo. Em decisão com muito dinheiro, leve a lista de premissas a um profissional. A escolha continua com você."
+  ],
+  [
+   "Como pedir que o Grok ataque a minha própria conclusão?",
+   "Quem pergunta se ele concorda costuma receber elogio, porque modelos tendem à concordância. Diga a que conclusão chegou e por quê, e peça os melhores argumentos contra, os dados que a contradiriam, a hipótese alternativa mais forte e o que faria você mudar de ideia. Depois descarte o que não se aplica à sua vida e confira cada dado sugerido numa fonte de fora da conversa."
+  ],
+  [
+   "Preciso pedir o pensamento completo do modelo para conferir a resposta?",
+   "Não. O texto que o modelo escreve como raciocínio não é um registro fiel do que aconteceu por dentro, e uma justificativa bem escrita convence mesmo quando a conclusão está errada. Peça uma justificativa resumida, os critérios, os passos do cálculo e o que ele está assumindo. Peça a verificação por outro caminho e refaça as contas numa calculadora ou planilha. Peça razões que você consegue testar."
+  ]
+ ],
+ "09-estudar-com-o-grok": [
+  [
+   "Como usar o Grok para estudar sem deixar de aprender?",
+   "Use-o para entender, treinar e conferir, deixando o fazer com você. Escreva o seu texto e peça que aponte os problemas sem reescrever. Resolva antes de olhar o gabarito e responda perguntas antes de pedir a correção. Quem pede o trabalho pronto entrega, mas não aprende. Antes de tudo, conheça a regra da escola ou do concurso sobre inteligência artificial e declare o uso onde isso for exigido."
+  ],
+  [
+   "Como pedir que o Grok seja um tutor e não entregue a resposta?",
+   "Peça que ele não dê a resposta direta, faça uma pergunta de cada vez, espere você responder e só então dê uma dica ou siga adiante. Combine que, depois de dois erros seguidos, ele explique o passo e recomece com uma pergunta mais simples. No final, feche a tela e explique o assunto com as suas palavras. Se travar, volte às perguntas em que errou."
+  ],
+  [
+   "Posso confiar no gabarito e nas referências que o Grok gera?",
+   "Não sem conferir. Se a sua resposta e a dele divergirem, refaça a questão e consulte o professor ou o material oficial, sem presumir que a ferramenta está certa. Referência bibliográfica pode ser inventada, então localize cada uma numa base real. Dados, datas e leis se verificam em fonte oficial. Ao pedir resumo ou fichamento, cole o seu texto, exija que use somente o que está nele e proíba citação inventada."
+  ]
+ ],
+ "10-semana-e-base": [
+  [
+   "Como o Grok pode ajudar a organizar a semana?",
+   "Escreva tudo o que está na cabeça, sem ordem, retirando nomes e números de outras pessoas. Informe quantas horas úteis você tem e os compromissos fixos. Peça no máximo três tarefas principais por dia, uma folga para imprevistos, o que pode ser adiado ou delegado e perguntas sobre o que não ficou claro. Prazos fiscais e legais se conferem na fonte oficial, e a ordem das prioridades continua sendo sua."
+  ],
+  [
+   "O que é uma base de conhecimento e como evitar respostas desatualizadas?",
+   "É um conjunto de documentos seus, organizados para consulta. Mantenha um assunto por base, prefira a fonte original e ponha data e versão no nome de cada arquivo. Faça uma ficha com dono, finalidade e próxima revisão, e leve o que perdeu validade para um arquivo morto, fora da base. Quando a norma velha fica junto da nova, a resposta pode usar a errada sem avisar."
+  ],
+  [
+   "Como testar se o Grok está respondendo só com os meus documentos?",
+   "Peça que use somente a base e informe arquivo, data e trecho de cada resposta. Quando dois documentos se contradisserem, peça os dois trechos lado a lado, sem que ele escolha por você. Depois pergunte algo que você sabe que não está lá: o certo é vir não consta. Se aparecer uma resposta mesmo assim, desconfie do conjunto. Abra o arquivo citado e confira a data antes de usar."
+  ]
+ ],
+ "11-contratos-e-documentos": [
+  [
+   "Por que não basta pedir ao Grok um resumo do contrato?",
+   "Porque quem resume precisa escolher o que sai, e sem o seu critério a escolha fica com a ferramenta. Uma multa enterrada em disposições gerais pode não aparecer no resumo e continuar valendo no contrato assinado. Peça extração com trecho de origem: toda cláusula sobre dinheiro, prazo ou multa, com o texto exato entre aspas e não consta para o que faltar. O resumo mostra o assunto, mas não serve para decidir assinatura."
+  ],
+  [
+   "Como conferir o que o Grok extraiu de um documento?",
+   "Procure cada trecho citado no arquivo original, com a busca do leitor de documentos. Se ele não existir, trate o dado como suspeito. Quando existir, leia o que vem antes e depois, porque uma exceção pode estar na frase seguinte. As cláusulas de dinheiro, prazo e multa, leia você mesmo. Anote a versão e a data do documento. A análise prepara a conversa com o profissional e não a substitui."
+  ],
+  [
+   "Que cuidado ter antes de enviar um documento ao Grok?",
+   "Lembre que o arquivo enviado é um dado seu, tratado conforme a política da empresa responsável pelo Grok. Verifique se há dados de terceiros ou sigilo, troque nomes, documentos e endereços por códigos e confira as opções de privacidade antes de anexar. Se você não tem o direito de enviar aquele material, não envie. Em documento longo, comece pela lista das seções e trabalhe uma de cada vez."
+  ]
+ ],
+ "12-imagens-e-videos": [
+  [
+   "Como escrever um bom pedido de imagem?",
+   "Diga o que aparece, em que cenário, com que enquadramento, luz, estilo e cores, e o que não pode aparecer, como texto, logotipos ou pessoas reconhecíveis. Depois mude uma coisa por vez, para saber o que funcionou. Geradores costumam errar o texto dentro da figura, então peça um espaço vazio e escreva o título num editor. Numa edição, diga também o que não pode mudar e compare antes e depois."
+  ],
+  [
+   "Como planejar um vídeo curto feito com inteligência artificial?",
+   "Comece no papel: a mensagem, o lugar onde será visto e a abertura. Faça um roteiro com poucas cenas e um storyboard, um quadro anotado para cada uma. Gere uma cena de cada vez, com movimento lento e simples, e aprove antes de seguir. Revise física, mãos, letreiros e som. Cortes, narração e legenda ficam para o editor. O artigo avisa que nenhum vídeo foi gerado para o livro."
+  ],
+  [
+   "Posso publicar uma imagem de produto criada pela IA?",
+   "Cuidado: uma imagem realista de um produto que não é o seu pode enganar o cliente. Compare o resultado com o que existe de verdade e descarte o que mostrar algo que você não vende. Use só foto sua ou autorizada, sem rosto ou voz de quem não consentiu e sem foto de criança. Quando o material puder passar por real, avise que foi feito com inteligência artificial."
+  ]
+ ],
+ "13-conversas-por-voz": [
+  [
+   "Qual é a diferença entre ditar e conversar por voz?",
+   "No ditado, a sua fala vira texto, que você pode ler e corrigir antes de enviar. No modo de voz, o Grok responde falando, ao vivo, com menos espaço para revisar. A conversa serve para tutoria e treino; para e-mail, contrato ou número, prefira ditar e ler. O artigo informa que os botões foram vistos na tela, mas nenhuma conversa por voz foi testada, então não há promessa sobre o funcionamento em português."
+  ],
+  [
+   "Como praticar um idioma conversando com o Grok?",
+   "Diga na primeira frase o idioma, o nível, o assunto e quanto tempo vai treinar. Peça frases curtas e que ele não corrija durante a conversa, porque a interrupção trava a fala. No final, peça os erros principais, a forma certa de cada um e frases novas para repetir. Depois anote no caderno, confira uma regra num material confiável e, se precisar, peça a lista por escrito."
+  ],
+  [
+   "O que não devo falar numa conversa por voz?",
+   "Não diga dados pessoais, senhas, códigos ou número de cartão. Em lugar público, use fone e fale sem nomes, porque quem está perto ouve e a conversa pode ficar registrada. Não grave outras pessoas sem aviso e autorização. Revise as transcrições e apague o que não deve ficar. A empresa responsável pelo Grok informa que pessoas autorizadas podem revisar conversas. Na dúvida, fale apenas o que poderia ficar registrado."
+  ]
+ ],
+ "14-marketing-com-voz-propria": [
+  [
+   "Como fazer o Grok escrever com a voz da minha marca?",
+   "Antes de pedir textos, prepare três fichas de uma página. A de marca diz o que você vende, para quem e o que nunca faz. A de voz reúne textos seus e expressões que você evita. A de fatos traz só o que é verdade hoje, como prazos, ingredientes e políticas. O que faltar deve aparecer marcado para confirmar. Sem isso, o texto sai igual ao de todo mundo."
+  ],
+  [
+   "Como conhecer meu público sem cair em estereótipos?",
+   "Junte perguntas, comentários e avaliações reais, retire nomes, telefones e endereços e peça os perfis mais frequentes usando só aquele material. Exija uma frase de evidência para cada perfil e pergunte o que não dá para concluir com tão pouco. Depois confira se cada frase citada existe, compare com o que você vê no atendimento e teste o retrato com os próximos clientes."
+  ],
+  [
+   "O que não pode aparecer num anúncio feito com ajuda da IA?",
+   "Nada que você não cumpra ou não possa demonstrar. Urgência falsa, como últimas unidades quando não são as últimas, engana quem compra. Nunca invente depoimentos, avaliações ou estudos. Não use marca alheia sem autorização nem estilo de artista vivo. Antes de anunciar, leia a política da plataforma, e no e-mail confira o consentimento e a forma de sair da lista. Nada vai ao ar sem você ler."
+  ]
+ ],
+ "15-pequenos-negocios": [
+  [
+   "O Grok consegue dizer quanto devo cobrar pelo meu produto?",
+   "Ele não conhece os seus custos, o seu tempo, o seu bairro nem o seu caixa. Em vez de pedir um valor, peça a estrutura da conta: a lista de custos que costumam existir, a fórmula com margem e as perguntas para o contador. Preencha com notas fiscais de verdade, faça o cálculo fora do Grok e teste o preço num mês ruim. Os números e a decisão são do dono."
+  ],
+  [
+   "Como validar uma ideia de negócio antes de investir?",
+   "Em vez de perguntar se a ideia é boa, peça as hipóteses que precisam ser verdadeiras, da mais arriscada à menos. Para as duas primeiras, planeje um teste barato e curto, como uma pré-venda por mensagem, e defina antes o que faria seguir, ajustar ou parar. Peça que o Grok não preveja sucesso nem fracasso. Se a ideia envolve alimento ou saúde, procure a regra oficial antes de vender."
+  ],
+  [
+   "Posso usar o Grok para responder clientes?",
+   "Pode ajudar a redigir respostas curtas e honestas a partir das perguntas mais frequentes, sem dados pessoais, e dos fatos que valem hoje. O que não der para garantir vira vou confirmar e te retorno. A resposta não promete prazo, desconto nem reembolso que você não cumpre. Sempre deve haver caminho até uma pessoa, e reclamação, reembolso, dúvida jurídica e segurança vão direto a um humano."
+  ]
+ ],
+ "16-programar-sem-destruir": [
+  [
+   "Posso executar direto um código gerado pelo Grok?",
+   "Não. Nunca execute código gerado sem revisar, testar e entender o que ele faz. O modelo pode inventar funções, usar versões antigas de bibliotecas e deixar falhas de segurança ou erros de lógica, mesmo num texto limpo e comentado. Faça cópia de segurança, peça uma mudança por vez, compare antes e depois e teste. Se alguém oferecer um comando para colar e rodar, o mesmo cuidado vale."
+  ],
+  [
+   "O que é um modo de simulação e por que pedir um?",
+   "É a opção em que o programa mostra o que faria, sem alterar nada, e só muda os arquivos quando você manda aplicar. Peça a simulação como padrão e que um nome já existente seja pulado com aviso. Ensaie numa cópia pequena da pasta, leia a saída item por item e corrija o que aparecer. Depois faça cópia da pasta verdadeira e só então aplique."
+  ],
+  [
+   "Que cuidados de segurança ter mesmo num projeto pequeno?",
+   "Não escreva senha nem chave dentro do código, confira o que o usuário digita e não grave senha ou dado pessoal em registros. Antes de colar logs na conversa, apague o que for sensível. Verifique quem fez uma biblioteca desconhecida e onde ela está documentada. Uma revisão de segurança feita pelo Grok vale como segunda leitura, não como prova. Com dados de outras pessoas, chame alguém da área."
+  ]
+ ],
+ "17-api-e-aplicacoes": [
+  [
+   "O que é a API do Grok e em que ela difere do aplicativo?",
+   "A API é a porta pela qual um programa conversa com o Grok. Quem faz o pedido é o seu programa, e quem responde por ele é você. A cobrança é por uso, e não se deve supor que a assinatura do aplicativo a cubra. A conversa não é lembrada como no aplicativo, e há armazenamento de respostas por um período; com conteúdo sensível, desligue o armazenamento conforme a documentação oficial."
+  ],
+  [
+   "Como proteger a chave de API e evitar gasto inesperado?",
+   "A chave é a senha do seu programa: quem estiver com ela gasta o seu dinheiro. Guarde fora do código, nunca a envie em mensagem ou captura de tela e não a coloque no que roda no navegador ou no celular das pessoas. Se vazar, troque na hora. Defina um limite de gasto antes do primeiro teste, comece com uma amostra pequena e leia o consumo de cada chamada."
+  ],
+  [
+   "Na chamada de função, o modelo executa a ação sozinho?",
+   "Não. O modelo diz qual função gostaria de usar e com quais dados; quem executa é o seu programa, que pode conferir o pedido, recusar ou perguntar a uma pessoa. Consultas que só leem podem seguir livres, mas ações como um reembolso devem esperar um sim humano. Assim a segurança não depende de o modelo se comportar bem: ela está escrita no programa. Formato certo também não garante conteúdo certo."
+  ]
+ ],
+ "18-conectores": [
+  [
+   "O que é um conector e o que muda quando eu ligo um?",
+   "É uma ligação autorizada entre o assistente e outro aplicativo, como e-mail, agenda ou arquivos. Sem conector, você escolhe cada trecho que entra na conversa. Com ele, o assistente busca sozinho e, em alguns casos, também cria, envia ou edita. O controle sai do que você cola e vai para o que você autorizou. Por isso leia a tela de permissões antes de aceitar."
+  ],
+  [
+   "O que perguntar antes de apertar “permitir”?",
+   "Pergunte o que o conector lê, se é tudo ou só uma parte; o que ele escreve, envia ou apaga; como se desliga; quem mais é afetado; e se ele é mesmo necessário. Só leitura é muito mais segura do que escrita. Dê o menor acesso, pelo menor tempo. Se a permissão for maior que a tarefa, procure outro caminho. Não conecte conta financeira nem cole senha na conversa."
+  ],
+  [
+   "Como desligar de verdade um conector?",
+   "Desconecte no assistente e revogue também no serviço de origem, como a conta de e-mail ou de arquivos, porque remover de um lado só pode não bastar. Em uso por equipe, confira quem enxerga o que o assistente trouxe da sua conta. Anote a data, mantenha uma ficha de cada conexão e marque uma revisão periódica. Acesso esquecido continua valendo meses depois."
+  ]
+ ],
+ "19-agentes-e-mcp": [
+  [
+   "Qual é a diferença entre um chatbot e um agente?",
+   "O chatbot responde; o agente age. Ele é um modelo de linguagem num ciclo com ferramentas: planeja, age, observa o que aconteceu e decide o próximo passo. No chatbot, o pior costuma ser um texto ruim, que você lê antes de usar. No agente, o pior é uma ação ruim, às vezes sem volta. Ele não é uma pessoa digital e não assume responsabilidade por nada."
+  ],
+  [
+   "O que um agente precisa ter para ser usado com segurança?",
+   "Objetivo fechado, poucas ferramentas, limites de passos, tempo e gasto, registro de cada ação e um jeito simples de parar. Ações sem volta, envios para fora e o que mexe com dinheiro, acesso ou dados de outras pessoas pedem aprovação humana. Na dúvida, ele deve parar e perguntar. A autonomia sobe por degraus: primeiro sugere, depois prepara para você confirmar e só então executa o que for reversível."
+  ],
+  [
+   "O que é MCP e que cuidado ele exige?",
+   "É o protocolo de contexto de modelo, um padrão aberto para ligar assistentes a ferramentas e dados: você monta a ponte uma vez e a usa em assistentes que o entendam. O modelo pede e o servidor executa. Leia a lista inteira de ferramentas, libere só o necessário e use credencial com poder mínimo. Ao ligar pela API, a aprovação para escrever precisa estar no seu próprio código; confira a documentação vigente."
+  ]
+ ],
+ "20-grok-bot-oficial-e-configuracao": [
+  [
+   "Como saber se o Grok Bot que encontrei é o oficial?",
+   "O nome não prova nada; endereço, fonte e data é que provam. Digite você mesmo a página oficial, como x.ai/bot, e siga os botões dela, sem partir de link de mensagem, anúncio ou vídeo. O download oficial passa por outro serviço, então olhar só o endereço do arquivo não resolve. Taxa de ativação, pedido de código de verificação ou de senha fora do fluxo normal são motivos para parar."
+  ],
+  [
+   "Que regras escrever antes de dar a primeira tarefa ao Grok Bot?",
+   "Defina a missão numa frase, o que ele nunca pode fazer e o que fazer na dúvida, com frases que usem sempre, nunca e só com aprovação. Pela documentação, as regras do Bot pessoal vão na primeira mensagem. Peça uma lista do que ele entendeu e revise o que guardou na memória. Não escreva senha, chave nem dado de cliente. O autor avisa que ainda não testou o produto numa conta real."
+  ],
+  [
+   "Que permissões dar ao Grok Bot no começo?",
+   "O menor acesso possível: para triagem, basta a leitura. Mantenha ligada a revisão automática que pede aprovação antes de ação sensível, evite a opção de permitir sempre e não aprove o que não conseguir identificar. Teste com caixa de e-mail de teste e material inventado, incluindo pedidos abusivos. Lembre que mandar o Bot parar não desfaz o que já foi feito e que o computador na nuvem é compartilhado entre os seus Bots."
+  ]
+ ],
+ "21-seguranca-do-bot": [
+  [
+   "O que é injeção de prompt e por que ela afeta um agente?",
+   "É uma instrução maliciosa escondida em algo que o agente vai ler, como um e-mail, uma página ou um arquivo. Ela nem precisa parecer uma ordem. Como o Bot pode agir a partir do que lê, o risco é maior que num chat. A documentação diz que mensagens de terceiros são tratadas como informação, mas isso não é garantia. Teste com mensagens inventadas, sem nenhuma conexão de verdade."
+  ],
+  [
+   "Como proteger um Bot contra ordens escondidas?",
+   "Use camadas. Escreva a regra de que ordens só vêm de você e que texto lido é informação, a ser marcado como suspeito se trouxer comando. Exija aprovação para qualquer ação com efeito fora do Bot e comece só com leitura: um Bot que não consegue enviar e-mail não pode ser convencido a enviar. Repita os testes quando mudar uma regra ou conexão. Nenhuma camada basta sozinha."
+  ],
+  [
+   "O que fazer se o Bot fizer algo errado?",
+   "Revogue as conexões também no serviço de origem, troque as senhas envolvidas, pare as rotinas e avise quem precisa saber. Parar o Bot não desfaz o que já foi feito. Para perceber falhas silenciosas, peça prova de cada tarefa, como um link, um número ou um arquivo, e defina uma pessoa que revise uma amostra em dia certo. Uma revisão sem problemas achados não prova segurança."
+  ]
+ ],
+ "22-privacidade-e-dados": [
+  [
+   "O que não devo enviar ao Grok?",
+   "Senhas, chaves e códigos de verificação; nome junto de documento, endereço ou telefone de terceiros; informações de saúde, religião e de crianças; segredos do trabalho e material recebido sob confidencialidade. Antes de colar qualquer coisa, passe por três filtros: tenho o direito de enviar, a ferramenta precisa disto e dá para tirar o que identifica. Ter acesso a um dado não é o mesmo que ter permissão para distribuí-lo."
+  ],
+  [
+   "Trocar os nomes por códigos deixa o dado anônimo?",
+   "Não necessariamente. Enquanto existir a tabela que liga o código à pessoa, o dado continua pessoal: isso é pseudonimização. Além disso, cargo, bairro, data e outros detalhes combinados podem apontar para alguém. Faça a troca no seu computador, sem pedir ao Grok que limpe o original, guarde a tabela fora da conversa e releia o arquivo como um estranho, inclusive abas, cabeçalho e propriedades."
+  ],
+  [
+   "O que conferir nas configurações e na lei antes de usar dados de clientes?",
+   "Veja o controle de treino, a memória, o compartilhamento de conversas e a exclusão, e anote a data da leitura. Em plano contratado pela empresa, vale o plano e o contrato. Colar dados de clientes numa ferramenta de terceiros é tratar dados pessoais sob a LGPD, a Lei Geral de Proteção de Dados, e você pode responder por isso. Para um caso concreto, leia o contrato e procure orientação profissional."
+  ]
+ ],
+ "23-autoria-e-uso-responsavel": [
+  [
+   "Quem é o autor de um conteúdo gerado por inteligência artificial?",
+   "Não há resposta fechada. A lei brasileira de direitos autorais trata o autor como a pessoa natural que cria e não menciona inteligência artificial, e o livro não afirma que a saída é sua nem que não é. Quanto mais trabalho criativo seu entra no resultado, com direção, escolha e edição, melhor a sua posição. Guarde pedidos e versões. Em dúvida séria, procure um advogado."
+  ],
+  [
+   "Posso usar a imagem ou a voz de uma pessoa real num conteúdo feito com IA?",
+   "Imagem, voz e aparência envolvem direitos como privacidade e honra. Peça autorização clara para o fim combinado, por escrito quando for divulgação, e aceite um não. Nunca crie conteúdo sexual com pessoa real nem qualquer coisa com criança real, e não fabrique fala ou cena para enganar ou humilhar. A ferramenta deixar gerar não tira a sua responsabilidade, e ser figura pública não libera tudo."
+  ],
+  [
+   "Quando devo avisar que usei inteligência artificial?",
+   "Quando alguém puder acreditar em algo falso por causa do que você publicou. Imagem realista que passa por fotografia pede aviso em publicidade e notícia; voz clonada, só a sua ou com autorização escrita, e avisada. Depoimento de cliente e prova de fato não se inventam. Siga também a regra da escola, da empresa ou do concurso: se exigir declaração, declare; se proibir o uso, não use."
+  ]
+ ],
+ "24-limites-profissionais": [
+  [
+   "Posso usar o Grok para saber o que significam meus sintomas?",
+   "A IA não diagnostica, não receita e não ajusta dose. Ela pode explicar em termos gerais uma condição que o médico já nomeou e ajudar a organizar sintomas e perguntas para a consulta, sem nomes nem documentos. Diante de dor no peito, falta de ar ou outro sinal de emergência, não consulte a tela primeiro: procure atendimento imediatamente e ligue para o 192 ou o 190, conforme o caso."
+  ],
+  [
+   "Como saber quando parar na IA e procurar um profissional?",
+   "Faça três perguntas antes de agir sobre uma resposta: se estiver errada, qual é o pior dano; dá para desfazer; e quem responde por isto. Quanto pior o dano e menos reversível, mais cedo entra o profissional. Em saúde, direito, dinheiro e segurança, a resposta é ponto de partida. Use-a para organizar, explicar e preparar perguntas, e deixe a conclusão com quem pode responder por ela."
+  ],
+  [
+   "A IA pode decidir quem contratar ou a quem conceder crédito?",
+   "A decisão deve ser humana. A IA pode redigir a vaga e o roteiro de entrevista, mas ninguém deve ser reprovado só pelo que a máquina disse, porque o modelo pode repetir preconceitos sem que se note. Registre os critérios, informe o uso de IA, permita contestação e teste o processo com casos variados. A LGPD prevê o pedido de revisão de decisões tomadas unicamente por tratamento automatizado."
+  ]
+ ],
+ "25-metodo-e-trilha": [
+  [
+   "Quais são as sete etapas para usar o Grok numa tarefa real?",
+   "Definir o objetivo, dar contexto, escolher o modo, formular o pedido, pedir um rascunho, revisar e verificar e, por fim, transformar o resultado em ação. Comece sabendo o que quer ter em mãos e como vai saber que ficou bom. No fim, decida quem envia, publica ou implementa, até quando e como conferir se funcionou. A IA produz, você confere e decide."
+  ],
+  [
+   "O que fazer quando o resultado não sai como eu queria?",
+   "Procure a etapa que falhou, não o culpado. Se a resposta veio genérica, volte ao contexto e ao pedido. Se apareceu uma fonte que não existe, olhe o modo escolhido e a verificação. Se ficou bonita e sem uso, faltou destino, prazo e responsável. Se não era o que você queria, volte ao objetivo. Assim você sabe o que ajustar. E guarde o pedido que funcionou."
+  ],
+  [
+   "Preciso subir todos os níveis da trilha de uso do Grok?",
+   "Não. A escada tem sete níveis, do usuário iniciante ao estrategista de IA, e o ponto de chegada é o que o seu trabalho pede. Um nível se prova fazendo, sem consultar o livro, e mostrando o resultado, não apenas lendo. Pular degraus automatiza o erro. Marque onde você está, escolha o próximo, faça um plano com resultados verificáveis e deixe folga na agenda."
+  ]
+ ]
+}

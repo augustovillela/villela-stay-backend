@@ -1,0 +1,207 @@
+{
+ "titulo": "Grok AI na Prática",
+ "subtitulo": "Do zero ao avançado",
+ "total": 25,
+ "aulas": [
+  {
+   "n": 1,
+   "titulo": "O que é o Grok e quando usá-lo",
+   "sub": "O que está por trás do assistente, a diferença entre modelo, aplicativo, API e agente, o limite das publicações do X e a régua para escolher a ferramenta pela tarefa.",
+   "capitulos": "Capítulos 1 e 2",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "titulo": "Acessar com segurança e se achar na tela",
+   "sub": "As três portas de entrada, a conta e as chaves de privacidade, os cuidados com compartilhamento e o método dos três lugares para reencontrar um recurso.",
+   "capitulos": "Capítulos 3 e 4",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "titulo": "Como conversar com o Grok",
+   "sub": "Por que o pedido vago volta genérico, a fórmula de seis partes, os hábitos que melhoram a conversa e a conferência que continua sendo sua.",
+   "capitulos": "Capítulo 5",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 4,
+   "titulo": "Prompts: a técnica certa para cada trabalho",
+   "sub": "Como desenhar o pedido pelo tipo de trabalho: contexto, exemplos, classificação, extração, comparação, planejamento, crítica, etapas e processos que se repetem.",
+   "capitulos": "Capítulo 6",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "titulo": "Resposta firme não é resposta verificada",
+   "sub": "Por que o assistente pode afirmar algo falso com segurança, como separar fato de palpite, o protocolo das três perguntas e a conferência na fonte.",
+   "capitulos": "Capítulo 7",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "titulo": "Pesquisa na Web em tempo real",
+   "sub": "Quando pesquisar ao vivo, como pedir fonte primária, endereço, data e lacunas, como conferir o que o resumo trouxe e como transformar a pesquisa em um relatório que se pode verificar.",
+   "capitulos": "Capítulo 8",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 7,
+   "titulo": "O X mede a conversa, não a realidade",
+   "sub": "O que a busca nas publicações do X entrega e o que não entrega, como separar relato, notícia, opinião, campanha e ruído, como chegar à fonte primária e como proteger quem aparece.",
+   "capitulos": "Capítulo 9",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 8,
+   "titulo": "Raciocinar e decidir",
+   "sub": "Como usar o Grok como parceiro de pensamento: premissas escondidas, ataque à própria conclusão, verificação por outro caminho e uma decisão que continua sua.",
+   "capitulos": "Capítulo 10",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "titulo": "Estudar com o Grok",
+   "sub": "Como usar o Grok para entender, treinar e conferir sem terceirizar o aprendizado: regras da escola, resumo com teste, simulado, correção que ensina, tutor socrático e revisão espaçada.",
+   "capitulos": "Capítulo 11",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 10,
+   "titulo": "Semana organizada e base de conhecimento",
+   "sub": "Do despejo mental à semana possível, atas e e-mails com revisão sua, e uma base de documentos organizada, datada e testada para não responder com a norma velha.",
+   "capitulos": "Capítulos 12 e 14",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "titulo": "Ler contratos e documentos",
+   "sub": "Como pedir extração com trecho de origem, trabalhar com documentos longos, comparar versões e conferir cada informação no original antes de decidir.",
+   "capitulos": "Capítulo 13",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 12,
+   "titulo": "Imagens e vídeos",
+   "sub": "Como planejar um pedido visual, editar sem estragar o resto, montar um vídeo curto cena a cena e publicar com honestidade.",
+   "capitulos": "Capítulos 15 e 16",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "titulo": "Conversas por voz",
+   "sub": "A diferença entre ditar e conversar, como usar a voz para estudar e organizar ideias e o que não dizer em voz alta.",
+   "capitulos": "Capítulo 17",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "titulo": "Marketing sem perder a sua voz",
+   "sub": "Três fichas, público conhecido por dados reais, calendário equilibrado e peças que não prometem o que você não cumpre.",
+   "capitulos": "Capítulo 18",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "titulo": "Pequenos negócios",
+   "sub": "Validar a ideia, montar o preço, atender, organizar processos e medir, com as contas e as decisões nas mãos do dono.",
+   "capitulos": "Capítulo 19",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 16,
+   "titulo": "Programar sem destruir arquivos",
+   "sub": "Como pedir, revisar e testar código gerado pelo Grok: cópia de segurança, passos pequenos, modo de simulação, cuidados básicos de segurança e com agentes de código.",
+   "capitulos": "Capítulo 20",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 17,
+   "titulo": "API e aplicações (panorama)",
+   "sub": "O que muda quando um programa conversa com o Grok: chave, custo, armazenamento, ferramentas, chamada de função, aprovação humana e quando não construir.",
+   "capitulos": "Capítulos 21, 22 e 23",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 18,
+   "titulo": "Conectores: o que você autorizou entra",
+   "sub": "O que muda quando o assistente passa a enxergar seus aplicativos: as perguntas antes de permitir, o menor acesso, como revogar de verdade e como manter um inventário.",
+   "capitulos": "Capítulo 24",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 19,
+   "titulo": "Agentes e MCP",
+   "sub": "O que muda quando a IA age: ciclo do agente, ferramentas mínimas, aprovação, níveis de autonomia, avaliação e os cuidados ao ligar sistemas pelo MCP.",
+   "capitulos": "Capítulos 26 e 25",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 20,
+   "titulo": "Grok Bot: reconhecer o oficial e configurar",
+   "sub": "Como separar o Grok Bot oficial dos nomes parecidos e escrever regras, permissões e testes antes da primeira tarefa.",
+   "capitulos": "Capítulos 27 e 28",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 21,
+   "titulo": "Segurança do Grok Bot",
+   "sub": "Por que um agente que age pede mais cuidado que um chat, como a ordem escondida chega até ele e as camadas de proteção para configurar antes de entregar a ele qualquer coisa que importe.",
+   "capitulos": "Capítulo 30",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 22,
+   "titulo": "Privacidade e proteção de dados",
+   "sub": "O que não entra na conversa, os três filtros antes de enviar, como trocar o que identifica sem entregar o dado, o que conferir nas configurações e o básico da LGPD.",
+   "capitulos": "Capítulo 31",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "titulo": "Autoria e uso responsável",
+   "sub": "O que a lei de direitos autorais diz e não diz sobre IA, como tratar a imagem e a voz de pessoas, o plágio, o aviso ao público e a regra para publicar.",
+   "capitulos": "Capítulo 32",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 24,
+   "titulo": "Limites profissionais",
+   "sub": "A régua das três perguntas e onde a resposta da IA para: saúde, direito, dinheiro, segurança, decisões sobre pessoas e notícias de crise.",
+   "capitulos": "Capítulo 33",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 25,
+   "titulo": "O método em 7 etapas e a sua trilha",
+   "sub": "As sete etapas para levar uma tarefa do objetivo à ação, como achar a etapa que falhou e a escada de sete níveis para decidir até onde subir.",
+   "capitulos": "Capítulos 34 e 35",
+   "gravada": true,
+   "tem_artigo": true
+  }
+ ]
+}
