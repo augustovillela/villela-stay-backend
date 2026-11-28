@@ -1,5 +1,5 @@
 {
-  "coletadoEm": "2026-11-28T10:37:11.787Z",
+  "coletadoEm": "2026-11-28T17:42:37.914Z",
   "livros": [
     {
       "slug": "bandolim-brasileiro-do-zero-ao-avancado",
@@ -629,6 +629,14 @@
       "capa": "https://academia.villelastay.com.br/academy/capa/eswRRqFvFDoh?v=pOZvbDyob_zl",
       "preco": 9700,
       "url": "https://academia.villelastay.com.br/academy/cursos/pintura-na-pratica"
+    },
+    {
+      "slug": "a-mao-e-o-fogo-formacao-em-gastronomia",
+      "titulo": "A Mão e o Fogo: Formação em Gastronomia",
+      "resumo": "25 videoaulas animadas, cada uma com o artigo da aula em PDF, sobre técnica de cozinha, produto e repertório: da praça organizada e da segurança dos alimentos ao seu próprio menu.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/3o9a3Qr42s_7?v=IT_Ooqqb1Q27",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/a-mao-e-o-fogo-formacao-em-gastronomia"
     },
     {
       "slug": "formacao-completa-em-gastronomia-villela-table",
