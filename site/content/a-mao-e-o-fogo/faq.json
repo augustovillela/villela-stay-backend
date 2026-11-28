@@ -1,0 +1,352 @@
+{
+ "01-a-praca-organizada": [
+  [
+   "O que é mise en place?",
+   "É a expressão francesa para pôr no lugar: tudo o que se prepara antes de cozinhar, como ler a receita, separar o equipamento, higienizar, pesar, cortar e identificar."
+  ],
+  [
+   "O que uma ficha técnica precisa ter?",
+   "Ela descreve a preparação de um jeito que outra pessoa consiga repetir: rendimento e tamanho da porção, ingredientes pesados, preparo com tempos e temperaturas e alergênicos."
+  ],
+  [
+   "O que é o índice de cocção?",
+   "É o peso cozido dividido pelo peso limpo. A carne perde peso no fogo; arroz e feijão ganham."
+  ]
+ ],
+ "02-seguranca-dos-alimentos": [
+  [
+   "Quais perguntas guiam a segurança dos alimentos?",
+   "Quatro: de onde veio o alimento, o que encostou nele, quanto tempo passou em que temperatura e se quem vai comer sabe o que há ali dentro."
+  ],
+  [
+   "Em quanto tempo o alimento preparado deve esfriar?",
+   "Precisa cair de 60 °C para 10 °C em até duas horas e depois ir para a geladeira, abaixo de 5 °C, ou para o congelador, a -18 °C ou menos."
+  ],
+  [
+   "Ferver resolve comida mal conservada?",
+   "Não. Cozinhar mata muitos microrganismos, mas não destrói todas as toxinas."
+  ]
+ ],
+ "03-ferramentas-e-faca": [
+  [
+   "Quais facas bastam para começar?",
+   "Três: a do chef, a de legumes e a de serra, com um jeito de manter o fio."
+  ],
+  [
+   "Como segurar a faca?",
+   "Na empunhadura em pinça, o polegar e a lateral do indicador pegam a lâmina logo à frente do cabo. A outra mão fica em garra, com os dedos recolhidos."
+  ],
+  [
+   "O termômetro infravermelho mede o interior do alimento?",
+   "Não, mede só a superfície. Para o centro, use o termômetro de espeto."
+  ]
+ ],
+ "04-cortes-classicos": [
+  [
+   "Por que cortar em tamanhos iguais?",
+   "O tamanho de cada pedaço decide quanto tempo ele leva para cozinhar. Cortar é a primeira decisão de cocção."
+  ],
+  [
+   "Qual a proporção do mirepoix?",
+   "Em peso, duas partes de cebola, uma de cenoura e uma de salsão."
+  ],
+  [
+   "O que é tomate concassé?",
+   "É o tomate sem pele e sem sementes, em cubos de meio centímetro."
+  ]
+ ],
+ "05-porcionar-e-desossar": [
+  [
+   "Por que cortar a carne contra a fibra?",
+   "Cortando atravessado, as fibras ficam curtas e a mordida fica macia."
+  ],
+  [
+   "O que é o suprême de cítrico?",
+   "É o gomo limpo, sem pele e sem membrana."
+  ],
+  [
+   "O que fazer com a carcaça do frango?",
+   "Ela vai para o fundo, não para o lixo."
+  ]
+ ],
+ "06-fundos-e-caldos": [
+  [
+   "Qual a diferença entre caldo e fundo?",
+   "Caldo é o líquido temperado, pronto para tomar. Fundo é a base sem sal, para entrar em outro preparo."
+  ],
+  [
+   "Quanto tempo leva cada fundo?",
+   "O de aves, de três a quatro horas; o bovino, de seis a oito; o de legumes, menos de uma; o de peixe, de 30 a 45 minutos."
+  ],
+  [
+   "Por que o fundo fica turvo?",
+   "A fervura estava forte ou os sólidos foram apertados. Mantenha fervura bem branda."
+  ]
+ ],
+ "07-molhos-e-emulsoes": [
+  [
+   "O que é roux?",
+   "É gordura, normalmente manteiga, e farinha em pesos iguais, cozidas juntas."
+  ],
+  [
+   "Quais são os molhos-mãe?",
+   "Béchamel, velouté, espagnole, molho de tomate e holandês."
+  ],
+  [
+   "Por quais molhos começar em casa?",
+   "Por três: béchamel, molho de tomate e vinagrete."
+  ]
+ ],
+ "08-calor-seco": [
+  [
+   "O que é cozinhar em calor seco?",
+   "É cozinhar sem água como meio: ar quente, brasa, metal quente ou gordura. É a família que dá cor e crosta."
+  ],
+  [
+   "De onde vem o dourado?",
+   "Da reação de Maillard, que pede superfície quente e seca."
+  ],
+  [
+   "A cor indica que a carne moída está segura?",
+   "Não. Ela pode ficar marrom antes de estar segura. Confie no termômetro."
+  ]
+ ],
+ "09-calor-umido-e-precisao": [
+  [
+   "O que é branquear?",
+   "É mergulhar rápido em muita água fervente com sal e passar para água com gelo."
+  ],
+  [
+   "O que é o braseado?",
+   "É o método combinado: secar, temperar e dourar, depois cozinhar tampado em fogo mínimo com líquido até um terço ou metade da altura."
+  ],
+  [
+   "Qual o cuidado com a panela de pressão?",
+   "Conferir válvula e borracha, respeitar o nível do manual, esperar a pressão baixar e nunca forçar a tampa."
+  ]
+ ],
+ "10-vegetais-e-graos": [
+  [
+   "Raiz começa em água fria ou fervendo?",
+   "Raiz e tubérculo grandes começam em água fria. Verdes e legumes pequenos entram em água já fervendo."
+  ],
+  [
+   "Por que o legume assado não doura?",
+   "Assadeira cheia vira vapor. Dê espaço entre as peças e use calor alto."
+  ],
+  [
+   "Por que o arroz empapa?",
+   "Água demais, mexida ou panela destampada."
+  ]
+ ],
+ "11-carnes": [
+  [
+   "Que corte pede cada método?",
+   "Músculo muito usado pede tempo e umidade; músculo pouco usado pede calor rápido."
+  ],
+  [
+   "Por que hambúrguer deve ser cozido por dentro?",
+   "Ao moer, os microrganismos da superfície vão para o meio."
+  ],
+  [
+   "Quanto tempo a carne deve descansar?",
+   "Poucos minutos para um bife; de quinze a trinta para uma peça grande."
+  ]
+ ],
+ "12-aves-e-caca": [
+  [
+   "Como saber se a ave está pronta?",
+   "Meça na parte mais grossa da sobrecoxa e do peito, sem tocar o osso. Em serviço de alimentação, ao menos 70 °C em todas as partes."
+  ],
+  [
+   "Peito e coxa pedem o mesmo cuidado?",
+   "Não. São carnes diferentes na mesma ave, e às vezes vale assá-las separadas."
+  ],
+  [
+   "Pode comprar carne de caça?",
+   "Somente de criadouro legalizado, com documento de origem. Caçar animal silvestre e vender a carne é proibido, salvo as hipóteses previstas em lei."
+  ]
+ ],
+ "13-peixes-e-frutos-do-mar": [
+  [
+   "O freezer de casa torna o peixe seguro para comer cru?",
+   "Nem sempre alcança a temperatura necessária. E congelar mata parasitas, mas não elimina bactérias."
+  ],
+  [
+   "Quantos filés dá um peixe?",
+   "O peixe redondo dá dois; o chato dá quatro."
+  ],
+  [
+   "Qual o risco dos moluscos que filtram água?",
+   "Podem concentrar bactérias, vírus e toxinas que o calor não destrói. A origem controlada vem antes de tudo."
+  ]
+ ],
+ "14-cozinha-fria": [
+  [
+   "Qual a proporção do vinagrete?",
+   "A clássica é de três partes de óleo para uma de ácido, ajustando conforme o ácido e a salada."
+  ],
+  [
+   "Maionese talhada tem conserto?",
+   "Sim: em outra tigela, comece com uma colher de água ou outra gema pasteurizada e incorpore a mistura talhada aos poucos."
+  ],
+  [
+   "Qual a conserva mais segura para começar?",
+   "O picles de geladeira. Escreva nome, data e validade em cada pote."
+  ]
+ ],
+ "15-sopas-ovos-e-massas": [
+  [
+   "Quanta farinha por ovo na massa fresca?",
+   "A referência é 100 g de farinha para um ovo grande."
+  ],
+  [
+   "Como fazer ovo mexido cremoso?",
+   "Fogo baixo, manteiga e dobras largas e lentas, tirando antes de parecer pronto."
+  ],
+  [
+   "O que é a mantecatura do risoto?",
+   "É finalizar fora do fogo com manteiga gelada e queijo, mexendo com vigor."
+  ]
+ ],
+ "16-europa-e-classicos": [
+  [
+   "Como estudar um prato europeu?",
+   "Entendendo origem, técnica e variação, e dizendo quando a origem é disputada."
+  ],
+  [
+   "Como não talhar o carbonara?",
+   "As gemas com queijo encontram a massa quente fora do fogo, com um pouco da água do cozimento, mexendo rápido."
+  ],
+  [
+   "Já havia molho de tomate na Itália antes do contato com as Américas?",
+   "Não. Tomate, batata, milho e pimentão vieram das Américas."
+  ]
+ ],
+ "17-asia": [
+  [
+   "O que é umami?",
+   "É o sabor profundo que aparece em caldos de alga, fermentados de soja e cogumelos."
+  ],
+  [
+   "Como usar wok em fogão de casa?",
+   "Com pouca quantidade por vez. Sem wok, uma frigideira larga e bem quente resolve."
+  ],
+  [
+   "Em que ordem se faz a pasta de curry no pilão?",
+   "Primeiro o seco, depois o duro, depois o úmido."
+  ]
+ ],
+ "18-africa-e-americas": [
+  [
+   "Como estudar pratos de outros povos?",
+   "Anote quem faz, com que ingrediente local, em que ocasião e como se come, e use o nome do povo ou país."
+  ],
+  [
+   "O que é o tagine?",
+   "É um cozimento lento num pote de barro com tampa em cone: o vapor sobe, condensa e volta."
+  ],
+  [
+   "Fubá comum substitui a farinha nixtamalizada?",
+   "Não."
+  ]
+ ],
+ "19-norte-e-nordeste": [
+  [
+   "O cuscuz nordestino é o mesmo do norte da África?",
+   "Não. O nordestino é de milho, feito no vapor."
+  ],
+  [
+   "O que vai num tacacá?",
+   "Goma, tucupi quente, jambu e camarão seco, servidos na cuia."
+  ],
+  [
+   "Como registrar uma receita regional?",
+   "Escreva de onde ela veio e quem ensinou. Em comunidades quilombolas, cite a comunidade e peça licença."
+  ]
+ ],
+ "20-centro-sudeste-e-sul": [
+  [
+   "A sopa paraguaia é uma sopa?",
+   "Não. Apesar do nome, é um bolo salgado."
+  ],
+  [
+   "Qual o cuidado com queijo de leite cru?",
+   "Comprar de produtor registrado; gestantes e pessoas com imunidade baixa devem ter cautela."
+  ],
+  [
+   "Pode usar álcool líquido na brasa?",
+   "Nunca."
+  ]
+ ],
+ "21-bases-da-confeitaria": [
+  [
+   "Como funciona a porcentagem de confeitaria?",
+   "A farinha vale cem e o resto se calcula sobre ela."
+  ],
+  [
+   "O que é temperar as gemas?",
+   "Aquecê-las aos poucos com parte do líquido quente antes de levar ao fogo, para não formar grumos."
+  ],
+  [
+   "Por que a massa choux é cozida duas vezes?",
+   "Na panela a farinha engrossa no líquido fervente; no forno o vapor infla a peça."
+  ]
+ ],
+ "22-montagens-e-chocolate": [
+  [
+   "Chocolate que ficou manchado se perde?",
+   "Não. A temperagem falhou: derreta de novo e recomece."
+  ],
+  [
+   "Qual o papel do açúcar nos gelados?",
+   "Baixa o ponto de congelamento e mantém parte da água líquida."
+  ],
+  [
+   "Sobremesa com álcool pode ser servida a crianças?",
+   "Não. O calor não tira o álcool por completo: avise sempre, e não sirva a crianças e gestantes."
+  ]
+ ],
+ "23-metodo-do-pao": [
+  [
+   "O que é a porcentagem de padeiro?",
+   "A farinha total vale cem, e água, sal e fermento se calculam sobre ela."
+  ],
+  [
+   "Como fazer o teste do toque?",
+   "Pressione com o dedo enfarinhado: se volta depressa, falta; se volta devagar, está bom; se não volta, passou."
+  ],
+  [
+   "O que fazer se o levain tiver mofo ou manchas rosadas?",
+   "Descartar."
+  ]
+ ],
+ "24-paes-e-pizza": [
+  [
+   "Quais são as famílias de massas de pão?",
+   "Quatro: magras, enriquecidas, laminadas e sem trigo."
+  ],
+  [
+   "Quando entra a manteiga da brioche?",
+   "Aos poucos, depois que o glúten já se formou."
+  ],
+  [
+   "Por quais pães começar?",
+   "Pão de queijo, focaccia e pão de forma, que toleram imprecisão."
+  ]
+ ],
+ "25-prato-menu-e-servico": [
+  [
+   "O que fazer quando dois componentes têm a mesma função no prato?",
+   "Justificar cada elemento e evitar repetições, como dois cremes, dois doces ou três coisas macias."
+  ],
+  [
+   "Quais os limites de um buffet?",
+   "Quentes acima de 60 °C por no máximo seis horas, e frios abaixo de 5 °C."
+  ],
+  [
+   "Imagem feita por IA pode passar por foto do prato?",
+   "Não. Precisa ser identificada."
+  ]
+ ]
+}

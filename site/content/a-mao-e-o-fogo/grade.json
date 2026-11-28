@@ -1,0 +1,207 @@
+{
+ "titulo": "A Mão e o Fogo: Formação em Gastronomia",
+ "subtitulo": "Técnica, produto e repertório, do primeiro corte ao menu",
+ "total": 25,
+ "aulas": [
+  {
+   "n": 1,
+   "titulo": "A cozinha profissional e a praça organizada",
+   "sub": "A brigada, a mise en place e a ficha técnica: como produzir com método, custo calculado e pouco desperdício.",
+   "capitulos": "",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "titulo": "Segurança dos alimentos",
+   "sub": "Mãos, contaminação cruzada, cadeia fria, resfriamento e alergênicos: cozinhar sem pôr o comensal em risco.",
+   "capitulos": "",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "titulo": "Ferramentas, equipamentos e a faca",
+   "sub": "O que comprar e o que não comprar, uniforme, balança e forno, e a faca: anatomia, empunhadura e fio.",
+   "capitulos": "",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 4,
+   "titulo": "Os cortes clássicos de legumes",
+   "sub": "Julienne, brunoise, macédoine, paysanne, chiffonade e concassé: medida, uso e aproveitamento das aparas.",
+   "capitulos": "",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "titulo": "Porcionar, desossar e filetar",
+   "sub": "Cítricos, carnes, frango em oito e filé de peixe: seguir a fibra, achar a articulação e pesar o rendimento.",
+   "capitulos": "",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "titulo": "Fundos, caldos e clarificação",
+   "sub": "Extrair sabor e corpo com clareza: fundo claro e escuro, fumet, dashi, redução e consommé.",
+   "capitulos": "",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 7,
+   "titulo": "Molhos, emulsões e ligações",
+   "sub": "Roux, molhos-mãe, derivados, manteigas e emulsões, e como recuperar um molho que talhou.",
+   "capitulos": "",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 8,
+   "titulo": "Calor seco: assar, grelhar, saltear e fritar",
+   "sub": "Como o calor sem líquido doura e cozinha: Maillard, panela sem lotar, óleo controlado e descanso.",
+   "capitulos": "",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "titulo": "Calor úmido, combinado e de precisão",
+   "sub": "Branquear, escalfar, brasear e usar pressão; sous-vide, fermentação e resfriamento sem descuidar do risco.",
+   "capitulos": "",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 10,
+   "titulo": "Vegetais, grãos, massas e proteínas vegetais",
+   "sub": "Preservar cor e textura, fazer purê sem elasticidade, acertar grãos e feijões e montar cozinha vegetal completa.",
+   "capitulos": "",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "titulo": "Carnes: corte, método e ponto",
+   "sub": "Bovinos, suínos, ovinos, caprinos e vitela: que método cada corte pede, o ponto no termômetro e o descanso.",
+   "capitulos": "",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 12,
+   "titulo": "Aves, coelho e caça de origem legal",
+   "sub": "Aves seguras e suculentas, amarrar e assar inteiro, confit, e por que a origem legal não se negocia.",
+   "capitulos": "",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "titulo": "Peixes e frutos do mar",
+   "sub": "Avaliar frescor, limpar e cozinhar peixes, crustáceos, moluscos e cefalópodes sem passar do ponto.",
+   "capitulos": "",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "titulo": "Cozinha fria: saladas, terrines e conservas",
+   "sub": "Molhos frios, canapés e sanduíches, terrine e picles, com tempo e temperatura sob controle.",
+   "capitulos": "",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "titulo": "Sopas, ovos, massas frescas e risotos",
+   "sub": "As bases quentes do serviço: velouté, omelete, massa feita à mão e o risoto no ponto.",
+   "capitulos": "",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 16,
+   "titulo": "Os clássicos e as cozinhas da Europa",
+   "sub": "Do bistrô à alta cozinha e da Itália aos países nórdicos: entender origem, técnica e variação.",
+   "capitulos": "",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 17,
+   "titulo": "Ásia: arroz, fermentados e equilíbrio",
+   "sub": "Índia, China, Japão, Coreia, Tailândia, Vietnã, Indonésia e Malásia: wok, vapor, pastas e especiarias.",
+   "capitulos": "",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 18,
+   "titulo": "África, Oriente Médio, Américas e Oceania",
+   "sub": "Cada tradição pelo nome do país e do povo: especiarias, cuscuz, nixtamal, fogo e produto nativo.",
+   "capitulos": "",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 19,
+   "titulo": "Brasil: Norte e Nordeste",
+   "sub": "Mandioca, peixes de rio e frutas amazônicas; litoral, agreste e sertão do Nordeste.",
+   "capitulos": "",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 20,
+   "titulo": "Brasil: Centro-Oeste, Sudeste e Sul",
+   "sub": "Cerrado e Pantanal, cozinhas mineira, capixaba, caiçara e urbana, e o fogo e as colônias do Sul.",
+   "capitulos": "",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 21,
+   "titulo": "Confeitaria: açúcar, merengues, cremes e massas",
+   "sub": "Porcentagem, calda no termômetro, três merengues, cremes e as massas quebrada, folhada e choux.",
+   "capitulos": "",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 22,
+   "titulo": "Montagens, chocolate, gelados e sobremesas",
+   "sub": "Estrutura de bolos e entremets, temperagem, sorvetes e a sobremesa que aguenta conservar e transportar.",
+   "capitulos": "",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "titulo": "Pão: farinha, fermentação e forno de casa",
+   "sub": "Força da farinha, porcentagem de padeiro, levain, sova, modelagem e como vencer o forno doméstico.",
+   "capitulos": "",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 24,
+   "titulo": "Pães, pizza, folhados e quitandas",
+   "sub": "Das massas magras às enriquecidas e laminadas: o que muda entre pão francês, brioche, pizza, croissant e pão de queijo.",
+   "capitulos": "",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 25,
+   "titulo": "Do prato ao menu: o seu projeto final",
+   "sub": "Compor, fotografar e dar intenção a um prato, e montar um menu que a praça consegue entregar.",
+   "capitulos": "",
+   "gravada": true,
+   "tem_artigo": true
+  }
+ ]
+}

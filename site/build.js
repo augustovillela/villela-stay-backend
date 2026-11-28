@@ -19,7 +19,7 @@ const SITE_URL = 'https://villelastay.com.br';
 const PWA = {
   themeColor: '#1B2A4A',       // navy do Grupo Villela Stay (barra do app)
   backgroundColor: '#F8F9FA',  // ice (splash screen)
-  cacheVersion: 'vstay-v41'     // bump para invalidar o cache do Service Worker
+  cacheVersion: 'vstay-v42'     // bump para invalidar o cache do Service Worker
 };
 const listings = JSON.parse(fs.readFileSync(path.join(__dirname, 'data', 'listings.json'), 'utf8').replace(/^﻿/, ''));
 const BLOG = require('./content/blog'); // escopo de módulo (usado no corpo e no sitemap, fora do loop de idiomas)
@@ -50,6 +50,8 @@ let CT_PATHS = [];                      // rotas da série Construção com Cont
 let CT_LLMS = '';
 let PN_PATHS = [];                      // rotas da série Pintura na Prática (só PT)
 let PN_LLMS = '';                       // seção da série Pintura na Prática no llms.txt
+let MF_PATHS = [];                      // rotas da série A Mão e o Fogo (só PT)
+let MF_LLMS = '';                       // seção da série A Mão e o Fogo no llms.txt
 let HT_PATHS = [];                      // rotas da série Horta na Prática (só PT)
 let HT_LLMS = '';                       // seção da série Horta na Prática no llms.txt
 let DC_PATHS = [];                      // rotas da série Decoração de Interiores na Prática (só PT)
@@ -4444,6 +4446,7 @@ let ctArtigos = [];
 let dcArtigos = [];
 let htArtigos = [];
 let pnArtigos = [];
+let mfArtigos = [];
 let capCss = '';
 const CAP_LIVRO = 'https://livros.villelastay.com.br/livros/claude-ai-na-pratica?utm_source=villelastay&utm_medium=blog-claude';
 const CAP_CURSO = 'https://academia.villelastay.com.br/academy/cursos/claude-ai-na-pratica?utm_source=villelastay&utm_medium=blog-claude';
@@ -9743,6 +9746,190 @@ ${pnArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   }
 
 
+  // ---- Série "A Mão e o Fogo" (curso animado de gastronomia, 25 aulas; bloco MF_*) ----
+  // Só o curso é anunciado: o livro ainda não está à venda. Os capítulos do livro que vêm no artigo do
+  // aluno NÃO entram no blog (cortados em dados/cursos/gastronomia-mao-e-fogo/_academy/exportar_blog.py).
+  const MF_PUBLICADO_EM = '2026-11-28';
+  const MF_DIR = path.join(__dirname, 'content', 'a-mao-e-o-fogo');
+  const MF_CURSO = 'https://academia.villelastay.com.br/academy/cursos/a-mao-e-o-fogo-formacao-em-gastronomia?utm_source=villelastay&utm_medium=blog-mao-e-fogo';
+  {
+    const mfLe = n => JSON.parse(fs.readFileSync(path.join(MF_DIR, n), 'utf8').replace(/^\uFEFF/, ''));
+    const mfTexto = x => String(x).replace(/<[^>]+>/g, '')
+      .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
+      .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
+      .replace(/&([a-z]+);/gi, (m, n) => ENTS[n.toLowerCase()] !== undefined ? ENTS[n.toLowerCase()] : m);
+    const mfCss = fs.readFileSync(path.join(MF_DIR, 'artigo.css'), 'utf8');
+    const mfGrade = mfLe('grade.json'), mfFaq = mfLe('faq.json');
+    mfArtigos = fs.readdirSync(MF_DIR).filter(f => /^\d\d-.+\.html$/.test(f)).sort().map(f => {
+      const raw = fs.readFileSync(path.join(MF_DIR, f), 'utf8');
+      const meta = JSON.parse(raw.match(/^<!--META (.*?) -->/)[1]);
+      const corpo = raw.replace(/^<!--META .*? -->\r?\n?/, '');
+      const chave = f.replace(/\.html$/, '');
+      if (/class="apoio"|Do livro:/.test(corpo)) throw new Error(`[mao-e-fogo] ${chave} traz capítulo do livro`);
+      const secoes = corpo.split(/(?=<h2>)/).map(x => x.trim()).filter(Boolean).map(h => {
+        const m = h.match(/^<h2>(.*?)<\/h2>/);
+        return { titulo: m ? mfTexto(m[1]) : 'Abertura', html: h };
+      });
+      const tam = x => x.html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().length;
+      const porParte = Math.max(1500, Math.ceil(secoes.reduce((n, x) => n + tam(x), 0) / 5));
+      const grupos = [];
+      for (const x of secoes) {
+        const ult = grupos[grupos.length - 1];
+        if (ult && tam(ult) < porParte) ult.html += '\n' + x.html;
+        else grupos.push({ titulo: x.titulo, html: x.html });
+      }
+      if (meta.aplicar_html) grupos.push({ titulo: 'Para aplicar hoje', html: `<div class="box aplicar"><h2>Para aplicar hoje</h2>${meta.aplicar_html}</div>` });
+      const faq = mfFaq[chave] || [];
+      if (!grupos.length || !meta.resumo_html || !meta.indice.length || faq.length !== 3) throw new Error(`[mao-e-fogo] ${chave} incompleto (corpo, resumo, índice ou 3 perguntas)`);
+      const slug = `a-mao-e-o-fogo-${chave}`;
+      return {
+        ...meta, chave, slug, faq, secoes: grupos,
+        tituloTexto: mfTexto(meta.titulo), subtituloTexto: mfTexto(meta.subtitulo),
+        indice: meta.indice.map(mfTexto),
+        min: parseInt((meta.meta.match(/Leitura de (\d+) min/) || [])[1], 10) || 10,
+        caminho: `/blog/${slug}.html`, n: parseInt(meta.modulo, 10),
+      };
+    });
+    const mfTotal = mfGrade.total;
+    if (mfArtigos.length !== mfTotal) throw new Error(`[mao-e-fogo] ${mfArtigos.length} artigos para ${mfTotal} aulas`);
+
+    const mfAnuncio = (min = false) => `<a class="cap-ad cap-ad-curso cap-ad-mf${min ? ' cap-ad-min' : ''}" href="${MF_CURSO}" target="_blank" rel="noopener">
+        <img class="cap-ad-capa-mf" src="/blog-img/a-mao-e-o-fogo-1.jpg" alt="Capa do curso A Mão e o Fogo" width="1920" height="1080" loading="lazy" decoding="async">
+        <span class="cap-ad-txt"><strong>Curso A Mão e o Fogo</strong><span>25 videoaulas animadas, com artigo em PDF, quiz e audiobook. A aula 1 é grátis.</span></span>
+        <span class="cap-ad-btn">Conhecer o curso →</span></a>`;
+    const MF_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, () => `var ads=[${JSON.stringify(mfAnuncio(true))}];`);
+    const MF_CSS = `${mfCss}${CAP_CSS_EXTRA}
+.cap-hero .cap-trilha a{color:#e8d3a6}
+.cap-hero .cap-trilha a:hover{color:#fff}
+@media (max-width:640px){.cap-corpo li,.cap-corpo p{overflow-wrap:anywhere}}
+.cap-ad-capa-mf{flex:0 0 auto;display:block;width:132px;height:auto;border-radius:6px}
+.cap-faixa .cap-ad-mf{flex-wrap:wrap}
+.cap-ad-mf .cap-ad-txt{min-width:150px}
+.cap-ad-mf.cap-ad-min .cap-ad-txt span{display:block}
+.cap-ad-mf .cap-ad-btn{margin-left:auto}
+@media print{body:after{content:"Este conteúdo é exibido apenas no navegador. Leia em villelastay.com.br/blog e conheça o curso em academia.villelastay.com.br."}}`;
+    const mfLinha = (g, atual) => {
+      const art = mfArtigos.find(a => a.n === g.n);
+      return `<li${atual === g.n ? ' class="aqui"' : ''}><a href="${art.caminho}"><b>${g.n}</b> <span class="tx">${esc(art.tituloTexto)}</span></a></li>`;
+    };
+    const mfLd = l => `<script type="application/ld+json">${JSON.stringify(l)}</script>`;
+    fs.mkdirSync(path.join(od, 'blog'), { recursive: true });
+    fs.mkdirSync(path.join(od, 'a-mao-e-o-fogo'), { recursive: true });
+
+    for (const [i, a] of mfArtigos.entries()) {
+      const url = `${SITE_URL}${a.caminho}`;
+      const ant = mfArtigos[i - 1], prox = mfArtigos[i + 1];
+      const dados = Buffer.from(JSON.stringify({ secoes: a.secoes.map(x => ({ t: x.titulo, h: x.html })) }), 'utf8').toString('base64');
+      const lds = [{
+        '@context': 'https://schema.org', '@type': 'BlogPosting', headline: a.tituloTexto, description: a.descricao, ...serieImagem('a-mao-e-o-fogo').ld,
+        abstract: a.subtituloTexto, url, mainEntityOfPage: url, inLanguage: 'pt-BR', datePublished: MF_PUBLICADO_EM, dateModified: capHojeISO,
+        author: { '@type': 'Person', name: 'Augusto Villela' }, publisher: { '@id': ORG_ID },
+        isPartOf: { '@type': 'Blog', '@id': `${SITE_URL}/a-mao-e-o-fogo/#serie` },
+        articleSection: 'A Mão e o Fogo', keywords: a.indice.slice(0, 8).join(', '),
+        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.cap-resumo', '.cap-faq'] },
+      }, {
+        '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Início', item: SITE_URL },
+          { '@type': 'ListItem', position: 2, name: 'Blog', item: `${SITE_URL}/blog.html` },
+          { '@type': 'ListItem', position: 3, name: 'A Mão e o Fogo', item: `${SITE_URL}/a-mao-e-o-fogo/` },
+          { '@type': 'ListItem', position: 4, name: a.tituloTexto, item: url },
+        ]
+      }, {
+        '@context': 'https://schema.org', '@type': 'FAQPage',
+        mainEntity: a.faq.map(([q, r]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: r } })),
+      }];
+      const corpo = `
+<div class="cap cap-artigo">
+  <header class="cap-hero"><div class="in">
+    <nav class="cap-trilha" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <a href="/a-mao-e-o-fogo/">A Mão e o Fogo</a> <span aria-hidden="true">›</span> <span>Aula ${a.n} de ${mfTotal}</span></nav>
+    <h1>${a.titulo}</h1>
+    <p class="sub">${a.subtitulo}</p>
+    <div class="meta">${a.meta}</div>
+  </div></header>
+  <div class="cap-faixa">${mfAnuncio()}</div>
+  <section class="cap-publico">
+    <div class="cap-resumo"><h2>Resumo da aula</h2>${a.resumo_html}</div>
+    <div class="cap-indice"><h2>Neste artigo</h2><ol>${a.indice.map(x => `<li>${esc(x)}</li>`).join('')}</ol></div>
+  </section>
+  <div class="cap-progresso"><i id="cap-prog"></i></div>
+  <p class="cap-aviso">O artigo é lido por partes. Use os botões abaixo para avançar. Material de estudo: teste as receitas antes de servir ou vender e, em segurança dos alimentos, siga a norma vigente e as regras do seu estado e município. O artigo em PDF e as videoaulas ficam no curso.</p>
+  <noscript><div class="cap-nojs">O desenvolvimento deste artigo é montado no navegador e precisa de JavaScript. O resumo e as perguntas frequentes aqui em cima já respondem o essencial; o artigo completo em PDF está no <a href="${MF_CURSO}">curso A Mão e o Fogo</a>.</div></noscript>
+  <div class="cap-corpo" id="cap-corpo"></div>
+  <nav class="cap-nav" aria-label="Partes do artigo">
+    <button type="button" id="cap-ant">← Anterior</button>
+    <div class="cap-passos" id="cap-passos"></div>
+    <button type="button" id="cap-prox" class="prim">Continuar lendo →</button>
+  </nav>
+  <section class="cap-faq"><h2>Perguntas frequentes</h2>${a.faq.map(([q, r]) => `<h3>${esc(q)}</h3><p>${esc(r)}</p>`).join('')}</section>
+  <div class="cap-faixa">${mfAnuncio()}</div>
+  <nav class="cap-irmaos" aria-label="Outros artigos da série">
+    ${ant ? `<a class="cap-irmao cap-irmao-ant" href="${ant.caminho}"><span class="rot">← Aula ${ant.n}</span><span class="tit">${esc(ant.tituloTexto)}</span></a>` : '<span class="cap-irmao cap-irmao-vazio"></span>'}
+    <a class="cap-irmao cap-irmao-indice" href="/a-mao-e-o-fogo/"><span class="rot">☰ Índice</span><span class="tit">Os ${mfArtigos.length} artigos</span></a>
+    ${prox ? `<a class="cap-irmao cap-irmao-prox" href="${prox.caminho}"><span class="rot">Aula ${prox.n} →</span><span class="tit">${esc(prox.tituloTexto)}</span></a>` : '<span class="cap-irmao cap-irmao-vazio"></span>'}
+  </nav>
+  <details class="cap-sumario">
+    <summary>Ir direto para outra aula</summary>
+    <ol class="cap-sumario-lista">${mfGrade.aulas.map(g => mfLinha(g, a.n)).join('')}</ol>
+  </details>
+  <div class="cap-rodape-art"><div class="in"><span>Material do curso <strong>A Mão e o Fogo: Formação em Gastronomia</strong>, de Augusto Villela. Curso livre.</span><span><a href="/blog.html">← Voltar ao Blog</a></span></div></div>
+  <script type="application/json" id="cap-dados">${dados}</script>
+</div>`;
+      const html = layout(`${a.tituloTexto} | Blog A Mão e o Fogo`, a.descricao, corpo, {
+        caminho: a.caminho, semIdiomas: true, ogType: 'article', ...serieImagem('a-mao-e-o-fogo').og,
+        extraHead: `<meta name="robots" content="index,follow,noarchive"><style>${MF_CSS}</style>` + lds.map(mfLd).join(''),
+      }).replace('</body>', () => `<script>${MF_JS}</script>\n</body>`);
+      fs.writeFileSync(path.join(od, 'blog', `${a.slug}.html`), html);
+    }
+
+    // hub da série: /a-mao-e-o-fogo/
+    const mfCards = mfArtigos.map(a => `
+  <a class="cap-card" href="${a.caminho}">
+    <span class="n">Aula ${a.n}</span>
+    <h3>${esc(a.tituloTexto)}</h3>
+    <p>${esc(a.subtituloTexto)}</p>
+    <span class="min">Leitura de ${a.min} min · ${a.secoes.length} partes</span>
+  </a>`).join('\n');
+    const mfHubLd = [{
+      '@context': 'https://schema.org', '@type': 'Blog', '@id': `${SITE_URL}/a-mao-e-o-fogo/#serie`,
+      name: 'A Mão e o Fogo — a série', inLanguage: 'pt-BR', publisher: { '@id': ORG_ID },
+      blogPost: mfArtigos.map(a => ({ '@type': 'BlogPosting', headline: a.tituloTexto, url: `${SITE_URL}${a.caminho}`, description: a.descricao })),
+    }];
+    fs.writeFileSync(path.join(od, 'a-mao-e-o-fogo', 'index.html'), layout(
+      'A Mão e o Fogo: a série de gastronomia | Villela Stay',
+      `A Mão e o Fogo: ${mfArtigos.length} artigos sobre técnica de cozinha, produto e repertório, da praça organizada e da segurança dos alimentos ao seu próprio menu.`,
+      `
+<div class="cap">
+  <section class="cap-hub-hero">
+    <h1>A Mão e o Fogo <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Técnica, produto e repertório, do primeiro corte ao menu</span></h1>
+    <p>São ${mfTotal} artigos, um para cada aula do curso: praça, segurança dos alimentos, faca, fundos, molhos, métodos de calor, produtos, cozinhas do mundo e do Brasil, confeitaria, pães e o menu. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje. Material de estudo de um curso livre.</p>
+  </section>
+  <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>A Mão e o Fogo</span></nav>
+  <div class="cap-faixa">${mfAnuncio()}</div>
+  <section class="cap-sumario-hub">
+    <h2>Índice da série</h2>
+    <p>As ${mfTotal} aulas do curso, na ordem.</p>
+    <ol class="cap-sumario-lista">${mfGrade.aulas.map(g => mfLinha(g)).join('')}</ol>
+  </section>
+  <div class="cap-grade">${mfCards}</div>
+  <div class="cap-faixa">${mfAnuncio()}</div>
+</div>`,
+      { caminho: '/a-mao-e-o-fogo/', semIdiomas: true, ...serieImagem('a-mao-e-o-fogo').og, extraHead: `<style>${MF_CSS}</style>` + mfHubLd.map(mfLd).join('') }
+    ));
+
+    MF_PATHS = ['/a-mao-e-o-fogo/', ...mfArtigos.map(a => a.caminho)];
+    MF_LLMS = `## Blog: A Mão e o Fogo (${mfArtigos.length} artigos, em português)
+
+Série do curso *A Mão e o Fogo: Formação em Gastronomia*, de Augusto Villela (curso livre): técnica de cozinha,
+produto e repertório, da segurança dos alimentos ao menu.
+Índice da série: ${SITE_URL}/a-mao-e-o-fogo/
+Curso on-line (25 aulas na Villela Academy): ${MF_CURSO.split('?')[0]}
+
+${mfArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
+`;
+    console.log(`Blog A Mão e o Fogo: hub + ${mfArtigos.length} de ${mfTotal} artigos`);
+  }
+
+
   CAP_PATHS = ['/claude/', ...capArtigos.map(a => a.caminho), '/claude-juridico/', ...cjArtigos.map(a => a.caminho),
     ...['01-central-atualizacao-normativa.html', '02-diretorio-pesquisa-juridica.html', '03-atualizacoes-tecnologicas.html'].map(f => `/claude-juridico/recursos/${f}`)];
   // llms.txt: o assistente que "lê e não renderiza" recebe título + resumo de cada artigo.
@@ -9984,6 +10171,18 @@ const pnCardsHub = LANG !== 'pt' || !pnArtigos.length ? '' : `
     </div>
   </a>`;
 
+// Série A Mão e o Fogo (curso de gastronomia). Card com a capa do curso.
+const mfCardsHub = LANG !== 'pt' || !mfArtigos.length ? '' : `
+  <a class="blog-card blog-card-serie" href="/a-mao-e-o-fogo/">
+    <div class="blog-card-img">${img('/blog-img/a-mao-e-o-fogo-1.jpg', { alt: 'Capa do curso A Mão e o Fogo, Formação em Gastronomia: o título ao lado do desenho de uma panela sobre as chamas', width: 1920, height: 1080, sizes: '(max-width: 640px) 100vw, 400px' })}</div>
+    <div class="blog-card-info">
+      <span class="tema-tag tema-chatgpt">🍳 Série · Gastronomia</span>
+      <h3>A Mão e o Fogo</h3>
+      <p>Técnica, produto e repertório: da praça organizada e da segurança dos alimentos ao seu próprio menu. Com curso na Villela Academy.</p>
+      <span class="blog-card-leia">Ver os ${mfArtigos.length} artigos →</span>
+    </div>
+  </a>`;
+
 // ---- busca do blog ----
 // O hub mostra 16 cards, mas o blog já tem quase cem textos: os 13 do Diário e os das três
 // séries, que moram nos hubs próprios. Procurar só nos cards seria inútil — o índice cobre
@@ -10006,6 +10205,7 @@ const buscaItens = [
     ...peArtigos.map(a => ({ t: a.tituloTexto, d: a.descricao, s: '🧱 Pedreiro Completo na Prática', u: a.caminho, n: `Aula ${a.n}` })),
     ...ctArtigos.map(a => ({ t: a.tituloTexto, d: a.descricao, s: '📦 Construção com Contêineres na Prática', u: a.caminho, n: `Aula ${a.n}` })),
     ...pnArtigos.map(a => ({ t: a.tituloTexto, d: a.descricao, s: '🎨 Pintura na Prática', u: a.caminho, n: `Aula ${a.n}` })),
+    ...mfArtigos.map(a => ({ t: a.tituloTexto, d: a.descricao, s: '🍳 A Mão e o Fogo', u: a.caminho, n: `Aula ${a.n}` })),
   ] : []),
 ];
 
@@ -10129,6 +10329,7 @@ const blogLd = {
         ...(ctArtigos.length ? [{ '@type': 'Blog', '@id': `${SITE_URL}/construcao-com-conteineres-na-pratica/#serie`, name: 'Construção com Contêineres na Prática — a série', url: `${SITE_URL}/construcao-com-conteineres-na-pratica/` }] : []),
         ...(dcArtigos.length ? [{ '@type': 'Blog', '@id': `${SITE_URL}/decoracao-de-interiores-na-pratica/#serie`, name: 'Decoração de Interiores na Prática — a série', url: `${SITE_URL}/decoracao-de-interiores-na-pratica/` }] : []),
         ...(htArtigos.length ? [{ '@type': 'Blog', '@id': `${SITE_URL}/horta-na-pratica/#serie`, name: 'Horta na Prática — a série', url: `${SITE_URL}/horta-na-pratica/` }] : []),
+        ...(mfArtigos.length ? [{ '@type': 'Blog', '@id': `${SITE_URL}/a-mao-e-o-fogo/#serie`, name: 'A Mão e o Fogo — a série', url: `${SITE_URL}/a-mao-e-o-fogo/` }] : []),
         ...(pnArtigos.length ? [{ '@type': 'Blog', '@id': `${SITE_URL}/pintura-na-pratica/#serie`, name: 'Pintura na Prática — a série', url: `${SITE_URL}/pintura-na-pratica/` }] : []),
       ]
     : undefined,
@@ -10150,7 +10351,9 @@ const ASSUNTOS_HUB = [
     slugs: ['quantas-vezes-pedir-para-refazer', 'ia-nao-substitui-voce'] },
   { id: 'casa-construcao-oficios', nome: t('Casa, construção e ofícios', 'Home, building and trades', 'Casa, construcción y oficios'),
     series: [peCardsHub, ctCardsHub, dcCardsHub, paCardsHub, htCardsHub, pnCardsHub, piCardsHub],
-    slugs: ['formacao-completa-gastronomia-villela-table', 'containers', 'domo-geodesico'] },
+    slugs: ['containers', 'domo-geodesico'] },
+  { id: 'gastronomia', nome: t('Gastronomia', 'Food', 'Gastronomía'),
+    series: [mfCardsHub], slugs: ['formacao-completa-gastronomia-villela-table'] },
   { id: 'desenvolvimento-pessoal', nome: t('Desenvolvimento pessoal', 'Personal development', 'Desarrollo personal'),
     series: [csCardsHub, hoCardsHub, heCardsHub],
     slugs: ['os-especialistas-mentem'] },
@@ -10693,6 +10896,7 @@ const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${rotas.flatMap(r => IDIOMAS.map(lang => `  <url><loc>${absLoc(lang, r.loc)}</loc><lastmod>${hoje}</lastmod><changefreq>${r.changefreq}</changefreq><priority>${r.priority}</priority>${IDIOMAS.map(l => `<xhtml:link rel="alternate" hreflang="${HTML_LANG[l]}" href="${absLoc(l, r.loc)}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${absLoc('pt', r.loc)}"/></url>`)).join('\n')}
 ${CAP_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/claude/' || loc === '/claude-juridico/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${SALTO}${CG_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>${loc === '/chatgpt/' ? 'weekly' : 'monthly'}</changefreq><priority>${loc === '/chatgpt/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${LC_PATHS.length ? SALTO : ''}${LC_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/locador/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${CS_PATHS.length ? SALTO : ''}${CS_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/conexoes-de-sucesso/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${SO_PATHS.length ? SALTO : ''}${SO_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/segunda-onda-da-ia/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${GA_PATHS.length ? SALTO : ''}${GA_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/google-ai/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${HO_PATHS.length ? SALTO : ''}${HO_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/homem-contemporaneo/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${HE_PATHS.length ? SALTO : ''}${HE_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/homem-essencial/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${PI_PATHS.length ? SALTO : ''}${PI_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/piscineiro-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${PA_PATHS.length ? SALTO : ''}${PA_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/paisagismo-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${PE_PATHS.length ? SALTO : ''}${PE_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/pedreiro-completo-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${CT_PATHS.length ? SALTO : ''}${CT_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/construcao-com-conteineres-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${DC_PATHS.length ? SALTO : ''}${DC_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/decoracao-de-interiores-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${HT_PATHS.length ? SALTO : ''}${HT_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/horta-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${PN_PATHS.length ? SALTO : ''}${PN_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/pintura-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}
+${MF_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/pintura-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}
 ${GASTRO_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/gastronomia-villela-table/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}
 </urlset>`;
 fs.writeFileSync(path.join(DIST, 'sitemap.xml'), sitemap);
@@ -10811,7 +11015,7 @@ ${PI_LLMS}
 ${PA_LLMS}
 ${PE_LLMS}
 ${CT_LLMS}
-${DC_LLMS}${HT_LLMS ? String.fromCharCode(10) + HT_LLMS : ''}${PN_LLMS ? String.fromCharCode(10) + PN_LLMS : ''}
+${DC_LLMS}${HT_LLMS ? String.fromCharCode(10) + HT_LLMS : ''}${PN_LLMS ? String.fromCharCode(10) + PN_LLMS : ''}${MF_LLMS ? String.fromCharCode(10) + MF_LLMS : ''}
 ## Livros e cursos do autor
 
 Vitrine conjunta dos três acervos (livros, cursos e sistemas), com links diretos
