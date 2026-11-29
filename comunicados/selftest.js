@@ -909,6 +909,10 @@ const rascunho = (extra = {}) => ({ titulo: 'Novo recurso', corpo: 'Linha 1\n\nL
     // o widget: espera a página dizer que a tela se definiu, e não põe dois post-its
     const js = require('fs').readFileSync(path.join(__dirname, 'widget.js'), 'utf8');
     assert.ok(js.includes("hasAttribute('data-vs-aguarde')") && js.includes('buscandoPostIt = true'), 'o widget não espera a tela nem trava o segundo pedido');
+    // primeira visita: o post-it vem depois do balão; login sem recarregar: o app avisa o widget
+    assert.ok(js.includes('if (!E.aberto) mostrarPostIt()'), 'o balão de primeira visita engole o post-it');
+    const app = require('fs').readFileSync(path.join(__dirname, '..', 'academy', 'app-cliente.js'), 'utf8');
+    assert.ok(app.includes("new CustomEvent('vs:sessao')") && app.split('.then(entrou)').length === 3, 'login/cadastro não avisam o widget');
   });
 
   await t('dicas · LGPD: conta excluída some também das dicas vistas e da preferência do post-it', async () => {

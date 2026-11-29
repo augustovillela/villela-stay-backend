@@ -167,6 +167,12 @@
       (location.hash === '#cadastro' ? renderCadastro : renderLogin)();
     });
   }
+  // Login e cadastro não recarregam a página: avisa o widget de comunicados (botão Ajuda e post-it de
+  // dicas), que ao abrir como visitante não desenhou nada. Sem isto ele só aparecia minutos depois.
+  function entrou() {
+    try { window.dispatchEvent(new CustomEvent('vs:sessao')); } catch (e) { /* sem o widget, nada a fazer */ }
+    bootAcademy();
+  }
   // painel de valor ao lado do formulário: quem abre esta tela pode ser um lead
   // que ainda não comprou — a entrada é a primeira impressão da escola.
   function vitrineEntrada() {
@@ -203,7 +209,7 @@
       if (val('fa-cod')) corpo.codigo = val('fa-cod');
       fetch('/academy/api/login', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(corpo) })
         .then(function (r) { return r.json().then(function (d) { if (!r.ok) { var e = new Error(d.erro || 'erro'); e.precisa_2fa = d.precisa_2fa; throw e; } }); })
-        .then(bootAcademy)
+        .then(entrou)
         .catch(function (e) { if (e.precisa_2fa) el('fa-box').style.display = ''; el('msg').textContent = e.message; });
     };
     el('b-cad').onclick = function (e) { e.preventDefault(); renderCadastro(); };
@@ -235,7 +241,7 @@
     el('b-criar').onclick = function () {
       el('msg').textContent = '';
       api('POST', '/signup', { nome: val('nm'), email: val('em'), senha: val('sn'), telefone: val('tl'), aceite_termos: el('tm').checked, marketing: el('mk').checked })
-        .then(bootAcademy).catch(function (e) { el('msg').textContent = e.message; });
+        .then(entrou).catch(function (e) { el('msg').textContent = e.message; });
     };
     el('b-log').onclick = function (e) { e.preventDefault(); renderLogin(); };
   }

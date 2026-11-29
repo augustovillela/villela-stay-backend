@@ -150,7 +150,16 @@
     d.className = 'vsc-dica'; d.setAttribute('role', 'status');
     d.innerHTML = 'Precisa de ajuda ou quer ver os avisos? É por aqui. 👇<br><button type="button">entendi</button>';
     document.body.appendChild(d);
-    var fechar = function () { try { localStorage.setItem(CHAVE_DICA, '1'); } catch (_) {} d.remove(); };
+    var fechou = false;
+    var fechar = function () {
+      if (fechou) return;
+      fechou = true;
+      try { localStorage.setItem(CHAVE_DICA, '1'); } catch (_) {}
+      d.remove();
+      // O post-it esperava este balão sair: sem isto, quem entrava pela primeira
+      // vez não via dica nenhuma. Com o painel aberto, ele não vai por cima.
+      setTimeout(function () { if (!E.aberto) mostrarPostIt(); }, 600);
+    };
     d.querySelector('button').onclick = fechar;
     bt.addEventListener('click', fechar, { once: true });
     setTimeout(fechar, 12000);
