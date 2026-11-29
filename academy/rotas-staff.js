@@ -135,7 +135,22 @@ function registrarRotasStaff(app, { requireAuth, requireAdmin, requirePublishOrA
     aud(req, `produto.${p.status}`, 'products', p.id, String((req.body || {}).motivo || ''));
     res.json({ ok: true, produto: p });
   }));
+  // quarentena: só SESSÃO de admin (nem PUBLISH_KEY, nem token temporário)
+  const quarentena = require('./quarentena');
+  app.get('/staff/api/academy/quarentena', ...A, h((req, res) => res.json({ dias: quarentena.DIAS, produtos: quarentena.listar() })));
+  app.post('/staff/api/academy/produtos/:id/excluir', ...A, h((req, res) => {
+    const r = quarentena.excluir(req.params.id, { admin: true, confirmacao: (req.body || {}).confirmacao });
+    aud(req, 'produto.excluir', 'products', r.id, `${r.titulo} (era ${r.status_anterior})`);
+    res.json({ ok: true, ...r });
+  }));
+  app.post('/staff/api/academy/produtos/:id/restaurar', ...A, h((req, res) => {
+    const p = quarentena.restaurar(req.params.id, { admin: true });
+    aud(req, 'produto.restaurar', 'products', p.id, `${p.titulo} (voltou a ${p.status})`);
+    res.json({ ok: true, produto: p });
+  }));
+
   app.post('/staff/api/academy/produtos/:id/matricular', ...A, h((req, res) => {
+    if ((ct.Produtos.obter(req.params.id) || {}).status === 'excluido') throw new Error('Este curso está na quarentena.');
     const id = ct.Matriculas.criar(req.params.id, String((req.body || {}).email || ''), quem(req), 'cortesia');
     aud(req, 'matricula.cortesia', 'enrollments', id, String((req.body || {}).email || ''));
     res.json({ ok: true, id });

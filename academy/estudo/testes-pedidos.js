@@ -245,10 +245,10 @@ async function rodar({ t, req, EST, impId, mpFetch }) {
     const pg = await req('GET', '/academy/app');
     assert.equal(pg.st, 200);
     // mecanismo de sempre: ?v=N na URL, dentro do HTML do painel (que o service worker nunca guarda — pwa.js: navegação é só rede)
-    for (const ref of ['/academy/estude.js?v=16', '/academy/estude.css?v=8', '/academy/aluno.js?v=14', '/academy/carteira.js?v=3', '/academy/jornada.js?v=5', '/academy/app.js?v=14', '/academy/ecossistema.js?v=3', '/academy/aluno.css?v=5']) {
+    for (const ref of ['/academy/estude.js?v=16', '/academy/estude.css?v=8', '/academy/aluno.js?v=14', '/academy/carteira.js?v=3', '/academy/jornada.js?v=5', '/academy/app.js?v=15', '/academy/ecossistema.js?v=3', '/academy/aluno.css?v=5']) {
       assert.ok(pg.texto.includes(`"${ref}"`), 'o painel não pede ' + ref);
     }
-    for (const velho of ['estude.js?v=15"', 'estude.css?v=7"', 'estude.js?v=13"', 'estude.js?v=12"', 'estude.js?v=11"', 'estude.js?v=7"', 'estude.css?v=5"', 'estude.js?v=6"', 'estude.css?v=4"', 'estude.js?v=5"', 'estude.js?v=4"', 'estude.js?v=3"', 'estude.css?v=3"', 'aluno.js?v=11"', 'carteira.js?v=2"', 'jornada.js?v=4"', 'app.js?v=13"']) assert.ok(!pg.texto.includes(velho), 'sobrou a versão antiga: ' + velho);
+    for (const velho of ['estude.js?v=15"', 'estude.css?v=7"', 'estude.js?v=13"', 'estude.js?v=12"', 'estude.js?v=11"', 'estude.js?v=7"', 'estude.css?v=5"', 'estude.js?v=6"', 'estude.css?v=4"', 'estude.js?v=5"', 'estude.js?v=4"', 'estude.js?v=3"', 'estude.css?v=3"', 'aluno.js?v=11"', 'carteira.js?v=2"', 'jornada.js?v=4"', 'app.js?v=13"', 'app.js?v=14"']) assert.ok(!pg.texto.includes(velho), 'sobrou a versão antiga: ' + velho);
     // os motores das Ferramentas saem sempre frescos (no-cache): a versão deles na URL não precisa mudar
     const js = await req('GET', '/academy/estude.js?v=16');
     assert.ok(js.st === 200 && js.texto.includes('function temPedidos()') && js.texto.includes('function ligarFimDaLeitura('), 'o arquivo servido é o novo');

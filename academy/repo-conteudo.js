@@ -126,7 +126,7 @@ const MIMES_PERMITIDOS = {
 };
 
 // fluxo editorial: quem pode levar de onde para onde
-const STATUS_PRODUTO = ['rascunho', 'em_revisao', 'aprovado', 'rejeitado', 'publicado', 'pausado', 'suspenso', 'removido'];
+const STATUS_PRODUTO = ['rascunho', 'em_revisao', 'aprovado', 'rejeitado', 'publicado', 'pausado', 'suspenso', 'removido', 'excluido'];
 const TRANSICOES = {
   produtor: { rascunho: ['em_revisao'], rejeitado: ['em_revisao'], aprovado: ['publicado'], publicado: ['pausado'], pausado: ['publicado', 'rascunho'] },
   admin: { em_revisao: ['aprovado', 'rejeitado'], aprovado: ['suspenso', 'removido'], rejeitado: ['removido'], publicado: ['suspenso', 'removido'], pausado: ['suspenso', 'removido'], suspenso: ['aprovado', 'removido'] },
@@ -162,12 +162,14 @@ const Produtos = {
     return validas;
   },
   doProdutor(producerId) {
-    return db.prepare("SELECT * FROM products WHERE producer_id = ? AND status != 'removido' ORDER BY criado_em DESC").all(producerId).map(normProduto);
+    return db.prepare("SELECT * FROM products WHERE producer_id = ? AND status NOT IN ('removido', 'excluido') ORDER BY criado_em DESC").all(producerId).map(normProduto);
   },
   // dono OU admin/staff; senão erro (anti-IDOR)
   obterDoDono(id, producerId) {
     const p = this.obter(id);
     if (!p || p.producer_id !== producerId) throw new Error('Produto não encontrado.');
+    // quarentena = somente leitura: restaurar devolve o curso como estava
+    if (p.status === 'excluido') throw new Error('Este curso está na quarentena. Restaure-o para voltar a editar.');
     return p;
   },
 
@@ -265,6 +267,7 @@ const Produtos = {
     let sql = 'SELECT p.*, u.nome AS produtor_nome FROM products p JOIN users u ON u.id = p.producer_id';
     const args = [];
     if (status) { sql += ' WHERE p.status = ?'; args.push(status); }
+    else sql += " WHERE p.status != 'excluido'"; // a quarentena tem lista própria
     sql += ' ORDER BY p.atualizado_em DESC, p.criado_em DESC LIMIT ?'; args.push(Math.min(parseInt(n, 10) || 200, 1000));
     return db.prepare(sql).all(...args).map(normProduto);
   },
@@ -621,7 +624,7 @@ const Midia = {
             WHERE u.video_media_id = ? AND u.status = 'publicado' AND b.status = 'publicado' AND b.dono_user_id = ''`)
       .all(mediaId, mediaId, mediaId, mediaId, mediaId, mediaId);
     for (const r of refs) {
-      if (r.gratuita) return true; // degustação
+      if (r.gratuita && !emQuarentena(r.product_id)) return true; // degustação (curso excluído não degusta)
       if (!temAcesso(usuario.id, r.product_id)) continue; // matrícula ou assinatura (clube)
       // A PORTA do gotejamento: ter acesso ao CURSO não é ter acesso à aula de
       // hoje. É por aqui que passam vídeo e material — sem este ponto a trava
@@ -636,6 +639,15 @@ const Midia = {
     db.prepare('INSERT INTO download_logs (quando, user_id, media_id, ip) VALUES (?, ?, ?, ?)').run(nowISO(), s(userId, 40), s(mediaId, 40), s(ip, 60));
   },
 };
+
+const emQuarentena = (productId) => !!db.prepare("SELECT 1 FROM products WHERE id = ? AND status = 'excluido'").get(productId);
+
+// A porta das telas do aluno: suspenso/removido não abre para ninguém; excluído (quarentena) só para
+// quem já tinha acesso — quem pagou não perde o curso, e ninguém mais entra.
+function foraDoAr(p, userId) {
+  if (!p || ['suspenso', 'removido'].includes(p.status)) return true;
+  return p.status === 'excluido' && !(userId && temAcesso(userId, p.id));
+}
 
 // acesso efetivo (F6): CORTESIA total (flag do usuário → libera TUDO, inclusive
 // produtos futuros) OU matrícula ativa OU assinatura ativa do clube OU
@@ -814,6 +826,7 @@ const Audiobook = {
     const p = Produtos.obter(f.product_id);
     if (!p || ['suspenso', 'removido'].includes(p.status)) return null;
     const dono = p.producer_id === usuario.id || (usuario.papeis || []).includes('admin');
+    if (!dono && foraDoAr(p, usuario.id)) return null;
     if (!dono && !f.amostra && !temAcesso(usuario.id, f.product_id)) return null;
     const m = Midia.obter(f.media_id);
     if (!m) return null;
@@ -831,6 +844,7 @@ const Clube = {
     if (clube.tipo !== 'clube') throw new Error('Este produto não é um clube.');
     const p = db.prepare('SELECT * FROM products WHERE id = ?').get(String(productId || ''));
     if (!p || p.producer_id !== clube.producer_id) throw new Error('Só produtos seus podem entrar no clube.');
+    if (p.status === 'excluido') throw new Error('Este produto está na quarentena.');
     if (p.id === clube.id || p.tipo === 'clube') throw new Error('Um clube não pode conter outro clube.');
     db.prepare('INSERT OR IGNORE INTO club_items (club_product_id, product_id, criado_em) VALUES (?, ?, ?)')
       .run(clube.id, p.id, nowISO());
@@ -924,7 +938,8 @@ const Cortesia = {
   idsDeTudo() {
     const set = new Set(db.prepare("SELECT id FROM products WHERE status = 'publicado'").all().map(r => r.id));
     db.prepare(`SELECT ci.product_id FROM club_items ci JOIN products c ON c.id = ci.club_product_id
-      WHERE c.status = 'publicado'`).all().forEach(r => set.add(r.product_id));
+      JOIN products p ON p.id = ci.product_id
+      WHERE c.status = 'publicado' AND p.status != 'excluido'`).all().forEach(r => set.add(r.product_id));
     return [...set];
   },
 
@@ -1344,5 +1359,5 @@ module.exports = {
   PEDIDO_PDF_MAX_BYTES, PEDIDO_AUDIO_MAX_BYTES, PEDIDO_UPLOAD_EXPIRA_SEG, PEDIDO_PREFIXO, PEDIDO_PENDENTE_HORAS, PEDIDO_ORFA_HORAS,
   Produtos, Conteudo, Midia, MateriaisCurso, Matriculas, Cortesia, Progresso, Tempo, Liberacao, ARQUIVOS_DIR,
   Marketplace, SalesPages, Reviews, Denuncias,
-  temAcesso, Clube, Audiobook,
+  temAcesso, foraDoAr, Clube, Audiobook,
 };

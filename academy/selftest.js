@@ -2915,6 +2915,9 @@ async function main() {
   // ================= VISITAS IDENTIFICADAS + TEMPO NAS AULAS (nucleo/atribuicao-aluno.js, ct.Tempo, relatorio-visitas-alunos.js) =================
   await require('./testes-visitas-alunos').rodar({ t, req, jars, emailProdutor: MARIA.email });
 
+  // ================= QUARENTENA (quarentena.js): excluir curso, restaurar em 30 dias, permissão =================
+  await require('./testes-quarentena').rodar({ t, req, emailProdutor: MARIA.email });
+
   // ================= TOKENS DE API TEMPORÁRIOS (nucleo/tokens-api.js + tokens-api.js) =================
   await require('./testes-tokens-api').rodar({ t, req, app, emailProdutor: MARIA.email });
 

@@ -1061,6 +1061,13 @@ const MIGRACOES = [
     nome: 'estudo-lei-juris-nota-diploma-2026-11-03',
     sql: `ALTER TABLE est_lj_diplomas ADD COLUMN nota TEXT DEFAULT '';`,
   },
+  {
+    // QUARENTENA (29/11/2026): "excluir curso" = status 'excluido' guardando o anterior (academy\quarentena.js).
+    nome: 'products-quarentena-2026-11-29',
+    sql: `ALTER TABLE products ADD COLUMN excluido_em TEXT DEFAULT '';
+          ALTER TABLE products ADD COLUMN excluido_status TEXT DEFAULT '';
+          ALTER TABLE products ADD COLUMN excluido_por TEXT DEFAULT '';`,
+  },
 ];
 
 // Cada migração é ATÔMICA: os comandos dela e o registro em `migrations` entram na mesma transação. Antes, um

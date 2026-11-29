@@ -9,6 +9,7 @@
 const repo = require('./repo');
 const ct = require('./repo-conteudo');
 const lib = require('./liberacao'); // rótulo e promessa do gotejamento
+const quarentena = require('./quarentena'); // "Excluir curso": nada é apagado
 
 const s = (v, max = 500) => String(v == null ? '' : v).trim().slice(0, max);
 
@@ -35,7 +36,7 @@ function registrarRotasConteudo(app, { requireUsuario, requirePapel }) {
   }));
   app.get('/academy/api/produtor/produtos/:id', ...P, h((req, res) => {
     const p = ct.Produtos.obterDoDono(req.params.id, req.usuario.id);
-    res.json({ produto: p, estrutura: ct.Produtos.estrutura(p.id), tipos_aula: ct.TIPOS_AULA, categorias: ct.Categorias.listar() });
+    res.json({ produto: p, estrutura: ct.Produtos.estrutura(p.id), tipos_aula: ct.TIPOS_AULA, categorias: ct.Categorias.listar(), vinculos: quarentena.vinculos(p.id) });
   }));
   app.patch('/academy/api/produtor/produtos/:id', ...P, h((req, res) => {
     const p = ct.Produtos.editar(req.params.id, req.usuario.id, req.body || {});
@@ -65,6 +66,21 @@ function registrarRotasConteudo(app, { requireUsuario, requirePapel }) {
   app.post('/academy/api/produtor/produtos/:id/status', ...P, h((req, res) => {
     const p = ct.Produtos.transicionar(req.params.id, s((req.body || {}).status, 20), { comoPapel: 'produtor', producerId: req.usuario.id });
     aud(req, 'produto.status', 'products', p.id, p.status);
+    res.json({ ok: true, produto: p });
+  }));
+
+  // ---- excluir / quarentena de 30 dias (só o dono; o admin tem rota própria) ----
+  app.post('/academy/api/produtor/produtos/:id/excluir', ...P, h((req, res) => {
+    const r = quarentena.excluir(req.params.id, { producerId: req.usuario.id, confirmacao: (req.body || {}).confirmacao });
+    aud(req, 'produto.excluir', 'products', r.id, `${r.titulo} (era ${r.status_anterior}; ${r.matriculados} matrícula(s))`);
+    res.json({ ok: true, ...r });
+  }));
+  app.get('/academy/api/produtor/quarentena', ...P, h((req, res) => {
+    res.json({ dias: quarentena.DIAS, produtos: quarentena.listar({ producerId: req.usuario.id }) });
+  }));
+  app.post('/academy/api/produtor/quarentena/:id/restaurar', ...P, h((req, res) => {
+    const p = quarentena.restaurar(req.params.id, { producerId: req.usuario.id });
+    aud(req, 'produto.restaurar', 'products', p.id, `${p.titulo} (voltou a ${p.status})`);
     res.json({ ok: true, produto: p });
   }));
 
@@ -201,7 +217,7 @@ function registrarRotasConteudo(app, { requireUsuario, requirePapel }) {
   // estrutura do curso p/ estudo (matrícula ativa OU aulas gratuitas)
   app.get('/academy/api/aluno/cursos/:productId', requireUsuario, requirePapel('aluno'), h((req, res) => {
     const p = ct.Produtos.obter(req.params.productId);
-    if (!p || ['suspenso', 'removido'].includes(p.status)) return res.status(404).json({ erro: 'Produto não encontrado.' });
+    if (ct.foraDoAr(p, req.usuario.id)) return res.status(404).json({ erro: 'Produto não encontrado.' });
     const matriculado = ct.temAcesso(req.usuario.id, p.id); // matrícula OU assinatura (clube)
     // GOTEJAMENTO: ter o curso não é ter a aula de hoje. O mapa diz, por
     // aula, se ela já abriu para ESTE aluno (conta da matrícula dele) e,
@@ -371,7 +387,21 @@ function registrarRotasConteudo(app, { requireUsuario, requirePapel }) {
     aud(req, `produto.${p.status}`, 'products', p.id, s((req.body || {}).motivo, 200));
     res.json({ ok: true, produto: p });
   }));
+  app.get('/academy/api/admin/quarentena', ...ADM, h((req, res) => {
+    res.json({ dias: quarentena.DIAS, produtos: quarentena.listar() });
+  }));
+  app.post('/academy/api/admin/produtos/:id/excluir', ...ADM, h((req, res) => {
+    const r = quarentena.excluir(req.params.id, { admin: true, confirmacao: (req.body || {}).confirmacao });
+    aud(req, 'produto.excluir', 'products', r.id, `${r.titulo} (era ${r.status_anterior})`);
+    res.json({ ok: true, ...r });
+  }));
+  app.post('/academy/api/admin/produtos/:id/restaurar', ...ADM, h((req, res) => {
+    const p = quarentena.restaurar(req.params.id, { admin: true });
+    aud(req, 'produto.restaurar', 'products', p.id, `${p.titulo} (voltou a ${p.status})`);
+    res.json({ ok: true, produto: p });
+  }));
   app.post('/academy/api/admin/produtos/:id/matricular', ...ADM, h((req, res) => {
+    if ((ct.Produtos.obter(req.params.id) || {}).status === 'excluido') throw new Error('Este curso está na quarentena.');
     const id = ct.Matriculas.criar(req.params.id, s((req.body || {}).email, 120), 'admin:' + req.usuario.id, 'cortesia');
     aud(req, 'matricula.cortesia', 'enrollments', id, s((req.body || {}).email, 120));
     res.json({ ok: true, id });

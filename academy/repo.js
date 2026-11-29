@@ -346,7 +346,7 @@ const Dashboard = {
       afiliados_aprovados: c("SELECT COUNT(*) n FROM affiliate_profiles WHERE status = 'aprovado'"),
       perfis_em_analise: c("SELECT COUNT(*) n FROM producer_profiles WHERE status = 'em_analise'") + c("SELECT COUNT(*) n FROM affiliate_profiles WHERE status = 'em_analise'"),
       leads_novos: c("SELECT COUNT(*) n FROM leads WHERE status = 'novo'"),
-      produtos: c("SELECT COUNT(*) n FROM products WHERE status NOT IN ('removido')"),
+      produtos: c("SELECT COUNT(*) n FROM products WHERE status NOT IN ('removido', 'excluido')"),
       produtos_em_revisao: c("SELECT COUNT(*) n FROM products WHERE status = 'em_revisao'"),
       cursos_publicados: c("SELECT COUNT(*) n FROM products WHERE status = 'publicado'"),
       matriculas_ativas: c("SELECT COUNT(*) n FROM enrollments WHERE status = 'ativa'"),
@@ -365,7 +365,7 @@ const Dashboard = {
   produtor(userId) {
     const c = (sql, ...a) => (db.prepare(sql).get(...a) || { n: 0 }).n;
     return {
-      produtos: c("SELECT COUNT(*) n FROM products WHERE producer_id = ? AND status != 'removido'", userId),
+      produtos: c("SELECT COUNT(*) n FROM products WHERE producer_id = ? AND status NOT IN ('removido', 'excluido')", userId),
       publicados: c("SELECT COUNT(*) n FROM products WHERE producer_id = ? AND status = 'publicado'", userId),
       alunos: c("SELECT COUNT(DISTINCT e.user_id) n FROM enrollments e JOIN products p ON p.id = e.product_id WHERE p.producer_id = ? AND e.status = 'ativa'", userId),
       vendas_mes_centavos: (db.prepare("SELECT COALESCE(SUM(liquido_produtor_centavos),0) v FROM orders WHERE producer_id = ? AND status = 'paga' AND pago_em >= ?")

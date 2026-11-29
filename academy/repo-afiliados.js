@@ -45,7 +45,7 @@ const Links = {
       (SELECT COUNT(*) FROM affiliate_clicks c WHERE c.link_id = l.id) AS cliques,
       (SELECT COUNT(*) FROM commissions m WHERE m.affiliate_user_id = l.affiliate_user_id AND m.product_id = l.product_id AND m.status != 'cancelada') AS conversoes
       FROM affiliate_links l JOIN products p ON p.id = l.product_id
-      WHERE l.affiliate_user_id = ? ORDER BY l.criado_em DESC`).all(userId);
+      WHERE l.affiliate_user_id = ? AND p.status != 'excluido' ORDER BY l.criado_em DESC`).all(userId);
   },
   registrarClique(codigo, ip) {
     const l = this.porCodigo(codigo);

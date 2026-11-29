@@ -163,7 +163,8 @@ async function webhookSaida(evento, dados) {
 async function processarPedidosAbandonados(base) {
   const agora = Date.now();
   const pendentes = db.prepare(`SELECT * FROM orders WHERE status = 'pendente' AND tipo = 'avulsa'
-    AND lembrete_em = '' AND valor_centavos > 0`).all()
+    AND lembrete_em = '' AND valor_centavos > 0
+    AND product_id NOT IN (SELECT id FROM products WHERE status = 'excluido')`).all() // não se cobra curso em quarentena
     .filter(o => {
       const idade = agora - new Date(o.criado_em).getTime();
       return idade > 3600e3 && idade < 48 * 3600e3;

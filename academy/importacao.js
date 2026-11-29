@@ -219,7 +219,7 @@ async function importarCurso(dados = {}, { garantirProdutor = false, quem = 'imp
     if (!s(p0.titulo, 160)) throw new Error('Informe o título do produto (ou o "id" de um produto que já existe).');
     validarModulos(dados.modulos); // curso NOVO nasce com grade
   } else {
-    if (['suspenso', 'removido'].includes(produto.status) && (capa || Object.keys(edicao).length)) {
+    if (['suspenso', 'removido', 'excluido'].includes(produto.status) && (capa || Object.keys(edicao).length)) {
       throw new Error('Produto suspenso/removido não pode ser editado.');
     }
     // produto que JÁ existe: "modulos" é opcional — dá para trocar só a capa ou só um campo

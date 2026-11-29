@@ -94,7 +94,9 @@ function biblioteca(usuario, formato = 'express') {
     if (!acesso.has(pid)) acesso.set(pid, ct.temAcesso(usuario.id, pid) || usuario.id === producerId || ehAdmin(usuario));
     return acesso.get(pid);
   };
-  return linhas.filter(l => l.status === 'publicado' || pode(l.product_id, l.producer_id)).map(l => {
+  // curso em quarentena só aparece na biblioteca Express de quem já era aluno dele
+  return linhas.filter(l => l.status === 'excluido' ? ct.temAcesso(usuario.id, l.product_id)
+    : l.status === 'publicado' || pode(l.product_id, l.producer_id)).map(l => {
     const liberada = pode(l.product_id, l.producer_id) || !!l.gratuita;
     return { id: l.id, titulo: l.titulo, tipo: l.tipo, duracao_seg: l.duracao_seg, produto_id: l.product_id, produto: l.produto, slug: l.slug,
       modulo: l.modulo, liberada, resumo: liberada ? s(l.conteudo, 280) : '', passos: liberada ? j.parse(l.passos, []).length : 0 };
@@ -167,12 +169,13 @@ function montarTrilha(t, usuario) {
   const itens = db.prepare('SELECT * FROM trilha_itens WHERE trilha_id = ? ORDER BY ordem').all(t.id).map(x => {
     if (!x.product_id) return { status: 'em_breve', titulo: x.titulo, descricao: x.descricao };
     const p = ct.Produtos.obter(x.product_id);
+    if (p && p.status === 'excluido') return null; // excluído não aparece nem como "em breve"
     if (!p || p.status !== 'publicado') return { status: 'em_breve', titulo: p ? p.titulo : x.titulo, descricao: x.descricao };
     const acesso = usuario ? ct.temAcesso(usuario.id, p.id) : false;
     const prog = acesso ? ct.Progresso.doProduto(usuario.id, p.id) : null;
     return { status: 'disponivel', produto_id: p.id, titulo: p.titulo, subtitulo: p.subtitulo, slug: p.slug, descricao: x.descricao || p.descricao_curta,
       capa_media_id: p.capa_media_id, preco_centavos: p.preco_promo_centavos || p.preco_centavos, acesso, progresso_pct: prog ? prog.pct : null };
-  });
+  }).filter(Boolean);
   let clube = null;
   if (t.clube_product_id) {
     const c = ct.Produtos.obter(t.clube_product_id);

@@ -617,7 +617,7 @@
 
   function prCapa(p) { return p.capa_media_id ? 'background-image:url(/academy/api/media/' + esc(p.capa_media_id) + ')' : ''; }
   function prStatus(p) {
-    var rot = { rascunho: 'rascunho', em_revisao: 'em revisão', aprovado: 'aprovado', publicado: 'publicado', pausado: 'pausado', rejeitado: 'rejeitado', suspenso: 'suspenso', removido: 'removido' };
+    var rot = { rascunho: 'rascunho', em_revisao: 'em revisão', aprovado: 'aprovado', publicado: 'publicado', pausado: 'pausado', rejeitado: 'rejeitado', suspenso: 'suspenso', removido: 'removido', excluido: 'excluído' };
     return '<span class="pr-st ' + esc(p.status) + '">' + esc(rot[p.status] || p.status) + '</span>';
   }
 
@@ -664,6 +664,7 @@
           '<p class="al-sub">Crie o primeiro produto: ele nasce em rascunho e só vai ao ar quando você publicar.</p>' +
           '<p style="margin-top:14px"><button class="al-bt" id="b-novo2">' + prIco('mais', 17) + ' Criar o primeiro produto</button></p></div>';
 
+      h += '<div id="pr-quarentena"></div>';
       h += '<div class="al-secao"><h3>Vendas recentes</h3><span class="al-fino">valor cheio e o seu líquido, já sem a comissão</span></div>' +
         '<div class="al-caixa" style="padding:6px 8px"><div id="pd-vendas"><p class="al-sub" style="padding:14px">Carregando…</p></div></div></div>';
       setView(h);
@@ -682,6 +683,7 @@
       Array.prototype.forEach.call(document.querySelectorAll('[data-abre]'), function (b) {
         b.onclick = function () { vProduto(b.getAttribute('data-abre')); };
       });
+      pintarQuarentena();
       api('GET', '/produtor/vendas').then(function (dv) {
         el('pd-vendas').innerHTML = dv.vendas.length
           ? '<table class="pr-tab"><tr><th>Produto</th><th>Comprador</th><th>Valor</th><th>Seu líquido</th><th>Status</th><th>Data</th></tr>' + dv.vendas.map(function (o) {
@@ -691,6 +693,70 @@
           : '<p class="al-sub" style="padding:14px">Nenhuma venda ainda. Publique o produto e divulgue a página dele — o link fica no cartão, em “Ver página”.</p>';
       }).catch(function (e) { el('pd-vendas').innerHTML = '<p class="erro">' + esc(e.message) + '</p>'; });
     }).catch(erroBox);
+  }
+
+  // ---- QUARENTENA: cursos excluídos, com a data limite de cada um ----
+  function pintarQuarentena() {
+    api('GET', '/produtor/quarentena').then(function (d) {
+      var box = el('pr-quarentena');
+      if (!box || !d.produtos.length) return;
+      box.innerHTML = secaoHTML('caixa', 'Quarentena (' + d.produtos.length + ')', 'excluídos: fora da vitrine, nada foi apagado',
+        '<p class="al-sub" style="margin-bottom:10px">Você tem ' + d.dias + ' dias para restaurar. Depois disso o conteúdo continua guardado, mas só a plataforma restaura.</p>' +
+        '<table class="pr-tab"><tr><th>Curso</th><th>Excluído em</th><th>Restaurar até</th><th>Alunos</th><th></th></tr>' +
+        d.produtos.map(function (p) {
+          return '<tr><td>' + esc(p.titulo) + '</td><td>' + dt(p.excluido_em) + '</td><td><b>' + dt(p.restaurar_ate) + '</b><br><span class="al-fino">' +
+            (p.expirado ? 'prazo vencido' : p.excluido_por === 'admin' ? 'excluído pela plataforma' : 'faltam ' + p.dias_restantes + (p.dias_restantes === 1 ? ' dia' : ' dias')) +
+            '</span></td><td>' + p.matriculados + '</td><td>' +
+            (p.pode_restaurar ? '<button class="al-bt peq" style="white-space:nowrap" data-restaura="' + esc(p.id) + '">♻️ Restaurar</button>' : '<span class="al-fino">fale com o suporte</span>') +
+            '</td></tr>';
+        }).join('') + '</table><span id="qt-msg" class="erro"></span>');
+      Array.prototype.forEach.call(box.querySelectorAll('[data-restaura]'), function (b) {
+        b.onclick = function () {
+          var id = b.getAttribute('data-restaura');
+          var p = d.produtos.filter(function (x) { return x.id === id; })[0];
+          if (!window.confirm('Restaurar “' + p.titulo + '”? Ele volta como estava' +
+            (p.excluido_status === 'publicado' ? ' — PUBLICADO, ou seja, à venda na vitrine na mesma hora.' : '.'))) return;
+          b.disabled = true;
+          api('POST', '/produtor/quarentena/' + id + '/restaurar').then(function () { vProdutor(); })
+            .catch(function (e) { b.disabled = false; falha('qt-msg', e); });
+        };
+      });
+    }).catch(function (e) { var box = el('pr-quarentena'); if (box) box.innerHTML = '<p class="erro">Quarentena: ' + esc(e.message) + '</p>'; });
+  }
+
+  // Qual curso é este: há duplicatas com nome parecido com o do original, e só o título não distingue.
+  function fichaExclusao(p, d) {
+    var mods = d.estrutura || [], aulas = mods.reduce(function (n, m) { return n + m.aulas.length; }, 0);
+    var v = d.vinculos || {};
+    var num = function (n, um, varios) { return n + ' ' + (n === 1 ? um : varios); };
+    var linha = function (rot, valor) { return '<div><span class="al-fino">' + rot + ':</span> <b>' + valor + '</b></div>'; };
+    return (p.status === 'publicado' || p.status === 'pausado'
+        ? '<p style="margin:8px 0;color:#B91C1C"><b>ATENÇÃO: este curso está ' + (p.status === 'publicado' ? 'PUBLICADO e à venda' : 'na vitrine (em breve)') +
+          '. Se a intenção era apagar uma cópia, confira se é este mesmo.</b></p>' : '') +
+      '<div style="margin:8px 0">' + linha('Status', prStatus(p)) +
+      linha('Conteúdo', num(mods.length, 'módulo', 'módulos') + ', ' + num(aulas, 'aula', 'aulas')) +
+      linha('Alunos matriculados', v.matriculados || 0) + linha('Compras pagas', v.compras || 0) +
+      linha('Preço', p.preco_centavos ? brl(p.preco_centavos) : 'Grátis') +
+      linha('Criado em', dt(p.criado_em)) + linha('Código', esc(p.id)) + '</div>';
+  }
+
+  // ---- EXCLUIR: o alerta diz o que acontece e só libera com o nome digitado ----
+  function ligarExclusao(p, v) {
+    var abre = el('b-excluir'), cx = el('x-box'), nome = el('x-nome'), ok = el('x-ok');
+    var igual = function (t) { return String(t).normalize('NFC').replace(/\s+/g, ' ').trim().toLowerCase(); };
+    abre.onclick = function () {
+      cx.style.display = '';
+      cx.scrollIntoView({ block: 'center' });
+      nome.focus();
+    };
+    el('x-nao').onclick = function () { cx.style.display = 'none'; nome.value = ''; ok.disabled = true; };
+    nome.oninput = function () { ok.disabled = igual(nome.value) !== igual(p.titulo); };
+    ok.onclick = function () {
+      ok.disabled = true;
+      api('POST', '/produtor/produtos/' + p.id + '/excluir', { confirmacao: nome.value })
+        .then(function () { vProdutor(); })
+        .catch(function (e) { ok.disabled = false; falha('x-msg', e); });
+    };
   }
 
   function upload(inputEl) { // lê o <input type=file> e sobe via base64; retorna Promise<media_id>
@@ -940,7 +1006,21 @@
         '<p class="al-sub" style="margin-top:6px">' + prStatus(p) +
         (p.status === 'publicado' ? ' · <a href="/academy/cursos/' + esc(p.slug) + '" target="_blank" rel="noopener">ver a página pública →</a>' : '') + '</p></div>' +
         '<div style="display:flex;gap:9px;flex-wrap:wrap">' +
-        acoes.map(function (a) { return '<button class="al-bt" data-st="' + a[0] + '">' + a[1] + '</button>'; }).join('') + '</div></div>' +
+        acoes.map(function (a) { return '<button class="al-bt" data-st="' + a[0] + '">' + a[1] + '</button>'; }).join('') +
+        '<button class="al-bt fan" id="b-excluir" style="color:#B91C1C;border-color:#FCA5A5">🗑️ Excluir ' + (p.tipo === 'curso' ? 'curso' : 'produto') + '</button></div></div>' +
+        '<div id="x-box" class="aviso" role="alertdialog" aria-labelledby="x-tit" style="display:none;border:2px solid #DC2626;background:#FEF2F2">' +
+          '<b id="x-tit">⚠️ Excluir “' + esc(p.titulo) + '”?</b>' +
+          fichaExclusao(p, d) +
+          '<p style="margin:8px 0">Ele sai da vitrine, da busca e das suas listas, e fica <b>30 dias em quarentena</b>, onde dá para restaurar. Nada é apagado.' +
+          (d.vinculos && d.vinculos.matriculados
+            ? ' <b>' + d.vinculos.matriculados + (d.vinculos.matriculados === 1 ? ' aluno matriculado continua' : ' alunos matriculados continuam') + ' com acesso</b>' +
+              (d.vinculos.compras ? ' (' + d.vinculos.compras + (d.vinculos.compras === 1 ? ' compra paga' : ' compras pagas') + ')' : '') + '.'
+            : ' Ninguém está matriculado.') + '</p>' +
+          '<label for="x-nome">Para confirmar, digite o nome: <b>' + esc(p.titulo) + '</b></label>' +
+          '<input id="x-nome" autocomplete="off" style="max-width:520px;display:block">' +
+          '<div style="display:flex;gap:9px;flex-wrap:wrap;margin-top:8px">' +
+            '<button class="al-bt" id="x-ok" style="background:#B91C1C;color:#fff" disabled>Excluir e mandar para a quarentena</button>' +
+            '<button class="al-bt fan" id="x-nao">Cancelar</button></div><span id="x-msg" class="erro"></span></div>' +
         (p.status === 'rejeitado' && p.motivo_status ? '<div class="aviso">Motivo da rejeição: ' + esc(p.motivo_status) + '</div>' : '') +
         checklistRevisao(p, d.estrutura);
 
@@ -1069,6 +1149,7 @@
 
       setView(html);
       el('b-volta').onclick = function (e) { e.preventDefault(); vProdutor(); };
+      ligarExclusao(p, d);
       // áreas: chips que ligam e desligam (o produto pode estar em mais de uma)
       Array.prototype.forEach.call(document.querySelectorAll('#e-areas .pr-chip[data-cat]'), function (b) {
         b.onclick = function () { b.classList.toggle('on'); };

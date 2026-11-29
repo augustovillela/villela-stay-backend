@@ -27,7 +27,7 @@ function registrarRotasEstudo(app, { requireUsuario, requirePapel }) {
   const AL = [requireUsuario, requirePapel('aluno')];
   const produto = (req) => {
     const p = ct.Produtos.obter(s(req.params.productId, 40));
-    if (!p || ['suspenso', 'removido'].includes(p.status)) { const e = new Error('Curso não encontrado.'); e.status = 404; throw e; }
+    if (ct.foraDoAr(p, req.usuario.id)) { const e = new Error('Curso não encontrado.'); e.status = 404; throw e; }
     return p;
   };
   const semCache = (res) => res.setHeader('Cache-Control', 'no-store');

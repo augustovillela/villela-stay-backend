@@ -16,7 +16,7 @@ const ACAD = {
 
   async abrir() { ACAD.render(); },
   abas() {
-    return [['painel', '📊 Painel'], ['aprovacoes', '✅ Aprovações'], ['pedidos', '🧾 Pedidos'],
+    return [['painel', '📊 Painel'], ['aprovacoes', '✅ Aprovações'], ['quarentena', '🗑️ Quarentena'], ['pedidos', '🧾 Pedidos'],
       ['assinaturas', '🔁 Assinaturas'], ['comissoes', '💸 Comissões'], ['tickets', '🎧 Suporte'],
       ['moderacao', '🚩 Moderação'], ['leads', '📩 Leads'], ['ia', '🤖 Créditos de IA'], ['config', '⚙️ Config'], ['logs', '📜 Logs']];
   },
@@ -30,7 +30,7 @@ const ACAD = {
   body() { return document.getElementById('acad-body'); },
   async pintar() {
     try {
-      await ({ painel: ACAD.vPainel, aprovacoes: ACAD.vAprovacoes, pedidos: ACAD.vPedidos, assinaturas: ACAD.vAssinaturas,
+      await ({ painel: ACAD.vPainel, aprovacoes: ACAD.vAprovacoes, quarentena: ACAD.vQuarentena, pedidos: ACAD.vPedidos, assinaturas: ACAD.vAssinaturas,
         comissoes: ACAD.vComissoes, tickets: ACAD.vTickets, moderacao: ACAD.vModeracao, leads: ACAD.vLeads,
         ia: ACAD.vIA, config: ACAD.vConfig, logs: ACAD.vLogs }[ACAD.tab])();
     } catch (e) { ACAD.body().innerHTML = `<div class="card">Erro: ${esc(e.message)}</div>`; }
@@ -78,6 +78,22 @@ const ACAD = {
   async decidirProduto(id, status) {
     const motivo = status === 'rejeitado' ? (prompt('Motivo da rejeição (o produtor vê):') || '') : '';
     try { await ACAD.api('POST', `/produtos/${id}/decidir`, { status, motivo }); ACAD.vAprovacoes(); } catch (e) { alert(e.message); }
+  },
+
+  // -------------------------------------------------------- QUARENTENA (cursos excluídos)
+  async vQuarentena() {
+    const { dias, produtos } = await ACAD.api('GET', '/quarentena');
+    ACAD.body().innerHTML = `<div class="card"><h3>🗑️ Cursos em quarentena</h3>
+      <p class="sub">Excluir tira da vitrine sem apagar nada; quem já era aluno mantém o acesso. O produtor restaura em até ${dias} dias; depois disso, só por aqui.</p>
+      ${produtos.length ? tabela(['Produto', 'Produtor', 'Excluído em', 'Prazo do produtor', 'Era', 'Alunos', ''], produtos.map(p => [
+        esc(p.titulo), esc(p.produtor_nome), ACAD.dt(p.excluido_em),
+        ACAD.dt(p.restaurar_ate) + (p.expirado ? ' (vencido)' : ''), ACAD.chip(p.excluido_status), p.matriculados,
+        `<button class="btn peq" onclick="ACAD.restaurar('${p.id}','${p.excluido_status === 'publicado' ? 1 : 0}')">♻️ Restaurar</button>`,
+      ])) : '<p class="vazio">Nenhum curso em quarentena.</p>'}</div>`;
+  },
+  async restaurar(id, volta) {
+    if (!confirm('Restaurar este curso como estava?' + (volta === '1' ? ' Ele volta PUBLICADO, à venda na vitrine.' : ''))) return;
+    try { await ACAD.api('POST', `/produtos/${id}/restaurar`); ACAD.vQuarentena(); } catch (e) { alert(e.message); }
   },
 
   // -------------------------------------------------------- PEDIDOS

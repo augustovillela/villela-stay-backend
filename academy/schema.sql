@@ -205,7 +205,7 @@ CREATE TABLE IF NOT EXISTS products (
   preco_centavos  INTEGER DEFAULT 0,
   preco_promo_centavos INTEGER DEFAULT 0,  -- 0 = sem promoção
   garantia_dias   INTEGER DEFAULT 7,
-  status          TEXT DEFAULT 'rascunho', -- rascunho|em_revisao|aprovado|rejeitado|publicado|pausado|suspenso|removido
+  status          TEXT DEFAULT 'rascunho', -- rascunho|em_revisao|aprovado|rejeitado|publicado|pausado|suspenso|removido|excluido (quarentena)
   motivo_status   TEXT DEFAULT '',
   tags            TEXT DEFAULT '[]',       -- JSON
   config          TEXT DEFAULT '{}',       -- JSON: {liberacao:'imediata'} (progressiva/por_data = F6+)

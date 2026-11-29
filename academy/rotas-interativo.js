@@ -21,15 +21,15 @@ const escHtml = (t) => String(t == null ? '' : t).replace(/[&<>"']/g, c => ({ '&
 
 function registrarRotasInterativo(app, { requireUsuario, requirePapel }) {
   const AL = [requireUsuario, requirePapel('aluno')];
-  const produtoVisivel = (id) => {
+  const produtoVisivel = (id, userId) => {
     const p = ct.Produtos.obter(s(id, 40));
-    return p && !['suspenso', 'removido'].includes(p.status) ? p : null;
+    return ct.foraDoAr(p, userId) ? null : p;
   };
 
   // ---- TUTOR VILLELA ----
   app.post('/academy/api/aluno/tutor/perguntar', ...AL, h(async (req, res) => {
     const b = req.body || {};
-    const p = produtoVisivel(b.product_id);
+    const p = produtoVisivel(b.product_id, req.usuario.id);
     if (!p) return res.status(404).json({ erro: 'Curso não encontrado.' });
     const pergunta = s(b.pergunta, 1200);
     if (pergunta.length < 3) return res.status(400).json({ erro: 'Escreva a sua pergunta.' });
@@ -71,7 +71,7 @@ function registrarRotasInterativo(app, { requireUsuario, requirePapel }) {
     });
   }));
   app.get('/academy/api/aluno/tutor/:productId/conversa', ...AL, h((req, res) => {
-    const p = produtoVisivel(req.params.productId);
+    const p = produtoVisivel(req.params.productId, req.usuario.id);
     if (!p) return res.status(404).json({ erro: 'Curso não encontrado.' });
     // (réplica de 11/10/2026, R2-B7) a conversa é de quem tem o curso — ou de quem está na degustação de um curso com
     // aula gratuita, que é quando a tela a pede. Sem uma coisa nem outra, 403: antes respondia 200 a qualquer conta.
@@ -82,7 +82,7 @@ function registrarRotasInterativo(app, { requireUsuario, requirePapel }) {
 
   // ---- resumo para o estúdio montar as abas ----
   app.get('/academy/api/aluno/cursos/:productId/interativo', ...AL, h((req, res) => {
-    const p = produtoVisivel(req.params.productId);
+    const p = produtoVisivel(req.params.productId, req.usuario.id);
     if (!p) return res.status(404).json({ erro: 'Curso não encontrado.' });
     res.json(it.resumoParaAluno(req.usuario, p));
   }));
@@ -111,7 +111,7 @@ function registrarRotasInterativo(app, { requireUsuario, requirePapel }) {
   }));
   // o caderno do curso inteiro, preenchido, pronto para imprimir ou salvar em PDF
   app.get('/academy/aluno/caderno/:productId', ...AL, h((req, res) => {
-    const p = produtoVisivel(req.params.productId);
+    const p = produtoVisivel(req.params.productId, req.usuario.id);
     if (!p) return res.status(404).send('Curso não encontrado.');
     const aulas = it.cadernoCompleto(req.usuario, p);
     res.setHeader('Cache-Control', 'no-store');
@@ -120,7 +120,7 @@ function registrarRotasInterativo(app, { requireUsuario, requirePapel }) {
 
   // ---- PROMPTS ----
   app.get('/academy/api/aluno/cursos/:productId/prompts', ...AL, h((req, res) => {
-    const p = produtoVisivel(req.params.productId);
+    const p = produtoVisivel(req.params.productId, req.usuario.id);
     if (!p) return res.status(404).json({ erro: 'Curso não encontrado.' });
     const lista = it.promptsParaAluno(req.usuario, p);
     if (!lista) return res.status(403).json({ erro: 'A biblioteca de prompts é para quem tem acesso ao curso.' });
