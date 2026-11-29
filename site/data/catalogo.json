@@ -1,5 +1,5 @@
 {
-  "coletadoEm": "2026-11-28T17:42:37.914Z",
+  "coletadoEm": "2026-11-29T05:47:22.720Z",
   "livros": [
     {
       "slug": "bandolim-brasileiro-do-zero-ao-avancado",
@@ -460,6 +460,14 @@
       "capa": "https://academia.villelastay.com.br/academy/capa/oDHHVDjOm_tp?v=p1Cmybjp6UF9",
       "preco": 12900,
       "url": "https://academia.villelastay.com.br/academy/cursos/a-segunda-onda-da-ia"
+    },
+    {
+      "slug": "grok-ai-na-pratica",
+      "titulo": "Grok AI na Prática",
+      "resumo": "25 videoaulas animadas, de cerca de 9 minutos, cada uma com o artigo da aula em PDF, com prompts e checklists, para usar o Grok com método no estudo, no trabalho e nos negócios, conferindo o que importa. Curso independente, baseado no livro do autor.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/gVYCD0sFbrYL?v=Gg9oqj2gOPko",
+      "preco": 8500,
+      "url": "https://academia.villelastay.com.br/academy/cursos/grok-ai-na-pratica"
     },
     {
       "slug": "teoria-musical-do-zero-ao-avancado",
