@@ -11650,7 +11650,7 @@ const elCardsHub = LANG !== 'pt' || !elArtigos.length ? '' : `
 // Série Serralheria e Solda na Prática (coleção Viver de Chácara). Card com a capa do curso.
 const slCardsHub = LANG !== 'pt' || !slArtigos.length ? '' : `
   <a class="blog-card blog-card-serie" href="/serralheria-e-solda-na-pratica/">
-    <div class="blog-card-img">${img('/blog-img/serralheria-e-solda-na-pratica-1.jpg', { alt: 'Capa de Serralheria e Solda na Prática, da coleção Viver de Chácara: o título em letras claras sobre fundo verde-escuro, ao lado de uma casa de campo com varanda, jardim e cerca', width: 1920, height: 1080, sizes: '(max-width: 640px) 100vw, 400px' })}</div>
+    <div class="blog-card-img">${img('/blog-img/serralheria-e-solda-na-pratica-1.jpg', { alt: 'Capa de Serralheria e Solda na Prática, da coleção Viver de Chácara: o título em letras claras sobre fundo verde-escuro, ao lado do desenho de um portão de ferro entre pilares, uma máscara de solda e uma prancheta de vistoria', width: 1920, height: 1080, sizes: '(max-width: 640px) 100vw, 400px' })}</div>
     <div class="blog-card-info">
       <span class="tema-tag tema-chatgpt">🔩 Série · Viver de Chácara</span>
       <h3>Serralheria e Solda na Prática</h3>
@@ -11662,7 +11662,7 @@ const slCardsHub = LANG !== 'pt' || !slArtigos.length ? '' : `
 // Série Marcenaria na Prática (coleção Viver de Chácara). Card com a capa do curso.
 const mrCardsHub = LANG !== 'pt' || !mrArtigos.length ? '' : `
   <a class="blog-card blog-card-serie" href="/marcenaria-na-pratica/">
-    <div class="blog-card-img">${img('/blog-img/marcenaria-na-pratica-1.jpg', { alt: 'Capa de Marcenaria na Prática, da coleção Viver de Chácara: o título em letras claras sobre fundo verde-escuro, ao lado de um deque com sofás de madeira e plantas', width: 1920, height: 1080, sizes: '(max-width: 640px) 100vw, 400px' })}</div>
+    <div class="blog-card-img">${img('/blog-img/marcenaria-na-pratica-1.jpg', { alt: 'Capa de Marcenaria na Prática, da coleção Viver de Chácara: o título em letras claras sobre fundo verde-escuro, ao lado do desenho de uma janela, uma prateleira, um projeto de peça com lápis, trena e esquadro', width: 1920, height: 1080, sizes: '(max-width: 640px) 100vw, 400px' })}</div>
     <div class="blog-card-info">
       <span class="tema-tag tema-chatgpt">🪚 Série · Viver de Chácara</span>
       <h3>Marcenaria na Prática</h3>
