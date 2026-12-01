@@ -1,0 +1,207 @@
+{
+ "titulo": "Serralheria e Solda na Prática",
+ "subtitulo": "Entender, inspecionar, planejar e contratar o metal da chácara",
+ "total": 25,
+ "aulas": [
+  {
+   "n": 1,
+   "titulo": "O metal da chácara",
+   "sub": "Enxergar o metal como peças, saber o que falta perguntar e abrir o caderno do metal.",
+   "capitulos": "Capítulo 1 (inteiro) e elementos iniciais",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "titulo": "Segurança, limites e quando parar",
+   "sub": "As três colunas, os dez casos de pare e chame, os perigos da peça e o começo do socorro.",
+   "capitulos": "Capítulo 2 (as três colunas, quem não faz, pare e chame, perigos da peça, socorro)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "titulo": "Fogo, fumos e olhos: por que a solda pede respeito",
+   "sub": "O risco da solda não fica só em quem solda: o que o dono precisa saber antes do dia.",
+   "capitulos": "Capítulo 2 (os perigos da solda, chumbo na tinta antiga, olhos depois do arco)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 4,
+   "titulo": "Material e perfil: descobrir e registrar",
+   "sub": "Saber de que a peça é feita por nota, etiqueta ou pergunta, e descrever a forma do pedaço.",
+   "capitulos": "Capítulo 3 (descobrir sem adivinhar, três nomes, o exemplo, a forma do pedaço, registros)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "titulo": "Parafuso, rebite e solda: as uniões",
+   "sub": "Reconhecer a união para descrever a peça e contratar, nunca para concluir que ela está firme.",
+   "capitulos": "Capítulo 3 (as três uniões, o quadro de reconhecimento, erros comuns)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "titulo": "Ferramentas de bancada e proteção",
+   "sub": "Chamar cada coisa pelo nome, ver o que dá para ver com ela parada, guardar e registrar.",
+   "capitulos": "Capítulo 4 (os três grupos, nomes, onde guardar, proteção, garantia, inventário)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 7,
+   "titulo": "Máquinas: o que cada uma faz e quem opera",
+   "sub": "Esmerilhadeira, policorte e máquina de solda: por que são do contratado e o que perguntar a ele.",
+   "capitulos": "Capítulo 4 (máquina de disco, máquina de solda, máquina guardada)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 8,
+   "titulo": "Portões e porteiras",
+   "sub": "Inspecionar um portão só olhando, de longe, sem mover nada suspeito, e saber quem chamar.",
+   "capitulos": "Capítulo 5 (portões e porteiras); capítulo 2 (pare e chame, esmagamento); capítulo 1 (rede aérea)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "titulo": "Grades, corrimãos e suportes",
+   "sub": "O que protege de queda se olha e se chama; não se testa. O que ver do chão e quem resolve.",
+   "capitulos": "Capítulo 5 (grades, corrimãos, suportes, esquadrias, cercas e abrigos, selos dos reparos); capítulo 2 (queda)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 10,
+   "titulo": "O caderno do metal",
+   "sub": "A ficha de doze campos, o roteiro de nove itens, as três marcas e a folha-índice.",
+   "capitulos": "Capítulo 5 (o caderno, a ficha, o roteiro de inspeção do chão, marcas, fotos, folha-índice)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "titulo": "Medir e conferir o esquadro",
+   "sub": "Medir é registrar: lados primeiro, diagonais depois, e um número que outra pessoa entenda.",
+   "capitulos": "Capítulo 6 (de “Antes de começar” até “Quanto deve dar a diagonal”)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 12,
+   "titulo": "Desenho e lista de corte",
+   "sub": "Um desenho que se lê sem você por perto, com cotas, letras para o que falta e a lista de corte.",
+   "capitulos": "Capítulo 6 (de “O desenho à mão” até “Quando a peça não é de estudo”)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "titulo": "Prender e serrar: o que decidir antes",
+   "sub": "As sete condições, o lugar, quem não faz e as recusas: a decisão vem antes da ferramenta.",
+   "capitulos": "Capítulo 7 (abertura, sete condições, quem não faz, o lugar; recusas); capítulo 4 (morsa e arco de serra)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "titulo": "Rebarba e borda: o que conferir",
+   "sub": "Borda se confere com os olhos, nunca com o dedo: o que anotar, comparar e recusar.",
+   "capitulos": "Capítulo 7 (o que não se lima, depois do corte); capítulos 4, 2, 6 e 11 (rebarba, corte, chumbo, recusa)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "titulo": "Furos: o que decidir e o que conferir",
+   "sub": "Furo só se discute em peça solta e presa, e o manual da máquina vem antes de tudo.",
+   "capitulos": "Capítulo 7 (furar: composição, limites, depois do furo); capítulo 4 (furadeira e manual); capítulo 2",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 16,
+   "titulo": "Parafuso e rebite: o que reconhecer e pedir",
+   "sub": "Na peça instalada você nota e registra; quem mexe é o contratado. E a lista de ferragem.",
+   "capitulos": "Capítulo 7 (parafusar e rebitar: o que são e limites); capítulo 3 (uniões); capítulo 6 (ferragem)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 17,
+   "titulo": "O quadro de estudo: o que conferir",
+   "sub": "Registrar um quadro torto com honestidade vale mais que dizer que ficou bom.",
+   "capitulos": "Capítulo 7 (o quadro de estudo, conferir, fora da bancada); capítulo 11 (entrega C); capítulo 6",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 18,
+   "titulo": "Os processos de solda",
+   "sub": "Você anota o nome do processo; quem escolhe é o profissional. As palavras e os riscos.",
+   "capitulos": "Capítulo 8 (aviso, processos, eletrodo revestido, por que pede respeito); capítulo 3 (solda)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 19,
+   "titulo": "O local preparado: o que exigir",
+   "sub": "O lugar da solda se combina antes, por escrito: oito exigências, o durante e o depois.",
+   "capitulos": "Capítulo 8 (a norma como referência, o que exigir antes, durante e depois, serviço no campo)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 20,
+   "titulo": "O equipamento do soldador",
+   "sub": "Reconhecer o que o soldador usa para exigir dele, não para vestir, e saber quando adiar.",
+   "capitulos": "Capítulo 8 (o que o soldador usa, os olhos, quem vai soldar); capítulo 2 (olhos)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 21,
+   "titulo": "Olhar uma solda: o que se vê e o que não se vê",
+   "sub": "Não ver defeito não prova resistência: quando olhar, os seis sinais e o que escrever.",
+   "capitulos": "Capítulo 8 (olhar uma solda, o que o olhar não vê, se você viu, a ficha); capítulo 2 (pare e chame)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 22,
+   "titulo": "Ferrugem: onde olhar e quando chamar",
+   "sub": "A ferrugem como sinal a registrar: os dois nomes, três lugares para olhar e o que muda a pressa.",
+   "capitulos": "Capítulo 9 (ferrugem como sinal, onde olhar, sinais que mudam a pressa); capítulo 2 (chumbo)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "titulo": "Calendário de conservação",
+   "sub": "Cada linha diz o que olhar, quando, quem e de onde veio o prazo.",
+   "capitulos": "Capítulo 9 (o guia de edificações, o que ele não cobre, o calendário, como contar os prazos)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 24,
+   "titulo": "Contratar e receber",
+   "sub": "O mesmo pedido para todos, comparação antes do total e recebimento com o serviço parado.",
+   "capitulos": "Capítulo 10 (inteiro)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 25,
+   "titulo": "Projeto integrador",
+   "sub": "Um caderno do metal que outra pessoa entenda, com o desenho, a lista de corte e a rubrica.",
+   "capitulos": "Capítulo 11 (projeto integrador, antes de entregar, rubrica, para onde seguir); elementos finais",
+   "gravada": true,
+   "tem_artigo": true
+  }
+ ]
+}

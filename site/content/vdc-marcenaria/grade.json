@@ -1,0 +1,207 @@
+{
+ "titulo": "Marcenaria na Prática",
+ "subtitulo": "Entender a madeira da chácara, reconhecer riscos, planejar no papel, contratar e receber",
+ "total": 25,
+ "aulas": [
+  {
+   "n": 1,
+   "titulo": "A madeira da chácara",
+   "sub": "Cada peça de madeira tem lugar, função, história e alguém que responde por ela: o começo do caderno da madeira.",
+   "capitulos": "Elementos iniciais; capítulo 1 (A madeira como peça; Três caminhos; A Chácara-Modelo; O caderno da madeira)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "titulo": "Segurança, limites e quando parar",
+   "sub": "As três colunas, os nove casos de pare e chame, os perigos e o que fazer enquanto o socorro não chega.",
+   "capitulos": "Capítulo 2 (As três colunas; Pare e chame; Os perigos; Primeiros socorros); aviso dos elementos iniciais",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "titulo": "Maciça e chapas",
+   "sub": "Separar madeira maciça de chapa, ler os nomes de nota e etiqueta e perguntar sobre umidade antes de comprar.",
+   "capitulos": "Capítulo 3 (Duas famílias; Madeira maciça; Chapas; Maciça ou chapa para a estante?; Do material à pergunta certa)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 4,
+   "titulo": "Origem legal e madeira tratada",
+   "sub": "O que pedir na nota, o que perguntar sobre madeira tratada e o que não fazer quando ninguém sabe dizer o que é.",
+   "capitulos": "Capítulo 3 (Nota e origem; Madeira tratada; Restos); capítulo 2 (Motosserra e árvore); capítulo 10 (Árvore da propriedade e motosserra)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "titulo": "Cupim, umidade e peça que cede",
+   "sub": "Olhar do chão, reconhecer sinais de cupim, de fungo e de umidade, tirar as pessoas de perto e registrar para quem entende.",
+   "capitulos": "Capítulo 5 (Antes de olhar; Cupim, umidade e peça que cede; O que não fazer ao achar um sinal); capítulo 2 (Pare e chame)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "titulo": "Ferramentas manuais",
+   "sub": "Conhecer cada ferramenta pelo nome, olhar o estado, guardar e comprar só quando um serviço da lista pedir.",
+   "capitulos": "Capítulo 4 (O que fica de fora; Medir e marcar; Prender; O serrote; Apertar; Conferir a ferramenta; Guardar; inventário)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 7,
+   "titulo": "Furadeira, parafusadeira e lixadeira: o que conferir",
+   "sub": "Manual, história, cabo, plugue e proteção: o que olhar antes de comprar, aceitar emprestada ou deixar parada uma máquina.",
+   "capitulos": "Capítulo 4 (Máquina elétrica; Antes de tudo, o manual; Comprar, emprestar ou herdar; Energia); capítulo 2 (Quem não pratica)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 8,
+   "titulo": "Ferragens e colas: o que perguntar",
+   "sub": "Rótulo e ficha mandam: o que levar à loja, o que ler antes de pagar e o que anotar como resposta.",
+   "capitulos": "Capítulo 4 (Colas: o rótulo manda; Proteção; Guardar); capítulo 7 (Antes de escolher o parafuso; Primeiro, o rótulo)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "titulo": "O caderno da madeira",
+   "sub": "Doze campos por peça: o que se sabe, o que falta, quem resolve e quando olhar de novo.",
+   "capitulos": "Capítulo 5 (O caderno da madeira; Os campos da ficha; As peças do exemplo); capítulo 1 (O caderno da madeira); capítulo 3 (A ficha de um material)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 10,
+   "titulo": "Medir, esquadro e desenho",
+   "sub": "Um desenho em que cada número diz de quê, com letras no lugar do que ainda não se sabe.",
+   "capitulos": "Capítulo 6 (O que se pode planejar; O exemplo; Esquadro; Desenhar; Letras no lugar do que não se sabe); glossário",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "titulo": "Lista de corte e compra",
+   "sub": "As nove colunas, as contas da estante e as perguntas à loja, tudo por escrito antes de comprar.",
+   "capitulos": "Capítulo 6 (As contas; A perda de corte; A lista de corte; A lista da estante; O que pedir à loja; A bandeja)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 12,
+   "titulo": "O lugar de trabalho: o que decidir",
+   "sub": "Há lugar, não há ou está a informar: a decisão sobre onde e com quem, antes de pensar no serviço.",
+   "capitulos": "Capítulo 7 (Quem não faz; Onde se trabalha); capítulo 4 (a bancada); capítulo 2 (Fogo; Bicho na pilha); capítulo 6 (O plano numa folha); capítulo 1",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "titulo": "O serrote: limites e quem corta",
+   "sub": "Este curso não ensina a serrar: o que fica aqui é o risco, o pedido de corte e o que perguntar a quem vai cortar.",
+   "capitulos": "Capítulo 7 (Serrar com serrote, abertura e aviso; Quando chamar); capítulo 2 (O corte contratado; Amputação e corte); capítulo 6 (O que pedir à loja)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "titulo": "Furos: o que não se fura e quem fura",
+   "sub": "Parede, laje e chapa não se furam por conta do leitor: quando parar, quem faz e o que perguntar.",
+   "capitulos": "Capítulo 7 (Quando chamar); capítulo 2 (As três colunas; Pare e chame); capítulo 9 (Ancorar na parede); capítulo 10 (marcenaria do studio); capítulo 1",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "titulo": "Uniões: o que perguntar ao marceneiro",
+   "sub": "União que segura gente, ou que ninguém sabe fazer, não é sua: o que tirar de uso, o que levar e o que perguntar.",
+   "capitulos": "Capítulo 7 (Antes de escolher o parafuso; Quando chamar); capítulo 9 (Antes de decidir montar); capítulo 3; capítulo 2 (As três colunas); capítulo 4",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 16,
+   "titulo": "O que não se lixa",
+   "sub": "Pintura antiga, madeira tratada ou desconhecida e peça de valor: quatro situações em que a lixa não entra.",
+   "capitulos": "Capítulo 8 (Antes da lixa; A poeira; Quando chamar); capítulo 2 (Pare e chame; Poeira; Fogo; Chumbo); capítulo 3; capítulo 4",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 17,
+   "titulo": "Acabamento à base de água: o que ler e pedir",
+   "sub": "Base, uso, cuidados e cura: o que copiar da embalagem, perguntar ao fabricante e pedir por escrito antes de comprar.",
+   "capitulos": "Capítulo 8 (O que entra; Antes de abrir a lata; Secar não é curar; Quando chamar); capítulo 3; capítulo 4; capítulo 10",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 18,
+   "titulo": "O projeto e as peças",
+   "sub": "A estante baixa de chão no papel: sete peças, o que é conta, o que ainda é letra e quem informa cada coisa.",
+   "capitulos": "Capítulo 9 (O projeto e as peças; O que ainda é letra); capítulo 1 (A estante do depósito); capítulo 6 (Antes de desenhar; Desenhar; Letras)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 19,
+   "titulo": "As peças que chegam: o que conferir",
+   "sub": "Contar, medir com as peças paradas, comparar com o escrito, anotar e devolver à loja o que não confere.",
+   "capitulos": "Capítulo 6 (O que pedir à loja); capítulo 7 (O pedido; Quando chamar); capítulo 3; capítulo 9; capítulo 11 (gabarito do exercício 7)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 20,
+   "titulo": "A montagem: quando chamar o marceneiro",
+   "sub": "A montagem não é ensinada aqui: o que está em aberto, o que levar ao marceneiro e como decidir por escrito.",
+   "capitulos": "Capítulo 9 (Antes de decidir montar; Quem não faz; Quando chamar); capítulo 11 (gabarito 1); elementos iniciais; capítulo 10",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 21,
+   "titulo": "Antes do uso: ancoragem e limites",
+   "sub": "Um contratado ancora a estante antes do uso, e mesmo ancorada ela continua sem peso declarado.",
+   "capitulos": "Capítulo 9 (Ancorar na parede; Onde ela fica; Acabamento); capítulo 2 (Tombamento); capítulo 10 (Receber)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 22,
+   "titulo": "Conservar móveis e madeira ao tempo",
+   "sub": "Afastar o que faz mal à madeira, perceber cedo, registrar e saber o que é serviço contratado.",
+   "capitulos": "Capítulo 10 (Conservar; Os cuidados de base; A madeira que fica ao tempo); capítulo 2 (Quem recebe hóspede); capítulo 11 (gabarito 10)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "titulo": "O que é de carpinteiro: telhado, deque e pergolado",
+   "sub": "Onde há gente em cima ou embaixo, o dono afasta as pessoas, observa do chão, escreve e contrata.",
+   "capitulos": "Capítulo 2 (O que é de carpinteiro e de engenheiro); capítulo 5 (O que é de carpinteiro; O que pedir; Perguntas a quem combate cupim); capítulo 1",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 24,
+   "titulo": "Encomendar e receber",
+   "sub": "Escrever o que se quer receber, comparar propostas, combinar a conferência e reclamar por escrito se algo não conferir.",
+   "capitulos": "Capítulo 10 (Encomendar; Três encomendas; Receber; Se algo der errado; O que guardar; Erros comuns); capítulos 2, 3 e 8",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 25,
+   "titulo": "Projeto integrador",
+   "sub": "Fechar o caderno da madeira e a estante no papel, passar pela rubrica e saber para onde seguir.",
+   "capitulos": "Capítulo 11 (síntese; contas; Projeto integrador; Rubrica; Para onde seguir); elementos finais",
+   "gravada": true,
+   "tem_artigo": true
+  }
+ ]
+}

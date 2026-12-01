@@ -1,0 +1,372 @@
+{
+ "_nota": "Gerado por dados/cursos/vdc-serralheria/blog/serBL_figuras.py (posicao e figura aberta conferidas a mao). \"secao\" e \"apos\" ancoram o desenho no artigo; \"aberta\": true = camada publica.",
+ "_hub": [
+  "I-01",
+  "I-05",
+  "I-15",
+  "I-33",
+  "I-39"
+ ],
+ "01-o-metal-da-chacara": [
+  {
+   "id": "I-01",
+   "arq": "serralheria-e-solda-na-pratica-fig-01-01.webp",
+   "w": 1200,
+   "h": 605,
+   "legenda": "Três caminhos: o que se faz sentado à mesa, o que se confere num papel junto do profissional, ao longe da peça, e o que fica com quem é do ofício",
+   "aberta": true,
+   "secao": "Os três caminhos",
+   "apos": "O primeiro caminho é o seu: olhar do chão, registrar e planejar no pap"
+  },
+  {
+   "id": "I-02",
+   "arq": "serralheria-e-solda-na-pratica-fig-01-02.webp",
+   "w": 1200,
+   "h": 605,
+   "legenda": "A Chácara-Modelo vista de cima, sem escala, com as peças de metal de M1 a M8; material e estado estão a informar. A rede aérea junto ao portão de carros é um risco, e a planta não tem oficina. Não se aproxime de rede elétrica nem de fio caído",
+   "aberta": false,
+   "secao": "A Chácara-Modelo",
+   "apos": "A estrada de terra passa ao sul, junto a um muro. A casa tem a varanda"
+  },
+  {
+   "id": "I-03",
+   "arq": "serralheria-e-solda-na-pratica-fig-01-03.webp",
+   "w": 1200,
+   "h": 606,
+   "legenda": "O Caderno do metal com três fichas abertas: portão de carros e grade do depósito, com o material a informar, e porta do depósito, em alumínio branco. Cada ficha reserva o lugar da foto",
+   "aberta": false,
+   "secao": "O caderno do metal",
+   "apos": "O caderno pode ser de papel, uma pasta no celular ou os dois. Começa q"
+  }
+ ],
+ "02-seguranca-e-limites": [
+  {
+   "id": "I-04",
+   "arq": "serralheria-e-solda-na-pratica-fig-02-01.webp",
+   "w": 1200,
+   "h": 606,
+   "legenda": "As três colunas: você faz, você contrata, e o que só se fiscaliza ou consulta, em que ninguém da casa executa",
+   "aberta": false,
+   "secao": "As três colunas",
+   "apos": "Na primeira coluna você olha do chão, registra e planeja no papel, med"
+  },
+  {
+   "id": "I-05",
+   "arq": "serralheria-e-solda-na-pratica-fig-02-02.webp",
+   "w": 1200,
+   "h": 606,
+   "legenda": "Portão fechado e isolado a distância com cone e fita; o adulto chama pelo celular e leva a criança e o cachorro para o lado oposto. Ninguém toca no portão. Leitura — não execute: portão suspeito não se move",
+   "aberta": true,
+   "secao": "Pare e chame",
+   "apos": "Os casos vão da peça trincada, solta, torta ou furada de ferrugem ao p"
+  }
+ ],
+ "03-fogo-fumos-e-olhos": [
+  {
+   "id": "I-06",
+   "arq": "serralheria-e-solda-na-pratica-fig-02-03.webp",
+   "w": 1200,
+   "h": 606,
+   "legenda": "O quintal visto de cima: a área do soldador, vazia, com biombo e linha de isolamento, e as pessoas e o cachorro do outro lado da casa, sem linha de visão. Leitura — não execute: o serviço é do contratado e ninguém olha o arco",
+   "aberta": true,
+   "secao": "Olhos e pele",
+   "apos": "O arco da solda emite luz muito forte e radiação ultravioleta, que o o"
+  },
+  {
+   "id": "I-07",
+   "arq": "serralheria-e-solda-na-pratica-fig-02-04.webp",
+   "w": 1200,
+   "h": 606,
+   "legenda": "Tambor, botijão e tubo: sem saber o que guardaram, é proibido serrar, furar ou soldar. Não mexa: quem for chamado precisa saber o que o recipiente guardou",
+   "aberta": false,
+   "secao": "Explosão",
+   "apos": "Esses recipientes podem ter dentro resto ou vapor do que guardaram. A "
+  }
+ ],
+ "04-material-e-perfil": [
+  {
+   "id": "I-08",
+   "arq": "serralheria-e-solda-na-pratica-fig-03-01.webp",
+   "w": 1200,
+   "h": 606,
+   "legenda": "Onde procurar o material da peça: nota fiscal, manual, etiqueta e o contato de quem instalou. O que não se sabe fica como “a informar”, e nenhum teste é feito na peça",
+   "aberta": true,
+   "secao": "As três origens da resposta",
+   "apos": "Cor, brilho, peso na mão e hábito enganam. Escolher material para uma "
+  }
+ ],
+ "05-as-unioes": [
+  {
+   "id": "I-10",
+   "arq": "serralheria-e-solda-na-pratica-fig-03-02.webp",
+   "w": 1200,
+   "h": 606,
+   "legenda": "Três uniões de duas chapas, em corte: com parafuso, arruela e porca; com rebite; e com cordão de solda. Só os nomes das partes",
+   "aberta": true,
+   "secao": "O quadro de reconhecimento",
+   "apos": "Quando você vê, do chão, um parafuso com porca, escreva “união por par"
+  }
+ ],
+ "06-ferramentas-e-protecao": [
+  {
+   "id": "I-11",
+   "arq": "serralheria-e-solda-na-pratica-fig-04-01.webp",
+   "w": 1200,
+   "h": 606,
+   "legenda": "As ferramentas de bancada, cada uma com o seu nome, sem marca nem modelo. O desenho não é de uma oficina da Chácara-Modelo. Só os nomes: o curso não ensina a usar ferramenta",
+   "aberta": true,
+   "secao": "Os nomes",
+   "apos": "A trena é a fita graduada que se recolhe numa caixa. A régua é uma bar"
+  }
+ ],
+ "07-maquinas-e-quem-opera": [
+  {
+   "id": "I-12",
+   "arq": "serralheria-e-solda-na-pratica-fig-04-02.webp",
+   "w": 1200,
+   "h": 606,
+   "legenda": "Esmerilhadeira, desligada da tomada e com a capa de proteção indicada, e policorte parada: máquinas do contratado. Leitura — não execute: o curso não ensina a usar máquina",
+   "aberta": true,
+   "secao": "Os nomes das máquinas de disco",
+   "apos": "A esmerilhadeira é uma máquina portátil que gira um disco muito depres"
+  },
+  {
+   "id": "I-13",
+   "arq": "serralheria-e-solda-na-pratica-fig-04-03.webp",
+   "w": 1200,
+   "h": 606,
+   "legenda": "Quem usa o quê: o que é seu, só em peça solta, presa e sem carga; o que é do contratado; e o que só se consulta ou fiscaliza. O curso não ensina a usar ferramenta nem máquina",
+   "aberta": false,
+   "secao": "Um limite que não é provisório",
+   "apos": "É comum pensar que, depois de ver alguém usando, ou depois de praticar"
+  }
+ ],
+ "08-portoes-e-porteiras": [
+  {
+   "id": "I-15",
+   "arq": "serralheria-e-solda-na-pratica-fig-05-02.webp",
+   "w": 1200,
+   "h": 606,
+   "legenda": "Portão de correr e portão de abrir, genéricos, com os pontos de olhar numerados. Olhar de longe, sem mover; o tipo dos portões da Chácara-Modelo está a informar. Se o portão parecer suspeito, afaste as pessoas e chame",
+   "aberta": true,
+   "secao": "Trilho, batente, fio e motor",
+   "apos": "Se nenhuma pergunta preocupou, observe o trilho e anote areia, pedra o"
+  },
+  {
+   "id": "I-14",
+   "arq": "serralheria-e-solda-na-pratica-fig-05-01.webp",
+   "w": 1200,
+   "h": 599,
+   "legenda": "Seis sinais em detalhes genéricos, que não são peças da Chácara-Modelo: ferrugem superficial, com lasca e com furo, trinca, parafuso faltando e água parada no pé. Não toque: peça trincada, solta ou furada de ferrugem é caso de parar e chamar",
+   "aberta": false,
+   "secao": "Ferrugem e o que anotar",
+   "apos": "Superficial é mancha ou ponto com a peça aparentemente inteira; com la"
+  }
+ ],
+ "09-grades-corrimaos-e-suportes": [
+  {
+   "id": "I-16",
+   "arq": "serralheria-e-solda-na-pratica-fig-05-03.webp",
+   "w": 1200,
+   "h": 606,
+   "legenda": "Grade, corrimão junto a degraus e suporte elevado, genéricos: o que se olha do chão e o que pede projeto e profissional, sem testar. Não se apoie, não sacuda e não suba",
+   "aberta": true,
+   "secao": "Olhar, e só olhar",
+   "apos": "O que você leva da peça é o que os olhos e a câmera alcançam. Vá com l"
+  }
+ ],
+ "10-o-caderno-do-metal": [
+  {
+   "id": "I-17",
+   "arq": "serralheria-e-solda-na-pratica-fig-05-04.webp",
+   "w": 1200,
+   "h": 606,
+   "legenda": "A ficha da peça preenchida como exemplo, a do portão de carros, com o material, o motor e o risco em destaque",
+   "aberta": false,
+   "secao": "Como preencher",
+   "apos": "“A informar” mostra o que falta perguntar, e “não soube” é uma respost"
+  },
+  {
+   "id": "I-18",
+   "arq": "serralheria-e-solda-na-pratica-fig-05-05.webp",
+   "w": 1200,
+   "h": 606,
+   "legenda": "A folha-índice do caderno do metal, com as seis primeiras linhas e a marca em três cores, cada uma com o texto ao lado; no celular, as fotos nomeadas por local e data",
+   "aberta": true,
+   "secao": "Fotos e folha-índice",
+   "apos": "A peça inteira, de um lugar afastado; o trecho com o sinal; um detalhe"
+  }
+ ],
+ "11-medir-e-conferir-o-esquadro": [
+  {
+   "id": "I-20",
+   "arq": "serralheria-e-solda-na-pratica-fig-06-02.webp",
+   "w": 1200,
+   "h": 606,
+   "legenda": "Diagonais iguais indicam o quadro em esquadro; com os lados opostos iguais e diagonais diferentes, ele está inclinado; com um lado mais curto, meça os lados antes",
+   "aberta": true,
+   "secao": "Os três casos",
+   "apos": "Lados opostos iguais e diagonais iguais: o contorno está em esquadro, "
+  },
+  {
+   "id": "I-19",
+   "arq": "serralheria-e-solda-na-pratica-fig-06-01.webp",
+   "w": 1200,
+   "h": 606,
+   "legenda": "O quadro de estudo visto de cima, com os quatro lados e as duas diagonais, de cerca de 0,721 m cada. Não existe na propriedade",
+   "aberta": false,
+   "secao": "O quadro de estudo e a conta",
+   "apos": "O quadro de estudo é um retângulo de metal imaginado no livro: não exi"
+  }
+ ],
+ "12-desenho-e-lista-de-corte": [
+  {
+   "id": "I-21",
+   "arq": "serralheria-e-solda-na-pratica-fig-06-03.webp",
+   "w": 1200,
+   "h": 606,
+   "legenda": "Desenho do quadro visto de cima, sem escala: duas barras A de 0,60 m, duas barras B de 0,40 − 2w entre elas, quatro cantoneiras de união e as diagonais",
+   "aberta": false,
+   "secao": "O quadro de estudo no papel",
+   "apos": "O quadro é plano, solto, tem 0,60 m por 0,40 m por fora, não existe na"
+  },
+  {
+   "id": "I-22",
+   "arq": "serralheria-e-solda-na-pratica-fig-06-04.webp",
+   "w": 1200,
+   "h": 606,
+   "legenda": "A lista de corte ligada ao desenho pelos códigos A e B e, abaixo, a barra de compra com as quatro peças em sequência e os rasgos k. O comprimento de venda está a informar",
+   "aberta": false,
+   "secao": "Lista de corte e ferragem",
+   "apos": "Cada linha traz peça, quantidade e comprimento, mais material (a infor"
+  }
+ ],
+ "13-prender-e-serrar": [
+  {
+   "id": "I-23",
+   "arq": "serralheria-e-solda-na-pratica-fig-07-01.webp",
+   "w": 1200,
+   "h": 606,
+   "legenda": "Uma bancada genérica em local aberto e claro, com a morsa firme, a peça pequena solta, os óculos e as ferramentas de mão. O local está a informar; nunca dentro do depósito. Leitura — não execute: o curso não ensina a usar ferramenta",
+   "aberta": false,
+   "secao": "O lugar",
+   "apos": "A prática pede um local assim, numa hora em que haja outro adulto em c"
+  }
+ ],
+ "17-o-quadro-de-estudo": [
+  {
+   "id": "I-30",
+   "arq": "serralheria-e-solda-na-pratica-fig-07-02.webp",
+   "w": 1200,
+   "h": 606,
+   "legenda": "O quadro de estudo visto de cima, com as quatro cantoneiras de união e as letras w e p. Peça de exercício, sem ordem de montagem. Leitura — não execute: o curso não ensina a montar nem a unir",
+   "aberta": false,
+   "secao": "O desenho",
+   "apos": "O desenho tem duas barras compridas e duas curtas, com as curtas entre"
+  },
+  {
+   "id": "I-31",
+   "arq": "serralheria-e-solda-na-pratica-fig-07-03.webp",
+   "w": 1200,
+   "h": 606,
+   "legenda": "A conferência do quadro: as duas diagonais, de cerca de 0,721 m, a trena e a ficha de conferência. Leitura — não execute: o curso não ensina a montar nem a unir",
+   "aberta": false,
+   "secao": "As três leituras",
+   "apos": "Cada diagonal deve dar cerca de 0,721 m, ou 72,1 cm. Lados opostos e d"
+  }
+ ],
+ "18-os-processos-de-solda": [
+  {
+   "id": "I-32",
+   "arq": "serralheria-e-solda-na-pratica-fig-08-01.webp",
+   "w": 1200,
+   "h": 606,
+   "legenda": "Os nomes de quatro processos de solda, sem comparação entre eles, e uma junta genérica coberta pela escória e já limpa. Leitura — não execute: o curso não ensina a soldar",
+   "aberta": true,
+   "secao": "Os quatro nomes",
+   "apos": "O eletrodo revestido é o único que o curso explica, em linhas gerais. "
+  }
+ ],
+ "19-o-local-preparado-o-que-exigir": [
+  {
+   "id": "I-33",
+   "arq": "serralheria-e-solda-na-pratica-fig-08-02.webp",
+   "w": 1200,
+   "h": 606,
+   "legenda": "O que exigir do local do serviço a quente, em planta genérica sem medidas: piso seco, nenhum combustível em volta, capim afastado, meio de combate a incêndio à mão, proteção contra fagulhas e as pessoas e animais longe e sem vista. Leitura — não execute: o serviço é do contratado",
+   "aberta": true,
+   "secao": "Piso, incêndio e recipientes",
+   "apos": "Solda não se faz em piso molhado. O aterramento, ligação de segurança "
+  }
+ ],
+ "20-o-equipamento-do-soldador": [
+  {
+   "id": "I-34",
+   "arq": "serralheria-e-solda-na-pratica-fig-08-03.webp",
+   "w": 1200,
+   "h": 606,
+   "legenda": "O equipamento do contratado, disposto para conferência, sem número de filtro, sem marca e sem ninguém vestido. Leitura — não execute: ninguém da casa veste o equipamento para soldar",
+   "aberta": true,
+   "secao": "Para que a lista",
+   "apos": "A solda é feita pelo contratado. No mesmo serviço aparecem fogo, fumos"
+  }
+ ],
+ "21-olhar-uma-solda": [
+  {
+   "id": "I-35",
+   "arq": "serralheria-e-solda-na-pratica-fig-08-04.webp",
+   "w": 1200,
+   "h": 606,
+   "legenda": "Seis sinais em juntas genéricas ampliadas e um cordão sem nenhum deles: não ver o sinal não prova resistência. Leitura — não execute: o olhar não libera peça nenhuma para uso",
+   "aberta": true,
+   "secao": "Os seis sinais",
+   "apos": "Parte da junta sem solda ou com pouco depósito; buracos, também chamad"
+  }
+ ],
+ "22-ferrugem": [
+  {
+   "id": "I-36",
+   "arq": "serralheria-e-solda-na-pratica-fig-09-01.webp",
+   "w": 1200,
+   "h": 606,
+   "legenda": "Uma grade genérica olhada do chão, sem tocar: o pé junto ao piso, o encontro de barras e o canto onde a água para. Se a ferrugem solta lasca ou furou, contrate. Peça trincada ou furada: pare, afaste as pessoas e chame",
+   "aberta": true,
+   "secao": "Onde olhar primeiro",
+   "apos": "Os pés, junto ao piso ou à terra; os encontros, em volta de parafusos,"
+  }
+ ],
+ "23-calendario-de-conservacao": [
+  {
+   "id": "I-37",
+   "arq": "serralheria-e-solda-na-pratica-fig-09-02.webp",
+   "w": 1200,
+   "h": 606,
+   "legenda": "Calendário genérico de conservação: 3 meses, 6 meses e 1 ano, e o que fica a definir pelo dono. É guia para edificações; vale primeiro o manual do fabricante",
+   "aberta": false,
+   "secao": "De onde vêm os prazos",
+   "apos": "A Câmara Brasileira da Indústria da Construção publicou um guia para a"
+  }
+ ],
+ "24-contratar-e-receber": [
+  {
+   "id": "I-38",
+   "arq": "serralheria-e-solda-na-pratica-fig-10-01.webp",
+   "w": 1200,
+   "h": 605,
+   "legenda": "A ficha da peça, as fotos e três propostas lado a lado, com projeto, local do serviço a quente, garantia e descarte; linha sem resposta vira pergunta",
+   "aberta": false,
+   "secao": "Comparar e o exemplo",
+   "apos": "Resposta curta e barata pode ter deixado metade do serviço de fora. Se"
+  },
+  {
+   "id": "I-39",
+   "arq": "serralheria-e-solda-na-pratica-fig-10-02.webp",
+   "w": 1200,
+   "h": 605,
+   "legenda": "O recebimento com o serviço parado: o morador, de pés no chão, fotografa sem tocar na peça, e o contratado aponta e mostra a folha de aceite. Havendo portão, quem o movimenta é o contratado",
+   "aberta": true,
+   "secao": "Receber",
+   "apos": "A folha de aceite pergunta se o combinado foi feito, se há garantia po"
+  }
+ ]
+}

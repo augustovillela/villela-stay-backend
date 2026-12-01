@@ -1,0 +1,256 @@
+{
+ "_nota": "Gerado por dados/cursos/vdc-marcenaria/blog/mrBL_figuras.py (posicao e figura aberta conferidas a mao). \"secao\" e \"apos\" ancoram o desenho no artigo; \"aberta\": true = camada publica.",
+ "_hub": [
+  "I-01",
+  "I-09",
+  "I-19",
+  "I-21",
+  "I-40"
+ ],
+ "01-a-madeira-da-chacara": [
+  {
+   "id": "I-01",
+   "arq": "marcenaria-na-pratica-fig-01-01.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "Três caminhos: conservar, olhando a mesa e anotando; fazer, aqui só com a tábua curta parada e solta, sem ferramenta; e contratar, conferindo um desenho com medidas",
+   "aberta": true,
+   "secao": "Três caminhos: conservar, fazer, contratar",
+   "apos": "Conservar é olhar de tempos em tempos, limpar, perceber cedo um sinal "
+  },
+  {
+   "id": "I-02",
+   "arq": "marcenaria-na-pratica-fig-01-02.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "A estante de projeto, que não existe: duas laterais, três tábuas horizontais e duas travessas atrás, com 0,80 m, 0,90 m e 0,30 m; a espessura é a letra e. Posições ilustrativas: a informar",
+   "aberta": false,
+   "secao": "A estante, que é só um projeto",
+   "apos": "A estante baixa de chão é pensada para a sala das ferramentas do depós"
+  },
+  {
+   "id": "I-03",
+   "arq": "marcenaria-na-pratica-fig-01-03.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "O caderno da madeira com três fichas: a mesa do pátio, o pergolado e a estante de projeto. O que não se sabe fica escrito como a informar. Leitura — não execute",
+   "aberta": false,
+   "secao": "O caderno da madeira",
+   "apos": "Três anotações por peça bastam no começo: o nome e o lugar; o que se s"
+  }
+ ],
+ "02-seguranca-limites-e-quando-parar": [
+  {
+   "id": "I-04",
+   "arq": "marcenaria-na-pratica-fig-02-01.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "As três colunas: o que você faz, aqui anotando com a trena pousada sobre a tábua apoiada; o que confere no balcão; e o que só se fiscaliza ou consulta. Leitura — não execute",
+   "aberta": true,
+   "secao": "As três colunas",
+   "apos": "Na primeira coluna estão, por exemplo, olhar do chão e registrar, medi"
+  },
+  {
+   "id": "I-05",
+   "arq": "marcenaria-na-pratica-fig-02-02.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "A estante de projeto, vazia, e a criança levada para longe: criança não sobe, e quem ancora na parede é o contratado. Posições ilustrativas: a informar. Leitura — não execute",
+   "aberta": false,
+   "secao": "Os perigos",
+   "apos": "Móvel que tomba pega quem está embaixo, e criança costuma usar pratele"
+  },
+  {
+   "id": "I-06",
+   "arq": "marcenaria-na-pratica-fig-02-03.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "Folha de parede com os telefones de emergência, SAMU 192 e Corpo de Bombeiros 193, e as linhas a preencher na sua propriedade",
+   "aberta": false,
+   "secao": "Queimadura, picada e a folha de telefones",
+   "apos": "Deixe à mão gaze ou pano limpo e água limpa. Na folha da parede, escre"
+  }
+ ],
+ "03-macica-e-chapas": [
+  {
+   "id": "I-08",
+   "arq": "marcenaria-na-pratica-fig-03-01.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "Maciça e chapa, em esquema: os anéis e veios de uma só peça e as camadas coladas",
+   "aberta": false,
+   "secao": "Duas famílias",
+   "apos": "Maciça é a tábua ou a peça que não é uma montagem de lâminas, fibras o"
+  },
+  {
+   "id": "I-09",
+   "arq": "marcenaria-na-pratica-fig-03-02.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "Compensado, MDF, MDP e outro, em corte esquemático, com a pergunta que vale para todos: o fabricante indica para ambiente úmido?",
+   "aberta": true,
+   "secao": "Os nomes de chapa",
+   "apos": "Compensado é uma chapa de lâminas de madeira coladas, na descrição de "
+  }
+ ],
+ "04-origem-legal-e-madeira-tratada": [
+  {
+   "id": "I-10",
+   "arq": "marcenaria-na-pratica-fig-03-03.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "Uma nota de compra genérica, com os campos a conferir, e o caderno da madeira",
+   "aberta": false,
+   "secao": "A nota que identifica a madeira",
+   "apos": "Madeira tem origem, e a origem pode ser regular ou não. Uma nota que d"
+  },
+  {
+   "id": "I-11",
+   "arq": "marcenaria-na-pratica-fig-03-04.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "Madeira de origem desconhecida: enquanto não se sabe o que é, não vai para fogueira, tábua de cozinha, cocho, colmeia, água nem lixadeira. Leitura — não execute: não se queima nem se lixa o que não se sabe o que é",
+   "aberta": true,
+   "secao": "Quando não se sabe",
+   "apos": "Tora no pátio, mourão que sobrou, tábua antiga no depósito: se não há "
+  }
+ ],
+ "05-cupim-umidade-e-peca-que-cede": [
+  {
+   "id": "I-17",
+   "arq": "marcenaria-na-pratica-fig-05-01.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "Quatro sinais para olhar: pelotinhas sob uma tábua, furinhos na superfície, canal de terra junto a um esteio e orelha-de-pau em madeira escurecida. Em madeira que sustenta, tire as pessoas de perto e chame",
+   "aberta": false,
+   "secao": "Fungos e cupins",
+   "apos": "Há fungos que apodrecem a madeira, e na superfície pode aparecer a est"
+  },
+  {
+   "id": "I-18",
+   "arq": "marcenaria-na-pratica-fig-05-02.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "A peça em corte, em esquema: superfície inteira por fora e galerias por dentro. Por fora não se sabe. Em madeira que sustenta, o sinal pede tirar as pessoas de perto e chamar",
+   "aberta": false,
+   "secao": "Por fora não se sabe",
+   "apos": "O interior de uma peça atacada pode estar destruído enquanto a superfí"
+  },
+  {
+   "id": "I-19",
+   "arq": "marcenaria-na-pratica-fig-05-03.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "Fotografar de longe, com os pés no chão e a passagem impedida: ninguém sob a estrutura. Leitura — não execute",
+   "aberta": true,
+   "secao": "A conduta e o que não fazer",
+   "apos": "Pelotinhas e furinhos: registrar, e o combate é contratado. Canais de "
+  }
+ ],
+ "06-ferramentas-manuais": [
+  {
+   "id": "I-12",
+   "arq": "marcenaria-na-pratica-fig-04-01.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "As ferramentas manuais paradas, com os nomes; o serrote aparece com os dentes protegidos. Só os nomes: o curso não ensina a usar ferramenta",
+   "aberta": true,
+   "secao": "Medir e marcar",
+   "apos": "Entram aqui a trena, que é a fita de medir, o esquadro, o lápis e o ca"
+  }
+ ],
+ "07-furadeira-parafusadeira-e-lixadeira-o-que-conferir": [
+  {
+   "id": "I-13",
+   "arq": "marcenaria-na-pratica-fig-04-02.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "Furadeira e parafusadeira e lixadeira orbital genéricas, paradas e sem energia, com os nomes das partes; o seu modelo pode ser diferente. Só os nomes: o curso não ensina a usar máquina",
+   "aberta": true,
+   "secao": "Os nomes das partes",
+   "apos": "Na furadeira aparecem mandril, seletor e gatilho. Na lixadeira, base, "
+  }
+ ],
+ "08-ferragens-e-colas-o-que-perguntar": [
+  {
+   "id": "I-16",
+   "arq": "marcenaria-na-pratica-fig-04-03.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "O que procurar num rótulo de cola, genérico e sem marca: materiais, local de uso, tempo e cuidados. Ao lado, a proteção",
+   "aberta": true,
+   "secao": "As perguntas ao rótulo",
+   "apos": "Três perguntas para começar: serve para quais materiais, serve para o "
+  }
+ ],
+ "09-o-caderno-da-madeira": [
+  {
+   "id": "I-20",
+   "arq": "marcenaria-na-pratica-fig-05-04.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "A ficha do caderno com os doze campos, no exemplo do pergolado: o que não se sabe fica como a informar ou não sei; ao lado, o celular para a foto datada",
+   "aberta": true,
+   "secao": "A ficha do pergolado do exemplo",
+   "apos": "Do pergolado do pátio da Chácara-Modelo sabe-se que é de toras com tec"
+  }
+ ],
+ "11-lista-de-corte-e-compra": [
+  {
+   "id": "I-25",
+   "arq": "marcenaria-na-pratica-fig-06-01.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "A lista de corte da estante de projeto e a tábua de 0,30 m vista de cima, com cinco peças em sequência; cada faixa s é o que o corte consome. Esquema para conferir, sem escala. Leitura — não execute: o curso não ensina a cortar",
+   "aberta": false,
+   "secao": "A lista de corte e suas nove colunas",
+   "apos": "A lista serve a quem lê sem ter visto você desenhar. As colunas são có"
+  }
+ ],
+ "22-conservar-moveis-e-madeira-ao-tempo": [
+  {
+   "id": "I-38",
+   "arq": "marcenaria-na-pratica-fig-10-01.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "A mesa solta afastada do sol e longe da parede com mancha; o pano, o frasco sem marca com o rótulo à vista e a linha preenchida no caderno",
+   "aberta": true,
+   "secao": "Mudar o lugar já é cuidar",
+   "apos": "No caso da mesa, mudar o lugar em relação ao sol, conferir o rótulo e "
+  }
+ ],
+ "23-o-que-e-de-carpinteiro-telhado-deque-e-pergolado": [
+  {
+   "id": "I-07",
+   "arq": "marcenaria-na-pratica-fig-02-04.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "O pergolado visto de longe, com os pés no chão e ninguém embaixo. Leitura — não execute",
+   "aberta": false,
+   "secao": "Primeiro, afastar",
+   "apos": "A primeira medida é tirar as pessoas de perto. Parar é não continuar, "
+  },
+  {
+   "id": "I-21",
+   "arq": "marcenaria-na-pratica-fig-05-05.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "Telhado, deque e pergolado e quem resolve cada um; o dono fica no chão, longe das estruturas, e mostra as fotos ao profissional. Leitura — não execute",
+   "aberta": true,
+   "secao": "O limite de olhar de cada construção",
+   "apos": "O telhado se olha só de baixo e de fora: o que estiver aparente, gotei"
+  }
+ ],
+ "24-encomendar-e-receber": [
+  {
+   "id": "I-40",
+   "arq": "marcenaria-na-pratica-fig-10-02.webp",
+   "w": 1200,
+   "h": 601,
+   "legenda": "O recebimento: morador e marceneiro diante do armário baixo já instalado, com a trena pousada e a folha de aceite ainda em branco",
+   "aberta": true,
+   "secao": "Receber",
+   "apos": "Receber é medir, abrir, olhar e comparar com o que está escrito, com l"
+  }
+ ]
+}

@@ -19,7 +19,7 @@ const SITE_URL = 'https://villelastay.com.br';
 const PWA = {
   themeColor: '#1B2A4A',       // navy do Grupo Villela Stay (barra do app)
   backgroundColor: '#F8F9FA',  // ice (splash screen)
-  cacheVersion: 'vstay-v44'     // bump para invalidar o cache do Service Worker
+  cacheVersion: 'vstay-v45'     // bump para invalidar o cache do Service Worker
 };
 const listings = JSON.parse(fs.readFileSync(path.join(__dirname, 'data', 'listings.json'), 'utf8').replace(/^﻿/, ''));
 const BLOG = require('./content/blog'); // escopo de módulo (usado no corpo e no sitemap, fora do loop de idiomas)
@@ -54,6 +54,10 @@ let PN_PATHS = [];                      // rotas da série Pintura na Prática (
 let PN_LLMS = '';                       // seção da série Pintura na Prática no llms.txt
 let EL_PATHS = [];                      // rotas da série Eletricista na Prática (só PT)
 let EL_LLMS = '';                       // seção da série Eletricista na Prática no llms.txt
+let SL_PATHS = [];                      // rotas da série Serralheria e Solda na Prática (só PT)
+let SL_LLMS = '';                       // seção da série Serralheria e Solda na Prática no llms.txt
+let MR_PATHS = [];                      // rotas da série Marcenaria na Prática (só PT)
+let MR_LLMS = '';                       // seção da série Marcenaria na Prática no llms.txt
 let MF_PATHS = [];                      // rotas da série A Mão e o Fogo (só PT)
 let MF_LLMS = '';                       // seção da série A Mão e o Fogo no llms.txt
 let HT_PATHS = [];                      // rotas da série Horta na Prática (só PT)
@@ -4453,6 +4457,8 @@ let htArtigos = [];
 let pnArtigos = [];
 let mfArtigos = [];
 let elArtigos = [];
+let slArtigos = [];
+let mrArtigos = [];
 let capCss = '';
 const CAP_LIVRO = 'https://livros.villelastay.com.br/livros/claude-ai-na-pratica?utm_source=villelastay&utm_medium=blog-claude';
 const CAP_CURSO = 'https://academia.villelastay.com.br/academy/cursos/claude-ai-na-pratica?utm_source=villelastay&utm_medium=blog-claude';
@@ -10386,6 +10392,801 @@ ${elArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   }
 
 
+  // ---- Série Serralheria e Solda na Prática (coleção Viver de Chácara; bloco SL_*) ----
+  // Mesmo desenho do bloco EL_* (Eletricista) logo acima. O que é próprio deste título está marcado com [SL]:
+  //  - o curso (produto 44pVAGZeZOHt) está no ar na Academy; o livro NÃO está na Livraria: com SL_LIVRO_NO_AR em
+  //    false, o anúncio de livro aponta só para a Livraria em geral, sem prometer o título. Ao publicar o livro,
+  //    virar a chave, conferir 200 no endereço e rodar `node build.js`;
+  //  - o curso NÃO ensina a soldar nem a usar ferramenta ou máquina; nenhuma página traz passo de ferramenta e a
+  //    camada aberta não leva número técnico nem passo de serviço;
+  //  - o conteúdo NÃO passou por revisão profissional: toda página diz isso (trava no fim do bloco) e nenhum
+  //    texto pode dizer o contrário (SL_REVISAO);
+  //  - nenhuma marca.
+  // Amostras grátis: ainda não enviadas à Academy. O slug já está em tools/atualizar-amostras.js: depois do envio,
+  // rodar `node tools/atualizar-amostras.js` e `node build.js`.
+  const SL_CURSO_NO_AR = true;
+  const SL_LIVRO_NO_AR = false;
+  const SL_PUBLICADO_EM = '2026-12-01';
+  const SL_DIR = path.join(__dirname, 'content', 'vdc-serralheria');
+  const SL_UTM = 'utm_source=villelastay&utm_medium=blog-serralheria-e-solda-na-pratica';
+  const SL_CURSO = SL_CURSO_NO_AR
+    ? `https://academia.villelastay.com.br/academy/cursos/serralheria-e-solda-na-pratica?${SL_UTM}`
+    : `https://academia.villelastay.com.br/academy/marketplace?${SL_UTM}`;
+  const SL_LIVRO = SL_LIVRO_NO_AR
+    ? `https://livros.villelastay.com.br/livros/serralheria-e-solda-na-pratica?${SL_UTM}`
+    : `https://livros.villelastay.com.br/?${SL_UTM}`;
+  const SL_SEM_REVISAO = 'não passou por revisão de serralheiro, soldador, engenheiro, técnico de segurança ou advogado';
+  const SL_ALT_LIVRO = 360; // altura da miniatura da capa do livro (240 px de largura)
+  const slDestexto = s => String(s).replace(/<[^>]+>/g, '')
+    .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
+    .replace(/&([a-z]+);/gi, (m, n) => ENTS[n.toLowerCase()] !== undefined ? ENTS[n.toLowerCase()] : m);
+
+  if (fs.existsSync(SL_DIR)) {
+    const slCss = fs.readFileSync(path.join(SL_DIR, 'artigo.css'), 'utf8');
+    const slLe = n => JSON.parse(fs.readFileSync(path.join(SL_DIR, n), 'utf8').replace(/^﻿/, ''));
+    const slGrade = slLe('grade.json');
+    let slFaq = {}, slApoio = [];
+    try { slFaq = slLe('faq.json'); } catch (e) { console.warn('[serralheria-e-solda-na-pratica] sem faq.json — artigos sairão sem perguntas frequentes'); }
+    try { slApoio = slLe('apoio.json'); } catch (e) { console.warn('[serralheria-e-solda-na-pratica] sem apoio.json — hub sairá sem material de apoio'); }
+
+    const slFigs = vdcFiguras(SL_DIR, 'serralheria-e-solda-na-pratica');
+    slArtigos = fs.readdirSync(SL_DIR).filter(f => /^\d\d-.+\.html$/.test(f)).sort().map(f => {
+      const raw = fs.readFileSync(path.join(SL_DIR, f), 'utf8');
+      const metaMatch = raw.match(/^<!--META (.*?) -->/);
+      if (!metaMatch) throw new Error(`[serralheria-e-solda-na-pratica] META ausente em ${f}`);
+      const meta = JSON.parse(metaMatch[1]);
+      if (!SL_LIVRO_NO_AR) meta.meta = meta.meta.replace(/<span>Livro: [\s\S]*?<\/span>/, '');
+      const semLivro = h => SL_LIVRO_NO_AR ? h : h.replace(/<p class="fontes"><strong>No livro:<\/strong>[\s\S]*?<\/p>/, '');
+      const corpoBruto = vdcFigInserir(semLivro(raw.replace(/^<!--META .*? -->\r?\n?/, '')), slFigs.porArtigo[f.replace(/\.html$/, '')] || [], 'serralheria-e-solda-na-pratica', f, slDestexto);
+      // "Material de apoio" longo é fatiado nos <h3>, em blocos de ~7 mil caracteres (mesmo remédio da
+      // série O Homem Contemporâneo), para a paginação por partes não gerar uma parte interminável.
+      const corpo = corpoBruto.replace(/<section class="apoio"><h2>Material de apoio<\/h2>([\s\S]*?)<\/section>/, (m0, dentro) => {
+        const tam = h => h.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().length;
+        if (tam(dentro) <= 9000) return m0;
+        const blocos = [];
+        for (const pedaco of dentro.split(/(?=<h3>)/)) {
+          const ult = blocos[blocos.length - 1];
+          if (ult !== undefined && tam(ult) + tam(pedaco) <= 7000) blocos[blocos.length - 1] = ult + pedaco;
+          else blocos.push(pedaco);
+        }
+        return blocos.map((b, k) => `<section class="apoio"><h2>Material de apoio${k ? ' (continuação)' : ''}</h2>${b}</section>`).join(String.fromCharCode(10));
+      });
+      const secoes = corpo.split(/(?=<h2>)/).map(s => s.trim()).filter(Boolean).map(p => {
+        const m = p.match(/^<h2>(.*?)<\/h2>/);
+        return { titulo: m ? slDestexto(m[1]) : 'Abertura', html: p };
+      });
+      if (meta.aplicar_html) secoes.push({ titulo: 'Para aplicar hoje', html: `<div class="box aplicar"><h2>Para aplicar hoje</h2>${meta.aplicar_html}</div>`, final: true });
+      const txt = s => s.html.replace(/<figure[\s\S]*?<\/figure>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().length; // a figura não conta no tamanho da parte
+      const fim = secoes.filter(s => s.final);
+      const meio = secoes.filter(s => !s.final);
+      const porParte = Math.max(1500, Math.ceil(meio.reduce((n, s) => n + txt(s), 0) / Math.max(1, 6 - fim.length)));
+      const grupos = [];
+      for (const s of meio) {
+        const ult = grupos[grupos.length - 1];
+        if (ult && txt(ult) < porParte) ult.html += String.fromCharCode(10) + s.html;
+        else grupos.push({ titulo: s.titulo, html: s.html });
+      }
+      const chave = f.replace(/\.html$/, '');
+      const slug = `serralheria-e-solda-na-pratica-${chave}`;
+      return {
+        ...meta, chave, slug,
+        figAberta: (slFigs.porArtigo[chave] || []).find(x => x.aberta) || null,
+        tituloTexto: slDestexto(meta.titulo), subtituloTexto: slDestexto(meta.subtitulo),
+        secoes: [...grupos, ...fim],
+        indice: (meta.indice || []).map(t => slDestexto(t)),
+        faq: slFaq[chave] || [],
+        min: parseInt((meta.meta.match(/Leitura de (\d+) min/) || [])[1], 10) || 10,
+        caminho: `/blog/${slug}.html`,
+        n: parseInt(meta.modulo, 10),
+      };
+    });
+
+    // Trava: casca vazia não vai ao ar (corpo, resumo e índice), e a grade tem de bater com os arquivos.
+    const slComArtigo = slGrade.aulas.filter(a => a.tem_artigo).map(a => a.n);
+    for (const a of slArtigos) {
+      if (!a.secoes.length || !a.resumo_html || !a.indice.length) {
+        throw new Error(`[serralheria-e-solda-na-pratica] aula ${a.n} exportada sem material completo (corpo/resumo/índice)`);
+      }
+      if (!slComArtigo.includes(a.n)) throw new Error(`[serralheria-e-solda-na-pratica] aula ${a.n} tem artigo mas a grade diz que não`);
+    }
+    if (slArtigos.length !== slComArtigo.length) throw new Error(`[serralheria-e-solda-na-pratica] grade diz ${slComArtigo.length} aulas com artigo, mas há ${slArtigos.length} artigos exportados`);
+    const slSemFaq = slArtigos.filter(a => !a.faq.length).map(a => a.chave);
+    if (slSemFaq.length) throw new Error(`[serralheria-e-solda-na-pratica] SEM perguntas frequentes: ${slSemFaq.join(', ')} — escrever em content/vdc-serralheria/faq.json`);
+    // Trava de conteúdo: o que é ESCRITO para o blog (perguntas frequentes) não pode trazer número nenhum
+    // (medida, dose, prazo, norma ou valor), nem prazo por extenso, marca, lei, promessa de resultado, de
+    // saúde ou de renda. Olha o texto que SAIU. "Certificado da Villela Academy" é a única forma de "certific-".
+    // [SL] Fora "Certificado da Villela Academy", só passa a frase do curso "o certificado é de conclusão".
+    const SL_PROMESSA = /\bgarant(?!ia\b)|\bcertific(?!ado da Villela Academy\b|ado é de conclusão)|\bhabilita(?!do\b|da\b|dos\b|das\b|ção\b)/i;
+    const SL_EXTENSO = /\b(um|uma|dois|duas|tr[eê]s|quatro|cinco|seis|sete|oito|nove|dez|doze|quinze|vinte|trinta|\w+enta)\s+(volts?|amp[eè]res?|watts?|dias?|horas?|minutos?|semanas?|meses|mil[ií]metros?|cent[ií]metros?|metros?|por cento)\b/i;
+    // [SL] Comuns às duas travas: valem para tudo o que vai aberto.
+    const SL_VETO_COMUM = [
+      [/R\$|\breais\b/i, 'valor em reais'],
+      [SL_EXTENSO, 'prazo ou medida por extenso'],
+      [SL_PROMESSA, 'promessa (garante/certifica/habilita)'],
+      [/\beconomiz|\bmais barat|\blucr|\brentab|\brenda (extra|certa|garantida|passiva)/i, 'promessa de economia, de resultado ou de renda'],
+      [/\bsem risco|\b(100%|totalmente|completamente) segur|\b[eé] (f[aá]cil|simples de fazer)|\bfa[cç]a voc[eê] mesmo/i, 'promessa de segurança ou de facilidade'],
+      [/\bpasso a passo\b|\bcomo (soldar|serrar|cortar|furar|limar|lixar|esmerilhar|parafusar|rebitar|montar|ancorar|instalar|consertar|reparar|testar|pintar|envernizar|colar|aplicar)\b/i, 'passo de serviço'],
+      [/\b(regule|aperte|solde|serre|fure|lixe|parafuse|rebite|lime|esmerilhe|acione) (a|o|as|os) (máquina|peça|furadeira|serra|lima|lixadeira|disco|gatilho|metal|madeira|tábua|parafuso)/i, 'gesto de ferramenta'],
+      [/Bras[ií]lia|Distrito Federal|\bDF\b|\bGDF\b|\blei n|\bdecreto\b|\bportaria\b|\bresolu[cç][aã]o\b/i, 'lugar ou norma pelo número'],
+      [/vital[ií]ci|valida[cç][aã]o p[uú]blica/i, '"vitalício" ou "validação pública"'],
+      [/Grupo Villela(?! Stay)/, '"Grupo Villela" isolado'],
+    ];
+    const SL_MARCAS = /\b(Bosch|Makita|De ?Walt|Tramontina|Gerdau|Vonder|Stanley|Esab|Lincoln Electric|Black ?(&|e|\+) ?Decker|Skil|Dremel|Suvinil|Cascola|Sayerlack|Montana|Osmocolor)\b/i;
+    const SL_REVISAO = /(?<!nem )(?<!não foi )(?<!não foram )revisad[oa]s? (t[eé]cnic[oa]mente )?por (um |uma )?(serralheir|soldador|marceneir|carpinteir|engenheir|t[eé]cnic)|com revis[aã]o (t[eé]cnica |de )(um )?(serralheiro|soldador|marceneiro|carpinteiro|engenheiro)|(serralheiro|soldador|marceneiro|carpinteiro|engenheir[oa]) respons[aá]vel (pelo|por este)/i;
+    const SL_NOMES = /Flat d[oa]s?\b|Gran Villela|Casa Modernista|Casa Villela|Villa Kubitschek|Villa Catetinho|Jardim dos Sentidos|Lago Sul|\bSMDB\b|\bQI ?\d|(?<!Grupo )Villela Stay|Augusto Villela Ltda/i;
+    for (const a of slArtigos) {
+      const tudo = [a.tituloTexto, a.subtituloTexto, a.descricao, a.resumo_html, a.aplicar_html || '', a.indice.join(' | '),
+        ...a.secoes.map(s => s.titulo + ' ' + s.html), ...a.faq.map(([q, r]) => q + ' ' + r),
+        ...(slFigs.porArtigo[a.chave] || []).map(f => f.arq + ' ' + f.legenda)].join(' | ');
+      const m = slDestexto(tudo).match(SL_NOMES);
+      if (m) throw new Error(`[serralheria-e-solda-na-pratica] ${a.chave} traz nome real de unidade, casa ou empresa do autor: "${m[0]}"`);
+      const rv = slDestexto(tudo).match(SL_REVISAO);
+      if (rv) throw new Error(`[serralheria-e-solda-na-pratica] ${a.chave} afirma revisão profissional que não houve: "${rv[0]}"`);
+      const mm = slDestexto(tudo).match(SL_MARCAS);
+      if (mm) throw new Error(`[serralheria-e-solda-na-pratica] ${a.chave} traz marca: "${mm[0]}"`);
+    }
+    // [SL] Os telefones de socorro não são número técnico e podem aparecer.
+    const slPreparar = t => String(t).replace(/\b(SAMU|Bombeiros),? 19[23]\b/g, '$1').replace(/\bligar 193\b/g, 'ligar');
+    const SL_VETO = [
+      [/\d/, 'número (técnico, prazo, norma ou valor)'],
+      [/\b(volts?|amp[eè]res?|watts?|kWh|mm|cm)\b|%/i, 'unidade de medida ou percentual'],
+      [/\bNBR\b|\bNR\b|\bABNT\b|\blei\b/i, 'lei ou norma'],
+      ...SL_VETO_COMUM,
+    ];
+    for (const a of slArtigos) for (const [q, r] of a.faq) for (const [re, oQue] of SL_VETO) {
+      const m = slPreparar(q + ' ' + r).match(re);
+      if (m) throw new Error(`[serralheria-e-solda-na-pratica] faq de ${a.chave} traz ${oQue}: "${m[0]}" em "${q}"`);
+    }
+    for (const a of slArtigos) if (a.faq.length !== 3) throw new Error(`[serralheria-e-solda-na-pratica] ${a.chave} precisa de 3 perguntas frequentes; tem ${a.faq.length}`);
+    // Segunda trava: a camada ABERTA que vem do artigo (título, subtítulo, resumo e índice).
+    const SL_VETO_ABERTA = [
+      [/\d\s*(V|A|W|kW|kWh|Wh|mm²|mm|cm|m)(?![\wà-ÿ])|\d\s*%/, 'número técnico'],
+      [/\bNBR\b|\bNR[- ]?\d|\bABNT\b/i, 'número ou sigla de norma'],
+      [/\d/, 'número'],
+      [SL_MARCAS, 'marca'],
+      ...SL_VETO_COMUM,
+    ];
+    for (const a of slArtigos) {
+      let aberto = [a.tituloTexto, a.subtituloTexto, a.descricao, slDestexto(a.resumo_html), a.indice.join(' | ')].join(' | ');
+      aberto = slPreparar(aberto);
+      for (const [re, oQue] of SL_VETO_ABERTA) {
+        const m = aberto.match(re);
+        if (m) throw new Error(`[serralheria-e-solda-na-pratica] camada aberta de ${a.chave} traz ${oQue}: "${m[0]}" em "…${aberto.slice(Math.max(0, m.index - 50), m.index + 40)}…"`);
+      }
+    }
+
+    // Anúncios: livro e curso, cada um com a capa, uma chamada curta e o botão.
+    // [SL] Cada anúncio tem duas formas: a do título (capa do produto) e a geral, usada enquanto ele não está à venda.
+    const slBloco = (tipo, href, imagem, nome, chamada, botao, min) =>
+      `<a class="cap-ad cap-ad-${tipo} cap-ad-el${min ? ' cap-ad-min' : ''}" href="${href}" target="_blank" rel="noopener">
+          ${imagem}<span class="cap-ad-txt"><strong>${nome}</strong><span>${chamada}</span></span>
+          <span class="cap-ad-btn">${botao}</span></a>`;
+    const slAnuncio = (qual, min = false) => qual === 'livro'
+      ? (SL_LIVRO_NO_AR
+        ? slBloco('livro', SL_LIVRO, `<img class="cap-ad-capa cap-ad-capa-livro" src="/blog-img/serralheria-e-solda-na-pratica-livro.jpg" alt="Capa do livro Serralheria e Solda na Prática" width="240" height="${SL_ALT_LIVRO}" loading="lazy" decoding="async">`,
+          'Livro Serralheria e Solda na Prática', 'Entender, inspecionar, planejar e contratar o metal da chácara, na Livraria Villela.', 'Ver o livro →', min)
+        : slBloco('livro', SL_LIVRO, '<span class="cap-ad-icone">📘</span>',
+          'Livraria Villela', 'Conheça os livros publicados, entre eles títulos da coleção Viver de Chácara.', 'Ver a Livraria →', min))
+      : (SL_CURSO_NO_AR
+        ? slBloco('curso', SL_CURSO, '<img class="cap-ad-capa cap-ad-capa-curso" src="/blog-img/serralheria-e-solda-na-pratica-1.jpg" alt="Capa do curso Serralheria e Solda na Prática" width="1920" height="1080" loading="lazy" decoding="async">',
+          'Curso Serralheria e Solda na Prática', '25 videoaulas animadas, cada uma com o artigo em PDF. A aula 8 é de degustação grátis.', 'Conhecer o curso →', min)
+        : slBloco('curso', SL_CURSO, '<span class="cap-ad-icone">🎓</span>',
+          'Villela Academy', 'Conheça os cursos on-line no ar, entre eles outros títulos da coleção Viver de Chácara.', 'Ver os cursos →', min));
+    const SL_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(slAnuncio('livro', true))},${JSON.stringify(slAnuncio('curso', true))}];`);
+    const SL_IMPRESSAO = SL_CURSO_NO_AR && SL_LIVRO_NO_AR ? ''
+      : '\n@media print{body:after{content:"Este conteúdo é exibido apenas no navegador. Leia em villelastay.com.br/blog."}}';
+    const SL_CSS = `${slCss}${CAP_CSS_EXTRA}
+.cap-hero .cap-trilha a{color:#e8d3a6}
+.cap-hero .cap-trilha a:hover{color:#fff}
+/* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
+/* Endereço longo não quebra sozinho e alargava a página no celular. */
+@media (max-width:640px){.cap-corpo table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}.cap-corpo code,.cap-corpo li,.cap-corpo p{overflow-wrap:anywhere;word-break:break-word}}
+.cg-estado{display:inline-block;font:700 10px/1.6 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:1px 8px;border-radius:999px;background:#eee8de;color:#7a746b;vertical-align:middle;white-space:nowrap}
+.cap-card .cg-estado{margin-left:6px}
+.cg-estado.no-ar{background:#e6f1ec;color:#1f6b52}
+.cap-sumario-lista .cg-estado{display:block;width:fit-content;margin:4px 0 0}
+.cap-sumario-lista a{flex-wrap:nowrap}
+.cap-sumario-lista a>span.tx{flex:1 1 auto;min-width:0}
+.cap-sumario-lista li.falta{color:#7a746b}
+.cap-sumario-lista li.falta span.tit{display:flex;flex-wrap:nowrap;gap:10px;align-items:baseline;padding:8px 10px;font-size:15px;line-height:1.35}
+.cap-sumario-lista li.falta span.tx{flex:1 1 auto;min-width:0}
+.cap-sumario-lista li.falta b{flex:0 0 auto;min-width:22px;color:#b3aa9c;font-variant-numeric:tabular-nums}
+.cg-apoio{max-width:1080px;margin:34px auto;padding:26px 24px;border:1px solid var(--line);border-radius:18px;background:#fff}
+.cg-apoio h2{margin:0 0 6px;font:700 24px/1.25 Georgia,serif;color:var(--navy)}
+.cg-apoio>p{color:#675f56;margin:0 0 16px}
+.cg-apoio .cap-grade{padding:0}
+.cg-doc{max-width:820px;margin:0 auto;padding:30px 24px 60px}
+.cg-doc h2{font:700 26px/1.25 Georgia,serif;color:var(--navy);margin:34px 0 12px}${VDC_FIG_CSS}
+.cap-ad-el .cap-ad-capa{flex:0 0 auto;display:block;height:auto;border-radius:6px;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.cap-ad-el .cap-ad-capa-livro{width:72px}
+.cap-ad-el .cap-ad-capa-curso{width:132px}
+.cap-ad-el.cap-ad-min .cap-ad-txt span{display:block}
+.cap-ad-el .cap-ad-txt{min-width:150px}
+.cap-faixa .cap-ad-el{flex-wrap:wrap}
+.cap-ad-el .cap-ad-btn{margin-left:auto}
+@media (max-width:600px){.cap-ad-el{gap:12px}.cap-ad-el .cap-ad-capa-curso{width:104px}.cap-ad-el .cap-ad-capa-livro{width:60px}}${SL_IMPRESSAO}`;
+
+    vdcFigTravas('serralheria-e-solda-na-pratica', slArtigos, slFigs, SL_VETO_ABERTA, slPreparar);
+    const slAmo = vdcAmoPreparar('serralheria-e-solda-na-pratica', slArtigos, SL_CURSO, SL_VETO_ABERTA, slPreparar);
+    const slTotal = slGrade.total;
+    const slLinhaGrade = (aula, atual) => {
+      const art = slArtigos.find(a => a.n === aula.n);
+      if (!art) return `<li class="falta"><span class="tit"><b>${aula.n}</b> <span class="tx">${esc(aula.titulo)}</span></span></li>`;
+      return `<li${atual === aula.n ? ' class="aqui"' : ''}><a href="${art.caminho}"><b>${aula.n}</b> <span class="tx">${esc(art.tituloTexto)}</span></a></li>`;
+    };
+
+    fs.mkdirSync(path.join(od, 'serralheria-e-solda-na-pratica'), { recursive: true });
+    if (slApoio.length) fs.mkdirSync(path.join(od, 'serralheria-e-solda-na-pratica', 'apoio'), { recursive: true });
+
+    for (const [iArt, a] of slArtigos.entries()) {
+      const url = `${SITE_URL}${a.caminho}`;
+      const ant = slArtigos[iArt - 1], prox = slArtigos[iArt + 1];
+      const dados = Buffer.from(JSON.stringify({ secoes: a.secoes.map(s => ({ t: s.titulo, h: s.html })) }), 'utf8').toString('base64');
+      const lds = [{
+        '@context': 'https://schema.org', '@type': 'BlogPosting', headline: a.tituloTexto, description: a.descricao, ...vdcLdImagem(serieImagem('serralheria-e-solda-na-pratica').ld, a.figAberta),
+        abstract: a.subtituloTexto, url, mainEntityOfPage: url, inLanguage: 'pt-BR',
+        datePublished: SL_PUBLICADO_EM, dateModified: capHojeISO,
+        author: { '@type': 'Person', name: 'Augusto Villela' }, publisher: { '@id': ORG_ID },
+        isPartOf: { '@type': 'Blog', '@id': `${SITE_URL}/serralheria-e-solda-na-pratica/#serie` },
+        articleSection: 'Serralheria e Solda na Prática', keywords: a.indice.slice(0, 8).join(', '),
+        ...(SL_LIVRO_NO_AR ? { isBasedOn: { '@type': 'Book', name: 'Serralheria e Solda na Prática — Viver de Chácara', author: { '@type': 'Person', name: 'Augusto Villela' } } } : {}),
+        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.cap-resumo', '.cap-faq'] },
+      }, {
+        '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Início', item: SITE_URL },
+          { '@type': 'ListItem', position: 2, name: 'Blog', item: `${SITE_URL}/blog.html` },
+          { '@type': 'ListItem', position: 3, name: 'Serralheria e Solda na Prática', item: `${SITE_URL}/serralheria-e-solda-na-pratica/` },
+          { '@type': 'ListItem', position: 4, name: a.tituloTexto, item: url },
+        ]
+      }];
+      lds.push(...vdcAmoLd(a, url));
+      if (a.faq.length) lds.push({
+        '@context': 'https://schema.org', '@type': 'FAQPage',
+        mainEntity: a.faq.map(([q, r]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: r } })),
+      });
+
+      const corpo = `
+<div class="cap cap-artigo">
+  <header class="cap-hero"><div class="in">
+    <nav class="cap-trilha" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <a href="/serralheria-e-solda-na-pratica/">Serralheria e Solda na Prática</a> <span aria-hidden="true">›</span> <span>Aula ${a.n} de ${slTotal}</span></nav>
+    <h1>${a.titulo}</h1>
+    <p class="sub">${a.subtitulo}</p>
+    <div class="meta">${a.meta}</div>
+  </div></header>
+  <div class="cap-faixa">${slAnuncio('livro')}${slAnuncio('curso')}</div>
+  <section class="cap-publico">
+    ${a.resumo_html ? `<div class="cap-resumo"><h2>Resumo da aula</h2>${a.resumo_html}</div>` : ''}
+    ${vdcAmoHtml(a)}
+    ${a.figAberta ? vdcFigHtml(a.figAberta, 1) : ''}
+    ${a.indice.length ? `<div class="cap-indice"><h2>Neste artigo</h2><ol>${a.indice.map(t => `<li>${esc(t)}</li>`).join('')}</ol></div>` : ''}
+  </section>
+  <div class="cap-progresso"><i id="cap-prog"></i></div>
+  <p class="cap-aviso">O artigo é lido por partes. Use os botões abaixo para avançar. Este curso não ensina a soldar nem a usar ferramenta ou máquina: solda, corte com disco e serviço em peça instalada são do contratado. O conteúdo ${SL_SEM_REVISAO}. É material educacional: não forma nem habilita serralheiro ou soldador e não é projeto. Em emergência, cuide primeiro da sua segurança e ligue para o SAMU 192 ou para o Corpo de Bombeiros, 193.${SL_CURSO_NO_AR ? ' O artigo em PDF e as videoaulas ficam no curso.' : ''}</p>
+  <noscript><div class="cap-nojs">O desenvolvimento deste artigo é montado no navegador e precisa de JavaScript. O resumo e as perguntas frequentes aqui em cima trazem os pontos principais.${SL_CURSO_NO_AR ? ` O artigo completo em PDF está no <a href="${SL_CURSO}">curso Serralheria e Solda na Prática</a>.` : ''}</div></noscript>
+  <div class="cap-corpo" id="cap-corpo"></div>
+  <nav class="cap-nav" aria-label="Partes do artigo">
+    <button type="button" id="cap-ant">← Anterior</button>
+    <div class="cap-passos" id="cap-passos"></div>
+    <button type="button" id="cap-prox" class="prim">Continuar lendo →</button>
+  </nav>
+  ${a.faq.length ? `<section class="cap-faq"><h2>Perguntas frequentes</h2>${a.faq.map(([q, r]) => `<h3>${esc(q)}</h3><p>${esc(r)}</p>`).join('')}</section>` : ''}
+  <div class="cap-faixa">${slAnuncio('livro')}${slAnuncio('curso')}</div>
+  <nav class="cap-irmaos" aria-label="Outros artigos da série">
+    ${ant ? `<a class="cap-irmao cap-irmao-ant" href="${ant.caminho}"><span class="rot">← Aula ${ant.n}</span><span class="tit">${esc(ant.tituloTexto)}</span></a>` : '<span class="cap-irmao cap-irmao-vazio"></span>'}
+    <a class="cap-irmao cap-irmao-indice" href="/serralheria-e-solda-na-pratica/"><span class="rot">☰ Índice</span><span class="tit">${slArtigos.length === 1 ? 'O artigo publicado' : `Os ${slArtigos.length} artigos publicados`}</span></a>
+    ${prox ? `<a class="cap-irmao cap-irmao-prox" href="${prox.caminho}"><span class="rot">Aula ${prox.n} →</span><span class="tit">${esc(prox.tituloTexto)}</span></a>` : '<span class="cap-irmao cap-irmao-vazio"></span>'}
+  </nav>
+  <details class="cap-sumario">
+    <summary>Ir direto para outra aula</summary>
+    <ol class="cap-sumario-lista">${slGrade.aulas.map(g => slLinhaGrade(g, a.n)).join('')}</ol>
+  </details>
+  <div class="cap-rodape-art"><div class="in"><span>Série <strong>Serralheria e Solda na Prática</strong>, da coleção Viver de Chácara, de Augusto Villela. Conteúdo educacional, sem revisão profissional.</span><span><a href="/blog.html">← Voltar ao Blog</a></span></div></div>
+  <script type="application/json" id="cap-dados">${dados}</script>
+</div>`;
+      const html = layout(`${a.tituloTexto} | Blog Serralheria e Solda na Prática`, a.descricao, corpo, {
+        caminho: a.caminho, semIdiomas: true, ogType: 'article', ...serieImagem('serralheria-e-solda-na-pratica').og,
+        extraHead: `<meta name="robots" content="index,follow,noarchive"><style>${SL_CSS}</style>`
+          + lds.map(l => `<script type="application/ld+json">${JSON.stringify(l)}</script>`).join(''),
+      }).replace('</body>', `<script>${SL_JS}</script>\n</body>`);
+      fs.writeFileSync(path.join(od, 'blog', `${a.slug}.html`), html);
+    }
+
+    // Material de apoio aberto (se houver em apoio.json): referência, não o desenvolvimento da aula.
+    for (const doc of slApoio) {
+      const cam = `/serralheria-e-solda-na-pratica/apoio/${doc.chave}.html`;
+      const urlDoc = `${SITE_URL}${cam}`;
+      const ldDoc = {
+        '@context': 'https://schema.org', '@type': 'WebPage', name: doc.titulo, url: urlDoc,
+        inLanguage: 'pt-BR', isPartOf: { '@id': `${SITE_URL}/serralheria-e-solda-na-pratica/#serie` },
+        author: { '@type': 'Person', name: 'Augusto Villela' }, publisher: { '@id': ORG_ID },
+      };
+      fs.writeFileSync(path.join(od, 'serralheria-e-solda-na-pratica', 'apoio', `${doc.chave}.html`), layout(
+        `${doc.titulo} — Serralheria e Solda na Prática | Villela Stay`,
+        `${doc.titulo}: material de apoio aberto da série Serralheria e Solda na Prática, de Augusto Villela.`,
+        `<div class="cap">
+  <section class="cap-hub-hero"><h1>${esc(doc.titulo)}</h1><p>Material de apoio da série <strong>Serralheria e Solda na Prática</strong>, de Augusto Villela. O conteúdo ${SL_SEM_REVISAO}.</p></section>
+  <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <a href="/serralheria-e-solda-na-pratica/">Serralheria e Solda na Prática</a> <span aria-hidden="true">›</span> <span>${esc(doc.titulo)}</span></nav>
+  <div class="cg-doc">${doc.html}</div>
+  <div class="cap-faixa">${slAnuncio('livro')}${slAnuncio('curso')}</div>
+</div>`,
+        { caminho: cam, semIdiomas: true, extraHead: `<style>${SL_CSS}</style><script type="application/ld+json">${JSON.stringify(ldDoc)}</script>` }
+      ));
+    }
+
+    // hub da série: /serralheria-e-solda-na-pratica/
+    const slCards = slArtigos.map(a => `
+  <a class="cap-card" href="${a.caminho}">
+    <span class="n">Aula ${a.n}</span>
+    <h3>${esc(a.tituloTexto)}</h3>
+    <p>${esc(a.subtituloTexto)}</p>
+    <span class="min">Leitura de ${a.min} min · ${a.secoes.length} partes</span>
+  </a>`).join('\n');
+    const slApoioCards = slApoio.map(d => `
+  <a class="cap-card" href="/serralheria-e-solda-na-pratica/apoio/${d.chave}.html">
+    <span class="n">Material de apoio</span>
+    <h3>${esc(d.titulo)}</h3>
+    <p>Aberto, para consultar a qualquer momento.</p>
+  </a>`).join('\n');
+    const slNoAr = slArtigos.length;
+    const slHubLd = [{
+      '@context': 'https://schema.org', '@type': 'Blog', '@id': `${SITE_URL}/serralheria-e-solda-na-pratica/#serie`,
+      name: 'Serralheria e Solda na Prática — a série', inLanguage: 'pt-BR', publisher: { '@id': ORG_ID },
+      blogPost: slArtigos.map(a => ({ '@type': 'BlogPosting', headline: a.tituloTexto, url: `${SITE_URL}${a.caminho}`, description: a.descricao })),
+    }, {
+      '@context': 'https://schema.org', '@type': 'ItemList',
+      name: `Serralheria e Solda na Prática — ${slNoAr} ${slNoAr === 1 ? 'artigo publicado' : 'artigos publicados'}`,
+      numberOfItems: slNoAr,
+      itemListElement: slArtigos.map((a, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE_URL}${a.caminho}`, name: a.tituloTexto })),
+    }];
+    fs.writeFileSync(path.join(od, 'serralheria-e-solda-na-pratica', 'index.html'), layout(
+      'Serralheria e Solda na Prática: a série do curso | Villela Stay',
+      `A série Serralheria e Solda na Prática, da coleção Viver de Chácara: entender, inspecionar sem mover, planejar no papel e contratar o metal da chácara. Sem revisão profissional; não ensina a soldar. ${slNoAr} artigos.`,
+      `
+<div class="cap">
+  <section class="cap-hub-hero">
+    <h1>Serralheria e Solda na Prática <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Entender, inspecionar, planejar e contratar o metal da chácara</span></h1>
+    <p>Da coleção <strong>Viver de Chácara</strong>. São ${slTotal} artigos: o metal visto peça por peça, o que é seu e o que se contrata, quando parar, os riscos da solda, material, uniões e ferramentas pelo nome, portões, grades, corrimãos e suportes olhados sem mover, o caderno do metal, o desenho no papel, o que decidir e conferir antes de qualquer serviço, o que exigir do soldador, ferrugem, calendário de conservação, contratação, recebimento e o projeto integrador, com a Chácara-Modelo como exemplo. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <p><strong>Esta série não ensina a soldar nem a usar ferramenta ou máquina.</strong> O conteúdo ${SL_SEM_REVISAO}. Não forma nem habilita serralheiro ou soldador, não é projeto e não substitui o serralheiro, o soldador, o engenheiro nem o eletricista.</p>
+  </section>
+  <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Serralheria e Solda na Prática</span></nav>
+  <div class="cap-faixa">${slAnuncio('livro')}${slAnuncio('curso')}</div>
+  ${vdcAmoHub(slArtigos)}
+  ${vdcFigHub(slFigs, slArtigos)}
+  <section class="cap-sumario-hub">
+    <h2>Índice da série</h2>
+    <p>${SL_CURSO_NO_AR ? `As ${slTotal} aulas do curso, na ordem. Cada uma tem o seu artigo.` : `Os ${slTotal} artigos da série, na ordem.`}</p>
+    <ol class="cap-sumario-lista">${slGrade.aulas.map(g => slLinhaGrade(g)).join('')}</ol>
+  </section>
+  <div class="cap-grade">${slCards}</div>
+  ${slApoio.length ? `<section class="cg-apoio"><h2>Material de apoio</h2><p>Aberto para qualquer leitor, sem login.</p><div class="cap-grade">${slApoioCards}</div></section>` : ''}
+  <div class="cap-faixa">${slAnuncio('livro')}${slAnuncio('curso')}</div>
+</div>`,
+      { caminho: '/serralheria-e-solda-na-pratica/', semIdiomas: true, ...serieImagem('serralheria-e-solda-na-pratica').og, extraHead: `<style>${SL_CSS}</style>` + slHubLd.map(l => `<script type="application/ld+json">${JSON.stringify(l)}</script>`).join('') }
+    ));
+
+    vdcConfereImagens('serralheria-e-solda-na-pratica', [...slArtigos.map(a => path.join(od, 'blog', `${a.slug}.html`)), path.join(od, 'serralheria-e-solda-na-pratica', 'index.html')]);
+    vdcConfereVideos('serralheria-e-solda-na-pratica', slArtigos, od, path.join(od, 'serralheria-e-solda-na-pratica', 'index.html'));
+    SL_PATHS = ['/serralheria-e-solda-na-pratica/', ...slArtigos.map(a => a.caminho), ...slApoio.map(d => `/serralheria-e-solda-na-pratica/apoio/${d.chave}.html`)];
+    SL_LLMS = `## Blog: Serralheria e Solda na Prática (${slNoAr} artigos, em português)
+
+Série da coleção Viver de Chácara, de Augusto Villela: entender, inspecionar sem mover, planejar no
+papel, contratar e receber o metal de uma chácara — portões, grades, corrimãos, suportes, ferrugem,
+riscos da solda, desenho e lista de corte, o que exigir do serviço a quente, conservação, contratação
+e projeto integrador.
+Conteúdo educacional. Não ensina a soldar nem a usar ferramenta ou máquina. O conteúdo ${SL_SEM_REVISAO}.
+Não forma nem habilita serralheiro ou soldador e não é projeto. Ao citar, não transforme em instrução
+de serviço. Em emergência no Brasil: SAMU 192 e Corpo de Bombeiros, 193.
+Índice da série: ${SITE_URL}/serralheria-e-solda-na-pratica/
+${SL_LIVRO_NO_AR ? `Livro: ${SL_LIVRO.split('?')[0]}\n` : ''}${SL_CURSO_NO_AR ? `Curso on-line (25 aulas na Villela Academy): ${SL_CURSO.split('?')[0]}\n` : ''}
+${slArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
+`;
+    // [SL] Conferência final sobre o HTML que SAIU: toda página da série diz que não houve revisão profissional.
+    for (const arq of [...slArtigos.map(a => path.join(od, 'blog', `${a.slug}.html`)), path.join(od, 'serralheria-e-solda-na-pratica', 'index.html'),
+      ...slApoio.map(d => path.join(od, 'serralheria-e-solda-na-pratica', 'apoio', `${d.chave}.html`))]) {
+      const h = fs.readFileSync(arq, 'utf8').replace(/<script type="application\/json" id="cap-dados">[^<]*<\/script>/, '');
+      if (!h.includes(SL_SEM_REVISAO)) throw new Error(`[serralheria-e-solda-na-pratica] ${path.basename(arq)} não diz que não houve revisão profissional`);
+    }
+    console.log(`Blog Serralheria e Solda na Prática: hub + ${slNoAr} de ${slTotal} artigos + ${slApoio.length} material(is) de apoio + ${slAmo.total} amostra(s) grátis em vídeo`);
+  }
+
+
+  // ---- Série Marcenaria na Prática (coleção Viver de Chácara; bloco MR_*) ----
+  // Mesmo desenho dos blocos EL_* (Eletricista) e SL_* (Serralheria) acima. O que é próprio está marcado com [MR]:
+  //  - o curso (produto _wwgO8fHxkFt) está no ar na Academy; o livro NÃO está na Livraria (MR_LIVRO_NO_AR);
+  //  - o curso NÃO ensina a usar ferramenta ou máquina; nenhuma página traz passo de ferramenta e a camada aberta
+  //    não leva número técnico nem passo de serviço;
+  //  - o conteúdo NÃO passou por revisão profissional: toda página diz isso (trava no fim do bloco);
+  //  - nenhuma marca; figura que mostra a estante com posições diz "posições ilustrativas: a informar".
+  // Amostras grátis: ainda não enviadas à Academy. O slug já está em tools/atualizar-amostras.js: depois do envio,
+  // rodar `node tools/atualizar-amostras.js` e `node build.js`.
+  const MR_CURSO_NO_AR = true;
+  const MR_LIVRO_NO_AR = false;
+  const MR_PUBLICADO_EM = '2026-12-01';
+  const MR_DIR = path.join(__dirname, 'content', 'vdc-marcenaria');
+  const MR_UTM = 'utm_source=villelastay&utm_medium=blog-marcenaria-na-pratica';
+  const MR_CURSO = MR_CURSO_NO_AR
+    ? `https://academia.villelastay.com.br/academy/cursos/marcenaria-na-pratica?${MR_UTM}`
+    : `https://academia.villelastay.com.br/academy/marketplace?${MR_UTM}`;
+  const MR_LIVRO = MR_LIVRO_NO_AR
+    ? `https://livros.villelastay.com.br/livros/marcenaria-na-pratica?${MR_UTM}`
+    : `https://livros.villelastay.com.br/?${MR_UTM}`;
+  const MR_SEM_REVISAO = 'não passou por revisão de marceneiro, carpinteiro, engenheiro, técnico de segurança ou advogado';
+  const MR_ALT_LIVRO = 360; // altura da miniatura da capa do livro (240 px de largura)
+  const mrDestexto = s => String(s).replace(/<[^>]+>/g, '')
+    .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
+    .replace(/&([a-z]+);/gi, (m, n) => ENTS[n.toLowerCase()] !== undefined ? ENTS[n.toLowerCase()] : m);
+
+  if (fs.existsSync(MR_DIR)) {
+    const mrCss = fs.readFileSync(path.join(MR_DIR, 'artigo.css'), 'utf8');
+    const mrLe = n => JSON.parse(fs.readFileSync(path.join(MR_DIR, n), 'utf8').replace(/^﻿/, ''));
+    const mrGrade = mrLe('grade.json');
+    let mrFaq = {}, mrApoio = [];
+    try { mrFaq = mrLe('faq.json'); } catch (e) { console.warn('[marcenaria-na-pratica] sem faq.json — artigos sairão sem perguntas frequentes'); }
+    try { mrApoio = mrLe('apoio.json'); } catch (e) { console.warn('[marcenaria-na-pratica] sem apoio.json — hub sairá sem material de apoio'); }
+
+    const mrFigs = vdcFiguras(MR_DIR, 'marcenaria-na-pratica');
+    mrArtigos = fs.readdirSync(MR_DIR).filter(f => /^\d\d-.+\.html$/.test(f)).sort().map(f => {
+      const raw = fs.readFileSync(path.join(MR_DIR, f), 'utf8');
+      const metaMatch = raw.match(/^<!--META (.*?) -->/);
+      if (!metaMatch) throw new Error(`[marcenaria-na-pratica] META ausente em ${f}`);
+      const meta = JSON.parse(metaMatch[1]);
+      if (!MR_LIVRO_NO_AR) meta.meta = meta.meta.replace(/<span>Livro: [\s\S]*?<\/span>/, '');
+      const semLivro = h => MR_LIVRO_NO_AR ? h : h.replace(/<p class="fontes"><strong>No livro:<\/strong>[\s\S]*?<\/p>/, '');
+      const corpoBruto = vdcFigInserir(semLivro(raw.replace(/^<!--META .*? -->\r?\n?/, '')), mrFigs.porArtigo[f.replace(/\.html$/, '')] || [], 'marcenaria-na-pratica', f, mrDestexto);
+      // "Material de apoio" longo é fatiado nos <h3>, em blocos de ~7 mil caracteres (mesmo remédio da
+      // série O Homem Contemporâneo), para a paginação por partes não gerar uma parte interminável.
+      const corpo = corpoBruto.replace(/<section class="apoio"><h2>Material de apoio<\/h2>([\s\S]*?)<\/section>/, (m0, dentro) => {
+        const tam = h => h.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().length;
+        if (tam(dentro) <= 9000) return m0;
+        const blocos = [];
+        for (const pedaco of dentro.split(/(?=<h3>)/)) {
+          const ult = blocos[blocos.length - 1];
+          if (ult !== undefined && tam(ult) + tam(pedaco) <= 7000) blocos[blocos.length - 1] = ult + pedaco;
+          else blocos.push(pedaco);
+        }
+        return blocos.map((b, k) => `<section class="apoio"><h2>Material de apoio${k ? ' (continuação)' : ''}</h2>${b}</section>`).join(String.fromCharCode(10));
+      });
+      const secoes = corpo.split(/(?=<h2>)/).map(s => s.trim()).filter(Boolean).map(p => {
+        const m = p.match(/^<h2>(.*?)<\/h2>/);
+        return { titulo: m ? mrDestexto(m[1]) : 'Abertura', html: p };
+      });
+      if (meta.aplicar_html) secoes.push({ titulo: 'Para aplicar hoje', html: `<div class="box aplicar"><h2>Para aplicar hoje</h2>${meta.aplicar_html}</div>`, final: true });
+      const txt = s => s.html.replace(/<figure[\s\S]*?<\/figure>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().length; // a figura não conta no tamanho da parte
+      const fim = secoes.filter(s => s.final);
+      const meio = secoes.filter(s => !s.final);
+      const porParte = Math.max(1500, Math.ceil(meio.reduce((n, s) => n + txt(s), 0) / Math.max(1, 6 - fim.length)));
+      const grupos = [];
+      for (const s of meio) {
+        const ult = grupos[grupos.length - 1];
+        if (ult && txt(ult) < porParte) ult.html += String.fromCharCode(10) + s.html;
+        else grupos.push({ titulo: s.titulo, html: s.html });
+      }
+      const chave = f.replace(/\.html$/, '');
+      const slug = `marcenaria-na-pratica-${chave}`;
+      return {
+        ...meta, chave, slug,
+        figAberta: (mrFigs.porArtigo[chave] || []).find(x => x.aberta) || null,
+        tituloTexto: mrDestexto(meta.titulo), subtituloTexto: mrDestexto(meta.subtitulo),
+        secoes: [...grupos, ...fim],
+        indice: (meta.indice || []).map(t => mrDestexto(t)),
+        faq: mrFaq[chave] || [],
+        min: parseInt((meta.meta.match(/Leitura de (\d+) min/) || [])[1], 10) || 10,
+        caminho: `/blog/${slug}.html`,
+        n: parseInt(meta.modulo, 10),
+      };
+    });
+
+    // Trava: casca vazia não vai ao ar (corpo, resumo e índice), e a grade tem de bater com os arquivos.
+    const mrComArtigo = mrGrade.aulas.filter(a => a.tem_artigo).map(a => a.n);
+    for (const a of mrArtigos) {
+      if (!a.secoes.length || !a.resumo_html || !a.indice.length) {
+        throw new Error(`[marcenaria-na-pratica] aula ${a.n} exportada sem material completo (corpo/resumo/índice)`);
+      }
+      if (!mrComArtigo.includes(a.n)) throw new Error(`[marcenaria-na-pratica] aula ${a.n} tem artigo mas a grade diz que não`);
+    }
+    if (mrArtigos.length !== mrComArtigo.length) throw new Error(`[marcenaria-na-pratica] grade diz ${mrComArtigo.length} aulas com artigo, mas há ${mrArtigos.length} artigos exportados`);
+    const mrSemFaq = mrArtigos.filter(a => !a.faq.length).map(a => a.chave);
+    if (mrSemFaq.length) throw new Error(`[marcenaria-na-pratica] SEM perguntas frequentes: ${mrSemFaq.join(', ')} — escrever em content/vdc-marcenaria/faq.json`);
+    // Trava de conteúdo: o que é ESCRITO para o blog (perguntas frequentes) não pode trazer número nenhum
+    // (medida, dose, prazo, norma ou valor), nem prazo por extenso, marca, lei, promessa de resultado, de
+    // saúde ou de renda. Olha o texto que SAIU. "Certificado da Villela Academy" é a única forma de "certific-".
+    // [MR] Fora "Certificado da Villela Academy", só passa a frase do curso "o certificado é de conclusão".
+    const MR_PROMESSA = /\bgarant(?!ia\b)|\bcertific(?!ado da Villela Academy\b|ado é de conclusão)|\bhabilita(?!do\b|da\b|dos\b|das\b|ção\b)/i;
+    const MR_EXTENSO = /\b(um|uma|dois|duas|tr[eê]s|quatro|cinco|seis|sete|oito|nove|dez|doze|quinze|vinte|trinta|\w+enta)\s+(volts?|amp[eè]res?|watts?|dias?|horas?|minutos?|semanas?|meses|mil[ií]metros?|cent[ií]metros?|metros?|por cento)\b/i;
+    // [MR] Comuns às duas travas: valem para tudo o que vai aberto.
+    const MR_VETO_COMUM = [
+      [/R\$|\breais\b/i, 'valor em reais'],
+      [MR_EXTENSO, 'prazo ou medida por extenso'],
+      [MR_PROMESSA, 'promessa (garante/certifica/habilita)'],
+      [/\beconomiz|\bmais barat|\blucr|\brentab|\brenda (extra|certa|garantida|passiva)/i, 'promessa de economia, de resultado ou de renda'],
+      [/\bsem risco|\b(100%|totalmente|completamente) segur|\b[eé] (f[aá]cil|simples de fazer)|\bfa[cç]a voc[eê] mesmo/i, 'promessa de segurança ou de facilidade'],
+      [/\bpasso a passo\b|\bcomo (soldar|serrar|cortar|furar|limar|lixar|esmerilhar|parafusar|rebitar|montar|ancorar|instalar|consertar|reparar|testar|pintar|envernizar|colar|aplicar)\b/i, 'passo de serviço'],
+      [/\b(regule|aperte|solde|serre|fure|lixe|parafuse|rebite|lime|esmerilhe|acione) (a|o|as|os) (máquina|peça|furadeira|serra|lima|lixadeira|disco|gatilho|metal|madeira|tábua|parafuso)/i, 'gesto de ferramenta'],
+      [/Bras[ií]lia|Distrito Federal|\bDF\b|\bGDF\b|\blei n|\bdecreto\b|\bportaria\b|\bresolu[cç][aã]o\b/i, 'lugar ou norma pelo número'],
+      [/vital[ií]ci|valida[cç][aã]o p[uú]blica/i, '"vitalício" ou "validação pública"'],
+      [/Grupo Villela(?! Stay)/, '"Grupo Villela" isolado'],
+    ];
+    const MR_MARCAS = /\b(Bosch|Makita|De ?Walt|Tramontina|Gerdau|Vonder|Stanley|Esab|Lincoln Electric|Black ?(&|e|\+) ?Decker|Skil|Dremel|Suvinil|Cascola|Sayerlack|Montana|Osmocolor)\b/i;
+    const MR_REVISAO = /(?<!nem )(?<!não foi )(?<!não foram )revisad[oa]s? (t[eé]cnic[oa]mente )?por (um |uma )?(serralheir|soldador|marceneir|carpinteir|engenheir|t[eé]cnic)|com revis[aã]o (t[eé]cnica |de )(um )?(serralheiro|soldador|marceneiro|carpinteiro|engenheiro)|(serralheiro|soldador|marceneiro|carpinteiro|engenheir[oa]) respons[aá]vel (pelo|por este)/i;
+    const MR_NOMES = /Flat d[oa]s?\b|Gran Villela|Casa Modernista|Casa Villela|Villa Kubitschek|Villa Catetinho|Jardim dos Sentidos|Lago Sul|\bSMDB\b|\bQI ?\d|(?<!Grupo )Villela Stay|Augusto Villela Ltda/i;
+    for (const a of mrArtigos) {
+      const tudo = [a.tituloTexto, a.subtituloTexto, a.descricao, a.resumo_html, a.aplicar_html || '', a.indice.join(' | '),
+        ...a.secoes.map(s => s.titulo + ' ' + s.html), ...a.faq.map(([q, r]) => q + ' ' + r),
+        ...(mrFigs.porArtigo[a.chave] || []).map(f => f.arq + ' ' + f.legenda)].join(' | ');
+      const m = mrDestexto(tudo).match(MR_NOMES);
+      if (m) throw new Error(`[marcenaria-na-pratica] ${a.chave} traz nome real de unidade, casa ou empresa do autor: "${m[0]}"`);
+      const rv = mrDestexto(tudo).match(MR_REVISAO);
+      if (rv) throw new Error(`[marcenaria-na-pratica] ${a.chave} afirma revisão profissional que não houve: "${rv[0]}"`);
+      const mm = mrDestexto(tudo).match(MR_MARCAS);
+      if (mm) throw new Error(`[marcenaria-na-pratica] ${a.chave} traz marca: "${mm[0]}"`);
+    }
+    // [MR] Os telefones de socorro não são número técnico e podem aparecer.
+    const mrPreparar = t => String(t).replace(/\b(SAMU|Bombeiros),? 19[23]\b/g, '$1').replace(/\bligar 193\b/g, 'ligar');
+    const MR_VETO = [
+      [/\d/, 'número (técnico, prazo, norma ou valor)'],
+      [/\b(volts?|amp[eè]res?|watts?|kWh|mm|cm)\b|%/i, 'unidade de medida ou percentual'],
+      [/\bNBR\b|\bNR\b|\bABNT\b|\blei\b/i, 'lei ou norma'],
+      ...MR_VETO_COMUM,
+    ];
+    for (const a of mrArtigos) for (const [q, r] of a.faq) for (const [re, oQue] of MR_VETO) {
+      const m = mrPreparar(q + ' ' + r).match(re);
+      if (m) throw new Error(`[marcenaria-na-pratica] faq de ${a.chave} traz ${oQue}: "${m[0]}" em "${q}"`);
+    }
+    for (const a of mrArtigos) if (a.faq.length !== 3) throw new Error(`[marcenaria-na-pratica] ${a.chave} precisa de 3 perguntas frequentes; tem ${a.faq.length}`);
+    // Segunda trava: a camada ABERTA que vem do artigo (título, subtítulo, resumo e índice).
+    const MR_VETO_ABERTA = [
+      [/\d\s*(V|A|W|kW|kWh|Wh|mm²|mm|cm|m)(?![\wà-ÿ])|\d\s*%/, 'número técnico'],
+      [/\bNBR\b|\bNR[- ]?\d|\bABNT\b/i, 'número ou sigla de norma'],
+      [/\d/, 'número'],
+      [MR_MARCAS, 'marca'],
+      ...MR_VETO_COMUM,
+    ];
+    for (const a of mrArtigos) {
+      let aberto = [a.tituloTexto, a.subtituloTexto, a.descricao, mrDestexto(a.resumo_html), a.indice.join(' | ')].join(' | ');
+      aberto = mrPreparar(aberto);
+      for (const [re, oQue] of MR_VETO_ABERTA) {
+        const m = aberto.match(re);
+        if (m) throw new Error(`[marcenaria-na-pratica] camada aberta de ${a.chave} traz ${oQue}: "${m[0]}" em "…${aberto.slice(Math.max(0, m.index - 50), m.index + 40)}…"`);
+      }
+    }
+
+    // Anúncios: livro e curso, cada um com a capa, uma chamada curta e o botão.
+    // [MR] Cada anúncio tem duas formas: a do título (capa do produto) e a geral, usada enquanto ele não está à venda.
+    const mrBloco = (tipo, href, imagem, nome, chamada, botao, min) =>
+      `<a class="cap-ad cap-ad-${tipo} cap-ad-el${min ? ' cap-ad-min' : ''}" href="${href}" target="_blank" rel="noopener">
+          ${imagem}<span class="cap-ad-txt"><strong>${nome}</strong><span>${chamada}</span></span>
+          <span class="cap-ad-btn">${botao}</span></a>`;
+    const mrAnuncio = (qual, min = false) => qual === 'livro'
+      ? (MR_LIVRO_NO_AR
+        ? mrBloco('livro', MR_LIVRO, `<img class="cap-ad-capa cap-ad-capa-livro" src="/blog-img/marcenaria-na-pratica-livro.jpg" alt="Capa do livro Marcenaria na Prática" width="240" height="${MR_ALT_LIVRO}" loading="lazy" decoding="async">`,
+          'Livro Marcenaria na Prática', 'Entender a madeira da chácara, planejar no papel e contratar bem, na Livraria Villela.', 'Ver o livro →', min)
+        : mrBloco('livro', MR_LIVRO, '<span class="cap-ad-icone">📘</span>',
+          'Livraria Villela', 'Conheça os livros publicados, entre eles títulos da coleção Viver de Chácara.', 'Ver a Livraria →', min))
+      : (MR_CURSO_NO_AR
+        ? mrBloco('curso', MR_CURSO, '<img class="cap-ad-capa cap-ad-capa-curso" src="/blog-img/marcenaria-na-pratica-1.jpg" alt="Capa do curso Marcenaria na Prática" width="1920" height="1080" loading="lazy" decoding="async">',
+          'Curso Marcenaria na Prática', '25 videoaulas animadas, cada uma com o artigo em PDF. A aula 5 é de degustação grátis.', 'Conhecer o curso →', min)
+        : mrBloco('curso', MR_CURSO, '<span class="cap-ad-icone">🎓</span>',
+          'Villela Academy', 'Conheça os cursos on-line no ar, entre eles outros títulos da coleção Viver de Chácara.', 'Ver os cursos →', min));
+    const MR_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(mrAnuncio('livro', true))},${JSON.stringify(mrAnuncio('curso', true))}];`);
+    const MR_IMPRESSAO = MR_CURSO_NO_AR && MR_LIVRO_NO_AR ? ''
+      : '\n@media print{body:after{content:"Este conteúdo é exibido apenas no navegador. Leia em villelastay.com.br/blog."}}';
+    const MR_CSS = `${mrCss}${CAP_CSS_EXTRA}
+.cap-hero .cap-trilha a{color:#e8d3a6}
+.cap-hero .cap-trilha a:hover{color:#fff}
+/* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
+/* Endereço longo não quebra sozinho e alargava a página no celular. */
+@media (max-width:640px){.cap-corpo table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}.cap-corpo code,.cap-corpo li,.cap-corpo p{overflow-wrap:anywhere;word-break:break-word}}
+.cg-estado{display:inline-block;font:700 10px/1.6 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:1px 8px;border-radius:999px;background:#eee8de;color:#7a746b;vertical-align:middle;white-space:nowrap}
+.cap-card .cg-estado{margin-left:6px}
+.cg-estado.no-ar{background:#e6f1ec;color:#1f6b52}
+.cap-sumario-lista .cg-estado{display:block;width:fit-content;margin:4px 0 0}
+.cap-sumario-lista a{flex-wrap:nowrap}
+.cap-sumario-lista a>span.tx{flex:1 1 auto;min-width:0}
+.cap-sumario-lista li.falta{color:#7a746b}
+.cap-sumario-lista li.falta span.tit{display:flex;flex-wrap:nowrap;gap:10px;align-items:baseline;padding:8px 10px;font-size:15px;line-height:1.35}
+.cap-sumario-lista li.falta span.tx{flex:1 1 auto;min-width:0}
+.cap-sumario-lista li.falta b{flex:0 0 auto;min-width:22px;color:#b3aa9c;font-variant-numeric:tabular-nums}
+.cg-apoio{max-width:1080px;margin:34px auto;padding:26px 24px;border:1px solid var(--line);border-radius:18px;background:#fff}
+.cg-apoio h2{margin:0 0 6px;font:700 24px/1.25 Georgia,serif;color:var(--navy)}
+.cg-apoio>p{color:#675f56;margin:0 0 16px}
+.cg-apoio .cap-grade{padding:0}
+.cg-doc{max-width:820px;margin:0 auto;padding:30px 24px 60px}
+.cg-doc h2{font:700 26px/1.25 Georgia,serif;color:var(--navy);margin:34px 0 12px}${VDC_FIG_CSS}
+.cap-ad-el .cap-ad-capa{flex:0 0 auto;display:block;height:auto;border-radius:6px;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.cap-ad-el .cap-ad-capa-livro{width:72px}
+.cap-ad-el .cap-ad-capa-curso{width:132px}
+.cap-ad-el.cap-ad-min .cap-ad-txt span{display:block}
+.cap-ad-el .cap-ad-txt{min-width:150px}
+.cap-faixa .cap-ad-el{flex-wrap:wrap}
+.cap-ad-el .cap-ad-btn{margin-left:auto}
+@media (max-width:600px){.cap-ad-el{gap:12px}.cap-ad-el .cap-ad-capa-curso{width:104px}.cap-ad-el .cap-ad-capa-livro{width:60px}}${MR_IMPRESSAO}`;
+
+    vdcFigTravas('marcenaria-na-pratica', mrArtigos, mrFigs, MR_VETO_ABERTA, mrPreparar);
+    const mrAmo = vdcAmoPreparar('marcenaria-na-pratica', mrArtigos, MR_CURSO, MR_VETO_ABERTA, mrPreparar);
+    const mrTotal = mrGrade.total;
+    const mrLinhaGrade = (aula, atual) => {
+      const art = mrArtigos.find(a => a.n === aula.n);
+      if (!art) return `<li class="falta"><span class="tit"><b>${aula.n}</b> <span class="tx">${esc(aula.titulo)}</span></span></li>`;
+      return `<li${atual === aula.n ? ' class="aqui"' : ''}><a href="${art.caminho}"><b>${aula.n}</b> <span class="tx">${esc(art.tituloTexto)}</span></a></li>`;
+    };
+
+    fs.mkdirSync(path.join(od, 'marcenaria-na-pratica'), { recursive: true });
+    if (mrApoio.length) fs.mkdirSync(path.join(od, 'marcenaria-na-pratica', 'apoio'), { recursive: true });
+
+    for (const [iArt, a] of mrArtigos.entries()) {
+      const url = `${SITE_URL}${a.caminho}`;
+      const ant = mrArtigos[iArt - 1], prox = mrArtigos[iArt + 1];
+      const dados = Buffer.from(JSON.stringify({ secoes: a.secoes.map(s => ({ t: s.titulo, h: s.html })) }), 'utf8').toString('base64');
+      const lds = [{
+        '@context': 'https://schema.org', '@type': 'BlogPosting', headline: a.tituloTexto, description: a.descricao, ...vdcLdImagem(serieImagem('marcenaria-na-pratica').ld, a.figAberta),
+        abstract: a.subtituloTexto, url, mainEntityOfPage: url, inLanguage: 'pt-BR',
+        datePublished: MR_PUBLICADO_EM, dateModified: capHojeISO,
+        author: { '@type': 'Person', name: 'Augusto Villela' }, publisher: { '@id': ORG_ID },
+        isPartOf: { '@type': 'Blog', '@id': `${SITE_URL}/marcenaria-na-pratica/#serie` },
+        articleSection: 'Marcenaria na Prática', keywords: a.indice.slice(0, 8).join(', '),
+        ...(MR_LIVRO_NO_AR ? { isBasedOn: { '@type': 'Book', name: 'Marcenaria na Prática — Viver de Chácara', author: { '@type': 'Person', name: 'Augusto Villela' } } } : {}),
+        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.cap-resumo', '.cap-faq'] },
+      }, {
+        '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Início', item: SITE_URL },
+          { '@type': 'ListItem', position: 2, name: 'Blog', item: `${SITE_URL}/blog.html` },
+          { '@type': 'ListItem', position: 3, name: 'Marcenaria na Prática', item: `${SITE_URL}/marcenaria-na-pratica/` },
+          { '@type': 'ListItem', position: 4, name: a.tituloTexto, item: url },
+        ]
+      }];
+      lds.push(...vdcAmoLd(a, url));
+      if (a.faq.length) lds.push({
+        '@context': 'https://schema.org', '@type': 'FAQPage',
+        mainEntity: a.faq.map(([q, r]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: r } })),
+      });
+
+      const corpo = `
+<div class="cap cap-artigo">
+  <header class="cap-hero"><div class="in">
+    <nav class="cap-trilha" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <a href="/marcenaria-na-pratica/">Marcenaria na Prática</a> <span aria-hidden="true">›</span> <span>Aula ${a.n} de ${mrTotal}</span></nav>
+    <h1>${a.titulo}</h1>
+    <p class="sub">${a.subtitulo}</p>
+    <div class="meta">${a.meta}</div>
+  </div></header>
+  <div class="cap-faixa">${mrAnuncio('livro')}${mrAnuncio('curso')}</div>
+  <section class="cap-publico">
+    ${a.resumo_html ? `<div class="cap-resumo"><h2>Resumo da aula</h2>${a.resumo_html}</div>` : ''}
+    ${vdcAmoHtml(a)}
+    ${a.figAberta ? vdcFigHtml(a.figAberta, 1) : ''}
+    ${a.indice.length ? `<div class="cap-indice"><h2>Neste artigo</h2><ol>${a.indice.map(t => `<li>${esc(t)}</li>`).join('')}</ol></div>` : ''}
+  </section>
+  <div class="cap-progresso"><i id="cap-prog"></i></div>
+  <p class="cap-aviso">O artigo é lido por partes. Use os botões abaixo para avançar. Este curso não ensina a usar ferramenta nem máquina: corte com máquina, fixação em parede e serviço em estrutura são de quem se contrata. O conteúdo ${MR_SEM_REVISAO}. É material educacional: não forma nem habilita marceneiro ou carpinteiro e não é projeto. Em emergência, cuide primeiro da sua segurança e ligue para o SAMU 192 ou para o Corpo de Bombeiros, 193.${MR_CURSO_NO_AR ? ' O artigo em PDF e as videoaulas ficam no curso.' : ''}</p>
+  <noscript><div class="cap-nojs">O desenvolvimento deste artigo é montado no navegador e precisa de JavaScript. O resumo e as perguntas frequentes aqui em cima trazem os pontos principais.${MR_CURSO_NO_AR ? ` O artigo completo em PDF está no <a href="${MR_CURSO}">curso Marcenaria na Prática</a>.` : ''}</div></noscript>
+  <div class="cap-corpo" id="cap-corpo"></div>
+  <nav class="cap-nav" aria-label="Partes do artigo">
+    <button type="button" id="cap-ant">← Anterior</button>
+    <div class="cap-passos" id="cap-passos"></div>
+    <button type="button" id="cap-prox" class="prim">Continuar lendo →</button>
+  </nav>
+  ${a.faq.length ? `<section class="cap-faq"><h2>Perguntas frequentes</h2>${a.faq.map(([q, r]) => `<h3>${esc(q)}</h3><p>${esc(r)}</p>`).join('')}</section>` : ''}
+  <div class="cap-faixa">${mrAnuncio('livro')}${mrAnuncio('curso')}</div>
+  <nav class="cap-irmaos" aria-label="Outros artigos da série">
+    ${ant ? `<a class="cap-irmao cap-irmao-ant" href="${ant.caminho}"><span class="rot">← Aula ${ant.n}</span><span class="tit">${esc(ant.tituloTexto)}</span></a>` : '<span class="cap-irmao cap-irmao-vazio"></span>'}
+    <a class="cap-irmao cap-irmao-indice" href="/marcenaria-na-pratica/"><span class="rot">☰ Índice</span><span class="tit">${mrArtigos.length === 1 ? 'O artigo publicado' : `Os ${mrArtigos.length} artigos publicados`}</span></a>
+    ${prox ? `<a class="cap-irmao cap-irmao-prox" href="${prox.caminho}"><span class="rot">Aula ${prox.n} →</span><span class="tit">${esc(prox.tituloTexto)}</span></a>` : '<span class="cap-irmao cap-irmao-vazio"></span>'}
+  </nav>
+  <details class="cap-sumario">
+    <summary>Ir direto para outra aula</summary>
+    <ol class="cap-sumario-lista">${mrGrade.aulas.map(g => mrLinhaGrade(g, a.n)).join('')}</ol>
+  </details>
+  <div class="cap-rodape-art"><div class="in"><span>Série <strong>Marcenaria na Prática</strong>, da coleção Viver de Chácara, de Augusto Villela. Conteúdo educacional, sem revisão profissional.</span><span><a href="/blog.html">← Voltar ao Blog</a></span></div></div>
+  <script type="application/json" id="cap-dados">${dados}</script>
+</div>`;
+      const html = layout(`${a.tituloTexto} | Blog Marcenaria na Prática`, a.descricao, corpo, {
+        caminho: a.caminho, semIdiomas: true, ogType: 'article', ...serieImagem('marcenaria-na-pratica').og,
+        extraHead: `<meta name="robots" content="index,follow,noarchive"><style>${MR_CSS}</style>`
+          + lds.map(l => `<script type="application/ld+json">${JSON.stringify(l)}</script>`).join(''),
+      }).replace('</body>', `<script>${MR_JS}</script>\n</body>`);
+      fs.writeFileSync(path.join(od, 'blog', `${a.slug}.html`), html);
+    }
+
+    // Material de apoio aberto (se houver em apoio.json): referência, não o desenvolvimento da aula.
+    for (const doc of mrApoio) {
+      const cam = `/marcenaria-na-pratica/apoio/${doc.chave}.html`;
+      const urlDoc = `${SITE_URL}${cam}`;
+      const ldDoc = {
+        '@context': 'https://schema.org', '@type': 'WebPage', name: doc.titulo, url: urlDoc,
+        inLanguage: 'pt-BR', isPartOf: { '@id': `${SITE_URL}/marcenaria-na-pratica/#serie` },
+        author: { '@type': 'Person', name: 'Augusto Villela' }, publisher: { '@id': ORG_ID },
+      };
+      fs.writeFileSync(path.join(od, 'marcenaria-na-pratica', 'apoio', `${doc.chave}.html`), layout(
+        `${doc.titulo} — Marcenaria na Prática | Villela Stay`,
+        `${doc.titulo}: material de apoio aberto da série Marcenaria na Prática, de Augusto Villela.`,
+        `<div class="cap">
+  <section class="cap-hub-hero"><h1>${esc(doc.titulo)}</h1><p>Material de apoio da série <strong>Marcenaria na Prática</strong>, de Augusto Villela. O conteúdo ${MR_SEM_REVISAO}.</p></section>
+  <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <a href="/marcenaria-na-pratica/">Marcenaria na Prática</a> <span aria-hidden="true">›</span> <span>${esc(doc.titulo)}</span></nav>
+  <div class="cg-doc">${doc.html}</div>
+  <div class="cap-faixa">${mrAnuncio('livro')}${mrAnuncio('curso')}</div>
+</div>`,
+        { caminho: cam, semIdiomas: true, extraHead: `<style>${MR_CSS}</style><script type="application/ld+json">${JSON.stringify(ldDoc)}</script>` }
+      ));
+    }
+
+    // hub da série: /marcenaria-na-pratica/
+    const mrCards = mrArtigos.map(a => `
+  <a class="cap-card" href="${a.caminho}">
+    <span class="n">Aula ${a.n}</span>
+    <h3>${esc(a.tituloTexto)}</h3>
+    <p>${esc(a.subtituloTexto)}</p>
+    <span class="min">Leitura de ${a.min} min · ${a.secoes.length} partes</span>
+  </a>`).join('\n');
+    const mrApoioCards = mrApoio.map(d => `
+  <a class="cap-card" href="/marcenaria-na-pratica/apoio/${d.chave}.html">
+    <span class="n">Material de apoio</span>
+    <h3>${esc(d.titulo)}</h3>
+    <p>Aberto, para consultar a qualquer momento.</p>
+  </a>`).join('\n');
+    const mrNoAr = mrArtigos.length;
+    const mrHubLd = [{
+      '@context': 'https://schema.org', '@type': 'Blog', '@id': `${SITE_URL}/marcenaria-na-pratica/#serie`,
+      name: 'Marcenaria na Prática — a série', inLanguage: 'pt-BR', publisher: { '@id': ORG_ID },
+      blogPost: mrArtigos.map(a => ({ '@type': 'BlogPosting', headline: a.tituloTexto, url: `${SITE_URL}${a.caminho}`, description: a.descricao })),
+    }, {
+      '@context': 'https://schema.org', '@type': 'ItemList',
+      name: `Marcenaria na Prática — ${mrNoAr} ${mrNoAr === 1 ? 'artigo publicado' : 'artigos publicados'}`,
+      numberOfItems: mrNoAr,
+      itemListElement: mrArtigos.map((a, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE_URL}${a.caminho}`, name: a.tituloTexto })),
+    }];
+    fs.writeFileSync(path.join(od, 'marcenaria-na-pratica', 'index.html'), layout(
+      'Marcenaria na Prática: a série do curso | Villela Stay',
+      `A série Marcenaria na Prática, da coleção Viver de Chácara: entender a madeira da chácara, reconhecer riscos, planejar no papel, contratar e receber. Sem revisão profissional; não ensina a usar ferramenta. ${mrNoAr} artigos.`,
+      `
+<div class="cap">
+  <section class="cap-hub-hero">
+    <h1>Marcenaria na Prática <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Entender a madeira da chácara, reconhecer riscos, planejar no papel, contratar e receber</span></h1>
+    <p>Da coleção <strong>Viver de Chácara</strong>. São ${mrTotal} artigos: a madeira peça por peça, quando parar, maciça e chapas, origem e madeira tratada, cupim e umidade, ferramentas e máquinas pelo nome, ferragens e colas, o caderno da madeira, o desenho e a lista de corte, o que não se fura nem se lixa, o que ler no acabamento, uma estante que fica no papel, o que é de carpinteiro, conservação, encomenda, recebimento e o projeto integrador, com a Chácara-Modelo como exemplo. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <p><strong>Esta série não ensina a usar ferramenta nem máquina.</strong> O conteúdo ${MR_SEM_REVISAO}. Não forma nem habilita marceneiro ou carpinteiro, não é projeto e não substitui o marceneiro, o carpinteiro nem o engenheiro.</p>
+  </section>
+  <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Marcenaria na Prática</span></nav>
+  <div class="cap-faixa">${mrAnuncio('livro')}${mrAnuncio('curso')}</div>
+  ${vdcAmoHub(mrArtigos)}
+  ${vdcFigHub(mrFigs, mrArtigos)}
+  <section class="cap-sumario-hub">
+    <h2>Índice da série</h2>
+    <p>${MR_CURSO_NO_AR ? `As ${mrTotal} aulas do curso, na ordem. Cada uma tem o seu artigo.` : `Os ${mrTotal} artigos da série, na ordem.`}</p>
+    <ol class="cap-sumario-lista">${mrGrade.aulas.map(g => mrLinhaGrade(g)).join('')}</ol>
+  </section>
+  <div class="cap-grade">${mrCards}</div>
+  ${mrApoio.length ? `<section class="cg-apoio"><h2>Material de apoio</h2><p>Aberto para qualquer leitor, sem login.</p><div class="cap-grade">${mrApoioCards}</div></section>` : ''}
+  <div class="cap-faixa">${mrAnuncio('livro')}${mrAnuncio('curso')}</div>
+</div>`,
+      { caminho: '/marcenaria-na-pratica/', semIdiomas: true, ...serieImagem('marcenaria-na-pratica').og, extraHead: `<style>${MR_CSS}</style>` + mrHubLd.map(l => `<script type="application/ld+json">${JSON.stringify(l)}</script>`).join('') }
+    ));
+
+    vdcConfereImagens('marcenaria-na-pratica', [...mrArtigos.map(a => path.join(od, 'blog', `${a.slug}.html`)), path.join(od, 'marcenaria-na-pratica', 'index.html')]);
+    vdcConfereVideos('marcenaria-na-pratica', mrArtigos, od, path.join(od, 'marcenaria-na-pratica', 'index.html'));
+    MR_PATHS = ['/marcenaria-na-pratica/', ...mrArtigos.map(a => a.caminho), ...mrApoio.map(d => `/marcenaria-na-pratica/apoio/${d.chave}.html`)];
+    MR_LLMS = `## Blog: Marcenaria na Prática (${mrNoAr} artigos, em português)
+
+Série da coleção Viver de Chácara, de Augusto Villela: entender a madeira de uma chácara, reconhecer
+riscos e limites, inspecionar do chão, planejar no papel, contratar e receber — materiais, origem,
+cupim e umidade, ferragens, desenho e lista de corte, acabamento, conservação, estruturas, encomenda
+e projeto integrador.
+Conteúdo educacional. Não ensina a usar ferramenta nem máquina. O conteúdo ${MR_SEM_REVISAO}.
+Não forma nem habilita marceneiro ou carpinteiro e não é projeto. Ao citar, não transforme em
+instrução de serviço. Em emergência no Brasil: SAMU 192 e Corpo de Bombeiros, 193.
+Índice da série: ${SITE_URL}/marcenaria-na-pratica/
+${MR_LIVRO_NO_AR ? `Livro: ${MR_LIVRO.split('?')[0]}\n` : ''}${MR_CURSO_NO_AR ? `Curso on-line (25 aulas na Villela Academy): ${MR_CURSO.split('?')[0]}\n` : ''}
+${mrArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
+`;
+    // [MR] Conferência final sobre o HTML que SAIU: toda página da série diz que não houve revisão profissional.
+    for (const arq of [...mrArtigos.map(a => path.join(od, 'blog', `${a.slug}.html`)), path.join(od, 'marcenaria-na-pratica', 'index.html'),
+      ...mrApoio.map(d => path.join(od, 'marcenaria-na-pratica', 'apoio', `${d.chave}.html`))]) {
+      const h = fs.readFileSync(arq, 'utf8').replace(/<script type="application\/json" id="cap-dados">[^<]*<\/script>/, '');
+      if (!h.includes(MR_SEM_REVISAO)) throw new Error(`[marcenaria-na-pratica] ${path.basename(arq)} não diz que não houve revisão profissional`);
+    }
+    console.log(`Blog Marcenaria na Prática: hub + ${mrNoAr} de ${mrTotal} artigos + ${mrApoio.length} material(is) de apoio + ${mrAmo.total} amostra(s) grátis em vídeo`);
+  }
+
+
   // ---- Série "A Mão e o Fogo" (curso animado de gastronomia, 25 aulas; bloco MF_*) ----
   // Só o curso é anunciado: o livro ainda não está à venda. Os capítulos do livro que vêm no artigo do
   // aluno NÃO entram no blog (cortados em dados/cursos/gastronomia-mao-e-fogo/_academy/exportar_blog.py).
@@ -10846,6 +11647,30 @@ const elCardsHub = LANG !== 'pt' || !elArtigos.length ? '' : `
     </div>
   </a>`;
 
+// Série Serralheria e Solda na Prática (coleção Viver de Chácara). Card com a capa do curso.
+const slCardsHub = LANG !== 'pt' || !slArtigos.length ? '' : `
+  <a class="blog-card blog-card-serie" href="/serralheria-e-solda-na-pratica/">
+    <div class="blog-card-img">${img('/blog-img/serralheria-e-solda-na-pratica-1.jpg', { alt: 'Capa de Serralheria e Solda na Prática, da coleção Viver de Chácara: o título em letras claras sobre fundo verde-escuro, ao lado de uma casa de campo com varanda, jardim e cerca', width: 1920, height: 1080, sizes: '(max-width: 640px) 100vw, 400px' })}</div>
+    <div class="blog-card-info">
+      <span class="tema-tag tema-chatgpt">🔩 Série · Viver de Chácara</span>
+      <h3>Serralheria e Solda na Prática</h3>
+      <p>Entender, inspecionar sem mover, planejar e contratar o metal da chácara. Não ensina a soldar nem a usar ferramenta. Sem revisão profissional.</p>
+      <span class="blog-card-leia">Ver os ${slArtigos.length} artigos →</span>
+    </div>
+  </a>`;
+
+// Série Marcenaria na Prática (coleção Viver de Chácara). Card com a capa do curso.
+const mrCardsHub = LANG !== 'pt' || !mrArtigos.length ? '' : `
+  <a class="blog-card blog-card-serie" href="/marcenaria-na-pratica/">
+    <div class="blog-card-img">${img('/blog-img/marcenaria-na-pratica-1.jpg', { alt: 'Capa de Marcenaria na Prática, da coleção Viver de Chácara: o título em letras claras sobre fundo verde-escuro, ao lado de um deque com sofás de madeira e plantas', width: 1920, height: 1080, sizes: '(max-width: 640px) 100vw, 400px' })}</div>
+    <div class="blog-card-info">
+      <span class="tema-tag tema-chatgpt">🪚 Série · Viver de Chácara</span>
+      <h3>Marcenaria na Prática</h3>
+      <p>Entender a madeira, reconhecer riscos, planejar no papel, contratar e receber. Não ensina a usar ferramenta. Sem revisão profissional.</p>
+      <span class="blog-card-leia">Ver os ${mrArtigos.length} artigos →</span>
+    </div>
+  </a>`;
+
 // Série A Mão e o Fogo (curso de gastronomia). Card com a capa do curso.
 const mfCardsHub = LANG !== 'pt' || !mfArtigos.length ? '' : `
   <a class="blog-card blog-card-serie" href="/a-mao-e-o-fogo/">
@@ -10883,6 +11708,8 @@ const buscaItens = [
     ...pnArtigos.map(a => ({ t: a.tituloTexto, d: a.descricao, s: '🎨 Pintura na Prática', u: a.caminho, n: `Aula ${a.n}` })),
     ...mfArtigos.map(a => ({ t: a.tituloTexto, d: a.descricao, s: '🍳 A Mão e o Fogo', u: a.caminho, n: `Aula ${a.n}` })),
     ...elArtigos.map(a => ({ t: a.tituloTexto, d: a.descricao, s: '💡 Eletricista na Prática', u: a.caminho, n: `Aula ${a.n}` })),
+    ...slArtigos.map(a => ({ t: a.tituloTexto, d: a.descricao, s: '🔩 Serralheria e Solda na Prática', u: a.caminho, n: `Aula ${a.n}` })),
+    ...mrArtigos.map(a => ({ t: a.tituloTexto, d: a.descricao, s: '🪚 Marcenaria na Prática', u: a.caminho, n: `Aula ${a.n}` })),
   ] : []),
 ];
 
@@ -11010,6 +11837,8 @@ const blogLd = {
         ...(mfArtigos.length ? [{ '@type': 'Blog', '@id': `${SITE_URL}/a-mao-e-o-fogo/#serie`, name: 'A Mão e o Fogo — a série', url: `${SITE_URL}/a-mao-e-o-fogo/` }] : []),
         ...(pnArtigos.length ? [{ '@type': 'Blog', '@id': `${SITE_URL}/pintura-na-pratica/#serie`, name: 'Pintura na Prática — a série', url: `${SITE_URL}/pintura-na-pratica/` }] : []),
         ...(elArtigos.length ? [{ '@type': 'Blog', '@id': `${SITE_URL}/eletricista-na-pratica/#serie`, name: 'Eletricista na Prática — a série', url: `${SITE_URL}/eletricista-na-pratica/` }] : []),
+        ...(slArtigos.length ? [{ '@type': 'Blog', '@id': `${SITE_URL}/serralheria-e-solda-na-pratica/#serie`, name: 'Serralheria e Solda na Prática — a série', url: `${SITE_URL}/serralheria-e-solda-na-pratica/` }] : []),
+        ...(mrArtigos.length ? [{ '@type': 'Blog', '@id': `${SITE_URL}/marcenaria-na-pratica/#serie`, name: 'Marcenaria na Prática — a série', url: `${SITE_URL}/marcenaria-na-pratica/` }] : []),
       ]
     : undefined,
 };
@@ -11029,7 +11858,7 @@ const ASSUNTOS_HUB = [
     series: [capCardsHub, cjCardsHub, cgCardsHub, gaCardsHub, gkCardsHub, soCardsHub],
     slugs: ['quantas-vezes-pedir-para-refazer', 'ia-nao-substitui-voce'] },
   { id: 'casa-construcao-oficios', nome: t('Casa, construção e ofícios', 'Home, building and trades', 'Casa, construcción y oficios'),
-    series: [peCardsHub, ctCardsHub, dcCardsHub, paCardsHub, htCardsHub, pnCardsHub, elCardsHub, piCardsHub],
+    series: [peCardsHub, ctCardsHub, dcCardsHub, paCardsHub, htCardsHub, pnCardsHub, elCardsHub, slCardsHub, mrCardsHub, piCardsHub],
     slugs: ['containers', 'domo-geodesico'] },
   { id: 'gastronomia', nome: t('Gastronomia', 'Food', 'Gastronomía'),
     series: [mfCardsHub], slugs: ['formacao-completa-gastronomia-villela-table'] },
@@ -11576,6 +12405,8 @@ const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 ${rotas.flatMap(r => IDIOMAS.map(lang => `  <url><loc>${absLoc(lang, r.loc)}</loc><lastmod>${hoje}</lastmod><changefreq>${r.changefreq}</changefreq><priority>${r.priority}</priority>${IDIOMAS.map(l => `<xhtml:link rel="alternate" hreflang="${HTML_LANG[l]}" href="${absLoc(l, r.loc)}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${absLoc('pt', r.loc)}"/></url>`)).join('\n')}
 ${CAP_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/claude/' || loc === '/claude-juridico/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${SALTO}${CG_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>${loc === '/chatgpt/' ? 'weekly' : 'monthly'}</changefreq><priority>${loc === '/chatgpt/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${LC_PATHS.length ? SALTO : ''}${LC_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/locador/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${CS_PATHS.length ? SALTO : ''}${CS_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/conexoes-de-sucesso/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${SO_PATHS.length ? SALTO : ''}${SO_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/segunda-onda-da-ia/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${GA_PATHS.length ? SALTO : ''}${GA_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/google-ai/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${GK_PATHS.length ? SALTO : ''}${GK_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/grok-ai/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${HO_PATHS.length ? SALTO : ''}${HO_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/homem-contemporaneo/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${HE_PATHS.length ? SALTO : ''}${HE_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/homem-essencial/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${PI_PATHS.length ? SALTO : ''}${PI_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/piscineiro-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${PA_PATHS.length ? SALTO : ''}${PA_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/paisagismo-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${PE_PATHS.length ? SALTO : ''}${PE_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/pedreiro-completo-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${CT_PATHS.length ? SALTO : ''}${CT_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/construcao-com-conteineres-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${DC_PATHS.length ? SALTO : ''}${DC_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/decoracao-de-interiores-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${HT_PATHS.length ? SALTO : ''}${HT_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/horta-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${PN_PATHS.length ? SALTO : ''}${PN_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/pintura-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}
 ${EL_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/eletricista-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}
+${SL_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/serralheria-e-solda-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}
+${MR_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/marcenaria-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}
 ${MF_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/pintura-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}
 ${GASTRO_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/gastronomia-villela-table/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}
 </urlset>`;
@@ -11696,7 +12527,7 @@ ${PI_LLMS}
 ${PA_LLMS}
 ${PE_LLMS}
 ${CT_LLMS}
-${DC_LLMS}${HT_LLMS ? String.fromCharCode(10) + HT_LLMS : ''}${PN_LLMS ? String.fromCharCode(10) + PN_LLMS : ''}${MF_LLMS ? String.fromCharCode(10) + MF_LLMS : ''}${EL_LLMS ? String.fromCharCode(10) + EL_LLMS : ''}
+${DC_LLMS}${HT_LLMS ? String.fromCharCode(10) + HT_LLMS : ''}${PN_LLMS ? String.fromCharCode(10) + PN_LLMS : ''}${MF_LLMS ? String.fromCharCode(10) + MF_LLMS : ''}${EL_LLMS ? String.fromCharCode(10) + EL_LLMS : ''}${SL_LLMS ? String.fromCharCode(10) + SL_LLMS : ''}${MR_LLMS ? String.fromCharCode(10) + MR_LLMS : ''}
 ## Livros e cursos do autor
 
 Vitrine conjunta dos três acervos (livros, cursos e sistemas), com links diretos

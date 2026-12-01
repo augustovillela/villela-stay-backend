@@ -1,0 +1,352 @@
+{
+ "01-o-metal-da-chacara": [
+  [
+   "Este curso ensina a soldar ou a usar ferramenta?",
+   "Não. Ele não ensina a soldar nem a usar ferramenta ou máquina. O assunto é entender, observar, planejar no papel, parar, contratar e receber."
+  ],
+  [
+   "Preciso saber o material de cada peça para começar o caderno?",
+   "Não. O que consta em nota ou etiqueta é copiado, e o resto fica como “a informar”, com a indicação de quem pode responder."
+  ],
+  [
+   "Algum serralheiro ou soldador revisou o conteúdo?",
+   "Não. Ele não passou por revisão de serralheiro, soldador, engenheiro, técnico de segurança ou advogado, e não substitui o profissional que avalia a peça."
+  ]
+ ],
+ "02-seguranca-e-limites": [
+  [
+   "Preciso ter certeza do perigo para parar?",
+   "Não. A suspeita basta. Parar é não continuar, afastar quem pode se machucar e registrar o que se viu, de um lugar afastado."
+  ],
+  [
+   "O que fazer com um portão que saiu do trilho?",
+   "Não mova, nem um pouco para conferir. Afaste pessoas e animais e chame quem faz o serviço. Se alguém se ferir, ligue para o Corpo de Bombeiros, 193, ou para o SAMU, 192."
+  ],
+  [
+   "Um tambor que parece vazio pode ser mexido?",
+   "Não, quando ele pode ter guardado combustível, gás ou produto químico. Pode haver resto ou vapor dentro, e quem for chamado precisa ouvir essa história."
+  ]
+ ],
+ "03-fogo-fumos-e-olhos": [
+  [
+   "O risco da solda é só de quem solda?",
+   "Não. Fogo, fumos, luz muito forte e fagulhas alcançam quem passa, quem olha de longe, os animais e a vegetação em volta."
+  ],
+  [
+   "Posso olhar a solda de relance ou com óculos de sol?",
+   "Não olhe o arco, que é a luz forte da solda. Óculos de sol não são proteção. Com dor ou incômodo nos olhos, procure atendimento sem se medicar por conta própria."
+  ],
+  [
+   "Por que a tinta antiga de um portão preocupa?",
+   "Porque pode conter chumbo. Raspar, lixar, limar ou aquecer espalha ou libera o metal. Informe ao contratado que a história da tinta é desconhecida."
+  ]
+ ],
+ "04-material-e-perfil": [
+  [
+   "Dá para saber o material pela cor?",
+   "Não. A cor que se vê é a da tinta. O material se descobre por nota, etiqueta, manual ou pergunta a quem sabe, e a origem da resposta se anota."
+  ],
+  [
+   "Posso riscar ou lixar a peça para descobrir do que é feita?",
+   "Não. Teste caseiro fica de fora: pode estragar a peça e, em pintura antiga, soltar chumbo. Sem resposta, a ficha diz “a informar”."
+  ],
+  [
+   "O que é perfil?",
+   "É a forma do pedaço comprido de metal, vista de frente pela ponta. Desenhar essa forma ajuda a conversar com a loja ou com quem fabrica."
+  ]
+ ],
+ "05-as-unioes": [
+  [
+   "Quais uniões o curso apresenta?",
+   "Parafuso, rebite e solda. O objetivo é reconhecer, anotar e saber a quem levar a dúvida, sem comparar qual segura mais."
+  ],
+  [
+   "Uma solda de aparência regular está boa?",
+   "Não se pode afirmar. Uma solda não se declara boa pelo olhar, e um cordão de aparência regular não prova resistência."
+  ],
+  [
+   "E quando não dá para ver qual é a união?",
+   "Escreva “união a confirmar” ou “união não vista”. Palpite com cara de certeza engana quem lê depois."
+  ]
+ ],
+ "06-ferramentas-e-protecao": [
+  [
+   "Ter a ferramenta em casa muda de quem é o serviço?",
+   "Não. Uma máquina de disco herdada continua sendo do contratado. Reconhecer e anotar uma ferramenta não é o mesmo que usar."
+  ],
+  [
+   "O que fazer com ferramenta com defeito à vista?",
+   "Ela fica de lado, identificada, para que ninguém a pegue sem saber. Defeito elétrico é de assistência técnica ou de eletricista."
+  ],
+  [
+   "O curso indica marca ou modelo para comprar?",
+   "Não. A aula propõe o inventário do que já existe, com o que se vê sem desmontar e onde estão os documentos."
+  ]
+ ],
+ "07-maquinas-e-quem-opera": [
+  [
+   "Posso usar a esmerilhadeira emprestada do vizinho?",
+   "Neste curso, não. Esmerilhadeira, máquina de cortar com disco e máquina de solda são do contratado, e o curso não ensina a usá-las."
+  ],
+  [
+   "O que perguntar ao contratado sobre a máquina dele?",
+   "Se ela chega com as proteções no lugar, se ele conhece o material e trouxe o disco adequado e se a máquina tem duplo isolamento. Você pergunta e anota."
+  ],
+  [
+   "Onde fica uma máquina guardada na propriedade?",
+   "Fora do alcance de criança e de hóspede, com o combinado por escrito de que ninguém a usa sem a sua autorização e sem o preparo que o serviço pede."
+  ]
+ ],
+ "08-portoes-e-porteiras": [
+  [
+   "Posso empurrar o portão para ver o que está errado?",
+   "Não. Portão suspeito não se move. A inspeção é só olhando, de longe, e perguntando a quem usa."
+  ],
+  [
+   "O que muda quando há fio perto do portão?",
+   "É caso de parar e chamar. Fio que parece rompido ou caído não se toca, nem o portão: afaste as pessoas e chame a concessionária ou o Corpo de Bombeiros, 193."
+  ],
+  [
+   "“Nada visto” quer dizer que o portão está em ordem?",
+   "Não. Quer dizer apenas que, de onde se olhou e naquela data, nada apareceu."
+  ]
+ ],
+ "09-grades-corrimaos-e-suportes": [
+  [
+   "Posso sacudir o corrimão para ver se está firme?",
+   "Não. O que protege de queda não se testa: não se apoie, não se pendure e não puxe. Olhe do piso firme e chame se houver sinal."
+  ],
+  [
+   "O que fazer se não consigo ver a parte que preocupa?",
+   "Anote como “não visto” e chame um profissional. Não suba em escada, banco ou telhado para chegar mais perto."
+  ],
+  [
+   "Quem avalia o que sustenta a caixa-d’água elevada?",
+   "É assunto de projeto e de profissional. Ao dono cabe olhar do chão, anotar o que aparece e chamar."
+  ]
+ ],
+ "10-o-caderno-do-metal": [
+  [
+   "Para que serve o caderno do metal?",
+   "Para registrar o que se viu, quando se viu e quem faz o próximo passo, com uma ficha para cada peça."
+  ],
+  [
+   "Posso deixar campos sem resposta?",
+   "Sim. “A informar” e “não visto” mostram o que falta perguntar. Escrever uma causa no lugar do que se viu é o erro a evitar."
+  ],
+  [
+   "Quando voltar à ficha de uma peça?",
+   "Depois de chuva forte, vento ou batida, antes de receber hóspedes e depois de um serviço. A frequência é escolhida pelo dono."
+  ]
+ ],
+ "11-medir-e-conferir-o-esquadro": [
+  [
+   "Que peça pode ser medida neste curso?",
+   "Só peça solta e parada, leve e sem borda cortante nem pintura descascando. Portão, grade e corrimão instalados ficam fora: quem fabrica mede."
+  ],
+  [
+   "Diagonais iguais bastam para dizer que o canto está em esquadro?",
+   "Não. Os lados opostos também precisam ser iguais. Por isso os lados são conferidos antes das diagonais."
+  ],
+  [
+   "O curso diz qual diferença de medida é aceitável?",
+   "Não. A diferença é anotada, e quem decide numa peça de uso é o profissional que responde por ela."
+  ]
+ ],
+ "12-desenho-e-lista-de-corte": [
+  [
+   "O desenho precisa estar em escala?",
+   "Não. Precisa dizer que está sem escala e trazer as cotas, que são as medidas escritas, com a unidade."
+  ],
+  [
+   "O que fazer com uma medida que ainda não se sabe?",
+   "Ela entra como letra no desenho e na lista de corte, até que a loja ou o profissional informe."
+  ],
+  [
+   "O curso diz que espessura usar num portão ou numa grade?",
+   "Não. Ele não dimensiona peça de uso. Perfil, espessura e fixação são perguntas para o profissional, com projeto quando couber."
+  ]
+ ],
+ "13-prender-e-serrar": [
+  [
+   "Esta aula ensina a prender e serrar?",
+   "Não. Ela trata só da decisão: as condições, o lugar, quem não faz e as recusas. Nenhum passo de ferramenta é ensinado."
+  ],
+  [
+   "Posso serrar um pedaço de um portão instalado?",
+   "Não. Peça instalada, material desconhecido e pintura de história desconhecida ficam fora. O serviço é do contratado."
+  ],
+  [
+   "Dizer que não vou fazer é um resultado válido?",
+   "Sim. Decidir contratar o corte, ou não fazer agora, também é resposta."
+  ]
+ ],
+ "14-rebarba-e-borda": [
+  [
+   "Como saber se uma borda está lisa?",
+   "Olhando, com a peça solta e parada. Nunca com o dedo: borda recém-cortada pode ter sobra cortante e quina viva."
+  ],
+  [
+   "Esta aula ensina a tirar rebarba?",
+   "Não. Ela trata do que olhar, anotar, comparar e recusar. Acabamento que precisa ficar exato é contratado."
+  ],
+  [
+   "Por que não limar uma peça com tinta antiga?",
+   "Porque a tinta de história desconhecida pode ter chumbo, e limar espalha pó e lascas."
+  ]
+ ],
+ "15-furos": [
+  [
+   "Esta aula ensina a furar?",
+   "Não. Ela trata do que decidir, do que perguntar ao manual e do que conferir numa peça pronta."
+  ],
+  [
+   "Posso fazer um furo numa chapa presa ao portão?",
+   "Não. A chapa está instalada, e furar o que está instalado é serviço de quem foi contratado."
+  ],
+  [
+   "E se a máquina guardada não tiver manual?",
+   "Anote o modelo com ela desligada e peça o documento ao fabricante ou à assistência. Sem manual, a máquina fica de lado."
+  ]
+ ],
+ "16-parafuso-e-rebite": [
+  [
+   "Posso repor um parafuso que falta no portão?",
+   "Neste curso, não. Peça instalada se nota e se registra; quem mexe é o contratado."
+  ],
+  [
+   "O que é a lista de ferragem?",
+   "É a relação das peças compradas que unem, como cantoneiras de união, parafusos ou rebites, com o que ainda se precisa perguntar em letra."
+  ],
+  [
+   "O curso diz qual união é melhor?",
+   "Não. Escolher a união de uma peça de uso é assunto de projeto e de profissional."
+  ]
+ ],
+ "17-o-quadro-de-estudo": [
+  [
+   "O quadro de estudo existe na propriedade?",
+   "Não. É um exercício de projeto, que não sustenta peso e não tem uso. O curso pode ser concluído sem montar nada."
+  ],
+  [
+   "O que anotar se o quadro estiver fora de esquadro?",
+   "Anote o que a trena mostrou, com a data. Registrar a diferença vale mais que dizer que ficou bom."
+  ],
+  [
+   "Esta aula ensina a montar o quadro?",
+   "Não. Ela trata da ficha de conferência. Nenhum passo de ferramenta, de união ou de montagem é ensinado."
+  ]
+ ],
+ "18-os-processos-de-solda": [
+  [
+   "Esta aula ensina algum processo de solda?",
+   "Não. Ela apresenta os nomes para você anotar e perguntar. Quem quiser aprender a soldar deve procurar curso presencial, com instrutor."
+  ],
+  [
+   "Qual processo de solda devo escolher?",
+   "Quem escolhe é o profissional. Peça que o nome do processo venha escrito na proposta."
+  ],
+  [
+   "O que informar ao contratado antes do orçamento?",
+   "O que há na superfície da peça, ou “não sei”, e o que há em volta. Não raspe a tinta para descobrir."
+  ]
+ ],
+ "19-o-local-preparado-o-que-exigir": [
+  [
+   "O local da solda pode ser decidido no dia?",
+   "Não é o indicado. Ele se combina antes, por escrito, com o contratado."
+  ],
+  [
+   "O que fazer se aparecer fumaça ou brasa depois do serviço?",
+   "Afaste-se, afaste as pessoas e ligue para o Corpo de Bombeiros, 193. Havendo ferido, ligue também para o SAMU, 192."
+  ],
+  [
+   "Cumprir a folha de exigências deixa o serviço seguro?",
+   "Não se pode afirmar isso. A folha ajuda a conferir o que o dono consegue verificar e não substitui quem entende de solda."
+  ]
+ ],
+ "20-o-equipamento-do-soldador": [
+  [
+   "Para que o dono precisa conhecer o equipamento do soldador?",
+   "Para exigir e para saber quando pedir o adiamento. Não é para vestir nem para operar."
+  ],
+  [
+   "Quando o serviço não começa?",
+   "Quando o profissional está sem proteção para os olhos, de chinelo ou sem calçado de segurança, ou quando o piso está molhado."
+  ],
+  [
+   "Ver todo o equipamento assegura uma solda bem feita?",
+   "Não. Ver os itens não diz nada sobre o resultado. Quando a peça pede, a solda é avaliada por inspetor ou engenheiro."
+  ]
+ ],
+ "21-olhar-uma-solda": [
+  [
+   "Quando posso olhar a junta?",
+   "Depois que o soldador terminar, retirar a escória e liberar, sem tocar na peça."
+  ],
+  [
+   "Se não vi nenhum sinal, a solda está boa?",
+   "Não. Escreva que não viu os sinais da lista, com a data. Não ver defeito não prova resistência."
+  ],
+  [
+   "O que fazer se aparecer uma trinca?",
+   "Pare, afaste as pessoas, fotografe de longe e chame quem faz o serviço. Peça a resposta por escrito."
+  ]
+ ],
+ "22-ferrugem": [
+  [
+   "Toda ferrugem pede a mesma pressa?",
+   "Não. Mancha na superfície se registra e se programa a conservação. Metal que solta lascas ou está furado se contrata, e peça furada é caso de parar e chamar."
+  ],
+  [
+   "Onde olhar primeiro?",
+   "Nos pés junto ao piso, nos encontros das peças e onde a água para, sempre de pés no chão e sem tocar."
+  ],
+  [
+   "Pintar por cima resolve?",
+   "Este curso não indica produto nem preparo. Pintar por cima para esconder faz perder o sinal de vista; pergunte a quem vai cuidar da peça."
+  ]
+ ],
+ "23-calendario-de-conservacao": [
+  [
+   "De onde vem o prazo de cada linha do calendário?",
+   "Primeiro do manual do fabricante. Sem ele, de um guia para edificações, quando se aplica, ou de uma data escolhida pelo dono, escrita como tal."
+  ],
+  [
+   "Uma data escolhida por mim vale como recomendação técnica?",
+   "Não. É um lembrete, e não diz que a peça está em ordem entre uma data e outra."
+  ],
+  [
+   "O calendário manda reapertar ou lubrificar?",
+   "Não. Ele diz o que olhar, quando, quem e de onde veio o prazo. Em peça instalada, esses serviços são do contratado."
+  ]
+ ],
+ "24-contratar-e-receber": [
+  [
+   "Como comparar propostas diferentes?",
+   "Entregue o mesmo pedido escrito a todos e compare o que cada resposta inclui antes de olhar o total."
+  ],
+  [
+   "Quando conferir o serviço recebido?",
+   "Com o serviço parado, sem segurar nem movimentar a peça. Quem movimenta um portão é o contratado."
+  ],
+  [
+   "E se a peça trincar ou soltar depois da entrega?",
+   "Afaste as pessoas, não tente firmar, avise o contratado, fotografe de longe e reclame por escrito. Na dúvida sobre prazos de reclamação, consulte o órgão de defesa do consumidor ou um advogado."
+  ]
+ ],
+ "25-projeto-integrador": [
+  [
+   "Preciso soldar ou comprar material para concluir?",
+   "Não. O projeto final é de papel: o caderno do metal, o desenho e a lista de corte do quadro de estudo."
+  ],
+  [
+   "Concluir o curso forma serralheiro ou soldador?",
+   "Não. O curso não forma e não dá habilitação para serralheria nem solda."
+  ],
+  [
+   "Um caderno com muitas lacunas está errado?",
+   "Não. Importa que o que se sabe, o que se supõe e o que falta perguntar estejam separados."
+  ]
+ ]
+}
