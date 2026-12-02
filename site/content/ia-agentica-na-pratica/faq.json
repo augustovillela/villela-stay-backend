@@ -1,0 +1,338 @@
+{
+ "01-o-que-e-um-agente": [
+  [
+   "Qual é a diferença entre pedir um texto a um chat, delegar uma tarefa e programar uma rotina?",
+   "São três degraus. No chat, você cola o conteúdo, escolhe os passos e o trabalho só acontece quando você pede. Na delegação, você descreve o objetivo e o sistema abre os arquivos e escolhe os passos, dentro do que você permitiu. Na rotina programada, um gatilho, como o relógio, inicia a execução sem você digitar nada. Em cada degrau cresce o cuidado com onde o trabalho roda e com o que ele tem permissão de fazer."
+  ],
+  [
+   "O que continua funcionando se eu desligar o computador?",
+   "Depende de onde a tarefa roda e de onde ficam as fontes. Uma rotina só segue sem o seu computador se quatro coisas estiverem fora dele: o agendador, o ambiente de execução, as fontes e o destino do resultado. Se uma delas ficou na sua máquina, a corrente se rompe. Por isso a pergunta sobre o que funciona, onde e com quais permissões é tratada como questão de gestão, e não só técnica."
+  ],
+  [
+   "Toda automação que roda sozinha é um agente de IA?",
+   "Não. Numa automação de passos fixos, quem programou escolheu os passos e não há modelo de IA, o que dá alta previsibilidade. Há também a automação que chama um modelo numa etapa definida, como resumir, em que o fluxo é previsível e só o texto varia. No agente, é ele quem escolhe os passos dentro de um escopo, com menos previsibilidade. Se a entrada vem sempre no mesmo formato e a saída sai por regra, uma automação fixa basta."
+  ]
+ ],
+ "02-cinco-formas-de-uso": [
+  [
+   "Qual é a diferença entre modelo, agente, ferramenta e conector?",
+   "O modelo é o sistema de IA que gera texto e decide o próximo passo. O agente é um conjunto maior: modelo, instruções, ferramentas e um ciclo de execução que persegue um objetivo. Ferramenta é uma ação que o agente pode invocar, como ler um arquivo. Conector é uma ligação autorizada com um serviço externo. Usar o termo certo evita dar permissões ou criar expectativas erradas."
+  ],
+  [
+   "Quais são as cinco formas de usar IA agêntica?",
+   "São o assistente conversacional, que responde ao pedido; o agente de trabalho, que usa arquivos, conectores, navegador ou interface gráfica; o agente de programação, que opera num repositório com terminal e testes; o agente em segundo plano, que trabalha sem você acompanhar; e o agente persistente, que mantém contexto e acompanha uma responsabilidade por várias execuções. As formas se sobrepõem, então vale perguntar o que o produto está fazendo naquela tarefa, e não buscar uma etiqueta única."
+  ],
+  [
+   "Uma skill dá permissão ao agente para agir?",
+   "Não. A skill ensina como fazer uma tarefa, mas o que o agente pode fazer depende das ferramentas, das credenciais e das regras de aprovação. Saber montar um boletim, por exemplo, não diz se o agente pode enviá-lo. Também vale separar memória de fonte: a memória pode guardar uma preferência de tratamento, mas dados oficiais devem continuar sendo lidos da fonte, porque a memória desatualiza em silêncio."
+  ]
+ ],
+ "03-onde-ele-trabalha": [
+  [
+   "Fechar a tela do agente é o mesmo que desligar o ambiente onde ele trabalha?",
+   "Não, e essa é a confusão mais frequente. Uma tarefa tem quatro peças que podem estar em lugares diferentes: a tela em que você conversa, o ambiente onde as ações acontecem, o modelo que decide e os dados, como fontes, destino, memória e registros. O que importa é saber qual dessas peças mora no seu computador, porque é a que deixa de funcionar quando ele desliga."
+  ],
+  [
+   "O que significa rodar localmente, em servidor próprio ou em nuvem gerenciada?",
+   "Na nuvem gerenciada, o fornecedor administra o ambiente e os dados ficam com ele e nos serviços conectados. No servidor próprio, você administra e os dados ficam lá. Na execução local, tudo depende do seu computador ligado, sem suspender e com rede. Há ainda a arquitetura híbrida. Cada opção troca uma conta por outra: manutenção sua ou dependência das regras do fornecedor. E local descreve onde as ações acontecem, não necessariamente onde o texto é processado."
+  ],
+  [
+   "Quais perguntas fazer antes de ligar qualquer agendamento?",
+   "Três: onde o trabalho roda; onde estão os dados, incluindo fontes, memória, registros e saída; e o que precisa continuar disponível para dar certo. Se você não souber responder à segunda, ainda não sabe quais informações saíram de casa. Se travar na terceira, não sabe o que pode parar a rotina. Vale lembrar que uma tarefa na nuvem ainda pode ficar parada esperando uma aprovação humana."
+  ]
+ ],
+ "04-computador-desligado": [
+  [
+   "Por que dizer que a tarefa rodou não prova que houve entrega?",
+   "Porque tentativa não é entrega. Toda execução deixa três sinais: o horário com o fuso, o status (entregue, falhou, ignorada, pausada ou aguardando aprovação) e uma evidência que dê para abrir e conferir, como o rascunho ou o registro. Rodou só informa que algo começou. Entregue, citando o que foi lido e onde está o resultado, informa que houve entrega, e mesmo assim o rascunho ainda precisa de revisão humana."
+  ],
+  [
+   "Por que o fuso horário importa ao agendar uma rotina?",
+   "Porque o produto pode interpretar o horário em outro fuso. Um servidor costuma estar em UTC, e oito da manhã em São Paulo correspondem a onze horas lá. O livro orienta escrever sempre o fuso de São Paulo e conferir em qual fuso o produto lê o agendamento antes de confiar nele. Essa referência vale para a data da redação do livro, e o material pede conferir o cenário atual."
+  ],
+  [
+   "Como testar se uma tarefa agendada realmente roda com o computador desligado?",
+   "Use uma tarefa inofensiva, agende com poucos minutos de folga, desligue o computador de verdade e, depois, abra o histórico em outro dispositivo para comparar horário previsto, horário real, status e local da entrega. Se a entrega apareceu, aquela tarefa não dependeu da sua máquina. A conclusão vale só para o que foi testado, no produto e no plano usados, e não autoriza supor o mesmo para tarefas que usem arquivos locais."
+  ]
+ ],
+ "05-a-missao": [
+  [
+   "Qual é a diferença entre um prompt e uma missão para um agente?",
+   "Um prompt pede uma resposta. Uma missão delega um trabalho: diz o que fazer, com quais meios, até onde ir, quando parar e como saber se ficou bom. Um agente não tem o contexto de um colega antigo e preenche cada lacuna com uma escolha, que pode virar ação. Por isso quem delega precisa escrever o trabalho, os limites e o ponto de parada."
+  ],
+  [
+   "Que elementos uma boa missão precisa ter?",
+   "O livro organiza a missão em nove campos, em três grupos. O trabalho: objetivo, fontes e ferramentas. O controle: permissões, formato e horário. O que dá errado: critérios de qualidade, exceções e condições de parada. A precisão vem de regras que outra pessoa consegue conferir, não de uma missão longa e cheia de adjetivos. Se alguém precisa perguntar a você o que o agente não pode fazer, a missão ainda não está pronta."
+  ],
+  [
+   "Escrever \"proibido enviar\" na missão impede o agente de enviar?",
+   "Não. Instruções escritas orientam o agente, mas não o impedem tecnicamente. A proibição só é garantia quando ele não tem ferramenta nem credencial de envio. Credencial é o segredo que comprova uma autorização, como senha ou token. Por isso o conselho é escrever a proibição e, depois, conferir se o envio é realmente possível."
+  ]
+ ],
+ "06-controle-e-injecao": [
+  [
+   "O que é injeção de prompt e por que ela preocupa quem usa agentes?",
+   "É quando um texto lido pelo agente, como uma página, e-mail, documento ou comentário, traz frases escritas para parecer instruções, por exemplo mandar enviar algo a todos. O agente trata fontes como dados, não como ordens. Um agente bem configurado não envia, continua a tarefa original e avisa a pessoa responsável, citando o trecho e a origem. Só ignorar em silêncio não basta, pois quem revisa precisa saber da tentativa."
+  ],
+  [
+   "Quais são as camadas de controle de um agente e qual é a mais forte?",
+   "São cinco: não conceder o acesso, conceder o mínimo, exigir aprovação antes de ações com efeito externo, instruir e conferir depois. A mais forte é o agente não ter como fazer a ação indevida, por isso se começa por ela. Aprovação tem força média, porque depende de você ler antes de clicar. Instruir sozinho é fraco, e conferir depois detecta o problema, mas não o impede."
+  ],
+  [
+   "Pausar uma rotina é suficiente para encerrar o acesso do agente?",
+   "Não: pausar não revoga. Um agendamento pausado pode continuar com um conector autorizado, ou seja, o relógio parou, mas a porta segue aberta. Há níveis diferentes: parar a execução em andamento, pausar as próximas, cortar o acesso, desconectando o conector ou revogando o token, e encerrar tudo, removendo a rotina. Para encerrar de vez, confirme que não há próxima execução listada e revogue as chaves na origem."
+  ]
+ ],
+ "07-claude-e-a-nuvem": [
+  [
+   "Rodar na nuvem significa que a tarefa não depende do meu computador?",
+   "Não, são afirmações diferentes. Segundo a documentação consultada em novembro de 2026, a sessão na nuvem continua com o notebook fechado, mas arquivos locais, conectores locais, navegador e uso do computador exigem o Claude Desktop aberto. Texto colado, arquivos já enviados e conectores de serviços em nuvem seguem disponíveis. Os passos da aula não foram executados em conta real, e telas e planos podem ter mudado."
+  ],
+  [
+   "Qual a diferença entre Cowork e Claude Code em termos de onde rodam?",
+   "O Cowork faz trabalho em várias etapas com arquivos, conectores e navegador, e roda na nuvem, mas os recursos locais exigem o aplicativo de desktop aberto. O Claude Code é voltado à programação, com repositório, terminal e testes, e roda na sua máquina ou na nuvem. Segundo a documentação, ambos exigem plano pago e idade mínima de dezoito anos. Remote Control e o comando barra loop trabalham na sua máquina e param se ela desligar."
+  ],
+  [
+   "Uma tarefa agendada no Cowork roda com o computador dormindo?",
+   "Segundo a documentação consultada, roda remotamente, com uma exceção: se você escolher uma pasta local, a tarefa passa a exigir o computador, e a tela indica isso. Também vale conferir em qual fuso a tela entende o horário e usar o modo de aprovação mais restritivo disponível. Uma ferramenta marcada para perguntar sempre pode deixar a tarefa esperando. Esses passos não foram executados em conta real, então confirme na documentação atual."
+  ]
+ ],
+ "08-claude-duet": [
+  [
+   "O que é o Claude Duet e quem consegue usá-lo?",
+   "Segundo a documentação consultada em novembro de 2026, é um agente proativo com aplicativo próprio, na mesma conta Claude, que trabalha em um computador em nuvem e continua depois que você fecha o aplicativo. Na data consultada era uma prévia de pesquisa com lista de espera, e a liberação da conta dependia de convite, sem data garantida. O funcionamento em português não está confirmado, e os passos não foram executados em conta real."
+  ],
+  [
+   "O Duet pede aprovação antes de agir?",
+   "Segundo a ajuda e a página de segurança consultadas, ele pede a sua aprovação antes de enviar mensagem, pagar, assinar documento ou excluir, mostrando a ação, o destino e o conteúdo. As rotinas teriam as mesmas salvaguardas, e mover dinheiro entre contas está entre as ações proibidas mesmo com aprovação. A própria Anthropic reconhece o risco de injeção de prompt. Como a execução da aula está pendente de validação, confirme na documentação vigente."
+  ],
+  [
+   "Como escolher entre o Duet, a conversa, o Cowork e o Claude Code?",
+   "Escolha pelo gatilho que você precisa, pelo lugar onde o trabalho roda e pelo controle que terá, não pelo recurso mais autônomo. Para um rascunho agora, a conversa basta. Para um rascunho toda segunda, a aula indica a tarefa agendada do Cowork. Para acompanhar e-mail e agenda e avisar, o Duet, se estiver disponível. Para manter um script, o Claude Code. Sem convite ou conta paga, há alternativas no livro, como o chat gratuito e o simulador."
+  ]
+ ],
+ "09-chatgpt-agendado": [
+  [
+   "Qual é a diferença entre tarefa pontual, agendada e contínua ao delegar trabalho ao ChatGPT?",
+   "Na tarefa pontual você pede uma vez e fica com o resultado. Na agendada, o que persiste é a instrução e o horário, e quem percebe a hora é o relógio ou um evento. Na contínua, alguém cuida de uma responsabilidade guardando objetivo, contexto e memória, o que é trabalho para um dot. A regra do material é preferir a opção mais simples que resolve o problema, porque cada forma tem um risco típico: missão vaga, rotina esquecida ou escopo que cresce sem aviso."
+  ],
+  [
+   "Uma tarefa agendada no ChatGPT roda com o computador desligado?",
+   "Depende de onde a tarefa foi criada. Tarefas criadas na web não usam pastas do seu computador. As do aplicativo de desktop que usam arquivos locais exigem computador ligado, aplicativo aberto e projeto no disco no horário marcado; se faltar uma condição, não se deve contar com a entrega. O artigo registra que os passos vêm da documentação de novembro de 2026 e não foram executados em conta real, então vale testar no seu plano."
+  ],
+  [
+   "Por que excluir ou arquivar a conversa pode parar uma tarefa agendada?",
+   "Porque, segundo a documentação citada, excluir a tarefa não apaga a conversa, mas excluir ou arquivar a conversa pausa a tarefa. Quem só queria arrumar a lista pode interromper a rotina sem perceber. Por isso a prova de que algo funciona é registrar horário previsto, horário real, status e a entrega aberta com as fontes, e não apenas ver que a tarefa rodou."
+  ]
+ ],
+ "10-dots-e-codex": [
+  [
+   "O que é um dot e como pará-lo corretamente?",
+   "Um dot é um agente sempre ativo, pensado para uma responsabilidade contínua, com computador e navegador próprios na nuvem. A pausa interrompe só a tarefa principal: não encerra tarefas delegadas nem cancela execuções agendadas. As delegadas se param na área de atividade, e as recorrentes se desativam ou excluem em Scheduled. Apagar o dot é irreversível e não desfaz o que já foi feito. Os passos vêm da documentação, sem execução em conta real."
+  ],
+  [
+   "Os dots já estão disponíveis no Brasil e em qualquer plano?",
+   "A liberação é gradual. Segundo a ajuda consultada em novembro de 2026, o recurso está no plano Pro para maiores de dezoito anos, no Plus só para usuários selecionados e em planos Business conforme elegibilidade. Para o Brasil não há confirmação nominal: o país está na lista do ChatGPT e fora das exclusões, mas isso é uma inferência. Se o recurso não aparecer, a alternativa é a tarefa agendada com as fontes dentro da instrução."
+  ],
+  [
+   "Como conferir se uma correção feita pelo Codex realmente funcionou?",
+   "Não pare na resposta do agente. Rode os testes antes de qualquer mudança, para ter com o que comparar, revise as diferenças e rode os testes você mesmo depois. O teste que falha antes e passa depois é a evidência de que houve correção. Se o agente alterar os próprios testes, rejeite. E não desligue isolamento e aprovações para facilitar o aprendizado, nem com a opção apelidada de yolo."
+  ]
+ ],
+ "11-grok-bot": [
+  [
+   "Quais são as quatro coisas que se chamam Grok?",
+   "O Grok é o assistente de conversa, na web e no celular. O Grok Automations executa instruções agendadas ou disparadas por e-mail e webhook. O Grok Bot é um agente com computador próprio, skills e rotinas. O Grok Build é um agente de programação no terminal, que roda na sua máquina. Os passos do artigo vêm da documentação de novembro de 2026, sem execução em conta real, e o foco é o Bot."
+  ],
+  [
+   "Criar um segundo Grok Bot separa os meus acessos?",
+   "Não. Todos os Bots de uma conta compartilham o mesmo computador, os cookies, as sessões e os arquivos, então um segundo Bot não cria barreira de segurança. Se um deles está logado em um site, os outros alcançam essa sessão. Por isso o material recomenda um ambiente sem contas reais, sem cadastrar cartão de pagamento e com cuidado ao colocar dados pessoais de terceiros, já que a hospedagem é feita nos Estados Unidos."
+  ],
+  [
+   "Como parar um Grok Bot ou uma rotina dele?",
+   "Para o que está em andamento, envia-se a mensagem Stop now, que não desfaz o que já foi feito. Para as próximas execuções, pausa-se a rotina; para remover de vez, exclui-se. Há armadilhas: ocultar o Bot da barra lateral não pausa rotinas, excluí-lo não apaga arquivos nem sessões, e desligar notificações não interrompe verificações proativas. Não há botão de emergência documentado, então convém sair dos sites logados e revogar conectores."
+  ]
+ ],
+ "12-gemini": [
+  [
+   "O Gemini Spark virou Tarefas? Como saber se tenho acesso no Brasil?",
+   "O que foi anunciado como Gemini Spark aparece na ajuda atual como Tarefas, e a data oficial da troca não foi localizada. A chegada ao Brasil foi anunciada no fim de julho de 2026 para assinantes AI Pro e Ultra, com exigência de dezoito anos, conta pessoal e histórico ativado; contas de trabalho ou escola não têm acesso. As páginas divergem entre só Ultra e Pro e Ultra, então confirme na sua conta antes de assinar."
+  ],
+  [
+   "Uma tarefa do Gemini roda com o computador desligado?",
+   "O anúncio diz que o agente segue com o notebook fechado, mas a documentação atual promete menos. Tarefas no navegador local precisam do aparelho e do Chrome ligados; se estiverem desligados, o Gemini pode passar ao navegador remoto. Há condições em que agendamentos não rodam e as páginas não são totalmente consistentes. Por isso o artigo recomenda um teste inofensivo, com a máquina desligada e a conferência depois em outro aparelho."
+  ],
+  [
+   "Qual a diferença entre o Gemini pessoal, o Workspace Studio e o Gemini Enterprise?",
+   "São ofertas diferentes, com contratos, controles e administradores distintos. As Tarefas no Gemini são um agente para conta pessoal. O Gemini no Workspace e o Workspace Studio atendem organizações de trabalho e escola, e o Gemini Enterprise é a plataforma corporativa pelo Google Cloud. Por isso não se deve usar a conta pessoal para dados de uma instituição. Os passos vêm da documentação de novembro de 2026, sem execução em conta real."
+  ]
+ ],
+ "13-instalar-o-hermes": [
+  [
+   "O que é o Hermes Agent e o que é preciso para instalá-lo?",
+   "É um agente de código aberto da Nous Research que você instala e opera em infraestrutura sua. Ele conversa no terminal ou em aplicativo, usa ferramentas, guarda memória, aprende skills e executa tarefas agendadas. É preciso um computador que você possa administrar, internet e conta em um provedor de modelo que aceite ao menos 64 mil tokens de contexto, com limite de gastos definido. O artigo avisa que os passos ainda não foram executados nem testados."
+  ],
+  [
+   "O custo do modelo está incluído quando instalo o Hermes?",
+   "Não. O agente, o provedor de modelo e as ferramentas são peças separadas: instalar o Hermes não configura ferramentas, e o custo do modelo é separado do software. Por isso o material recomenda uma chave de API exclusiva para o teste, com limite de gasto, digitada apenas no assistente de configuração ou no arquivo próprio, nunca em conversa, captura de tela ou repositório."
+  ],
+  [
+   "Como saber se o Hermes foi instalado de verdade e está funcionando?",
+   "Instalar não é o mesmo que funcionar. As evidências são a versão anotada, o diagnóstico lido e um primeiro teste conferido. O teste tem quatro sinais: banner correto com modelo e provedor, resposta sem erro, uso de uma ferramenta e conversa por mais de um turno. Se a resposta do modelo divergir do banner, vale o banner. Os passos vêm da documentação oficial e ainda não foram executados nem testados."
+  ]
+ ],
+ "14-memoria-e-skill": [
+  [
+   "Como saber se o Hermes realmente guardou uma memória?",
+   "A conversa não é evidência; o arquivo é. A memória do Hermes são dois arquivos pequenos, carregados como um retrato no início de cada sessão, de modo que o que é salvo no meio só aparece na sessão seguinte. Depois de pedir para gravar, é preciso abrir os arquivos fora do agente e ver a preferência lá. Se o agente disse que anotou e não há nada ali, trate como falha. Os passos ainda não foram executados nem testados."
+  ],
+  [
+   "O que é uma skill do Hermes e por que ela pode não aparecer no Windows?",
+   "Uma skill é uma pasta com um arquivo de instruções em markdown, que ensina o agente a executar um tipo de trabalho repetido. No Windows, um campo opcional de plataformas pode esconder a skill quando lista só macOS e Linux, e o Bloco de Notas pode acrescentar uma extensão ao nome do arquivo. Se ela não aparecer, confira caminho, nome e esse campo. Skills de terceiros são código e instruções de desconhecidos e devem ser lidas antes de instalar."
+  ],
+  [
+   "As proteções de escrita de arquivos do Hermes funcionam como uma sandbox?",
+   "Não. Por padrão, os comandos rodam na sua máquina, com as suas permissões, e a documentação de segurança diz que as proteções de escrita não são uma área isolada: a ferramenta de terminal ainda alcança arquivos protegidos. Por isso o terminal fica desligado até um exercício pedir, as aprovações ficam manuais e as respostas de liberação ampla devem ser evitadas. Para isolar de verdade, existe a execução em contêiner."
+  ]
+ ],
+ "15-servidor-remoto": [
+  [
+   "Por que o Hermes precisa do gateway mesmo sem canal de mensagens?",
+   "Na versão documentada, é o processo do gateway que dispara o agendador, conferindo a agenda a cada sessenta segundos. Uma conversa aberta no terminal não dispara nada. Existe um comando que força um ciclo do agendador, mas ele não substitui o gateway: sem o processo ativo, as tarefas que usam o agente são puladas. Os passos vêm da documentação oficial e ainda não foram executados nem testados em servidor."
+  ],
+  [
+   "Por que criar um usuário sem privilégios de administrador no servidor?",
+   "É intencional: um engano do agente alcança menos coisas. A documentação recomenda não executar o gateway como root, e o artigo sugere não dar poder de administrador permanente a esse usuário. Também se libera no firewall apenas o acesso remoto cifrado, usa-se uma chave diferente da do seu computador, para revogá-la sem afetar o resto, e reduzem-se as ferramentas da tarefa agendada a arquivos e skills."
+  ],
+  [
+   "Como controlar o custo ao rodar o Hermes em um servidor remoto?",
+   "Modelo e infraestrutura têm controles diferentes. No modelo, usa-se limite de gasto na chave e uma agenda com fim. Na infraestrutura, exclui-se o servidor ao terminar, porque em muitos provedores um servidor apenas desligado continua sendo cobrado. O valor de servidor citado pelo projeto é uma afirmação dele, não um orçamento, e não cobre o modelo. O artigo sugere não contratar o que o laboratório dispensa."
+  ]
+ ],
+ "16-agendar-e-encerrar": [
+  [
+   "Como provar que uma tarefa agendada roda sem o meu computador e depois de um reinício?",
+   "São duas provas com perguntas diferentes. Na primeira, confirma-se o horário previsto, desliga-se o computador antes dele e, depois, confere-se se o horário do arquivo é posterior ao desligamento. Na segunda, reinicia-se o servidor e verifica-se se o gateway, o agendador e as tarefas voltam sozinhos. Passar numa não garante a outra. Os passos vêm da documentação oficial e ainda não foram executados nem testados."
+  ],
+  [
+   "Qual a diferença entre agendar uma tarefa com ou sem a palavra in?",
+   "A mesma duração muda de sentido: uma forma roda uma única vez e a outra se repete. A documentação se contradiz, pois a página do agendador e o código tratam a forma curta como recorrente, e um guia de problemas diz o contrário. Para rodar uma vez só, o material manda usar a forma com in. Convém conferir o próximo horário e o tipo da tarefa antes de ativar."
+  ],
+  [
+   "Em que ordem encerrar uma rotina do Hermes sem deixar chave ativa?",
+   "Primeiro se removem as tarefas, copia-se o que se quer guardar e desinstala-se o gateway. Depois revoga-se a chave no painel do provedor do modelo, pois apagar o arquivo local não a invalida, e revoga-se o token se um canal de mensagens foi usado. Por fim, exclui-se o servidor em vez de apenas desligá-lo e conferem-se discos, cópias e cobrança. Excluir não se desfaz."
+  ]
+ ],
+ "17-conhecer-o-muse": [
+  [
+   "O que é o Muse, afinal? É um aplicativo, um contato no WhatsApp ou um agente?",
+   "O nome Muse cobre várias camadas: o modelo que gera texto e decide o próximo passo, o agente (o modelo somado a ferramentas, memória, permissões e tarefas), o aplicativo onde você configura, os canais de conversa, o ambiente de execução e um aparelho. Dizer que instalou o Muse não diz em qual camada a pessoa está mexendo. Antes de confiar uma tarefa a ele, vale saber onde a ação acontece e o que fica ao alcance do agente."
+  ],
+  [
+   "O Muse está disponível no Brasil?",
+   "Na consulta de novembro de 2026 descrita no artigo, o Brasil não tinha sido anunciado. Segundo a Meta, o Muse e suas assinaturas estavam em fase de testes limitados, e pode haver pessoas sem acesso até em países atendidos. Existir ajuda e termos em português não significa disponibilidade, e o suporte do agente ao português do Brasil não foi confirmado. O artigo desaconselha VPN, número estrangeiro ou conta de outra pessoa para contornar a restrição, porque isso pode violar os termos e deixar seus dados numa conta que você não controla."
+  ],
+  [
+   "Que decisões sobre meus dados devo tomar antes de configurar um agente como o Muse?",
+   "Três, antes da primeira tarefa: olhar quais contas já estão ligadas na Central de Contas, já que Facebook, Instagram e Threads da mesma central são conectados automaticamente; decidir sobre o treinamento, pois a opção de usar suas interações para melhorar os modelos vem ligada; e lembrar que contatos e mensagens de terceiros só podem ser conectados se você tiver direito de compartilhá-los. A razão é que desfazer depois que a informação foi usada é mais difícil do que não ter compartilhado. O artigo também registra que os procedimentos vêm da documentação e não foram executados em conta real."
+  ]
+ ],
+ "18-muse-na-pratica": [
+  [
+   "Como dar poucas permissões a um agente como o Muse no primeiro uso?",
+   "A recomendação é que o agente sempre pergunte antes de usar conectores e antes de agir na web. Entre as respostas possíveis a um pedido de aprovação, que vão de permitir uma vez até permitir sempre, quem está aprendendo deve usar só permitir uma vez ou recusar. Nos conectores, quando houver a opção de somente leitura, prefira-a. Um bom primeiro uso tem fontes delimitadas, entrega que você confere e um jeito claro de cancelar."
+  ],
+  [
+   "Se eu pedir para o agente esquecer algo, ele realmente esquece?",
+   "Não trate o pedido como garantia. Segundo o artigo, a Meta descreve o esquecimento como melhor esforço, e mesmo depois de excluir algo o agente ainda pode se lembrar do que aprendeu. Desconectar um conector interrompe a troca de dados, mas o que já foi usado pode permanecer na memória e no histórico, por isso convém pedir para esquecer e conferir depois. Há ainda a opção Redefinir Muse, que apaga tudo e não pode ser desfeita. O Registro de atividades é a principal evidência do que o agente fez."
+  ],
+  [
+   "Quem não tem acesso ao Muse pode fazer o exercício da semana pessoal?",
+   "Pode, como simulação. Usa-se um assistente que a pessoa já tenha, sem conectores, com os mesmos arquivos fictícios e o mesmo pedido, e o resultado deve ser rotulado como simulação. Ela exercita o objetivo, mas não reproduz a interface nem o comportamento do Muse, e itens como o Registro de atividades não podem ser comprovados desse jeito. Na simulação o calendário apenas avisa e quem age é você; no Muse, pela documentação, o agente envia ou executa, e os termos exigem supervisão humana sobre ações que mudam alguma coisa."
+  ]
+ ],
+ "19-voz-e-consentimento": [
+  [
+   "O que se sabe de verdade sobre o Muse Charm?",
+   "Foi anunciado em setembro de 2026, no evento Connect, como um dispositivo de bolso para conversar com o Muse por voz, e a política de privacidade indica que ele depende do Muse. Na data da consulta não havia venda nem pré-venda nas páginas oficiais lidas, e o Muse não estava disponível no Brasil. Detalhes como formato de chaveiro com tela, preço e chip próprio são relato de imprensa ou vazamento não confirmado. Não há informação oficial sobre câmera, indicador de gravação e tempo de guarda do áudio."
+  ],
+  [
+   "Que cuidados tomar ao usar agente por voz perto de outras pessoas?",
+   "O artigo dá recomendações de boa prática, que não são parecer jurídico: avisar antes de ativar a escuta e aceitar um não; em aula, consulta, reunião ou atendimento, usar só com autorização de quem participa e da instituição; não usar com crianças, porque o Muse é para adultos; e não ditar senhas, documentos, dados de saúde ou financeiros. Encaminhar o áudio de outra pessoa é compartilhar dados dela, e a LGPD pode se aplicar a dados de terceiros, sobretudo em uso profissional."
+  ],
+  [
+   "Por que pedir por voz exige mais confirmação do que pedir por escrito?",
+   "Por escrito você revisa antes de enviar e enxerga nomes e números. Por voz, a frase sai como foi dita, um horário pode ser entendido errado e quem está perto também ouve. Por isso o artigo propõe dizer o objetivo, o prazo e o que não fazer, pedir que o agente repita o que entendeu e confirmar por escrito, no aplicativo, antes de qualquer ação com efeito fora da conversa. A repetição é o momento barato de corrigir o erro."
+  ]
+ ],
+ "20-especificar-o-projeto": [
+  [
+   "Por que escrever a especificação de um agente antes de escolher a ferramenta?",
+   "Porque um texto bem escrito não prova que o agente fez o trabalho. Se ninguém sabe dizer quando rodou, de onde vieram as datas e o que acontece se uma fonte sumir, há um texto, mas ainda não há um projeto. Escrever primeiro o que será feito e como cada promessa será comprovada também permite comparar as duas rotas do projeto, a gerenciada e a do Hermes, pela mesma especificação."
+  ],
+  [
+   "O que uma boa especificação de missão para um agente precisa definir?",
+   "No exemplo do boletim de uma escola fictícia, a especificação define a missão (preparar um rascunho, nunca enviar), as fontes autorizadas e nenhuma outra, o destino, o horário com fuso declarado e o formato com limite de palavras. Define também as exclusões, as permissões mínimas (ler as fontes e gravar o rascunho), o que fazer se uma fonte faltar, a regra de repetição, quem aprova e uma data final. O apêndice do livro traz um modelo para isso, e os procedimentos estão pendentes de validação em conta e servidor."
+  ],
+  [
+   "Como provar que a rotina do agente funcionou?",
+   "O livro usa dez critérios de aceitação, cada um com a sua prova. A execução manual se prova pelo próprio rascunho, a agendada pelo histórico com horário e o funcionamento com o computador desligado por um horário posterior ao desligamento. Cada data do rascunho precisa vir de uma fonte, uma fonte faltando deve gerar falha visível e nenhuma ação externa pode ter ocorrido. O último critério é explicar o que continua funcionando se o computador for desligado, onde e com quais permissões."
+  ]
+ ],
+ "21-rota-gerenciada": [
+  [
+   "Dá para criar uma rotina de agente que roda com o computador desligado, sem servidor?",
+   "Na rota gerenciada do projeto, sim: o fornecedor mantém a máquina e o trabalho roda na nuvem dele. O livro usa as tarefas agendadas do ChatGPT, documentadas, presentes até no plano gratuito (até três tarefas ativas e no máximo uma execução por dia) e sem servidor. O artigo deixa claro que os passos vêm da documentação oficial e não foram executados em conta real. Mesmo assim, a prova de que deu certo continua sendo trabalho seu."
+  ],
+  [
+   "Como saber se a tarefa agendada rodou de verdade e não depende do meu computador?",
+   "Depois de um teste manual conferido item a item, cria-se uma cópia de teste para uma única vez, desliga-se o computador e, após o horário, consulta-se o histórico. Uma execução sem ação sua, em horário posterior ao desligamento, comprova o agendamento e a independência da máquina. A hora escrita pelo modelo é só informativa; vale a que a plataforma mostra. Convém ainda conferir o fuso exibido, porque rotina no fuso errado roda na hora errada."
+  ],
+  [
+   "Como evitar que a recuperação de uma falha gere um boletim duplicado?",
+   "A ordem importa: pausar a rotina, olhar na folha de controle se aquela semana já tem entrega aceita, corrigir a fonte e só então decidir se precisa executar. Sem entrega aceita, executa-se uma vez e reativa-se a rotina depois do horário da semana. Se o horário ainda não passou, não se roda nada à mão. A folha de controle é um procedimento seu, porque cada execução agendada pode não conhecer as anteriores e a ferramenta não documenta garantia contra duplicidade."
+  ]
+ ],
+ "22-rota-hermes": [
+  [
+   "O que muda ao fazer o mesmo projeto num servidor próprio com o Hermes?",
+   "O projeto e os dez critérios são os mesmos, mas a responsabilidade passa para você. As fontes viram arquivos no servidor, trocar a agenda é substituir um arquivo, a entrega é um arquivo local e enviar o boletim continua sendo um ato humano. O trabalho roda no servidor virtual alugado, e trechos dos dados vão ao provedor do modelo, o que não desaparece só porque o servidor é seu. Os passos vêm da documentação oficial e, segundo o artigo, ainda não foram executados nem testados."
+  ],
+  [
+   "Que cuidados de segurança o artigo pede ao testar essa rota?",
+   "Usar uma máquina ou servidor de teste, uma chave com limite de gasto e somente dados fictícios, já que um comando pode falhar. O prompt da execução agendada também deve proibir pesquisa na web, envio e alteração das fontes. No encerramento, pausar não é encerrar: é preciso remover as tarefas, parar e desinstalar o gateway, revogar a chave no painel do provedor, porque apagar o arquivo local não a invalida, e por fim excluir o servidor e conferir a cobrança."
+  ],
+  [
+   "Como o agente registra uma falha e evita entregar duas vezes a mesma semana?",
+   "Quando falta uma fonte, o prompt pede uma marca combinada, sozinha na primeira linha, e, pela documentação, essa marca faz o agendador registrar a execução como falha, sem rascunho. Contra a repetição, a skill do boletim verifica o nome do arquivo da semana, mas isso é feito por um modelo e é só uma proteção razoável, não uma garantia. Para ação que não pode se repetir, o livro recomenda uma verificação feita por código, fora do modelo, ou manter a ação nas mãos de uma pessoa."
+  ]
+ ],
+ "23-provar-que-funcionou": [
+  [
+   "Por que a lista de fontes consultadas, escrita pelo agente, não prova nada?",
+   "Porque quem a escreveu foi o próprio modelo: é uma declaração, não uma prova. O artigo propõe provar o limite do agente pelo que ele não tinha como fazer. Na rota gerenciada, isso é a instrução conter todo o material e não haver conectores; na rota Hermes, é a ferramenta de web estar desativada na plataforma das tarefas agendadas. Também um status Succeeded não significa que o objetivo foi atingido: é preciso abrir a entrega e ler."
+  ],
+  [
+   "Que evidências reunir para mostrar que a rotina agendada funcionou?",
+   "O quadro tem cinco perguntas: quando rodou, o que consultou, onde depositou, como a falha aparece e como a pausa aparece. As respostas vêm do histórico de execuções (em Scheduled ou no registro do agendador), da conversa ou das pastas de rascunhos e saídas, de uma mensagem ou execução marcada como falha e do estado pausado ou da lista completa de tarefas. Anote horário, status, local e o fuso de cada evidência, porque o registro de uma máquina pode usar fuso diferente do da agenda."
+  ],
+  [
+   "Quais são as falhas mais comuns de uma rotina de agente e como diagnosticá-las?",
+   "Horário errado, quando a rotina roda três horas antes ou depois, pode indicar tempo universal (UTC) e se corrige definindo o fuso de São Paulo. Fonte indisponível pede descobrir qual e desde quando, verificando permissão, caminho, formato e se está vazia, sem pedir ao agente que complete a informação. Duplicidade vem de execução manual somada à agendada, duas rotinas ou recuperação de execução perdida, e a correção é uma chave por período e uma única rotina. Em qualquer caso, não altere várias coisas de uma vez e apague segredos antes de compartilhar um registro."
+  ]
+ ],
+ "24-escolher-e-manter": [
+  [
+   "Qual é o melhor agente de IA para automatizar minhas tarefas?",
+   "O artigo diz que a resposta útil começa por outra pergunta: para fazer o quê, com quais dados e com quem revisando. A árvore de decisão parte da opção mais simples: dúvida ou redação pontual pede um assistente de conversa; passos sempre iguais pedem agenda simples ou automação fixa; só se desce a um agente quando isso não resolve. As matrizes de comparação retratam a documentação de novembro de 2026 e envelhecem depressa, então refaça os dados na hora de decidir."
+  ],
+  [
+   "Quais perguntas devo fazer antes de entregar uma rotina a um agente?",
+   "São três perguntas de veto. Os dados podem sair para este fornecedor, considerando contrato, instituição e LGPD? Um erro seria reversível? Há quem revise? Um não em qualquer delas muda o projeto, não a ferramenta: se os dados não podem sair, mude os dados que entram; se o erro não tem volta, mantenha a ação com uma pessoa; se ninguém revisa, o projeto ainda não está pronto para ser agendado."
+  ],
+  [
+   "Como manter um agente funcionando bem depois de escolhido?",
+   "Com uma revisão operacional repetida todo mês, porque fontes envelhecem, permissões se acumulam e planos e telas mudam sem avisar a rotina. O checklist cobre propósito (a tarefa ainda é necessária e alguém lê o resultado), dependências e permissões, qualidade e falhas, com amostra contra as fontes e uma falha simulada por trimestre, e custo, mudança e saída. A pergunta que não muda é: se eu desligar meu computador agora, o que continua funcionando, onde e com quais permissões?"
+  ]
+ ]
+}

@@ -19,6 +19,7 @@ const SERIES = {
   'segunda-onda-da-ia': 'A Segunda Onda da IA',
   'google-ai': 'Google AI na Prática',
   'grok-ai': 'Grok AI na Prática',
+  'ia-agentica': 'Inteligência Artificial Agêntica na Prática',
   'homem-contemporaneo': 'O Homem Contemporâneo',
   'homem-essencial': 'O Homem Essencial',
   'piscineiro-na-pratica': 'Piscineiro na Prática',

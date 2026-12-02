@@ -1,0 +1,199 @@
+{
+ "titulo": "Inteligência Artificial Agêntica na Prática",
+ "subtitulo": "Monte seu novo time de agentes de IA: delegue tarefas, automatize rotinas e mantenha o controle",
+ "total": 24,
+ "aulas": [
+  {
+   "n": 1,
+   "titulo": "O que faz de uma IA um agente",
+   "sub": "A diferença entre responder, executar e retomar sozinho, contada por um boletim semanal, e a pergunta que acompanha o curso inteiro.",
+   "capitulos": "Capítulo 1",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "titulo": "Cinco formas de uso e o primeiro rascunho",
+   "sub": "O vocabulário de trabalho, os três sentidos de criar um agente e a primeira prática: um rascunho conferido item a item contra as fontes.",
+   "capitulos": "Capítulo 1",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "titulo": "Onde o agente trabalha",
+   "sub": "Computador, nuvem, servidor e navegador: o diagrama que mostra onde a tarefa roda, onde ficam os dados e o que precisa estar disponível.",
+   "capitulos": "Capítulo 2",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 4,
+   "titulo": "Quando o computador desliga",
+   "sub": "Horário, status e entrega são coisas diferentes. A prática com o simulador mostra falha, repetição, pausa e o teste sem o seu computador.",
+   "capitulos": "Capítulo 2",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "titulo": "A missão: delegar por escrito",
+   "sub": "Por que um pedido solto não basta e como escrever uma missão com fontes, limites, entrega, exceções e ponto de parada.",
+   "capitulos": "Capítulo 3",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "titulo": "Controle em camadas e a ordem escondida",
+   "sub": "Instrução, permissão, aprovação e revisão. O que fazer quando um documento tenta dar ordens ao agente, e como avaliar a entrega.",
+   "capitulos": "Capítulo 3",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 7,
+   "titulo": "Claude: Cowork, Claude Code e a nuvem",
+   "sub": "Quatro nomes e quatro papéis, o que fica no seu computador e o que vai para a nuvem, tarefa agendada no Cowork e execução remota.",
+   "capitulos": "Capítulo 4",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 8,
+   "titulo": "Claude Duet: o agente que continua a tarefa",
+   "sub": "O laboratório do boletim no Duet, o que a documentação informa sobre disponibilidade e o que fazer sem convite ou sem conta paga.",
+   "capitulos": "Capítulo 4",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "titulo": "ChatGPT: Work e tarefas agendadas",
+   "sub": "Os papéis na nomenclatura oficial, três formas de delegar, a tarefa pontual no Work e a rotina agendada com fuso e data final.",
+   "capitulos": "Capítulo 5",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 10,
+   "titulo": "dots e Codex",
+   "sub": "A responsabilidade contínua de um dot e o Codex corrigindo um repositório de demonstração com testes que provam o resultado.",
+   "capitulos": "Capítulo 5",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "titulo": "Grok: do chat ao Grok Bot",
+   "sub": "Quatro coisas com o nome Grok, o computador remoto, as permissões, da primeira tarefa à rotina e a alternativa com Automations.",
+   "capitulos": "Capítulo 6",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 12,
+   "titulo": "Gemini: tarefas e habilidades",
+   "sub": "Quatro ofertas diferentes, o que há no Brasil, o boletim em Tarefas, habilidades e as alternativas para quem não tem o plano.",
+   "capitulos": "Capítulo 7",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "titulo": "Hermes: instalar e primeiro teste",
+   "sub": "O que é o Hermes Agent, qual rota escolher, instalação, verificação, escolha do modelo, guarda da chave e o primeiro teste.",
+   "capitulos": "Capítulo 8",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "titulo": "Hermes: ferramentas, memória e skill",
+   "sub": "Ferramentas e aprovações, memória conferida no arquivo, a skill do boletim, diagnóstico e o que revisar antes de ir ao servidor.",
+   "capitulos": "Capítulo 8",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "titulo": "Hermes no servidor",
+   "sub": "O desenho da solução, os custos separados, o servidor preparado com usuário sem privilégios, o gateway como serviço e a entrega.",
+   "capitulos": "Capítulo 9",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 16,
+   "titulo": "Agendar, provar e encerrar",
+   "sub": "A tarefa agendada, as duas verificações, falha e repetição sem duplicar, pausa, retomada e o encerramento com revogação.",
+   "capitulos": "Capítulo 9",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 17,
+   "titulo": "Meta Muse: o que é e como se configura",
+   "sub": "Seis coisas que costumam ser confundidas, onde o Muse está disponível, o ambiente do agente e as decisões antes do cadastro.",
+   "capitulos": "Capítulo 10",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 18,
+   "titulo": "Muse na prática, com e sem acesso",
+   "sub": "Conectores, memória, agenda e proatividade, a semana pessoal e a atividade substituta para quem está no Brasil.",
+   "capitulos": "Capítulo 10",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 19,
+   "titulo": "Voz, Muse Charm e consentimento",
+   "sub": "O que se sabe sobre o Muse Charm, que ainda não estava à venda, voz sem o aparelho, privacidade e o trabalho em segundo plano.",
+   "capitulos": "Capítulo 11",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 20,
+   "titulo": "Projeto final: a especificação",
+   "sub": "A mesma especificação para as duas rotas, os dez critérios de aceitação, os dados de teste e a folha de controle semanal.",
+   "capitulos": "Capítulo 12",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 21,
+   "titulo": "Projeto na rota gerenciada",
+   "sub": "O boletim como tarefa agendada: criação, execução manual e agendada, computador desligado, falha simulada e pausa.",
+   "capitulos": "Capítulo 12",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 22,
+   "titulo": "Projeto na rota Hermes",
+   "sub": "O mesmo projeto em servidor remoto, com registro, falha simulada, retomada sem duplicar e encerramento comprovado.",
+   "capitulos": "Capítulo 12",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "titulo": "Evidências, falhas e comparação",
+   "sub": "O quadro de evidências, o diagnóstico das falhas comuns, a rubrica do projeto e a comparação honesta entre as duas rotas.",
+   "capitulos": "Capítulo 12 e apêndices C e E",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 24,
+   "titulo": "Escolher e manter o agente certo",
+   "sub": "As matrizes de comparação, a árvore de decisão, a revisão operacional e o quadro de uma página para o que você vai delegar.",
+   "capitulos": "Capítulo 13",
+   "gravada": true,
+   "tem_artigo": true
+  }
+ ]
+}
