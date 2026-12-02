@@ -10570,7 +10570,7 @@ ${elArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
           'Livraria Villela', 'Conheça os livros publicados, entre eles títulos da coleção Viver de Chácara.', 'Ver a Livraria →', min))
       : (SL_CURSO_NO_AR
         ? slBloco('curso', SL_CURSO, '<img class="cap-ad-capa cap-ad-capa-curso" src="/blog-img/serralheria-e-solda-na-pratica-1.jpg" alt="Capa do curso Serralheria e Solda na Prática" width="1920" height="1080" loading="lazy" decoding="async">',
-          'Curso Serralheria e Solda na Prática', '25 videoaulas animadas, cada uma com o artigo em PDF. A aula 8 é de degustação grátis.', 'Conhecer o curso →', min)
+          'Curso Serralheria e Solda na Prática', '25 videoaulas animadas, cada uma com o artigo em PDF, e o audiolivro do curso. A aula 8 é de degustação grátis.', 'Conhecer o curso →', min)
         : slBloco('curso', SL_CURSO, '<span class="cap-ad-icone">🎓</span>',
           'Villela Academy', 'Conheça os cursos on-line no ar, entre eles outros títulos da coleção Viver de Chácara.', 'Ver os cursos →', min));
     const SL_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(slAnuncio('livro', true))},${JSON.stringify(slAnuncio('curso', true))}];`);
@@ -10966,7 +10966,7 @@ ${slArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
           'Livraria Villela', 'Conheça os livros publicados, entre eles títulos da coleção Viver de Chácara.', 'Ver a Livraria →', min))
       : (MR_CURSO_NO_AR
         ? mrBloco('curso', MR_CURSO, '<img class="cap-ad-capa cap-ad-capa-curso" src="/blog-img/marcenaria-na-pratica-1.jpg" alt="Capa do curso Marcenaria na Prática" width="1920" height="1080" loading="lazy" decoding="async">',
-          'Curso Marcenaria na Prática', '25 videoaulas animadas, cada uma com o artigo em PDF. A aula 5 é de degustação grátis.', 'Conhecer o curso →', min)
+          'Curso Marcenaria na Prática', '25 videoaulas animadas, cada uma com o artigo em PDF, e o audiolivro do curso. A aula 5 é de degustação grátis.', 'Conhecer o curso →', min)
         : mrBloco('curso', MR_CURSO, '<span class="cap-ad-icone">🎓</span>',
           'Villela Academy', 'Conheça os cursos on-line no ar, entre eles outros títulos da coleção Viver de Chácara.', 'Ver os cursos →', min));
     const MR_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(mrAnuncio('livro', true))},${JSON.stringify(mrAnuncio('curso', true))}];`);

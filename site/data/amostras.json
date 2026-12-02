@@ -1,5 +1,5 @@
 {
-  "coletadoEm": "2026-11-28T19:28:33.907Z",
+  "coletadoEm": "2026-12-02T00:20:46.120Z",
   "series": {
     "piscineiro-na-pratica": {
       "curso_url": "https://academia.villelastay.com.br/academy/cursos/piscineiro-na-pratica",
@@ -1958,6 +1958,566 @@
           "video_url": "https://academia.villelastay.com.br/academy/api/amostras/EtmjWQWlF8hj/video.mp4?v=1",
           "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/EtmjWQWlF8hj/capa.jpg?v=1",
           "visto_em": "2026-11-28"
+        }
+      }
+    },
+    "serralheria-e-solda-na-pratica": {
+      "curso_url": "https://academia.villelastay.com.br/academy/cursos/serralheria-e-solda-na-pratica",
+      "amostras": {
+        "1": {
+          "id": "gtjZiiEWaYLw",
+          "aula": 1,
+          "aula_titulo": "Aula 01 — O metal da chácara",
+          "titulo": "O caderno do metal começa quase vazio, e isso está certo.",
+          "ponte": "No curso, o metal visto por peças e o que falta saber. Curso sem revisão profissional: não ensina a soldar nem a usar ferramenta.",
+          "duracao_seg": 44,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/gtjZiiEWaYLw/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/gtjZiiEWaYLw/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "2": {
+          "id": "wBrnVgj84SmJ",
+          "aula": 2,
+          "aula_titulo": "Aula 02 — Segurança, limites e quando parar",
+          "titulo": "Corrimão se observa do chão, e portão suspeito não se move.",
+          "ponte": "A aula completa traz as três colunas e os casos de pare e chame. Curso sem revisão profissional: não ensina a soldar nem a usar ferramenta.",
+          "duracao_seg": 54,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/wBrnVgj84SmJ/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/wBrnVgj84SmJ/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "3": {
+          "id": "YoAEQPC2LURw",
+          "aula": 3,
+          "aula_titulo": "Aula 03 — Fogo, fumos e olhos: por que a solda pede respeito",
+          "titulo": "Leitura, não execute: capim seco e fagulha pedem perguntas antes do dia.",
+          "ponte": "No curso, fogo, fumos e olhos em dia de solda. Curso sem revisão profissional: não ensina a soldar nem a usar ferramenta.",
+          "duracao_seg": 52,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/YoAEQPC2LURw/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/YoAEQPC2LURw/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "4": {
+          "id": "QeqrMShcD_hP",
+          "aula": 4,
+          "aula_titulo": "Aula 04 — Material e perfil: descobrir e registrar",
+          "titulo": "Material se anota com a origem; sem origem, fica a informar.",
+          "ponte": "A aula completa trata de material e forma do pedaço. Curso sem revisão profissional: não ensina a soldar nem a usar ferramenta.",
+          "duracao_seg": 35,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/QeqrMShcD_hP/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/QeqrMShcD_hP/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "5": {
+          "id": "lYTHE1vwl_Zs",
+          "aula": 5,
+          "aula_titulo": "Aula 05 — Parafuso, rebite e solda: as uniões",
+          "titulo": "União que não se vê se escreve como não vista, sem palpite.",
+          "ponte": "No curso, parafuso, rebite e solda para descrever a peça. Curso sem revisão profissional: não ensina a soldar nem a usar ferramenta.",
+          "duracao_seg": 30,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/lYTHE1vwl_Zs/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/lYTHE1vwl_Zs/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "6": {
+          "id": "AUSJji_uf-H4",
+          "aula": 6,
+          "aula_titulo": "Aula 06 — Ferramentas de bancada e proteção",
+          "titulo": "Três grupos de ferramentas, e cada um tem quem usa.",
+          "ponte": "A aula completa ajuda a inventariar sem usar. Curso sem revisão profissional: não ensina a soldar nem a usar ferramenta.",
+          "duracao_seg": 42,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/AUSJji_uf-H4/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/AUSJji_uf-H4/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "7": {
+          "id": "TD9lvYjO0q4F",
+          "aula": 7,
+          "aula_titulo": "Aula 07 — Máquinas: o que cada uma faz e quem opera",
+          "titulo": "Três perguntas ao contratado, feitas sem chegar perto.",
+          "ponte": "No curso, o que cada máquina faz e quem opera. Curso sem revisão profissional: não ensina a soldar nem a usar ferramenta.",
+          "duracao_seg": 51,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/TD9lvYjO0q4F/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/TD9lvYjO0q4F/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "8": {
+          "id": "3UwuENmfnUpS",
+          "aula": 8,
+          "aula_titulo": "Aula 08 — Portões e porteiras",
+          "titulo": "Portão se inspeciona do chão, sem tocar e sem limpar o trilho.",
+          "ponte": "Esta aula é a gratuita do curso, na Villela Academy. Curso sem revisão profissional: não ensina a soldar nem a usar ferramenta.",
+          "duracao_seg": 53,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/3UwuENmfnUpS/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/3UwuENmfnUpS/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "9": {
+          "id": "y5zl7UXwTtmw",
+          "aula": 9,
+          "aula_titulo": "Aula 09 — Grades, corrimãos e suportes",
+          "titulo": "Inspecionar é olhar: nada de empurrar, balançar ou puxar para testar.",
+          "ponte": "A aula completa trata de grades, corrimãos e suportes. Curso sem revisão profissional: não ensina a soldar nem a usar ferramenta.",
+          "duracao_seg": 54,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/y5zl7UXwTtmw/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/y5zl7UXwTtmw/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "10": {
+          "id": "T0Ygzn32aX4e",
+          "aula": 10,
+          "aula_titulo": "Aula 10 — O caderno do metal",
+          "titulo": "Alguns sinais encerram o levantamento e pedem para chamar.",
+          "ponte": "No curso, a ficha da peça e a folha-índice. Curso sem revisão profissional: não ensina a soldar nem a usar ferramenta.",
+          "duracao_seg": 51,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/T0Ygzn32aX4e/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/T0Ygzn32aX4e/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "11": {
+          "id": "jVkYXsv0XL6o",
+          "aula": 11,
+          "aula_titulo": "Aula 11 — Medir e conferir o esquadro",
+          "titulo": "Uma unidade só na folha evita um erro que aparece tarde.",
+          "ponte": "A aula completa trata de medir peça solta e parada. Curso sem revisão profissional: não ensina a soldar nem a usar ferramenta.",
+          "duracao_seg": 35,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/jVkYXsv0XL6o/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/jVkYXsv0XL6o/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "12": {
+          "id": "HHV39nmEV8AO",
+          "aula": 12,
+          "aula_titulo": "Aula 12 — Desenho e lista de corte",
+          "titulo": "O desenho precisa ser lido sem você por perto.",
+          "ponte": "No curso, o desenho e a lista de corte de um quadro de estudo. Curso sem revisão profissional: não ensina a soldar nem a usar ferramenta.",
+          "duracao_seg": 31,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/HHV39nmEV8AO/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/HHV39nmEV8AO/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "13": {
+          "id": "MTJb0uhZ0Dod",
+          "aula": 13,
+          "aula_titulo": "Aula 13 — Prender e serrar: o que decidir antes",
+          "titulo": "Há lugar descartado antes de qualquer conversa sobre bancada.",
+          "ponte": "No curso, o que decidir antes; o passo não é ensinado. Curso sem revisão profissional: não ensina a soldar nem a usar ferramenta.",
+          "duracao_seg": 33,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/MTJb0uhZ0Dod/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/MTJb0uhZ0Dod/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "14": {
+          "id": "mlGrbLDmVoOG",
+          "aula": 14,
+          "aula_titulo": "Aula 14 — Rebarba e borda: o que conferir",
+          "titulo": "Borda se confere com os olhos, nunca passando os dedos.",
+          "ponte": "A aula completa trata do que conferir; o passo não é ensinado. Curso sem revisão profissional: não ensina a soldar nem a usar ferramenta.",
+          "duracao_seg": 34,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/mlGrbLDmVoOG/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/mlGrbLDmVoOG/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "15": {
+          "id": "CCDsHyg2A2po",
+          "aula": 15,
+          "aula_titulo": "Aula 15 — Furos: o que decidir e o que conferir",
+          "titulo": "Pergunta sem resposta no manual fica em branco.",
+          "ponte": "No curso, o que perguntar e conferir sobre furos; o passo não é ensinado. Curso sem revisão profissional: não ensina a soldar nem a usar ferramenta.",
+          "duracao_seg": 43,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/CCDsHyg2A2po/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/CCDsHyg2A2po/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "16": {
+          "id": "jC-quDtLkB7O",
+          "aula": 16,
+          "aula_titulo": "Aula 16 — Parafuso e rebite: o que reconhecer e pedir",
+          "titulo": "Em peça instalada, você nota, fotografa de longe e chama.",
+          "ponte": "A aula completa trata do que reconhecer e pedir. Curso sem revisão profissional: não ensina a soldar nem a usar ferramenta.",
+          "duracao_seg": 46,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/jC-quDtLkB7O/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/jC-quDtLkB7O/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "17": {
+          "id": "OaXVGDZmOEUR",
+          "aula": 17,
+          "aula_titulo": "Aula 17 — O quadro de estudo: o que conferir",
+          "titulo": "Registrar a diferença encontrada vale mais que dizer que ficou bom.",
+          "ponte": "No curso, a ficha de conferência; a montagem não é ensinada. Curso sem revisão profissional: não ensina a soldar nem a usar ferramenta.",
+          "duracao_seg": 40,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/OaXVGDZmOEUR/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/OaXVGDZmOEUR/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "18": {
+          "id": "avx2f1gHvwYW",
+          "aula": 18,
+          "aula_titulo": "Aula 18 — Os processos de solda",
+          "titulo": "Leitura, não execute: peça o nome do processo escrito na proposta.",
+          "ponte": "No curso, os nomes dos processos e o que perguntar. Curso sem revisão profissional: não ensina a soldar nem a usar ferramenta.",
+          "duracao_seg": 36,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/avx2f1gHvwYW/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/avx2f1gHvwYW/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "19": {
+          "id": "DIuUS_IPTwum",
+          "aula": 19,
+          "aula_titulo": "Aula 19 — O local preparado: o que exigir",
+          "titulo": "Leitura, não execute: capim, tinta antiga e peça se tratam antes, por escrito.",
+          "ponte": "A aula completa lista o que exigir do local. Curso sem revisão profissional: não ensina a soldar nem a usar ferramenta.",
+          "duracao_seg": 49,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/DIuUS_IPTwum/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/DIuUS_IPTwum/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "20": {
+          "id": "1o-XwCrzfbvU",
+          "aula": 20,
+          "aula_titulo": "Aula 20 — O equipamento do soldador",
+          "titulo": "Leitura, não execute: reconhecer o equipamento serve para exigir.",
+          "ponte": "No curso, a lista para o dia do serviço. Curso sem revisão profissional: não ensina a soldar nem a usar ferramenta.",
+          "duracao_seg": 37,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/1o-XwCrzfbvU/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/1o-XwCrzfbvU/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "21": {
+          "id": "Y6hxOdYQbzed",
+          "aula": 21,
+          "aula_titulo": "Aula 21 — Olhar uma solda: o que se vê e o que não se vê",
+          "titulo": "Leitura, não execute: solda não se raspa nem se bate para testar.",
+          "ponte": "A aula completa mostra o que o olho vê e o que não vê. Curso sem revisão profissional: não ensina a soldar nem a usar ferramenta.",
+          "duracao_seg": 31,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/Y6hxOdYQbzed/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/Y6hxOdYQbzed/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "22": {
+          "id": "rezKBnAGjRBR",
+          "aula": 22,
+          "aula_titulo": "Aula 22 — Ferrugem: onde olhar e quando chamar",
+          "titulo": "Na dúvida sobre a ferrugem, anote como a mais grave e não cutuque.",
+          "ponte": "No curso, onde olhar e quando chamar. Curso sem revisão profissional: não ensina a soldar nem a usar ferramenta.",
+          "duracao_seg": 43,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/rezKBnAGjRBR/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/rezKBnAGjRBR/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "23": {
+          "id": "Ryq3C0xkdElD",
+          "aula": 23,
+          "aula_titulo": "Aula 23 — Calendário de conservação",
+          "titulo": "Sem sinal visível não é o mesmo que peça boa.",
+          "ponte": "A aula completa monta o calendário de conservação. Curso sem revisão profissional: não ensina a soldar nem a usar ferramenta.",
+          "duracao_seg": 41,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/Ryq3C0xkdElD/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/Ryq3C0xkdElD/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "24": {
+          "id": "7hDcggBc2d_n",
+          "aula": 24,
+          "aula_titulo": "Aula 24 — Contratar e receber",
+          "titulo": "Antes da proposta, saber a quem pedir.",
+          "ponte": "No curso, o pedido igual para todos e o aceite. Curso sem revisão profissional: não ensina a soldar nem a usar ferramenta.",
+          "duracao_seg": 36,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/7hDcggBc2d_n/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/7hDcggBc2d_n/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "25": {
+          "id": "J731Thj6gK8H",
+          "aula": 25,
+          "aula_titulo": "Aula 25 — Projeto integrador",
+          "titulo": "Um caderno quase todo de perguntas é um resultado válido.",
+          "ponte": "A aula completa fecha o caderno do metal. Curso sem revisão profissional: não ensina a soldar nem a usar ferramenta.",
+          "duracao_seg": 41,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/J731Thj6gK8H/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/J731Thj6gK8H/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        }
+      }
+    },
+    "marcenaria-na-pratica": {
+      "curso_url": "https://academia.villelastay.com.br/academy/cursos/marcenaria-na-pratica",
+      "amostras": {
+        "1": {
+          "id": "JJPBFBqYg__L",
+          "aula": 1,
+          "aula_titulo": "Aula 01 — A madeira da chácara",
+          "titulo": "Antes de pensar em ferramenta, escolha o caminho de cada peça.",
+          "ponte": "No curso, conservar, fazer ou contratar, e a sua lista de peças. Curso sem revisão profissional e que não ensina a usar ferramenta.",
+          "duracao_seg": 50,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/JJPBFBqYg__L/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/JJPBFBqYg__L/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "2": {
+          "id": "36OnkC3COYLs",
+          "aula": 2,
+          "aula_titulo": "Aula 02 — Segurança, limites e quando parar",
+          "titulo": "Parar é não continuar, afastar quem pode se machucar e registrar.",
+          "ponte": "A aula completa traz as três colunas, os casos de pare e chame e os telefones. Curso sem revisão profissional e que não ensina a usar ferramenta.",
+          "duracao_seg": 34,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/36OnkC3COYLs/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/36OnkC3COYLs/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "3": {
+          "id": "ZJRHdOq4MCHc",
+          "aula": 3,
+          "aula_titulo": "Aula 03 — Maciça e chapas",
+          "titulo": "Na loja, há perguntas a fazer antes de levar uma tábua.",
+          "ponte": "No curso, maciça, chapas, umidade e a ficha de um material. Curso sem revisão profissional e que não ensina a usar ferramenta.",
+          "duracao_seg": 35,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/ZJRHdOq4MCHc/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/ZJRHdOq4MCHc/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "4": {
+          "id": "awXQxYW6Q1v1",
+          "aula": 4,
+          "aula_titulo": "Aula 04 — Origem legal e madeira tratada",
+          "titulo": "Uma nota que diz só o nome genérico informa pouco.",
+          "ponte": "A aula completa trata de origem, madeira tratada e do que perguntar ao vendedor. Curso sem revisão profissional e que não ensina a usar ferramenta.",
+          "duracao_seg": 35,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/awXQxYW6Q1v1/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/awXQxYW6Q1v1/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "5": {
+          "id": "JWvpc7v_g0Gw",
+          "aula": 5,
+          "aula_titulo": "Aula 05 — Cupim, umidade e peça que cede",
+          "titulo": "Cedeu, estalou ou trincou: primeiro se afastam as pessoas.",
+          "ponte": "Esta é a aula grátis do curso, na Villela Academy. Curso sem revisão profissional e que não ensina a usar ferramenta.",
+          "duracao_seg": 36,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/JWvpc7v_g0Gw/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/JWvpc7v_g0Gw/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "6": {
+          "id": "hW0IeAPCVXjJ",
+          "aula": 6,
+          "aula_titulo": "Aula 06 — Ferramentas manuais",
+          "titulo": "Ferramenta com cabo rachado não volta para o meio das outras.",
+          "ponte": "No curso, as ferramentas pelo nome, o estado e a guarda, sem ensinar o uso. Curso sem revisão profissional e que não ensina a usar ferramenta.",
+          "duracao_seg": 44,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/hW0IeAPCVXjJ/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/hW0IeAPCVXjJ/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "7": {
+          "id": "bWmBPhpCezaL",
+          "aula": 7,
+          "aula_titulo": "Aula 07 — Furadeira, parafusadeira e lixadeira: o que conferir",
+          "titulo": "Antes da máquina vem o manual, lido com ela guardada.",
+          "ponte": "A aula completa mostra o que conferir antes de uma máquina entrar na casa. Curso sem revisão profissional e que não ensina a usar ferramenta.",
+          "duracao_seg": 39,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/bWmBPhpCezaL/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/bWmBPhpCezaL/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "8": {
+          "id": "9MlO449pkALx",
+          "aula": 8,
+          "aula_titulo": "Aula 08 — Ferragens e colas: o que perguntar",
+          "titulo": "Cola branca não é uma coisa só: o rótulo precisa ser lido.",
+          "ponte": "No curso, as perguntas sobre ferragens e colas antes de pagar. Curso sem revisão profissional e que não ensina a usar ferramenta.",
+          "duracao_seg": 42,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/9MlO449pkALx/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/9MlO449pkALx/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "9": {
+          "id": "sX4m0713wzv8",
+          "aula": 9,
+          "aula_titulo": "Aula 09 — O caderno da madeira",
+          "titulo": "Não sei é uma resposta útil no caderno da madeira.",
+          "ponte": "A aula completa preenche a ficha da peça, campo por campo. Curso sem revisão profissional e que não ensina a usar ferramenta.",
+          "duracao_seg": 45,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/sX4m0713wzv8/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/sX4m0713wzv8/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "10": {
+          "id": "5mH60LGbDAhV",
+          "aula": 10,
+          "aula_titulo": "Aula 10 — Medir, esquadro e desenho",
+          "titulo": "No desenho, o número escrito vale mais que o traço.",
+          "ponte": "No curso, o desenho da estante de projeto, com cotas e letras. Curso sem revisão profissional e que não ensina a usar ferramenta.",
+          "duracao_seg": 34,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/5mH60LGbDAhV/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/5mH60LGbDAhV/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "11": {
+          "id": "6qIH-Wc2nIBO",
+          "aula": 11,
+          "aula_titulo": "Aula 11 — Lista de corte e compra",
+          "titulo": "O que se pede à loja por escrito é o que se confere na chegada.",
+          "ponte": "A aula completa monta no papel a lista de corte da estante de projeto. Curso sem revisão profissional e que não ensina a usar ferramenta.",
+          "duracao_seg": 33,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/6qIH-Wc2nIBO/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/6qIH-Wc2nIBO/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "12": {
+          "id": "4JhvLqgwHEZG",
+          "aula": 12,
+          "aula_titulo": "Aula 12 — O lugar de trabalho: o que decidir",
+          "titulo": "Antes de falar em serviço, decida se há lugar e quem pode.",
+          "ponte": "No curso, o que decidir sobre o lugar. Operações com ferramenta não são ensinadas. Curso sem revisão profissional e que não ensina a usar ferramenta.",
+          "duracao_seg": 34,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/4JhvLqgwHEZG/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/4JhvLqgwHEZG/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "13": {
+          "id": "UJKej3AnJgjr",
+          "aula": 13,
+          "aula_titulo": "Aula 13 — O serrote: limites e quem corta",
+          "titulo": "A tábua ficou comprida? A saída aqui é pedir o corte.",
+          "ponte": "A aula trata de limites e do pedido de corte. Ela não ensina a serrar. Curso sem revisão profissional e que não ensina a usar ferramenta.",
+          "duracao_seg": 33,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/UJKej3AnJgjr/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/UJKej3AnJgjr/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "14": {
+          "id": "OmoTNoej0qbq",
+          "aula": 14,
+          "aula_titulo": "Aula 14 — Furos: o que não se fura e quem fura",
+          "titulo": "Parede, laje e chapa não se furam por sua conta.",
+          "ponte": "Leitura, não execute: a aula diz o que não se fura e o que perguntar a quem fura. Curso sem revisão profissional e que não ensina a usar ferramenta.",
+          "duracao_seg": 46,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/OmoTNoej0qbq/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/OmoTNoej0qbq/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "15": {
+          "id": "B3tVW77Li_N-",
+          "aula": 15,
+          "aula_titulo": "Aula 15 — Uniões: o que perguntar ao marceneiro",
+          "titulo": "Banco quebrado sai de uso, e o reparo é contratado.",
+          "ponte": "No curso, o que perguntar ao marceneiro sobre uma união. Curso sem revisão profissional e que não ensina a usar ferramenta.",
+          "duracao_seg": 38,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/B3tVW77Li_N-/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/B3tVW77Li_N-/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "16": {
+          "id": "k9UP_7vlR-7C",
+          "aula": 16,
+          "aula_titulo": "Aula 16 — O que não se lixa",
+          "titulo": "Poeira de madeira não é só sujeira.",
+          "ponte": "A aula completa diz o que não se lixa, sem ensinar a lixar. Curso sem revisão profissional e que não ensina a usar ferramenta.",
+          "duracao_seg": 49,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/k9UP_7vlR-7C/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/k9UP_7vlR-7C/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "17": {
+          "id": "jNBRI4vcpOqi",
+          "aula": 17,
+          "aula_titulo": "Aula 17 — Acabamento à base de água: o que ler e pedir",
+          "titulo": "Seco ao toque não quer dizer pronto para usar.",
+          "ponte": "No curso, o que ler no rótulo e o que pedir por escrito. Curso sem revisão profissional e que não ensina a usar ferramenta.",
+          "duracao_seg": 40,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/jNBRI4vcpOqi/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/jNBRI4vcpOqi/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "18": {
+          "id": "xguVvKzJMmCU",
+          "aula": 18,
+          "aula_titulo": "Aula 18 — O projeto e as peças",
+          "titulo": "A estante do exemplo é projeto e não tem peso declarado.",
+          "ponte": "A aula completa apresenta o projeto e as peças, no papel. Curso sem revisão profissional e que não ensina a usar ferramenta.",
+          "duracao_seg": 43,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/xguVvKzJMmCU/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/xguVvKzJMmCU/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "19": {
+          "id": "tpbPmvFB-3hH",
+          "aula": 19,
+          "aula_titulo": "Aula 19 — As peças que chegam: o que conferir",
+          "titulo": "Combine antes de pedir que diferença de medida será aceita.",
+          "ponte": "No curso, a folha de recebimento: o que não confere volta à loja. Curso sem revisão profissional e que não ensina a usar ferramenta.",
+          "duracao_seg": 43,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/tpbPmvFB-3hH/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/tpbPmvFB-3hH/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "20": {
+          "id": "oKKtV-ZI4HTW",
+          "aula": 20,
+          "aula_titulo": "Aula 20 — A montagem: quando chamar o marceneiro",
+          "titulo": "Revisar o desenho e montar são serviços diferentes.",
+          "ponte": "A aula trata de quando chamar o marceneiro. A montagem não é ensinada. Curso sem revisão profissional e que não ensina a usar ferramenta.",
+          "duracao_seg": 42,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/oKKtV-ZI4HTW/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/oKKtV-ZI4HTW/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "21": {
+          "id": "YcIAZFqCNsv8",
+          "aula": 21,
+          "aula_titulo": "Aula 21 — Antes do uso: ancoragem e limites",
+          "titulo": "Ancorar não libera peso nem criança na estante.",
+          "ponte": "Leitura, não execute: a ancoragem é do contratado e não é ensinada. Curso sem revisão profissional e que não ensina a usar ferramenta.",
+          "duracao_seg": 45,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/YcIAZFqCNsv8/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/YcIAZFqCNsv8/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "22": {
+          "id": "0afXnA-sfrAU",
+          "aula": 22,
+          "aula_titulo": "Aula 22 — Conservar móveis e madeira ao tempo",
+          "titulo": "Madeira que fica ao tempo se observa do chão.",
+          "ponte": "No curso, como conservar móveis e o que só observar, sem restaurar. Curso sem revisão profissional e que não ensina a usar ferramenta.",
+          "duracao_seg": 32,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/0afXnA-sfrAU/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/0afXnA-sfrAU/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "23": {
+          "id": "uBdW-Qn0aaU6",
+          "aula": 23,
+          "aula_titulo": "Aula 23 — O que é de carpinteiro: telhado, deque e pergolado",
+          "titulo": "Não suba para ver melhor: fotografe de longe e chame.",
+          "ponte": "Leitura, não execute: telhado, deque e pergolado são de profissional. Curso sem revisão profissional e que não ensina a usar ferramenta.",
+          "duracao_seg": 41,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/uBdW-Qn0aaU6/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/uBdW-Qn0aaU6/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "24": {
+          "id": "Rcah1OFjnwfz",
+          "aula": 24,
+          "aula_titulo": "Aula 24 — Encomendar e receber",
+          "titulo": "A mesma descrição, por escrito, para todos os que forem orçar.",
+          "ponte": "A aula completa trata de encomendar, receber e guardar os papéis. Curso sem revisão profissional e que não ensina a usar ferramenta.",
+          "duracao_seg": 36,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/Rcah1OFjnwfz/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/Rcah1OFjnwfz/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
+        },
+        "25": {
+          "id": "rADLwwau5eKj",
+          "aula": 25,
+          "aula_titulo": "Aula 25 — Projeto integrador",
+          "titulo": "Um projeto honesto mostra os limites e o que ainda não se sabe.",
+          "ponte": "No curso, o caderno da madeira fechado e a estante só no papel. Curso sem revisão profissional e que não ensina a usar ferramenta.",
+          "duracao_seg": 40,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/rADLwwau5eKj/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/rADLwwau5eKj/capa.jpg?v=1",
+          "visto_em": "2026-12-01"
         }
       }
     },
