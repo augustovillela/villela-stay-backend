@@ -39,6 +39,7 @@ const SERIES = [
   'pintura-na-pratica',
   'serralheria-e-solda-na-pratica',
   'marcenaria-na-pratica',
+  'eletricista-na-pratica',
   'a-mao-e-o-fogo',
 ];
 // série do blog cujo endereço difere do curso na Academy

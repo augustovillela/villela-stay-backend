@@ -1,5 +1,5 @@
 {
-  "coletadoEm": "2026-11-29T05:47:22.720Z",
+  "coletadoEm": "2026-12-03T20:03:17.305Z",
   "livros": [
     {
       "slug": "bandolim-brasileiro-do-zero-ao-avancado",
@@ -406,6 +406,30 @@
       "url": "https://academia.villelastay.com.br/academy/cursos/curso-preparatorio-para-defensor-publico-da-uniao"
     },
     {
+      "slug": "curso-preparatorio-para-procurador-do-distrito-federal",
+      "titulo": "Curso Preparatório de Procurador do DF",
+      "resumo": "Preparação para o concurso de Procurador do Distrito Federal (PGDF): aulas ligadas aos pontos do programa de 2022, com a legislação atualizada. Não há edital novo publicado.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/1Aqt60UqEAsP?v=XDQNPDNk8QqJ",
+      "preco": 24900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/curso-preparatorio-para-procurador-do-distrito-federal"
+    },
+    {
+      "slug": "curso-preparatorio-para-delegado-de-policia-civil-do-distrito-federal",
+      "titulo": "Curso Preparatório para Delegado de Polícia Civil do Distrito Federal",
+      "resumo": "Preparação para o concurso de Delegado de Polícia Civil do DF (PCDF): aulas ligadas aos pontos do programa de 2026, com a legislação atualizada. Não há edital novo publicado.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/4lAnG0WCUDyZ?v=wZL34HS9lnZo",
+      "preco": 24900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/curso-preparatorio-para-delegado-de-policia-civil-do-distrito-federal"
+    },
+    {
+      "slug": "curso-preparatorio-para-delegado-de-policia-federal",
+      "titulo": "Curso Preparatório para Delegado de Polícia Federal",
+      "resumo": "Preparação para o concurso de Delegado de Polícia Federal: aulas ligadas aos pontos do programa de 2025, com a legislação atualizada. Não há edital novo publicado.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/DWJLT69nh6ez?v=-QgIlrping8y",
+      "preco": 0,
+      "url": "https://academia.villelastay.com.br/academy/cursos/curso-preparatorio-para-delegado-de-policia-federal"
+    },
+    {
       "slug": "curso-preparatorio-para-o-concurso-do-trf-da-3-regiao-2026",
       "titulo": "Curso Preparatório para o Concurso do TRF da 3ª Região (2026)",
       "resumo": "TRF da 3ª Região, Edital nº 1/2026 (VUNESP): Analista Judiciário, Área Judiciária (JFMS), Oficial de Justiça (JFSP) e Conhecimentos Gerais. 366 aulas com vídeo, 1.775 questões, 1.464 cards e audiobook de 366 capítulos. Prova em 31/01/2027. Acesso por 1 ano.",
@@ -468,6 +492,14 @@
       "capa": "https://academia.villelastay.com.br/academy/capa/gVYCD0sFbrYL?v=Gg9oqj2gOPko",
       "preco": 8500,
       "url": "https://academia.villelastay.com.br/academy/cursos/grok-ai-na-pratica"
+    },
+    {
+      "slug": "inteligencia-artificial-agentica-na-pratica",
+      "titulo": "Inteligência Artificial Agêntica na Prática",
+      "resumo": "24 aulas em vídeo, com o Augusto na tela, do que faz de uma IA um agente até escolher e manter o agente certo: missão escrita, controle em camadas, tarefas agendadas em Claude, ChatGPT, Grok e Gemini, Hermes no servidor e um projeto final.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/sI-Ntl1wFvbN?v=qftf0PN9dX6N",
+      "preco": 8500,
+      "url": "https://academia.villelastay.com.br/academy/cursos/inteligencia-artificial-agentica-na-pratica"
     },
     {
       "slug": "teoria-musical-do-zero-ao-avancado",
@@ -623,6 +655,22 @@
       "url": "https://academia.villelastay.com.br/academy/cursos/decoracao-de-interiores-na-pratica"
     },
     {
+      "slug": "bombeiro-hidraulico-na-pratica",
+      "titulo": "Bombeiro Hidráulico na Prática",
+      "resumo": "25 videoaulas animadas, cada uma com o artigo da aula em PDF, para entender a água da chácara, achar vazamentos sem quebrar nada, fazer oito pequenos reparos no ponto de uso e contratar bem o restante. Coleção Viver de Chácara.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/sF5W39WNz9lT?v=uYCbtuYGFZeL",
+      "preco": 9700,
+      "url": "https://academia.villelastay.com.br/academy/cursos/bombeiro-hidraulico-na-pratica"
+    },
+    {
+      "slug": "eletricista-na-pratica",
+      "titulo": "Eletricista na Prática",
+      "resumo": "25 videoaulas animadas, cada uma com o artigo da aula em PDF, para entender a elétrica da chácara, reconhecer sinais de perigo, inspecionar sem abrir nem tocar, pedir e conferir o serviço do eletricista. Não ensina a instalar nem a consertar. Coleção Viver de Chácara.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/gpTkSgocJu74?v=8e9T0e8DyFlQ",
+      "preco": 9700,
+      "url": "https://academia.villelastay.com.br/academy/cursos/eletricista-na-pratica"
+    },
+    {
       "slug": "horta-na-pratica",
       "titulo": "Horta na Prática",
       "resumo": "25 videoaulas animadas, de cerca de 8 minutos, cada uma com o artigo da aula em PDF, para planejar, implantar e cuidar de uma horta sem agrotóxico: ervas em manilhas, folhas e legumes em canteiros, na chácara que recebe hóspedes. Coleção Viver de Chácara.",
@@ -631,12 +679,28 @@
       "url": "https://academia.villelastay.com.br/academy/cursos/horta-na-pratica"
     },
     {
+      "slug": "marcenaria-na-pratica",
+      "titulo": "Marcenaria na Prática",
+      "resumo": "25 videoaulas animadas, cada uma com o artigo em PDF, para entender a madeira da chácara, reconhecer riscos, planejar no papel, contratar e receber. Não ensina a usar ferramenta. Coleção Viver de Chácara.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/_wwgO8fHxkFt?v=aJFqmFDhDakE",
+      "preco": 9700,
+      "url": "https://academia.villelastay.com.br/academy/cursos/marcenaria-na-pratica"
+    },
+    {
       "slug": "pintura-na-pratica",
       "titulo": "Pintura na Prática",
       "resumo": "25 videoaulas animadas, de cerca de 8 minutos, cada uma com o artigo da aula em PDF, para preparar, pintar e conservar paredes, madeira e metal da chácara com os pés no chão, e contratar bem o que fica fora do alcance. Coleção Viver de Chácara.",
       "capa": "https://academia.villelastay.com.br/academy/capa/eswRRqFvFDoh?v=pOZvbDyob_zl",
       "preco": 9700,
       "url": "https://academia.villelastay.com.br/academy/cursos/pintura-na-pratica"
+    },
+    {
+      "slug": "serralheria-e-solda-na-pratica",
+      "titulo": "Serralheria e Solda na Prática",
+      "resumo": "25 videoaulas animadas, cada uma com o artigo em PDF, para entender o metal da chácara, inspecionar sem mover o que é suspeito, planejar no papel, contratar e receber. Não ensina a soldar nem a usar ferramenta ou máquina. Coleção Viver de Chácara.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/44pVAGZeZOHt?v=yM0a3CjtL3ze",
+      "preco": 9700,
+      "url": "https://academia.villelastay.com.br/academy/cursos/serralheria-e-solda-na-pratica"
     },
     {
       "slug": "a-mao-e-o-fogo-formacao-em-gastronomia",

@@ -1,5 +1,5 @@
 {
-  "coletadoEm": "2026-12-02T00:20:46.120Z",
+  "coletadoEm": "2026-12-03T20:03:41.093Z",
   "series": {
     "piscineiro-na-pratica": {
       "curso_url": "https://academia.villelastay.com.br/academy/cursos/piscineiro-na-pratica",
@@ -2518,6 +2518,286 @@
           "video_url": "https://academia.villelastay.com.br/academy/api/amostras/rADLwwau5eKj/video.mp4?v=1",
           "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/rADLwwau5eKj/capa.jpg?v=1",
           "visto_em": "2026-12-01"
+        }
+      }
+    },
+    "eletricista-na-pratica": {
+      "curso_url": "https://academia.villelastay.com.br/academy/cursos/eletricista-na-pratica",
+      "amostras": {
+        "1": {
+          "id": "TlWMHfVf0DIE",
+          "aula": 1,
+          "aula_titulo": "Aula 01 — A elétrica da chácara",
+          "titulo": "Para registrar a elétrica da chácara, olhe de longe e não encoste.",
+          "ponte": "No curso, o que há de elétrico na propriedade e a primeira página do mapa, sem abrir nem tocar em nada.",
+          "duracao_seg": 38,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/TlWMHfVf0DIE/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/TlWMHfVf0DIE/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "2": {
+          "id": "ffPtwZBpPpWX",
+          "aula": 2,
+          "aula_titulo": "Aula 02 — Do poste à tomada",
+          "titulo": "Antes de contratar, pergunte à distribuidora onde termina a parte dela.",
+          "ponte": "No curso, o caminho da energia em quatro paradas e a quem perguntar sobre cada trecho.",
+          "duracao_seg": 35,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/ffPtwZBpPpWX/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/ffPtwZBpPpWX/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "3": {
+          "id": "fuBaBAIPxEli",
+          "aula": 3,
+          "aula_titulo": "Aula 03 — Choque e fogo",
+          "titulo": "O plano de emergência se escreve antes do susto.",
+          "ponte": "A aula completa trata de não virar a segunda vítima, chamar o socorro e o que nunca fazer.",
+          "duracao_seg": 43,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/fuBaBAIPxEli/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/fuBaBAIPxEli/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "4": {
+          "id": "bX5HZmF-jyEd",
+          "aula": 4,
+          "aula_titulo": "Aula 04 — Sinais de perigo e quando parar",
+          "titulo": "Você observa e anota; toda intervenção é contratada.",
+          "ponte": "Esta é a aula gratuita do curso: os sinais de perigo e quando parar, para assistir inteira.",
+          "duracao_seg": 37,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/bX5HZmF-jyEd/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/bX5HZmF-jyEd/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "5": {
+          "id": "sb8VQ22eGfoh",
+          "aula": 5,
+          "aula_titulo": "Aula 05 — Tensão, corrente, potência e circuito",
+          "titulo": "Apagar no interruptor não é desligar.",
+          "ponte": "No curso, os nomes que ajudam a conversar com o eletricista, sem escolher fio nem disjuntor.",
+          "duracao_seg": 39,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/sb8VQ22eGfoh/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/sb8VQ22eGfoh/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "6": {
+          "id": "PNV-Wd1YB6A7",
+          "aula": 6,
+          "aula_titulo": "Aula 06 — As proteções",
+          "titulo": "Há perguntas que não esperam a próxima visita do eletricista.",
+          "ponte": "No curso, o que dá para dizer de cada proteção e para o que não contar com ela.",
+          "duracao_seg": 41,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/PNV-Wd1YB6A7/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/PNV-Wd1YB6A7/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "7": {
+          "id": "ALNT3Fj0EKfD",
+          "aula": 7,
+          "aula_titulo": "Aula 07 — Materiais e ferramentas do profissional",
+          "titulo": "Selo na extensão não a transforma em instalação.",
+          "ponte": "A aula completa trata dos materiais da compra e das ferramentas que o profissional leva.",
+          "duracao_seg": 32,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/ALNT3Fj0EKfD/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/ALNT3Fj0EKfD/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "8": {
+          "id": "Z845oT6T2wrV",
+          "aula": 8,
+          "aula_titulo": "Aula 08 — Selo, embalagem e manuais",
+          "titulo": "Fotografe embalagem, etiqueta e nota no mesmo dia.",
+          "ponte": "No curso, o selo, a embalagem, os manuais e a garantia do que se compra.",
+          "duracao_seg": 39,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/Z845oT6T2wrV/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/Z845oT6T2wrV/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "9": {
+          "id": "jBSG9eN1BL7s",
+          "aula": 9,
+          "aula_titulo": "Aula 09 — Inspecionar sem abrir",
+          "titulo": "Entrada, poste e rede se olham de longe.",
+          "ponte": "A aula completa trata da inspeção da casa sem tocar nem abrir.",
+          "duracao_seg": 35,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/jBSG9eN1BL7s/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/jBSG9eN1BL7s/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "10": {
+          "id": "G3fqjkJUgSkY",
+          "aula": 10,
+          "aula_titulo": "Aula 10 — O mapa elétrico",
+          "titulo": "No mapa elétrico, nunca escreva \"seguro\".",
+          "ponte": "No curso, o mapa elétrico campo a campo e a ordem das pendências.",
+          "duracao_seg": 41,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/G3fqjkJUgSkY/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/G3fqjkJUgSkY/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "11": {
+          "id": "bBL2mp0-hl7q",
+          "aula": 11,
+          "aula_titulo": "Aula 11 — Antes de mexerem: o que cobrar",
+          "titulo": "Antes da visita, conte ao eletricista o que ele precisa saber.",
+          "ponte": "A aula completa trata do que informar e do que perguntar antes de o serviço começar.",
+          "duracao_seg": 55,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/bBL2mp0-hl7q/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/bBL2mp0-hl7q/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "12": {
+          "id": "35bbOpGIgjdP",
+          "aula": 12,
+          "aula_titulo": "Aula 12 — Como o profissional comprova que não há tensão",
+          "titulo": "Luz apagada é só aparência; quem responde é a verificação do profissional.",
+          "ponte": "No curso, o que perguntar e acompanhar de longe quando o profissional comprova que não há tensão.",
+          "duracao_seg": 31,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/35bbOpGIgjdP/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/35bbOpGIgjdP/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "13": {
+          "id": "VQcQy9mGPcNG",
+          "aula": 13,
+          "aula_titulo": "Aula 13 — Emendas e conexões: reconhecer o que está malfeito",
+          "titulo": "Fio malfeito: anote, fotografe de longe e trate como energizado.",
+          "ponte": "No curso, como reconhecer de longe o que está malfeito e o que informar ao chamar.",
+          "duracao_seg": 37,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/VQcQy9mGPcNG/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/VQcQy9mGPcNG/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "14": {
+          "id": "CXB1PP-nVIz0",
+          "aula": 14,
+          "aula_titulo": "Aula 14 — Tomada com problema: o que pedir e conferir",
+          "titulo": "Para o hóspede, aviso na parede não basta.",
+          "ponte": "A aula completa trata da tomada com problema: o que pedir ao eletricista e o que conferir.",
+          "duracao_seg": 33,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/CXB1PP-nVIz0/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/CXB1PP-nVIz0/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "15": {
+          "id": "Cxu103jjEKWg",
+          "aula": 15,
+          "aula_titulo": "Aula 15 — Interruptor que falha",
+          "titulo": "Lâmpada apagada não quer dizer ponto sem tensão.",
+          "ponte": "No curso, o interruptor que falha: quando parar, o que anotar e o que informar.",
+          "duracao_seg": 45,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/Cxu103jjEKWg/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/Cxu103jjEKWg/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "16": {
+          "id": "EUGbcPKy5ib3",
+          "aula": 16,
+          "aula_titulo": "Aula 16 — Interruptor paralelo: entender e pedir",
+          "titulo": "Na entrega, quem aciona é o eletricista, com você olhando.",
+          "ponte": "No curso, como entender o interruptor paralelo, pedir o serviço e conferir de fora.",
+          "duracao_seg": 43,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/EUGbcPKy5ib3/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/EUGbcPKy5ib3/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "17": {
+          "id": "jOEoMuTvgZZ7",
+          "aula": 17,
+          "aula_titulo": "Aula 17 — Luminárias",
+          "titulo": "Quem descreve bem o que vê de baixo não precisa subir em banco.",
+          "ponte": "No curso, o que observar do chão, o que informar e o que perguntar sobre luminárias.",
+          "duracao_seg": 31,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/jOEoMuTvgZZ7/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/jOEoMuTvgZZ7/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "18": {
+          "id": "fgu-Zf1Cko0z",
+          "aula": 18,
+          "aula_titulo": "Aula 18 — O chuveiro elétrico",
+          "titulo": "Chuveiro que esquenta a água não comprova o aterramento.",
+          "ponte": "A aula completa trata dos sinais no chuveiro, do que pedir e de como receber o serviço.",
+          "duracao_seg": 40,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/fgu-Zf1Cko0z/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/fgu-Zf1Cko0z/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "19": {
+          "id": "7RoimQKinQEa",
+          "aula": 19,
+          "aula_titulo": "Aula 19 — O quadro por fora",
+          "titulo": "Sem tocar em nada, dá para registrar muito sobre o quadro.",
+          "ponte": "No curso, o quadro visto por fora: o que anotar e o que perguntar ao eletricista.",
+          "duracao_seg": 42,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/7RoimQKinQEa/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/7RoimQKinQEa/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "20": {
+          "id": "sohPcpltAniE",
+          "aula": 20,
+          "aula_titulo": "Aula 20 — Aterramento, DR e DPS",
+          "titulo": "Tomada de três furos não prova que há terra.",
+          "ponte": "No curso, aterramento, DR e DPS: as perguntas e o registro que se pede ao eletricista.",
+          "duracao_seg": 40,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/sohPcpltAniE/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/sohPcpltAniE/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "21": {
+          "id": "9p9s1norttNS",
+          "aula": 21,
+          "aula_titulo": "Aula 21 — Piscina, bombas e área molhada",
+          "titulo": "Antes de comprar equipamento para área molhada ou de fora, chame o profissional.",
+          "ponte": "A aula completa trata de piscina, bombas e área molhada, com as perguntas por escrito.",
+          "duracao_seg": 36,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/9p9s1norttNS/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/9p9s1norttNS/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "22": {
+          "id": "1ttyaExDwsI3",
+          "aula": 22,
+          "aula_titulo": "Aula 22 — Luz externa, solar e gerador",
+          "titulo": "Gerador ligado por cabo improvisado não é solução provisória.",
+          "ponte": "No curso, luz externa, energia solar e gerador descritos pelo uso, com o serviço contratado.",
+          "duracao_seg": 31,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/1ttyaExDwsI3/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/1ttyaExDwsI3/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "23": {
+          "id": "iGri1EnxIXWv",
+          "aula": 23,
+          "aula_titulo": "Aula 23 — Manutenção",
+          "titulo": "Quem cuida da propriedade registra e avisa, mas não conserta.",
+          "ponte": "No curso, a manutenção acompanhada sem tocar em nada: o que olhar, registrar e quando chamar.",
+          "duracao_seg": 34,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/iGri1EnxIXWv/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/iGri1EnxIXWv/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "24": {
+          "id": "oxz6PDNFmLTg",
+          "aula": 24,
+          "aula_titulo": "Aula 24 — Contratar e receber",
+          "titulo": "Quadro bonito e luz acesa não bastam para receber o serviço.",
+          "ponte": "A aula completa traz a folha de escopo e aceite para contratar e receber.",
+          "duracao_seg": 35,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/oxz6PDNFmLTg/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/oxz6PDNFmLTg/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "25": {
+          "id": "k0-M1R_aK2EZ",
+          "aula": 25,
+          "aula_titulo": "Aula 25 — Projeto integrador e próximos passos",
+          "titulo": "No projeto final, ponto sem sinal nunca ganha carimbo de aprovado.",
+          "ponte": "No curso, o projeto integrador reúne nove entregáveis e aponta os próximos passos.",
+          "duracao_seg": 53,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/k0-M1R_aK2EZ/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/k0-M1R_aK2EZ/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
         }
       }
     },

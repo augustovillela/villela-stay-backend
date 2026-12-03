@@ -3749,7 +3749,7 @@ ${blocos}
       texto: t('Como cuidar de uma chácara com método: piscina limpa e segura, jardim, paisagismo e irrigação, horta sem agrotóxico, pintura, pequenas obras de alvenaria, construção com contêineres, rotina de manutenção, o que dá para fazer com as próprias mãos, o que contratar e como conferir o serviço de quem você contrata. É a coleção Viver de Chácara, para quem mora, descansa ou recebe hóspedes em uma propriedade rural.',
         'How to look after a country property with method: a clean and safe pool, garden, landscaping and irrigation, a pesticide-free vegetable garden, painting, small masonry jobs, building with shipping containers, a maintenance routine, what you can do yourself, what to hire out and how to check the work you pay for. This is the Viver de Chácara collection, for those who live, rest or host guests on a rural property.',
         'Cómo cuidar una casa de campo con método: piscina limpia y segura, jardín, paisajismo y riego, huerta sin agrotóxicos, pintura, pequeñas obras de albañilería, construcción con contenedores, rutina de mantenimiento, qué se puede hacer con las propias manos, qué contratar y cómo revisar el servicio contratado. Es la colección Viver de Chácara, para quien vive, descansa o recibe huéspedes en una propiedad rural.'),
-      livros: ['horta-na-pratica', 'pintura-na-pratica'], cursos: ['piscineiro-na-pratica', 'paisagismo-na-pratica', 'pedreiro-completo-na-pratica', 'construcao-com-conteineres-na-pratica', 'decoracao-de-interiores-na-pratica', 'irrigacao-na-pratica', 'horta-na-pratica', 'pintura-na-pratica'], sistemas: [] },
+      livros: ['horta-na-pratica', 'pintura-na-pratica'], cursos: ['piscineiro-na-pratica', 'paisagismo-na-pratica', 'pedreiro-completo-na-pratica', 'construcao-com-conteineres-na-pratica', 'decoracao-de-interiores-na-pratica', 'irrigacao-na-pratica', 'horta-na-pratica', 'pintura-na-pratica', 'eletricista-na-pratica', 'bombeiro-hidraulico-na-pratica', 'serralheria-e-solda-na-pratica', 'marcenaria-na-pratica'], sistemas: [] },
 
     { id: 'negocios',
       nome: t('Negócios, marketing, finanças pessoais e produtos digitais', 'Business, marketing, personal finance and digital products', 'Negocios, marketing, finanzas personales y productos digitales'),
@@ -10214,7 +10214,7 @@ ${pnArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   //  - nenhuma marca; o nome da distribuidora fica só na lista de fontes do desenvolvimento.
   // Amostras grátis: ainda não cortadas (o curso está em rascunho). Depois de enviar à Academy, incluir o slug
   // em tools/atualizar-amostras.js, rodar-lo e `node build.js`.
-  const EL_CURSO_NO_AR = false;
+  const EL_CURSO_NO_AR = true;
   const EL_LIVRO_NO_AR = false;
   const EL_PUBLICADO_EM = '2026-11-28';
   const EL_DIR = path.join(__dirname, 'content', 'vdc-eletricista');
