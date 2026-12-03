@@ -30,6 +30,7 @@ const SERIES = {
   'horta-na-pratica': 'Horta na Prática',
   'pintura-na-pratica': 'Pintura na Prática',
   'eletricista-na-pratica': 'Eletricista na Prática',
+  'bombeiro-hidraulico-na-pratica': 'Bombeiro Hidráulico na Prática',
   'a-mao-e-o-fogo': 'A Mão e o Fogo',
   'gastronomia-villela-table': 'Gastronomia Villela Table',
 };

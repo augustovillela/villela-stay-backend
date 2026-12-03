@@ -1,0 +1,207 @@
+{
+ "titulo": "Bombeiro Hidráulico na Prática",
+ "subtitulo": "Entender a água da chácara, achar vazamentos, fazer pequenos reparos e contratar bem o restante",
+ "total": 25,
+ "aulas": [
+  {
+   "n": 1,
+   "titulo": "As águas da chácara",
+   "sub": "Os três caminhos da água, o que o exemplo informa, o que ele supõe e o que ainda falta levantar.",
+   "capitulos": "Elementos iniciais (apresentação; o que o livro é e não é; quatro espécies de dado; diagnóstico); capítulo 1 (inteiro)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "titulo": "Segurança, limites e quando parar",
+   "sub": "As três colunas, a regra do chão, os dez casos de pare e chame, água com eletricidade e a conduta do gás.",
+   "capitulos": "Capítulo 2 (as três colunas; a regra do chão; pare e chame; vala; água e eletricidade; gás; registrar antes de agir; quando o empregado é quem faz)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "titulo": "Água que adoece: beber, esgoto e reservatório",
+   "sub": "Água de poço, esgoto e reservatório: três assuntos em que a vista não basta.",
+   "capitulos": "Capítulo 2 (água que adoece; esgoto; reservatório); capítulo 6 (a água do poço e a saúde)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 4,
+   "titulo": "Pressão, vazão e gravidade",
+   "sub": "Os nomes da rede, de onde vem a pressão numa caixa elevada e como medir a vazão com balde e relógio.",
+   "capitulos": "Capítulo 3 (a rede de água; gravidade e pressão; a conta de caderno do exemplo; vazão; medir com balde e relógio; quanto tempo a caixa leva para encher)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "titulo": "O que sobe, o que desce: água, esgoto e chuva",
+   "sub": "O esgoto, o fecho de água, a ventilação, a chuva e o que nunca se liga.",
+   "capitulos": "Capítulo 3 (o esgoto desce por gravidade; o fecho de água; a ventilação; a chuva; o que nunca se liga; a primeira rodada de observação)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "titulo": "As peças pelo nome",
+   "sub": "Os nomes das peças, o manual, a garantia, os materiais dos tubos e a lista curta de ferramentas.",
+   "capitulos": "Capítulo 4 (Por que o nome importa; As peças pelo nome; O manual e a garantia; Os materiais dos tubos; Roscas; Ferramentas e consumíveis)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 7,
+   "titulo": "Os registros: achar, identificar, fechar",
+   "sub": "A lista de registros, onde procurar, fechar e conferir, o cavalete e a etiqueta.",
+   "capitulos": "Capítulo 5 (A lista de registros; Onde procurar; Fechar e conferir; O registro do cavalete; A etiqueta)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 8,
+   "titulo": "O mapa das águas",
+   "sub": "A ficha do ponto, os traços do mapa, o exemplo e a leitura do hidrômetro sem mexer.",
+   "capitulos": "Capítulo 5 (Antes de começar; A ficha do ponto de água e os dois exemplos; Como ler o hidrômetro; Desenhar o mapa; O mapa do exemplo; Guardar e atualizar)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "titulo": "Rede da concessionária e poço: as duas águas",
+   "sub": "O que anotar da concessionária e do poço, o que a lei diz sobre duas fontes e o que perguntar.",
+   "capitulos": "Capítulo 6 (A rede da concessionária; O poço; Duas fontes na mesma propriedade; O que perguntar à concessionária)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 10,
+   "titulo": "A caixa-d'água: o que exigir e conferir",
+   "sub": "O que observar do chão, quando limpar, o que exigir de quem limpa e como conferir.",
+   "capitulos": "Capítulo 6 (A caixa-d'água; O que observar do chão; A saída para a irrigação; Quando limpar; O que exigir na caixa-d'água; Conferir e registrar)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "titulo": "Há vazamento? Testes sem quebrar nada",
+   "sub": "Quatro testes que não desmontam nada, cada um para uma rede ou um ponto.",
+   "capitulos": "Capítulo 7 (Os testes de vazamento, de (a) a (d); A tampa da caixa; o aviso do capítulo); elementos finais (Revisão pendente)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 12,
+   "titulo": "De que rede é? Diagnóstico",
+   "sub": "Primeiro a rede, depois o teste: como descobrir sem abrir nada e quem chamar.",
+   "capitulos": "Capítulo 7 (Sinais na rede do poço ou da caixa; De que rede é? Do sinal ao ponto; Passo a passo: do sinal ao conserto); capítulo 5 (De que rede é este ponto?); capítulo 6 (Problemas de abastecimento)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "titulo": "Antes de mexer: as condições do reparo",
+   "sub": "As sete condições, o que fazer antes, se der errado e depois do reparo.",
+   "capitulos": "Capítulo 7 (As sete condições de qualquer reparo; Antes de começar, sempre; Se der errado; Depois do reparo)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "titulo": "Torneira que pinga",
+   "sub": "Torneira de várias voltas, torneira de um quarto de volta e limpeza do arejador, com as condições.",
+   "capitulos": "Capítulo 7 (Torneira com vedante de borracha pingando; Torneira de um quarto de volta pingando; Limpar o arejador; As sete condições; Antes de começar; Se der errado)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "titulo": "Descarga que não para",
+   "sub": "Dois vazamentos diferentes na caixa acoplada: a regulagem da boia e a comporta com a corrente.",
+   "capitulos": "Capítulo 7 (A caixa acoplada: como funciona; A tampa da caixa; Regular a boia da caixa acoplada; Comporta de vedação e corrente)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 16,
+   "titulo": "Engate, sifão e ralo",
+   "sub": "Trocar o engate flexível, limpar o sifão e trocar o sifão extensível. Do ralo, só observar.",
+   "capitulos": "Capítulo 7 (As sete condições; R6; R2; R3; O que não está nesta lista; Depois do reparo)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 17,
+   "titulo": "Entupimento e mau cheiro: o limite",
+   "sub": "Onde o problema aparece, o que fazer diante do cheiro e o que não fazer no entupimento.",
+   "capitulos": "Capítulo 8 (O que é do sifão e o que não é; O mau cheiro; O que não fazer no entupimento; O que vai e o que não vai pelo cano; L9)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 18,
+   "titulo": "Fossa, caixas e esgoto no terreno",
+   "sub": "Para onde vai o esgoto, o que há enterrado, o que exigir da limpeza e o ralo da sala A.",
+   "capitulos": "Capítulo 8 (Para onde vai o esgoto?; Caixa de gordura e caixas de inspeção; Fossa, filtro e sumidouro; O depósito do exemplo: o ralo da sala A; L9); capítulo 2 (Esgoto; Vala)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 19,
+   "titulo": "Chuva no Cerrado: calha, condutor e enxurrada",
+   "sub": "Da chuva, você observa do chão: a conta do telhado, o que olhar e quem chamar.",
+   "capitulos": "Capítulo 8 (A água da chuva; A conta do telhado; O que observar do chão; Guardar água de chuva; L9)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 20,
+   "titulo": "Água quente e gás: sinais e perguntas",
+   "sub": "Os quatro tipos de água quente, os sinais, as perguntas e a conduta de emergência do gás.",
+   "capitulos": "Capítulo 9 (até \"Gás\"; L9); capítulo 2 (\"Gás\"; Registrar antes de agir)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 21,
+   "titulo": "Bombas, pressurizador e casa de máquinas",
+   "sub": "Bomba, pressurizador e casa de máquinas: os sinais que se percebem de fora e a ficha do aparelho.",
+   "capitulos": "Capítulo 9 (Bombas e pressurizador; Sinais que se percebem de fora; Boia elétrica e automático; A casa de máquinas; L9; A ficha de cada aparelho); capítulo 2 (Água e eletricidade)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 22,
+   "titulo": "Faltou água: o plano",
+   "sub": "O plano de falta de água em uma folha, escrito num dia com água.",
+   "capitulos": "Capítulo 10 (L10, Plano para falta de água)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "titulo": "Manutenção, calendário e chegada de hóspede",
+   "sub": "O calendário da água, o ano no Cerrado e a volta pela casa antes do hóspede.",
+   "capitulos": "Capítulo 10 (L11, O calendário da água; O ano no Cerrado; A chegada do hóspede); capítulo 6 (Quando limpar)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 24,
+   "titulo": "Contratar e receber",
+   "sub": "O mesmo escopo a todos, o aceite antes de esconder o tubo e o que fazer se algo der errado.",
+   "capitulos": "Capítulo 10 (Pedir proposta; L12, Escopo e aceite; Se algo der errado depois; O que guardar)",
+   "gravada": true,
+   "tem_artigo": true
+  },
+  {
+   "n": 25,
+   "titulo": "Projeto integrador e próximos passos",
+   "sub": "O mapa das águas fechado, com o plano, a rubrica, os gabaritos e para onde seguir.",
+   "capitulos": "Capítulo 11 (Projeto integrador; Antes de entregar; Rubrica; Para onde seguir); elementos finais (Revisão pendente)",
+   "gravada": true,
+   "tem_artigo": true
+  }
+ ]
+}

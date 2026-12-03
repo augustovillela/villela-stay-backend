@@ -1,0 +1,348 @@
+{
+ "_nota": "Gerado por dados/cursos/vdc-bombeiro-hidraulico/blog/bhBL_figuras.py (posicao e figura aberta conferidas a mao). \"secao\" e \"apos\" ancoram o desenho no artigo; \"aberta\": true = camada publica. Os desenhos de passo de servico ficam de fora.",
+ "_hub": [
+  "I-01",
+  "I-04",
+  "I-18",
+  "I-33",
+  "I-38"
+ ],
+ "01-as-aguas-da-chacara": [
+  {
+   "id": "I-01",
+   "arq": "bombeiro-hidraulico-na-pratica-fig-01-01.webp",
+   "w": 1200,
+   "h": 593,
+   "legenda": "Os três caminhos da água na Chácara-Modelo: a que chega, a que sai e a da chuva. As setas são conceituais; os caminhos dos tubos ainda precisam ser levantados",
+   "aberta": true,
+   "secao": "Os três caminhos da água",
+   "apos": "A água que chega vem de uma fonte, pode ser guardada e é distribuída a"
+  },
+  {
+   "id": "I-02",
+   "arq": "bombeiro-hidraulico-na-pratica-fig-01-02.webp",
+   "w": 1200,
+   "h": 593,
+   "legenda": "O que o exemplo informa e o que falta levantar: a caixa como ficará, a piscina e o ralo são dados; registro, hidrômetro, poço, fossa e calha ficam com ponto de interrogação",
+   "aberta": false,
+   "secao": "A Chácara-Modelo: o que é dado",
+   "apos": "Os exemplos acontecem num lugar só, uma propriedade urbana."
+  },
+  {
+   "id": "I-03",
+   "arq": "bombeiro-hidraulico-na-pratica-fig-01-03.webp",
+   "w": 1200,
+   "h": 593,
+   "legenda": "O começo do mapa das águas: as duas fontes e os pontos informados de cada uma. Os pontos de rede não informada ficam à parte, a levantar",
+   "aberta": false,
+   "secao": "O mapa das águas",
+   "apos": "O mapa não precisa de escala, mas precisa ser verdadeiro. Ele começa q"
+  }
+ ],
+ "02-seguranca-limites-e-quando-parar": [
+  {
+   "id": "I-04",
+   "arq": "bombeiro-hidraulico-na-pratica-fig-02-01.webp",
+   "w": 1200,
+   "h": 593,
+   "legenda": "As três colunas: o que você faz, com os pés no chão; o que você contrata e confere; e o que só se fiscaliza ou consulta",
+   "aberta": true,
+   "secao": "As três colunas",
+   "apos": "Você faz, por exemplo, o mapa das redes e dos pontos, o fechamento de "
+  },
+  {
+   "id": "I-06",
+   "arq": "bombeiro-hidraulico-na-pratica-fig-02-03.webp",
+   "w": 1200,
+   "h": 593,
+   "legenda": "Água no piso perto de uma tomada: não pise, afaste as pessoas e chame. Leitura — não execute: não pise, afaste as pessoas e chame",
+   "aberta": false,
+   "secao": "Água e eletricidade",
+   "apos": "Chuveiro elétrico, bomba e casa de máquinas, entre outros, não são toc"
+  }
+ ],
+ "03-agua-que-adoece-beber-esgoto-e-reservatorio": [
+  {
+   "id": "I-05",
+   "arq": "bombeiro-hidraulico-na-pratica-fig-02-02.webp",
+   "w": 1200,
+   "h": 593,
+   "legenda": "Tampa quebrada no terreno: ninguém se aproxima; a pessoa afasta a criança e o animal e telefona. Leitura — não execute: o serviço é do contratado",
+   "aberta": true,
+   "secao": "Reservatório: não suba e não entre",
+   "apos": "A norma do Ministério do Trabalho sobre espaço confinado (NR-33, item "
+  },
+  {
+   "id": "I-19",
+   "arq": "bombeiro-hidraulico-na-pratica-fig-06-01.webp",
+   "w": 1200,
+   "h": 593,
+   "legenda": "O poço observado de fora, sem abrir tampa; a análise vai ao laboratório e o laudo é guardado. Água clara não é água analisada. Leitura — não execute: o poço se observa de fora",
+   "aberta": false,
+   "secao": "O poço, visto de fora",
+   "apos": "Poço é captação de água do subsolo. Há tipos muito diferentes, do poço"
+  }
+ ],
+ "04-pressao-vazao-e-gravidade": [
+  {
+   "id": "I-08",
+   "arq": "bombeiro-hidraulico-na-pratica-fig-03-01.webp",
+   "w": 1200,
+   "h": 593,
+   "legenda": "Esquema genérico, sem escala, do caminho da água: rua, cavalete com hidrômetro, torneira direta, reservatório e pontos de utilização. Não é a Chácara-Modelo",
+   "aberta": true,
+   "secao": "A rede, da fonte ao ponto",
+   "apos": "Os nomes ajudam a explicar ao profissional o que você viu."
+  },
+  {
+   "id": "I-09",
+   "arq": "bombeiro-hidraulico-na-pratica-fig-03-02.webp",
+   "w": 1200,
+   "h": 593,
+   "legenda": "A altura da caixa e a pressão com a água parada, em dado de exemplo: 5 m até o fundo da caixa, cerca de 50 kPa no chão e cerca de 30 kPa a 2 m de altura",
+   "aberta": false,
+   "secao": "Pressão vem da altura",
+   "apos": "O que manda é a diferença de nível entre a superfície da água e o pont"
+  },
+  {
+   "id": "I-10",
+   "arq": "bombeiro-hidraulico-na-pratica-fig-03-03.webp",
+   "w": 1200,
+   "h": 593,
+   "legenda": "Duas medidas de vazão: o balde com marcas e o relógio, com os pés no chão; e, na conta de exemplo, a caixa de 1.000 L enchendo em meia hora com 2.000 L por hora, sem consumo",
+   "aberta": false,
+   "secao": "Vazão",
+   "apos": "Um ponto pode ter pressão parada e entregar pouca água, porque algo es"
+  }
+ ],
+ "05-o-que-sobe-o-que-desce-agua-esgoto-e-chuva": [
+  {
+   "id": "I-11",
+   "arq": "bombeiro-hidraulico-na-pratica-fig-03-04.webp",
+   "w": 1200,
+   "h": 519,
+   "legenda": "O fecho de água do sifão barra o gás do esgoto; a ventilação leva o gás ao ar livre; com o sifão seco, o gás passa. Desenho genérico",
+   "aberta": true,
+   "secao": "O fecho de água",
+   "apos": "A curva do sifão fica cheia de água e forma o fecho. Sem a água parada"
+  }
+ ],
+ "06-as-pecas-pelo-nome": [
+  {
+   "id": "I-12",
+   "arq": "bombeiro-hidraulico-na-pratica-fig-04-01.webp",
+   "w": 1200,
+   "h": 593,
+   "legenda": "As peças pelo nome: três tipos de registro, a torneira em vista explodida, dois sifões e o interior de uma caixa acoplada. O seu modelo pode ser diferente",
+   "aberta": true,
+   "secao": "Na torneira, sob a pia e no vaso",
+   "apos": "Na torneira, o arejador é a pecinha na ponta da bica, que mistura ar à"
+  },
+  {
+   "id": "I-13",
+   "arq": "bombeiro-hidraulico-na-pratica-fig-04-02.webp",
+   "w": 1200,
+   "h": 511,
+   "legenda": "As letras gravadas ajudam a identificar o tubo. Caixa antiga acinzentada pode conter amianto: não tocar. Não toque: o curso não ensina a mexer em material de tubo",
+   "aberta": false,
+   "secao": "Os materiais dos tubos",
+   "apos": "A cor e a aparência não bastam para identificar."
+  },
+  {
+   "id": "I-14",
+   "arq": "bombeiro-hidraulico-na-pratica-fig-04-03.webp",
+   "w": 1200,
+   "h": 533,
+   "legenda": "A lista curta de ferramentas e proteção e, riscados, o que fica de fora: maçarico, ferramenta elétrica e frasco sem rótulo. Só os nomes: o curso não ensina a usar ferramenta",
+   "aberta": false,
+   "secao": "Ferramentas",
+   "apos": "Não compre ferramenta para o caso de um dia precisar. Peça chamada de "
+  }
+ ],
+ "07-os-registros-achar-identificar-fechar": [
+  {
+   "id": "I-17",
+   "arq": "bombeiro-hidraulico-na-pratica-fig-05-03.webp",
+   "w": 1200,
+   "h": 530,
+   "legenda": "Exemplo de etiqueta de registro e de folha de instruções da casa. Onde ficam os registros do exemplo não se sabe",
+   "aberta": true,
+   "secao": "A etiqueta",
+   "apos": "Prenda ao lado, sem amarrar o volante, uma etiqueta resistente à umida"
+  }
+ ],
+ "08-o-mapa-das-aguas": [
+  {
+   "id": "I-15",
+   "arq": "bombeiro-hidraulico-na-pratica-fig-05-01.webp",
+   "w": 1200,
+   "h": 578,
+   "legenda": "Duas fichas do exemplo, com o que se sabe preenchido e o resto a levantar; ao lado, a foto embaixo da pia, tirada com os pés no chão",
+   "aberta": false,
+   "secao": "A ficha do ponto de água",
+   "apos": "É uma ficha por ponto, em uma folha ou em uma linha de planilha. Torne"
+  },
+  {
+   "id": "I-18",
+   "arq": "bombeiro-hidraulico-na-pratica-fig-05-04.webp",
+   "w": 1200,
+   "h": 530,
+   "legenda": "O mapa das águas do exemplo: duas colunas que não se tocam e uma terceira com os pontos de rede a levantar. Dado de exemplo; as ligações supostas aparecem em tracejado",
+   "aberta": true,
+   "secao": "O mapa do exemplo",
+   "apos": "Duas colunas separadas, e uma terceira com a rede a levantar."
+  }
+ ],
+ "09-rede-da-concessionaria-e-poco-as-duas-aguas": [
+  {
+   "id": "I-20",
+   "arq": "bombeiro-hidraulico-na-pratica-fig-06-02.webp",
+   "w": 1200,
+   "h": 593,
+   "legenda": "Concessionária e poço em redes separadas, sem mangueira entre elas; a dúvida sobre as duas fontes vira pergunta feita por escrito. Leitura — não execute",
+   "aberta": true,
+   "secao": "Duas fontes no exemplo",
+   "apos": "O exemplo supõe que o poço e esse arranjo são permitidos. Ninguém conf"
+  }
+ ],
+ "10-a-caixa-d-agua-o-que-exigir-e-conferir": [
+  {
+   "id": "I-21",
+   "arq": "bombeiro-hidraulico-na-pratica-fig-06-03.webp",
+   "w": 1200,
+   "h": 593,
+   "legenda": "O que observar do chão na caixa, como ficará: a tampa, o apoio, água saindo pelo ladrão e mancha abaixo. Leitura — não execute: a caixa se observa do chão",
+   "aberta": true,
+   "secao": "O que observar do chão",
+   "apos": "Água saindo pelo extravasor é sinal de boia com defeito ou de entrada "
+  },
+  {
+   "id": "I-22",
+   "arq": "bombeiro-hidraulico-na-pratica-fig-06-04.webp",
+   "w": 1200,
+   "h": 593,
+   "legenda": "A folha de conferência da limpeza da caixa fica com quem está no chão; o serviço é do profissional protegido contra queda. Leitura — não execute: o serviço é do contratado",
+   "aberta": false,
+   "secao": "Conferir e registrar",
+   "apos": "Confira se a água voltou em todos os pontos daquela rede, se nada sai "
+  }
+ ],
+ "11-ha-vazamento-testes-sem-quebrar-nada": [
+  {
+   "id": "I-23",
+   "arq": "bombeiro-hidraulico-na-pratica-fig-07-01.webp",
+   "w": 1200,
+   "h": 593,
+   "legenda": "O teste do hidrômetro: foto à noite e foto de manhã, sem tocar no aparelho. Vale só para a rede da concessionária",
+   "aberta": true,
+   "secao": "Teste 1: o hidrômetro à noite",
+   "apos": "Quem publica esse teste é o serviço de água e esgoto de Sorocaba (SAAE"
+  }
+ ],
+ "12-de-que-rede-e-diagnostico": [
+  {
+   "id": "I-25",
+   "arq": "bombeiro-hidraulico-na-pratica-fig-07-03.webp",
+   "w": 1200,
+   "h": 593,
+   "legenda": "O caminho do diagnóstico: do sinal à pergunta sobre a rede. Se não achar o ponto, pare e chame",
+   "aberta": true,
+   "secao": "Do sinal ao teste",
+   "apos": "Há também a mancha em parede ou piso: nenhum teste seu localiza, chame"
+  }
+ ],
+ "18-fossa-caixas-e-esgoto-no-terreno": [
+  {
+   "id": "I-31",
+   "arq": "bombeiro-hidraulico-na-pratica-fig-08-01.webp",
+   "w": 1200,
+   "h": 496,
+   "legenda": "Dois destinos possíveis do esgoto, em esquema genérico e sem medidas: rede pública ou solução no terreno, afastada do poço. Leitura — não execute: o destino do esgoto não se mexe",
+   "aberta": false,
+   "secao": "Para onde vai o esgoto?",
+   "apos": "A lei federal do saneamento (Lei nº 11.445/2007, art. 45) determina qu"
+  },
+  {
+   "id": "I-32",
+   "arq": "bombeiro-hidraulico-na-pratica-fig-08-02.webp",
+   "w": 1200,
+   "h": 474,
+   "legenda": "A limpeza da fossa é de quem tem equipamento: o morador fica no limite da área, com criança e animal dentro de casa, e recebe o comprovante. Leitura — não execute: o serviço é do contratado",
+   "aberta": true,
+   "secao": "A fossa",
+   "apos": "Os sólidos que a fossa retém viram lodo, que se acumula e precisa ser "
+  }
+ ],
+ "19-chuva-no-cerrado-calha-condutor-e-enxurrada": [
+  {
+   "id": "I-33",
+   "arq": "bombeiro-hidraulico-na-pratica-fig-08-03.webp",
+   "w": 1200,
+   "h": 593,
+   "legenda": "A chuva observada do chão, sob a varanda: calha transbordando, poça junto à parede e o destino da água",
+   "aberta": true,
+   "secao": "O que observar do chão",
+   "apos": "Com os pés no chão, de preferência durante uma chuva fraca e sem raios"
+  }
+ ],
+ "20-agua-quente-e-gas-sinais-e-perguntas": [
+  {
+   "id": "I-34",
+   "arq": "bombeiro-hidraulico-na-pratica-fig-09-01.webp",
+   "w": 1200,
+   "h": 593,
+   "legenda": "Quatro formas de aquecer a água e quem cuida de cada uma. Leitura — não execute: ninguém da casa mexe no aparelho",
+   "aberta": true,
+   "secao": "Os quatro tipos",
+   "apos": "No chuveiro elétrico, o próprio chuveiro aquece: a parte elétrica é do"
+  }
+ ],
+ "21-bombas-pressurizador-e-casa-de-maquinas": [
+  {
+   "id": "I-35",
+   "arq": "bombeiro-hidraulico-na-pratica-fig-09-02.webp",
+   "w": 1200,
+   "h": 474,
+   "legenda": "Água no piso da casa de máquinas: a pessoa fica do lado de fora, não pisa e chama. Leitura — não execute: a casa de máquinas se olha de fora",
+   "aberta": true,
+   "secao": "A casa de máquinas",
+   "apos": "É o abrigo da bomba, do filtro e dos comandos da piscina. Há água acum"
+  }
+ ],
+ "22-faltou-agua-o-plano": [
+  {
+   "id": "I-36",
+   "arq": "bombeiro-hidraulico-na-pratica-fig-10-01.webp",
+   "w": 1200,
+   "h": 593,
+   "legenda": "A folha de falta de água: qual água, o que suspender, quem chamar e o que não fazer. As duas redes não se unem",
+   "aberta": true,
+   "secao": "Qual água faltou?",
+   "apos": "Para escrever, ajudam o mapa das águas, as fichas dos pontos e a folha"
+  }
+ ],
+ "23-manutencao-calendario-e-chegada-de-hospede": [
+  {
+   "id": "I-37",
+   "arq": "bombeiro-hidraulico-na-pratica-fig-10-02.webp",
+   "w": 1200,
+   "h": 593,
+   "legenda": "O calendário da água sobre a seca e as águas do Cerrado; o que não tem intervalo definido o morador define",
+   "aberta": true,
+   "secao": "O ano no Cerrado",
+   "apos": "O ano ajuda a distribuir o serviço."
+  }
+ ],
+ "24-contratar-e-receber": [
+  {
+   "id": "I-38",
+   "arq": "bombeiro-hidraulico-na-pratica-fig-10-03.webp",
+   "w": 1200,
+   "h": 593,
+   "legenda": "O aceite com o trecho ainda aberto: o profissional mostra, o morador fotografa e confere a folha, com os pés no chão",
+   "aberta": true,
+   "secao": "O aceite",
+   "apos": "O resto da lista está no bloco. Num serviço na caixa-d'água, a conferê"
+  }
+ ]
+}

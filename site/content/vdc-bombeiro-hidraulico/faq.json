@@ -1,0 +1,352 @@
+{
+ "01-as-aguas-da-chacara": [
+  [
+   "Este curso ensina a consertar encanamento?",
+   "O foco é entender as águas da chácara, desenhar o caminho de cada uma, observar do chão, anotar, perguntar e contratar bem. Os pequenos reparos no ponto de uso só aparecem na aula, com as suas condições, e este blog não os reproduz."
+  ],
+  [
+   "Preciso ter uma chácara para acompanhar?",
+   "Não. O curso usa a Chácara-Modelo como exemplo, e quem não tem propriedade faz as tarefas com os dados do exemplo, deixando em branco o que não foi informado."
+  ],
+  [
+   "Algum bombeiro hidráulico ou engenheiro revisou o conteúdo?",
+   "Não. Ele não passou por revisão de bombeiro hidráulico, engenheiro, eletricista, profissional de gás, técnico de segurança ou advogado, e não substitui o profissional que avalia a sua instalação."
+  ]
+ ],
+ "02-seguranca-limites-e-quando-parar": [
+  [
+   "Preciso ter certeza do perigo para parar?",
+   "Não. A suspeita basta. Parar é não continuar, afastar quem pode se machucar e registrar o que se viu, de um lugar seguro."
+  ],
+  [
+   "O que fazer com água perto de uma tomada?",
+   "Não pise, não toque na água nem no aparelho e afaste as pessoas. Quem resolve é o eletricista e, havendo vítima ou fogo, o telefone é o do Corpo de Bombeiros, 193."
+  ],
+  [
+   "Posso subir na caixa-d'água só para olhar?",
+   "Não. Subir, entrar em reservatório, fossa ou poço e usar escada ou telhado ficam fora do curso. Do chão se observa, se fotografa e se anota; quem sobe é o contratado."
+  ]
+ ],
+ "03-agua-que-adoece-beber-esgoto-e-reservatorio": [
+  [
+   "Água clara é água boa para beber?",
+   "Não necessariamente. Água clara pode estar contaminada. Para beber, o que vale é a análise e a orientação do órgão de saúde, não a aparência."
+  ],
+  [
+   "Posso abrir a tampa do reservatório para olhar por dentro?",
+   "Não. Não se sobe e não se entra. Observa-se do chão e se contrata a limpeza, com as exigências escritas."
+  ],
+  [
+   "A água está com cor, cheiro ou gosto diferente. E agora?",
+   "Pare de beber e de cozinhar com ela e procure quem fornece a água e a vigilância em saúde. Se alguém adoeceu, procure uma unidade de saúde."
+  ]
+ ],
+ "04-pressao-vazao-e-gravidade": [
+  [
+   "Caixa maior dá mais pressão?",
+   "Não. A pressão da água parada vem da altura, e não do tamanho da caixa. Vazão é outra coisa: é a água que de fato chega em certo tempo."
+  ],
+  [
+   "A conta do exemplo prova que um aparelho vai funcionar?",
+   "Não. Ela é de água parada, serve para entender a escala e não diz se atende a um aparelho. Quem dimensiona é o profissional."
+  ],
+  [
+   "A pressão ou a vazão mudou de repente. O que fazer?",
+   "Anote o que mudou e desde quando e chame um profissional. Mexer na caixa elevada para ganhar pressão está entre os erros comuns."
+  ]
+ ],
+ "05-o-que-sobe-o-que-desce-agua-esgoto-e-chuva": [
+  [
+   "Água limpa, esgoto e chuva podem se misturar?",
+   "Não. Podem passar perto, mas cada uma tem o seu caminho, se desenha à parte e se cuida por si. Uma nunca se liga na outra."
+  ],
+  [
+   "Para que serve o fecho de água do sifão?",
+   "É a água parada na curva da peça, que barra o gás do esgoto. Sem ela, o cheiro sobe."
+  ],
+  [
+   "Mau cheiro forte ou esgoto que volta pelo ralo: o que fazer?",
+   "São casos de pare e chame. Anote onde e desde quando, fotografe de longe e chame o profissional."
+  ]
+ ],
+ "06-as-pecas-pelo-nome": [
+  [
+   "Para que saber o nome das peças?",
+   "Quem sabe o nome da peça e tem o papel dela à mão conversa melhor com o profissional, descreve o problema com precisão e pede o serviço certo."
+  ],
+  [
+   "Dá para saber o material do tubo pela cor?",
+   "Não. A aparência não basta. Anote o que estiver gravado no tubo; sem nada à vista, fica como “a levantar”. Peça de fibrocimento não se toca."
+  ],
+  [
+   "O manual da peça faz diferença?",
+   "Faz. O manual vale mais que o curso. Sem manual ou instrução do fabricante não há reparo, e produto na garantia é com a assistência autorizada."
+  ]
+ ],
+ "07-os-registros-achar-identificar-fechar": [
+  [
+   "Por que fazer uma lista de registros?",
+   "Num vazamento, quem não conhece a casa precisa achar o registro certo, até no escuro. A lista diz onde cada um está, o que ele fecha e se isso foi conferido."
+  ],
+  [
+   "O que fazer com um registro emperrado?",
+   "Não force. Registro parado há muito tempo pode quebrar ou passar a gotejar quando mexido. Anote e chame o profissional."
+  ],
+  [
+   "O registro do cavalete é do morador?",
+   "Não. O registro da entrada da água da rua não é seu. Pergunte à concessionária o que cabe a cada lado."
+  ]
+ ],
+ "08-o-mapa-das-aguas": [
+  [
+   "O que é a ficha do ponto de água?",
+   "É uma folha, ou uma linha de planilha, para cada lugar onde a água se usa ou sai, com nome, rede, registro, estado e quem resolve."
+  ],
+  [
+   "Posso desenhar a ligação que eu acho que existe?",
+   "Não como fato. O que foi visto fica desenhado, o que se supõe fica marcado e o que não se sabe fica em branco, com a pergunta e o nome de quem pode responder."
+  ],
+  [
+   "O hidrômetro pode ser mexido?",
+   "Não. Ele só se lê e se fotografa, sem tocar. O medidor é da concessionária."
+  ]
+ ],
+ "09-rede-da-concessionaria-e-poco-as-duas-aguas": [
+  [
+   "A concessionária e o poço podem alimentar a mesma casa?",
+   "Essa resposta não se adivinha: quem responde precisa ser perguntado, por escrito. Redes de fontes diferentes não se ligam entre si, nem com mangueira."
+  ],
+  [
+   "Como saber se a água do poço é boa?",
+   "Pela análise de um laboratório. O laudo é guardado, e, na dúvida, procura-se o órgão de saúde. Água clara não é água analisada."
+  ],
+  [
+   "O que perguntar à concessionária?",
+   "Onde termina a parte dela e começa a sua, o que o hidrômetro mede e a quem recorrer numa falta de água. Peça a resposta por escrito."
+  ]
+ ],
+ "10-a-caixa-d-agua-o-que-exigir-e-conferir": [
+  [
+   "Posso limpar a caixa-d'água por conta própria?",
+   "Não. A limpeza é contratada. Quem sobe é quem foi contratado; você observa do chão, escreve o pedido e confere o que foi entregue."
+  ],
+  [
+   "O que exigir de quem limpa?",
+   "Proteção contra queda, cuidado para que a água suja não vá para a tubulação de consumo e, depois, fotos, data e a data da próxima limpeza, tudo por escrito."
+  ],
+  [
+   "De quanto em quanto tempo limpar?",
+   "Depende da orientação sanitária do seu estado e do seu município. Pergunte ao contratado e anote a data e quem fez; hospedagem pode ter exigência própria."
+  ]
+ ],
+ "11-ha-vazamento-testes-sem-quebrar-nada": [
+  [
+   "O teste do hidrômetro serve para qualquer vazamento?",
+   "Não. Ele só responde sobre a rede da concessionária. O que é alimentado por outra fonte, como o poço, fica fora do teste."
+  ],
+  [
+   "Preciso quebrar a parede para achar um vazamento?",
+   "Não. Os testes do curso não desmontam nem quebram nada. Sinal sem ponto achado vai para o profissional."
+  ],
+  [
+   "Para fotografar o hidrômetro preciso de ferramenta?",
+   "Não. A foto, com data, se tira sem tocar no aparelho, e as leituras se comparam no papel."
+  ]
+ ],
+ "12-de-que-rede-e-diagnostico": [
+  [
+   "Como descobrir de que rede vem um ponto sem abrir nada?",
+   "Perguntando a quem fez a instalação, procurando o desenho da obra e observando o hidrômetro, que só responde sobre a rede da concessionária. O resultado vai para a ficha do ponto."
+  ],
+  [
+   "E se nenhum teste meu localizar o problema?",
+   "Então se chama. O que nenhum teste seu alcança é caso de pare e chame, e a ficha leva o sinal e a data."
+  ],
+  [
+   "Por que primeiro a rede e depois o teste?",
+   "Porque cada teste só vale para uma rede. Usar o teste da rede errada leva a concluir o que não é verdade."
+  ]
+ ],
+ "13-antes-de-mexer-as-condicoes-do-reparo": [
+  [
+   "Quando um pequeno reparo deixa de ser meu?",
+   "Quando uma das condições falha: basta um não ou um não sei. Sem manual ou instrução do fabricante, ou com o produto na garantia, o serviço passa a quem é do ofício."
+  ],
+  [
+   "E se der errado no meio?",
+   "Não force. Avise a casa, ponha um aviso no ponto e chame. Parar no meio não é fracasso."
+  ],
+  [
+   "Este blog mostra como fazer os reparos?",
+   "Não. Os passos ficam no curso, com as condições e as paradas. Aqui estão só as regras de limite e o que se contrata."
+  ]
+ ],
+ "14-torneira-que-pinga": [
+  [
+   "Apertar com força resolve a torneira que pinga?",
+   "Não. Apertar com toda a força não resolve e pode estragar a peça. O primeiro cuidado é saber qual torneira é e o que o manual diz."
+  ],
+  [
+   "O que anotar antes de pensar em conserto?",
+   "O tipo da torneira, se há manual, se há garantia e que registro fecha aquele ponto. Se não souber, escreva “não sei”."
+  ],
+  [
+   "Instalar ou trocar torneira é com o dono da casa?",
+   "Não. Instalar ou trocar torneira e louça é de profissional. O curso trata só da manutenção da peça já instalada, sob as condições."
+  ]
+ ],
+ "15-descarga-que-nao-para": [
+  [
+   "Como saber qual é o defeito da descarga que não para?",
+   "Antes de falar em peça, é preciso saber se a água passa por cima ou escorre por baixo. São dois defeitos diferentes, e a resposta orienta quem vai consertar."
+  ],
+  [
+   "Posso abrir a caixa acoplada para ver?",
+   "A tampa tem cuidados próprios: tampa que não sai solta não se força, e com o botão na tampa vale o manual. Este blog não descreve a abertura."
+  ],
+  [
+   "A válvula de descarga na parede é com quem?",
+   "Com o profissional. Ela, o mecanismo de entrada e de saída da caixa acoplada e a boia da caixa-d'água são contratados, e o seu papel é pedir e conferir."
+  ]
+ ],
+ "16-engate-sifao-e-ralo": [
+  [
+   "Há uma poça no armário da pia. O que fazer primeiro?",
+   "Sem pressa com a chave: descubra qual é a peça e se ela está do seu lado do limite. Se houver água junto de tomada, não pise e chame."
+  ],
+  [
+   "Posso mexer em ralo?",
+   "Não. Ligar, trocar, criar ou mudar a altura de ralo é serviço contratado. O que fica com você é observar se o ralo sifonado está com água."
+  ],
+  [
+   "Posso fazer reparo sem o manual?",
+   "Não. Sem manual ou instrução do fabricante não há reparo, mesmo que o caminho pareça claro. Com o produto na garantia, o serviço é da assistência autorizada."
+  ]
+ ],
+ "17-entupimento-e-mau-cheiro-o-limite": [
+  [
+   "Posso usar produto químico para desentupir?",
+   "Não. Produto químico não entra no cano, e nunca se misturam produtos. Se alguém já jogou, avise o profissional: o produto continua lá dentro."
+  ],
+  [
+   "O esgoto volta pelo ralo. O que fazer?",
+   "É caso de pare e chame. Anote, fotografe de longe, afaste quem puder se machucar e chame. Criança e animal não brincam sobre tampa."
+  ],
+  [
+   "Até onde vai o meu contato com o esgoto?",
+   "Até o sifão. O esgoto reúne risco de contaminação, de gás acumulado e de queda; do lado de fora só se observa."
+  ]
+ ],
+ "18-fossa-caixas-e-esgoto-no-terreno": [
+  [
+   "Posso abrir a fossa para ver o nível?",
+   "Não. A fossa não se abre, não se entra, não se esvazia e não se mede. A limpeza é de quem tem equipamento, e o comprovante fica guardado."
+  ],
+  [
+   "E se ninguém sabe onde está a fossa?",
+   "Essa é a anotação, e ela vale. Ninguém cava para descobrir: o que alguém acha que existe, sem ter visto, fica como pergunta, com o nome de quem falou."
+  ],
+  [
+   "Por que guardar os comprovantes da limpeza?",
+   "Porque são a única memória do que está enterrado: dizem quando cada caixa foi limpa e por quem."
+  ]
+ ],
+ "19-chuva-no-cerrado-calha-condutor-e-enxurrada": [
+  [
+   "Pode ligar a calha à fossa?",
+   "Não. Água de chuva não vai para a fossa. Se você suspeita que isso acontece, anote a pergunta e leve a um profissional."
+  ],
+  [
+   "Posso subir no telhado para olhar a calha?",
+   "Não. Calha, telhado e o que fica no alto são serviço contratado. Do chão se observa onde empoça e para onde a água vai."
+  ],
+  [
+   "A água da chuva chega ao vizinho. E agora?",
+   "O assunto muda de tamanho, porque pode gerar obrigação. Leve a questão a um profissional e, se preciso, a um advogado; o curso não decide quem responde."
+  ]
+ ],
+ "20-agua-quente-e-gas-sinais-e-perguntas": [
+  [
+   "Posso mexer no chuveiro ou no aquecedor?",
+   "Não. De longe se observa e se registra. Cheiro de queimado, choque ou formigamento são do eletricista, e o chuveiro não é usado."
+  ],
+  [
+   "O que fazer diante de cheiro de gás?",
+   "Gás não é serviço seu. A conduta de emergência é do Corpo de Bombeiros e está na aula, não neste blog. Em emergência, ligue para o Corpo de Bombeiros, 193."
+  ],
+  [
+   "O que perguntar na visita da assistência do aparelho?",
+   "Quem faz a manutenção, o que o fabricante pede, o que mantém a garantia, onde o aparelho fica instalado e como ele se desliga numa emergência."
+  ]
+ ],
+ "21-bombas-pressurizador-e-casa-de-maquinas": [
+  [
+   "A bomba parou. Posso religar ou rearmar o disjuntor?",
+   "Não. Onde água e energia se juntam, o seu lugar é do lado de fora. Não religue, não rearme e chame o eletricista."
+  ],
+  [
+   "Há água no piso da casa de máquinas. Posso entrar?",
+   "Não. Pode haver energia. A pessoa fica do lado de fora, não pisa e chama."
+  ],
+  [
+   "O que anotar sobre a bomba?",
+   "Quando ela liga, quando o padrão mudou, o que se ouve e a data, sem chegar perto do equipamento. A ficha leva só o que se lê nos papéis e se vê de fora."
+  ]
+ ],
+ "22-faltou-agua-o-plano": [
+  [
+   "Faltou água. O que fazer primeiro?",
+   "Descobrir qual água faltou, perguntar a vizinhos e à concessionária se a falta é na rede da rua, suspender o que gasta e avisar a casa de qual água ainda há."
+  ],
+  [
+   "Posso ligar a rede do poço na da concessionária com uma mangueira?",
+   "Não. Não se liga uma rede na outra, nem com mangueira."
+  ],
+  [
+   "Quando escrever o plano de falta de água?",
+   "Num dia com água, antes da pressa. Em uma folha, com os telefones, pendurada onde a casa veja."
+  ]
+ ],
+ "23-manutencao-calendario-e-chegada-de-hospede": [
+  [
+   "O que muda ao longo do ano no Cerrado?",
+   "Antes das águas a atenção vai para calhas, ralos externos e caminho da enxurrada. Nas águas, observa-se do chão onde empoça. Tudo é olhar e anotar, de pés no chão."
+  ],
+  [
+   "Quem define o intervalo de cada manutenção?",
+   "Onde há manual ou orientação, vale a fonte. O que não tem intervalo definido você escolhe, e o calendário diz que foi escolha sua."
+  ],
+  [
+   "O que olhar antes de receber hóspede?",
+   "Uma volta curta pela casa: a folha de telefones, o registro que o hóspede deve conhecer e sinais de vazamento ou de cheiro, sem abrir nada."
+  ]
+ ],
+ "24-contratar-e-receber": [
+  [
+   "Por que mandar o mesmo escopo a todos os orçamentos?",
+   "Para comparar o que é igual. O mesmo texto vai a todos, com o lugar, o sintoma e o que se pede, e o que não se sabe fica marcado."
+  ],
+  [
+   "Quando conferir um serviço de tubo escondido?",
+   "Antes de o tubo sumir de vista. A conferência do aceite vem antes de a parede ou o piso serem fechados."
+  ],
+  [
+   "E se algo der errado depois do serviço?",
+   "Registre e reclame por escrito, sem demora, com as fotos, a data e a folha do escopo. A garantia do fabricante e a garantia legal são coisas diferentes."
+  ]
+ ],
+ "25-projeto-integrador-e-proximos-passos": [
+  [
+   "O que é o projeto integrador?",
+   "É o caderno que junta as páginas do curso: o mapa das águas, as fichas, o plano de falta de água e a lista do que falta, com quem vai responder."
+  ],
+  [
+   "O curso forma bombeiro hidráulico?",
+   "Não. É material educacional: não forma bombeiro hidráulico nem encanador, não dá autorização para executar serviço e não é projeto."
+  ],
+  [
+   "Preciso fazer algum reparo para fechar o projeto?",
+   "Não. O projeto pede levantamento, plano e perguntas. O que falta fica escrito, com quem vai responder, sem fazer reparo, compra ou contratação para isso."
+  ]
+ ]
+}

@@ -1,5 +1,5 @@
 {
-  "coletadoEm": "2026-12-03T20:03:41.093Z",
+  "coletadoEm": "2026-12-03T20:30:36.221Z",
   "series": {
     "piscineiro-na-pratica": {
       "curso_url": "https://academia.villelastay.com.br/academy/cursos/piscineiro-na-pratica",
@@ -2797,6 +2797,286 @@
           "duracao_seg": 53,
           "video_url": "https://academia.villelastay.com.br/academy/api/amostras/k0-M1R_aK2EZ/video.mp4?v=1",
           "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/k0-M1R_aK2EZ/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        }
+      }
+    },
+    "bombeiro-hidraulico-na-pratica": {
+      "curso_url": "https://academia.villelastay.com.br/academy/cursos/bombeiro-hidraulico-na-pratica",
+      "amostras": {
+        "1": {
+          "id": "U5-R50F7fLcA",
+          "aula": 1,
+          "aula_titulo": "Aula 01 — As águas da chácara",
+          "titulo": "Desenhe a água da chácara sem abrir tampa: o que não se sabe vira pergunta.",
+          "ponte": "No curso, o desenho das águas da propriedade e a lista de quem perguntar, sem subir nem abrir nada.",
+          "duracao_seg": 38,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/U5-R50F7fLcA/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/U5-R50F7fLcA/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "2": {
+          "id": "D3Lpg909ybI4",
+          "aula": 2,
+          "aula_titulo": "Aula 02 — Segurança, limites e quando parar",
+          "titulo": "Antes de qualquer conserto, aprenda a lista do pare e chame.",
+          "ponte": "A aula completa separa o que é seu, o que se contrata e o que só se consulta, e traz a folha de telefones.",
+          "duracao_seg": 45,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/D3Lpg909ybI4/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/D3Lpg909ybI4/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "3": {
+          "id": "f9X9Qjcr2FVd",
+          "aula": 3,
+          "aula_titulo": "Aula 03 — Água que adoece: beber, esgoto e reservatório",
+          "titulo": "Água com cor, cheiro ou gosto diferente: pare de beber e procure quem responde.",
+          "ponte": "No curso, os cuidados com a água que se bebe, o reservatório e o que avisar a quem chega.",
+          "duracao_seg": 41,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/f9X9Qjcr2FVd/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/f9X9Qjcr2FVd/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "4": {
+          "id": "1izCjbYs7L-U",
+          "aula": 4,
+          "aula_titulo": "Aula 04 — Pressão, vazão e gravidade",
+          "titulo": "Entender o caminho da água ajuda a explicar ao profissional o que você viu.",
+          "ponte": "No curso, pressão, vazão e gravidade em linguagem simples, vistas do chão.",
+          "duracao_seg": 36,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/1izCjbYs7L-U/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/1izCjbYs7L-U/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "5": {
+          "id": "D6jDb4SeQ-Ol",
+          "aula": 5,
+          "aula_titulo": "Aula 05 — O que sobe, o que desce: água, esgoto e chuva",
+          "titulo": "Água limpa, esgoto e chuva têm cada uma o seu caminho.",
+          "ponte": "No curso, os três caminhos desenhados e os sinais que pedem profissional.",
+          "duracao_seg": 33,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/D6jDb4SeQ-Ol/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/D6jDb4SeQ-Ol/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "6": {
+          "id": "FjlfVuKnkBnq",
+          "aula": 6,
+          "aula_titulo": "Aula 06 — As peças pelo nome",
+          "titulo": "O que está escrito no tubo ajuda; escolher material é do profissional.",
+          "ponte": "No curso, as peças pelo nome, para você descrever e perguntar sem arriscar.",
+          "duracao_seg": 45,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/FjlfVuKnkBnq/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/FjlfVuKnkBnq/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "7": {
+          "id": "Pkl2AMHhITv4",
+          "aula": 7,
+          "aula_titulo": "Aula 07 — Os registros: achar, identificar, fechar",
+          "titulo": "Antes da emergência, descubra onde estão os registros da casa.",
+          "ponte": "No curso, a lista de registros, a etiqueta e os limites de cada tarefa.",
+          "duracao_seg": 37,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/Pkl2AMHhITv4/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/Pkl2AMHhITv4/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "8": {
+          "id": "mwJnZYMsiWmZ",
+          "aula": 8,
+          "aula_titulo": "Aula 08 — O mapa das águas",
+          "titulo": "Cano desconhecido interrompe o serviço: o mapa leva as interrogações.",
+          "ponte": "No curso, a ficha de cada ponto de água e o mapa para entregar a quem vai trabalhar.",
+          "duracao_seg": 39,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/mwJnZYMsiWmZ/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/mwJnZYMsiWmZ/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "9": {
+          "id": "84oH9af9Hus5",
+          "aula": 9,
+          "aula_titulo": "Aula 09 — Rede da concessionária e poço: as duas águas",
+          "titulo": "Duas águas no terreno pedem uma pergunta por escrito a quem responde.",
+          "ponte": "No curso, as duas redes da chácara e a folha de perguntas à concessionária.",
+          "duracao_seg": 54,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/84oH9af9Hus5/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/84oH9af9Hus5/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "10": {
+          "id": "vJr1vfEhqUDh",
+          "aula": 10,
+          "aula_titulo": "Aula 10 — A caixa-d'água: o que exigir e conferir",
+          "titulo": "Quem sobe na caixa-d'água é quem foi contratado; você observa do chão.",
+          "ponte": "No curso, o que exigir e conferir da limpeza do reservatório, com o pedido por escrito.",
+          "duracao_seg": 48,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/vJr1vfEhqUDh/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/vJr1vfEhqUDh/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "11": {
+          "id": "WaJtjA1dTZb1",
+          "aula": 11,
+          "aula_titulo": "Aula 11 — Há vazamento? Testes sem quebrar nada",
+          "titulo": "O teste do hidrômetro só anota e compara: nada se quebra e nada se toca.",
+          "ponte": "Esta é a aula gratuita do curso: o teste de vazamento sem quebrar nada, para assistir inteira.",
+          "duracao_seg": 47,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/WaJtjA1dTZb1/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/WaJtjA1dTZb1/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "12": {
+          "id": "quVnAaFnpM9T",
+          "aula": 12,
+          "aula_titulo": "Aula 12 — De que rede é? Diagnóstico",
+          "titulo": "Em dúvida, pare e chame; antes, pergunte de que rede é o ponto.",
+          "ponte": "No curso, como descobrir de que rede vem cada ponto de água, sem abrir nada.",
+          "duracao_seg": 34,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/quVnAaFnpM9T/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/quVnAaFnpM9T/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "13": {
+          "id": "23Wm8Vab3WD8",
+          "aula": 13,
+          "aula_titulo": "Aula 13 — Antes de mexer: as condições do reparo",
+          "titulo": "Peça presa ou água que não para: não force e chame.",
+          "ponte": "No curso, as condições que decidem se um pequeno reparo é seu ou de profissional, e a hora de parar.",
+          "duracao_seg": 30,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/23Wm8Vab3WD8/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/23Wm8Vab3WD8/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "14": {
+          "id": "_etLhPIxEn_n",
+          "aula": 14,
+          "aula_titulo": "Aula 14 — Torneira que pinga",
+          "titulo": "Antes de pensar em conserto, faça a ficha da torneira.",
+          "ponte": "No curso, a torneira que pinga: o que anotar, o que ler no manual e onde está o limite.",
+          "duracao_seg": 37,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/_etLhPIxEn_n/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/_etLhPIxEn_n/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "15": {
+          "id": "Nl7VuGiu1kyI",
+          "aula": 15,
+          "aula_titulo": "Aula 15 — Descarga que não para",
+          "titulo": "Descarga que não para: primeiro descubra o tipo, no papel, sem abrir a tampa.",
+          "ponte": "No curso, como observar o vaso, anotar o sinal e passar a informação a quem é do ofício.",
+          "duracao_seg": 38,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/Nl7VuGiu1kyI/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/Nl7VuGiu1kyI/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "16": {
+          "id": "OjBtE3oE68a7",
+          "aula": 16,
+          "aula_titulo": "Aula 16 — Engate, sifão e ralo",
+          "titulo": "Ralo é serviço contratado: o seu papel é observar, descrever e conferir.",
+          "ponte": "No curso, o que fica sob a pia do seu lado do limite e o que se contrata.",
+          "duracao_seg": 43,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/OjBtE3oE68a7/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/OjBtE3oE68a7/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "17": {
+          "id": "51NI3VjJ7EXC",
+          "aula": 17,
+          "aula_titulo": "Aula 17 — Entupimento e mau cheiro: o limite",
+          "titulo": "Esgoto: do lado de fora, só se observa; o resto é com profissional.",
+          "ponte": "No curso, os sinais do entupimento e do mau cheiro e o limite do que cabe a você.",
+          "duracao_seg": 37,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/51NI3VjJ7EXC/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/51NI3VjJ7EXC/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "18": {
+          "id": "9iF29s1XxUWF",
+          "aula": 18,
+          "aula_titulo": "Aula 18 — Fossa, caixas e esgoto no terreno",
+          "titulo": "A fossa não se abre, não se entra, não se esvazia e não se mede.",
+          "ponte": "No curso, as caixas, a fossa e os ralos no mapa, com as perguntas para quem faz a limpeza.",
+          "duracao_seg": 38,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/9iF29s1XxUWF/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/9iF29s1XxUWF/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "19": {
+          "id": "oWCXa_EvZa-Y",
+          "aula": 19,
+          "aula_titulo": "Aula 19 — Chuva no Cerrado: calha, condutor e enxurrada",
+          "titulo": "Água de chuva não vai para a fossa: se suspeitar, anote a pergunta.",
+          "ponte": "No curso, a chuva no Cerrado, a calha e a enxurrada vistas do chão, e o que pedir ao contratado.",
+          "duracao_seg": 46,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/oWCXa_EvZa-Y/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/oWCXa_EvZa-Y/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "20": {
+          "id": "23QV0mC-QB6a",
+          "aula": 20,
+          "aula_titulo": "Aula 20 — Água quente e gás: sinais e perguntas",
+          "titulo": "Cheiro de gás ou vazamento no aquecedor: foto de longe e o nome de quem chamar.",
+          "ponte": "No curso, água quente e gás: os sinais, as perguntas e quem chamar em cada caso, sem abrir nada.",
+          "duracao_seg": 51,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/23QV0mC-QB6a/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/23QV0mC-QB6a/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "21": {
+          "id": "dFZIOr_n65-s",
+          "aula": 21,
+          "aula_titulo": "Aula 21 — Bombas, pressurizador e casa de máquinas",
+          "titulo": "Antes de chamar a assistência, junte o sintoma, a data e a garantia.",
+          "ponte": "No curso, o inventário dos aparelhos, com ficha, garantia e quem atende.",
+          "duracao_seg": 46,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/dFZIOr_n65-s/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/dFZIOr_n65-s/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "22": {
+          "id": "vmsL3h4mZzVB",
+          "aula": 22,
+          "aula_titulo": "Aula 22 — Faltou água: o plano",
+          "titulo": "Plano para faltar água: uma folha que qualquer pessoa da casa consiga seguir.",
+          "ponte": "No curso, o plano de falta de água e a forma de conferir se a folha funciona sozinha.",
+          "duracao_seg": 34,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/vmsL3h4mZzVB/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/vmsL3h4mZzVB/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "23": {
+          "id": "Mx1uWHdNccH4",
+          "aula": 23,
+          "aula_titulo": "Aula 23 — Manutenção, calendário e chegada de hóspede",
+          "titulo": "Calha, telhado e tampa: do chão, observe e anote; o resto é contratado.",
+          "ponte": "No curso, o calendário de conservação por estação, com o que é seu e o que se contrata.",
+          "duracao_seg": 39,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/Mx1uWHdNccH4/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/Mx1uWHdNccH4/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "24": {
+          "id": "jZCmrXHfirg4",
+          "aula": 24,
+          "aula_titulo": "Aula 24 — Contratar e receber",
+          "titulo": "Contratar por escrito: quem abre, quem recompõe e o que a garantia cobre.",
+          "ponte": "No curso, a folha de pedido ao profissional e o que conferir ao receber o serviço.",
+          "duracao_seg": 43,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/jZCmrXHfirg4/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/jZCmrXHfirg4/capa.jpg?v=1",
+          "visto_em": "2026-12-03"
+        },
+        "25": {
+          "id": "GECDprQmhLt7",
+          "aula": 25,
+          "aula_titulo": "Aula 25 — Projeto integrador e próximos passos",
+          "titulo": "Uma rubrica diz quando o trabalho está pronto, e nada se faz fora do chão.",
+          "ponte": "No curso, o projeto integrador que reúne tudo, com a Chácara-Modelo como exemplo.",
+          "duracao_seg": 48,
+          "video_url": "https://academia.villelastay.com.br/academy/api/amostras/GECDprQmhLt7/video.mp4?v=1",
+          "capa_url": "https://academia.villelastay.com.br/academy/api/amostras/GECDprQmhLt7/capa.jpg?v=1",
           "visto_em": "2026-12-03"
         }
       }

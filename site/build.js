@@ -60,6 +60,8 @@ let SL_PATHS = [];                      // rotas da série Serralheria e Solda n
 let SL_LLMS = '';                       // seção da série Serralheria e Solda na Prática no llms.txt
 let MR_PATHS = [];                      // rotas da série Marcenaria na Prática (só PT)
 let MR_LLMS = '';                       // seção da série Marcenaria na Prática no llms.txt
+let BH_PATHS = [];                      // rotas da série Bombeiro Hidráulico na Prática (só PT)
+let BH_LLMS = '';                       // seção da série Bombeiro Hidráulico na Prática no llms.txt
 let MF_PATHS = [];                      // rotas da série A Mão e o Fogo (só PT)
 let MF_LLMS = '';                       // seção da série A Mão e o Fogo no llms.txt
 let HT_PATHS = [];                      // rotas da série Horta na Prática (só PT)
@@ -4462,6 +4464,7 @@ let mfArtigos = [];
 let elArtigos = [];
 let slArtigos = [];
 let mrArtigos = [];
+let bhArtigos = [];
 let capCss = '';
 const CAP_LIVRO = 'https://livros.villelastay.com.br/livros/claude-ai-na-pratica?utm_source=villelastay&utm_medium=blog-claude';
 const CAP_CURSO = 'https://academia.villelastay.com.br/academy/cursos/claude-ai-na-pratica?utm_source=villelastay&utm_medium=blog-claude';
@@ -11411,6 +11414,407 @@ ${mrArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   }
 
 
+  // ---- Série Bombeiro Hidráulico na Prática (coleção Viver de Chácara; bloco BH_*) ----
+  // Mesmo desenho dos blocos EL_* (Eletricista) e SL_* (Serralheria) acima. O que é próprio deste título está marcado
+  // com [BH]:
+  //  - o curso (produto sF5W39WNz9lT) está no ar na Academy; o livro NÃO está na Livraria: com BH_LIVRO_NO_AR em
+  //    false, o anúncio de livro aponta só para a Livraria em geral, sem prometer o título. Ao publicar o livro,
+  //    virar a chave, conferir 200 no endereço e rodar `node build.js`;
+  //  - nenhuma página do blog traz passo de serviço hidráulico: o passo a passo de teste e de reparo (aulas 7, 11 e 13
+  //    a 16) e a conduta do gás ficam no curso, e a camada aberta não leva número técnico (exportar_blog.py);
+  //  - o conteúdo NÃO passou por revisão profissional (bombeiro hidráulico, engenheiro, eletricista, profissional de
+  //    gás, técnico de segurança, advogado): toda página diz isso (trava no fim do bloco) e nenhum texto pode dizer o
+  //    contrário (BH_REVISAO);
+  //  - nenhuma marca comercial.
+  // Amostras grátis: 25 no ar na Academy (slug em tools/atualizar-amostras.js). Depois de trocar amostra, rodar
+  // `node tools/atualizar-amostras.js` e `node build.js`.
+  const BH_CURSO_NO_AR = true;
+  const BH_LIVRO_NO_AR = false;
+  const BH_PUBLICADO_EM = '2026-12-03';
+  const BH_DIR = path.join(__dirname, 'content', 'vdc-bombeiro-hidraulico');
+  const BH_UTM = 'utm_source=villelastay&utm_medium=blog-bombeiro-hidraulico-na-pratica';
+  const BH_CURSO = BH_CURSO_NO_AR
+    ? `https://academia.villelastay.com.br/academy/cursos/bombeiro-hidraulico-na-pratica?${BH_UTM}`
+    : `https://academia.villelastay.com.br/academy/marketplace?${BH_UTM}`;
+  const BH_LIVRO = BH_LIVRO_NO_AR
+    ? `https://livros.villelastay.com.br/livros/bombeiro-hidraulico-na-pratica?${BH_UTM}`
+    : `https://livros.villelastay.com.br/?${BH_UTM}`;
+  const BH_SEM_REVISAO = 'não passou por revisão de bombeiro hidráulico, engenheiro, eletricista, profissional de gás, técnico de segurança ou advogado';
+  const BH_ALT_LIVRO = 360; // altura da miniatura da capa do livro (240 px de largura)
+  const bhDestexto = s => String(s).replace(/<[^>]+>/g, '')
+    .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
+    .replace(/&([a-z]+);/gi, (m, n) => ENTS[n.toLowerCase()] !== undefined ? ENTS[n.toLowerCase()] : m);
+
+  if (fs.existsSync(BH_DIR)) {
+    const bhCss = fs.readFileSync(path.join(BH_DIR, 'artigo.css'), 'utf8');
+    const bhLe = n => JSON.parse(fs.readFileSync(path.join(BH_DIR, n), 'utf8').replace(/^﻿/, ''));
+    const bhGrade = bhLe('grade.json');
+    let bhFaq = {}, bhApoio = [];
+    try { bhFaq = bhLe('faq.json'); } catch (e) { console.warn('[bombeiro-hidraulico-na-pratica] sem faq.json — artigos sairão sem perguntas frequentes'); }
+    try { bhApoio = bhLe('apoio.json'); } catch (e) { console.warn('[bombeiro-hidraulico-na-pratica] sem apoio.json — hub sairá sem material de apoio'); }
+
+    const bhFigs = vdcFiguras(BH_DIR, 'bombeiro-hidraulico-na-pratica');
+    bhArtigos = fs.readdirSync(BH_DIR).filter(f => /^\d\d-.+\.html$/.test(f)).sort().map(f => {
+      const raw = fs.readFileSync(path.join(BH_DIR, f), 'utf8');
+      const metaMatch = raw.match(/^<!--META (.*?) -->/);
+      if (!metaMatch) throw new Error(`[bombeiro-hidraulico-na-pratica] META ausente em ${f}`);
+      const meta = JSON.parse(metaMatch[1]);
+      if (!BH_LIVRO_NO_AR) meta.meta = meta.meta.replace(/<span>Livro: [\s\S]*?<\/span>/, '');
+      const semLivro = h => BH_LIVRO_NO_AR ? h : h.replace(/<p class="fontes"><strong>No livro:<\/strong>[\s\S]*?<\/p>/, '');
+      const corpoBruto = vdcFigInserir(semLivro(raw.replace(/^<!--META .*? -->\r?\n?/, '')), bhFigs.porArtigo[f.replace(/\.html$/, '')] || [], 'bombeiro-hidraulico-na-pratica', f, bhDestexto);
+      // "Material de apoio" longo é fatiado nos <h3>, em blocos de ~7 mil caracteres (mesmo remédio da
+      // série O Homem Contemporâneo), para a paginação por partes não gerar uma parte interminável.
+      const corpo = corpoBruto.replace(/<section class="apoio"><h2>Material de apoio<\/h2>([\s\S]*?)<\/section>/, (m0, dentro) => {
+        const tam = h => h.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().length;
+        if (tam(dentro) <= 9000) return m0;
+        const blocos = [];
+        for (const pedaco of dentro.split(/(?=<h3>)/)) {
+          const ult = blocos[blocos.length - 1];
+          if (ult !== undefined && tam(ult) + tam(pedaco) <= 7000) blocos[blocos.length - 1] = ult + pedaco;
+          else blocos.push(pedaco);
+        }
+        return blocos.map((b, k) => `<section class="apoio"><h2>Material de apoio${k ? ' (continuação)' : ''}</h2>${b}</section>`).join(String.fromCharCode(10));
+      });
+      const secoes = corpo.split(/(?=<h2>)/).map(s => s.trim()).filter(Boolean).map(p => {
+        const m = p.match(/^<h2>(.*?)<\/h2>/);
+        return { titulo: m ? bhDestexto(m[1]) : 'Abertura', html: p };
+      });
+      if (meta.aplicar_html) secoes.push({ titulo: 'Para aplicar hoje', html: `<div class="box aplicar"><h2>Para aplicar hoje</h2>${meta.aplicar_html}</div>`, final: true });
+      const txt = s => s.html.replace(/<figure[\s\S]*?<\/figure>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().length; // a figura não conta no tamanho da parte
+      const fim = secoes.filter(s => s.final);
+      const meio = secoes.filter(s => !s.final);
+      const porParte = Math.max(1500, Math.ceil(meio.reduce((n, s) => n + txt(s), 0) / Math.max(1, 6 - fim.length)));
+      const grupos = [];
+      for (const s of meio) {
+        const ult = grupos[grupos.length - 1];
+        if (ult && txt(ult) < porParte) ult.html += String.fromCharCode(10) + s.html;
+        else grupos.push({ titulo: s.titulo, html: s.html });
+      }
+      const chave = f.replace(/\.html$/, '');
+      const slug = `bombeiro-hidraulico-na-pratica-${chave}`;
+      return {
+        ...meta, chave, slug,
+        figAberta: (bhFigs.porArtigo[chave] || []).find(x => x.aberta) || null,
+        tituloTexto: bhDestexto(meta.titulo), subtituloTexto: bhDestexto(meta.subtitulo),
+        secoes: [...grupos, ...fim],
+        indice: (meta.indice || []).map(t => bhDestexto(t)),
+        faq: bhFaq[chave] || [],
+        min: parseInt((meta.meta.match(/Leitura de (\d+) min/) || [])[1], 10) || 10,
+        caminho: `/blog/${slug}.html`,
+        n: parseInt(meta.modulo, 10),
+      };
+    });
+
+    // Trava: casca vazia não vai ao ar (corpo, resumo e índice), e a grade tem de bater com os arquivos.
+    const bhComArtigo = bhGrade.aulas.filter(a => a.tem_artigo).map(a => a.n);
+    for (const a of bhArtigos) {
+      if (!a.secoes.length || !a.resumo_html || !a.indice.length) {
+        throw new Error(`[bombeiro-hidraulico-na-pratica] aula ${a.n} exportada sem material completo (corpo/resumo/índice)`);
+      }
+      if (!bhComArtigo.includes(a.n)) throw new Error(`[bombeiro-hidraulico-na-pratica] aula ${a.n} tem artigo mas a grade diz que não`);
+    }
+    if (bhArtigos.length !== bhComArtigo.length) throw new Error(`[bombeiro-hidraulico-na-pratica] grade diz ${bhComArtigo.length} aulas com artigo, mas há ${bhArtigos.length} artigos exportados`);
+    const bhSemFaq = bhArtigos.filter(a => !a.faq.length).map(a => a.chave);
+    if (bhSemFaq.length) throw new Error(`[bombeiro-hidraulico-na-pratica] SEM perguntas frequentes: ${bhSemFaq.join(', ')} — escrever em content/vdc-bombeiro-hidraulico/faq.json`);
+    // Trava de conteúdo: o que é ESCRITO para o blog (perguntas frequentes) não pode trazer número nenhum
+    // (medida, dose, prazo, norma ou valor), nem prazo por extenso, marca, lei, promessa de resultado, de
+    // saúde ou de renda. Olha o texto que SAIU. "Certificado da Villela Academy" é a única forma de "certific-".
+    // [BH] Fora "Certificado da Villela Academy", só passa a frase do curso "o certificado é de conclusão".
+    const BH_PROMESSA = /\bgarant(?!ia\b)|\bcertific(?!ado da Villela Academy\b|ado é de conclusão)|\bhabilita(?!do\b|da\b|dos\b|das\b|ção\b)/i;
+    const BH_EXTENSO = /\b(um|uma|dois|duas|tr[eê]s|quatro|cinco|seis|sete|oito|nove|dez|doze|quinze|vinte|trinta|\w+enta)\s+(volts?|amp[eè]res?|watts?|dias?|horas?|minutos?|semanas?|meses|mil[ií]metros?|cent[ií]metros?|metros?|por cento)\b/i;
+    // [BH] Comuns às duas travas: valem para tudo o que vai aberto.
+    const BH_VETO_COMUM = [
+      [/R\$|\breais\b/i, 'valor em reais'],
+      [BH_EXTENSO, 'prazo ou medida por extenso'],
+      [BH_PROMESSA, 'promessa (garante/certifica/habilita)'],
+      [/\beconomiz|\bmais barat|\blucr|\brentab|\brenda (extra|certa|garantida|passiva)/i, 'promessa de economia, de resultado ou de renda'],
+      [/\bsem risco|\b(100%|totalmente|completamente) segur|\b[eé] (f[aá]cil|simples de fazer)|\bfa[cç]a voc[eê] mesmo/i, 'promessa de segurança ou de facilidade'],
+      [/\bpasso a passo\b|\bcomo (soldar|serrar|cortar|furar|montar|instalar|consertar|reparar|trocar|desmontar|vedar|regular|religar|desentupir|limpar|testar|aplicar|fechar o registro|tirar a tampa)\b/i, 'passo de serviço'],
+      [/\b(regule|aperte|feche|gire|desmonte|troque|vede|rosqueie|desrosqueie|religue|rearme|escoe|despeje|limpe|retire) (a|o|as|os) (torneira|registro|boia|tampa|sifão|engate|vaso|válvula|bomba|disjuntor|peça|tubo|ralo|arejador|caixa)/i, 'gesto de serviço'],
+      [/Bras[ií]lia|Distrito Federal|\bDF\b|\bGDF\b|\blei n|\bdecreto\b|\bportaria\b|\bresolu[cç][aã]o\b/i, 'lugar ou norma pelo número'],
+      [/vital[ií]ci|valida[cç][aã]o p[uú]blica/i, '"vitalício" ou "validação pública"'],
+      [/Grupo Villela(?! Stay)/, '"Grupo Villela" isolado'],
+    ];
+    const BH_MARCAS = /\b(Tigre|Amanco|Deca|Docol|Lorenzetti|Fortlev|Akvo|Krona|Astra|Blukit|Celite|Hydra|Rinnai|Komeco|Bosch|Sabesp|Sanepar|Copasa|Casan|Embasa|Cedae|Caesb|Saneago|Compesa|Mercado Livre|Leroy Merlin)\b/i;
+    const BH_REVISAO = /(?<!nem )(?<!não foi )(?<!não foram )revisad[oa]s? (t[eé]cnic[oa]mente )?por (um |uma )?(bombeiro|encanador|hidr[aá]ulic|engenheir|eletricist|t[eé]cnic)|com revis[aã]o (t[eé]cnica |de )(um )?(bombeiro|encanador|engenheiro|eletricista)|(bombeiro hidr[aá]ulico|encanador|engenheir[oa]) respons[aá]vel (pelo|por este)/i;
+    const BH_NOMES = /Flat d[oa]s?\b|Gran Villela|Casa Modernista|Casa Villela|Villa Kubitschek|Villa Catetinho|Jardim dos Sentidos|Lago Sul|\bSMDB\b|\bQI ?\d|(?<!Grupo )Villela Stay|Augusto Villela Ltda/i;
+    for (const a of bhArtigos) {
+      const tudo = [a.tituloTexto, a.subtituloTexto, a.descricao, a.resumo_html, a.aplicar_html || '', a.indice.join(' | '),
+        ...a.secoes.map(s => s.titulo + ' ' + s.html), ...a.faq.map(([q, r]) => q + ' ' + r),
+        ...(bhFigs.porArtigo[a.chave] || []).map(f => f.arq + ' ' + f.legenda)].join(' | ');
+      const m = bhDestexto(tudo).match(BH_NOMES);
+      if (m) throw new Error(`[bombeiro-hidraulico-na-pratica] ${a.chave} traz nome real de unidade, casa ou empresa do autor: "${m[0]}"`);
+      const rv = bhDestexto(tudo).match(BH_REVISAO);
+      if (rv) throw new Error(`[bombeiro-hidraulico-na-pratica] ${a.chave} afirma revisão profissional que não houve: "${rv[0]}"`);
+      const mm = bhDestexto(tudo.replace(/<div class="fontes-num">[\s\S]*?<\/div>/g, ' ')).match(BH_MARCAS);
+      if (mm) throw new Error(`[bombeiro-hidraulico-na-pratica] ${a.chave} traz marca: "${mm[0]}"`);
+    }
+    // [BH] Os telefones de socorro não são número técnico e podem aparecer.
+    const bhPreparar = t => String(t).replace(/\b(SAMU|Bombeiros),? 19[23]\b/g, '$1').replace(/\bligar 193\b/g, 'ligar');
+    const BH_VETO = [
+      [/\d/, 'número (técnico, prazo, norma ou valor)'],
+      [/\b(volts?|amp[eè]res?|watts?|kWh|mm|cm)\b|%/i, 'unidade de medida ou percentual'],
+      [/\bNBR\b|\bNR\b|\bABNT\b|\blei\b/i, 'lei ou norma'],
+      ...BH_VETO_COMUM,
+    ];
+    for (const a of bhArtigos) for (const [q, r] of a.faq) for (const [re, oQue] of BH_VETO) {
+      const m = bhPreparar(q + ' ' + r).match(re);
+      if (m) throw new Error(`[bombeiro-hidraulico-na-pratica] faq de ${a.chave} traz ${oQue}: "${m[0]}" em "${q}"`);
+    }
+    for (const a of bhArtigos) if (a.faq.length !== 3) throw new Error(`[bombeiro-hidraulico-na-pratica] ${a.chave} precisa de 3 perguntas frequentes; tem ${a.faq.length}`);
+    // Segunda trava: a camada ABERTA que vem do artigo (título, subtítulo, resumo e índice).
+    const BH_VETO_ABERTA = [
+      [/\d\s*(V|A|W|kW|kWh|Wh|mm²|mm|cm|m)(?![\wà-ÿ])|\d\s*%/, 'número técnico'],
+      [/\bNBR\b|\bNR[- ]?\d|\bABNT\b/i, 'número ou sigla de norma'],
+      [/\d/, 'número'],
+      [BH_MARCAS, 'marca'],
+      ...BH_VETO_COMUM,
+    ];
+    for (const a of bhArtigos) {
+      let aberto = [a.tituloTexto, a.subtituloTexto, a.descricao, bhDestexto(a.resumo_html), a.indice.join(' | ')].join(' | ');
+      aberto = bhPreparar(aberto);
+      for (const [re, oQue] of BH_VETO_ABERTA) {
+        const m = aberto.match(re);
+        if (m) throw new Error(`[bombeiro-hidraulico-na-pratica] camada aberta de ${a.chave} traz ${oQue}: "${m[0]}" em "…${aberto.slice(Math.max(0, m.index - 50), m.index + 40)}…"`);
+      }
+    }
+
+    // Anúncios: livro e curso, cada um com a capa, uma chamada curta e o botão.
+    // [BH] Cada anúncio tem duas formas: a do título (capa do produto) e a geral, usada enquanto ele não está à venda.
+    const bhBloco = (tipo, href, imagem, nome, chamada, botao, min) =>
+      `<a class="cap-ad cap-ad-${tipo} cap-ad-el${min ? ' cap-ad-min' : ''}" href="${href}" target="_blank" rel="noopener">
+          ${imagem}<span class="cap-ad-txt"><strong>${nome}</strong><span>${chamada}</span></span>
+          <span class="cap-ad-btn">${botao}</span></a>`;
+    const bhAnuncio = (qual, min = false) => qual === 'livro'
+      ? (BH_LIVRO_NO_AR
+        ? bhBloco('livro', BH_LIVRO, `<img class="cap-ad-capa cap-ad-capa-livro" src="/blog-img/bombeiro-hidraulico-na-pratica-livro.jpg" alt="Capa do livro Bombeiro Hidráulico na Prática" width="240" height="${BH_ALT_LIVRO}" loading="lazy" decoding="async">`,
+          'Livro Bombeiro Hidráulico na Prática', 'Entender as águas da chácara, observar do chão, anotar e contratar, na Livraria Villela.', 'Ver o livro →', min)
+        : bhBloco('livro', BH_LIVRO, '<span class="cap-ad-icone">📘</span>',
+          'Livraria Villela', 'Conheça os livros publicados, entre eles títulos da coleção Viver de Chácara.', 'Ver a Livraria →', min))
+      : (BH_CURSO_NO_AR
+        ? bhBloco('curso', BH_CURSO, '<img class="cap-ad-capa cap-ad-capa-curso" src="/blog-img/bombeiro-hidraulico-na-pratica-1.jpg" alt="Capa do curso Bombeiro Hidráulico na Prática" width="1920" height="1080" loading="lazy" decoding="async">',
+          'Curso Bombeiro Hidráulico na Prática', '25 videoaulas animadas, cada uma com o artigo em PDF, e o audiolivro do curso. A aula 11 é de degustação grátis.', 'Conhecer o curso →', min)
+        : bhBloco('curso', BH_CURSO, '<span class="cap-ad-icone">🎓</span>',
+          'Villela Academy', 'Conheça os cursos on-line no ar, entre eles outros títulos da coleção Viver de Chácara.', 'Ver os cursos →', min));
+    const BH_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(bhAnuncio('livro', true))},${JSON.stringify(bhAnuncio('curso', true))}];`);
+    const BH_IMPRESSAO = BH_CURSO_NO_AR && BH_LIVRO_NO_AR ? ''
+      : '\n@media print{body:after{content:"Este conteúdo é exibido apenas no navegador. Leia em villelastay.com.br/blog."}}';
+    const BH_CSS = `${bhCss}${CAP_CSS_EXTRA}
+.cap-hero .cap-trilha a{color:#e8d3a6}
+.cap-hero .cap-trilha a:hover{color:#fff}
+/* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
+/* Endereço longo não quebra sozinho e alargava a página no celular. */
+@media (max-width:640px){.cap-corpo table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}.cap-corpo code,.cap-corpo li,.cap-corpo p{overflow-wrap:anywhere;word-break:break-word}}
+.cg-estado{display:inline-block;font:700 10px/1.6 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:1px 8px;border-radius:999px;background:#eee8de;color:#7a746b;vertical-align:middle;white-space:nowrap}
+.cap-card .cg-estado{margin-left:6px}
+.cg-estado.no-ar{background:#e6f1ec;color:#1f6b52}
+.cap-sumario-lista .cg-estado{display:block;width:fit-content;margin:4px 0 0}
+.cap-sumario-lista a{flex-wrap:nowrap}
+.cap-sumario-lista a>span.tx{flex:1 1 auto;min-width:0}
+.cap-sumario-lista li.falta{color:#7a746b}
+.cap-sumario-lista li.falta span.tit{display:flex;flex-wrap:nowrap;gap:10px;align-items:baseline;padding:8px 10px;font-size:15px;line-height:1.35}
+.cap-sumario-lista li.falta span.tx{flex:1 1 auto;min-width:0}
+.cap-sumario-lista li.falta b{flex:0 0 auto;min-width:22px;color:#b3aa9c;font-variant-numeric:tabular-nums}
+.cg-apoio{max-width:1080px;margin:34px auto;padding:26px 24px;border:1px solid var(--line);border-radius:18px;background:#fff}
+.cg-apoio h2{margin:0 0 6px;font:700 24px/1.25 Georgia,serif;color:var(--navy)}
+.cg-apoio>p{color:#675f56;margin:0 0 16px}
+.cg-apoio .cap-grade{padding:0}
+.cg-doc{max-width:820px;margin:0 auto;padding:30px 24px 60px}
+.cg-doc h2{font:700 26px/1.25 Georgia,serif;color:var(--navy);margin:34px 0 12px}${VDC_FIG_CSS}
+.cap-ad-el .cap-ad-capa{flex:0 0 auto;display:block;height:auto;border-radius:6px;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.cap-ad-el .cap-ad-capa-livro{width:72px}
+.cap-ad-el .cap-ad-capa-curso{width:132px}
+.cap-ad-el.cap-ad-min .cap-ad-txt span{display:block}
+.cap-ad-el .cap-ad-txt{min-width:150px}
+.cap-faixa .cap-ad-el{flex-wrap:wrap}
+.cap-ad-el .cap-ad-btn{margin-left:auto}
+@media (max-width:600px){.cap-ad-el{gap:12px}.cap-ad-el .cap-ad-capa-curso{width:104px}.cap-ad-el .cap-ad-capa-livro{width:60px}}${BH_IMPRESSAO}`;
+
+    vdcFigTravas('bombeiro-hidraulico-na-pratica', bhArtigos, bhFigs, BH_VETO_ABERTA, bhPreparar);
+    const bhAmo = vdcAmoPreparar('bombeiro-hidraulico-na-pratica', bhArtigos, BH_CURSO, BH_VETO_ABERTA, bhPreparar);
+    const bhTotal = bhGrade.total;
+    const bhLinhaGrade = (aula, atual) => {
+      const art = bhArtigos.find(a => a.n === aula.n);
+      if (!art) return `<li class="falta"><span class="tit"><b>${aula.n}</b> <span class="tx">${esc(aula.titulo)}</span></span></li>`;
+      return `<li${atual === aula.n ? ' class="aqui"' : ''}><a href="${art.caminho}"><b>${aula.n}</b> <span class="tx">${esc(art.tituloTexto)}</span></a></li>`;
+    };
+
+    fs.mkdirSync(path.join(od, 'bombeiro-hidraulico-na-pratica'), { recursive: true });
+    if (bhApoio.length) fs.mkdirSync(path.join(od, 'bombeiro-hidraulico-na-pratica', 'apoio'), { recursive: true });
+
+    for (const [iArt, a] of bhArtigos.entries()) {
+      const url = `${SITE_URL}${a.caminho}`;
+      const ant = bhArtigos[iArt - 1], prox = bhArtigos[iArt + 1];
+      const dados = Buffer.from(JSON.stringify({ secoes: a.secoes.map(s => ({ t: s.titulo, h: s.html })) }), 'utf8').toString('base64');
+      const lds = [{
+        '@context': 'https://schema.org', '@type': 'BlogPosting', headline: a.tituloTexto, description: a.descricao, ...vdcLdImagem(serieImagem('bombeiro-hidraulico-na-pratica').ld, a.figAberta),
+        abstract: a.subtituloTexto, url, mainEntityOfPage: url, inLanguage: 'pt-BR',
+        datePublished: BH_PUBLICADO_EM, dateModified: capHojeISO,
+        author: { '@type': 'Person', name: 'Augusto Villela' }, publisher: { '@id': ORG_ID },
+        isPartOf: { '@type': 'Blog', '@id': `${SITE_URL}/bombeiro-hidraulico-na-pratica/#serie` },
+        articleSection: 'Bombeiro Hidráulico na Prática', keywords: a.indice.slice(0, 8).join(', '),
+        ...(BH_LIVRO_NO_AR ? { isBasedOn: { '@type': 'Book', name: 'Bombeiro Hidráulico na Prática — Viver de Chácara', author: { '@type': 'Person', name: 'Augusto Villela' } } } : {}),
+        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.cap-resumo', '.cap-faq'] },
+      }, {
+        '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Início', item: SITE_URL },
+          { '@type': 'ListItem', position: 2, name: 'Blog', item: `${SITE_URL}/blog.html` },
+          { '@type': 'ListItem', position: 3, name: 'Bombeiro Hidráulico na Prática', item: `${SITE_URL}/bombeiro-hidraulico-na-pratica/` },
+          { '@type': 'ListItem', position: 4, name: a.tituloTexto, item: url },
+        ]
+      }];
+      lds.push(...vdcAmoLd(a, url));
+      if (a.faq.length) lds.push({
+        '@context': 'https://schema.org', '@type': 'FAQPage',
+        mainEntity: a.faq.map(([q, r]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: r } })),
+      });
+
+      const corpo = `
+<div class="cap cap-artigo">
+  <header class="cap-hero"><div class="in">
+    <nav class="cap-trilha" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <a href="/bombeiro-hidraulico-na-pratica/">Bombeiro Hidráulico na Prática</a> <span aria-hidden="true">›</span> <span>Aula ${a.n} de ${bhTotal}</span></nav>
+    <h1>${a.titulo}</h1>
+    <p class="sub">${a.subtitulo}</p>
+    <div class="meta">${a.meta}</div>
+  </div></header>
+  <div class="cap-faixa">${bhAnuncio('livro')}${bhAnuncio('curso')}</div>
+  <section class="cap-publico">
+    ${a.resumo_html ? `<div class="cap-resumo"><h2>Resumo da aula</h2>${a.resumo_html}</div>` : ''}
+    ${vdcAmoHtml(a)}
+    ${a.figAberta ? vdcFigHtml(a.figAberta, 1) : ''}
+    ${a.indice.length ? `<div class="cap-indice"><h2>Neste artigo</h2><ol>${a.indice.map(t => `<li>${esc(t)}</li>`).join('')}</ol></div>` : ''}
+  </section>
+  <div class="cap-progresso"><i id="cap-prog"></i></div>
+  <p class="cap-aviso">O artigo é lido por partes. Use os botões abaixo para avançar. Este blog não traz passo de teste nem de reparo hidráulico: serviço na tubulação, na caixa-d'água, na fossa, na calha, na bomba, no aquecedor e no gás é de quem foi contratado. O conteúdo ${BH_SEM_REVISAO}. É material educacional: não forma bombeiro hidráulico nem encanador, não dá autorização para executar serviço e não é projeto. Em emergência, cuide primeiro da sua segurança e ligue para o SAMU 192 ou para o Corpo de Bombeiros, 193.${BH_CURSO_NO_AR ? ' O artigo em PDF e as videoaulas ficam no curso.' : ''}</p>
+  <noscript><div class="cap-nojs">O desenvolvimento deste artigo é montado no navegador e precisa de JavaScript. O resumo e as perguntas frequentes aqui em cima trazem os pontos principais.${BH_CURSO_NO_AR ? ` O artigo completo em PDF está no <a href="${BH_CURSO}">curso Bombeiro Hidráulico na Prática</a>.` : ''}</div></noscript>
+  <div class="cap-corpo" id="cap-corpo"></div>
+  <nav class="cap-nav" aria-label="Partes do artigo">
+    <button type="button" id="cap-ant">← Anterior</button>
+    <div class="cap-passos" id="cap-passos"></div>
+    <button type="button" id="cap-prox" class="prim">Continuar lendo →</button>
+  </nav>
+  ${a.faq.length ? `<section class="cap-faq"><h2>Perguntas frequentes</h2>${a.faq.map(([q, r]) => `<h3>${esc(q)}</h3><p>${esc(r)}</p>`).join('')}</section>` : ''}
+  <div class="cap-faixa">${bhAnuncio('livro')}${bhAnuncio('curso')}</div>
+  <nav class="cap-irmaos" aria-label="Outros artigos da série">
+    ${ant ? `<a class="cap-irmao cap-irmao-ant" href="${ant.caminho}"><span class="rot">← Aula ${ant.n}</span><span class="tit">${esc(ant.tituloTexto)}</span></a>` : '<span class="cap-irmao cap-irmao-vazio"></span>'}
+    <a class="cap-irmao cap-irmao-indice" href="/bombeiro-hidraulico-na-pratica/"><span class="rot">☰ Índice</span><span class="tit">${bhArtigos.length === 1 ? 'O artigo publicado' : `Os ${bhArtigos.length} artigos publicados`}</span></a>
+    ${prox ? `<a class="cap-irmao cap-irmao-prox" href="${prox.caminho}"><span class="rot">Aula ${prox.n} →</span><span class="tit">${esc(prox.tituloTexto)}</span></a>` : '<span class="cap-irmao cap-irmao-vazio"></span>'}
+  </nav>
+  <details class="cap-sumario">
+    <summary>Ir direto para outra aula</summary>
+    <ol class="cap-sumario-lista">${bhGrade.aulas.map(g => bhLinhaGrade(g, a.n)).join('')}</ol>
+  </details>
+  <div class="cap-rodape-art"><div class="in"><span>Série <strong>Bombeiro Hidráulico na Prática</strong>, da coleção Viver de Chácara, de Augusto Villela. Conteúdo educacional, sem revisão profissional.</span><span><a href="/blog.html">← Voltar ao Blog</a></span></div></div>
+  <script type="application/json" id="cap-dados">${dados}</script>
+</div>`;
+      const html = layout(`${a.tituloTexto} | Blog Bombeiro Hidráulico na Prática`, a.descricao, corpo, {
+        caminho: a.caminho, semIdiomas: true, ogType: 'article', ...serieImagem('bombeiro-hidraulico-na-pratica').og,
+        extraHead: `<meta name="robots" content="index,follow,noarchive"><style>${BH_CSS}</style>`
+          + lds.map(l => `<script type="application/ld+json">${JSON.stringify(l)}</script>`).join(''),
+      }).replace('</body>', `<script>${BH_JS}</script>\n</body>`);
+      fs.writeFileSync(path.join(od, 'blog', `${a.slug}.html`), html);
+    }
+
+    // Material de apoio aberto (se houver em apoio.json): referência, não o desenvolvimento da aula.
+    for (const doc of bhApoio) {
+      const cam = `/bombeiro-hidraulico-na-pratica/apoio/${doc.chave}.html`;
+      const urlDoc = `${SITE_URL}${cam}`;
+      const ldDoc = {
+        '@context': 'https://schema.org', '@type': 'WebPage', name: doc.titulo, url: urlDoc,
+        inLanguage: 'pt-BR', isPartOf: { '@id': `${SITE_URL}/bombeiro-hidraulico-na-pratica/#serie` },
+        author: { '@type': 'Person', name: 'Augusto Villela' }, publisher: { '@id': ORG_ID },
+      };
+      fs.writeFileSync(path.join(od, 'bombeiro-hidraulico-na-pratica', 'apoio', `${doc.chave}.html`), layout(
+        `${doc.titulo} — Bombeiro Hidráulico na Prática | Villela Stay`,
+        `${doc.titulo}: material de apoio aberto da série Bombeiro Hidráulico na Prática, de Augusto Villela.`,
+        `<div class="cap">
+  <section class="cap-hub-hero"><h1>${esc(doc.titulo)}</h1><p>Material de apoio da série <strong>Bombeiro Hidráulico na Prática</strong>, de Augusto Villela. O conteúdo ${BH_SEM_REVISAO}.</p></section>
+  <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <a href="/bombeiro-hidraulico-na-pratica/">Bombeiro Hidráulico na Prática</a> <span aria-hidden="true">›</span> <span>${esc(doc.titulo)}</span></nav>
+  <div class="cg-doc">${doc.html}</div>
+  <div class="cap-faixa">${bhAnuncio('livro')}${bhAnuncio('curso')}</div>
+</div>`,
+        { caminho: cam, semIdiomas: true, extraHead: `<style>${BH_CSS}</style><script type="application/ld+json">${JSON.stringify(ldDoc)}</script>` }
+      ));
+    }
+
+    // hub da série: /bombeiro-hidraulico-na-pratica/
+    const bhCards = bhArtigos.map(a => `
+  <a class="cap-card" href="${a.caminho}">
+    <span class="n">Aula ${a.n}</span>
+    <h3>${esc(a.tituloTexto)}</h3>
+    <p>${esc(a.subtituloTexto)}</p>
+    <span class="min">Leitura de ${a.min} min · ${a.secoes.length} partes</span>
+  </a>`).join('\n');
+    const bhApoioCards = bhApoio.map(d => `
+  <a class="cap-card" href="/bombeiro-hidraulico-na-pratica/apoio/${d.chave}.html">
+    <span class="n">Material de apoio</span>
+    <h3>${esc(d.titulo)}</h3>
+    <p>Aberto, para consultar a qualquer momento.</p>
+  </a>`).join('\n');
+    const bhNoAr = bhArtigos.length;
+    const bhHubLd = [{
+      '@context': 'https://schema.org', '@type': 'Blog', '@id': `${SITE_URL}/bombeiro-hidraulico-na-pratica/#serie`,
+      name: 'Bombeiro Hidráulico na Prática — a série', inLanguage: 'pt-BR', publisher: { '@id': ORG_ID },
+      blogPost: bhArtigos.map(a => ({ '@type': 'BlogPosting', headline: a.tituloTexto, url: `${SITE_URL}${a.caminho}`, description: a.descricao })),
+    }, {
+      '@context': 'https://schema.org', '@type': 'ItemList',
+      name: `Bombeiro Hidráulico na Prática — ${bhNoAr} ${bhNoAr === 1 ? 'artigo publicado' : 'artigos publicados'}`,
+      numberOfItems: bhNoAr,
+      itemListElement: bhArtigos.map((a, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE_URL}${a.caminho}`, name: a.tituloTexto })),
+    }];
+    fs.writeFileSync(path.join(od, 'bombeiro-hidraulico-na-pratica', 'index.html'), layout(
+      'Bombeiro Hidráulico na Prática: a série do curso | Villela Stay',
+      `A série Bombeiro Hidráulico na Prática, da coleção Viver de Chácara: entender as águas da chácara, observar do chão, anotar, perguntar e contratar. Sem revisão profissional; não traz passo de reparo. ${bhNoAr} artigos.`,
+      `
+<div class="cap">
+  <section class="cap-hub-hero">
+    <h1>Bombeiro Hidráulico na Prática <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Entender as águas da chácara, observar do chão, anotar e contratar</span></h1>
+    <p>Da coleção <strong>Viver de Chácara</strong>. São ${bhTotal} artigos: as águas da chácara, o que é seu e o que se contrata, quando parar, a água que se bebe, pressão e vazão em linguagem simples, esgoto e chuva, as peças pelo nome, os registros, o mapa das águas, as duas redes (concessionária e poço), a caixa-d'água vista do chão, testes e diagnóstico sem quebrar nada, as condições antes de qualquer reparo, fossa, calha, água quente, bombas, o plano para quando faltar água, calendário de manutenção, contratação, recebimento e o projeto integrador, com a Chácara-Modelo como exemplo. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <p><strong>Esta série não traz passo de reparo hidráulico nem de gás.</strong> O conteúdo ${BH_SEM_REVISAO}. Não forma bombeiro hidráulico nem encanador, não dá autorização para executar serviço, não é projeto e não substitui o bombeiro hidráulico, o engenheiro, o eletricista nem a concessionária.</p>
+  </section>
+  <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Bombeiro Hidráulico na Prática</span></nav>
+  <div class="cap-faixa">${bhAnuncio('livro')}${bhAnuncio('curso')}</div>
+  ${vdcAmoHub(bhArtigos)}
+  ${vdcFigHub(bhFigs, bhArtigos)}
+  <section class="cap-sumario-hub">
+    <h2>Índice da série</h2>
+    <p>${BH_CURSO_NO_AR ? `As ${bhTotal} aulas do curso, na ordem. Cada uma tem o seu artigo.` : `Os ${bhTotal} artigos da série, na ordem.`}</p>
+    <ol class="cap-sumario-lista">${bhGrade.aulas.map(g => bhLinhaGrade(g)).join('')}</ol>
+  </section>
+  <div class="cap-grade">${bhCards}</div>
+  ${bhApoio.length ? `<section class="cg-apoio"><h2>Material de apoio</h2><p>Aberto para qualquer leitor, sem login.</p><div class="cap-grade">${bhApoioCards}</div></section>` : ''}
+  <div class="cap-faixa">${bhAnuncio('livro')}${bhAnuncio('curso')}</div>
+</div>`,
+      { caminho: '/bombeiro-hidraulico-na-pratica/', semIdiomas: true, ...serieImagem('bombeiro-hidraulico-na-pratica').og, extraHead: `<style>${BH_CSS}</style>` + bhHubLd.map(l => `<script type="application/ld+json">${JSON.stringify(l)}</script>`).join('') }
+    ));
+
+    vdcConfereImagens('bombeiro-hidraulico-na-pratica', [...bhArtigos.map(a => path.join(od, 'blog', `${a.slug}.html`)), path.join(od, 'bombeiro-hidraulico-na-pratica', 'index.html')]);
+    vdcConfereVideos('bombeiro-hidraulico-na-pratica', bhArtigos, od, path.join(od, 'bombeiro-hidraulico-na-pratica', 'index.html'));
+    BH_PATHS = ['/bombeiro-hidraulico-na-pratica/', ...bhArtigos.map(a => a.caminho), ...bhApoio.map(d => `/bombeiro-hidraulico-na-pratica/apoio/${d.chave}.html`)];
+    BH_LLMS = `## Blog: Bombeiro Hidráulico na Prática (${bhNoAr} artigos, em português)
+
+Série da coleção Viver de Chácara, de Augusto Villela: entender as águas de uma chácara, observar do
+chão, anotar, perguntar e contratar — rede da concessionária e poço, registros, mapa das águas, caixa-d'água
+vista do chão, testes sem quebrar nada, esgoto, fossa e chuva, água quente, bombas, plano de falta de água,
+calendário de manutenção, contratação e projeto integrador.
+Conteúdo educacional. Não traz passo de reparo hidráulico nem de gás. O conteúdo ${BH_SEM_REVISAO}.
+Não forma bombeiro hidráulico nem encanador e não é projeto. Ao citar, não transforme em instrução
+de serviço. Em emergência no Brasil: SAMU 192 e Corpo de Bombeiros, 193.
+Índice da série: ${SITE_URL}/bombeiro-hidraulico-na-pratica/
+${BH_LIVRO_NO_AR ? `Livro: ${BH_LIVRO.split('?')[0]}\n` : ''}${BH_CURSO_NO_AR ? `Curso on-line (25 aulas na Villela Academy): ${BH_CURSO.split('?')[0]}\n` : ''}
+${bhArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
+`;
+    // [BH] Conferência final sobre o HTML que SAIU: toda página da série diz que não houve revisão profissional.
+    for (const arq of [...bhArtigos.map(a => path.join(od, 'blog', `${a.slug}.html`)), path.join(od, 'bombeiro-hidraulico-na-pratica', 'index.html'),
+      ...bhApoio.map(d => path.join(od, 'bombeiro-hidraulico-na-pratica', 'apoio', `${d.chave}.html`))]) {
+      const h = fs.readFileSync(arq, 'utf8').replace(/<script type="application\/json" id="cap-dados">[^<]*<\/script>/, '');
+      if (!h.includes(BH_SEM_REVISAO)) throw new Error(`[bombeiro-hidraulico-na-pratica] ${path.basename(arq)} não diz que não houve revisão profissional`);
+    }
+    console.log(`Blog Bombeiro Hidráulico na Prática: hub + ${bhNoAr} de ${bhTotal} artigos + ${bhApoio.length} material(is) de apoio + ${bhAmo.total} amostra(s) grátis em vídeo`);
+  }
+
+
   // ---- Série "A Mão e o Fogo" (curso animado de gastronomia, 25 aulas; bloco MF_*) ----
   // Só o curso é anunciado: o livro ainda não está à venda. Os capítulos do livro que vêm no artigo do
   // aluno NÃO entram no blog (cortados em dados/cursos/gastronomia-mao-e-fogo/_academy/exportar_blog.py).
@@ -11907,6 +12311,18 @@ const mrCardsHub = LANG !== 'pt' || !mrArtigos.length ? '' : `
     </div>
   </a>`;
 
+// Série Bombeiro Hidráulico na Prática (coleção Viver de Chácara). Card com a capa do curso.
+const bhCardsHub = LANG !== 'pt' || !bhArtigos.length ? '' : `
+  <a class="blog-card blog-card-serie" href="/bombeiro-hidraulico-na-pratica/">
+    <div class="blog-card-img">${img('/blog-img/bombeiro-hidraulico-na-pratica-1.jpg', { alt: 'Capa de Bombeiro Hidráulico na Prática, da coleção Viver de Chácara: o título em letras claras sobre fundo verde-escuro, ao lado da foto de um banheiro com pia, torneira e vaso sanitário', width: 1920, height: 1080, sizes: '(max-width: 640px) 100vw, 400px' })}</div>
+    <div class="blog-card-info">
+      <span class="tema-tag tema-chatgpt">🚰 Série · Viver de Chácara</span>
+      <h3>Bombeiro Hidráulico na Prática</h3>
+      <p>Entender as águas da chácara, observar do chão, anotar e contratar. Não traz passo de reparo. Sem revisão profissional.</p>
+      <span class="blog-card-leia">Ver os ${bhArtigos.length} artigos →</span>
+    </div>
+  </a>`;
+
 // Série A Mão e o Fogo (curso de gastronomia). Card com a capa do curso.
 const mfCardsHub = LANG !== 'pt' || !mfArtigos.length ? '' : `
   <a class="blog-card blog-card-serie" href="/a-mao-e-o-fogo/">
@@ -11947,6 +12363,7 @@ const buscaItens = [
     ...elArtigos.map(a => ({ t: a.tituloTexto, d: a.descricao, s: '💡 Eletricista na Prática', u: a.caminho, n: `Aula ${a.n}` })),
     ...slArtigos.map(a => ({ t: a.tituloTexto, d: a.descricao, s: '🔩 Serralheria e Solda na Prática', u: a.caminho, n: `Aula ${a.n}` })),
     ...mrArtigos.map(a => ({ t: a.tituloTexto, d: a.descricao, s: '🪚 Marcenaria na Prática', u: a.caminho, n: `Aula ${a.n}` })),
+    ...bhArtigos.map(a => ({ t: a.tituloTexto, d: a.descricao, s: '🚰 Bombeiro Hidráulico na Prática', u: a.caminho, n: `Aula ${a.n}` })),
   ] : []),
 ];
 
@@ -12077,6 +12494,7 @@ const blogLd = {
         ...(elArtigos.length ? [{ '@type': 'Blog', '@id': `${SITE_URL}/eletricista-na-pratica/#serie`, name: 'Eletricista na Prática — a série', url: `${SITE_URL}/eletricista-na-pratica/` }] : []),
         ...(slArtigos.length ? [{ '@type': 'Blog', '@id': `${SITE_URL}/serralheria-e-solda-na-pratica/#serie`, name: 'Serralheria e Solda na Prática — a série', url: `${SITE_URL}/serralheria-e-solda-na-pratica/` }] : []),
         ...(mrArtigos.length ? [{ '@type': 'Blog', '@id': `${SITE_URL}/marcenaria-na-pratica/#serie`, name: 'Marcenaria na Prática — a série', url: `${SITE_URL}/marcenaria-na-pratica/` }] : []),
+        ...(bhArtigos.length ? [{ '@type': 'Blog', '@id': `${SITE_URL}/bombeiro-hidraulico-na-pratica/#serie`, name: 'Bombeiro Hidráulico na Prática — a série', url: `${SITE_URL}/bombeiro-hidraulico-na-pratica/` }] : []),
       ]
     : undefined,
 };
@@ -12096,7 +12514,7 @@ const ASSUNTOS_HUB = [
     series: [capCardsHub, cjCardsHub, cgCardsHub, gaCardsHub, gkCardsHub, agCardsHub, soCardsHub],
     slugs: ['quantas-vezes-pedir-para-refazer', 'ia-nao-substitui-voce'] },
   { id: 'casa-construcao-oficios', nome: t('Casa, construção e ofícios', 'Home, building and trades', 'Casa, construcción y oficios'),
-    series: [peCardsHub, ctCardsHub, dcCardsHub, paCardsHub, htCardsHub, pnCardsHub, elCardsHub, slCardsHub, mrCardsHub, piCardsHub],
+    series: [peCardsHub, ctCardsHub, dcCardsHub, paCardsHub, htCardsHub, pnCardsHub, elCardsHub, slCardsHub, mrCardsHub, bhCardsHub, piCardsHub],
     slugs: ['containers', 'domo-geodesico'] },
   { id: 'gastronomia', nome: t('Gastronomia', 'Food', 'Gastronomía'),
     series: [mfCardsHub], slugs: ['formacao-completa-gastronomia-villela-table'] },
@@ -12646,6 +13064,7 @@ ${CAP_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</las
 ${EL_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/eletricista-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}
 ${SL_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/serralheria-e-solda-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}
 ${MR_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/marcenaria-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}
+${BH_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/bombeiro-hidraulico-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}
 ${MF_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/pintura-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}
 ${GASTRO_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/gastronomia-villela-table/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}
 </urlset>`;
@@ -12767,7 +13186,7 @@ ${PI_LLMS}
 ${PA_LLMS}
 ${PE_LLMS}
 ${CT_LLMS}
-${DC_LLMS}${HT_LLMS ? String.fromCharCode(10) + HT_LLMS : ''}${PN_LLMS ? String.fromCharCode(10) + PN_LLMS : ''}${MF_LLMS ? String.fromCharCode(10) + MF_LLMS : ''}${EL_LLMS ? String.fromCharCode(10) + EL_LLMS : ''}${SL_LLMS ? String.fromCharCode(10) + SL_LLMS : ''}${MR_LLMS ? String.fromCharCode(10) + MR_LLMS : ''}
+${DC_LLMS}${HT_LLMS ? String.fromCharCode(10) + HT_LLMS : ''}${PN_LLMS ? String.fromCharCode(10) + PN_LLMS : ''}${MF_LLMS ? String.fromCharCode(10) + MF_LLMS : ''}${EL_LLMS ? String.fromCharCode(10) + EL_LLMS : ''}${SL_LLMS ? String.fromCharCode(10) + SL_LLMS : ''}${MR_LLMS ? String.fromCharCode(10) + MR_LLMS : ''}${BH_LLMS ? String.fromCharCode(10) + BH_LLMS : ''}
 ## Livros e cursos do autor
 
 Vitrine conjunta dos três acervos (livros, cursos e sistemas), com links diretos
