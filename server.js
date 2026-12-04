@@ -5482,6 +5482,11 @@ try {
 // mudou. Com o cache heurístico do Chrome, uma correção no portal podia
 // demorar horas para chegar — e a tela antiga conversando com a API nova é a
 // receita de "cliquei e não aconteceu nada".
+app.get(/^\/staff\/pdfjs\/(pdf\.min\.mjs|pdf\.worker\.min\.mjs)$/, (req, res) => {
+  res.sendFile(path.join(__dirname, 'node_modules', 'pdfjs-dist', 'legacy', 'build', req.params[0]));
+});
+
+
 app.use('/staff', express.static(path.join(__dirname, 'staff'), {
   etag: true,
   setHeaders: (res, arquivo) => { if (/\.(js|css|html|webmanifest)$/i.test(arquivo)) res.setHeader('Cache-Control', 'no-cache'); },

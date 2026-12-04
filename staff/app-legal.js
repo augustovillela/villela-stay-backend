@@ -265,10 +265,132 @@ const LG = {
     }
   },
 
+  vincularPjeTjdft(numero) {
+    const ficha = document.getElementById('lg-tjdft-local');
+    if (!ficha) return;
+    const escolher = ficha.querySelector('button');
+    const arquivos = ficha.querySelector('input');
+    const mensagem = ficha.querySelector('[role="status"]');
+    const pesquisa = ficha.querySelector('form');
+    const termo = pesquisa.querySelector('input');
+    const buscar = pesquisa.querySelector('button');
+    const lista = pesquisa.querySelector('ul');
+
+
+    if (!window.showDirectoryPicker || !navigator.locks) {
+      escolher.disabled = true;
+      mensagem.textContent = 'Para usar a pasta local, abra o Portal Staff no Chrome ou Edge para Windows.';
+      return;
+    }
+
+    let pasta;
+    escolher.onclick = async () => {
+      escolher.disabled = true;
+      arquivos.disabled = true;
+      try {
+        const destino = await window.showDirectoryPicker({ id: 'villela-legal-pje', mode: 'readwrite' });
+        pasta = await destino.getDirectoryHandle(numero, { create: true });
+        mensagem.textContent = 'Pasta selecionada: ' + destino.name + '/' + numero;
+      } catch (erro) {
+        if (erro.name !== 'AbortError') mensagem.textContent = 'Não foi possível abrir a pasta: ' + erro.message;
+      } finally {
+        escolher.disabled = false;
+        arquivos.disabled = !pasta;
+        buscar.disabled = !pasta;
+        lista.replaceChildren();
+      }
+    };
+
+    pesquisa.onsubmit = async evento => {
+      evento.preventDefault();
+      if (!pasta || !termo.value.trim()) return;
+      escolher.disabled = arquivos.disabled = buscar.disabled = true;
+      lista.replaceChildren();
+      mensagem.textContent = 'Pesquisando nos PDFs da pasta…';
+      try {
+        const [{ pesquisarPecasPdf }, pdfjs] = await Promise.all([
+          import('/staff/pje-pesquisa-pdf.mjs'),
+          import('/staff/pdfjs/pdf.min.mjs'),
+        ]);
+        pdfjs.GlobalWorkerOptions.workerSrc = '/staff/pdfjs/pdf.worker.min.mjs';
+        const { resultados, falhas, semTexto } = await pesquisarPecasPdf(pasta, termo.value, pdfjs.getDocument);
+        for (const resultado of resultados) {
+          const linha = document.createElement('li');
+          linha.textContent = resultado.nome + ' — páginas ' + resultado.paginas.join(', ');
+          lista.append(linha);
+        }
+        mensagem.textContent = resultados.length + ' PDF(s) com ocorrência.'
+          + (falhas ? ' ' + falhas + ' PDF(s) não puderam ser lidos.' : '')
+          + (semTexto ? ' ' + semTexto + ' PDF(s) sem texto pesquisável (podem precisar de OCR).' : '');
+      } catch (erro) {
+        mensagem.textContent = 'Falha na pesquisa: ' + erro.message;
+      } finally {
+        escolher.disabled = arquivos.disabled = buscar.disabled = false;
+      }
+    };
+
+
+    arquivos.onchange = async () => {
+      const selecionados = Array.from(arquivos.files);
+      if (!pasta || !selecionados.length) return;
+      escolher.disabled = true;
+      arquivos.disabled = true;
+      buscar.disabled = true;
+      let salvos = 0;
+      let repetidos = 0;
+      let invalidos = 0;
+      try {
+        await navigator.locks.request('villela-legal-pje-' + numero, async () => {
+          const existentes = new Set();
+          for await (const item of pasta.values()) {
+            if (item.kind === 'file' && /^[a-f0-9]{64} - .+\.pdf$/i.test(item.name)) {
+              if ((await item.getFile()).size > 0) existentes.add(item.name.slice(0, 64));
+            }
+          }
+          for (const arquivo of selecionados) {
+            if (!(await arquivo.slice(0, 1024).text()).startsWith('%PDF-')) {
+              invalidos++;
+              continue;
+            }
+            const digest = await crypto.subtle.digest('SHA-256', await arquivo.arrayBuffer());
+            const hash = Array.from(new Uint8Array(digest), n => n.toString(16).padStart(2, '0')).join('');
+            if (existentes.has(hash)) {
+              repetidos++;
+              continue;
+            }
+            const titulo = arquivo.name.replace(/\.pdf$/i, '').replace(/[<>:"/\\|?*\u0000-\u001f]/g, '_').trim().slice(0, 100) || 'peça';
+            const destino = await pasta.getFileHandle(hash + ' - ' + titulo + '.pdf', { create: true });
+            const gravacao = await destino.createWritable();
+            try {
+              await gravacao.write(arquivo);
+              await gravacao.close();
+            } catch (erro) {
+              try { await gravacao.abort(); } catch (_) { /* O fluxo já pode estar fechado. */ }
+              throw erro;
+            }
+            existentes.add(hash);
+            salvos++;
+          }
+        });
+        mensagem.textContent = salvos + ' salvo(s), ' + repetidos + ' repetido(s), ' + invalidos + ' inválido(s).';
+      } catch (erro) {
+        mensagem.textContent = salvos + ' salvo(s) antes da falha: ' + erro.message + '. Você pode tentar novamente.';
+      } finally {
+        buscar.disabled = false;
+        arquivos.value = '';
+        arquivos.disabled = false;
+        escolher.disabled = false;
+      }
+    };
+  },
+
+
   async verProcesso(id) {
     const { processo: p } = await LG.api('GET', '/processos/' + id);
+    const numeroTjdft = /^\d{7}-\d{2}\.\d{4}\.8\.07\.\d{4}$/.test(p.numero_cnj) ? p.numero_cnj : '';
     LG.body().innerHTML = `<div class="card"><button class="btn secund peq" onclick="LG.pintar()">← Voltar</button>
       ${LG.perm.criar_documentos ? `<button class="btn secund peq" onclick="LG.peticionarDe('processo','${p.id}')">✍️ Peticionar neste processo</button>` : ''}
+      ${numeroTjdft ? `<a class="btn secund peq" href="https://pje.tjdft.jus.br/pje/login.seam" target="_blank" rel="noopener noreferrer">Abrir PJe do TJDFT (1ª instância)</a>` : ''}
       <h3 style="margin:.6rem 0 0">${esc(p.numero_cnj || '(consultivo)')} ${LG.chip(p.status)} ${p.sigiloso ? '🔒' : ''}</h3>
       <p class="sub">${esc(p.tribunal || '')} · ${esc(p.classe || '')} · Núcleo: ${esc(p.nucleo || '—')} · Cliente: ${esc(p.cliente_nome || '—')} · Valor: ${LG.brl(p.valor_causa)} · Risco: ${esc(p.risco || '—')}</p>
       <p>${esc(p.assunto || '')}</p>
@@ -295,7 +417,9 @@ const LG = {
         <button class="btn peq" type="submit">Registrar andamento</button></form>` : ''}</div>
       <div class="card"><h3>⏰ Prazos deste processo</h3>${p.prazos.length ? tabela(['Título', 'Fatal', 'Status', 'Validado por'], p.prazos.map(z => [esc(z.titulo), LG.dt(z.data_fatal), LG.chip(z.status), esc(z.validado_por || '⚠️ pendente')])) : '<p class="vazio">Nenhum.</p>'}</div>
       <div class="card"><h3>✅ Tarefas</h3>${p.tarefas.length ? tabela(['Título', 'Prazo', 'Status'], p.tarefas.map(t => [esc(t.titulo), LG.dt(t.prazo), LG.chip(t.status)])) : '<p class="vazio">Nenhuma.</p>'}</div>
+      ${numeroTjdft ? `<section class="card" id="lg-tjdft-local"><h3>Peças do PJe no computador</h3><p class="sub">Baixe as peças no PJe e selecione os PDFs aqui, inclusive arquivos sem extensão. Os arquivos ficam na pasta escolhida, em uma subpasta com o número do processo.</p><button class="btn secund peq" type="button">Escolher pasta local</button> <label>Importar PDFs <input type="file" multiple disabled></label><form><label>Pesquisar no texto dos PDFs <input type="search" maxlength="200" required></label> <button class="btn secund peq" type="submit" disabled>Pesquisar</button><ul></ul></form><p role="status" aria-live="polite"></p></section>` : ''}
       <div class="card"><h3>📂 Documentos</h3>${p.documentos.length ? tabela(['Título', 'Tipo', 'Sigilo', 'Status', 'v'], p.documentos.map(d => [esc(d.titulo), esc(d.tipo || '—'), LG.chip(d.sigilo), LG.chip(d.status), 'v' + d.versao_atual])) : '<p class="vazio">Nenhum.</p>'}</div>`;
+    if (numeroTjdft) LG.vincularPjeTjdft(numeroTjdft);
     const f = document.getElementById('lg-mov-form');
     if (f) f.onsubmit = async (ev) => {
       ev.preventDefault();
