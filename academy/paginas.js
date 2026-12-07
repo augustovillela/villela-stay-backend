@@ -233,6 +233,16 @@ function shellPublico({ titulo, descricao, url, corpo, imagem, imagemDim, jsonld
       <a href="/academy/termos-produtor">Produtores</a> · <a href="/academy/termos-afiliado">Afiliados</a></footer></body></html>`;
 }
 
+// Marca da linha do curso (no card e no topo da página de venda).
+// Gastronomia é área, não marca: só os cursos da casa levam o Villela Table.
+function seloDoCurso(p) {
+  const area = secoesDaVitrine.areaDe(p);
+  const m = area === 'viver-de-chacara' ? ['viver-de-chacara', 'Viver de Chácara', 156]
+    : area === 'musica' ? ['villela-music', 'Villela Music', 101]
+      : /^a-mao-e-o-fogo|villela-table/.test(p.slug || '') ? ['villela-table', 'Villela Table', 101] : null;
+  return m ? `<span style="display:block;margin:4px 0"><img src="/assets/brand/${m[0]}/logo.png" alt="${m[1]}" width="${m[2]}" height="45" loading="lazy" style="display:inline-block;width:${m[2]}px;height:45px;object-fit:contain;background:#fff;border-radius:8px"></span>` : '';
+}
+
 function cardProduto(p) {
   // ?v = id da mídia: a URL da capa é estável (og:image), então sem esta chave o
   // navegador serviria a capa ANTIGA por até 1h depois de o produtor trocá-la.
@@ -249,7 +259,7 @@ function cardProduto(p) {
   // curso pausado aparece na vitrine como EM BREVE: quem clica vê a página, mas não compra
   const seloEmBreve = p.em_breve ? '<span class="tag embreve">em breve</span>' : '';
   return `<a class="cardp" href="/academy/cursos/${esc(p.slug)}">${capa || '<span class="capa-vazia"></span>'}
-    <span class="tags"><span class="tag">${TIPOS_ROT[p.tipo] || esc(p.tipo)}</span>${cat}${seloEmBreve}${selo}</span>
+    <span class="tags"><span class="tag">${TIPOS_ROT[p.tipo] || esc(p.tipo)}</span>${cat}${seloEmBreve}${selo}</span>${seloDoCurso(p)}
     <b>${esc(p.titulo)}</b>
     <span class="sub">${esc(p.descricao_curta || p.subtitulo)}</span>
     <span class="autor">por ${esc(p.produtor_nome || '')}</span>${preco}</a>`;
@@ -629,6 +639,7 @@ function cursoHTML(slug) {
   const corpo = `
   <div class="pv-hero"><div class="pv">
     <p class="pv-trilha"><a href="/academy">Villela Academy</a> › <a href="/academy/marketplace">Marketplace</a>${p.categoria ? ` › <a href="/academy/marketplace?categoria=${encodeURIComponent(p.categoria)}">${esc(ct.catRotulo(p.categoria))}</a>` : ''}</p>
+    ${seloDoCurso(p)}
     <div class="pv-chips">${chips}</div>
     <h1>${esc(sp.headline || p.titulo)}</h1>
     <p class="dek">${esc(sp.subheadline || p.subtitulo || p.descricao_curta)}</p>

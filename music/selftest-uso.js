@@ -168,6 +168,7 @@ async function rodar({ t, secao, req, assert }) {
     assert.equal(ok.status, 200, JSON.stringify(ok.json));
     assert.ok(Array.isArray(ok.json.alunos));
     assert.equal((await req('GET', '/staff/api/music/visitas-alunos/nao-existe', { staff: 'adm' })).status, 404);
+    Uso.pulso('u-bruno', 'cifras', new Date());   // uso de hoje: os pulsos de data fixa saem da janela de 30 dias
     const det = await req('GET', '/staff/api/music/visitas-alunos/u-bruno?dias=30', { staff: 'adm' });
     assert.equal(det.status, 200);
     assert.ok(det.json.dias_de_uso.length >= 1);

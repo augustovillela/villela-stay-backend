@@ -455,8 +455,26 @@ function fichaUnidade(l) {
   return partes.map(esc).join(' · ');
 }
 
+// ------------------------- marcas das séries (Viver de Chácara, Villela Table) -------------------------
+const SERIES_VDC = ['piscineiro-na-pratica', 'paisagismo-na-pratica', 'pedreiro-completo-na-pratica', 'construcao-com-conteineres-na-pratica', 'decoracao-de-interiores-na-pratica', 'horta-na-pratica', 'pintura-na-pratica', 'eletricista-na-pratica', 'serralheria-e-solda-na-pratica', 'marcenaria-na-pratica', 'bombeiro-hidraulico-na-pratica'];
+const MARCAS_SERIE = {
+  chacara: { pasta: 'viver-de-chacara', nome: 'Viver de Chácara', largura: 209 },
+  table: { pasta: 'villela-table', nome: 'Villela Table', largura: 135 },
+};
+function marcaDaSerie(caminho) {
+  const daSerie = (s) => caminho.startsWith(`/${s}/`) || caminho.startsWith(`/blog/${s}-`);
+  if (SERIES_VDC.some(daSerie)) return MARCAS_SERIE.chacara;
+  if (['a-mao-e-o-fogo', 'gastronomia-villela-table'].some(daSerie) || caminho === '/blog/formacao-completa-gastronomia-villela-table.html') return MARCAS_SERIE.table;
+  return null;
+}
+// o logo é escuro e o topo das séries também: vai sobre um cartão branco
+const seloDaMarca = (m) => `<p style="margin:0 0 14px"><img src="/assets/brand/${m.pasta}/logo.png" alt="${m.nome}" width="${m.largura}" height="60" style="display:inline-block;background:#fff;border-radius:10px;padding:2px 6px;max-width:100%;height:auto"></p>`;
+const comSeloDaMarca = (html, m) => html.replace(/<header class="cap-hero[^"]*"><div class="in">|<section class="cap-hub-hero[^"]*">/, (abertura) => abertura + seloDaMarca(m));
+
 function layout(titulo, descricao, corpo, opts = {}) {
   const { extraHead = '', caminho = '/', ogImage = `${SITE_URL}/assets/brand/villela-stay/og-image.png`, ogType = 'website', lang = HTML_LANG[LANG], semIdiomas = false, ogLargura = 1200, ogAltura = 630 } = opts;
+  const marcaSerie = marcaDaSerie(caminho);
+  if (marcaSerie) corpo = comSeloDaMarca(corpo, marcaSerie);
   const ogLocale = lang === 'en' ? 'en_US' : (lang === 'es' ? 'es_ES' : 'pt_BR');
   const urlAtual = `${SITE_URL}${LANG === 'pt' ? '' : '/' + LANG}${caminho}`;
   // Organization injetada em toda página (âncora de identidade @id reutilizada nos schemas locais)
@@ -483,8 +501,8 @@ gtag('config', 'G-5L2YQ2BPQW');
 <meta name="description" content="${esc(descricao)}">
 <link rel="canonical" href="${urlAtual}">
 ${semIdiomas ? '' : hreflangTags(caminho)}
-<link rel="icon" type="image/svg+xml" href="/assets/brand/villela-stay/favicon.svg">
-<link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/villela-stay/favicon-192.png">
+${marcaSerie ? `<link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/${marcaSerie.pasta}/icone-192.png">` : `<link rel="icon" type="image/svg+xml" href="/assets/brand/villela-stay/favicon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/villela-stay/favicon-192.png">`}
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="theme-color" content="${PWA.themeColor}">
 <link rel="apple-touch-icon" href="/assets/brand/villela-stay/apple-touch-icon.png">
@@ -13017,7 +13035,7 @@ if (fs.existsSync(GASTRO_AULAS_DIR)) {
     const aula = fs.readFileSync(path.join(GASTRO_AULAS_DIR, nome), 'utf8');
     if (!aula.includes('</head>') || !aula.includes('</body>')) throw new Error(`Aula de gastronomia sem </head> ou </body>: ${nome}`);
     fs.writeFileSync(path.join(DIST, 'gastronomia-villela-table', nome),
-      aula.replace('</head>', () => `${GASTRO_GA}</head>`).replace('</body>', () => `${GASTRO_HIT}</body>`));
+      comSeloDaMarca(aula, MARCAS_SERIE.table).replace('</head>', () => `<link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/villela-table/icone-192.png">${GASTRO_GA}</head>`).replace('</body>', () => `${GASTRO_HIT}</body>`));
   }
 }
 if (fs.existsSync(GASTRO_ILLUSTRATIONS_DIR)) {
