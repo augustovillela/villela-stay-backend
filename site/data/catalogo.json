@@ -1,5 +1,5 @@
 {
-  "coletadoEm": "2026-12-03T20:03:17.305Z",
+  "coletadoEm": "2026-12-08T22:57:26.471Z",
   "livros": [
     {
       "slug": "bandolim-brasileiro-do-zero-ao-avancado",
@@ -398,9 +398,17 @@
       "url": "https://academia.villelastay.com.br/academy/cursos/curso-preparatorio-para-o-concurso-de-promotor-de-justica-do-distrito-federal-m"
     },
     {
+      "slug": "curso-preparatorio-para-analista-da-defensoria-publica-do-df-direito",
+      "titulo": "Curso Preparatório para Analista da Defensoria Pública do DF (Direito)",
+      "resumo": "Analista da Defensoria Pública do DF (Direito), Edital 1/2026: 34 aulas próprias sobre a DPDF, o DF e a discursiva, 2.141 questões de cinco alternativas e 350 aulas com vídeo reunidas de outros cursos. Prova em 21/02/2027. Acesso por 1 ano.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/l82S_ynCC9gw?v=mouf2KD9Y0R2",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/curso-preparatorio-para-analista-da-defensoria-publica-do-df-direito"
+    },
+    {
       "slug": "curso-preparatorio-para-defensor-publico-da-uniao",
       "titulo": "Curso Preparatório para Defensor Público da União",
-      "resumo": "Defensor Público Federal (DPU): 609 aulas, 517 em vídeo, 1.121 questões, 2.436 cards, audiobook das 92 aulas próprias, LC 80 com busca, jornada de estudo e simulados discursivos e orais. O concurso ainda não tem edital. Acesso por 1 ano.",
+      "resumo": "Defensor Público Federal (DPU): 609 aulas, todas com vídeo, 1.121 questões, 2.436 cards, audiobook das 92 aulas próprias, LC 80 com busca, jornada de estudo e simulados discursivos e orais. O concurso ainda não tem edital. Acesso por 1 ano.",
       "capa": "https://academia.villelastay.com.br/academy/capa/AMXOZxlgtRM-?v=KsCjMRac0ZSh",
       "preco": 24900,
       "url": "https://academia.villelastay.com.br/academy/cursos/curso-preparatorio-para-defensor-publico-da-uniao"
@@ -412,6 +420,14 @@
       "capa": "https://academia.villelastay.com.br/academy/capa/1Aqt60UqEAsP?v=XDQNPDNk8QqJ",
       "preco": 24900,
       "url": "https://academia.villelastay.com.br/academy/cursos/curso-preparatorio-para-procurador-do-distrito-federal"
+    },
+    {
+      "slug": "curso-preparatorio-para-advogado-da-uniao-agu",
+      "titulo": "Curso Preparatório para Advogado da Advocacia-Geral da União",
+      "resumo": "Preparação para o concurso de Advogado da União (AGU): 694 aulas ligadas aos 381 pontos do programa, com 1.309 questões comentadas, legislação atualizada, pareceres, peças e prova oral. O edital novo ainda não saiu.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/KEqIQJVBqk0f?v=hRyRp35xuOiL",
+      "preco": 24900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/curso-preparatorio-para-advogado-da-uniao-agu"
     },
     {
       "slug": "curso-preparatorio-para-delegado-de-policia-civil-do-distrito-federal",
@@ -426,7 +442,7 @@
       "titulo": "Curso Preparatório para Delegado de Polícia Federal",
       "resumo": "Preparação para o concurso de Delegado de Polícia Federal: aulas ligadas aos pontos do programa de 2025, com a legislação atualizada. Não há edital novo publicado.",
       "capa": "https://academia.villelastay.com.br/academy/capa/DWJLT69nh6ez?v=-QgIlrping8y",
-      "preco": 0,
+      "preco": 24900,
       "url": "https://academia.villelastay.com.br/academy/cursos/curso-preparatorio-para-delegado-de-policia-federal"
     },
     {
@@ -436,6 +452,30 @@
       "capa": "https://academia.villelastay.com.br/academy/capa/XtQ-90a44GZB?v=g6FzY1smJbAq",
       "preco": 14900,
       "url": "https://academia.villelastay.com.br/academy/cursos/curso-preparatorio-para-o-concurso-do-trf-da-3-regiao-2026"
+    },
+    {
+      "slug": "curso-preparatorio-para-procurador-da-fazenda-nacional-pgfn",
+      "titulo": "Curso Preparatório para Procurador da Fazenda Nacional (PGFN)",
+      "resumo": "Preparação para o concurso de Procurador da Fazenda Nacional (PGFN): 574 aulas ligadas aos 222 pontos do programa, 847 questões comentadas, dívida ativa, execução fiscal e transação tributária. O edital novo ainda não saiu.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/8gv0ZcxPWYJU?v=mYknhHOLQvYj",
+      "preco": 24900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/curso-preparatorio-para-procurador-da-fazenda-nacional-pgfn"
+    },
+    {
+      "slug": "curso-preparatorio-para-procurador-do-banco-central",
+      "titulo": "Curso Preparatório para Procurador do Banco Central",
+      "resumo": "Preparação para o concurso de Procurador do Banco Central: 571 aulas, com foco próprio em regulação financeira, e trilha de parecer, peça judicial, dissertação e prova oral. O edital novo ainda não saiu.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/a3TT-FEVXjC8?v=zsdWgjo0cmGj",
+      "preco": 24900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/curso-preparatorio-para-procurador-do-banco-central"
+    },
+    {
+      "slug": "curso-preparatorio-para-procurador-federal-pgf",
+      "titulo": "Curso Preparatório para Procurador Federal (PGF)",
+      "resumo": "Preparação para o concurso de Procurador Federal (PGF): 725 aulas ligadas aos 336 pontos do programa, trilha de parecer, peça judicial, dissertação e prova oral. O edital novo ainda não saiu.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/ybCGR8ZRc2g3?v=OK5WeFjVj440",
+      "preco": 24900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/curso-preparatorio-para-procurador-federal-pgf"
     },
     {
       "slug": "chatgpt-ai-na-pratica",
