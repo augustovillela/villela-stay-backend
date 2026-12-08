@@ -4784,7 +4784,7 @@ try {
 // (chave de automação não lê base de clientes). Os e-mails da equipe do staff marcam conta interna.
 try {
   require('./clientes').montar(app, {
-    requireAuth, requireAdmin, registrarAuditoria,
+    requireAuth, requireAdmin, requirePublishOrAdmin, registrarAuditoria,
     emailsInternos: () => lerUsuarios().map((u) => u.email),
   });
 } catch (e) { console.error('[clientes] falha ao montar módulo:', e.message); }

@@ -3,7 +3,7 @@
 // Portal Staff — módulo: app-clientes (👥 Clientes)
 // Uma tela só com quem paga e quem estuda no grupo: compradores de livros
 // (Livraria), alunos dos cursos (Academy) e assinantes de cada sistema.
-// SOMENTE LEITURA. Fala com /staff/api/clientes (só sessão de admin).
+// A tela é SOMENTE LEITURA. Fala com /staff/api/clientes (só sessão de admin).
 // Compartilha o escopo global com app-core.js (scripts clássicos).
 // ============================================================================
 const CLI = {
@@ -32,7 +32,7 @@ const cliQuery = (extra) => {
 
 async function renderClientes() {
   conteudo().innerHTML = cabecalho('👥 Clientes',
-    'Quem comprou livro, quem estuda na Academy e quem assina cada sistema — numa lista só, do mais recente para o mais antigo. '
+    'Quem comprou livro (Livraria e Uiclap), quem estuda na Academy e quem assina cada sistema — numa lista só, do mais recente para o mais antigo. '
     + 'Só leitura. O valor é o que foi pago de fato; cortesia, período de teste e conta interna aparecem, mas não entram na receita.')
     + `<div id="cli-cards" class="cards"></div>
        <div id="cli-fora" style="margin-top:-14px"></div>
@@ -116,7 +116,7 @@ function cliCards(r) {
   if (f.sem_pagamento) fora.push(`${f.sem_pagamento} sem registro de pagamento`);
   $('#cli-cards').innerHTML =
     card(cliBRL(t.receita.pago_centavos), `Receita paga — ${esc(per)}`, 'Soma dos pagamentos registrados no período (pedido pago, fatura paga, parcela aprovada). Não inclui cortesia, teste, conta interna, reembolso nem pagamento abaixo de R$ 1,00.')
-    + card(d.livros_vendidos, `Livros vendidos (${d.pedidos_de_livro} pedido(s))`, 'Exemplares em pedidos pagos da Livraria, fora testes e contas internas.')
+    + card(d.livros_vendidos, `Livros vendidos (${d.pedidos_de_livro} pedido(s))`, 'Exemplares em pedidos pagos da Livraria e vendas da Uiclap, fora testes, contas internas e compras do próprio autor.')
     + card(d.alunos, `Alunos (${d.alunos_pagantes} pagante(s))`, 'Pessoas com curso liberado na Academy. Pagante = tem pedido pago; o resto é cortesia ou curso gratuito.')
     + card(d.assinantes_ativos, 'Assinantes ativos pagantes', `Assinaturas ativas com pagamento registrado. Fora deste número: ${d.assinantes_em_teste} em teste, ${d.assinantes_cortesia} em cortesia e ${d.assinantes_ativos_sem_pagamento} ativa(s) sem registro de pagamento.`)
     + card(t.pessoas, `Pessoas (${t.linhas} vínculo(s))`, 'Pessoas distintas pelo e-mail. Quem está em mais de um sistema conta uma vez aqui.');

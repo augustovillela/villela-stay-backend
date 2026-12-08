@@ -1,11 +1,17 @@
 # Clientes — alunos, compradores e assinantes numa tela só
 
 Portal Staff → Administração → **👥 Clientes** (só admin). Junta, em uma lista, quem comprou livro
-(Livraria), quem estuda (Academy) e quem assina cada sistema do grupo. **Somente leitura.**
+(Livraria), quem estuda (Academy) e quem assina cada sistema do grupo. **A tela é somente leitura** (a única entrada é o extrato da Uiclap).
 
 - API: `GET /staff/api/clientes` (lista + totais + estado das fontes) e `GET /staff/api/clientes.csv`.
 - Tela: `staff/app-clientes.js`. Testes: `npm run test:clientes` (entra no portão de pré-push; roda
   também quando `comunicados/` muda, porque o catálogo de sistemas vem de lá).
+
+## Extrato da Uiclap
+
+`POST /staff/api/clientes/uiclap` (PUBLISH_KEY ou admin), corpo
+`{ "linhas": [{ "data": "2026-10-20T09:11:46-03:00", "codigo": "188589", "titulo": "…", "quantidade": 1,
+"evento": "Venda", "valor_centavos": 5000 }] }`. Pode mandar o extrato inteiro: não duplica.
 
 ## Regras que o código impõe (e o teste cobra)
 
@@ -28,6 +34,7 @@ Portal Staff → Administração → **👥 Clientes** (só admin). Junta, em um
 
 | Fonte | Conta | Vínculo e data | Valor | Não existe |
 |---|---|---|---|---|
+| Uiclap | — (comprador não identificado) | venda do extrato do autor; `uiclap.js` grava em `DATA_DIR/uiclap-vendas.json` | valor do extrato (ganho do autor) | API da Uiclap; compra do próprio autor (valor 0) e saque ficam fora |
 | Livraria | `customers` (nome, e-mail, whatsapp) | `orders` pago/reembolsado; `pago_em` | `orders.valor_total` | conta/login; pedido pendente fica fora |
 | Academy — aluno | `users` | `enrollments`; data do pedido ou da matrícula | pedido pago do mesmo aluno+produto (`orders.valor_centavos`) | valor em matrícula de cortesia |
 | Academy — clube | `users` | `subscriptions` (≠ pendente); `ativa_em` | soma dos `orders` com `subscription_id` | — |

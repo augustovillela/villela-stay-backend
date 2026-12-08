@@ -5,21 +5,24 @@
 //
 //   GET /staff/api/clientes       lista normalizada + totais + estado das fontes
 //   GET /staff/api/clientes.csv   a mesma seleção, em planilha
+//   POST /staff/api/clientes/uiclap   recebe o extrato da Uiclap (só grava)
 //
-// SOMENTE LEITURA, e SÓ COM SESSÃO DE ADMIN. A PUBLISH_KEY não entra aqui:
+// Os produtos são SOMENTE LIDOS, e a lista SÓ SAI COM SESSÃO DE ADMIN. A
+// PUBLISH_KEY não lê nada aqui:
 // chave de automação não lê base de clientes (é dado pessoal de todos os
 // sistemas de uma vez). Montagem no server.js:
 //
-//   require('./clientes').montar(app, { requireAuth, requireAdmin, registrarAuditoria,
+//   require('./clientes').montar(app, { requireAuth, requireAdmin, requirePublishOrAdmin, registrarAuditoria,
 //     emailsInternos: () => lerUsuarios().map((u) => u.email) });
 // =====================================================================
 'use strict';
 const motor = require('./motor');
+const uiclap = require('./uiclap');
 
 const R = '/staff/api/clientes';
 
 function montar(app, deps = {}) {
-  const { requireAuth, requireAdmin, registrarAuditoria = () => {}, emailsInternos, origena } = deps;
+  const { requireAuth, requireAdmin, requirePublishOrAdmin, registrarAuditoria = () => {}, emailsInternos, origena } = deps;
   if (!requireAuth || !requireAdmin) throw new Error('clientes.montar: faltam deps (requireAuth, requireAdmin).');
   motor.configurar({ ...(emailsInternos ? { emailsInternos } : {}), ...(origena ? { origena } : {}) });
 
@@ -51,6 +54,20 @@ function montar(app, deps = {}) {
       res.send(texto);
     } catch (e) { erro(res, e); }
   });
+  // Entrada do extrato da Uiclap. Aceita a chave de automação porque SÓ GRAVA
+  // venda (sem dado de comprador) e responde apenas contagens.
+  if (requirePublishOrAdmin) {
+    app.post(`${R}/uiclap`, requirePublishOrAdmin, (req, res) => {
+      try {
+        const r = uiclap.importar(req.body && req.body.linhas);
+        motor._int.limparCache();
+        registrarAuditoria(req, 'clientes.uiclap', `${r.novas} venda(s) nova(s) de ${r.vendas}`);
+        res.json(r);
+      } catch (e) {
+        res.status(e.invalido ? 400 : 500).json({ erro: e.invalido ? e.message : 'Falha ao gravar o extrato.' });
+      }
+    });
+  }
   console.log('[clientes] montado —', `${motor.catalogo().length} fontes no catálogo`);
 }
 

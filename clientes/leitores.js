@@ -71,6 +71,23 @@ const agrupar = (lista, chave) => {
   return m;
 };
 
+// ---------------- Uiclap: livro impresso vendido pela Uiclap ----------------
+// Sem API: as linhas chegam do extrato (ver uiclap.js). Comprador não identificado.
+function uiclap() {
+  const { vendas, atualizado_em } = require('./uiclap').ler();
+  const out = vendas.map((v) => linha({
+    tipo: 'comprador', nome: 'Comprador na Uiclap', item: `${v.titulo} (impresso)${v.quantidade > 1 ? ' ×' + v.quantidade : ''}`,
+    quantidade: v.quantidade, data: v.data, status: 'paga', status_origem: 'Venda', natureza: 'pago',
+    pagamentos: [{ em: v.data, centavos: v.centavos }], origem_id: v.id,
+    obs: 'valor do extrato (ganho do autor)',
+  }));
+  for (const l of out) l.anonimo = true;   // não entra na contagem de pessoas
+  out.aviso = atualizado_em
+    ? `Extrato lido pela última vez em ${new Date(atualizado_em).toLocaleDateString('pt-BR', { timeZone: 'America/Sao_Paulo' })}.`
+    : 'Nenhum extrato recebido ainda.';
+  return out;
+}
+
 // ---------------- Livraria: um pedido = uma linha ----------------
 function livraria() {
   const db = dbDe('livraria');
@@ -396,6 +413,6 @@ async function origena(dep) {
 }
 
 module.exports = {
-  livraria, academy, saasSimples, saasGlobal, finance, closet, music, altaVista, origena,
+  livraria, uiclap, academy, saasSimples, saasGlobal, finance, closet, music, altaVista, origena,
   _int: { consultarOrigena, normalizarOrigena, statusDeConta, naturezaDeAssinatura, linha },
 };

@@ -44,6 +44,7 @@ const FORA = {
 };
 // Produtos do grupo que a central de comunicados (ainda) não conhece.
 const EXTRAS = [
+  { chave: 'uiclap', nome: 'Uiclap', emoji: '🖨️', ler: () => L.uiclap() },
   { chave: 'origena', nome: 'Origena', emoji: '🌳', ler: (dep) => L.origena(dep && dep.origena) },
   { chave: 'viver-de-chacara', nome: 'Viver de Chácara', emoji: '🌱', estado: 'nao_integrada',
     motivo: 'Aplicação à parte (Next.js + Supabase, outro repositório) e ainda não está no ar: não há clientes para ler.' },
@@ -162,7 +163,8 @@ function passa(l, f) {
 }
 
 const contar = (ls, campo) => ls.reduce((m, l) => { m[l[campo]] = (m[l[campo]] || 0) + 1; return m; }, {});
-const distintos = (ls) => new Set(ls.map((l) => l.email || `${l.sistema}:${l.origem_id}`)).size;
+const distintos = (ls) => new Set(ls.filter((l) => !l.anonimo).map((l) => l.email || `${l.sistema}:${l.origem_id}`)).size;
+const LOJAS_DE_LIVRO = ['livraria', 'uiclap'];
 
 // `base` = passou em tudo MENOS o período; `noPer` = base cuja DATA cai no período.
 // A receita olha a data de cada PAGAMENTO: assinante antigo que pagou neste mês conta neste mês.
@@ -188,7 +190,7 @@ function totais(base, noPer, f, estadoFontes) {
   const porSistema = {};
   for (const l of noPer) {
     const s = porSistema[l.sistema] || (porSistema[l.sistema] = { nome: l.sistema_nome, linhas: 0, pessoas: new Set(), pago: 0, cortesia: 0, em_teste: 0, outras: 0, internas: 0 });
-    s.linhas++; s.pessoas.add(l.email || l.origem_id);
+    s.linhas++; if (!l.anonimo) s.pessoas.add(l.email || l.origem_id);
     if (l.interna) s.internas++;
     if (l.natureza === 'pago') s.pago++; else if (l.natureza === 'cortesia') s.cortesia++; else if (l.natureza === 'em_teste') s.em_teste++; else s.outras++;
   }
@@ -197,8 +199,8 @@ function totais(base, noPer, f, estadoFontes) {
     linhas: noPer.length, pessoas: distintos(noPer),
     por_sistema: porSistema, por_tipo: contar(noPer, 'tipo'), por_natureza: contar(noPer, 'natureza'), por_status: contar(noPer, 'status'),
     destaques: {
-      livros_vendidos: vivos.filter((l) => l.sistema === 'livraria' && l.natureza === 'pago').reduce((s, l) => s + l.quantidade, 0),
-      pedidos_de_livro: vivos.filter((l) => l.sistema === 'livraria' && l.natureza === 'pago').length,
+      livros_vendidos: vivos.filter((l) => LOJAS_DE_LIVRO.includes(l.sistema) && l.natureza === 'pago').reduce((s, l) => s + l.quantidade, 0),
+      pedidos_de_livro: vivos.filter((l) => LOJAS_DE_LIVRO.includes(l.sistema) && l.natureza === 'pago').length,
       alunos: distintos(vivos.filter((l) => l.tipo === 'aluno' && ['ativa', 'cortesia', 'paga'].includes(l.status))),
       alunos_pagantes: distintos(vivos.filter((l) => l.tipo === 'aluno' && l.natureza === 'pago' && ['ativa', 'paga'].includes(l.status))),
       assinantes_ativos: assin.filter((l) => l.status === 'ativa' && l.natureza === 'pago').length,
@@ -221,7 +223,7 @@ const publica = (l) => Object.fromEntries(CAMPOS.map((c) => [c, l[c]]));
 function agruparPorEmail(ls) {
   const m = new Map();
   for (const l of ls) {
-    const k = l.email || `sem-email:${l.sistema}:${l.origem_id}`;
+    const k = l.email || (l.anonimo ? `anonimo:${l.sistema}` : `sem-email:${l.sistema}:${l.origem_id}`);
     let g = m.get(k);
     if (!g) { g = { email: l.email, nome: l.nome, telefones: new Set(), sistemas: new Set(), linhas: [], total_pago_centavos: 0, ultima_data: '', interna: false }; m.set(k, g); }
     g.linhas.push(publica(l));

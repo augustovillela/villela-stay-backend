@@ -58,6 +58,7 @@ function requireAuth(req, res, next) {
   return res.status(401).json({ erro: 'não autenticado' });
 }
 const requireAdmin = (req, res, next) => req.user && req.user.papel === 'admin' ? next() : res.status(403).json({ erro: 'apenas administrador' });
+const requirePublishOrAdmin = (req, res, next) => req.headers['x-publish-key'] === process.env.PUBLISH_KEY ? next() : requireAuth(req, res, () => requireAdmin(req, res, next));
 const auditoria = [];
 const registrarAuditoria = (req, acao, detalhe) => auditoria.push({ acao, detalhe });
 
@@ -240,7 +241,8 @@ const { motor } = clientes;
 const logs = [];
 const app = express();
 app.use(cookieParser());
-clientes.montar(app, { requireAuth, requireAdmin, registrarAuditoria, emailsInternos: () => ['adm@villela.test'], origena: origenaFalsa });
+app.use(express.json());
+clientes.montar(app, { requireAuth, requireAdmin, requirePublishOrAdmin, registrarAuditoria, emailsInternos: () => ['adm@villela.test'], origena: origenaFalsa });
 motor.configurar({ log: (m) => logs.push(m) });
 
 let base;
@@ -504,6 +506,37 @@ async function t(nome, fn, { pularSe } = {}) {
       const o = (await tudo()).fontes.find((f) => f.chave === 'origena');
       assert.equal(o.estado, 'nao_integrada'); assert.match(o.motivo, /ORIGENA_DATABASE_URL/);
     } finally { motor.configurar({ origena: origenaFalsa }); }
+  });
+
+  await t('Uiclap: só venda com valor entra; reenvio não duplica; soma na receita e nos livros, não em pessoas', async () => {
+    const enviar = async (linhas, h = { 'x-publish-key': process.env.PUBLISH_KEY }) => {
+      const r = await fetch(base + '/staff/api/clientes/uiclap', { method: 'POST', headers: { 'content-type': 'application/json', ...h }, body: JSON.stringify({ linhas }) });
+      return { status: r.status, json: await r.json() };
+    };
+    const l = (data, evento, valor_centavos, quantidade = 1, codigo = '188589') => ({ data, codigo, titulo: 'Claude AI na Prática', quantidade, evento, valor_centavos });
+    const extrato = [
+      l('2026-10-20T09:11:46-03:00', 'Venda', 5000),
+      l('2026-10-05T16:45:29-03:00', 'Venda', 2000, 1, '189524'),
+      l('2026-09-04T09:28:51-03:00', 'Venda', 0, 5),
+      l('2026-11-15T19:59:45-03:00', 'Saque', 9000),
+    ];
+    const antesU = await tudo();
+    assert.equal((await enviar(extrato, {})).status, 401, 'sem chave nem sessão');
+    assert.equal((await enviar(extrato, { cookie: 'staff_token=op' })).status, 403, 'membro');
+    assert.equal((await enviar([l('20/Out/2026', 'Venda', 5000)])).status, 400, 'data torta');
+    assert.equal((await enviar([l('2026-10-20T09:11:46-03:00', 'Venda', 50.5)])).status, 400, 'valor torto');
+    const um1 = await enviar(extrato);
+    assert.deepEqual([um1.status, um1.json.novas, um1.json.ignoradas, um1.json.total_guardado], [200, 2, 2, 2]);
+    const dois = await enviar(extrato);
+    assert.deepEqual([dois.json.novas, dois.json.total_guardado], [0, 2], 'reenvio não duplica');
+    const r = await tudo();
+    assert.equal(de(r, 'uiclap').length, 2);
+    assert.equal(r.totais.receita.pago_centavos - antesU.totais.receita.pago_centavos, 7000);
+    assert.equal(r.totais.destaques.livros_vendidos - antesU.totais.destaques.livros_vendidos, 2);
+    assert.equal(r.totais.pessoas, antesU.totais.pessoas, 'comprador anônimo não é pessoa nova');
+    assert.equal(r.fontes.find((f) => f.chave === 'uiclap').estado, 'ok');
+    const g = (await tudo('&agrupar=email&sistema=uiclap')).grupos;
+    assert.deepEqual([g.length, g[0].vinculos, g[0].total_pago_centavos], [1, 2, 7000]);
   });
 
   await t('somente leitura: depois de tudo isso, nenhum banco de produto recebeu uma escrita', async () => {
