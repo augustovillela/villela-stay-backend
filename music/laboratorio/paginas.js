@@ -103,7 +103,7 @@ function licoesComAcesso(ctx) {
   return L.LICOES.map((l, i) => ({ ...l, ordem: i + 1, aberta: i < ACESSO.LICOES_ABERTAS || ACESSO.pode('licoes-completas', ctx).ok }));
 }
 
-function registrar(app, { opcional, contextoDe }) {
+function registrar(app, { opcional, contextoDe, videoaulas }) {
   const ctxDe = (req) => contextoDe(req);
 
   // Catálogo permanece público; aulas, livros, progresso e dados dos cursos
@@ -425,8 +425,8 @@ ${relacionados(f.slug)}`;
   });
 
   // ------------------------------------------------------------ curso de ukulele
-  CV.registrar(app, { opcional, pagina, esc });
-  CCOL.registrar(app, { opcional, pagina, esc });
+  CV.registrar(app, { opcional, pagina, esc, videoaulas });
+  CCOL.registrar(app, { opcional, pagina, esc, videoaulas });
   app.get('/music/curso-ukulele.json', opcional, (req, res) => {
     const documento = { schema: 'musique.course.v1', id: UK.CURSO.id, titulo: UK.CURSO.titulo, subtitulo: UK.CURSO.subtitulo, versao: UK.CURSO.versao, descricao: UK.CURSO.descricao, paginas: UK.CURSO.paginas, trilhas: UK.CURSO.trilhas, partes: UK.partes.map(([id, nome, ns]) => ({ id, nome, capitulos: ns })), recursos: { html: '/music/curso-ukulele', pdf: '/music/curso-ukulele.pdf', markdown: '/music/curso-ukulele.md', progresso: '/music/curso-ukulele/progresso' }, capitulos: UK.capitulos.map((c) => ({ numero: c.numero, slug: c.slug, titulo: c.titulo, parte: c.parte, resumo: c.resumo, objetivo: c.objetivo, url: `/music/curso-ukulele/${c.slug}` })) };
     res.type('application/json').set('Cache-Control', 'no-cache').send(JSON.stringify(documento, null, 2));

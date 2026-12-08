@@ -11,12 +11,12 @@ const ACESSO = require('./acesso');
 const paginas = require('./paginas');
 const { registrarApi } = require('./rotas-api');
 
-function montar(app, { requireUsuario, opcional, ehDocente, buscarContaPorEmail, buscarContaPorId }) {
+function montar(app, { requireUsuario, opcional, ehDocente, buscarContaPorEmail, buscarContaPorId, videoaulas }) {
   const acessoDaConta = (id) => require('../assinatura').acessoDaConta(id);
   const contextoDe = (req) => ACESSO.contexto({ usuario: req.usuario || null, acessoDaConta, ehDocente });
 
   registrarApi(app, { requireUsuario, opcional, ehDocente, buscarContaPorEmail, buscarContaPorId });
-  paginas.registrar(app, { opcional, contextoDe });
+  paginas.registrar(app, { opcional, contextoDe, videoaulas });
   require('./tutor-braco').registrar(app, { requireUsuario, opcional, contextoDe });
   require('./transcrever').registrar(app, { opcional, contextoDe });
   require('./separar').registrar(app, { opcional, contextoDe });

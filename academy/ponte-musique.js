@@ -62,4 +62,31 @@ function criar({ jwtSecret, enviarEmail, baseUrl = 'https://academia.villelastay
   };
 }
 
-module.exports = { criar, MARCA, CATEGORIA };
+// ---------------- videoaulas no capítulo do Musique ----------------
+// O Musique mostra no capítulo o mesmo arquivo da aula daqui. Quem decide se a pessoa
+// pode ver é o paywall de assinante DE LÁ; aqui só sai vídeo de aula de curso de música
+// PUBLICADO. A aula é achada por número E título ("07. Título"): se um dos lados for
+// reordenado ou renomeado, o capítulo fica sem vídeo em vez de mostrar o vídeo errado.
+const LINK_VIDEO_SEG = 2 * 60 * 60;
+const chaveTitulo = (t) => String(t || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+
+function videoaulas() {
+  const achar = (slug, numero, titulo) => {
+    const produto = ct.Marketplace.porSlug(slug);
+    if (!produto || produto.status !== 'publicado' || !(produto.categorias || []).includes(CATEGORIA)) return null;
+    const aulas = db.prepare("SELECT titulo, media_id, duracao_seg FROM lessons WHERE product_id = ? AND tipo = 'video' AND media_id <> ''").all(produto.id);
+    const alvo = chaveTitulo(titulo);
+    const aula = aulas.find((a) => {
+      const m = /^0*(\d+)\.\s+(.*)$/.exec(a.titulo);
+      return !!m && Number(m[1]) === Number(numero) && chaveTitulo(m[2]) === alvo;
+    });
+    const media = aula && ct.Midia.obter(aula.media_id);
+    return media && String(media.mime).startsWith('video/') ? { aula, media } : null;
+  };
+  return {
+    tem(slug, numero, titulo) { const a = achar(slug, numero, titulo); return a ? { duracao_seg: a.aula.duracao_seg } : null; },
+    link(slug, numero, titulo) { const a = achar(slug, numero, titulo); return a ? ct.Midia.urlTemporaria(a.media, 'musique', LINK_VIDEO_SEG).url : null; },
+  };
+}
+
+module.exports = { criar, videoaulas, MARCA, CATEGORIA };

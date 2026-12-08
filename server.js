@@ -5082,6 +5082,8 @@ try {
       // mesmo e-mail. A ponte mora na Academia (academy/ponte-musique.js,
       // testada no test:academy): o Musique só pede "matricule / desmatricule".
       cortesia: require('./academy/ponte-musique').criar({ jwtSecret: JWT_SECRET, enviarEmail }),
+      // Videoaula no capítulo dos cursos do Musique: o mesmo arquivo da aula na Academia.
+      videoaulas: require('./academy/ponte-musique').videoaulas(),
     },
     mpFetch: (typeof mpFetch === 'function') ? mpFetch : undefined,
     alertaAugusto: (typeof alertaAugusto === 'function') ? alertaAugusto : async () => {},

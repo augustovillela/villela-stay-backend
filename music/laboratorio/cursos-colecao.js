@@ -4,6 +4,7 @@
 // Tudo atrás do paywall de assinante (o prefixo /music/curso entra no app.use de paginas.js).
 const fs = require('fs');
 const path = require('path');
+const VIDEO = require('./videoaulas');
 
 const PASTA = __dirname;
 const CURSOS = [
@@ -61,10 +62,11 @@ function carregar() {
 }
 const COLECAO = carregar();
 
-function registrar(app, { opcional, pagina, esc }) {
+function registrar(app, { opcional, pagina, esc, videoaulas }) {
   const lista = Object.values(COLECAO);
   lista.forEach((C) => {
     const base = `/music/curso/${C.slug}`;
+    VIDEO.registrarRota(app, { opcional, fonte: videoaulas, curso: C.slug, base, capitulos: C.caps });
     const resumoPartes = () => C.partes.map((p) => `<section class="curso-nivel"><div class="curso-nivel-cab"><div><h2>${esc(p.nome)}</h2></div><span>${p.capitulos.length} itens</span></div><ol class="cv-lista">${p.capitulos.map((n) => { const c = C.caps[n - 1]; return `<li><a data-curso-slug="${esc(c.slug)}" href="${base}/${esc(c.slug)}">${c.rotulo && !/^cap/i.test(c.rotulo) ? esc(c.rotulo) + ' — ' : ''}${esc(c.titulo)}</a><br><small>${esc(c.resumo)}</small></li>`; }).join('')}</ol></section>`).join('');
     const chave = `curso-${C.slug}-concluidas`;
     app.get(`${base}.json`, opcional, (req, res) => {
@@ -98,7 +100,7 @@ function registrar(app, { opcional, pagina, esc }) {
       const nav = `<nav class="cv-nav">${ant ? `<a class="btn sec" href="${base}/${esc(ant.slug)}">← ${esc(ant.titulo)}</a>` : '<span></span>'}${prox ? `<a class="btn" href="${base}/${esc(prox.slug)}">${esc(prox.titulo)} →</a>` : `<a class="btn" href="${base}">Voltar ao curso</a>`}</nav>`;
       const marcar = `<p><button type="button" class="btn" id="cv-concluir" data-slug="${esc(c.slug)}">Marcar como concluído</button> <span id="cv-estado"></span></p>
 <script>(function(){var b=document.getElementById('cv-concluir'),e=document.getElementById('cv-estado'),k='${chave}';function ler(){try{return JSON.parse(localStorage.getItem(k)||'[]')}catch(x){return[]}}function mostra(){e.textContent=ler().indexOf(b.dataset.slug)>=0?'✓ concluído':'';}b.onclick=function(){var d=ler(),i=d.indexOf(b.dataset.slug);if(i>=0)d.splice(i,1);else d.push(b.dataset.slug);try{localStorage.setItem(k,JSON.stringify(d))}catch(x){}mostra();};mostra();})();</script>`;
-      const corpo = `${CSS}<header class="lab-cab"><p class="lab-cab-tipo">${esc(c.parte)} · item ${c.numero} de ${C.caps.length}</p><h1>${esc(c.titulo)}</h1>${c.epigrafe ? `<p class="cv-epi">${esc(c.epigrafe)}</p>` : ''}</header><article class="cv-corpo">${obj}${c.html}${ferr}${marcar}${nav}</article>`;
+      const corpo = `${CSS}<header class="lab-cab"><p class="lab-cab-tipo">${esc(c.parte)} · item ${c.numero} de ${C.caps.length}</p><h1>${esc(c.titulo)}</h1>${c.epigrafe ? `<p class="cv-epi">${esc(c.epigrafe)}</p>` : ''}</header><article class="cv-corpo">${VIDEO.player(videoaulas, C.slug, c, base, esc)}${obj}${c.html}${ferr}${marcar}${nav}</article>`;
       pagina(res, { titulo: `${c.titulo} — Curso de ${C.nome.toLowerCase()} | Musique`, descricao: c.resumo, caminho: `${base}/${c.slug}`, corpo, trilha: [['Cursos', '/music/cursos'], [C.nome, base], [c.titulo]] });
     });
   });

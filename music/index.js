@@ -112,7 +112,7 @@ function montar(app, injected = {}) {
   // e professor, sobre um núcleo único com grafia. Registrado ANTES das
   // páginas gerais para que as rotas dele não sejam engolidas.
   require('./laboratorio').montar(app, { requireUsuario: sessaoDoModulo.requireUsuario, opcional: sessaoDoModulo.opcional,
-    ehDocente, buscarContaPorEmail, buscarContaPorId });
+    ehDocente, buscarContaPorEmail, buscarContaPorId, videoaulas: academiaVillela.videoaulas });
   // Tocar junto tem captura e interface próprias; compartilha a identidade
   // do Musique e os mecanismos de exportação/exclusão do Laboratório.
   require('./tocar').montar(app, { requireUsuario: sessaoDoModulo.requireUsuario, opcional: sessaoDoModulo.opcional });

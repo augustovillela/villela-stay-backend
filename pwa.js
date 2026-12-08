@@ -145,6 +145,7 @@ self.addEventListener('fetch', (e) => {
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;                // CDN/externos: rede direta
   if (url.pathname.indexOf('/api') !== -1) return;           // API: dados sempre frescos, sem cache
+  if (url.pathname.endsWith('/video')) return;               // videoaula (link que expira, pedido por trechos): sem cache
   // HTML de navegacao NUNCA e guardado: pagina em cache faz o app instalado
   // continuar exibindo o layout antigo depois de um deploy. O cache existe so
   // para o modo offline, e para isso basta a copia da tela inicial (abaixo).

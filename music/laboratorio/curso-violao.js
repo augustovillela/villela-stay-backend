@@ -3,6 +3,7 @@
 // dados\music\colecao\gerar_curso_instrumento.py (capítulos com figuras já em SVG).
 const fs = require('fs');
 const path = require('path');
+const VIDEO = require('./videoaulas');
 
 const ARQ = path.join(__dirname, 'curso-violao-conteudo.json');
 const PDF = path.join(__dirname, '..', '..', 'output', 'pdf', 'livro-violao-colecao.pdf');
@@ -39,8 +40,9 @@ const CSS = `<style>
 .cv-obj li{margin:.3rem 0}.cv-epi{font-style:italic;opacity:.85}
 </style>`;
 
-function registrar(app, { opcional, pagina, esc }) {
+function registrar(app, { opcional, pagina, esc, videoaulas }) {
   const base = '/music/curso-violao';
+  VIDEO.registrarRota(app, { opcional, fonte: videoaulas, curso: 'violao', base, capitulos: CAPS });
   const resumoPartes = () => partes.map((p) => `<section class="curso-nivel"><div class="curso-nivel-cab"><div><h2>${esc(p.nome)}</h2></div><span>${p.capitulos.length} capítulos</span></div><ol class="cv-lista">${p.capitulos.map((n) => { const c = CAPS[n - 1]; return `<li><a data-curso-slug="${esc(c.slug)}" href="${base}/${esc(c.slug)}">${c.numero}. ${esc(c.titulo)}</a><br><small>${esc(c.resumo)}</small></li>`; }).join('')}</ol></section>`).join('');
 
   app.get(`${base}.json`, opcional, (req, res) => {
@@ -64,7 +66,7 @@ function registrar(app, { opcional, pagina, esc }) {
     const nav = `<nav class="cv-nav">${ant ? `<a class="btn sec" href="${base}/${esc(ant.slug)}">← ${esc(ant.titulo)}</a>` : '<span></span>'}${prox ? `<a class="btn" href="${base}/${esc(prox.slug)}">${esc(prox.titulo)} →</a>` : `<a class="btn" href="${base}">Voltar ao curso</a>`}</nav>`;
     const marcar = `<p><button type="button" class="btn" id="cv-concluir" data-slug="${esc(c.slug)}">Marcar capítulo como concluído</button> <span id="cv-estado"></span></p>
 <script>(function(){var b=document.getElementById('cv-concluir'),e=document.getElementById('cv-estado'),k='curso-violao-concluidas';function ler(){try{return JSON.parse(localStorage.getItem(k)||'[]')}catch(x){return[]}}function mostra(){e.textContent=ler().indexOf(b.dataset.slug)>=0?'✓ concluído':'';}b.onclick=function(){var d=ler(),i=d.indexOf(b.dataset.slug);if(i>=0)d.splice(i,1);else d.push(b.dataset.slug);try{localStorage.setItem(k,JSON.stringify(d))}catch(x){}mostra();};mostra();})();</script>`;
-    const corpo = `${CSS}<header class="lab-cab"><p class="lab-cab-tipo">${esc(c.parte)} · capítulo ${c.numero} de ${CAPS.length}</p><h1>${esc(c.titulo)}</h1>${c.epigrafe ? `<p class="cv-epi">${esc(c.epigrafe)}</p>` : ''}</header><article class="cv-corpo">${obj}${c.html}${ferr}${marcar}${nav}</article>`;
+    const corpo = `${CSS}<header class="lab-cab"><p class="lab-cab-tipo">${esc(c.parte)} · capítulo ${c.numero} de ${CAPS.length}</p><h1>${esc(c.titulo)}</h1>${c.epigrafe ? `<p class="cv-epi">${esc(c.epigrafe)}</p>` : ''}</header><article class="cv-corpo">${VIDEO.player(videoaulas, 'violao', c, base, esc)}${obj}${c.html}${ferr}${marcar}${nav}</article>`;
     pagina(res, { titulo: `${c.titulo} — Curso de violão | Musique`, descricao: c.resumo, caminho: `${base}/${c.slug}`, corpo, trilha: [['Cursos', '/music/cursos'], ['Violão', base], [c.titulo]] });
   });
 }
