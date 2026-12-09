@@ -575,6 +575,21 @@ function importar_(produto, dados = {}, opcoes = {}) {
       }
       // ADR-0019: o bloco por percurso só anda dentro do MESMO curso (a fronteira do ADR-0018), e o percurso que importa tem de
       // ser um dos blocos: é dele que sai o treino. Slug torto não vira bloco que nunca tem questão.
+      // bloco por raiz do programa: bloco que não é raiz, ou cota que não é filha de um bloco, viraria vaga sem questão
+      const porRaiz = normalizarRegra(e.regra_pontuacao);
+      if (porRaiz.bloco_por === 'raiz') {
+        const lista = escopo.versao ? itens(escopo) : [], paiDe = new Map(lista.map(i => [i.codigo, i.pai || '']));
+        for (const b of Object.keys(porRaiz.formato.blocos)) if (paiDe.get(b) !== '') throw erro(`escopo.regra_pontuacao.formato: "${b}" não é raiz do programa deste percurso.`);
+        if (porRaiz.cotas) {
+          const soma = {};
+          for (const [cod, n] of Object.entries(porRaiz.cotas)) {
+            const b = paiDe.get(cod);
+            if (!Object.prototype.hasOwnProperty.call(porRaiz.formato.blocos, b || '')) throw erro(`escopo.regra_pontuacao.cotas: "${cod}" não é disciplina de nenhum bloco do formato.`);
+            soma[b] = (soma[b] || 0) + n;
+          }
+          for (const [b, n] of Object.entries(porRaiz.formato.blocos)) if (soma[b] !== n) throw erro(`escopo.regra_pontuacao.cotas: o bloco ${b} pede ${n} questões e as cotas somam ${soma[b] || 0}.`);
+        }
+      }
       const be = normalizarRegra(e.regra_pontuacao).blocos_escopos;
       if (be) {
         const slugs = Object.values(be);

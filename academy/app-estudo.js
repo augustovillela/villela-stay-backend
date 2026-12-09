@@ -2798,6 +2798,7 @@
         if (x && c.rotulo) t.push('para ' + c.rotulo + ': ' + x);
       });
       if (r.bloco_por === 'disciplina') t.push('questões repartidas por disciplina');
+      if (r.bloco_por === 'raiz' && r.cotas) t.push('no simulado, cada disciplina entra com o número de questões do edital');
       if (r.bloco_por === 'escopo') t.push('no simulado, cada bloco sai do seu percurso neste curso, e a resposta conta no percurso de onde a questão veio');
       if (!t.length) t.push('1 ponto por acerto, sem desconto');
       else if (!desconta) t.splice(v !== 1 ? 1 : 0, 0, 'sem desconto por erro');

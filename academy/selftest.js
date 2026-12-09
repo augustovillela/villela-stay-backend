@@ -2897,6 +2897,7 @@ async function main() {
   await require('./estudo/testes-trava-entre-cursos').rodar({ t, req });
   // ================= MÉDIA PONDERADA E BLOCO POR PERCURSO (ADR-0019): o simulado do TRF-3 no formato do edital ===============
   await require('./estudo/testes-media-ponderada').rodar({ t, req });
+  await require('./estudo/testes-bloco-raiz').rodar({ t, req });
   // ================= TRILHA INICIAL (ADR-0020): o aluno novo começa pelo método declarado no percurso; quem já estudou não muda de caminho ===============
   await require('./estudo/testes-trilha-inicial').rodar({ t, req });
   // ================= TIPO DO ERRO (piloto de método do TRF-3, 20/11/2026): classificar o erro, erros por tipo no painel, semáforo com a régua existente ===============

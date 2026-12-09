@@ -61,7 +61,7 @@ function normalizarRegra(r) {
     // de que campo da questão sai o bloco desta regra: 'bloco' (o usual), 'disciplina' (prova repartida por
     // disciplina, como o ENAM: 16 de Constitucional, 10 de Administrativo...) ou 'escopo' (cada bloco é um percurso do
     // MESMO curso: ADR-0019). Quem lê é a montagem da prova (aluno.js).
-    bloco_por: r.bloco_por === 'disciplina' || r.bloco_por === 'escopo' ? r.bloco_por : 'bloco',
+    bloco_por: r.bloco_por === 'disciplina' || r.bloco_por === 'escopo' || r.bloco_por === 'raiz' ? r.bloco_por : 'bloco',
     // o nome da linha geral quando há linhas a mais (`aprovacao.rotulo`; ex.: "ampla concorrência")
     rotulo_geral: String((r.aprovacao && r.aprovacao.rotulo) || '').trim().slice(0, 160),
     // LINHAS DE CORTE A MAIS, mostradas ao lado da geral, que NUNCA decidem o `aprovado`: o corte de quem concorre
@@ -73,6 +73,13 @@ function normalizarRegra(r) {
   };
   if (regra.valor_certa <= 0) throw new Error('regra de pontuação: valor_certa deve ser positivo.');
   if (regra.bloco_por === 'escopo') regra.blocos_escopos = normalizarBlocosEscopos(r.blocos_escopos, regra.formato);
+  // BLOCO POR RAIZ DO PROGRAMA: o bloco é a raiz do item a que a questão se liga NESTE percurso (a questão é uma linha
+  // só, compartilhada com outros cursos, e o nome do bloco deste edital não pode morar nela). `cotas` é opcional: quantas
+  // questões o edital dá a cada disciplina (filho direto da raiz).
+  if (regra.bloco_por === 'raiz') {
+    if (!regra.formato || !Object.keys(regra.formato.blocos).length) throw new Error('regra de pontuação: bloco_por "raiz" exige formato com os blocos (as raízes do programa).');
+    regra.cotas = normalizarCotas(r.cotas);
+  } else if (r.cotas != null) throw new Error('regra de pontuação: cotas só existe com bloco_por "raiz".');
   if (r.modo === 'media_ponderada') normalizarMedia(regra, r);
   else {
     if (r.modo != null && r.modo !== '' && r.modo !== 'soma') throw new Error('regra de pontuação: modo deve ser soma ou media_ponderada.');
@@ -128,6 +135,18 @@ function normalizarBlocosEscopos(m, formato) {
   });
   return r;
 }
+// { "<código da disciplina no programa>": questões } — que o código existe e a soma bate com o bloco, a importação confere
+function normalizarCotas(m) {
+  if (m == null) return null;
+  if (typeof m !== 'object' || Array.isArray(m) || !Object.keys(m).length) throw new Error('regra de pontuação: cotas deve ser um objeto { "<disciplina>": questões }.');
+  var r = {};
+  Object.keys(m).forEach(function (k) {
+    var n = num(m[k], 0);
+    if (!(n > 0) || Math.floor(n) !== n) throw new Error('regra de pontuação: a cota de ' + k + ' deve ser um inteiro positivo.');
+    r[k] = n;
+  });
+  return r;
+}
 // [{ rotulo, min_pct?, min_pontos? }] — cada linha precisa de nome e de número; sem a linha geral não há linha a mais
 function normalizarCortes(lista, temGeral) {
   if (lista == null) return [];
@@ -153,6 +172,7 @@ function normalizarRaizes(m) {
     if (sub.regras_por_raiz != null) throw new Error('regra de pontuação: a regra da raiz ' + k + ' não pode ter regras_por_raiz (uma camada só).');
     // a regra da raiz passa pelas mesmas travas; o bloco por percurso (ADR-0019) é só da regra do percurso
     if (normalizarRegra(sub).bloco_por === 'escopo') throw new Error('regra de pontuação: a regra da raiz ' + k + ' não pode ter bloco_por "escopo".');
+    if (normalizarRegra(sub).bloco_por === 'raiz') throw new Error('regra de pontuação: a regra da raiz ' + k + ' não pode ter bloco_por "raiz".');
     return String(k);
   });
 }

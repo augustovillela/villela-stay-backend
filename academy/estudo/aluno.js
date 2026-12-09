@@ -876,6 +876,28 @@ function raizesDasQuestoes(escopo) {
   });
 }
 const daRaiz = (raizes, qid, raiz) => (raizes.get(qid) || []).includes(raiz);
+// BLOCO POR RAIZ (`bloco_por: 'raiz'`): onde cada questão cai neste percurso — o bloco (raiz do programa que está no
+// formato) e a disciplina (filho direto dela). Questão ligada a dois lugares vale pelo primeiro na ordem do programa;
+// a que só se liga a raiz fora do formato (método de estudo) não entra no simulado.
+function lugaresDasQuestoes(escopo, blocos) {
+  const lista = R.itens(escopo), pai = new Map(lista.map(i => [i.codigo, i.pai || ''])), ordem = new Map(lista.map((i, k) => [i.codigo, k]));
+  const lugarDe = (cod) => { let c = cod, filho = '', k = 0; while (pai.get(c) && k++ < 50) { filho = c; c = pai.get(c); } return blocos.includes(c) ? { bloco: c, cota: filho, k: ordem.get(filho || c) } : null; };
+  const doComp = new Map();
+  for (const v of R.vinculos(escopo.id)) { if (!doComp.has(v.competencia_codigo)) doComp.set(v.competencia_codigo, []); doComp.get(v.competencia_codigo).push(v.item_codigo); }
+  const diretos = new Map(), comps = new Map();
+  for (const v of db.prepare('SELECT questao_id q, alvo, codigo FROM est_questao_vinculos WHERE escopo_id = ?').all(escopo.id)) {
+    const m = v.alvo === 'item' ? diretos : comps;
+    if (!m.has(v.q)) m.set(v.q, []);
+    m.get(v.q).push(v.codigo);
+  }
+  const r = new Map();
+  for (const q of new Set([...diretos.keys(), ...comps.keys()])) {
+    const itensQ = diretos.has(q) ? diretos.get(q) : comps.get(q).flatMap(k => doComp.get(k) || []);
+    const l = itensQ.map(lugarDe).filter(Boolean).sort((a, b) => a.k - b.k)[0];
+    if (l) r.set(q, { bloco: l.bloco, cota: l.cota });
+  }
+  return r;
+}
 // de que campo da questão sai o bloco na regra da prova (`bloco_por`: o ENAM reparte por disciplina)
 const blocoDe = (q, porDisciplina) => porDisciplina ? q.disciplina || q.bloco || '' : q.bloco || q.disciplina || '';
 // as provas com regra própria que este percurso oferece, para a tela "Montar a prova"
@@ -967,6 +989,11 @@ function iniciarTentativa(usuario, produto, slugEscopo, { modo = 'treino', compe
     if (modo === 'simulado' && !filtro.size) elegiveis = elegiveis.concat(questoesDosOutrosBlocos(c, regraNormal, eixo).filter(x => !proprias.has(x.q.id)));
     elegiveis = elegiveis.filter(x => !fora.has(x.q.id));
   }
+  const porRaiz = regraNormal.bloco_por === 'raiz';
+  if (porRaiz) {
+    const lugares = lugaresDasQuestoes(c.escopo, Object.keys(regraNormal.formato.blocos));
+    elegiveis = elegiveis.map(x => ({ ...x, ...(lugares.get(x.q.id) || { bloco: '', cota: '' }) }));
+  }
   const pedido = Math.min(200, Math.max(1, Math.round(Number(n) || 10)));
   const opcoes = ['reduzir a prova (aceitar_menos)', 'ampliar as competências'].concat(banco.temFiltroDeEixos(eixo) ? ['tirar o filtro de banca, órgão ou período'] : []);
   // SIMULADO NO FORMATO DO EDITAL (auditoria de 11/10/2026): sem matéria escolhida, o simulado segue a proporção dos
@@ -976,11 +1003,17 @@ function iniciarTentativa(usuario, produto, slugEscopo, { modo = 'treino', compe
   // (banco sem o campo `bloco` nas questões — nenhuma cai em bloco da regra — não tem como repartir: sai o sorteio
   // geral, e o resultado dirá "fora do formato do edital")
   // (na regra da raiz com `bloco_por: 'disciplina'`, o bloco é a disciplina da questão — o quadro do ENAM)
-  const pd = porDisc(regraProva), blocoNaProva = (x) => porPercurso ? x.bloco : pd ? x.q.disciplina || '' : x.q.bloco || '';
+  const pd = porDisc(regraProva), blocoNaProva = (x) => porPercurso || porRaiz ? x.bloco : pd ? x.q.disciplina || '' : x.q.bloco || '';
   let fmt = modo === 'simulado' && !filtro.size ? blocosSeguros(regraProva) : null;
   if (fmt && !elegiveis.some(x => fmt.blocos.some(b => b.bloco === blocoNaProva(x)))) fmt = null;
-  const partes = fmt ? pontuacao.repartirPorBloco(pedido, fmt.blocos).map(p => ({ ...p, lista: elegiveis.filter(x => blocoNaProva(x) === p.bloco) })) : null;
-  const faltas = partes ? partes.filter(p => p.lista.length < p.questoes).map(p => ({ bloco: p.bloco, pedidas: p.questoes, elegiveis: p.lista.length })) : [];
+  const porBloco = fmt ? pontuacao.repartirPorBloco(pedido, fmt.blocos) : null;
+  // com `cotas`, cada bloco ainda se reparte pelas disciplinas do edital (cada parte é um sorteio)
+  const paiDoItem = porRaiz && regraNormal.cotas ? new Map(R.itens(c.escopo).map(i => [i.codigo, i.pai || ''])) : null;
+  const partes = porBloco ? porBloco.flatMap(p => {
+    const cotas = paiDoItem ? Object.entries(regraNormal.cotas).filter(([cod]) => paiDoItem.get(cod) === p.bloco) : [];
+    return cotas.length ? pontuacao.repartirPorBloco(p.questoes, cotas.map(([cod, peso]) => ({ bloco: cod, peso }))).map(q => ({ bloco: p.bloco, cota: q.bloco, questoes: q.questoes })) : [p];
+  }).map(p => ({ ...p, lista: elegiveis.filter(x => blocoNaProva(x) === p.bloco && (!p.cota || x.cota === p.cota)) })) : null;
+  const faltas = partes ? partes.filter(p => p.lista.length < p.questoes).map(p => ({ bloco: p.cota || p.bloco, pedidas: p.questoes, elegiveis: p.lista.length })) : [];
   // faltou questão: a lacuna é dita, nunca preenchida com repetição ou filtro afrouxado em silêncio
   if (partes && faltas.length && !aceitar_menos) {
     const e = erro('Faltam questões para montar o simulado no formato do edital: ' + faltas.map(f => `no bloco ${f.bloco} há ${f.elegiveis} questão(ões) elegível(is) para ${f.pedidas} pedida(s)`).join('; ') + '.', 409);
@@ -1017,11 +1050,10 @@ function iniciarTentativa(usuario, produto, slugEscopo, { modo = 'treino', compe
     return r;
   };
   const sortear = modo === 'simulado' ? sortearSimulado : sortearTreino;
-  const escolhidas = partes ? partes.flatMap(p => sortear(p.lista, id + ':' + p.bloco, p.questoes)) : sortear(elegiveis, id, pedido);
+  const escolhidas = partes ? partes.flatMap((p, parte) => sortear(p.lista, id + ':' + (p.cota || p.bloco), p.questoes).map(x => ({ ...x, parte }))) : sortear(elegiveis, id, pedido);
   if (!escolhidas.length) throw erro('Não há questões disponíveis para esta prova.', 409);
   // a prova por blocos sai na ordem dos blocos do edital; dentro disso, questões do mesmo texto-base ficam juntas
-  const ordemBloco = partes ? new Map(partes.map((p, i) => [p.bloco, i])) : null;
-  const ordem = [...escolhidas].sort((a, b) => (ordemBloco ? ordemBloco.get(blocoNaProva(a)) - ordemBloco.get(blocoNaProva(b)) : 0) || (a.q.grupo || '~').localeCompare(b.q.grupo || '~'));
+  const ordem = [...escolhidas].sort((a, b) => (partes ? a.parte - b.parte : 0) || (a.q.grupo || '~').localeCompare(b.q.grupo || '~'));
   // sem raiz pedida: prova que saiu SÓ com questões de uma raiz com regra própria (o aluno escolheu uma matéria do
   // ENAM, por exemplo) é corrigida pela regra dessa raiz — a do percurso cobraria blocos que ela não tem
   let raizDaProva = raizPedida;
@@ -1034,10 +1066,10 @@ function iniciarTentativa(usuario, produto, slugEscopo, { modo = 'treino', compe
   const inicio = new Date();
   const congelado = {
     modo, duracao_min: duracao, regra: regraProva || {}, escopo_versao: c.escopo.versao, filtro: eixo, ...(raizDaProva ? { raiz: raizDaProva } : {}),
-    por_bloco: partes ? partes.map(p => ({ bloco: p.bloco, pedidas: p.questoes, questoes: Math.min(p.questoes, p.lista.length) })) : null,
+    por_bloco: porBloco ? porBloco.map(b => ({ bloco: b.bloco, pedidas: b.questoes, questoes: partes.filter(p => p.bloco === b.bloco).reduce((n, p) => n + Math.min(p.questoes, p.lista.length), 0) })) : null,
     // o bloco da pontuação é o campo `bloco` da questão; sem ele, a disciplina serve de bloco
     // (`escopo_id` só na questão de outro percurso: a evidência dela é de lá, onde as competências dela moram)
-    itens: ordem.map(x => ({ id: x.q.id, versao: x.q.versao, gabarito: banco.gabaritoDe(x.q), bloco: percursoFinal ? x.bloco : blocoDe(x.q, pdFinal), ...(x.escopo ? { escopo_id: x.escopo.id } : {}), competencias: x.comps, publico: banco.paraAluno(x.q, id) })),
+    itens: ordem.map(x => ({ id: x.q.id, versao: x.q.versao, gabarito: banco.gabaritoDe(x.q), bloco: percursoFinal ? x.bloco : (porRaiz && x.bloco) || blocoDe(x.q, pdFinal), ...(x.escopo ? { escopo_id: x.escopo.id } : {}), competencias: x.comps, publico: banco.paraAluno(x.q, id) })),
   };
   db.prepare(`INSERT INTO est_tentativas (id, user_id, escopo_id, modo, congelado, inicio_em, prazo_em) VALUES (?, ?, ?, ?, ?, ?, ?)`)
     .run(id, usuario.id, c.escopo.id, modo, j.str(congelado), inicio.toISOString(), new Date(inicio.getTime() + duracao * 60e3).toISOString());
