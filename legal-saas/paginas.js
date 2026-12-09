@@ -292,7 +292,7 @@ function landingHTML() {
       <p class="sub">Enterprise, migração ou dúvidas — deixe seu contato.</p>
       <form class="form" id="lead">
         <input id="l-nome" placeholder="Seu nome" required><input id="l-esc" placeholder="Escritório">
-        <input id="l-email" type="email" placeholder="E-mail" required><input id="l-tel" placeholder="Telefone/WhatsApp">
+        <input id="l-email" type="email" placeholder="E-mail" required><input id="l-tel" type="tel" inputmode="tel" minlength="10" placeholder="WhatsApp com DDD" required>
         <textarea id="l-msg" rows="3" placeholder="Como podemos ajudar?"></textarea>
         <button class="btn" type="submit">Enviar</button><p id="l-msg2" class="sub" style="margin:8px 0 0"></p>
       </form></div></div>
@@ -302,7 +302,8 @@ function landingHTML() {
       <script>document.getElementById('lead').onsubmit=async e=>{e.preventDefault();const m=document.getElementById('l-msg2');
         const r=await fetch('/juridico/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({
           nome:l_nome.value,escritorio:l_esc.value,email:l_email.value,telefone:l_tel.value,mensagem:l_msg.value})});
-        m.textContent=r.ok?'✅ Recebido! Entraremos em contato.':'Erro ao enviar.';if(r.ok)document.getElementById('lead').reset();};
+        const j=await r.json().catch(()=>({}));
+        m.textContent=r.ok?'✅ Recebido! Entraremos em contato.':(j.erro||'Erro ao enviar.');if(r.ok)document.getElementById('lead').reset();};
       </script></div></footer></body></html>`;
 }
 
@@ -551,8 +552,14 @@ function registrarPaginas(app, { jwtSecret, enviarEmail, notificar }) {
 
   // lead da landing
   app.post('/juridico/api/lead', h(async (req, res) => {
-    const id = repo.Leads.criar(req.body || {});
-    if (notificar) notificar(avisos.novoLead(req.body || {})).catch(() => {});
+    // sem e-mail E telefone não há como responder: recusa em vez de gerar alerta inútil (09/12/2026)
+    const b = req.body || {};
+    const email = String(b.email || '').trim();
+    const digitos = String(b.telefone || '').replace(/\D/g, '');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) throw new Error('Informe um e-mail válido.');
+    if (digitos.length < 10 || digitos.length > 13) throw new Error('Informe o WhatsApp com DDD, por exemplo (61) 99999-9999.');
+    const id = repo.Leads.criar(b);
+    if (notificar) notificar(avisos.novoLead(b)).catch(() => {});
     res.json({ ok: true, id });
   }));
 

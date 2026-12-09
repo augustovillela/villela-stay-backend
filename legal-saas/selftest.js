@@ -447,8 +447,17 @@ async function rodar() {
     assert.equal((await req('POST', '/juridico/api/login', { corpo: { email: 'dra@beta.br', senha: 'SenhaForte1' } })).st, 429);
   });
   await t('lead da landing é registrado', async () => {
-    await req('POST', '/juridico/api/lead', { corpo: { nome: 'Lead X', escritorio: 'Escr X', email: 'x@x.br' } });
+    const ok = await req('POST', '/juridico/api/lead', { corpo: { nome: 'Lead X', escritorio: 'Escr X', email: 'x@x.br', telefone: '(61) 99999-0000' } });
+    assert.equal(ok.st, 200);
     assert.ok((await req('GET', '/staff/api/legal-saas/leads')).json.leads.some(l => l.email === 'x@x.br'));
+  });
+  await t('lead sem e-mail ou sem WhatsApp é recusado e não gera registro nem alerta', async () => {
+    const antes = (await req('GET', '/staff/api/legal-saas/leads')).json.leads.length;
+    for (const corpo of [{ nome: 'Sem contato' }, { nome: 'S', email: 'a@b.br' }, { nome: 'S', telefone: '61999990000' },
+      { nome: 'S', email: 'nao-e-email', telefone: '61999990000' }, { nome: 'S', email: 'a@b.br', telefone: '123' }]) {
+      assert.equal((await req('POST', '/juridico/api/lead', { corpo })).st, 400, JSON.stringify(corpo));
+    }
+    assert.equal((await req('GET', '/staff/api/legal-saas/leads')).json.leads.length, antes);
   });
   await t('cortesia: cria sem cobrança, revogada segue na lista e reativa', async () => {
     assert.equal((await req('POST', '/staff/api/legal-saas/cortesia', { user: 'op', corpo: { email: 'c@cortesia.br' } })).st, 403);
