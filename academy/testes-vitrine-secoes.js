@@ -120,7 +120,8 @@ async function rodar({ t, req }) {
   const lista = (html) => JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]).mainEntity;
 
   try {
-    const oab = criar('Seções: Exame de Ordem (OAB)', ['direito', 'concursos-publicos']);
+    // preparatório: Concursos é a 1ª área (com Direito como 1ª ele iria para a seção "Direito por disciplina")
+    const oab = criar('Seções: Exame de Ordem (OAB)', ['concursos-publicos', 'direito']);
     const ouvido = criar('Seções: Ouvido', ['desenvolvimento-pessoal', 'musica']);
     const juridica = criar('Seções: IA Jurídica', ['direito', 'inteligencia-artificial']);
 
