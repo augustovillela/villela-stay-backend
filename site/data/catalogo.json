@@ -1,5 +1,5 @@
 {
-  "coletadoEm": "2026-12-08T22:57:26.471Z",
+  "coletadoEm": "2026-12-12T04:10:56.724Z",
   "livros": [
     {
       "slug": "bandolim-brasileiro-do-zero-ao-avancado",
@@ -400,8 +400,8 @@
     {
       "slug": "curso-preparatorio-para-analista-da-defensoria-publica-do-df-direito",
       "titulo": "Curso Preparatório para Analista da Defensoria Pública do DF (Direito)",
-      "resumo": "Analista da Defensoria Pública do DF (Direito), Edital 1/2026: 34 aulas próprias sobre a DPDF, o DF e a discursiva, 2.141 questões de cinco alternativas e 350 aulas com vídeo reunidas de outros cursos. Prova em 21/02/2027. Acesso por 1 ano.",
-      "capa": "https://academia.villelastay.com.br/academy/capa/l82S_ynCC9gw?v=mouf2KD9Y0R2",
+      "resumo": "Analista da Defensoria Pública do DF (Direito), Edital 1/2026: 384 videoaulas (34 próprias sobre a DPDF, o DF e a discursiva) e 2.141 questões de cinco alternativas. Prova em 21/02/2027. Acesso por 1 ano.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/l82S_ynCC9gw?v=Usd5SP5eggWy",
       "preco": 14900,
       "url": "https://academia.villelastay.com.br/academy/cursos/curso-preparatorio-para-analista-da-defensoria-publica-do-df-direito"
     },
@@ -478,6 +478,126 @@
       "url": "https://academia.villelastay.com.br/academy/cursos/curso-preparatorio-para-procurador-federal-pgf"
     },
     {
+      "slug": "direito-agrario",
+      "titulo": "Direito Agrário",
+      "resumo": "Direito Agrário em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/cWcYW2DRvOvB?v=avsxxzptT3cM",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/direito-agrario"
+    },
+    {
+      "slug": "direito-digital",
+      "titulo": "Direito Digital",
+      "resumo": "Direito Digital em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/EUif2u1mmAYj?v=afSU4boM2ZxH",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/direito-digital"
+    },
+    {
+      "slug": "direito-do-consumidor",
+      "titulo": "Direito do Consumidor",
+      "resumo": "Direito do Consumidor em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/uxbgMO5AyYjH?v=DyuFKv11ppbM",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/direito-do-consumidor"
+    },
+    {
+      "slug": "direito-economico",
+      "titulo": "Direito Econômico",
+      "resumo": "Direito Econômico em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/7PwV-1wO8XWu?v=HzFU35rbxe6G",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/direito-economico"
+    },
+    {
+      "slug": "direito-eleitoral",
+      "titulo": "Direito Eleitoral",
+      "resumo": "Direito Eleitoral em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/viehT6Hu_gYN?v=trljLamJD4CA",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/direito-eleitoral"
+    },
+    {
+      "slug": "direito-esportivo",
+      "titulo": "Direito Esportivo",
+      "resumo": "Direito Esportivo em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/7qdeSaQVAwMO?v=tDjg3uXGALPz",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/direito-esportivo"
+    },
+    {
+      "slug": "direito-financeiro",
+      "titulo": "Direito Financeiro",
+      "resumo": "Direito Financeiro em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/qJ5sRrc-H9cQ?v=Zia96UJhlD5M",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/direito-financeiro"
+    },
+    {
+      "slug": "direito-institucional",
+      "titulo": "Direito Institucional",
+      "resumo": "Direito Institucional em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/UI64nrvupxXj?v=tVuYvyvKo87E",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/direito-institucional"
+    },
+    {
+      "slug": "direito-notarial-e-registral",
+      "titulo": "Direito Notarial e Registral",
+      "resumo": "Direito Notarial e Registral em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/hto-BwI93fMt?v=TzwYywy36Rrp",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/direito-notarial-e-registral"
+    },
+    {
+      "slug": "direito-portuario-e-maritimo",
+      "titulo": "Direito Portuário e Marítimo",
+      "resumo": "Direito Portuário e Marítimo em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/NZ9iz-SvTlzh?v=j_2AC-TzD-Et",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/direito-portuario-e-maritimo"
+    },
+    {
+      "slug": "direito-processual-do-trabalho",
+      "titulo": "Direito Processual do Trabalho",
+      "resumo": "Direito Processual do Trabalho em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/1bSKvjLjVXiu?v=PSujkz1zjc0u",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/direito-processual-do-trabalho"
+    },
+    {
+      "slug": "direito-urbanistico-e-imobiliario",
+      "titulo": "Direito Urbanístico e Imobiliário",
+      "resumo": "Direito Urbanístico e Imobiliário em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/jbd7WvVhe-pu?v=BBuSQWuW7b7h",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/direito-urbanistico-e-imobiliario"
+    },
+    {
+      "slug": "direitos-humanos",
+      "titulo": "Direitos Humanos",
+      "resumo": "Direitos Humanos em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/RUWpE9xxJ3dc?v=khNlXMWGr8wY",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/direitos-humanos"
+    },
+    {
+      "slug": "estatuto-da-crianca-e-do-adolescente-eca",
+      "titulo": "Estatuto da Criança e do Adolescente (ECA)",
+      "resumo": "Estatuto da Criança e do Adolescente (ECA) em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/3gRAqdbmmHAF?v=xQvHTrCbSn-f",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/estatuto-da-crianca-e-do-adolescente-eca"
+    },
+    {
+      "slug": "teoria-do-direito",
+      "titulo": "Teoria do Direito",
+      "resumo": "Teoria do Direito em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/RvkEyDeRZSHW?v=zG4CAigvf1fN",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/teoria-do-direito"
+    },
+    {
       "slug": "chatgpt-ai-na-pratica",
       "titulo": "ChatGPT AI na Prática",
       "resumo": "22 aulas em vídeo, com artigo e apresentação de cada uma: do prompt que funciona ao ChatGPT operando a sua empresa por Codex, agentes e automações. Baseado no livro ChatGPT AI na Prática, com os casos reais da Villela Stay.",
@@ -544,7 +664,7 @@
     {
       "slug": "teoria-musical-do-zero-ao-avancado",
       "titulo": "Teoria Musical: do Zero ao Avançado",
-      "resumo": "Curso completo de teoria musical: teoria completa para qualquer instrumento, em 52 capítulos com exercícios e plano de prática.",
+      "resumo": "Curso completo de teoria musical: teoria completa para qualquer instrumento, em 52 capítulos com videoaula, exercícios e plano de prática.",
       "capa": "https://academia.villelastay.com.br/academy/capa/upFc4Kmfflbb?v=kJGfV6Dm8dky",
       "preco": 14700,
       "url": "https://academia.villelastay.com.br/academy/cursos/teoria-musical-do-zero-ao-avancado"
@@ -555,13 +675,12 @@
       "resumo": "Curso para quem quer aprender música de verdade e não sabe por onde começar — ou acha que 'não tem ouvido'. 36 aulas curtas (cerca de 100 minutos de vídeo ao todo) e 26 exercícios corrigidos, sem instrumento obrigatório: voz e palmas bastam. O vídeo explica; o treino acontece no exercício, que a pla",
       "capa": "https://academia.villelastay.com.br/academy/capa/GuKBM6sZNPRv?v=_nbF-oheBTqB",
       "preco": 9700,
-      "emBreve": true,
       "url": "https://academia.villelastay.com.br/academy/cursos/ouvido-de-musico-a-base-que-serve-para-qualquer-instrumento"
     },
     {
       "slug": "bandolim-brasileiro-do-zero-ao-avancado",
       "titulo": "Bandolim Brasileiro: do Zero ao Avançado",
-      "resumo": "Curso completo de bandolim brasileiro: do primeiro passo ao repertório, em 42 capítulos com exercícios e plano de prática.",
+      "resumo": "Curso completo de bandolim brasileiro: do primeiro passo ao repertório, em 42 capítulos com videoaula, exercícios e plano de prática.",
       "capa": "https://academia.villelastay.com.br/academy/capa/3rGztETHAmFR?v=mIfa3JujhzlX",
       "preco": 14700,
       "url": "https://academia.villelastay.com.br/academy/cursos/bandolim-brasileiro-do-zero-ao-avancado"
@@ -569,7 +688,7 @@
     {
       "slug": "bateria-do-zero-ao-avancado",
       "titulo": "Bateria: do Zero ao Avançado",
-      "resumo": "Curso completo de bateria: do primeiro passo ao repertório, em 52 capítulos com exercícios e plano de prática.",
+      "resumo": "Curso completo de bateria: do primeiro passo ao repertório, em 52 capítulos com videoaula, exercícios e plano de prática.",
       "capa": "https://academia.villelastay.com.br/academy/capa/uNl_syK-QXDl?v=GLmNM7y3RdXQ",
       "preco": 14700,
       "url": "https://academia.villelastay.com.br/academy/cursos/bateria-do-zero-ao-avancado"
@@ -577,7 +696,7 @@
     {
       "slug": "cavaquinho-do-zero-ao-avancado",
       "titulo": "Cavaquinho: do Zero ao Avançado",
-      "resumo": "Curso completo de cavaquinho: do primeiro passo ao repertório, em 42 capítulos com exercícios e plano de prática.",
+      "resumo": "Curso completo de cavaquinho: do primeiro passo ao repertório, em 42 capítulos com videoaula, exercícios e plano de prática.",
       "capa": "https://academia.villelastay.com.br/academy/capa/5CoEDJsXY6xv?v=p6W2dSf2inUG",
       "preco": 14700,
       "url": "https://academia.villelastay.com.br/academy/cursos/cavaquinho-do-zero-ao-avancado"
@@ -585,7 +704,7 @@
     {
       "slug": "contrabaixo-eletrico-do-zero-ao-avancado",
       "titulo": "Contrabaixo Elétrico: do Zero ao Avançado",
-      "resumo": "Curso completo de contrabaixo elétrico: do primeiro passo ao repertório, em 48 capítulos com exercícios e plano de prática.",
+      "resumo": "Curso completo de contrabaixo elétrico: do primeiro passo ao repertório, em 48 capítulos com videoaula, exercícios e plano de prática.",
       "capa": "https://academia.villelastay.com.br/academy/capa/MbtrzorA3nCp?v=bSKAfAnisnFt",
       "preco": 14700,
       "url": "https://academia.villelastay.com.br/academy/cursos/contrabaixo-eletrico-do-zero-ao-avancado"
@@ -593,7 +712,7 @@
     {
       "slug": "guitarra-do-zero-ao-avancado",
       "titulo": "Guitarra: do Zero ao Avançado",
-      "resumo": "Curso completo de guitarra: do primeiro passo ao repertório, em 56 capítulos com exercícios e plano de prática.",
+      "resumo": "Curso completo de guitarra: do primeiro passo ao repertório, em 56 capítulos com videoaula, exercícios e plano de prática.",
       "capa": "https://academia.villelastay.com.br/academy/capa/ymQPBVQtX8-i?v=az6yC57as2D3",
       "preco": 14700,
       "url": "https://academia.villelastay.com.br/academy/cursos/guitarra-do-zero-ao-avancado"
@@ -601,7 +720,7 @@
     {
       "slug": "piano-do-zero-ao-avancado",
       "titulo": "Piano: do Zero ao Avançado",
-      "resumo": "Curso completo de piano: do primeiro passo ao repertório, em 50 capítulos com exercícios e plano de prática.",
+      "resumo": "Curso completo de piano: do primeiro passo ao repertório, em 50 capítulos com videoaula, exercícios e plano de prática.",
       "capa": "https://academia.villelastay.com.br/academy/capa/e0DG3hippQdN?v=-W5zA6nKRv8o",
       "preco": 14700,
       "url": "https://academia.villelastay.com.br/academy/cursos/piano-do-zero-ao-avancado"
@@ -609,7 +728,7 @@
     {
       "slug": "ukulele-do-zero-ao-avancado",
       "titulo": "Ukulele: do Zero ao Avançado",
-      "resumo": "Curso completo de ukulele: do primeiro passo ao repertório, em 42 capítulos com exercícios e plano de prática.",
+      "resumo": "Curso completo de ukulele: do primeiro passo ao repertório, em 42 capítulos com videoaula, exercícios e plano de prática.",
       "capa": "https://academia.villelastay.com.br/academy/capa/u7xWK_S6j8fL?v=y1hiXTGfW-ol",
       "preco": 14700,
       "url": "https://academia.villelastay.com.br/academy/cursos/ukulele-do-zero-ao-avancado"
@@ -617,7 +736,7 @@
     {
       "slug": "violao-do-zero-ao-avancado",
       "titulo": "Violão: do Zero ao Avançado",
-      "resumo": "Curso completo de violão: do primeiro acorde ao violão solo, em 58 capítulos com exercícios e plano de prática.",
+      "resumo": "Curso completo de violão: do primeiro acorde ao violão solo, em 58 capítulos com videoaula, exercícios e plano de prática.",
       "capa": "https://academia.villelastay.com.br/academy/capa/cVlkwz77mLGf?v=1lNdW5WJbCrr",
       "preco": 14700,
       "url": "https://academia.villelastay.com.br/academy/cursos/violao-do-zero-ao-avancado"
@@ -749,6 +868,14 @@
       "capa": "https://academia.villelastay.com.br/academy/capa/3o9a3Qr42s_7?v=IT_Ooqqb1Q27",
       "preco": 14900,
       "url": "https://academia.villelastay.com.br/academy/cursos/a-mao-e-o-fogo-formacao-em-gastronomia"
+    },
+    {
+      "slug": "reforce",
+      "titulo": "Reforce",
+      "resumo": "Em construção. Conteúdo ainda sem revisão humana.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/CHm0ZOMIlbIF?v=29OTDjWO7cqu",
+      "preco": 24900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/reforce"
     }
   ]
 }
