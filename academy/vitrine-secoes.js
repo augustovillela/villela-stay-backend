@@ -23,6 +23,8 @@ const SECOES = [
       /ministerio publico|\bpromotor|procurador da republica|procurador do trabalho|\bmp(f|t|u|dft|[a-z]{2})?\b/,
       /\bdefensor/,
     ] },
+  // cursos por DISCIPLINA (Direito do Consumidor, Eleitoral, ECA…): seção própria, logo depois dos preparatórios
+  { area: 'direito', rotulo: 'Direito — cursos por disciplina', curto: 'Direito', por: 'titulo', preferidos: [] },
   { area: 'inteligencia-artificial', curto: 'IA', por: 'slug',
     preferidos: [/^chatgpt/, /^claude-ai-na-pratica(?!-juridica)/, /^google-ai/, /^claude-ai-na-pratica-juridica/, /locador/, /segunda-onda/] },
   { area: 'musica', rotulo: 'Música — Villela Music', curto: 'Música', por: 'slug',
@@ -44,6 +46,9 @@ const SEM_AREA = 'outros';
 
 function areaDe(p) {
   const cats = (p.categorias && p.categorias.length ? p.categorias : [p.categoria]).filter(Boolean);
+  // Disciplina de Direito: tem Direito como área principal (a 1ª) e, no máximo, Concursos junto. Sem esta regra
+  // ela cairia em Concursos, que ganha de Direito; o preparatório (Concursos como 1ª área) continua em Concursos.
+  if (cats[0] === 'direito' && cats.every(c => c === 'direito' || c === 'concursos-publicos')) return 'direito';
   return ESPECIFICIDADE.find(a => cats.includes(a)) || cats[0] || SEM_AREA;
 }
 

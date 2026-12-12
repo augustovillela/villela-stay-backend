@@ -20,7 +20,9 @@ async function rodar({ t, req }) {
   const slugs = (secoes, area) => (secoes.find(x => x.area === area) || { cursos: [] }).cursos.map(x => x.slug);
 
   await t('seções: com duas áreas o curso vai para a mais específica', () => {
-    assert.equal(areaDe(c('a', 'A', ['direito', 'concursos-publicos'])), 'concursos-publicos');
+    assert.equal(areaDe(c('a', 'A', ['concursos-publicos', 'direito'])), 'concursos-publicos', 'preparatório: Concursos é a área principal');
+    assert.equal(areaDe(c('a2', 'A2', ['direito', 'concursos-publicos'])), 'direito', 'disciplina: Direito é a área principal');
+    assert.equal(areaDe(c('a3', 'A3', ['direito'])), 'direito');
     assert.equal(areaDe(c('b', 'B', ['direito', 'inteligencia-artificial'])), 'inteligencia-artificial');
     assert.equal(areaDe(c('d', 'D', ['desenvolvimento-pessoal', 'musica'])), 'musica');
     assert.equal(areaDe(c('e', 'E', ['marketing', 'vendas'])), 'marketing', 'fora das conhecidas vale a principal');
