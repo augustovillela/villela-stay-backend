@@ -54,12 +54,14 @@ const Categorias = {
   // `n` = quantos produtos publicados a categoria tem (o filtro do marketplace
   // mostra o número, e categoria de produtor sem produto continua escondida).
   visiveis() {
+    // Conta o que a VITRINE lista: publicados e "em breve" (pausado). Só 'publicado' fazia o botão da área dizer 9
+    // enquanto a página mostrava 10 (Música com o Ouvido de Músico em breve) — 12/12/2026.
     return db.prepare(`SELECT c.*, (
-        SELECT COUNT(*) FROM products p WHERE p.status = 'publicado'
+        SELECT COUNT(*) FROM products p WHERE p.status IN ('publicado', 'pausado')
           AND (p.categoria = c.slug OR EXISTS (SELECT 1 FROM product_categories pc WHERE pc.product_id = p.id AND pc.slug = c.slug))
       ) AS n FROM categories c
       WHERE c.origem = 'sistema' OR (
-        SELECT COUNT(*) FROM products p WHERE p.status = 'publicado'
+        SELECT COUNT(*) FROM products p WHERE p.status IN ('publicado', 'pausado')
           AND (p.categoria = c.slug OR EXISTS (SELECT 1 FROM product_categories pc WHERE pc.product_id = p.id AND pc.slug = c.slug))
       ) > 0
       ORDER BY c.ordem, c.rotulo`).all();

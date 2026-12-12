@@ -1425,6 +1425,19 @@ async function main() {
     assert.ok(pag.texto.includes('categoria=direito') && pag.texto.includes('categoria=tecnologia'), 'a página do curso mostra as duas áreas');
     ctx.Produtos.gravarCategorias(prodId, antes.length ? antes : ['hospedagem']); // devolve o fixture
   });
+  await t('a contagem do botão da área bate com a lista: curso "em breve" (pausado) conta (12/12/2026)', () => {
+    const ctx = require('./repo-conteudo'), dbx = require('./db').db;
+    const antes = dbx.prepare('SELECT status FROM products WHERE id = ?').get(prodId).status;
+    try {
+      const area = ctx.Produtos.obter(prodId).categoria;
+      const conta = () => (ctx.Categorias.visiveis().find(c => c.slug === area) || {}).n;
+      dbx.prepare("UPDATE products SET status = 'publicado' WHERE id = ?").run(prodId);
+      const pub = conta();
+      dbx.prepare("UPDATE products SET status = 'pausado' WHERE id = ?").run(prodId);
+      assert.equal(conta(), pub, 'pausado continua contando: a vitrine o lista');
+      assert.equal(conta(), ctx.Marketplace.listar({ categoria: area }).length, 'o número do botão é o da lista');
+    } finally { dbx.prepare('UPDATE products SET status = ? WHERE id = ?').run(antes, prodId); }
+  });
   await t('o filtro por área vem ANTES do teto: catálogo grande não esconde o curso mais antigo da área (12/12/2026)', () => {
     const ctx = require('./repo-conteudo'), dbx = require('./db').db;
     const base = dbx.prepare('SELECT * FROM products WHERE id = ?').get(prodId);
