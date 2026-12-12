@@ -46,6 +46,21 @@ const FILA_ESPERA_MS = Number(process.env.ACADEMY_PDF_FILA_MS) || 90000; // quan
 const FILA_ESPERA_PAGO_MS = 10 * 60000;                                  // o trabalho já pago espera mais (e passa à frente)
 const OCUPADO = 'O leitor de PDF está ocupado agora. Tente de novo em alguns minutos. Nada foi cobrado.';
 
+// pdfjs-dist 6 no Node 26: cancelar a leitura de uma página (teto de texto) deixa o worker do pdfjs ainda
+// empurrando pedaços num fluxo já fechado, e o Node derruba o processo com ERR_INVALID_STATE "Controller is
+// already closed" (12/12/2026). É ruído do cancelamento que nós mesmos pedimos: engole SÓ esse erro, e só
+// quando vem do pdfjs; qualquer outra exceção continua derrubando o processo como antes.
+const ehRuidoDoCancelamento = (e) => !!e && e.code === 'ERR_INVALID_STATE' && /Controller is already closed/.test(e.message || '')
+  && /pdfjs-dist/.test(e.stack || '');
+if (!process.__academyPdfjsRuido) {
+  process.__academyPdfjsRuido = true;
+  process.on('uncaughtException', (e) => {
+    if (ehRuidoDoCancelamento(e)) return;
+    if (process.listenerCount('uncaughtException') > 1) return; // outro tratador cuida dela
+    console.error(e); process.exit(1);
+  });
+}
+
 let _pdfjs = null;
 const pdfjs = async () => _pdfjs || (_pdfjs = await import('pdfjs-dist/legacy/build/pdf.mjs'));
 const FONTES = () => path.join(path.dirname(require.resolve('pdfjs-dist/package.json')), 'standard_fonts').split(path.sep).join('/') + '/';
