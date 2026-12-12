@@ -1118,8 +1118,8 @@ const Marketplace = {
     let rows = db.prepare(`SELECT p.id, p.tipo, p.titulo, p.subtitulo, p.slug, p.categoria, p.descricao_curta,
       p.capa_media_id, p.preco_centavos, p.preco_promo_centavos, p.status, pr.nome_publico AS produtor_nome, pr.slug AS produtor_slug
       FROM products p JOIN producer_profiles pr ON pr.user_id = p.producer_id
-      WHERE p.status IN ('publicado', ?) ORDER BY (p.status = ?) ASC, p.atualizado_em DESC LIMIT ?`)
-      .all(EM_BREVE, EM_BREVE, Math.min(parseInt(n, 10) || 60, 200));
+      WHERE p.status IN ('publicado', ?) ORDER BY (p.status = ?) ASC, p.atualizado_em DESC`)
+      .all(EM_BREVE, EM_BREVE);
     rows = rows.map(marcarEmBreve);
     if (categoria) {
       const naCat = new Set(db.prepare('SELECT product_id FROM product_categories WHERE slug = ?').all(categoria).map(r => r.product_id));
@@ -1129,7 +1129,10 @@ const Marketplace = {
       const t = s(q, 80).toLowerCase();
       rows = rows.filter(r => (r.titulo + ' ' + r.subtitulo + ' ' + r.descricao_curta).toLowerCase().includes(t));
     }
-    return comCategorias(rows);
+    // O TETO VEM DEPOIS DOS FILTROS (12/12/2026). Antes o LIMIT ficava no SQL, antes de filtrar por área: com o
+    // catálogo acima de 60 produtos, os mais antigos de cada área caíam fora (Viver de Chácara 11 de 12, Inteligência
+    // Artificial 4 de 8) enquanto o chip mostrava a contagem certa.
+    return comCategorias(rows.slice(0, Math.min(parseInt(n, 10) || 200, 500)));
   },
   porSlug(slug) {
     const p = db.prepare(`SELECT p.*, pr.nome_publico AS produtor_nome, pr.slug AS produtor_slug, pr.bio AS produtor_bio

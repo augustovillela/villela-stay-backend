@@ -1425,6 +1425,28 @@ async function main() {
     assert.ok(pag.texto.includes('categoria=direito') && pag.texto.includes('categoria=tecnologia'), 'a página do curso mostra as duas áreas');
     ctx.Produtos.gravarCategorias(prodId, antes.length ? antes : ['hospedagem']); // devolve o fixture
   });
+  await t('o filtro por área vem ANTES do teto: catálogo grande não esconde o curso mais antigo da área (12/12/2026)', () => {
+    const ctx = require('./repo-conteudo'), dbx = require('./db').db;
+    const base = dbx.prepare('SELECT * FROM products WHERE id = ?').get(prodId);
+    const cols = Object.keys(base).filter(c => c !== 'id');
+    const novos = [];
+    try {
+      // o produto-fixture fica o MAIS ANTIGO; 70 produtos mais novos (outra área) ficam na frente dele na ordem
+      dbx.prepare('UPDATE products SET atualizado_em = ? WHERE id = ?').run('2000-01-01 00:00:00', prodId);
+      for (let i = 0; i < 70; i++) {
+        const id = `zz_lim_${i}`;
+        const linha = { ...base, id, slug: `zz-lim-${i}`, categoria: 'eventos', atualizado_em: '2030-01-01 00:00:00' };
+        dbx.prepare(`INSERT INTO products (id, ${cols.join(',')}) VALUES (?, ${cols.map(() => '?').join(',')})`).run(id, ...cols.map(c => linha[c]));
+        novos.push(id);
+      }
+      const area = ctx.Produtos.obter(prodId).categoria;
+      assert.ok(ctx.Marketplace.listar({ categoria: area }).some(x => x.id === prodId), 'o mais antigo da área continua na lista');
+      assert.ok(ctx.Marketplace.listar({}).length > 60, 'sem filtro, o catálogo passa de 60');
+    } finally {
+      novos.forEach(id => dbx.prepare('DELETE FROM products WHERE id = ?').run(id));
+      dbx.prepare('UPDATE products SET atualizado_em = ? WHERE id = ?').run(base.atualizado_em, prodId);
+    }
+  });
   await t('slug inexistente é ignorado ao gravar as áreas', () => {
     const ctx = require('./repo-conteudo');
     const antes = ctx.Produtos.obter(prodId).categorias;
