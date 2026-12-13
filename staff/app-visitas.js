@@ -180,7 +180,7 @@ function visitasHtml(d) {
   </div>
 
   <div class="vs-abas">
-    ${[['blogs', '📚 Blogs'], ['origem', '🧭 Origem'],['local', '📍 Localidade'], ['publico', '📱 Público'], ['paginas', '📄 Páginas'], ['funil', '🎯 Funil'], ['casas', '🏡 Casas']]
+    ${[['blogs', '📚 Blogs'], ['origem', '🧭 Origem'],['local', '📍 Localidade'], ['publico', '📱 Público'], ['paginas', '📄 Páginas'], ['funil', '🎯 Funil'], ['casas', '🏡 Casas'], ['youtube', '▶️ YouTube']]
       // relatório nominal dos alunos: só admin (a rota responde 403 aos demais)
       .concat(ESTADO.me && ESTADO.me.papel === 'admin' ? [['alunos', '🎓 Alunos dos cursos'], ['musique', '🎵 Alunos do Musique'], ['produtos', '📊 Uso dos produtos']] : [])
       .map(([id, rot]) => `<button data-aba="${id}" class="${VIS.aba === id ? 'ativa' : ''}">${rot}</button>`).join('')}
@@ -225,6 +225,7 @@ function visitasAbaHtml(aba, d) {
   if (aba === 'blogs') return '<p class="vazio">Carregando blogs…</p>';
   if (aba === 'funil') return '<p class="vazio">Carregando funil…</p>';
   if (aba === 'casas') return '<p class="vazio">Carregando casas…</p>';
+  if (aba === 'youtube') return '<p class="vazio">Carregando canais do YouTube…</p>';
   if (aba === 'alunos') return '<p class="vazio">Carregando alunos…</p>';
   if (aba === 'musique') return '<p class="vazio">Carregando alunos do Musique…</p>';
   if (aba === 'produtos') return '<p class="vazio">Carregando uso dos produtos…</p>';
@@ -239,6 +240,7 @@ function ligarAbasVisitas() {
     if (VIS.aba === 'blogs') carregarBlogsVisitas();
     if (VIS.aba === 'funil') carregarFunilVisitas();
     if (VIS.aba === 'casas') carregarCasasVisitas();
+    if (VIS.aba === 'youtube') carregarYoutube();
     if (VIS.aba === 'alunos') carregarAlunosVisitas();
     if (VIS.aba === 'musique') carregarAlunosMusique();
     if (VIS.aba === 'produtos') carregarUsoProdutos();
@@ -251,6 +253,7 @@ function ligarAbasVisitas() {
   if (VIS.aba === 'blogs') carregarBlogsVisitas();
   if (VIS.aba === 'funil') carregarFunilVisitas();
   if (VIS.aba === 'casas') carregarCasasVisitas();
+  if (VIS.aba === 'youtube') carregarYoutube();
   if (VIS.aba === 'alunos') carregarAlunosVisitas();
   if (VIS.aba === 'musique') carregarAlunosMusique();
   if (VIS.aba === 'produtos') carregarUsoProdutos();
@@ -527,4 +530,36 @@ async function abrirDetalheUsoProduto(produto, id) {
       ${d.dias_de_uso.map(x => `<tr><td>${esc(x.dia)}</td><td>${esc(x.area)}</td><td class="num">${visTempo(x.segundos)}</td></tr>`).join('')}
       </tbody></table>` : '<p class="vazio">Sem uso medido no período.</p>';
   } catch (e) { td.innerHTML = `<p class="erro">${esc(e.message)}</p>`; }
+}
+
+
+/** ▶️ YouTube: evolução dos canais do grupo (retrato diário mandado pelo coletor local). */
+async function carregarYoutube() {
+  const alvo = $('#vs-aba'); if (!alvo) return;
+  try {
+    const d = await api('GET', `/youtube?dias=${VIS.dias}`);
+    if (VIS.aba !== 'youtube') return;
+    if (d.vazio) { alvo.innerHTML = '<p class="vazio">Ainda não há retrato dos canais. O coletor diário (Tarefa do Windows "Villela - YouTube estatisticas") grava o primeiro assim que for ligado.</p>'; return; }
+    const sinal = (n) => n > 0 ? `▲ +${visNum(n)}` : (n < 0 ? `▼ ${visNum(n)}` : '—');
+    const grafico = (serie, campo) => visGraficoLinha(serie.map(p => ({ dia: p.dia, visitas: p[campo], unicos: p[campo] })));
+    alvo.innerHTML = d.canais.map(c => `
+      <div class="vs-caixa-yt">
+        <h3 class="vs-h3">▶️ ${esc(c.nome)}</h3>
+        <div class="cards vs-cards-alunos">
+          <div class="card"><div class="n">${c.inscritosOcultos ? '—' : visNum(c.inscritos)}</div><div class="rot">Inscritos</div><small>${d.periodo && c.comparavel ? sinal(c.ganhoInscritos) : ''}</small></div>
+          <div class="card"><div class="n">${visNum(c.views)}</div><div class="rot">Visualizações (total)</div><small>${c.comparavel ? sinal(c.ganhoViews) + ' no período' : 'primeiro retrato'}</small></div>
+          <div class="card"><div class="n">${visNum(c.totalVideos)}</div><div class="rot">Vídeos no ar</div><small>${c.comparavel ? sinal(c.ganhoVideos) : ''}</small></div>
+          <div class="card"><div class="n">${visNum(c.curtidas)}</div><div class="rot">Curtidas</div></div>
+          <div class="card"><div class="n">${visNum(c.comentarios)}</div><div class="rot">Comentários</div></div>
+        </div>
+        ${c.serie.length > 1 ? `<h3 class="vs-h3">Visualizações acumuladas</h3>${grafico(c.serie, 'views')}` : ''}
+        <h3 class="vs-h3">Em alta no período</h3>
+        ${visBarras(c.emAlta.map(v => ({ k: v.titulo, n: v.ganho })), 'Sem ganho de visualizações no período ainda.')}
+        <h3 class="vs-h3">Mais vistos de todos os tempos</h3>
+        ${visBarras(c.maisVistos.map(v => ({ k: v.titulo, n: v.views })))}
+      </div>`).join('') +
+      `<p class="vs-nota">Números públicos do YouTube, coletados uma vez por dia (último retrato: ${esc(d.periodo.ate)}). Visualizações acumuladas: o ganho do período é a diferença entre o primeiro e o último retrato. Tempo assistido e retenção exigem a autorização do Google Analytics do canal e ainda não entram aqui.</p>`;
+  } catch (e) {
+    alvo.innerHTML = `<p class="erro">${esc(e.message)}</p>`;
+  }
 }

@@ -6,6 +6,7 @@
   "scripts": {
     "start": "node server.js",
     "dev": "node --watch server.js",
+    "test:youtube": "node nucleo/youtube-stats.selftest.js",
     "test:legal": "node legal/selftest.js",
     "test:legal-saas": "node legal-saas/selftest.js",
     "test:vdocs": "node vdocs/selftest.js",

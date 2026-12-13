@@ -4713,6 +4713,7 @@ app.use('/assets', express.static(path.join(__dirname, 'assets'), { maxAge: '7d'
 try { require('./nucleo/analytics').montar(app, { DATA_DIR, tokensIguais, limiteTaxa, appendJsonl, upsertContato, registrarVisita: (d) => visitasColetor.registrar(d) }); } catch (e) { console.error('[nucleo/analytics] falha ao montar:', e.message); }
 try { require('./nucleo/backup').montar(app, { DATA_DIR, requireAdminOuChave }); } catch (e) { console.error('[nucleo/backup] falha ao montar:', e.message); }
 try { require('./nucleo/visitas').montarRotas(app, { DATA_DIR, requireAuth, podeArea, requirePublishOrAdmin, lerContatos }); } catch (e) { console.error('[nucleo/visitas] falha ao montar rotas:', e.message); }
+try { require('./nucleo/youtube-stats').montarRotas(app, { DATA_DIR, requireAuth, podeArea, requirePublishOrAdmin }); } catch (e) { console.error('[nucleo/youtube-stats] falha ao montar rotas:', e.message); }
 // Uso dos produtos (CRM, Gestão, Finance, Closet, Vitrine, Kids, Alta Vista, Docs, Projetos, Jurídico):
 // quem entra e quanto tempo fica. Montado ANTES dos produtos (injeta o pulso nas páginas deles).
 // Relatório nominal, só admin. Ver nucleo/uso-produtos.js.
