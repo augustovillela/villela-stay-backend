@@ -592,6 +592,25 @@ async function rodar({ t, req }) {
     assert.ok(db.prepare("SELECT 1 FROM est_lj_diplomas WHERE id = 'clt-teste'").get(), 'tirar do 2º percurso não apaga do acervo enquanto o 1º usa');
   });
 
+  await t('lei-juris: códigos com hífen (cursos por disciplina) — capítulo "cvl-01" é a disciplina, "cvl-01-1" a folha; reenviar substitui só aquele capítulo', async () => {
+    const SL3 = 'lj-hifen';
+    let r = await chave('POST', '/staff/api/academy/estudo/importar', { produtor_email: PROD, produto_id: pid, escopo: { slug: SL3, tipo: 'edital', titulo: 'Programa com hífen' },
+      programa: { documento: { nome: 'Programa', data: '2026-10-26' }, itens: [{ codigo: 'cvl-01', texto: 'Capítulo 1' }, { codigo: 'cvl-01-1', texto: 'Folha 1' }, { codigo: 'cvl-02', texto: 'Capítulo 2' }, { codigo: 'cvl-02-1', texto: 'Folha 2' }] } });
+    assert.equal(r.st, 200, r.texto);
+    const s3 = (c, b) => chave('POST', '/staff/api/academy/estudo/lei-juris/' + c, { produtor_email: PROD, produto_id: pid, escopo: SL3, ...b });
+    assert.equal((await s3('ligar', { diplomas: ['clt-teste'], verbetes: ['tst-sum-130'] })).st, 200);
+    const v = (cap, folha) => s3('vinculos', { disciplina: cap, itens: [{ codigo: folha, legislacao: [{ diploma: 'clt-teste', dispositivo: 'art-2', origem: 'leitura', confianca: 'conferida' }], jurisprudencia: [{ id: 'tst-sum-130', origem: 'aula', confianca: 'conferida' }] }] });
+    r = await v('cvl-01', 'cvl-01-1'); assert.equal(r.st, 200, r.texto);
+    r = await v('cvl-02', 'cvl-02-1'); assert.equal(r.st, 200, r.texto);
+    const n = (it) => db.prepare("SELECT COUNT(*) n FROM est_lj_vinculos v JOIN est_escopos e ON e.id = v.escopo_id WHERE e.slug = ? AND v.item = ?").get(SL3, it).n;
+    assert.ok(n('cvl-01-1') > 0 && n('cvl-02-1') > 0, 'os dois capítulos têm vínculo');
+    r = await v('cvl-01', 'cvl-01-1'); assert.equal(r.st, 200, r.texto);
+    assert.ok(n('cvl-01-1') > 0 && n('cvl-02-1') > 0, 'reenviar um capítulo não apaga o outro');
+    assert.equal((await s3('vinculos', { disciplina: 'cvl-01', itens: [{ codigo: 'cvl-02-1' }] })).st, 400, 'folha de outro capítulo é recusada');
+    assert.equal((await s3('vinculos', { disciplina: 'cvl-09', itens: [{ codigo: 'cvl-09-1' }] })).st, 400, 'capítulo fora do programa é recusado');
+    await s3('remover', { diplomas: ['clt-teste'], verbetes: ['tst-sum-130'] });
+  });
+
   await t('lei-juris: marcação de leitura — lido e grifo em duas cores, por dispositivo e por verbete; de quem marcou e de mais ninguém; desmarcar tudo apaga', async () => {
     let r = await ana.put('/lei-juris/marcas', { tipo: 'dispositivo', ref: 'clt-teste|art-2', lido: true, cor: 'amarelo' });
     assert.equal(r.st, 200, r.texto);

@@ -61,7 +61,7 @@ const ID_VERBETE = /^[a-z0-9][a-z0-9._-]{0,159}$/i;
 const DATA = /^\d{4}-\d{2}-\d{2}$/;
 const DATA_NORMA = /^\d{4}(-\d{2}(-\d{2})?)?$/;
 // código da disciplina no programa: "1.1" ou, nos programas com prefixo por bloco ou cargo, "AJ.1" e "HUM.V". Vai só como parâmetro de consulta e tem de existir no programa.
-const DISCIPLINA = /^[A-Za-z0-9]{1,8}(\.[A-Za-z0-9]{1,8}){0,6}$/;
+const DISCIPLINA = /^[A-Za-z0-9]{1,8}([.-][A-Za-z0-9]{1,8}){0,6}$/;
 const DATA_EDITAL_PADRAO = '2023-01-05';
 // O maior diploma da coleta (Decreto 10.088/2019, as convenções da OIT consolidadas) tem 2,6 MB de JSON; o CC, 1,9 MB;
 // o maior dispositivo, 147 mil caracteres (um anexo de tratado). O corpo da requisição já é limitado a 15 MB pelo
@@ -454,7 +454,7 @@ function importarVinculos(produto, dados = {}) {
   k.falhar('Vínculos recusados');
   const programa = new Map(R.itens(escopo).map(i => [i.codigo, i]));
   if (!programa.has(disc)) k.e(`disciplina "${disc}": não existe no programa do percurso.`);
-  const daDisc = (cod) => cod === disc || cod.startsWith(disc + '.');
+  const daDisc = (cod) => cod === disc || cod.startsWith(disc + '.') || cod.startsWith(disc + '-');
   const diplomas = new Set(db.prepare('SELECT diploma_id FROM est_lj_escopo_diplomas WHERE escopo_id = ?').all(escopo.id).map(x => x.diploma_id));
   const verbetes = new Set(db.prepare('SELECT verbete_id FROM est_lj_escopo_verbetes WHERE escopo_id = ?').all(escopo.id).map(x => x.verbete_id));
   const partesDe = new Map(); // "diploma|dispositivo" → Set das partes (ou null: dispositivo não existe)
@@ -517,10 +517,10 @@ function importarVinculos(produto, dados = {}) {
     throw x;
   }
   const r = transacao(() => {
-    const apagados = db.prepare("DELETE FROM est_lj_vinculos WHERE escopo_id = ? AND (item = ? OR item LIKE ? || '.%')").run(escopo.id, disc, disc).changes;
+    const apagados = db.prepare("DELETE FROM est_lj_vinculos WHERE escopo_id = ? AND (item = ? OR item LIKE ? || '.%' OR item LIKE ? || '-%')").run(escopo.id, disc, disc, disc).changes;
     const ins = db.prepare(`INSERT INTO est_lj_vinculos (escopo_id, item, tipo, diploma_id, dispositivo_id, parte, verbete_id, origem, confianca, motivo) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`);
     for (const l of linhas.values()) ins.run(escopo.id, l.item, l.tipo, l.diploma_id, l.dispositivo_id, l.parte, l.verbete_id, l.origem, l.confianca, l.motivo);
-    db.prepare("DELETE FROM est_lj_item_diplomas WHERE escopo_id = ? AND (item = ? OR item LIKE ? || '.%')").run(escopo.id, disc, disc);
+    db.prepare("DELETE FROM est_lj_item_diplomas WHERE escopo_id = ? AND (item = ? OR item LIKE ? || '.%' OR item LIKE ? || '-%')").run(escopo.id, disc, disc, disc);
     const insC = db.prepare('INSERT OR IGNORE INTO est_lj_item_diplomas (escopo_id, item, diploma_id) VALUES (?, ?, ?)');
     for (const x of citados.values()) insC.run(escopo.id, x.item, x.diploma_id);
     return { apagados };
@@ -709,7 +709,7 @@ function mapaDoPercurso(c) {
     const titulos = new Map();
     for (const u of R.unidades(c.escopo.id, c.vis)) { titulos.set(u.codigo, u.titulo); for (const it of u.itens) pares.push([it, u.codigo]); }
     // as aulas de um item: as que o cobrem direto e as que cobrem um item de baixo dele
-    const aulasDe = (item) => [...new Set(pares.filter(([it]) => it === item || it.startsWith(item + '.')).map(([, u]) => u))];
+    const aulasDe = (item) => [...new Set(pares.filter(([it]) => it === item || it.startsWith(item + '.') || it.startsWith(item + '-')).map(([, u]) => u))];
     return { itens, titulos, aulasDe };
   });
 }
@@ -860,7 +860,7 @@ function itensPedidos(c, { unidade = '', item = '' } = {}) {
   }
   const it = s(item, 40);
   if (!it || !m.itens.has(it)) throw erro('Item do programa não encontrado.', 404);
-  return { codigos: [...m.itens.keys()].filter(k => k === it || k.startsWith(it + '.')), unidade: '', m };
+  return { codigos: [...m.itens.keys()].filter(k => k === it || k.startsWith(it + '.') || k.startsWith(it + '-')), unidade: '', m };
 }
 const ordemTribunal = (t) => { const i = ORDEM_TRIBUNAL.indexOf(t); return i < 0 ? 99 : i; };
 const ordemTipo = (t) => { const i = ORDEM_TIPO.indexOf(t); return i < 0 ? 99 : i; };
@@ -993,8 +993,8 @@ function filtrosJuris(c, f) {
   if (situacao) { onde.push('v.situacao = ?'); args.push(situacao); }
   if (disciplina) {
     if (!DISCIPLINA.test(disciplina)) throw erro('Disciplina inválida.');
-    onde.push("v.id IN (SELECT verbete_id FROM est_lj_vinculos WHERE escopo_id = ? AND tipo = 'juris' AND (item = ? OR item LIKE ? || '.%'))");
-    args.push(c.escopo.id, disciplina, disciplina);
+    onde.push("v.id IN (SELECT verbete_id FROM est_lj_vinculos WHERE escopo_id = ? AND tipo = 'juris' AND (item = ? OR item LIKE ? || '.%' OR item LIKE ? || '-%'))");
+    args.push(c.escopo.id, disciplina, disciplina, disciplina);
   }
   if (q) {
     const fq = consultaFTS(q);
