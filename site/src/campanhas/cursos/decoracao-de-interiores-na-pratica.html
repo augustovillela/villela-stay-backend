@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<style>img{max-width:100%}.byline{margin:18px 0 0;font-size:14px;color:var(--band-ink)}
+.byline a{color:var(--band-accent);font-weight:600}
+.byline a:focus-visible{outline:2px solid var(--band-accent);outline-offset:2px}
+</style>
+<title>Decoração de Interiores na Prática: conteúdo do curso</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: uma coluna de leitura; cada aula é uma linha com o número na margem e o conteúdo ao lado. */
+:root{
+  --bg:#F3F6FA; --surface:#FFFFFF; --ink:#0E1B2E; --muted:#56657A; --line:#D5DDE8;
+  --accent:#0A6F96; --accent-soft:#E2F1F7; --band:#0E1B2E; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+  --warn:#8A4B00; --warn-soft:#FBF0DF;
+  --display:"Newsreader",Georgia,"Times New Roman",serif;
+  --body:"Public Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0A1320; --surface:#111D30; --ink:#E7EDF5; --muted:#9DAEC4; --line:#24344D;
+    --accent:#5CCBF2; --accent-soft:#10293A; --band:#060D18; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+    --warn:#F1BE78; --warn-soft:#2B2110; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0A1320; --surface:#111D30; --ink:#E7EDF5; --muted:#9DAEC4; --line:#24344D;
+  --accent:#5CCBF2; --accent-soft:#10293A; --band:#060D18; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+  --warn:#F1BE78; --warn-soft:#2B2110; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;margin:0}
+.wrap{max-width:860px;margin-inline:auto;padding-inline:20px;padding-block:0 72px}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+header.top{background:var(--band);color:var(--band-ink)}
+header.top .wrap{padding-block:44px 40px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--band-accent);margin:0 0 14px}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(30px,5vw,46px);line-height:1.1;margin:0 0 14px;text-wrap:balance}
+header.top p.lead{max-width:62ch;margin:0;color:var(--band-ink);opacity:.88}
+
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin-block:28px 8px}
+nav.toc a{font-size:13px;font-weight:600;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+
+section{margin-top:52px}
+h2{font-family:var(--display);font-weight:600;font-size:28px;line-height:1.2;margin:0 0 8px;text-wrap:balance}
+h2 + p.sub{color:var(--muted);margin:0 0 22px;max-width:65ch}
+h3{font-size:18px;font-weight:700;line-height:1.3;margin:0 0 8px;text-wrap:balance}
+p{margin:0 0 12px;max-width:68ch}
+ul{margin:0 0 12px;padding-left:20px;max-width:68ch}
+li{margin-bottom:6px}
+strong{font-weight:700}
+
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.facts div{background:var(--surface);padding:14px 16px;min-width:0}
+.facts dt{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 2px}
+.facts dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
+
+.thesis{font-family:var(--display);font-size:clamp(22px,3.2vw,28px);line-height:1.3;border-left:3px solid var(--accent);padding-left:18px;margin:0 0 18px;max-width:30em}
+
+.block-title{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:36px 0 4px}
+.lesson{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;padding-block:22px;border-top:1px solid var(--line)}
+.lesson .n{font-family:var(--mono);font-size:22px;color:var(--accent);font-variant-numeric:tabular-nums;line-height:1.2}
+.lesson .body{min-width:0}
+.quote{background:var(--accent-soft);border-radius:8px;padding:10px 14px;margin:10px 0 0;max-width:68ch}
+.quote span{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.quote q{quotes:"“" "”";font-family:var(--display);font-size:18px;line-height:1.35}
+.quote q + q{display:block;margin-top:6px}
+
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 14px;border-bottom:1px solid var(--line)}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;white-space:nowrap}
+td.aula{font-family:var(--mono);font-size:13px;color:var(--muted);white-space:nowrap}
+
+.cases{display:grid;gap:14px}
+.case{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.case p:last-child{margin-bottom:0}
+
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.two > div{min-width:0}
+
+.care{background:var(--warn-soft);border-radius:10px;padding:18px 20px}
+.care h3{color:var(--warn)}
+.care ul{margin-bottom:0}
+
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media (max-width:520px){
+  .lesson{grid-template-columns:1fr;gap:4px}
+  td:first-child{white-space:normal}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">Conteúdo do curso · Villela Academy</p>
+    <h1>Decoração de Interiores na Prática</h1>
+    <p class="lead">25 videoaulas animadas, de cerca de 8 minutos, cada uma com o artigo da aula em PDF, com checklists e fichas, para decorar a unidade que recebe hóspedes: do programa e da planta em escala à montagem, à foto do ambiente pronto e à conservação entre estadias. Coleção Viver de Chácara.</p>
+    <p class="byline"><a href="/campanhas/cursos/">&larr; Conteúdo dos cursos</a> &nbsp;·&nbsp; <a href="https://academia.villelastay.com.br/academy/cursos/decoracao-de-interiores-na-pratica">Página do curso</a></p>
+  </div>
+</header>
+<div class="wrap">
+<nav class="toc"><a href="#o-que-voce-vai-conquistar">O que você vai conquistar</a><a href="#amostras-gratis">Amostras grátis</a><a href="#o-que-esta-incluido">O que está incluído</a><a href="#conteudo-do-curso">Conteúdo do curso</a><a href="#o-que-voce-vai-aprender">O que você vai aprender</a><a href="#para-quem-e-este-curso">Para quem é este curso</a><a href="#bonus">Bônus</a><a href="#perguntas-frequentes">Perguntas frequentes</a></nav>
+<section>
+  <h2>Ficha do curso</h2>
+  <dl class="facts"><div><dt>Área</dt><dd>Viver de Chácara</dd></div><div><dt>Preço</dt><dd>R$ 39,90</dd></div><div><dt>O que tem dentro</dt><dd>25 aulas · 50 conteúdos (vídeo, artigo, material) · 3 h 29 min de conteúdo · 25 materiais</dd></div></dl>
+  <p class="sub">Preço em 14/12/2026; vale sempre o da página do curso.</p>
+</section>
+<section id="o-que-voce-vai-conquistar">
+  <h2>O que você vai conquistar</h2>
+  <p>Quem usa a unidade não a conhece, não é dono dela e fica pouco. Por isso, antes de perguntar se uma peça é bonita, este curso faz cinco perguntas: aguenta, lava, repõe, é seguro, explica-se. E ensina a decorar, com método: compor uma superfície, montar uma paleta curta, de base clara, madeira e fibras e dois acentos, usar liso, textura e uma estampa, pôr a luz em camadas, tratar as plantas como móvel e dar ao lugar uma assinatura que se repete. O exemplo é um quarto-modelo acompanhado do começo ao fim, com as contas à mostra. O curso separa, com clareza, o que você faz com as próprias mãos, que é tudo o que é solto, do que contrata e confere e do que só fiscaliza. Você termina com a proposta de decoração de um ambiente, em onze páginas, que outra pessoa usa para preparar e repor a unidade só com a pasta na mão.</p>
+</section>
+<section id="amostras-gratis">
+  <h2>Amostras grátis</h2>
+  <p>25 trechos das aulas para assistir agora, sem cadastro.</p>
+  <p>Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 1 · 40 sDois quartos gêmeos, uma cozinha comum e o pátio com a piscina no meio.A aula completa mostra o que muda quando quem usa o ambiente é hóspede e as etapas do curso.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 2 · 44 sCama por cama, a planta do quarto vira uma conta de lugares de dormir.No curso, o que cada lugar a mais cobra do banheiro, da mesa e da passagem.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 3 · 40 sO caminho do beliche ao banheiro, no escuro, com as camas abertas.A aula inteira separa o que é seu, o que é de contratado e o que é de profissional.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 4 · 42 sA cama feita de branco chama o olhar e a parede acima dela fica vazia.A aula completa trata de proporção, escala, ponto focal, repetição e respiro.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 5 · 38 sA foto do quarto perde a cor e mostra se há contraste ou uma massa só.No curso, as quatro palavras da cor e a frase de conceito que organiza as escolhas.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 6 · 45 sA parede fotografada de frente, com a trena esticada, responde na loja.A aula inteira mostra o croqui, as fotos, a planta em escala e a ficha de inventário.</p>
+  <p>Ver mais 19 amostras</p>
+  <p>Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 7 · 37 sA folha da planta virada contra a luz desenha o segundo quarto, em espelho.No curso, a planta do quarto com os móveis numerados e o que cada medida significa.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 8 · 47 sA mesma paleta pinta a sala-quarto, a suíte, a cozinha e o pátio.A aula completa mostra base, acentos, a cor sob a luz do dia e o registro na ficha.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 9 · 52 sO sofá-cama do quarto passa pelas perguntas do curso, uma de cada vez.No curso, os cinco filtros aplicados a tecido, colchão e revestimento, com a fonte de cada resposta.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 10 · 42 sAs amostras pousam juntas na caixa e a que destoa sai do painel.A aula inteira leva do painel de referências ao caderno de especificação, linha por linha.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 11 · 33 sA mesma suíte em duas versões: cama grande encostada ou cama menor com passagem.No curso, a conta da largura, o trecho livre e o teste da porta que abre inteira.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 12 · 38 sApagada a luz, o sofá-cama e a cama auxiliar se abrem sobre a mesma faixa.A aula completa mostra a sala-quarto de dia e de noite e o teste com fita no piso.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 13 · 45 sA porta do banheiro gira e tudo o que estava no arco precisa sair dali.No curso, o caminho noturno, a privacidade e um ponto de toalha por pessoa.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 14 · 47 sA bancada de refeições corre ao longo do lado de vidro, e não no meio.A aula inteira organiza as duas pontas da cozinha, a passagem e os lugares à mesa.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 15 · 49 sCada utensílio ganha um lugar marcado e a foto do armário vai para a porta.No curso, a conta dos utensílios por lugar de dormir e a referência de reposição.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 16 · 51 sA luz geral acende no teto, baixa, e as outras camadas entram uma a uma.A aula completa mostra as quatro camadas, a cor da luz e o mapa de pedidos ao eletricista.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 17 · 52 sTrês tapetes lado a lado e a pergunta em que cada um deles para.No curso, a cortina do painel de vidro, a privacidade à noite e os tecidos que lavam.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 18 · 49 sPilhas brancas iguais na rouparia e a cama aberta camada por camada.A aula inteira faz a conta do enxoval por cama e por pessoa e mostra onde ele mora.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 19 · 44 sVasos de um modelo só, em grupo: planta alta, média e baixa.No curso, as zonas do pátio, a passagem, a borda da piscina e quem rega cada vaso.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 20 · 37 sFechar a casa para sair, e o percurso inteiro do hóspede sobre a planta.A aula completa percorre as paradas do hóspede, da chegada com a mala ao apagar das luzes.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 21 · 50 sDois quartos em espelho ligados a uma lista só, com a foto invertida.No curso, o que é igual nos gêmeos, o que troca de mão e a ordem da montagem.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 22 · 48 sAs quantidades saem da planta e entram na planilha; a coluna de preço fica em branco.A aula inteira mostra as linhas do orçamento, as cotações por escrito e a compra por etapas.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 23 · 32 sO mesmo ponto de vista antes e depois: o cômodo vazio e o ambiente pronto.No curso, o recebimento das peças, a ordem da montagem e a foto que fecha a ficha.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 24 · 41 sDois antes e depois: o móvel fundo que fecha a passagem e a mesa cheia demais.A aula completa mostra a conferência entre estadias e o calendário de conservação.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 25 · 45 sO exemplo inteiro em planta: os gêmeos, a cozinha comum e o pátio.No curso, a pasta da unidade, a rubrica de avaliação e os próximos passos.</p>
+  <p>Comprar agora e assistir às aulas completas →</p>
+</section>
+<section id="o-que-esta-incluido">
+  <h2>O que está incluído</h2>
+  <ul><li>Escrever o programa da unidade e contar os lugares de dormir, sem confundir lugar de dormir com lotação</li><li>Pôr cada serviço em uma das três colunas e reconhecer os dez sinais de “pare e chame”</li><li>Compor uma superfície pelas cinco decisões: o grupo, a altura, o chão do grupo, o objeto com história e o vazio</li><li>Montar uma paleta curta, que aceita reposição, e testar a amostra em três horas do dia</li><li>Escolher materiais e tecidos pelos cinco filtros, com a etiqueta, a ficha e o manual na mão</li><li>Medir o ambiente acabado, desenhar a planta em escala e conferir o layout com fita no chão, de dia e de noite</li><li>Decidir o que fica sobre cada superfície da suíte, da sala-quarto, do banheiro e da cozinha</li><li>Desenhar o mapa de luz em camadas e separar o que é de tomada do que é pedido ao eletricista</li><li>Fazer a conta do enxoval e dos utensílios e padronizar o que quebra e o que se gasta</li><li>Fazer o percurso do hóspede em doze paradas, para o ambiente se explicar sem telefonema</li><li>Montar o orçamento em catorze linhas, por quantidade, e comprar por etapas, sem promessa de retorno</li><li>Fotografar o ambiente como o hóspede o encontra e conservá-lo entre estadias, com sete perguntas</li></ul>
+</section>
+<section id="conteudo-do-curso">
+  <h2>Conteúdo do curso</h2>
+  <h3>Aula 01 — Decorar para hóspedes: o que muda quando a casa não é de quem mora</h3>
+  <p class="sub">2 conteúdos · 9 min</p>
+  <ul><li>1.1 Decorar para hóspedes: o que muda quando a casa não é de quem mora</li><li>1.2 Artigo da aula — Decorar para hóspedes</li></ul>
+  <h3>Aula 02 — Lugares de dormir não são lotação</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>2.1 Lugares de dormir não são lotação</li><li>2.2 Artigo da aula — Lugares de dormir</li></ul>
+  <h3>Aula 03 — Segurança do hóspede e os limites do que você faz</h3>
+  <p class="sub">2 conteúdos · 9 min</p>
+  <ul><li>3.1 Segurança do hóspede e os limites do que você faz</li><li>3.2 Artigo da aula — Segurança e limites</li></ul>
+  <h3>Aula 04 — Proporção, escala e ponto focal</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>4.1 Proporção, escala e ponto focal</li><li>4.2 Artigo da aula — Escala e ponto focal</li></ul>
+  <h3>Aula 05 — Estilo e conceito: uma linguagem só</h3>
+  <p class="sub">2 conteúdos · 9 min</p>
+  <ul><li>5.1 Estilo e conceito: uma linguagem só</li><li>5.2 Artigo da aula — Uma linguagem só</li></ul>
+  <h3>Aula 06 — Medição, fotos e inventário do ambiente</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>6.1 Medição, fotos e inventário do ambiente</li><li>6.2 Artigo da aula — Medição e inventário</li></ul>
+  <h3>Aula 07 — O quarto-modelo de 30 m² em planta</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>7.1 O quarto-modelo de 30 m² em planta</li><li>7.2 Artigo da aula — O quarto-modelo em planta</li></ul>
+  <h3>Aula 08 — Cor na prática: a paleta que aceita reposição</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>8.1 Cor na prática: a paleta que aceita reposição</li><li>8.2 Artigo da aula — A paleta que se repõe</li></ul>
+  <h3>Aula 09 — Materiais e tecidos pelos cinco filtros</h3>
+  <p class="sub">2 conteúdos · 9 min</p>
+  <ul><li>9.1 Materiais e tecidos pelos cinco filtros</li><li>9.2 Artigo da aula — Os cinco filtros</li></ul>
+  <h3>Aula 10 — Painel de referências e caderno de especificação</h3>
+  <p class="sub">2 conteúdos · 7 min</p>
+  <ul><li>10.1 Painel de referências e caderno de especificação</li><li>10.2 Artigo da aula — Painel e especificação</li></ul>
+  <h3>Aula 11 — A suíte: a cama grande no cômodo estreito</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>11.1 A suíte: a cama grande no cômodo estreito</li><li>11.2 Artigo da aula — A suíte</li></ul>
+  <h3>Aula 12 — A sala-quarto: muitas camas, pouca área</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>12.1 A sala-quarto: muitas camas, pouca área</li><li>12.2 Artigo da aula — A sala-quarto</li></ul>
+  <h3>Aula 13 — O banheiro compacto, dentro da suíte</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>13.1 O banheiro compacto, dentro da suíte</li><li>13.2 Artigo da aula — O banheiro compacto</li></ul>
+  <h3>Aula 14 — A cozinha comum no contêiner</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>14.1 A cozinha comum no contêiner</li><li>14.2 Artigo da aula — A cozinha comum</li></ul>
+  <h3>Aula 15 — A cozinha equipada para dois grupos</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>15.1 A cozinha equipada para dois grupos</li><li>15.2 Artigo da aula — A cozinha equipada</li></ul>
+  <h3>Aula 16 — Iluminação em camadas e o interruptor que o hóspede acha</h3>
+  <p class="sub">2 conteúdos · 9 min</p>
+  <ul><li>16.1 Iluminação em camadas e o interruptor que o hóspede acha</li><li>16.2 Artigo da aula — Iluminação em camadas</li></ul>
+  <h3>Aula 17 — Cortinas, tapetes e tecidos do ambiente</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>17.1 Cortinas, tapetes e tecidos do ambiente</li><li>17.2 Artigo da aula — Cortinas e tapetes</li></ul>
+  <h3>Aula 18 — Enxoval de cama e de banho</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>18.1 Enxoval de cama e de banho</li><li>18.2 Artigo da aula — Enxoval</li></ul>
+  <h3>Aula 19 — O pátio e a piscina com muitas plantas</h3>
+  <p class="sub">2 conteúdos · 9 min</p>
+  <ul><li>19.1 O pátio e a piscina com muitas plantas</li><li>19.2 Artigo da aula — O pátio e as plantas</li></ul>
+  <h3>Aula 20 — O ambiente que se explica sozinho</h3>
+  <p class="sub">2 conteúdos · 9 min</p>
+  <ul><li>20.1 O ambiente que se explica sozinho</li><li>20.2 Artigo da aula — O ambiente que se explica</li></ul>
+  <h3>Aula 21 — Dois quartos gêmeos: um projeto, uma lista, uma foto</h3>
+  <p class="sub">2 conteúdos · 9 min</p>
+  <ul><li>21.1 Dois quartos gêmeos: um projeto, uma lista, uma foto</li><li>21.2 Artigo da aula — Dois quartos gêmeos</li></ul>
+  <h3>Aula 22 — Orçamento como investimento e compra por etapas</h3>
+  <p class="sub">2 conteúdos · 9 min</p>
+  <ul><li>22.1 Orçamento como investimento e compra por etapas</li><li>22.2 Artigo da aula — Orçamento e etapas</li></ul>
+  <h3>Aula 23 — Recebimento, montagem e a foto do ambiente pronto</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>23.1 Recebimento, montagem e a foto do ambiente pronto</li><li>23.2 Artigo da aula — Montagem e fotografia</li></ul>
+  <h3>Aula 24 — Conservação entre estadias e correções</h3>
+  <p class="sub">2 conteúdos · 9 min</p>
+  <ul><li>24.1 Conservação entre estadias e correções</li><li>24.2 Artigo da aula — Conservação e correções</li></ul>
+  <h3>Aula 25 — O exemplo inteiro, a rubrica e os próximos passos</h3>
+  <p class="sub">2 conteúdos · 9 min</p>
+  <ul><li>25.1 O exemplo inteiro, a rubrica e os próximos passos</li><li>25.2 Artigo da aula — O exemplo inteiro</li></ul>
+</section>
+<section id="o-que-voce-vai-aprender">
+  <h2>O que você vai aprender</h2>
+  <ul><li>Aula 1: Decorar para hóspedes: o que muda quando a casa não é de quem mora</li><li>Aula 2: Lugares de dormir não são lotação</li><li>Aula 3: Segurança do hóspede e os limites do que você faz</li><li>Aula 4: Proporção, escala e ponto focal</li><li>Aula 5: Estilo e conceito: uma linguagem só</li><li>Aula 6: Medição, fotos e inventário do ambiente</li><li>Aula 7: O quarto-modelo de 30 m² em planta</li><li>Aula 8: Cor na prática: a paleta que aceita reposição</li><li>Aula 9: Materiais e tecidos pelos cinco filtros</li><li>Aula 10: Painel de referências e caderno de especificação</li><li>Aula 11: A suíte: a cama grande no cômodo estreito</li><li>Aula 12: A sala-quarto: muitas camas, pouca área</li><li>Aula 13: O banheiro compacto, dentro da suíte</li><li>Aula 14: A cozinha comum no contêiner</li><li>Aula 15: A cozinha equipada para dois grupos</li><li>Aula 16: Iluminação em camadas e o interruptor que o hóspede acha</li><li>Aula 17: Cortinas, tapetes e tecidos do ambiente</li><li>Aula 18: Enxoval de cama e de banho</li><li>Aula 19: O pátio e a piscina com muitas plantas</li><li>Aula 20: O ambiente que se explica sozinho</li><li>Aula 21: Dois quartos gêmeos: um projeto, uma lista, uma foto</li><li>Aula 22: Orçamento como investimento e compra por etapas</li><li>Aula 23: Recebimento, montagem e a foto do ambiente pronto</li><li>Aula 24: Conservação entre estadias e correções</li><li>Aula 25: O exemplo inteiro, a rubrica e os próximos passos</li></ul>
+</section>
+<section id="para-quem-e-este-curso">
+  <h2>Para quem é este curso</h2>
+  <ul><li>Dono de chácara que recebe hóspedes na casa, no chalé ou no estúdio e quer decorar com método</li><li>Quem vai montar a primeira unidade e quer decidir antes de comprar</li><li>Quem já recebe e quer corrigir o que quebra, o que não se repõe e o que o hóspede não entende</li><li>Quem tem mais de uma unidade e quer padronizar a lista, a foto e a reposição</li><li>Quem cuida da unidade de outra pessoa e precisa de uma pasta que se explique</li></ul>
+</section>
+<section id="bonus">
+  <h2>Bônus</h2>
+  <ul><li>Quiz comentado em cada aula: 125 questões com a explicação de cada alternativa, para conferir o que ficou</li><li>Caderno de trabalho em cada aula: o que aprendi, o que pratiquei, as três tarefas da aula e o resultado esperado</li><li>Tutor Villela: tire dúvidas sobre o conteúdo das aulas e vá direto ao minuto do vídeo em que o assunto aparece</li><li>Jornada com 9 selos de competência, níveis de Explorador a Mestre e medalhas, calculados pelo que você faz</li><li>Diagnóstico inicial e teste final (20 questões), para comparar onde você começou e onde chegou</li><li>Villela Lab: 6 missões práticas, na sua própria unidade e com o que é solto, e o projeto final, a proposta de decoração de um ambiente</li><li>Desafio de 21 dias: uma ação curta por dia, com trena, fita crepe, câmera e caderno, sem mandar comprar nada</li><li>5 simulações de decisão: o que sobrou de casa, a peça bonita fora da paleta, o quadro na chapa, mais uma cama e a foto do anúncio</li><li>9 modelos e resumos para imprimir: decorar em uma página, os cinco filtros, as três colunas, a ficha de inventário, a tabela da paleta, a folha do percurso</li><li>Audiobook do curso, para ouvir as aulas no carro ou no fone, com a tela bloqueada</li></ul>
+</section>
+<section id="perguntas-frequentes">
+  <h2>Perguntas frequentes</h2>
+  <h3>Preciso ter jeito para decoração?</h3>
+  <p>Não. O curso trata a decoração como método, e não como gosto: o critério é sempre de uso ou de composição. Você aprende a compor um grupo, a repetir uma cor em três pontos, a deixar o vazio de propósito e a escolher cada peça por cinco perguntas. Quem ainda não tem a unidade acompanha com o quarto-modelo do curso e faz os exercícios no papel.</p>
+  <h3>O curso serve para decorar a casa em que eu moro?</h3>
+  <p>O método de composição, de cor e de luz serve para qualquer ambiente. Mas o curso foi escrito para o ambiente que recebe hóspedes: quem usa não conhece a casa, não é dono e fica pouco. Por isso a função vem antes do conforto, e o conforto antes da identidade.</p>
+  <h3>O que eu faço com as próprias mãos e o que fica para o profissional?</h3>
+  <p>Você faz tudo o que é solto: arruma, compõe, mede, fotografa, escolhe e registra. Elétrica, gás, água quente, vidro, peça presa à parede, serviço em altura e montagem de beliche são de contratado ou de profissional habilitado. Nesses assuntos o curso ensina o que perguntar, o que pedir por escrito e o que conferir na entrega.</p>
+  <h3>O curso diz quantas pessoas a minha unidade pode receber?</h3>
+  <p>Não. O exemplo tem 8 lugares de dormir por quarto e 16 no conjunto, e lugar de dormir não é lotação permitida. Quantas pessoas a sua unidade pode receber depende do que o órgão do seu município e o corpo de bombeiros do seu estado exigirem, e das regras da plataforma de hospedagem que você usar. O curso ensina a contar os lugares e a consultar antes de anunciar.</p>
+  <h3>O curso diz quanto custa decorar e quanto a unidade rende?</h3>
+  <p>Não. Este curso não diz quanto custa nem quanto rende. Ele entrega o orçamento em catorze linhas, por quantidade, com o preço em branco, e a conta com letras, para você preencher com os seus números, no seu lugar e na sua época.</p>
+  <h3>O exemplo do curso é um modelo a copiar?</h3>
+  <p>Não. O exemplo são dois quartos espelhados, o quarto A e o quarto B, com muitas camas em pouca área. É um caso de ensino: mostra o que a densidade custa em banho, assento, lugar à mesa, tomada e mala. O método é o que você leva para a sua unidade.</p>
+  <h3>Este curso me habilita como designer de interiores?</h3>
+  <p>O curso é educacional e não equivale a formação profissional. Ele ensina método, critério e conferência para quem decora a própria unidade.</p>
+  <h3>As aulas são filmadas num ambiente decorado?</h3>
+  <p>São videoaulas animadas, de cerca de oito minutos cada: você vê a planta, a paleta, a superfície sendo composta e o percurso do hóspede, enquanto a explicação acompanha. Cada aula vem com o artigo em PDF, com os checklists, as fichas e os passos, ilustrado com fotos de antes e depois.</p>
+  <h3>O que é o Tutor Villela?</h3>
+  <p>É o assistente de inteligência artificial do curso. Ele responde às suas dúvidas com base no conteúdo das aulas e indica o minuto do vídeo em que o assunto é tratado. Ele não substitui o projeto, o manual do fabricante, o órgão do município nem o profissional habilitado.</p>
+  <h3>Por quanto tempo tenho acesso? Tem certificado?</h3>
+  <p>O acesso é de 1 ano a partir da compra. Ao concluir todas as aulas, você recebe o Certificado da Villela Academy. O certificado registra a conclusão do curso; não é habilitação profissional.</p>
+  <h3>O que é a coleção Viver de Chácara?</h3>
+  <p>É a coleção de livros e cursos sobre como cuidar, melhorar e rentabilizar uma chácara. Já estão no ar o Piscineiro na Prática, o Paisagismo na Prática, o Pedreiro Completo na Prática e o Construção com Contêineres na Prática. Os próximos tratam de pintura, irrigação e horta, entre outros.</p>
+</section>
+<footer><a href="https://academia.villelastay.com.br/academy/cursos/decoracao-de-interiores-na-pratica">Ir para a página do curso</a> · <a href="/campanhas/cursos/">Voltar para o conteúdo de todos os cursos</a></footer>
+</div>
+</body>
+</html>

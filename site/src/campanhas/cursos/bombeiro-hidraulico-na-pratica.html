@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<style>img{max-width:100%}.byline{margin:18px 0 0;font-size:14px;color:var(--band-ink)}
+.byline a{color:var(--band-accent);font-weight:600}
+.byline a:focus-visible{outline:2px solid var(--band-accent);outline-offset:2px}
+</style>
+<title>Bombeiro Hidráulico na Prática: conteúdo do curso</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: uma coluna de leitura; cada aula é uma linha com o número na margem e o conteúdo ao lado. */
+:root{
+  --bg:#F3F6FA; --surface:#FFFFFF; --ink:#0E1B2E; --muted:#56657A; --line:#D5DDE8;
+  --accent:#0A6F96; --accent-soft:#E2F1F7; --band:#0E1B2E; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+  --warn:#8A4B00; --warn-soft:#FBF0DF;
+  --display:"Newsreader",Georgia,"Times New Roman",serif;
+  --body:"Public Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0A1320; --surface:#111D30; --ink:#E7EDF5; --muted:#9DAEC4; --line:#24344D;
+    --accent:#5CCBF2; --accent-soft:#10293A; --band:#060D18; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+    --warn:#F1BE78; --warn-soft:#2B2110; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0A1320; --surface:#111D30; --ink:#E7EDF5; --muted:#9DAEC4; --line:#24344D;
+  --accent:#5CCBF2; --accent-soft:#10293A; --band:#060D18; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+  --warn:#F1BE78; --warn-soft:#2B2110; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;margin:0}
+.wrap{max-width:860px;margin-inline:auto;padding-inline:20px;padding-block:0 72px}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+header.top{background:var(--band);color:var(--band-ink)}
+header.top .wrap{padding-block:44px 40px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--band-accent);margin:0 0 14px}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(30px,5vw,46px);line-height:1.1;margin:0 0 14px;text-wrap:balance}
+header.top p.lead{max-width:62ch;margin:0;color:var(--band-ink);opacity:.88}
+
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin-block:28px 8px}
+nav.toc a{font-size:13px;font-weight:600;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+
+section{margin-top:52px}
+h2{font-family:var(--display);font-weight:600;font-size:28px;line-height:1.2;margin:0 0 8px;text-wrap:balance}
+h2 + p.sub{color:var(--muted);margin:0 0 22px;max-width:65ch}
+h3{font-size:18px;font-weight:700;line-height:1.3;margin:0 0 8px;text-wrap:balance}
+p{margin:0 0 12px;max-width:68ch}
+ul{margin:0 0 12px;padding-left:20px;max-width:68ch}
+li{margin-bottom:6px}
+strong{font-weight:700}
+
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.facts div{background:var(--surface);padding:14px 16px;min-width:0}
+.facts dt{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 2px}
+.facts dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
+
+.thesis{font-family:var(--display);font-size:clamp(22px,3.2vw,28px);line-height:1.3;border-left:3px solid var(--accent);padding-left:18px;margin:0 0 18px;max-width:30em}
+
+.block-title{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:36px 0 4px}
+.lesson{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;padding-block:22px;border-top:1px solid var(--line)}
+.lesson .n{font-family:var(--mono);font-size:22px;color:var(--accent);font-variant-numeric:tabular-nums;line-height:1.2}
+.lesson .body{min-width:0}
+.quote{background:var(--accent-soft);border-radius:8px;padding:10px 14px;margin:10px 0 0;max-width:68ch}
+.quote span{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.quote q{quotes:"“" "”";font-family:var(--display);font-size:18px;line-height:1.35}
+.quote q + q{display:block;margin-top:6px}
+
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 14px;border-bottom:1px solid var(--line)}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;white-space:nowrap}
+td.aula{font-family:var(--mono);font-size:13px;color:var(--muted);white-space:nowrap}
+
+.cases{display:grid;gap:14px}
+.case{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.case p:last-child{margin-bottom:0}
+
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.two > div{min-width:0}
+
+.care{background:var(--warn-soft);border-radius:10px;padding:18px 20px}
+.care h3{color:var(--warn)}
+.care ul{margin-bottom:0}
+
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media (max-width:520px){
+  .lesson{grid-template-columns:1fr;gap:4px}
+  td:first-child{white-space:normal}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">Conteúdo do curso · Villela Academy</p>
+    <h1>Bombeiro Hidráulico na Prática</h1>
+    <p class="lead">25 videoaulas animadas, cada uma com o artigo da aula em PDF, para entender a água da chácara, achar vazamentos sem quebrar nada, fazer oito pequenos reparos no ponto de uso e contratar bem o restante. Coleção Viver de Chácara.</p>
+    <p class="byline"><a href="/campanhas/cursos/">&larr; Conteúdo dos cursos</a> &nbsp;·&nbsp; <a href="https://academia.villelastay.com.br/academy/cursos/bombeiro-hidraulico-na-pratica">Página do curso</a></p>
+  </div>
+</header>
+<div class="wrap">
+<nav class="toc"><a href="#o-que-voce-vai-conquistar">O que você vai conquistar</a><a href="#amostras-gratis">Amostras grátis</a><a href="#o-que-esta-incluido">O que está incluído</a><a href="#conteudo-do-curso">Conteúdo do curso</a><a href="#o-que-voce-vai-aprender">O que você vai aprender</a><a href="#para-quem-e-este-curso">Para quem é este curso</a><a href="#bonus">Bônus</a><a href="#perguntas-frequentes">Perguntas frequentes</a></nav>
+<section>
+  <h2>Ficha do curso</h2>
+  <dl class="facts"><div><dt>Área</dt><dd>Viver de Chácara</dd></div><div><dt>Preço</dt><dd>R$ 39,90</dd></div><div><dt>O que tem dentro</dt><dd>25 aulas · 50 conteúdos (vídeo, artigo, material) · 3 h 15 min de conteúdo · 25 materiais</dd></div></dl>
+  <p class="sub">Preço em 14/12/2026; vale sempre o da página do curso.</p>
+</section>
+<section id="o-que-voce-vai-conquistar">
+  <h2>O que você vai conquistar</h2>
+  <p>Antes da ferramenta, o curso ensina a olhar: qual é a água, a da concessionária ou a do poço? Onde fecha? Há vazamento, e de que rede ele é? Depois vêm os pequenos reparos no ponto de uso, cada um com as condições para começar e o momento de parar. Altura, telhado, vala, esgoto, gás e parte elétrica são serviço contratado. Você termina com o mapa das águas da sua propriedade no papel.</p>
+</section>
+<section id="amostras-gratis">
+  <h2>Amostras grátis</h2>
+  <p>25 trechos das aulas para assistir agora, sem cadastro.</p>
+  <p>Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 1 · 38 sDesenhe a água da chácara sem abrir tampa: o que não se sabe vira pergunta.No curso, o desenho das águas da propriedade e a lista de quem perguntar, sem subir nem abrir nada.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 2 · 45 sAntes de qualquer conserto, aprenda a lista do pare e chame.A aula completa separa o que é seu, o que se contrata e o que só se consulta, e traz a folha de telefones.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 3 · 41 sÁgua com cor, cheiro ou gosto diferente: pare de beber e procure quem responde.No curso, os cuidados com a água que se bebe, o reservatório e o que avisar a quem chega.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 4 · 36 sEntender o caminho da água ajuda a explicar ao profissional o que você viu.No curso, pressão, vazão e gravidade em linguagem simples, vistas do chão.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 5 · 33 sÁgua limpa, esgoto e chuva têm cada uma o seu caminho.No curso, os três caminhos desenhados e os sinais que pedem profissional.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 6 · 45 sO que está escrito no tubo ajuda; escolher material é do profissional.No curso, as peças pelo nome, para você descrever e perguntar sem arriscar.</p>
+  <p>Ver mais 19 amostras</p>
+  <p>Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 7 · 37 sAntes da emergência, descubra onde estão os registros da casa.No curso, a lista de registros, a etiqueta e os limites de cada tarefa.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 8 · 39 sCano desconhecido interrompe o serviço: o mapa leva as interrogações.No curso, a ficha de cada ponto de água e o mapa para entregar a quem vai trabalhar.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 9 · 54 sDuas águas no terreno pedem uma pergunta por escrito a quem responde.No curso, as duas redes da chácara e a folha de perguntas à concessionária.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 10 · 48 sQuem sobe na caixa-d&#39;água é quem foi contratado; você observa do chão.No curso, o que exigir e conferir da limpeza do reservatório, com o pedido por escrito.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 11 · 47 sO teste do hidrômetro só anota e compara: nada se quebra e nada se toca.Esta é a aula gratuita do curso: o teste de vazamento sem quebrar nada, para assistir inteira.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 12 · 34 sEm dúvida, pare e chame; antes, pergunte de que rede é o ponto.No curso, como descobrir de que rede vem cada ponto de água, sem abrir nada.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 13 · 30 sPeça presa ou água que não para: não force e chame.No curso, as condições que decidem se um pequeno reparo é seu ou de profissional, e a hora de parar.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 14 · 37 sAntes de pensar em conserto, faça a ficha da torneira.No curso, a torneira que pinga: o que anotar, o que ler no manual e onde está o limite.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 15 · 38 sDescarga que não para: primeiro descubra o tipo, no papel, sem abrir a tampa.No curso, como observar o vaso, anotar o sinal e passar a informação a quem é do ofício.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 16 · 43 sRalo é serviço contratado: o seu papel é observar, descrever e conferir.No curso, o que fica sob a pia do seu lado do limite e o que se contrata.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 17 · 37 sEsgoto: do lado de fora, só se observa; o resto é com profissional.No curso, os sinais do entupimento e do mau cheiro e o limite do que cabe a você.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 18 · 38 sA fossa não se abre, não se entra, não se esvazia e não se mede.No curso, as caixas, a fossa e os ralos no mapa, com as perguntas para quem faz a limpeza.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 19 · 46 sÁgua de chuva não vai para a fossa: se suspeitar, anote a pergunta.No curso, a chuva no Cerrado, a calha e a enxurrada vistas do chão, e o que pedir ao contratado.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 20 · 51 sCheiro de gás ou vazamento no aquecedor: foto de longe e o nome de quem chamar.No curso, água quente e gás: os sinais, as perguntas e quem chamar em cada caso, sem abrir nada.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 21 · 46 sAntes de chamar a assistência, junte o sintoma, a data e a garantia.No curso, o inventário dos aparelhos, com ficha, garantia e quem atende.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 22 · 34 sPlano para faltar água: uma folha que qualquer pessoa da casa consiga seguir.No curso, o plano de falta de água e a forma de conferir se a folha funciona sozinha.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 23 · 39 sCalha, telhado e tampa: do chão, observe e anote; o resto é contratado.No curso, o calendário de conservação por estação, com o que é seu e o que se contrata.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 24 · 43 sContratar por escrito: quem abre, quem recompõe e o que a garantia cobre.No curso, a folha de pedido ao profissional e o que conferir ao receber o serviço.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 25 · 48 sUma rubrica diz quando o trabalho está pronto, e nada se faz fora do chão.No curso, o projeto integrador que reúne tudo, com a Chácara-Modelo como exemplo.</p>
+  <p>Comprar agora e assistir às aulas completas →</p>
+</section>
+<section id="o-que-esta-incluido">
+  <h2>O que está incluído</h2>
+  <ul><li>Pôr cada serviço em uma das três colunas: o que você faz, o que contrata e o que só consulta</li><li>Reconhecer os casos de parar e chamar, inclusive água com eletricidade e cheiro de gás</li><li>Separar as águas: concessionária, poço, caixa-d&#39;água, esgoto e chuva</li><li>Achar, identificar e etiquetar os registros</li><li>Montar o mapa das águas com o que se sabe e o que falta levantar</li><li>Procurar vazamentos com testes que não desmontam nem quebram nada</li><li>Fazer pequenos reparos em torneira, descarga, engate e sifão, quando as condições permitem</li><li>Observar do chão a caixa-d&#39;água, a calha e a casa de máquinas, e saber quem chamar</li><li>Deixar escrito o plano de falta de água e o calendário de manutenção</li><li>Pedir propostas com o mesmo escopo e receber o serviço antes que o tubo seja escondido</li></ul>
+</section>
+<section id="conteudo-do-curso">
+  <h2>Conteúdo do curso</h2>
+  <h3>Aula 01 — As águas da chácara</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>1.1 As águas da chácara</li><li>1.2 Artigo da aula — As águas da chácara</li></ul>
+  <h3>Aula 02 — Segurança, limites e quando parar</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>2.1 Segurança, limites e quando parar</li><li>2.2 Artigo da aula — Segurança, limites e quando parar</li></ul>
+  <h3>Aula 03 — Água que adoece: beber, esgoto e reservatório</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>3.1 Água que adoece: beber, esgoto e reservatório</li><li>3.2 Artigo da aula — Água que adoece: beber, esgoto e reservatório</li></ul>
+  <h3>Aula 04 — Pressão, vazão e gravidade</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>4.1 Pressão, vazão e gravidade</li><li>4.2 Artigo da aula — Pressão, vazão e gravidade</li></ul>
+  <h3>Aula 05 — O que sobe, o que desce: água, esgoto e chuva</h3>
+  <p class="sub">2 conteúdos · 7 min</p>
+  <ul><li>5.1 O que sobe, o que desce: água, esgoto e chuva</li><li>5.2 Artigo da aula — O que sobe, o que desce: água, esgoto e chuva</li></ul>
+  <h3>Aula 06 — As peças pelo nome</h3>
+  <p class="sub">2 conteúdos · 9 min</p>
+  <ul><li>6.1 As peças pelo nome</li><li>6.2 Artigo da aula — As peças pelo nome</li></ul>
+  <h3>Aula 07 — Os registros: achar, identificar, fechar</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>7.1 Os registros: achar, identificar, fechar</li><li>7.2 Artigo da aula — Os registros: achar, identificar, fechar</li></ul>
+  <h3>Aula 08 — O mapa das águas</h3>
+  <p class="sub">2 conteúdos · 7 min</p>
+  <ul><li>8.1 O mapa das águas</li><li>8.2 Artigo da aula — O mapa das águas</li></ul>
+  <h3>Aula 09 — Rede da concessionária e poço: as duas águas</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>9.1 Rede da concessionária e poço: as duas águas</li><li>9.2 Artigo da aula — Rede da concessionária e poço: as duas águas</li></ul>
+  <h3>Aula 10 — A caixa-d&#39;água: o que exigir e conferir</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>10.1 A caixa-d&#39;água: o que exigir e conferir</li><li>10.2 Artigo da aula — A caixa-d&#39;água: o que exigir e conferir</li></ul>
+  <h3>Aula 11 — Há vazamento? Testes sem quebrar nada</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>11.1 Há vazamento? Testes sem quebrar nada</li><li>11.2 Artigo da aula — Há vazamento? Testes sem quebrar nada</li></ul>
+  <h3>Aula 12 — De que rede é? Diagnóstico</h3>
+  <p class="sub">2 conteúdos · 7 min</p>
+  <ul><li>12.1 De que rede é? Diagnóstico</li><li>12.2 Artigo da aula — De que rede é? Diagnóstico</li></ul>
+  <h3>Aula 13 — Antes de mexer: as condições do reparo</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>13.1 Antes de mexer: as condições do reparo</li><li>13.2 Artigo da aula — Antes de mexer: as condições do reparo</li></ul>
+  <h3>Aula 14 — Torneira que pinga</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>14.1 Torneira que pinga</li><li>14.2 Artigo da aula — Torneira que pinga</li></ul>
+  <h3>Aula 15 — Descarga que não para</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>15.1 Descarga que não para</li><li>15.2 Artigo da aula — Descarga que não para</li></ul>
+  <h3>Aula 16 — Engate, sifão e ralo</h3>
+  <p class="sub">2 conteúdos · 9 min</p>
+  <ul><li>16.1 Engate, sifão e ralo</li><li>16.2 Artigo da aula — Engate, sifão e ralo</li></ul>
+  <h3>Aula 17 — Entupimento e mau cheiro: o limite</h3>
+  <p class="sub">2 conteúdos · 7 min</p>
+  <ul><li>17.1 Entupimento e mau cheiro: o limite</li><li>17.2 Artigo da aula — Entupimento e mau cheiro: o limite</li></ul>
+  <h3>Aula 18 — Fossa, caixas e esgoto no terreno</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>18.1 Fossa, caixas e esgoto no terreno</li><li>18.2 Artigo da aula — Fossa, caixas e esgoto no terreno</li></ul>
+  <h3>Aula 19 — Chuva no Cerrado: calha, condutor e enxurrada</h3>
+  <p class="sub">2 conteúdos · 7 min</p>
+  <ul><li>19.1 Chuva no Cerrado: calha, condutor e enxurrada</li><li>19.2 Artigo da aula — Chuva no Cerrado: calha, condutor e enxurrada</li></ul>
+  <h3>Aula 20 — Água quente e gás: sinais e perguntas</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>20.1 Água quente e gás: sinais e perguntas</li><li>20.2 Artigo da aula — Água quente e gás: sinais e perguntas</li></ul>
+  <h3>Aula 21 — Bombas, pressurizador e casa de máquinas</h3>
+  <p class="sub">2 conteúdos · 7 min</p>
+  <ul><li>21.1 Bombas, pressurizador e casa de máquinas</li><li>21.2 Artigo da aula — Bombas, pressurizador e casa de máquinas</li></ul>
+  <h3>Aula 22 — Faltou água: o plano</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>22.1 Faltou água: o plano</li><li>22.2 Artigo da aula — Faltou água: o plano</li></ul>
+  <h3>Aula 23 — Manutenção, calendário e chegada de hóspede</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>23.1 Manutenção, calendário e chegada de hóspede</li><li>23.2 Artigo da aula — Manutenção, calendário e chegada de hóspede</li></ul>
+  <h3>Aula 24 — Contratar e receber</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>24.1 Contratar e receber</li><li>24.2 Artigo da aula — Contratar e receber</li></ul>
+  <h3>Aula 25 — Projeto integrador e próximos passos</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>25.1 Projeto integrador e próximos passos</li><li>25.2 Artigo da aula — Projeto integrador e próximos passos</li></ul>
+</section>
+<section id="o-que-voce-vai-aprender">
+  <h2>O que você vai aprender</h2>
+  <ul><li>Aula 1: As águas da chácara</li><li>Aula 2: Segurança, limites e quando parar</li><li>Aula 3: Água que adoece: beber, esgoto e reservatório</li><li>Aula 4: Pressão, vazão e gravidade</li><li>Aula 5: O que sobe, o que desce: água, esgoto e chuva</li><li>Aula 6: As peças pelo nome</li><li>Aula 7: Os registros: achar, identificar, fechar</li><li>Aula 8: O mapa das águas</li><li>Aula 9: Rede da concessionária e poço: as duas águas</li><li>Aula 10: A caixa-d&#39;água: o que exigir e conferir</li><li>Aula 11: Há vazamento? Testes sem quebrar nada</li><li>Aula 12: De que rede é? Diagnóstico</li><li>Aula 13: Antes de mexer: as condições do reparo</li><li>Aula 14: Torneira que pinga</li><li>Aula 15: Descarga que não para</li><li>Aula 16: Engate, sifão e ralo</li><li>Aula 17: Entupimento e mau cheiro: o limite</li><li>Aula 18: Fossa, caixas e esgoto no terreno</li><li>Aula 19: Chuva no Cerrado: calha, condutor e enxurrada</li><li>Aula 20: Água quente e gás: sinais e perguntas</li><li>Aula 21: Bombas, pressurizador e casa de máquinas</li><li>Aula 22: Faltou água: o plano</li><li>Aula 23: Manutenção, calendário e chegada de hóspede</li><li>Aula 24: Contratar e receber</li><li>Aula 25: Projeto integrador e próximos passos</li></ul>
+</section>
+<section id="para-quem-e-este-curso">
+  <h2>Para quem é este curso</h2>
+  <ul><li>Dono de chácara ou casa de temporada que quer entender a própria água</li><li>Caseiro ou quem faz a manutenção de uma propriedade</li><li>Quem vai contratar um encanador e quer saber o que pedir e o que conferir</li></ul>
+</section>
+<section id="bonus">
+  <h2>Bônus</h2>
+  <ul><li>Quiz comentado em cada aula: 125 questões com a explicação de cada alternativa</li><li>Caderno de trabalho em cada aula: o que aprendi, o que pratiquei, as tarefas da aula e o resultado esperado</li><li>Tutor Villela: tire dúvidas sobre o conteúdo das aulas e vá ao minuto do vídeo em que o assunto aparece</li><li>Jornada com 9 selos de competência, níveis de Explorador a Mestre e medalhas</li><li>Diagnóstico inicial e teste final (20 questões), para comparar onde você começou e onde chegou</li><li>Villela Lab: 6 missões no papel ou observando do chão e o projeto final, o mapa das águas</li><li>Desafio de 21 dias, com uma ação curta por dia</li><li>5 simulações de decisão: água perto da tomada, o hidrômetro que andou, a torneira sem manual, cheiro de gás e falta de água com hóspede chegando</li><li>9 resumos e modelos para imprimir, entre eles a ficha do ponto, a falta de água e o escopo para contratar</li><li>Audiobook do curso, para ouvir as aulas no carro ou no fone, com a tela bloqueada</li></ul>
+</section>
+<section id="perguntas-frequentes">
+  <h2>Perguntas frequentes</h2>
+  <h3>O que é o Tutor Villela?</h3>
+  <p>É o assistente de inteligência artificial do curso. Ele responde às suas dúvidas com base no conteúdo das aulas e indica o minuto do vídeo em que o assunto é tratado. Ele não substitui o manual do fabricante, a concessionária nem o profissional que avalia no local.</p>
+  <h3>Preciso ter experiência com hidráulica?</h3>
+  <p>Não. O curso não exige conhecimento anterior. Boa parte dos exercícios é de observar, anotar e desenhar.</p>
+  <h3>O curso ensina a limpar caixa-d&#39;água, mexer no telhado ou abrir vala?</h3>
+  <p>Não. Você trabalha só com os pés no chão. Altura, telhado, caixa elevada e vala são serviço contratado: o curso ensina o que observar, o que exigir e como conferir.</p>
+  <h3>O curso ensina a mexer em gás, chuveiro elétrico ou bomba?</h3>
+  <p>Não. Gás, aquecedor, chuveiro elétrico e a parte elétrica de bombas são de profissional. O curso mostra os sinais, as perguntas e a quem recorrer.</p>
+  <h3>O conteúdo foi revisado por encanador ou engenheiro?</h3>
+  <p>Não. O conteúdo não passou por revisão de encanador, engenheiro, profissional de gás, eletricista ou técnico de segurança. O que está nas aulas não substitui a avaliação no local.</p>
+  <h3>As aulas são filmadas?</h3>
+  <p>São videoaulas animadas, de cerca de oito minutos cada, e cada aula vem com o artigo em PDF.</p>
+  <h3>Por quanto tempo tenho acesso? Tem certificado?</h3>
+  <p>O acesso é de 1 ano a partir da compra. Ao concluir todas as aulas, você recebe o Certificado da Villela Academy, que registra a conclusão e não é habilitação profissional.</p>
+</section>
+<footer><a href="https://academia.villelastay.com.br/academy/cursos/bombeiro-hidraulico-na-pratica">Ir para a página do curso</a> · <a href="/campanhas/cursos/">Voltar para o conteúdo de todos os cursos</a></footer>
+</div>
+</body>
+</html>

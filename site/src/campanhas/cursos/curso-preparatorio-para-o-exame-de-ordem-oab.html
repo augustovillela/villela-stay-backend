@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<style>img{max-width:100%}.byline{margin:18px 0 0;font-size:14px;color:var(--band-ink)}
+.byline a{color:var(--band-accent);font-weight:600}
+.byline a:focus-visible{outline:2px solid var(--band-accent);outline-offset:2px}
+</style>
+<title>Curso Preparatório para o Exame de Ordem (OAB): conteúdo do curso</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: uma coluna de leitura; cada aula é uma linha com o número na margem e o conteúdo ao lado. */
+:root{
+  --bg:#F3F6FA; --surface:#FFFFFF; --ink:#0E1B2E; --muted:#56657A; --line:#D5DDE8;
+  --accent:#0A6F96; --accent-soft:#E2F1F7; --band:#0E1B2E; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+  --warn:#8A4B00; --warn-soft:#FBF0DF;
+  --display:"Newsreader",Georgia,"Times New Roman",serif;
+  --body:"Public Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0A1320; --surface:#111D30; --ink:#E7EDF5; --muted:#9DAEC4; --line:#24344D;
+    --accent:#5CCBF2; --accent-soft:#10293A; --band:#060D18; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+    --warn:#F1BE78; --warn-soft:#2B2110; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0A1320; --surface:#111D30; --ink:#E7EDF5; --muted:#9DAEC4; --line:#24344D;
+  --accent:#5CCBF2; --accent-soft:#10293A; --band:#060D18; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+  --warn:#F1BE78; --warn-soft:#2B2110; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;margin:0}
+.wrap{max-width:860px;margin-inline:auto;padding-inline:20px;padding-block:0 72px}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+header.top{background:var(--band);color:var(--band-ink)}
+header.top .wrap{padding-block:44px 40px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--band-accent);margin:0 0 14px}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(30px,5vw,46px);line-height:1.1;margin:0 0 14px;text-wrap:balance}
+header.top p.lead{max-width:62ch;margin:0;color:var(--band-ink);opacity:.88}
+
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin-block:28px 8px}
+nav.toc a{font-size:13px;font-weight:600;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+
+section{margin-top:52px}
+h2{font-family:var(--display);font-weight:600;font-size:28px;line-height:1.2;margin:0 0 8px;text-wrap:balance}
+h2 + p.sub{color:var(--muted);margin:0 0 22px;max-width:65ch}
+h3{font-size:18px;font-weight:700;line-height:1.3;margin:0 0 8px;text-wrap:balance}
+p{margin:0 0 12px;max-width:68ch}
+ul{margin:0 0 12px;padding-left:20px;max-width:68ch}
+li{margin-bottom:6px}
+strong{font-weight:700}
+
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.facts div{background:var(--surface);padding:14px 16px;min-width:0}
+.facts dt{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 2px}
+.facts dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
+
+.thesis{font-family:var(--display);font-size:clamp(22px,3.2vw,28px);line-height:1.3;border-left:3px solid var(--accent);padding-left:18px;margin:0 0 18px;max-width:30em}
+
+.block-title{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:36px 0 4px}
+.lesson{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;padding-block:22px;border-top:1px solid var(--line)}
+.lesson .n{font-family:var(--mono);font-size:22px;color:var(--accent);font-variant-numeric:tabular-nums;line-height:1.2}
+.lesson .body{min-width:0}
+.quote{background:var(--accent-soft);border-radius:8px;padding:10px 14px;margin:10px 0 0;max-width:68ch}
+.quote span{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.quote q{quotes:"“" "”";font-family:var(--display);font-size:18px;line-height:1.35}
+.quote q + q{display:block;margin-top:6px}
+
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 14px;border-bottom:1px solid var(--line)}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;white-space:nowrap}
+td.aula{font-family:var(--mono);font-size:13px;color:var(--muted);white-space:nowrap}
+
+.cases{display:grid;gap:14px}
+.case{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.case p:last-child{margin-bottom:0}
+
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.two > div{min-width:0}
+
+.care{background:var(--warn-soft);border-radius:10px;padding:18px 20px}
+.care h3{color:var(--warn)}
+.care ul{margin-bottom:0}
+
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media (max-width:520px){
+  .lesson{grid-template-columns:1fr;gap:4px}
+  td:first-child{white-space:normal}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">Conteúdo do curso · Villela Academy</p>
+    <h1>Curso Preparatório para o Exame de Ordem (OAB)</h1>
+    <p class="lead">Exame de Ordem (OAB), 1ª e 2ª fases: 501 aulas, 495 em vídeo, audiobook de 77 capítulos, 540 questões, 2.005 cards, lei e jurisprudência para consulta e a 2ª fase nas 7 áreas. Curso independente, sem promessa de aprovação. Acesso por 1 ano.</p>
+    <p class="byline"><a href="/campanhas/cursos/">&larr; Conteúdo dos cursos</a> &nbsp;·&nbsp; <a href="https://academia.villelastay.com.br/academy/cursos/curso-preparatorio-para-o-exame-de-ordem-oab">Página do curso</a></p>
+  </div>
+</header>
+<div class="wrap">
+<nav class="toc"><a href="#o-que-voce-vai-conquistar">O que você vai conquistar</a><a href="#o-que-esta-incluido">O que está incluído</a><a href="#conteudo-do-curso">Conteúdo do curso</a><a href="#o-que-voce-vai-aprender">O que você vai aprender</a><a href="#para-quem-e-este-curso">Para quem é este curso</a><a href="#perguntas-frequentes">Perguntas frequentes</a></nav>
+<section>
+  <h2>Ficha do curso</h2>
+  <dl class="facts"><div><dt>Área</dt><dd>Concursos Públicos</dd></div><div><dt>Preço</dt><dd>R$ 69,90</dd></div><div><dt>O que tem dentro</dt><dd>501 aulas · 501 videoaulas · 64 h 14 min de vídeo · 540 questões · 2.005 cards de revisão</dd></div></dl>
+  <p class="sub">Preço em 14/12/2026; vale sempre o da página do curso.</p>
+</section>
+<section id="o-que-voce-vai-conquistar">
+  <h2>O que você vai conquistar</h2>
+  <p>O Exame de Ordem tem duas fases: 80 questões objetivas, com aprovação em 40 acertos, e uma prova prático-profissional de 10 pontos, com uma peça e quatro discursivas da área que você escolher, com aprovação em 6,00.</p>
+  <p>Este curso organiza o estudo pelo programa do edital do 48º Exame, ponto a ponto. Na 1ª fase, cada ponto leva às aulas, às questões e aos cards que o cobrem. Na 2ª fase, há uma trilha para cada uma das sete áreas de opção, com a técnica da peça, as peças que mais caem, as discursivas e um simulado no formato da prova.</p>
+  <p>São 77 aulas próprias, todas com videoaula, e 424 aulas aproveitadas de outros cursos da Academy, 418 delas em vídeo. Não somos a OAB nem a FGV, o curso não tem vínculo oficial com elas e não promete aprovação.</p>
+</section>
+<section id="o-que-esta-incluido">
+  <h2>O que está incluído</h2>
+  <ul><li>501 aulas no percurso: 77 próprias, escritas para este curso, e 424 aproveitadas de outros cursos da Academy, ligadas por referência, sem cópia. São 495 videoaulas, cerca de 63 horas: as 77 próprias (aulas animadas com narração em voz sintética, cerca de 9 horas) e 418 das aproveitadas.</li><li>540 questões e 2.005 cards: 317 objetivas oficiais da FGV, 80 autorais e 143 abertas da 2ª fase. O simulado de 80 sorteia entre 389 objetivas, por matéria, nas quantidades observadas nos 43º, 44º, 46º e 47º Exames; aprovação com 40.</li><li>Audiobook das 77 aulas próprias, com narração em voz sintética, para ouvir no player do site (cerca de 7 horas).</li><li>Nas 77 aulas próprias: resumos curtos para escolher quanto ler, revisão de véspera (fichas, slides e mapa, nos focos prova objetiva e prova escrita) e destaques no texto da aula.</li><li>Legislação e jurisprudência para consulta dentro do curso: 400 normas e 747 verbetes de súmulas, temas e ações do STF, do STJ e do TST, ligados aos pontos do programa.</li><li>Sete trilhas de 2ª fase, uma por área de opção (Administrativo, Civil, Constitucional, Empresarial, Penal, Tributário e Trabalho): técnica da peça, peças recorrentes, discursivas e um simulado por área.</li><li>Aulas comuns a todas as áreas: estrutura da peça, o que pode e o que não pode levar à prova, o que gera nota zero e como usar as cinco horas.</li><li>Aulas de método da 1ª fase e plano de estudo em ciclos. Acesso por 1 ano, com as atualizações do período.</li><li>Desafio de 21 dias, Lab com 13 missões (a última é um projeto), 6 simulações com decisões, 11 folhas de revisão e 28 modelos de peça ou de resposta, sempre como minuta de ensino.</li><li>Tutor Villela com base no texto das aulas, para tirar dúvidas (inteligência artificial, cobrada à parte, por uso).</li></ul>
+</section>
+<section id="conteudo-do-curso">
+  <h2>Conteúdo do curso</h2>
+  <ul><li>Exame de Ordem (OAB) — programa de paradigma para o 49º Exame de Ordem Unificado — 501 aulas</li></ul>
+</section>
+<section id="o-que-voce-vai-aprender">
+  <h2>O que você vai aprender</h2>
+  <ul><li>A 1ª fase, ponto a ponto: Estatuto da Advocacia e Código de Ética, Direitos Humanos, Filosofia do Direito e as disciplinas do Eixo de Formação Profissional</li><li>A estrutura da peça: endereçamento, qualificação, fatos, direito, pedidos e fecho, e o que leva à nota zero</li><li>As peças que mais caem em cada uma das sete áreas de opção, com peça-modelo em minuta de ensino</li><li>As discursivas da 2ª fase: como responder item a item, com fundamento em dispositivo legal</li><li>O material permitido e proibido na 2ª fase e a administração das cinco horas de prova</li></ul>
+</section>
+<section id="para-quem-e-este-curso">
+  <h2>Para quem é este curso</h2>
+  <ul><li>Bacharel (ou estudante nos dois últimos semestres) que quer se preparar para as duas fases do Exame de Ordem</li><li>Quem já escolheu a área da 2ª fase e quer treinar a peça e as discursivas dela, com simulado no formato da prova</li><li>Quem estuda por pontos do programa e quer ver aula, questão e card do mesmo ponto no mesmo lugar</li><li>Não é para quem procura atalho nem promessa de aprovação</li></ul>
+</section>
+<section id="perguntas-frequentes">
+  <h2>Perguntas frequentes</h2>
+  <h3>Este curso é da OAB ou da FGV?</h3>
+  <p>Não. O Exame de Ordem Unificado é feito pelo Conselho Federal da OAB e executado pela FGV. Este é um curso preparatório independente da Villela Academy: não somos a OAB nem a FGV, e não há vínculo oficial com elas.</p>
+  <h3>O que o curso tem hoje?</h3>
+  <p>501 aulas no percurso (77 próprias e 424 aproveitadas de outros cursos da Academy), 495 videoaulas, o audiobook das 77 próprias (que também têm resumos curtos, revisão de véspera e destaques no texto), 400 normas e 747 verbetes para consulta, 540 questões (317 oficiais da FGV, 80 objetivas autorais e 143 abertas da 2ª fase), 2.005 cards, o Tutor, o desafio de 21 dias, o Lab, as simulações e as folhas e modelos. Na 2ª fase, há uma trilha para cada uma das sete áreas de opção, com um simulado por área, e aulas comuns a todas as áreas.</p>
+  <h3>Preciso estudar as sete áreas da 2ª fase?</h3>
+  <p>Não. Na 2ª fase você escolhe uma área, e o curso tem uma trilha para cada uma: Administrativo, Civil, Constitucional, Empresarial, Penal, Tributário e Trabalho. Estude as aulas comuns e a trilha da sua área. A 1ª fase é igual para todos.</p>
+  <h3>As aulas são só deste curso? E há videoaulas?</h3>
+  <p>As 77 aulas próprias foram escritas para este curso e todas têm videoaula animada, com narração em voz sintética, além do texto de estudo. As 424 aulas aproveitadas vêm de outros cursos da Academy, sem cópia: 418 têm videoaula. Elas foram escritas para outras carreiras, por isso nem todas trazem o ângulo do Exame de Ordem.</p>
+  <h3>O curso corrige a minha peça ou as minhas discursivas?</h3>
+  <p>Não há correção humana. Cada questão aberta traz critérios de pontuação para você se autoavaliar, e as peças-modelo são minutas de ensino, não padrão oficial de resposta. O Tutor Villela e os demais recursos com inteligência artificial são cobrados à parte, por uso.</p>
+  <h3>As aulas estão atualizadas? O que muda quando sair o edital do 49º Exame?</h3>
+  <p>As aulas próprias seguem a legislação vigente lida em fontes oficiais até o edital do 48º Exame, e a prova não cobra lei posterior à publicação do edital (item 3.6.14.4 do edital do 48º). Quando o edital do 49º Exame for publicado, o programa será comparado ponto a ponto e o curso será ajustado. As atualizações do seu ano de acesso estão incluídas.</p>
+  <h3>De onde vem o programa da 1ª fase?</h3>
+  <p>O edital detalha o programa da prova prático-profissional por área, e o da 1ª fase segue os eixos do Provimento 144/2011 do Conselho Federal: formação profissional, direitos humanos, filosofia do direito, Estatuto da Advocacia, Regulamento Geral e Código de Ética e Disciplina. O curso organiza esses eixos e o programa do edital em pontos de estudo.</p>
+  <h3>Quais são a garantia e o prazo de acesso?</h3>
+  <p>O acesso é de 1 ano a partir da compra. A garantia é de 7 dias: se o curso não for para você, peça o reembolso dentro do prazo, conforme a Política de Reembolso da Academy. O curso não promete aprovação nem resultado.</p>
+</section>
+<footer><a href="https://academia.villelastay.com.br/academy/cursos/curso-preparatorio-para-o-exame-de-ordem-oab">Ir para a página do curso</a> · <a href="/campanhas/cursos/">Voltar para o conteúdo de todos os cursos</a></footer>
+</div>
+</body>
+</html>

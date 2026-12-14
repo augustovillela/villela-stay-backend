@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<style>img{max-width:100%}.byline{margin:18px 0 0;font-size:14px;color:var(--band-ink)}
+.byline a{color:var(--band-accent);font-weight:600}
+.byline a:focus-visible{outline:2px solid var(--band-accent);outline-offset:2px}
+</style>
+<title>Curso Preparatório para a Magistratura Federal (TRF-1 e demais TRFs): conteúdo do curso</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: uma coluna de leitura; cada aula é uma linha com o número na margem e o conteúdo ao lado. */
+:root{
+  --bg:#F3F6FA; --surface:#FFFFFF; --ink:#0E1B2E; --muted:#56657A; --line:#D5DDE8;
+  --accent:#0A6F96; --accent-soft:#E2F1F7; --band:#0E1B2E; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+  --warn:#8A4B00; --warn-soft:#FBF0DF;
+  --display:"Newsreader",Georgia,"Times New Roman",serif;
+  --body:"Public Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0A1320; --surface:#111D30; --ink:#E7EDF5; --muted:#9DAEC4; --line:#24344D;
+    --accent:#5CCBF2; --accent-soft:#10293A; --band:#060D18; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+    --warn:#F1BE78; --warn-soft:#2B2110; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0A1320; --surface:#111D30; --ink:#E7EDF5; --muted:#9DAEC4; --line:#24344D;
+  --accent:#5CCBF2; --accent-soft:#10293A; --band:#060D18; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+  --warn:#F1BE78; --warn-soft:#2B2110; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;margin:0}
+.wrap{max-width:860px;margin-inline:auto;padding-inline:20px;padding-block:0 72px}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+header.top{background:var(--band);color:var(--band-ink)}
+header.top .wrap{padding-block:44px 40px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--band-accent);margin:0 0 14px}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(30px,5vw,46px);line-height:1.1;margin:0 0 14px;text-wrap:balance}
+header.top p.lead{max-width:62ch;margin:0;color:var(--band-ink);opacity:.88}
+
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin-block:28px 8px}
+nav.toc a{font-size:13px;font-weight:600;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+
+section{margin-top:52px}
+h2{font-family:var(--display);font-weight:600;font-size:28px;line-height:1.2;margin:0 0 8px;text-wrap:balance}
+h2 + p.sub{color:var(--muted);margin:0 0 22px;max-width:65ch}
+h3{font-size:18px;font-weight:700;line-height:1.3;margin:0 0 8px;text-wrap:balance}
+p{margin:0 0 12px;max-width:68ch}
+ul{margin:0 0 12px;padding-left:20px;max-width:68ch}
+li{margin-bottom:6px}
+strong{font-weight:700}
+
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.facts div{background:var(--surface);padding:14px 16px;min-width:0}
+.facts dt{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 2px}
+.facts dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
+
+.thesis{font-family:var(--display);font-size:clamp(22px,3.2vw,28px);line-height:1.3;border-left:3px solid var(--accent);padding-left:18px;margin:0 0 18px;max-width:30em}
+
+.block-title{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:36px 0 4px}
+.lesson{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;padding-block:22px;border-top:1px solid var(--line)}
+.lesson .n{font-family:var(--mono);font-size:22px;color:var(--accent);font-variant-numeric:tabular-nums;line-height:1.2}
+.lesson .body{min-width:0}
+.quote{background:var(--accent-soft);border-radius:8px;padding:10px 14px;margin:10px 0 0;max-width:68ch}
+.quote span{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.quote q{quotes:"“" "”";font-family:var(--display);font-size:18px;line-height:1.35}
+.quote q + q{display:block;margin-top:6px}
+
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 14px;border-bottom:1px solid var(--line)}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;white-space:nowrap}
+td.aula{font-family:var(--mono);font-size:13px;color:var(--muted);white-space:nowrap}
+
+.cases{display:grid;gap:14px}
+.case{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.case p:last-child{margin-bottom:0}
+
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.two > div{min-width:0}
+
+.care{background:var(--warn-soft);border-radius:10px;padding:18px 20px}
+.care h3{color:var(--warn)}
+.care ul{margin-bottom:0}
+
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media (max-width:520px){
+  .lesson{grid-template-columns:1fr;gap:4px}
+  td:first-child{white-space:normal}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">Conteúdo do curso · Villela Academy</p>
+    <h1>Curso Preparatório para a Magistratura Federal (TRF-1 e demais TRFs)</h1>
+    <p class="lead">Preparação pelo programa oficial do último concurso para Juiz Federal Substituto do TRF-1 (XVIII, Edital 1/2025, banca FGV), válido também para os demais TRFs, com a preparação para o ENAM, a técnica de sentença cível e criminal federal e o ângulo federal de cada disciplina. Acesso por 1 ano.</p>
+    <p class="byline"><a href="/campanhas/cursos/">&larr; Conteúdo dos cursos</a> &nbsp;·&nbsp; <a href="https://academia.villelastay.com.br/academy/cursos/curso-preparatorio-para-a-magistratura-federal-trf-1-e-demais-trfs">Página do curso</a></p>
+  </div>
+</header>
+<div class="wrap">
+<nav class="toc"><a href="#o-que-voce-vai-conquistar">O que você vai conquistar</a><a href="#o-que-esta-incluido">O que está incluído</a><a href="#conteudo-do-curso">Conteúdo do curso</a><a href="#o-que-voce-vai-aprender">O que você vai aprender</a><a href="#para-quem-e-este-curso">Para quem é este curso</a><a href="#perguntas-frequentes">Perguntas frequentes</a></nav>
+<section>
+  <h2>Ficha do curso</h2>
+  <dl class="facts"><div><dt>Área</dt><dd>Concursos Públicos</dd></div><div><dt>Preço</dt><dd>R$ 99,90</dd></div><div><dt>O que tem dentro</dt><dd>757 aulas em 16 disciplinas · 757 videoaulas · 95 h 44 min de vídeo · 954 questões · 3.028 cards de revisão</dd></div></dl>
+  <p class="sub">Preço em 14/12/2026; vale sempre o da página do curso.</p>
+</section>
+<section id="o-que-voce-vai-conquistar">
+  <h2>O que você vai conquistar</h2>
+  <p>O programa do concurso de Juiz Federal Substituto é extenso e pede o ângulo federal de cada disciplina: Previdenciário, competência da Justiça Federal e dos Juizados Especiais Federais, tributário federal, financiamento imobiliário, penal e processual penal federal, direito internacional e ambiental, além da preparação para o ENAM.</p>
+  <p>Este curso organiza o estudo pelo programa do XVIII Concurso do TRF-1 (Edital 01/2025, publicado em 28/02/2025 e retificado em 28/04/2025), que segue o Anexo da Resolução CNJ 75/2009, o mesmo dos demais Tribunais Regionais Federais. Cada ponto do programa tem a sua aula, as suas questões e os seus cards, com lei e jurisprudência ligadas. Onde o programa coincide com o de outros cursos da Academy, as aulas são as mesmas, sem cópia; onde a magistratura federal pede mais, o curso tem aulas próprias, com videoaula.</p>
+  <p>O curso não promete aprovação: organiza o estudo pelo edital e mede o que você demonstra saber.</p>
+</section>
+<section id="o-que-esta-incluido">
+  <h2>O que está incluído</h2>
+  <ul><li>Programa do XVIII Concurso (TRF-1) com 756 pontos: cada um tem a sua aula, com a localização no edital.</li><li>92 aulas próprias, escritas para o ângulo federal, e 664 aulas reunidas de outros cursos da Academy nos pontos em que o programa coincide. Cada aula própria traz desafio, explicação, exemplo, recordação, prática com pistas, aplicação e síntese.</li><li>92 videoaulas animadas, uma para cada aula própria, além das videoaulas das aulas reunidas de outros cursos.</li><li>954 questões com procedência e comentário: 368 autorais e 586 de provas oficiais (a objetiva do XVIII Concurso, os cadernos do ENAM e as discursivas).</li><li>368 cards de revisão espaçada nas aulas próprias; somados aos das aulas reunidas de outros cursos, o curso reúne 3.024 cards.</li><li>Legislação e jurisprudência ligadas aos itens do programa: 339 dos 342 itens têm lei ligada (589 diplomas, 39.452 vínculos, os 134 itens do ENAM inclusive) e 258 têm jurisprudência (2.755 vínculos, em 14 coleções de súmulas, temas e ações).</li><li>Texto de lei na redação vigente, com data de referência de 28/02/2025 (Edital nº 01/2025): o que mudou depois do edital vem marcado (2.954 dispositivos de 209 diplomas). A curadoria do que se liga a cada item é assistida por IA, sem revisão jurídica humana.</li><li>Preparação para o ENAM, exigido para a inscrição preliminar nos concursos da magistratura (Resolução CNJ 75/2009, art. 4º-A): trilha das disciplinas do exame e cadernos oficiais para praticar.</li><li>Técnica de sentença cível e criminal federal, com comentário do curso (a banca não divulga padrão oficial de resposta).</li><li>Diagnóstico de entrada e plano de estudo conforme a sua disponibilidade semanal.</li><li>Acesso por 1 ano a partir da compra, com as atualizações publicadas no período.</li></ul>
+</section>
+<section id="conteudo-do-curso">
+  <h2>Conteúdo do curso</h2>
+  <ul><li>Método de estudo — 582 aulas</li><li>A — Sociologia — 4 aulas</li><li>B — Psicologia judiciária — 7 aulas</li><li>C — Ética e Estatuto da Magistratura — 15 aulas</li><li>D — Filosofia — 4 aulas</li><li>E — Teoria Geral do Direito e da Política — 12 aulas</li><li>F — Direito Digital — 4 aulas</li><li>G — Pragmatismo, Análise Econômica do Direito e Economia Comportamental — 5 aulas</li><li>H — Antidiscriminação — 5 aulas</li><li>ENAM — Direito Administrativo (10 questões por edição) — 17 aulas</li><li>ENAM — Direito Civil (12 questões por edição) — 25 aulas</li><li>ENAM — Direito Constitucional (16 questões por edição) — 21 aulas</li><li>ENAM — Noções Gerais de Direito e Formação Humanística (6 questões por edição) — 7 aulas</li><li>ENAM — Direitos Humanos (6 questões por edição) — 5 aulas</li><li>ENAM — Direito Processual Civil (12 questões por edição) — 29 aulas</li><li>ENAM — Direito Empresarial (6 questões por edição) — 3 aulas</li><li>ENAM — Direito Penal (12 questões por edição) — 12 aulas</li></ul>
+</section>
+<section id="o-que-voce-vai-aprender">
+  <h2>O que você vai aprender</h2>
+  <ul><li>Direito Previdenciário (10 aulas próprias): segurados e dependentes, cálculo e aposentadorias após a EC 103, pensão, processo administrativo e ações na Justiça Federal</li><li>Competência cível da Justiça Federal e Juizados Especiais Federais (Turmas Recursais, TRU e TNU), com a sentença cível federal na prática</li><li>Direito Tributário e Financeiro (9 aulas próprias): despesa pública, precatórios, dívida ativa, transação e garantias do crédito tributário</li><li>Sistema Financeiro da Habitação e execução extrajudicial no financiamento imobiliário (4 aulas próprias)</li><li>Direito Penal e Processual Penal no recorte federal (9 aulas próprias): crimes funcionais, lavagem de capitais, competência originária e prerrogativa de foro, cooperação penal internacional</li><li>Técnica da sentença criminal federal: leitura do caso, plano de redação, mérito, dosimetria e dispositivo</li><li>Direito Internacional Público e Privado (16 aulas próprias): tratados, ONU, direitos humanos, direito do mar, cooperação jurídica e sequestro internacional de crianças</li><li>Direito Ambiental no recorte federal (6 aulas próprias): licenciamento, grandes obras e competência da Justiça Federal</li><li>Direito Econômico e comércio internacional: ordem econômica, defesa comercial, dumping e salvaguardas</li><li>Direito Constitucional federal: federalismo na jurisprudência do STF, direitos fundamentais e Justiça Federal, constituição econômica</li><li>Carreira e governo da Justiça Federal: ingresso, vitaliciamento, promoção, remoção, CJF e Corregedoria</li><li>Temas do recorte federal: crimes de responsabilidade e abuso de autoridade, juizados criminais, presídios federais, ECA, desapropriação agrária e Estatuto da Advocacia</li><li>Legislação e jurisprudência ligadas a cada item do programa, com a data de referência e a marcação do que mudou depois do edital</li><li>Trilha do ENAM e prática com cadernos oficiais</li></ul>
+</section>
+<section id="para-quem-e-este-curso">
+  <h2>Para quem é este curso</h2>
+  <ul><li>Bacharel em Direito que se prepara para a carreira de Juiz(a) Federal Substituto(a) e quer estudar pelo programa do último concurso do TRF-1</li><li>Quem vai prestar concurso em outro Tribunal Regional Federal e quer partir do programa-base da Resolução CNJ 75/2009</li><li>Quem precisa se preparar para o ENAM, requisito da inscrição nos concursos da magistratura</li><li>Quem quer treinar com questões de provas oficiais e questões autorais comentadas, e revisar com cards</li><li>Quem quer cobrir o ângulo federal de cada disciplina, do Previdenciário à competência da Justiça Federal</li><li>Não é para quem procura atalho nem promessa de resultado: aqui se estuda o programa, ponto a ponto</li></ul>
+</section>
+<section id="perguntas-frequentes">
+  <h2>Perguntas frequentes</h2>
+  <h3>O que está incluso no curso?</h3>
+  <p>As 92 aulas próprias, cada uma com videoaula animada, e as 664 aulas reunidas de outros cursos da Academy nos pontos em que o programa coincide; 368 questões autorais e 586 questões de provas oficiais; 368 cards de revisão espaçada nas aulas próprias (3.024 com os das aulas reunidas); as abas Legislação e Jurisprudência ligadas aos itens do programa; a trilha do ENAM, a técnica de sentença cível e criminal federal, o diagnóstico de entrada e o plano de estudo; o Tutor Villela (1.879 trechos das aulas próprias), a jornada (desafio de 21 dias, 9 itens de laboratório, 16 recursos e 6 simulações) e o audiobook (750 capítulos; o capítulo 1 é amostra aberta). O Tutor e os demais recursos com inteligência artificial são cobrados à parte, por uso. O acesso dura 1 ano a partir da compra.</p>
+  <h3>Qual concurso é a referência e ele está aberto?</h3>
+  <p>A referência é o XVIII Concurso para Juiz Federal Substituto do TRF-1, banca FGV, com o Edital 01/2025 (publicado em 28/02/2025 e retificado em 28/04/2025). O programa segue o Anexo da Resolução CNJ 75/2009, o mesmo dos demais TRFs. Pelo levantamento do curso em 21/11/2026, o XVIII estava em fase final e não havia edital novo do TRF-1 nem previsão de um XIX. Cada TRF publica o seu próprio edital: confira sempre o edital do concurso em que você vai se inscrever.</p>
+  <h3>Como funcionam a legislação e a jurisprudência?</h3>
+  <p>As abas Legislação e Jurisprudência ligam textos aos itens do programa: 339 dos 342 itens têm lei ligada (589 diplomas, 39.452 vínculos) e 258 têm jurisprudência (2.755 vínculos, em 14 coleções). O texto principal é a redação vigente; a data de referência é 28/02/2025 (Edital nº 01/2025) e o que mudou depois dela vem marcado (2.954 dispositivos de 209 diplomas). A escolha do que liga a cada item é curadoria de pertinência assistida por IA, sem revisão jurídica humana: use como mapa de estudo e confira no texto oficial. Três itens de Humanística ficaram sem vínculo, por serem conceituais, sem norma que os sustente.</p>
+  <h3>Como funciona o estudo?</h3>
+  <p>Você faz o diagnóstico de entrada, informa quantas horas por semana pode estudar e recebe um plano. Cada ponto do programa tem aula, questões e cards. As questões trazem o comentário do curso e a procedência (autoral ou prova oficial), e os cards entram na revisão espaçada.</p>
+  <h3>O que acontece quando sair um edital novo?</h3>
+  <p>O curso foi montado sobre o programa do XVIII Concurso. Quando um edital novo for publicado, o primeiro trabalho é comparar o programa novo com este, ponto a ponto. As atualizações publicadas durante o seu ano de acesso estão incluídas.</p>
+  <h3>Quais são a garantia e o prazo de acesso?</h3>
+  <p>O acesso é de 1 ano a partir da compra. A garantia é de 7 dias: se o curso não for para você, peça o reembolso dentro do prazo, conforme a Política de Reembolso da Academy.</p>
+  <h3>O que o curso NÃO inclui hoje?</h3>
+  <p>O curso não promete aprovação nem resultado. Não há quizzes, cadernos de trabalho nem biblioteca de prompts. O Tutor Villela e os demais recursos com inteligência artificial são cobrados à parte, por uso. A jornada foi escrita por IA a partir das aulas, e a legislação e a jurisprudência são ligadas por curadoria assistida por IA, ambas sem revisão jurídica humana. O curso não substitui a leitura do edital e da legislação atualizada do concurso que você vai prestar.</p>
+</section>
+<footer><a href="https://academia.villelastay.com.br/academy/cursos/curso-preparatorio-para-a-magistratura-federal-trf-1-e-demais-trfs">Ir para a página do curso</a> · <a href="/campanhas/cursos/">Voltar para o conteúdo de todos os cursos</a></footer>
+</div>
+</body>
+</html>

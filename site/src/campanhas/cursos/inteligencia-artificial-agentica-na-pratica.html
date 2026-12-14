@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<style>img{max-width:100%}.byline{margin:18px 0 0;font-size:14px;color:var(--band-ink)}
+.byline a{color:var(--band-accent);font-weight:600}
+.byline a:focus-visible{outline:2px solid var(--band-accent);outline-offset:2px}
+</style>
+<title>Inteligência Artificial Agêntica na Prática: conteúdo do curso</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: uma coluna de leitura; cada aula é uma linha com o número na margem e o conteúdo ao lado. */
+:root{
+  --bg:#F3F6FA; --surface:#FFFFFF; --ink:#0E1B2E; --muted:#56657A; --line:#D5DDE8;
+  --accent:#0A6F96; --accent-soft:#E2F1F7; --band:#0E1B2E; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+  --warn:#8A4B00; --warn-soft:#FBF0DF;
+  --display:"Newsreader",Georgia,"Times New Roman",serif;
+  --body:"Public Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0A1320; --surface:#111D30; --ink:#E7EDF5; --muted:#9DAEC4; --line:#24344D;
+    --accent:#5CCBF2; --accent-soft:#10293A; --band:#060D18; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+    --warn:#F1BE78; --warn-soft:#2B2110; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0A1320; --surface:#111D30; --ink:#E7EDF5; --muted:#9DAEC4; --line:#24344D;
+  --accent:#5CCBF2; --accent-soft:#10293A; --band:#060D18; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+  --warn:#F1BE78; --warn-soft:#2B2110; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;margin:0}
+.wrap{max-width:860px;margin-inline:auto;padding-inline:20px;padding-block:0 72px}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+header.top{background:var(--band);color:var(--band-ink)}
+header.top .wrap{padding-block:44px 40px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--band-accent);margin:0 0 14px}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(30px,5vw,46px);line-height:1.1;margin:0 0 14px;text-wrap:balance}
+header.top p.lead{max-width:62ch;margin:0;color:var(--band-ink);opacity:.88}
+
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin-block:28px 8px}
+nav.toc a{font-size:13px;font-weight:600;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+
+section{margin-top:52px}
+h2{font-family:var(--display);font-weight:600;font-size:28px;line-height:1.2;margin:0 0 8px;text-wrap:balance}
+h2 + p.sub{color:var(--muted);margin:0 0 22px;max-width:65ch}
+h3{font-size:18px;font-weight:700;line-height:1.3;margin:0 0 8px;text-wrap:balance}
+p{margin:0 0 12px;max-width:68ch}
+ul{margin:0 0 12px;padding-left:20px;max-width:68ch}
+li{margin-bottom:6px}
+strong{font-weight:700}
+
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.facts div{background:var(--surface);padding:14px 16px;min-width:0}
+.facts dt{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 2px}
+.facts dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
+
+.thesis{font-family:var(--display);font-size:clamp(22px,3.2vw,28px);line-height:1.3;border-left:3px solid var(--accent);padding-left:18px;margin:0 0 18px;max-width:30em}
+
+.block-title{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:36px 0 4px}
+.lesson{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;padding-block:22px;border-top:1px solid var(--line)}
+.lesson .n{font-family:var(--mono);font-size:22px;color:var(--accent);font-variant-numeric:tabular-nums;line-height:1.2}
+.lesson .body{min-width:0}
+.quote{background:var(--accent-soft);border-radius:8px;padding:10px 14px;margin:10px 0 0;max-width:68ch}
+.quote span{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.quote q{quotes:"“" "”";font-family:var(--display);font-size:18px;line-height:1.35}
+.quote q + q{display:block;margin-top:6px}
+
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 14px;border-bottom:1px solid var(--line)}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;white-space:nowrap}
+td.aula{font-family:var(--mono);font-size:13px;color:var(--muted);white-space:nowrap}
+
+.cases{display:grid;gap:14px}
+.case{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.case p:last-child{margin-bottom:0}
+
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.two > div{min-width:0}
+
+.care{background:var(--warn-soft);border-radius:10px;padding:18px 20px}
+.care h3{color:var(--warn)}
+.care ul{margin-bottom:0}
+
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media (max-width:520px){
+  .lesson{grid-template-columns:1fr;gap:4px}
+  td:first-child{white-space:normal}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">Conteúdo do curso · Villela Academy</p>
+    <h1>Inteligência Artificial Agêntica na Prática</h1>
+    <p class="lead">24 aulas em vídeo, com o Augusto na tela, do que faz de uma IA um agente até escolher e manter o agente certo: missão escrita, controle em camadas, tarefas agendadas em Claude, ChatGPT, Grok e Gemini, Hermes no servidor e um projeto final.</p>
+    <p class="byline"><a href="/campanhas/cursos/">&larr; Conteúdo dos cursos</a> &nbsp;·&nbsp; <a href="https://academia.villelastay.com.br/academy/cursos/inteligencia-artificial-agentica-na-pratica">Página do curso</a></p>
+  </div>
+</header>
+<div class="wrap">
+<nav class="toc"><a href="#o-que-voce-vai-conquistar">O que você vai conquistar</a><a href="#o-que-esta-incluido">O que está incluído</a><a href="#conteudo-do-curso">Conteúdo do curso</a><a href="#o-que-voce-vai-aprender">O que você vai aprender</a><a href="#para-quem-e-este-curso">Para quem é este curso</a><a href="#bonus">Bônus</a><a href="#perguntas-frequentes">Perguntas frequentes</a></nav>
+<section>
+  <h2>Ficha do curso</h2>
+  <dl class="facts"><div><dt>Área</dt><dd>Inteligência Artificial</dd></div><div><dt>Preço</dt><dd>R$ 49,90</dd></div><div><dt>O que tem dentro</dt><dd>24 aulas · 96 conteúdos (vídeo, artigo, material) · 6 h 26 min de conteúdo · 72 materiais</dd></div></dl>
+  <p class="sub">Preço em 14/12/2026; vale sempre o da página do curso.</p>
+</section>
+<section id="o-que-voce-vai-conquistar">
+  <h2>O que você vai conquistar</h2>
+  <p>Você já conversa com IA. Pergunta, recebe a resposta e a história acaba ali. Um agente é outra coisa: recebe uma missão, trabalha em um ambiente, entrega e retoma sozinho no dia seguinte.</p>
+  <p>Ao terminar, você vai saber escrever uma missão que um agente consegue cumprir, escolher onde ele roda, controlar o que ele pode fazer e provar, com evidência, que a tarefa rodou — inclusive com o seu computador desligado.</p>
+</section>
+<section id="o-que-esta-incluido">
+  <h2>O que está incluído</h2>
+  <ul><li>Distinguir resposta de execução e saber quando você precisa de um agente de verdade</li><li>Escrever a missão com fontes, limites, entrega, exceções e ponto de parada</li><li>Controlar o agente em camadas: instrução, permissão, aprovação e revisão</li><li>Agendar rotinas e conferir se rodaram, falharam ou repetiram</li><li>Saber o que fica no seu computador e o que vai para a nuvem ou para o servidor</li><li>Proteger o agente de documentos que tentam dar ordens a ele</li><li>Comparar Claude, ChatGPT, Grok, Gemini, Hermes e Muse sem se perder nos nomes</li><li>Subir um agente em servidor com custos separados, falha simulada e encerramento com revogação</li><li>Decidir com uma árvore de decisão o que delegar e a qual agente</li></ul>
+</section>
+<section id="conteudo-do-curso">
+  <h2>Conteúdo do curso</h2>
+  <h3>Aula 01 — O que faz de uma IA um agente</h3>
+  <p class="sub">4 conteúdos · 17 min</p>
+  <ul><li>1.1 Resumo e tarefas</li><li>1.2 Artigo e apresentação — O que é um agente</li><li>1.3 Aula com o Augusto na tela</li><li>1.4 Videoaula animada</li></ul>
+  <h3>Aula 02 — Cinco formas de uso e o primeiro rascunho</h3>
+  <p class="sub">4 conteúdos · 17 min</p>
+  <ul><li>2.1 Resumo e tarefas</li><li>2.2 Artigo e apresentação — Cinco formas de uso</li><li>2.3 Aula com o Augusto na tela</li><li>2.4 Videoaula animada</li></ul>
+  <h3>Aula 03 — Onde o agente trabalha</h3>
+  <p class="sub">4 conteúdos · 16 min</p>
+  <ul><li>3.1 Resumo e tarefas</li><li>3.2 Artigo e apresentação — Onde ele trabalha</li><li>3.3 Aula com o Augusto na tela</li><li>3.4 Videoaula animada</li></ul>
+  <h3>Aula 04 — Quando o computador desliga</h3>
+  <p class="sub">4 conteúdos · 16 min</p>
+  <ul><li>4.1 Resumo e tarefas</li><li>4.2 Artigo e apresentação — Computador desligado</li><li>4.3 Aula com o Augusto na tela</li><li>4.4 Videoaula animada</li></ul>
+  <h3>Aula 05 — A missão: delegar por escrito</h3>
+  <p class="sub">4 conteúdos · 15 min</p>
+  <ul><li>5.1 Resumo e tarefas</li><li>5.2 Artigo e apresentação — A missão</li><li>5.3 Aula com o Augusto na tela</li><li>5.4 Videoaula animada</li></ul>
+  <h3>Aula 06 — Controle em camadas e a ordem escondida</h3>
+  <p class="sub">4 conteúdos · 16 min</p>
+  <ul><li>6.1 Resumo e tarefas</li><li>6.2 Artigo e apresentação — Controle e injeção</li><li>6.3 Aula com o Augusto na tela</li><li>6.4 Videoaula animada</li></ul>
+  <h3>Aula 07 — Claude: Cowork, Claude Code e a nuvem</h3>
+  <p class="sub">4 conteúdos · 17 min</p>
+  <ul><li>7.1 Resumo e tarefas</li><li>7.2 Artigo e apresentação — Claude e a nuvem</li><li>7.3 Aula com o Augusto na tela</li><li>7.4 Videoaula animada</li></ul>
+  <h3>Aula 08 — Claude Duet: o agente que continua a tarefa</h3>
+  <p class="sub">4 conteúdos · 16 min</p>
+  <ul><li>8.1 Resumo e tarefas</li><li>8.2 Artigo e apresentação — Claude Duet</li><li>8.3 Aula com o Augusto na tela</li><li>8.4 Videoaula animada</li></ul>
+  <h3>Aula 09 — ChatGPT: Work e tarefas agendadas</h3>
+  <p class="sub">4 conteúdos · 16 min</p>
+  <ul><li>9.1 Resumo e tarefas</li><li>9.2 Artigo e apresentação — ChatGPT agendado</li><li>9.3 Aula com o Augusto na tela</li><li>9.4 Videoaula animada</li></ul>
+  <h3>Aula 10 — dots e Codex</h3>
+  <p class="sub">4 conteúdos · 16 min</p>
+  <ul><li>10.1 Resumo e tarefas</li><li>10.2 Artigo e apresentação — dots e Codex</li><li>10.3 Aula com o Augusto na tela</li><li>10.4 Videoaula animada</li></ul>
+  <h3>Aula 11 — Grok: do chat ao Grok Bot</h3>
+  <p class="sub">4 conteúdos · 16 min</p>
+  <ul><li>11.1 Resumo e tarefas</li><li>11.2 Artigo e apresentação — Grok Bot</li><li>11.3 Aula com o Augusto na tela</li><li>11.4 Videoaula animada</li></ul>
+  <h3>Aula 12 — Gemini: tarefas e habilidades</h3>
+  <p class="sub">4 conteúdos · 16 min</p>
+  <ul><li>12.1 Resumo e tarefas</li><li>12.2 Artigo e apresentação — Gemini</li><li>12.3 Aula com o Augusto na tela</li><li>12.4 Videoaula animada</li></ul>
+  <h3>Aula 13 — Hermes: instalar e primeiro teste</h3>
+  <p class="sub">4 conteúdos · 16 min</p>
+  <ul><li>13.1 Resumo e tarefas</li><li>13.2 Artigo e apresentação — Instalar o Hermes</li><li>13.3 Aula com o Augusto na tela</li><li>13.4 Videoaula animada</li></ul>
+  <h3>Aula 14 — Hermes: ferramentas, memória e skill</h3>
+  <p class="sub">4 conteúdos · 16 min</p>
+  <ul><li>14.1 Resumo e tarefas</li><li>14.2 Artigo e apresentação — Memória e skill</li><li>14.3 Aula com o Augusto na tela</li><li>14.4 Videoaula animada</li></ul>
+  <h3>Aula 15 — Hermes no servidor</h3>
+  <p class="sub">4 conteúdos · 17 min</p>
+  <ul><li>15.1 Resumo e tarefas</li><li>15.2 Artigo e apresentação — Servidor remoto</li><li>15.3 Aula com o Augusto na tela</li><li>15.4 Videoaula animada</li></ul>
+  <h3>Aula 16 — Agendar, provar e encerrar</h3>
+  <p class="sub">4 conteúdos · 17 min</p>
+  <ul><li>16.1 Resumo e tarefas</li><li>16.2 Artigo e apresentação — Agendar e encerrar</li><li>16.3 Aula com o Augusto na tela</li><li>16.4 Videoaula animada</li></ul>
+  <h3>Aula 17 — Meta Muse: o que é e como se configura</h3>
+  <p class="sub">4 conteúdos · 16 min</p>
+  <ul><li>17.1 Resumo e tarefas</li><li>17.2 Artigo e apresentação — Conhecer o Muse</li><li>17.3 Aula com o Augusto na tela</li><li>17.4 Videoaula animada</li></ul>
+  <h3>Aula 18 — Muse na prática, com e sem acesso</h3>
+  <p class="sub">4 conteúdos · 16 min</p>
+  <ul><li>18.1 Resumo e tarefas</li><li>18.2 Artigo e apresentação — Muse na prática</li><li>18.3 Aula com o Augusto na tela</li><li>18.4 Videoaula animada</li></ul>
+  <h3>Aula 19 — Voz, Muse Charm e consentimento</h3>
+  <p class="sub">4 conteúdos · 16 min</p>
+  <ul><li>19.1 Resumo e tarefas</li><li>19.2 Artigo e apresentação — Voz e consentimento</li><li>19.3 Aula com o Augusto na tela</li><li>19.4 Videoaula animada</li></ul>
+  <h3>Aula 20 — Projeto final: a especificação</h3>
+  <p class="sub">4 conteúdos · 15 min</p>
+  <ul><li>20.1 Resumo e tarefas</li><li>20.2 Artigo e apresentação — Especificar o projeto</li><li>20.3 Aula com o Augusto na tela</li><li>20.4 Videoaula animada</li></ul>
+  <h3>Aula 21 — Projeto na rota gerenciada</h3>
+  <p class="sub">4 conteúdos · 16 min</p>
+  <ul><li>21.1 Resumo e tarefas</li><li>21.2 Artigo e apresentação — Rota gerenciada</li><li>21.3 Aula com o Augusto na tela</li><li>21.4 Videoaula animada</li></ul>
+  <h3>Aula 22 — Projeto na rota Hermes</h3>
+  <p class="sub">4 conteúdos · 16 min</p>
+  <ul><li>22.1 Resumo e tarefas</li><li>22.2 Artigo e apresentação — Rota Hermes</li><li>22.3 Aula com o Augusto na tela</li><li>22.4 Videoaula animada</li></ul>
+  <h3>Aula 23 — Evidências, falhas e comparação</h3>
+  <p class="sub">4 conteúdos · 16 min</p>
+  <ul><li>23.1 Resumo e tarefas</li><li>23.2 Artigo e apresentação — Provar que funcionou</li><li>23.3 Aula com o Augusto na tela</li><li>23.4 Videoaula animada</li></ul>
+  <h3>Aula 24 — Escolher e manter o agente certo</h3>
+  <p class="sub">4 conteúdos · 16 min</p>
+  <ul><li>24.1 Resumo e tarefas</li><li>24.2 Artigo e apresentação — Escolher e manter</li><li>24.3 Aula com o Augusto na tela</li><li>24.4 Videoaula animada</li></ul>
+</section>
+<section id="o-que-voce-vai-aprender">
+  <h2>O que você vai aprender</h2>
+  <ul><li>O que faz de uma IA um agente</li><li>Cinco formas de uso e o primeiro rascunho</li><li>Onde o agente trabalha</li><li>Quando o computador desliga</li><li>A missão: delegar por escrito</li><li>Controle em camadas e a ordem escondida</li><li>Claude: Cowork, Claude Code e a nuvem</li><li>Claude Duet: o agente que continua a tarefa</li><li>ChatGPT: Work e tarefas agendadas</li><li>dots e Codex</li><li>Grok: do chat ao Grok Bot</li><li>Gemini: tarefas e habilidades</li><li>Hermes: instalar e primeiro teste</li><li>Hermes: ferramentas, memória e skill</li><li>Hermes no servidor</li><li>Agendar, provar e encerrar</li><li>Meta Muse: o que é e como se configura</li><li>Muse na prática, com e sem acesso</li><li>Voz, Muse Charm e consentimento</li><li>Projeto final: a especificação</li><li>Projeto na rota gerenciada</li><li>Projeto na rota Hermes</li><li>Evidências, falhas e comparação</li><li>Escolher e manter o agente certo</li></ul>
+</section>
+<section id="para-quem-e-este-curso">
+  <h2>Para quem é este curso</h2>
+  <ul><li>Profissional que já usa IA no chat e quer que ela trabalhe sozinha numa rotina semanal</li><li>Dono de pequena empresa que quer delegar relatórios, conferências e acompanhamentos</li><li>Quem tentou agendar tarefa em IA e não soube se ela rodou</li><li>Quem quer comparar ferramentas de agente com critério, não por propaganda</li><li>Não é para quem procura a ferramenta definitiva: aqui se ensina método</li></ul>
+</section>
+<section id="bonus">
+  <h2>Bônus</h2>
+  <ul><li>Resumo de cada aula com três tarefas para aplicar</li><li>Artigo da aula e slides em PDF, módulo a módulo</li><li>Apresentação editável (PowerPoint) de cada aula, em ZIP, para você adaptar ao seu uso</li><li>Audiobook do curso: as 24 aulas em áudio, para ouvir no carro ou no fone, só para alunos</li><li>Quiz de 5 questões e caderno de trabalho em cada aula, com explicação de todas as respostas</li><li>Biblioteca com 39 prompts e modelos prontos para copiar e adaptar</li><li>Jornada do aluno: níveis, selos de competência, Villela Lab, desafio de 21 dias e simulações</li><li>Tutor Villela, que responde dúvidas sobre as aulas e cita o trecho do curso</li><li>Projeto final com especificação, critérios de aceitação e folha de controle semanal</li></ul>
+</section>
+<section id="perguntas-frequentes">
+  <h2>Perguntas frequentes</h2>
+  <h3>O curso já está completo?</h3>
+  <p>Sim. As 24 aulas estão no ar em vídeo, com o Augusto na tela. Em cada módulo você encontra o resumo com tarefas, o artigo e os slides em PDF, a apresentação editável em ZIP e, no curso todo, o audiobook para ouvir as aulas.</p>
+  <h3>Preciso pagar por alguma ferramenta?</h3>
+  <p>Não para acompanhar. Onde uma ferramenta exige plano pago ou não está disponível no Brasil, o curso diz isso e traz uma atividade substituta, para você praticar o mesmo método.</p>
+  <h3>Preciso saber programar?</h3>
+  <p>Não. A rota gerenciada do projeto final não pede código. A rota Hermes usa um servidor e é guiada passo a passo.</p>
+  <h3>Qual ferramenta o curso recomenda?</h3>
+  <p>Nenhuma como definitiva. Planos e nomes mudam a cada poucas semanas; o curso ensina a comparar e a decidir, com matrizes e uma árvore de decisão.</p>
+  <h3>Posso pedir reembolso?</h3>
+  <p>Sim, em até 7 dias após a compra.</p>
+</section>
+<footer><a href="https://academia.villelastay.com.br/academy/cursos/inteligencia-artificial-agentica-na-pratica">Ir para a página do curso</a> · <a href="/campanhas/cursos/">Voltar para o conteúdo de todos os cursos</a></footer>
+</div>
+</body>
+</html>

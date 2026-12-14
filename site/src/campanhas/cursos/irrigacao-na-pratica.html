@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<style>img{max-width:100%}.byline{margin:18px 0 0;font-size:14px;color:var(--band-ink)}
+.byline a{color:var(--band-accent);font-weight:600}
+.byline a:focus-visible{outline:2px solid var(--band-accent);outline-offset:2px}
+</style>
+<title>Irrigação na Prática: conteúdo do curso</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: uma coluna de leitura; cada aula é uma linha com o número na margem e o conteúdo ao lado. */
+:root{
+  --bg:#F3F6FA; --surface:#FFFFFF; --ink:#0E1B2E; --muted:#56657A; --line:#D5DDE8;
+  --accent:#0A6F96; --accent-soft:#E2F1F7; --band:#0E1B2E; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+  --warn:#8A4B00; --warn-soft:#FBF0DF;
+  --display:"Newsreader",Georgia,"Times New Roman",serif;
+  --body:"Public Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0A1320; --surface:#111D30; --ink:#E7EDF5; --muted:#9DAEC4; --line:#24344D;
+    --accent:#5CCBF2; --accent-soft:#10293A; --band:#060D18; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+    --warn:#F1BE78; --warn-soft:#2B2110; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0A1320; --surface:#111D30; --ink:#E7EDF5; --muted:#9DAEC4; --line:#24344D;
+  --accent:#5CCBF2; --accent-soft:#10293A; --band:#060D18; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+  --warn:#F1BE78; --warn-soft:#2B2110; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;margin:0}
+.wrap{max-width:860px;margin-inline:auto;padding-inline:20px;padding-block:0 72px}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+header.top{background:var(--band);color:var(--band-ink)}
+header.top .wrap{padding-block:44px 40px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--band-accent);margin:0 0 14px}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(30px,5vw,46px);line-height:1.1;margin:0 0 14px;text-wrap:balance}
+header.top p.lead{max-width:62ch;margin:0;color:var(--band-ink);opacity:.88}
+
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin-block:28px 8px}
+nav.toc a{font-size:13px;font-weight:600;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+
+section{margin-top:52px}
+h2{font-family:var(--display);font-weight:600;font-size:28px;line-height:1.2;margin:0 0 8px;text-wrap:balance}
+h2 + p.sub{color:var(--muted);margin:0 0 22px;max-width:65ch}
+h3{font-size:18px;font-weight:700;line-height:1.3;margin:0 0 8px;text-wrap:balance}
+p{margin:0 0 12px;max-width:68ch}
+ul{margin:0 0 12px;padding-left:20px;max-width:68ch}
+li{margin-bottom:6px}
+strong{font-weight:700}
+
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.facts div{background:var(--surface);padding:14px 16px;min-width:0}
+.facts dt{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 2px}
+.facts dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
+
+.thesis{font-family:var(--display);font-size:clamp(22px,3.2vw,28px);line-height:1.3;border-left:3px solid var(--accent);padding-left:18px;margin:0 0 18px;max-width:30em}
+
+.block-title{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:36px 0 4px}
+.lesson{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;padding-block:22px;border-top:1px solid var(--line)}
+.lesson .n{font-family:var(--mono);font-size:22px;color:var(--accent);font-variant-numeric:tabular-nums;line-height:1.2}
+.lesson .body{min-width:0}
+.quote{background:var(--accent-soft);border-radius:8px;padding:10px 14px;margin:10px 0 0;max-width:68ch}
+.quote span{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.quote q{quotes:"“" "”";font-family:var(--display);font-size:18px;line-height:1.35}
+.quote q + q{display:block;margin-top:6px}
+
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 14px;border-bottom:1px solid var(--line)}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;white-space:nowrap}
+td.aula{font-family:var(--mono);font-size:13px;color:var(--muted);white-space:nowrap}
+
+.cases{display:grid;gap:14px}
+.case{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.case p:last-child{margin-bottom:0}
+
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.two > div{min-width:0}
+
+.care{background:var(--warn-soft);border-radius:10px;padding:18px 20px}
+.care h3{color:var(--warn)}
+.care ul{margin-bottom:0}
+
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media (max-width:520px){
+  .lesson{grid-template-columns:1fr;gap:4px}
+  td:first-child{white-space:normal}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">Conteúdo do curso · Villela Academy</p>
+    <h1>Irrigação na Prática</h1>
+    <p class="lead">25 videoaulas animadas, de cerca de 8 minutos, cada uma com o artigo da aula em PDF, com checklists e fichas, para construir, passo a passo, um sistema de irrigação em cinco setores, com o emissor certo para cada grupo de plantas, usando água de poço e caixa-d'água. Coleção Viver de Chácara.</p>
+    <p class="byline"><a href="/campanhas/cursos/">&larr; Conteúdo dos cursos</a> &nbsp;·&nbsp; <a href="https://academia.villelastay.com.br/academy/cursos/irrigacao-na-pratica">Página do curso</a></p>
+  </div>
+</header>
+<div class="wrap">
+<nav class="toc"><a href="#o-que-voce-vai-conquistar">O que você vai conquistar</a><a href="#o-que-esta-incluido">O que está incluído</a><a href="#conteudo-do-curso">Conteúdo do curso</a><a href="#o-que-voce-vai-aprender">O que você vai aprender</a><a href="#para-quem-e-este-curso">Para quem é este curso</a><a href="#bonus">Bônus</a><a href="#perguntas-frequentes">Perguntas frequentes</a></nav>
+<section>
+  <h2>Ficha do curso</h2>
+  <dl class="facts"><div><dt>Área</dt><dd>Viver de Chácara</dd></div><div><dt>Preço</dt><dd>R$ 39,90</dd></div><div><dt>O que tem dentro</dt><dd>25 aulas · 50 conteúdos (vídeo, artigo, material) · 3 h 29 min de conteúdo · 25 materiais</dd></div></dl>
+  <p class="sub">Preço em 14/12/2026; vale sempre o da página do curso.</p>
+</section>
+<section id="o-que-voce-vai-conquistar">
+  <h2>O que você vai conquistar</h2>
+  <p>Na casa que recebe hóspedes, quem está lá não rega, quem rega não está lá, e a rega não pode aparecer. Por isso este curso começa antes da peça: quem rega hoje, de onde vem a água na seca, quanto a torneira entrega e por onde o hóspede anda. Ele ensina a medir com o balde, a desenhar os três mapas, a dividir a área em setores, a ler um catálogo, a montar do chão um setor de encaixe em torneira que já existe, a programar o temporizador por estação e a conferir pelo solo, com a pá e o dedo, e não pelo relógio. O curso separa, com clareza, o que você faz com as próprias mãos do que contrata e confere e do que só fiscaliza. Você termina com o plano de rega da sua área, em que está escrito o que rega sozinho, o que não rega e quem passa para olhar.</p>
+</section>
+<section id="o-que-esta-incluido">
+  <h2>O que está incluído</h2>
+  <ul><li>Fazer o retrato da rega de hoje: quem rega, em que dias e qual é o maior intervalo sem ninguém na casa</li><li>Pôr cada serviço em uma das três colunas e reconhecer os oito sinais de “pare e chame”</li><li>Separar as plantas em grupos de sede e conferir a rega pelo solo, com a pá no canteiro e o dedo no vaso</li><li>Perguntar de onde vem a água na seca e medir a vazão da torneira com o teste do balde</li><li>Desenhar os mapas do verde, da água e das pessoas e dividir a área em setores, com a ficha de cada um</li><li>Conhecer as oito peças, da torneira à planta, ler o catálogo do emissor e fazer a conta do setor</li><li>Organizar a rega manual, com roteiro, vasos em grupos e a mangueira fora do caminho e fora da foto</li><li>Montar do chão um setor de gotejamento de encaixe e fazer os seis testes antes de cobrir a linha</li><li>Programar o temporizador de torneira para a seca e para as águas, sem dispensar a inspeção</li><li>Escolher a hora da rega pelo uso do pátio e fazer o percurso do hóspede depois do ciclo</li><li>Montar o orçamento em dez linhas, por quantidade, e escrever o escopo do pedido ao contratado</li><li>Receber o serviço com teste, manuais e a planta “como ficou”, e escrever a folha do teste da ausência</li></ul>
+</section>
+<section id="conteudo-do-curso">
+  <h2>Conteúdo do curso</h2>
+  <h3>Aula 01 — A missão: um sistema de irrigação de cinco setores</h3>
+  <p class="sub">2 conteúdos · 9 min</p>
+  <ul><li>1.1 A missão: um sistema de irrigação de cinco setores</li><li>1.2 Artigo da aula — A missão: cinco setores</li></ul>
+  <h3>Aula 02 — O que você constrói e o que é de profissional</h3>
+  <p class="sub">2 conteúdos · 9 min</p>
+  <ul><li>2.1 O que você constrói e o que é de profissional</li><li>2.2 Artigo da aula — O que você constrói</li></ul>
+  <h3>Aula 03 — As duas águas: a do poço rega, a da concessionária fica na casa</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>3.1 As duas águas: a do poço rega, a da concessionária fica na casa</li><li>3.2 Artigo da aula — As duas águas</li></ul>
+  <h3>Aula 04 — A caixa-d&#39;água: altura, pressão e volume</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>4.1 A caixa-d&#39;água: altura, pressão e volume</li><li>4.2 Artigo da aula — A caixa-d&#39;água</li></ul>
+  <h3>Aula 05 — Medir a vazão e a pressão</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>5.1 Medir a vazão e a pressão</li><li>5.2 Artigo da aula — Medir vazão e pressão</li></ul>
+  <h3>Aula 06 — Quem pede água: os grupos de planta, a pá e o dedo</h3>
+  <p class="sub">2 conteúdos · 9 min</p>
+  <ul><li>6.1 Quem pede água: os grupos de planta, a pá e o dedo</li><li>6.2 Artigo da aula — Quem pede água</li></ul>
+  <h3>Aula 07 — Emissor é o gênero: gotejador, microaspersor, nebulizador e aspersor</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>7.1 Emissor é o gênero: gotejador, microaspersor, nebulizador e aspersor</li><li>7.2 Artigo da aula — Emissor é o gênero</li></ul>
+  <h3>Aula 08 — Os cinco setores e a ficha de setor</h3>
+  <p class="sub">2 conteúdos · 9 min</p>
+  <ul><li>8.1 Os cinco setores e a ficha de setor</li><li>8.2 Artigo da aula — Os cinco setores</li></ul>
+  <h3>Aula 09 — As peças em ordem: do registro geral ao final de linha</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>9.1 As peças em ordem: do registro geral ao final de linha</li><li>9.2 Artigo da aula — As peças em ordem</li></ul>
+  <h3>Aula 10 — A conta de um setor: vazão, pressão e tempo</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>10.1 A conta de um setor: vazão, pressão e tempo</li><li>10.2 Artigo da aula — A conta de um setor</li></ul>
+  <h3>Aula 11 — A conta do conjunto: cinco setores, um de cada vez</h3>
+  <p class="sub">2 conteúdos · 9 min</p>
+  <ul><li>11.1 A conta do conjunto: cinco setores, um de cada vez</li><li>11.2 Artigo da aula — A conta do conjunto</li></ul>
+  <h3>Aula 12 — O cabeçal: registro, filtro e as cinco válvulas</h3>
+  <p class="sub">2 conteúdos · 9 min</p>
+  <ul><li>12.1 O cabeçal: registro, filtro e as cinco válvulas</li><li>12.2 Artigo da aula — O cabeçal</li></ul>
+  <h3>Aula 13 — A linha principal e a vala rasa</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>13.1 A linha principal e a vala rasa</li><li>13.2 Artigo da aula — Linha principal e vala rasa</li></ul>
+  <h3>Aula 14 — Setor 1: os pendentes</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>14.1 Setor 1: os pendentes</li><li>14.2 Artigo da aula — Setor 1: os pendentes</li></ul>
+  <h3>Aula 15 — Setor 2: vasos de chão, jardineiras e muretas</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>15.1 Setor 2: vasos de chão, jardineiras e muretas</li><li>15.2 Artigo da aula — Setor 2: os vasos</li></ul>
+  <h3>Aula 16 — Setor 3: canteiro, trepadeira e árvores jovens</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>16.1 Setor 3: canteiro, trepadeira e árvores jovens</li><li>16.2 Artigo da aula — Setor 3: canteiro e árvores</li></ul>
+  <h3>Aula 17 — Setor 4: o gramado e os aspersores</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>17.1 Setor 4: o gramado e os aspersores</li><li>17.2 Artigo da aula — Setor 4: o gramado</li></ul>
+  <h3>Aula 18 — Setor 5: a horta de ervas em manilhas</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>18.1 Setor 5: a horta de ervas em manilhas</li><li>18.2 Artigo da aula — Setor 5: a horta</li></ul>
+  <h3>Aula 19 — O programador: a seca, as águas e a pausa de chuva</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>19.1 O programador: a seca, as águas e a pausa de chuva</li><li>19.2 Artigo da aula — O programador</li></ul>
+  <h3>Aula 20 — A rega e o hóspede: hora, piso molhado, ruído e aparência</h3>
+  <p class="sub">2 conteúdos · 9 min</p>
+  <ul><li>20.1 A rega e o hóspede: hora, piso molhado, ruído e aparência</li><li>20.2 Artigo da aula — A rega e o hóspede</li></ul>
+  <h3>Aula 21 — O calendário da água e a rotina de manutenção</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>21.1 O calendário da água e a rotina de manutenção</li><li>21.2 Artigo da aula — O calendário da água</li></ul>
+  <h3>Aula 22 — Diagnóstico: o setor que rega mal</h3>
+  <p class="sub">2 conteúdos · 9 min</p>
+  <ul><li>22.1 Diagnóstico: o setor que rega mal</li><li>22.2 Artigo da aula — Diagnóstico</li></ul>
+  <h3>Aula 23 — Orçamento em linhas e a parte do profissional</h3>
+  <p class="sub">2 conteúdos · 9 min</p>
+  <ul><li>23.1 Orçamento em linhas e a parte do profissional</li><li>23.2 Artigo da aula — Orçamento e o profissional</li></ul>
+  <h3>Aula 24 — A entrega: a planta &quot;como ficou&quot; e o teste da ausência</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>24.1 A entrega: a planta &quot;como ficou&quot; e o teste da ausência</li><li>24.2 Artigo da aula — A entrega</li></ul>
+  <h3>Aula 25 — Os cinco setores resolvidos, a rubrica e os próximos passos</h3>
+  <p class="sub">2 conteúdos · 9 min</p>
+  <ul><li>25.1 Os cinco setores resolvidos, a rubrica e os próximos passos</li><li>25.2 Artigo da aula — Os cinco setores resolvidos</li></ul>
+</section>
+<section id="o-que-voce-vai-aprender">
+  <h2>O que você vai aprender</h2>
+  <ul><li>Aula 1: A rega que funciona com a casa vazia</li><li>Aula 2: O que você faz, o que contrata e o que só fiscaliza</li><li>Aula 3: Quem pede água e quem não pede</li><li>Aula 4: Solo, raiz e os testes da pá e do dedo</li><li>Aula 5: De onde vem a água na seca</li><li>Aula 6: O teste do balde: medir a água que você tem</li><li>Aula 7: O mapa do verde, da água e das pessoas</li><li>Aula 8: Setorizar: cinco critérios e a ficha de setor</li><li>Aula 9: As oito peças, da torneira à planta</li><li>Aula 10: Emissores e a conta do setor</li><li>Aula 11: Mangueira e regador organizados</li><li>Aula 12: Gotejamento nos vasos de chão e nas jardineiras</li><li>Aula 13: Gotejamento em canteiro e os seis testes</li><li>Aula 14: Plantas pendentes: a rega acima da cabeça</li><li>Aula 15: O temporizador de torneira e a programação por estação</li><li>Aula 16: Gramado: microaspersão, aspersão e a pergunta antes da conta</li><li>Aula 17: Bomba, quadro e válvulas</li><li>Aula 18: A rega e o hóspede: hora, piso molhado, ruído e aparência</li><li>Aula 19: A horta e as árvores jovens</li><li>Aula 20: Água de chuva, reúso e a piscina: o que dá e o que não dá</li><li>Aula 21: O calendário da água: as viradas da seca e das chuvas</li><li>Aula 22: Diagnóstico: o setor que rega mal</li><li>Aula 23: Orçamento em linhas e o escopo do contratado</li><li>Aula 24: Entrega: a planta &quot;como ficou&quot; e o teste da ausência</li><li>Aula 25: O exemplo inteiro, a rubrica e os próximos passos</li></ul>
+</section>
+<section id="para-quem-e-este-curso">
+  <h2>Para quem é este curso</h2>
+  <ul><li>Dono de chácara que recebe hóspedes e quer que o verde atravesse a seca com a casa vazia</li><li>Quem tem muitos vasos, jardineiras e plantas pendentes e depende de alguém para regar</li><li>Quem pensa em automatizar a rega e quer decidir antes de comprar</li><li>Quem vai contratar um instalador e quer saber o que pedir por escrito e o que conferir na entrega</li><li>Quem cuida da área de outra pessoa e precisa de um plano de rega que se explique</li></ul>
+</section>
+<section id="bonus">
+  <h2>Bônus</h2>
+  <ul><li>Quiz comentado em cada aula: 125 questões com a explicação de cada alternativa, para conferir o que ficou</li><li>Caderno de trabalho em cada aula: o que aprendi, o que pratiquei, as três tarefas da aula e o resultado esperado</li><li>Tutor Villela: tire dúvidas sobre o conteúdo do curso, com base no livro e nas tarefas de cada aula</li><li>Jornada com 9 selos de competência, níveis de Explorador a Mestre e medalhas, calculados pelo que você faz</li><li>Diagnóstico inicial e teste final (20 questões), para comparar onde você começou e onde chegou</li><li>Villela Lab: 6 missões práticas, na sua própria área e com o que já existe, e o projeto final, o plano de rega de uma área que recebe hóspedes</li><li>Desafio de 21 dias: uma ação curta por dia, com papel, trena, balde, pá e câmera, sem mandar comprar nada</li><li>5 simulações de decisão: a casa vazia e os pendentes, o pátio molhado na chegada do hóspede, a conta de água que subiu, o instalador que entrega e vai embora e o conjunto da prateleira</li><li>9 resumos e modelos para imprimir: as três colunas, os oito sinais, os testes da rega, a ficha de setor, a folha de programação, o pedido ao contratado, o orçamento em dez linhas e a folha do teste da ausência</li></ul>
+</section>
+<section id="perguntas-frequentes">
+  <h2>Perguntas frequentes</h2>
+  <h3>Preciso entender de irrigação para fazer o curso?</h3>
+  <p>Não. O curso começa pelo que você já tem: a torneira, a mangueira, o regador, um balde e uma pá. Ele ensina a levantar, a medir e a decidir antes de comprar. Quem ainda não tem a área acompanha com o exemplo do curso e faz os exercícios no papel.</p>
+  <h3>O curso serve para o jardim da casa em que eu moro?</h3>
+  <p>Os testes, os mapas e os setores servem para qualquer jardim. Mas o curso foi escrito para a casa que recebe hóspedes: a rega acontece com a casa vazia, não molha o caminho de quem chegou, não faz barulho na janela de quem dorme e não deixa mangueira na foto.</p>
+  <h3>O que eu faço com as próprias mãos e o que fica para o profissional?</h3>
+  <p>Você mede, mapeia, decide, rega do chão, monta um setor de encaixe ligado a uma torneira que já existe, programa o temporizador de torneira, a pilha, testa e mantém. Ponto de água novo, rega em altura, aspersão de gramado e captação de chuva são de contratado; bomba, quadro, poço, reúso e ligação na rede são de profissional habilitado. Nesses assuntos o curso ensina o que perguntar, o que pedir por escrito e o que conferir na entrega.</p>
+  <h3>O curso diz de quantos em quantos dias devo regar?</h3>
+  <p>Não. Este curso não diz de quantos em quantos dias regar. Planta não bebe por calendário: a necessidade muda com a planta, a idade, o sol, o vento, o recipiente, o solo e a época do ano. O curso dá dois testes, o da pá e o do dedo, e uma pergunta para o viveirista. O número que sair daí é seu, e muda a cada estação.</p>
+  <h3>O curso diz quanto custa o sistema e quanta água vou gastar?</h3>
+  <p>Não. Este curso não diz quanto custa nem quanta água você vai gastar ou poupar. A conta é feita com os seus números, no seu lugar e na sua época. Ele entrega o orçamento em dez linhas, por quantidade, com o preço em branco, e as contas com letras, para você preencher.</p>
+  <h3>Posso regar com água de poço, de chuva ou de reúso?</h3>
+  <p>O curso não diz “pode usar”. Água de poço sem análise, água de chuva guardada, água de reúso e água de piscina não chegam perto de gente por decisão sua. Se você pensa em usar uma delas, o caminho é o profissional e o órgão que responde por ela no seu estado. O curso mostra o que perguntar.</p>
+  <h3>O exemplo do curso é um modelo a copiar?</h3>
+  <p>Não. O exemplo é a área de hóspedes de uma chácara, com um pátio de vasos sob cobertura e o entorno com gramado, árvores jovens e horta, em oito setores. É um caso de ensino, e a proposta dele é condicionada: muda quando o levantamento responder o que falta. O método é o que você leva para a sua área.</p>
+  <h3>Este curso me habilita como instalador de irrigação?</h3>
+  <p>O curso é educacional e não equivale a formação profissional. Ele ensina método, critério e conferência para quem cuida da rega da própria área, e não substitui o projeto de quem assina.</p>
+  <h3>As aulas são filmadas num jardim?</h3>
+  <p>São videoaulas animadas, de cerca de oito minutos cada: você vê os mapas, os setores, as peças e o percurso do hóspede, enquanto a explicação acompanha. Cada aula vem com o artigo em PDF, com os checklists, as fichas e os passos.</p>
+  <h3>O que é o Tutor Villela?</h3>
+  <p>É o assistente de inteligência artificial do curso. Ele responde às suas dúvidas com base no conteúdo do curso. Ele não substitui o projeto, o manual do fabricante, o órgão do seu estado nem o profissional habilitado.</p>
+  <h3>Por quanto tempo tenho acesso? Tem certificado?</h3>
+  <p>O acesso é de 1 ano a partir da compra. Ao concluir todas as aulas, você recebe o Certificado da Villela Academy. O certificado registra a conclusão do curso; não é habilitação profissional.</p>
+  <h3>O que é a coleção Viver de Chácara?</h3>
+  <p>É a coleção de livros e cursos sobre como cuidar, melhorar e rentabilizar uma chácara. Já estão no ar o Piscineiro na Prática, o Paisagismo na Prática, o Pedreiro Completo na Prática, o Construção com Contêineres na Prática e o Decoração de Interiores na Prática.</p>
+</section>
+<footer><a href="https://academia.villelastay.com.br/academy/cursos/irrigacao-na-pratica">Ir para a página do curso</a> · <a href="/campanhas/cursos/">Voltar para o conteúdo de todos os cursos</a></footer>
+</div>
+</body>
+</html>

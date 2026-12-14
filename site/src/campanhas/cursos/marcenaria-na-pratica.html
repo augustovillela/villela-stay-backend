@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<style>img{max-width:100%}.byline{margin:18px 0 0;font-size:14px;color:var(--band-ink)}
+.byline a{color:var(--band-accent);font-weight:600}
+.byline a:focus-visible{outline:2px solid var(--band-accent);outline-offset:2px}
+</style>
+<title>Marcenaria na Prática: conteúdo do curso</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: uma coluna de leitura; cada aula é uma linha com o número na margem e o conteúdo ao lado. */
+:root{
+  --bg:#F3F6FA; --surface:#FFFFFF; --ink:#0E1B2E; --muted:#56657A; --line:#D5DDE8;
+  --accent:#0A6F96; --accent-soft:#E2F1F7; --band:#0E1B2E; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+  --warn:#8A4B00; --warn-soft:#FBF0DF;
+  --display:"Newsreader",Georgia,"Times New Roman",serif;
+  --body:"Public Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0A1320; --surface:#111D30; --ink:#E7EDF5; --muted:#9DAEC4; --line:#24344D;
+    --accent:#5CCBF2; --accent-soft:#10293A; --band:#060D18; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+    --warn:#F1BE78; --warn-soft:#2B2110; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0A1320; --surface:#111D30; --ink:#E7EDF5; --muted:#9DAEC4; --line:#24344D;
+  --accent:#5CCBF2; --accent-soft:#10293A; --band:#060D18; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+  --warn:#F1BE78; --warn-soft:#2B2110; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;margin:0}
+.wrap{max-width:860px;margin-inline:auto;padding-inline:20px;padding-block:0 72px}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+header.top{background:var(--band);color:var(--band-ink)}
+header.top .wrap{padding-block:44px 40px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--band-accent);margin:0 0 14px}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(30px,5vw,46px);line-height:1.1;margin:0 0 14px;text-wrap:balance}
+header.top p.lead{max-width:62ch;margin:0;color:var(--band-ink);opacity:.88}
+
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin-block:28px 8px}
+nav.toc a{font-size:13px;font-weight:600;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+
+section{margin-top:52px}
+h2{font-family:var(--display);font-weight:600;font-size:28px;line-height:1.2;margin:0 0 8px;text-wrap:balance}
+h2 + p.sub{color:var(--muted);margin:0 0 22px;max-width:65ch}
+h3{font-size:18px;font-weight:700;line-height:1.3;margin:0 0 8px;text-wrap:balance}
+p{margin:0 0 12px;max-width:68ch}
+ul{margin:0 0 12px;padding-left:20px;max-width:68ch}
+li{margin-bottom:6px}
+strong{font-weight:700}
+
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.facts div{background:var(--surface);padding:14px 16px;min-width:0}
+.facts dt{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 2px}
+.facts dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
+
+.thesis{font-family:var(--display);font-size:clamp(22px,3.2vw,28px);line-height:1.3;border-left:3px solid var(--accent);padding-left:18px;margin:0 0 18px;max-width:30em}
+
+.block-title{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:36px 0 4px}
+.lesson{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;padding-block:22px;border-top:1px solid var(--line)}
+.lesson .n{font-family:var(--mono);font-size:22px;color:var(--accent);font-variant-numeric:tabular-nums;line-height:1.2}
+.lesson .body{min-width:0}
+.quote{background:var(--accent-soft);border-radius:8px;padding:10px 14px;margin:10px 0 0;max-width:68ch}
+.quote span{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.quote q{quotes:"“" "”";font-family:var(--display);font-size:18px;line-height:1.35}
+.quote q + q{display:block;margin-top:6px}
+
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 14px;border-bottom:1px solid var(--line)}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;white-space:nowrap}
+td.aula{font-family:var(--mono);font-size:13px;color:var(--muted);white-space:nowrap}
+
+.cases{display:grid;gap:14px}
+.case{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.case p:last-child{margin-bottom:0}
+
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.two > div{min-width:0}
+
+.care{background:var(--warn-soft);border-radius:10px;padding:18px 20px}
+.care h3{color:var(--warn)}
+.care ul{margin-bottom:0}
+
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media (max-width:520px){
+  .lesson{grid-template-columns:1fr;gap:4px}
+  td:first-child{white-space:normal}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">Conteúdo do curso · Villela Academy</p>
+    <h1>Marcenaria na Prática</h1>
+    <p class="lead">25 videoaulas animadas, cada uma com o artigo em PDF, para entender a madeira da chácara, reconhecer riscos, planejar no papel, contratar e receber. Não ensina a usar ferramenta. Coleção Viver de Chácara.</p>
+    <p class="byline"><a href="/campanhas/cursos/">&larr; Conteúdo dos cursos</a> &nbsp;·&nbsp; <a href="https://academia.villelastay.com.br/academy/cursos/marcenaria-na-pratica">Página do curso</a></p>
+  </div>
+</header>
+<div class="wrap">
+<nav class="toc"><a href="#o-que-voce-vai-conquistar">O que você vai conquistar</a><a href="#amostras-gratis">Amostras grátis</a><a href="#o-que-esta-incluido">O que está incluído</a><a href="#conteudo-do-curso">Conteúdo do curso</a><a href="#o-que-voce-vai-aprender">O que você vai aprender</a><a href="#para-quem-e-este-curso">Para quem é este curso</a><a href="#bonus">Bônus</a><a href="#perguntas-frequentes">Perguntas frequentes</a></nav>
+<section>
+  <h2>Ficha do curso</h2>
+  <dl class="facts"><div><dt>Área</dt><dd>Viver de Chácara</dd></div><div><dt>Preço</dt><dd>R$ 39,90</dd></div><div><dt>O que tem dentro</dt><dd>25 aulas · 50 conteúdos (vídeo, artigo, material) · 3 h 7 min de conteúdo · 25 materiais</dd></div></dl>
+  <p class="sub">Preço em 14/12/2026; vale sempre o da página do curso.</p>
+</section>
+<section id="o-que-voce-vai-conquistar">
+  <h2>O que você vai conquistar</h2>
+  <p>Este curso não ensina a usar ferramenta: não mostra como serrar, furar, parafusar, colar, lixar, aplicar acabamento, montar nem ancorar. Ele ensina o que vem antes e em volta: olhar do chão, registrar, saber parar, ler rótulo e nota, desenhar, listar, pedir por escrito e conferir o que chega. O conteúdo não passou por revisão de marceneiro, carpinteiro, engenheiro, técnico de segurança ou advogado.</p>
+</section>
+<section id="amostras-gratis">
+  <h2>Amostras grátis</h2>
+  <p>25 trechos das aulas para assistir agora, sem cadastro.</p>
+  <p>Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 1 · 50 sAntes de pensar em ferramenta, escolha o caminho de cada peça.No curso, conservar, fazer ou contratar, e a sua lista de peças. Curso sem revisão profissional e que não ensina a usar ferramenta.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 2 · 34 sParar é não continuar, afastar quem pode se machucar e registrar.A aula completa traz as três colunas, os casos de pare e chame e os telefones. Curso sem revisão profissional e que não ensina a usar ferramenta.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 3 · 35 sNa loja, há perguntas a fazer antes de levar uma tábua.No curso, maciça, chapas, umidade e a ficha de um material. Curso sem revisão profissional e que não ensina a usar ferramenta.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 4 · 35 sUma nota que diz só o nome genérico informa pouco.A aula completa trata de origem, madeira tratada e do que perguntar ao vendedor. Curso sem revisão profissional e que não ensina a usar ferramenta.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 5 · 36 sCedeu, estalou ou trincou: primeiro se afastam as pessoas.Esta é a aula grátis do curso, na Villela Academy. Curso sem revisão profissional e que não ensina a usar ferramenta.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 6 · 44 sFerramenta com cabo rachado não volta para o meio das outras.No curso, as ferramentas pelo nome, o estado e a guarda, sem ensinar o uso. Curso sem revisão profissional e que não ensina a usar ferramenta.</p>
+  <p>Ver mais 19 amostras</p>
+  <p>Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 7 · 39 sAntes da máquina vem o manual, lido com ela guardada.A aula completa mostra o que conferir antes de uma máquina entrar na casa. Curso sem revisão profissional e que não ensina a usar ferramenta.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 8 · 42 sCola branca não é uma coisa só: o rótulo precisa ser lido.No curso, as perguntas sobre ferragens e colas antes de pagar. Curso sem revisão profissional e que não ensina a usar ferramenta.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 9 · 45 sNão sei é uma resposta útil no caderno da madeira.A aula completa preenche a ficha da peça, campo por campo. Curso sem revisão profissional e que não ensina a usar ferramenta.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 10 · 34 sNo desenho, o número escrito vale mais que o traço.No curso, o desenho da estante de projeto, com cotas e letras. Curso sem revisão profissional e que não ensina a usar ferramenta.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 11 · 33 sO que se pede à loja por escrito é o que se confere na chegada.A aula completa monta no papel a lista de corte da estante de projeto. Curso sem revisão profissional e que não ensina a usar ferramenta.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 12 · 34 sAntes de falar em serviço, decida se há lugar e quem pode.No curso, o que decidir sobre o lugar. Operações com ferramenta não são ensinadas. Curso sem revisão profissional e que não ensina a usar ferramenta.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 13 · 33 sA tábua ficou comprida? A saída aqui é pedir o corte.A aula trata de limites e do pedido de corte. Ela não ensina a serrar. Curso sem revisão profissional e que não ensina a usar ferramenta.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 14 · 46 sParede, laje e chapa não se furam por sua conta.Leitura, não execute: a aula diz o que não se fura e o que perguntar a quem fura. Curso sem revisão profissional e que não ensina a usar ferramenta.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 15 · 38 sBanco quebrado sai de uso, e o reparo é contratado.No curso, o que perguntar ao marceneiro sobre uma união. Curso sem revisão profissional e que não ensina a usar ferramenta.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 16 · 49 sPoeira de madeira não é só sujeira.A aula completa diz o que não se lixa, sem ensinar a lixar. Curso sem revisão profissional e que não ensina a usar ferramenta.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 17 · 40 sSeco ao toque não quer dizer pronto para usar.No curso, o que ler no rótulo e o que pedir por escrito. Curso sem revisão profissional e que não ensina a usar ferramenta.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 18 · 43 sA estante do exemplo é projeto e não tem peso declarado.A aula completa apresenta o projeto e as peças, no papel. Curso sem revisão profissional e que não ensina a usar ferramenta.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 19 · 43 sCombine antes de pedir que diferença de medida será aceita.No curso, a folha de recebimento: o que não confere volta à loja. Curso sem revisão profissional e que não ensina a usar ferramenta.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 20 · 42 sRevisar o desenho e montar são serviços diferentes.A aula trata de quando chamar o marceneiro. A montagem não é ensinada. Curso sem revisão profissional e que não ensina a usar ferramenta.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 21 · 45 sAncorar não libera peso nem criança na estante.Leitura, não execute: a ancoragem é do contratado e não é ensinada. Curso sem revisão profissional e que não ensina a usar ferramenta.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 22 · 32 sMadeira que fica ao tempo se observa do chão.No curso, como conservar móveis e o que só observar, sem restaurar. Curso sem revisão profissional e que não ensina a usar ferramenta.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 23 · 41 sNão suba para ver melhor: fotografe de longe e chame.Leitura, não execute: telhado, deque e pergolado são de profissional. Curso sem revisão profissional e que não ensina a usar ferramenta.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 24 · 36 sA mesma descrição, por escrito, para todos os que forem orçar.A aula completa trata de encomendar, receber e guardar os papéis. Curso sem revisão profissional e que não ensina a usar ferramenta.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 25 · 40 sUm projeto honesto mostra os limites e o que ainda não se sabe.No curso, o caderno da madeira fechado e a estante só no papel. Curso sem revisão profissional e que não ensina a usar ferramenta.</p>
+  <p>Comprar agora e assistir às aulas completas →</p>
+</section>
+<section id="o-que-esta-incluido">
+  <h2>O que está incluído</h2>
+  <ul><li>Pôr cada serviço em uma das três colunas: o que você faz, o que contrata e confere e o que só consulta</li><li>Reconhecer os casos de pare e chame e saber quem chamar</li><li>Saber o que perguntar sobre maciça, chapas, umidade, origem e madeira tratada</li><li>Registrar sinais de cupim, fungo e umidade olhando do chão, sem diagnosticar</li><li>Conferir manual, rótulo e ficha antes de uma máquina ou um produto entrar na casa</li><li>Abrir o caderno da madeira, com uma ficha para cada peça</li><li>Desenhar e montar no papel a lista de corte de uma estante de projeto</li><li>Reconhecer o que não se lixa, não se fura e não se queima</li><li>Pedir à loja e ao marceneiro por escrito e conferir o que chega</li><li>Observar a conservação de móveis e da madeira ao tempo</li></ul>
+</section>
+<section id="conteudo-do-curso">
+  <h2>Conteúdo do curso</h2>
+  <h3>Aula 01 — A madeira da chácara</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>1.1 A madeira da chácara</li><li>1.2 Artigo da aula — A madeira da chácara</li></ul>
+  <h3>Aula 02 — Segurança, limites e quando parar</h3>
+  <p class="sub">2 conteúdos · 9 min</p>
+  <ul><li>2.1 Segurança, limites e quando parar</li><li>2.2 Artigo da aula — Segurança, limites e quando parar</li></ul>
+  <h3>Aula 03 — Maciça e chapas</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>3.1 Maciça e chapas</li><li>3.2 Artigo da aula — Maciça e chapas</li></ul>
+  <h3>Aula 04 — Origem legal e madeira tratada</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>4.1 Origem legal e madeira tratada</li><li>4.2 Artigo da aula — Origem legal e madeira tratada</li></ul>
+  <h3>Aula 05 — Cupim, umidade e peça que cede</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>5.1 Cupim, umidade e peça que cede</li><li>5.2 Artigo da aula — Cupim, umidade e peça que cede</li></ul>
+  <h3>Aula 06 — Ferramentas manuais</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>6.1 Ferramentas manuais</li><li>6.2 Artigo da aula — Ferramentas manuais</li></ul>
+  <h3>Aula 07 — Furadeira, parafusadeira e lixadeira: o que conferir</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>7.1 Furadeira, parafusadeira e lixadeira: o que conferir</li><li>7.2 Artigo da aula — Furadeira, parafusadeira e lixadeira: o que conferir</li></ul>
+  <h3>Aula 08 — Ferragens e colas: o que perguntar</h3>
+  <p class="sub">2 conteúdos · 7 min</p>
+  <ul><li>8.1 Ferragens e colas: o que perguntar</li><li>8.2 Artigo da aula — Ferragens e colas: o que perguntar</li></ul>
+  <h3>Aula 09 — O caderno da madeira</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>9.1 O caderno da madeira</li><li>9.2 Artigo da aula — O caderno da madeira</li></ul>
+  <h3>Aula 10 — Medir, esquadro e desenho</h3>
+  <p class="sub">2 conteúdos · 7 min</p>
+  <ul><li>10.1 Medir, esquadro e desenho</li><li>10.2 Artigo da aula — Medir, esquadro e desenho</li></ul>
+  <h3>Aula 11 — Lista de corte e compra</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>11.1 Lista de corte e compra</li><li>11.2 Artigo da aula — Lista de corte e compra</li></ul>
+  <h3>Aula 12 — O lugar de trabalho: o que decidir</h3>
+  <p class="sub">2 conteúdos · 7 min</p>
+  <ul><li>12.1 O lugar de trabalho: o que decidir</li><li>12.2 Artigo da aula — O lugar de trabalho: o que decidir</li></ul>
+  <h3>Aula 13 — O serrote: limites e quem corta</h3>
+  <p class="sub">2 conteúdos · 7 min</p>
+  <ul><li>13.1 O serrote: limites e quem corta</li><li>13.2 Artigo da aula — O serrote: limites e quem corta</li></ul>
+  <h3>Aula 14 — Furos: o que não se fura e quem fura</h3>
+  <p class="sub">2 conteúdos · 7 min</p>
+  <ul><li>14.1 Furos: o que não se fura e quem fura</li><li>14.2 Artigo da aula — Furos: o que não se fura e quem fura</li></ul>
+  <h3>Aula 15 — Uniões: o que perguntar ao marceneiro</h3>
+  <p class="sub">2 conteúdos · 7 min</p>
+  <ul><li>15.1 Uniões: o que perguntar ao marceneiro</li><li>15.2 Artigo da aula — Uniões: o que perguntar ao marceneiro</li></ul>
+  <h3>Aula 16 — O que não se lixa</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>16.1 O que não se lixa</li><li>16.2 Artigo da aula — O que não se lixa</li></ul>
+  <h3>Aula 17 — Acabamento à base de água: o que ler e pedir</h3>
+  <p class="sub">2 conteúdos · 7 min</p>
+  <ul><li>17.1 Acabamento à base de água: o que ler e pedir</li><li>17.2 Artigo da aula — Acabamento à base de água: o que ler e pedir</li></ul>
+  <h3>Aula 18 — O projeto e as peças</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>18.1 O projeto e as peças</li><li>18.2 Artigo da aula — O projeto e as peças</li></ul>
+  <h3>Aula 19 — As peças que chegam: o que conferir</h3>
+  <p class="sub">2 conteúdos · 7 min</p>
+  <ul><li>19.1 As peças que chegam: o que conferir</li><li>19.2 Artigo da aula — As peças que chegam: o que conferir</li></ul>
+  <h3>Aula 20 — A montagem: quando chamar o marceneiro</h3>
+  <p class="sub">2 conteúdos · 7 min</p>
+  <ul><li>20.1 A montagem: quando chamar o marceneiro</li><li>20.2 Artigo da aula — A montagem: quando chamar o marceneiro</li></ul>
+  <h3>Aula 21 — Antes do uso: ancoragem e limites</h3>
+  <p class="sub">2 conteúdos · 7 min</p>
+  <ul><li>21.1 Antes do uso: ancoragem e limites</li><li>21.2 Artigo da aula — Antes do uso: ancoragem e limites</li></ul>
+  <h3>Aula 22 — Conservar móveis e madeira ao tempo</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>22.1 Conservar móveis e madeira ao tempo</li><li>22.2 Artigo da aula — Conservar móveis e madeira ao tempo</li></ul>
+  <h3>Aula 23 — O que é de carpinteiro: telhado, deque e pergolado</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>23.1 O que é de carpinteiro: telhado, deque e pergolado</li><li>23.2 Artigo da aula — O que é de carpinteiro: telhado, deque e pergolado</li></ul>
+  <h3>Aula 24 — Encomendar e receber</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>24.1 Encomendar e receber</li><li>24.2 Artigo da aula — Encomendar e receber</li></ul>
+  <h3>Aula 25 — Projeto integrador</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>25.1 Projeto integrador</li><li>25.2 Artigo da aula — Projeto integrador</li></ul>
+</section>
+<section id="o-que-voce-vai-aprender">
+  <h2>O que você vai aprender</h2>
+  <ul><li>Aula 1: A madeira da chácara</li><li>Aula 2: Segurança, limites e quando parar</li><li>Aula 3: Maciça e chapas</li><li>Aula 4: Origem legal e madeira tratada</li><li>Aula 5: Cupim, umidade e peça que cede</li><li>Aula 6: Ferramentas manuais</li><li>Aula 7: Furadeira, parafusadeira e lixadeira: o que conferir</li><li>Aula 8: Ferragens e colas: o que perguntar</li><li>Aula 9: O caderno da madeira</li><li>Aula 10: Medir, esquadro e desenho</li><li>Aula 11: Lista de corte e compra</li><li>Aula 12: O lugar de trabalho: o que decidir</li><li>Aula 13: O serrote: limites e quem corta</li><li>Aula 14: Furos: o que não se fura e quem fura</li><li>Aula 15: Uniões: o que perguntar ao marceneiro</li><li>Aula 16: O que não se lixa</li><li>Aula 17: Acabamento à base de água: o que ler e pedir</li><li>Aula 18: O projeto e as peças</li><li>Aula 19: As peças que chegam: o que conferir</li><li>Aula 20: A montagem: quando chamar o marceneiro</li><li>Aula 21: Antes do uso: ancoragem e limites</li><li>Aula 22: Conservar móveis e madeira ao tempo</li><li>Aula 23: O que é de carpinteiro: telhado, deque e pergolado</li><li>Aula 24: Encomendar e receber</li><li>Aula 25: Projeto integrador</li></ul>
+</section>
+<section id="para-quem-e-este-curso">
+  <h2>Para quem é este curso</h2>
+  <ul><li>Dono de chácara ou casa de temporada que quer entender a madeira que já tem</li><li>Quem vai encomendar um serviço de marcenaria ou carpintaria e quer saber o que pedir e conferir</li><li>Quem prefere planejar no papel antes de decidir. Não é para quem procura aula de uso de ferramenta</li></ul>
+</section>
+<section id="bonus">
+  <h2>Bônus</h2>
+  <ul><li>Quiz comentado em cada aula: 125 questões com a explicação</li><li>Caderno de trabalho em cada aula, com as três tarefas e o resultado esperado</li><li>Tutor Villela: tire dúvidas sobre o que as aulas dizem e vá ao trecho em que o assunto aparece</li><li>Jornada com 9 selos de competência, níveis e medalhas, calculados pelo que você faz</li><li>Diagnóstico inicial e teste final (20 questões), para comparar onde você começou e onde chegou</li><li>Villela Lab: 6 missões e o projeto final, que podem ser feitos no papel</li><li>Desafio de 21 dias, com uma ação curta por dia</li><li>5 simulações de decisão</li><li>9 resumos e modelos para consultar e imprimir</li><li>Audiobook do curso: os 25 capítulos para ouvir no celular, no carro ou no fone</li></ul>
+</section>
+<section id="perguntas-frequentes">
+  <h2>Perguntas frequentes</h2>
+  <h3>O curso ensina a usar serrote, furadeira ou lixadeira?</h3>
+  <p>Não. Este curso não ensina a usar ferramenta nem a montar peças.</p>
+  <h3>O livro vem incluído no curso?</h3>
+  <p>Não. O livro não está incluído neste curso.</p>
+  <h3>O conteúdo foi revisado por um profissional?</h3>
+  <p>Não. Não passou por revisão de marceneiro, carpinteiro, engenheiro, técnico de segurança ou advogado. É conteúdo educativo e não substitui nenhum profissional.</p>
+  <h3>Vou construir a estante do exemplo?</h3>
+  <p>Não é preciso. A estante é um projeto, não existe e não se declara capaz de peso nenhum. No curso ela fica no papel: desenho, lista de corte, pedido e folha de recebimento.</p>
+  <h3>O curso trata de telhado, deque e pergolado?</h3>
+  <p>Só para observar de longe, saber parar e pedir avaliação. São assuntos de profissional.</p>
+  <h3>Preciso ter uma chácara ou experiência?</h3>
+  <p>Não. Os exercícios são de papel ou de observar de longe, e podem ser feitos com o exemplo do curso.</p>
+  <h3>As aulas são filmadas?</h3>
+  <p>Não. São videoaulas animadas, com narração, de cerca de sete a nove minutos, cada uma com o artigo em PDF.</p>
+  <h3>Por quanto tempo tenho acesso? Tem certificado?</h3>
+  <p>O acesso é de 1 ano a partir da compra. Ao concluir todas as aulas, você recebe o Certificado da Villela Academy, que registra a conclusão e não habilita ninguém.</p>
+</section>
+<footer><a href="https://academia.villelastay.com.br/academy/cursos/marcenaria-na-pratica">Ir para a página do curso</a> · <a href="/campanhas/cursos/">Voltar para o conteúdo de todos os cursos</a></footer>
+</div>
+</body>
+</html>

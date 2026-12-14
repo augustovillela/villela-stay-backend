@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<style>img{max-width:100%}.byline{margin:18px 0 0;font-size:14px;color:var(--band-ink)}
+.byline a{color:var(--band-accent);font-weight:600}
+.byline a:focus-visible{outline:2px solid var(--band-accent);outline-offset:2px}
+</style>
+<title>Grok AI na Prática: conteúdo do curso</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: uma coluna de leitura; cada aula é uma linha com o número na margem e o conteúdo ao lado. */
+:root{
+  --bg:#F3F6FA; --surface:#FFFFFF; --ink:#0E1B2E; --muted:#56657A; --line:#D5DDE8;
+  --accent:#0A6F96; --accent-soft:#E2F1F7; --band:#0E1B2E; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+  --warn:#8A4B00; --warn-soft:#FBF0DF;
+  --display:"Newsreader",Georgia,"Times New Roman",serif;
+  --body:"Public Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0A1320; --surface:#111D30; --ink:#E7EDF5; --muted:#9DAEC4; --line:#24344D;
+    --accent:#5CCBF2; --accent-soft:#10293A; --band:#060D18; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+    --warn:#F1BE78; --warn-soft:#2B2110; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0A1320; --surface:#111D30; --ink:#E7EDF5; --muted:#9DAEC4; --line:#24344D;
+  --accent:#5CCBF2; --accent-soft:#10293A; --band:#060D18; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+  --warn:#F1BE78; --warn-soft:#2B2110; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;margin:0}
+.wrap{max-width:860px;margin-inline:auto;padding-inline:20px;padding-block:0 72px}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+header.top{background:var(--band);color:var(--band-ink)}
+header.top .wrap{padding-block:44px 40px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--band-accent);margin:0 0 14px}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(30px,5vw,46px);line-height:1.1;margin:0 0 14px;text-wrap:balance}
+header.top p.lead{max-width:62ch;margin:0;color:var(--band-ink);opacity:.88}
+
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin-block:28px 8px}
+nav.toc a{font-size:13px;font-weight:600;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+
+section{margin-top:52px}
+h2{font-family:var(--display);font-weight:600;font-size:28px;line-height:1.2;margin:0 0 8px;text-wrap:balance}
+h2 + p.sub{color:var(--muted);margin:0 0 22px;max-width:65ch}
+h3{font-size:18px;font-weight:700;line-height:1.3;margin:0 0 8px;text-wrap:balance}
+p{margin:0 0 12px;max-width:68ch}
+ul{margin:0 0 12px;padding-left:20px;max-width:68ch}
+li{margin-bottom:6px}
+strong{font-weight:700}
+
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.facts div{background:var(--surface);padding:14px 16px;min-width:0}
+.facts dt{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 2px}
+.facts dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
+
+.thesis{font-family:var(--display);font-size:clamp(22px,3.2vw,28px);line-height:1.3;border-left:3px solid var(--accent);padding-left:18px;margin:0 0 18px;max-width:30em}
+
+.block-title{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:36px 0 4px}
+.lesson{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;padding-block:22px;border-top:1px solid var(--line)}
+.lesson .n{font-family:var(--mono);font-size:22px;color:var(--accent);font-variant-numeric:tabular-nums;line-height:1.2}
+.lesson .body{min-width:0}
+.quote{background:var(--accent-soft);border-radius:8px;padding:10px 14px;margin:10px 0 0;max-width:68ch}
+.quote span{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.quote q{quotes:"“" "”";font-family:var(--display);font-size:18px;line-height:1.35}
+.quote q + q{display:block;margin-top:6px}
+
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 14px;border-bottom:1px solid var(--line)}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;white-space:nowrap}
+td.aula{font-family:var(--mono);font-size:13px;color:var(--muted);white-space:nowrap}
+
+.cases{display:grid;gap:14px}
+.case{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.case p:last-child{margin-bottom:0}
+
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.two > div{min-width:0}
+
+.care{background:var(--warn-soft);border-radius:10px;padding:18px 20px}
+.care h3{color:var(--warn)}
+.care ul{margin-bottom:0}
+
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media (max-width:520px){
+  .lesson{grid-template-columns:1fr;gap:4px}
+  td:first-child{white-space:normal}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">Conteúdo do curso · Villela Academy</p>
+    <h1>Grok AI na Prática</h1>
+    <p class="lead">25 videoaulas animadas, de cerca de 9 minutos, cada uma com o artigo da aula em PDF, com prompts e checklists, para usar o Grok com método no estudo, no trabalho e nos negócios, conferindo o que importa. Curso independente, baseado no livro do autor.</p>
+    <p class="byline"><a href="/campanhas/cursos/">&larr; Conteúdo dos cursos</a> &nbsp;·&nbsp; <a href="https://academia.villelastay.com.br/academy/cursos/grok-ai-na-pratica">Página do curso</a></p>
+  </div>
+</header>
+<div class="wrap">
+<nav class="toc"><a href="#o-que-voce-vai-conquistar">O que você vai conquistar</a><a href="#o-que-esta-incluido">O que está incluído</a><a href="#conteudo-do-curso">Conteúdo do curso</a><a href="#o-que-voce-vai-aprender">O que você vai aprender</a><a href="#para-quem-e-este-curso">Para quem é este curso</a><a href="#bonus">Bônus</a><a href="#perguntas-frequentes">Perguntas frequentes</a></nav>
+<section>
+  <h2>Ficha do curso</h2>
+  <dl class="facts"><div><dt>Área</dt><dd>Inteligência Artificial</dd></div><div><dt>Preço</dt><dd>R$ 39,90</dd></div><div><dt>O que tem dentro</dt><dd>25 aulas · 75 conteúdos (vídeo, artigo, material) · 6 h 47 min de conteúdo · 25 materiais</dd></div></dl>
+  <p class="sub">Preço em 14/12/2026; vale sempre o da página do curso.</p>
+</section>
+<section id="o-que-voce-vai-conquistar">
+  <h2>O que você vai conquistar</h2>
+  <p>Um assistente de inteligência artificial responde com firmeza mesmo quando erra. O difícil não é perguntar: é pedir com clareza, conferir antes de acreditar e saber o que não se delega.</p>
+  <p>O curso vai do primeiro acesso aos agentes, passando por prompts, pesquisa na Web e no X, estudo, documentos, imagem, vídeo e voz, negócios, código, privacidade e um método em sete etapas.</p>
+  <p>Nessa área o nome do botão muda depressa, e o método não. Por isso a videoaula ensina o conceito, e preço, versão e limites ficam no material, com a data da verificação.</p>
+</section>
+<section id="o-que-esta-incluido">
+  <h2>O que está incluído</h2>
+  <ul><li>Escrever pedidos que funcionam e escolher a técnica certa para cada trabalho</li><li>Conferir resposta, número e citação antes de usar</li><li>Pesquisar na Web e no X sabendo a diferença entre o que se diz e o que aconteceu</li><li>Estudar, ler contratos e organizar a semana sem expor o que não pode vazar</li><li>Criar imagem, vídeo, voz e texto de divulgação sem perder a sua voz</li><li>Usar API, conectores e agentes com escopo, registro e botão de parar</li><li>Saber o que nunca enviar e quando chamar um profissional</li></ul>
+</section>
+<section id="conteudo-do-curso">
+  <h2>Conteúdo do curso</h2>
+  <h3>Aula 01 — O que é o Grok e quando usá-lo</h3>
+  <p class="sub">3 conteúdos · 17 min</p>
+  <ul><li>1.1 O que é o Grok e quando usá-lo</li><li>1.2 Artigo da aula — O que é o Grok</li><li>1.3 Aula com o Augusto na tela</li></ul>
+  <h3>Aula 02 — Acessar com segurança e se achar na tela</h3>
+  <p class="sub">3 conteúdos · 15 min</p>
+  <ul><li>2.1 Acessar com segurança e se achar na tela</li><li>2.2 Artigo da aula — Acesso seguro e tela</li><li>2.3 Aula com o Augusto na tela</li></ul>
+  <h3>Aula 03 — Como conversar com o Grok</h3>
+  <p class="sub">3 conteúdos · 16 min</p>
+  <ul><li>3.1 Como conversar com o Grok</li><li>3.2 Artigo da aula — Como conversar</li><li>3.3 Aula com o Augusto na tela</li></ul>
+  <h3>Aula 04 — Prompts: a técnica certa para cada trabalho</h3>
+  <p class="sub">3 conteúdos · 16 min</p>
+  <ul><li>4.1 Prompts: a técnica certa para cada trabalho</li><li>4.2 Artigo da aula — A técnica certa</li><li>4.3 Aula com o Augusto na tela</li></ul>
+  <h3>Aula 05 — Resposta firme não é resposta verificada</h3>
+  <p class="sub">3 conteúdos · 17 min</p>
+  <ul><li>5.1 Resposta firme não é resposta verificada</li><li>5.2 Artigo da aula — Resposta não verificada</li><li>5.3 Aula com o Augusto na tela</li></ul>
+  <h3>Aula 06 — Pesquisa na Web em tempo real</h3>
+  <p class="sub">3 conteúdos · 16 min</p>
+  <ul><li>6.1 Pesquisa na Web em tempo real</li><li>6.2 Artigo da aula — Pesquisa na Web</li><li>6.3 Aula com o Augusto na tela</li></ul>
+  <h3>Aula 07 — O X mede a conversa, não a realidade</h3>
+  <p class="sub">3 conteúdos · 16 min</p>
+  <ul><li>7.1 O X mede a conversa, não a realidade</li><li>7.2 Artigo da aula — A conversa no X</li><li>7.3 Aula com o Augusto na tela</li></ul>
+  <h3>Aula 08 — Raciocinar e decidir</h3>
+  <p class="sub">3 conteúdos · 15 min</p>
+  <ul><li>8.1 Raciocinar e decidir</li><li>8.2 Artigo da aula — Raciocinar e decidir</li><li>8.3 Aula com o Augusto na tela</li></ul>
+  <h3>Aula 09 — Estudar com o Grok</h3>
+  <p class="sub">3 conteúdos · 16 min</p>
+  <ul><li>9.1 Estudar com o Grok</li><li>9.2 Artigo da aula — Estudar com o Grok</li><li>9.3 Aula com o Augusto na tela</li></ul>
+  <h3>Aula 10 — Semana organizada e base de conhecimento</h3>
+  <p class="sub">3 conteúdos · 15 min</p>
+  <ul><li>10.1 Semana organizada e base de conhecimento</li><li>10.2 Artigo da aula — Semana e base</li><li>10.3 Aula com o Augusto na tela</li></ul>
+  <h3>Aula 11 — Ler contratos e documentos</h3>
+  <p class="sub">3 conteúdos · 16 min</p>
+  <ul><li>11.1 Ler contratos e documentos</li><li>11.2 Artigo da aula — Contratos e documentos</li><li>11.3 Aula com o Augusto na tela</li></ul>
+  <h3>Aula 12 — Imagens e vídeos</h3>
+  <p class="sub">3 conteúdos · 16 min</p>
+  <ul><li>12.1 Imagens e vídeos</li><li>12.2 Artigo da aula — Imagens e vídeos</li><li>12.3 Aula com o Augusto na tela</li></ul>
+  <h3>Aula 13 — Conversas por voz</h3>
+  <p class="sub">3 conteúdos · 17 min</p>
+  <ul><li>13.1 Conversas por voz</li><li>13.2 Artigo da aula — Conversas por voz</li><li>13.3 Aula com o Augusto na tela</li></ul>
+  <h3>Aula 14 — Marketing sem perder a sua voz</h3>
+  <p class="sub">3 conteúdos · 17 min</p>
+  <ul><li>14.1 Marketing sem perder a sua voz</li><li>14.2 Artigo da aula — Marketing com voz própria</li><li>14.3 Aula com o Augusto na tela</li></ul>
+  <h3>Aula 15 — Pequenos negócios</h3>
+  <p class="sub">3 conteúdos · 16 min</p>
+  <ul><li>15.1 Pequenos negócios</li><li>15.2 Artigo da aula — Pequenos negócios</li><li>15.3 Aula com o Augusto na tela</li></ul>
+  <h3>Aula 16 — Programar sem destruir arquivos</h3>
+  <p class="sub">3 conteúdos · 16 min</p>
+  <ul><li>16.1 Programar sem destruir arquivos</li><li>16.2 Artigo da aula — Programar sem destruir</li><li>16.3 Aula com o Augusto na tela</li></ul>
+  <h3>Aula 17 — API e aplicações (panorama)</h3>
+  <p class="sub">3 conteúdos · 16 min</p>
+  <ul><li>17.1 API e aplicações (panorama)</li><li>17.2 Artigo da aula — API e aplicações</li><li>17.3 Aula com o Augusto na tela</li></ul>
+  <h3>Aula 18 — Conectores: o que você autorizou entra</h3>
+  <p class="sub">3 conteúdos · 15 min</p>
+  <ul><li>18.1 Conectores: o que você autorizou entra</li><li>18.2 Artigo da aula — Conectores</li><li>18.3 Aula com o Augusto na tela</li></ul>
+  <h3>Aula 19 — Agentes e MCP</h3>
+  <p class="sub">3 conteúdos · 15 min</p>
+  <ul><li>19.1 Agentes e MCP</li><li>19.2 Artigo da aula — Agentes e MCP</li><li>19.3 Aula com o Augusto na tela</li></ul>
+  <h3>Aula 20 — Grok Bot: reconhecer o oficial e configurar</h3>
+  <p class="sub">3 conteúdos · 15 min</p>
+  <ul><li>20.1 Grok Bot: reconhecer o oficial e configurar</li><li>20.2 Artigo da aula — Grok Bot oficial e configuração</li><li>20.3 Aula com o Augusto na tela</li></ul>
+  <h3>Aula 21 — Segurança do Grok Bot</h3>
+  <p class="sub">3 conteúdos · 19 min</p>
+  <ul><li>21.1 Segurança do Grok Bot</li><li>21.2 Artigo da aula — Segurança do Bot</li><li>21.3 Aula com o Augusto na tela</li></ul>
+  <h3>Aula 22 — Privacidade e proteção de dados</h3>
+  <p class="sub">3 conteúdos · 18 min</p>
+  <ul><li>22.1 Privacidade e proteção de dados</li><li>22.2 Artigo da aula — Privacidade e dados</li><li>22.3 Aula com o Augusto na tela</li></ul>
+  <h3>Aula 23 — Autoria e uso responsável</h3>
+  <p class="sub">3 conteúdos · 18 min</p>
+  <ul><li>23.1 Autoria e uso responsável</li><li>23.2 Artigo da aula — Autoria e uso responsável</li><li>23.3 Aula com o Augusto na tela</li></ul>
+  <h3>Aula 24 — Limites profissionais</h3>
+  <p class="sub">3 conteúdos · 17 min</p>
+  <ul><li>24.1 Limites profissionais</li><li>24.2 Artigo da aula — Limites profissionais</li><li>24.3 Aula com o Augusto na tela</li></ul>
+  <h3>Aula 25 — O método em 7 etapas e a sua trilha</h3>
+  <p class="sub">3 conteúdos · 17 min</p>
+  <ul><li>25.1 O método em 7 etapas e a sua trilha</li><li>25.2 Artigo da aula — Método e trilha</li><li>25.3 Aula com o Augusto na tela</li></ul>
+</section>
+<section id="o-que-voce-vai-aprender">
+  <h2>O que você vai aprender</h2>
+  <ul><li>O que é o Grok e quando usá-lo</li><li>Acessar com segurança e se achar na tela</li><li>Como conversar com o Grok</li><li>Prompts: a técnica certa para cada trabalho</li><li>Resposta firme não é resposta verificada</li><li>Pesquisa na Web em tempo real</li><li>O X mede a conversa, não a realidade</li><li>Raciocinar e decidir</li><li>Estudar com o Grok</li><li>Semana organizada e base de conhecimento</li><li>Ler contratos e documentos</li><li>Imagens e vídeos</li><li>Conversas por voz</li><li>Marketing sem perder a sua voz</li><li>Pequenos negócios</li><li>Programar sem destruir arquivos</li><li>API e aplicações (panorama)</li><li>Conectores: o que você autorizou entra</li><li>Agentes e MCP</li><li>Grok Bot: reconhecer o oficial e configurar</li><li>Segurança do Grok Bot</li><li>Privacidade e proteção de dados</li><li>Autoria e uso responsável</li><li>Limites profissionais</li><li>O método em 7 etapas e a sua trilha</li></ul>
+</section>
+<section id="para-quem-e-este-curso">
+  <h2>Para quem é este curso</h2>
+  <ul><li>Quem usa ou quer usar o Grok no estudo e no trabalho</li><li>Profissionais liberais e pequenos negócios que querem ganhar tempo sem perder o controle</li><li>Quem produz conteúdo e quer criar com responsabilidade</li><li>Quem quer entender API e agentes antes de decidir construir</li><li>Não é para quem procura atalho para acreditar sem conferir</li></ul>
+</section>
+<section id="bonus">
+  <h2>Bônus</h2>
+  <ul><li>Quiz comentado e caderno de trabalho em cada uma das 25 aulas</li><li>Tutor Villela: tira dúvidas usando o conteúdo das aulas e do livro, e aponta o minuto do vídeo</li><li>Biblioteca de 178 prompts do livro e das aulas, prontos para copiar</li><li>Jornada do aluno: níveis, XP, 9 selos e medalhas, diagnóstico e teste final com 20 questões</li><li>Villela Lab com 5 missões e um projeto final, e desafio de 21 dias</li><li>5 simulações: o prazo do decreto, o conector de domingo, os trezentos relatórios, a caixa que dava ordens e o boato dos voos</li><li>Ferramentas: Prompt Builder, gerador de agentes, folhas de consulta e modelos</li><li>Artigo de cada aula em PDF, com prompts, checklists e quadros datados</li><li>Audiobook das 25 aulas, para ouvir no carro ou caminhando</li></ul>
+</section>
+<section id="perguntas-frequentes">
+  <h2>Perguntas frequentes</h2>
+  <h3>O curso já está completo?</h3>
+  <p>Sim. As 25 videoaulas estão no ar, de cerca de nove minutos cada, cada uma com o artigo da aula em PDF.</p>
+  <h3>Posso assistir antes de comprar?</h3>
+  <p>Pode. A aula 1 inteira é gratuita: a videoaula e o artigo em PDF.</p>
+  <h3>Preciso saber programar?</h3>
+  <p>Não. As aulas de código e de API são explicadas para quem quer entender o que está em jogo.</p>
+  <h3>Preciso pagar o Grok para acompanhar?</h3>
+  <p>Não para entender o método. Alguns recursos mostrados dependem de plano ou podem não estar na sua conta; confira na tela de planos antes de assinar.</p>
+  <h3>O que é o Tutor Villela?</h3>
+  <p>É o tutor de IA do curso. Ele responde com base nas aulas e no livro e indica o minuto do vídeo.</p>
+  <h3>Este curso é da empresa do Grok?</h3>
+  <p>Não. É um curso independente. Os nomes e marcas citados pertencem aos seus donos.</p>
+  <h3>Por quanto tempo tenho acesso?</h3>
+  <p>O acesso é de 1 ano a partir da compra, incluindo as atualizações e as aulas novas publicadas nesse período.</p>
+</section>
+<footer><a href="https://academia.villelastay.com.br/academy/cursos/grok-ai-na-pratica">Ir para a página do curso</a> · <a href="/campanhas/cursos/">Voltar para o conteúdo de todos os cursos</a></footer>
+</div>
+</body>
+</html>

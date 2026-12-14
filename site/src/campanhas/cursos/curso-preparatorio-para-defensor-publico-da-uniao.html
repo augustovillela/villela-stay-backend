@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<style>img{max-width:100%}.byline{margin:18px 0 0;font-size:14px;color:var(--band-ink)}
+.byline a{color:var(--band-accent);font-weight:600}
+.byline a:focus-visible{outline:2px solid var(--band-accent);outline-offset:2px}
+</style>
+<title>Curso Preparatório para Defensor Público da União: conteúdo do curso</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: uma coluna de leitura; cada aula é uma linha com o número na margem e o conteúdo ao lado. */
+:root{
+  --bg:#F3F6FA; --surface:#FFFFFF; --ink:#0E1B2E; --muted:#56657A; --line:#D5DDE8;
+  --accent:#0A6F96; --accent-soft:#E2F1F7; --band:#0E1B2E; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+  --warn:#8A4B00; --warn-soft:#FBF0DF;
+  --display:"Newsreader",Georgia,"Times New Roman",serif;
+  --body:"Public Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0A1320; --surface:#111D30; --ink:#E7EDF5; --muted:#9DAEC4; --line:#24344D;
+    --accent:#5CCBF2; --accent-soft:#10293A; --band:#060D18; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+    --warn:#F1BE78; --warn-soft:#2B2110; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0A1320; --surface:#111D30; --ink:#E7EDF5; --muted:#9DAEC4; --line:#24344D;
+  --accent:#5CCBF2; --accent-soft:#10293A; --band:#060D18; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+  --warn:#F1BE78; --warn-soft:#2B2110; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;margin:0}
+.wrap{max-width:860px;margin-inline:auto;padding-inline:20px;padding-block:0 72px}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+header.top{background:var(--band);color:var(--band-ink)}
+header.top .wrap{padding-block:44px 40px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--band-accent);margin:0 0 14px}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(30px,5vw,46px);line-height:1.1;margin:0 0 14px;text-wrap:balance}
+header.top p.lead{max-width:62ch;margin:0;color:var(--band-ink);opacity:.88}
+
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin-block:28px 8px}
+nav.toc a{font-size:13px;font-weight:600;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+
+section{margin-top:52px}
+h2{font-family:var(--display);font-weight:600;font-size:28px;line-height:1.2;margin:0 0 8px;text-wrap:balance}
+h2 + p.sub{color:var(--muted);margin:0 0 22px;max-width:65ch}
+h3{font-size:18px;font-weight:700;line-height:1.3;margin:0 0 8px;text-wrap:balance}
+p{margin:0 0 12px;max-width:68ch}
+ul{margin:0 0 12px;padding-left:20px;max-width:68ch}
+li{margin-bottom:6px}
+strong{font-weight:700}
+
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.facts div{background:var(--surface);padding:14px 16px;min-width:0}
+.facts dt{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 2px}
+.facts dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
+
+.thesis{font-family:var(--display);font-size:clamp(22px,3.2vw,28px);line-height:1.3;border-left:3px solid var(--accent);padding-left:18px;margin:0 0 18px;max-width:30em}
+
+.block-title{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:36px 0 4px}
+.lesson{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;padding-block:22px;border-top:1px solid var(--line)}
+.lesson .n{font-family:var(--mono);font-size:22px;color:var(--accent);font-variant-numeric:tabular-nums;line-height:1.2}
+.lesson .body{min-width:0}
+.quote{background:var(--accent-soft);border-radius:8px;padding:10px 14px;margin:10px 0 0;max-width:68ch}
+.quote span{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.quote q{quotes:"“" "”";font-family:var(--display);font-size:18px;line-height:1.35}
+.quote q + q{display:block;margin-top:6px}
+
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 14px;border-bottom:1px solid var(--line)}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;white-space:nowrap}
+td.aula{font-family:var(--mono);font-size:13px;color:var(--muted);white-space:nowrap}
+
+.cases{display:grid;gap:14px}
+.case{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.case p:last-child{margin-bottom:0}
+
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.two > div{min-width:0}
+
+.care{background:var(--warn-soft);border-radius:10px;padding:18px 20px}
+.care h3{color:var(--warn)}
+.care ul{margin-bottom:0}
+
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media (max-width:520px){
+  .lesson{grid-template-columns:1fr;gap:4px}
+  td:first-child{white-space:normal}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">Conteúdo do curso · Villela Academy</p>
+    <h1>Curso Preparatório para Defensor Público da União</h1>
+    <p class="lead">Defensor Público Federal (DPU): 609 aulas, todas com vídeo, 1.121 questões, 2.436 cards, audiobook das 92 aulas próprias, LC 80 com busca, jornada de estudo e simulados discursivos e orais. O concurso ainda não tem edital. Acesso por 1 ano.</p>
+    <p class="byline"><a href="/campanhas/cursos/">&larr; Conteúdo dos cursos</a> &nbsp;·&nbsp; <a href="https://academia.villelastay.com.br/academy/cursos/curso-preparatorio-para-defensor-publico-da-uniao">Página do curso</a></p>
+  </div>
+</header>
+<div class="wrap">
+<nav class="toc"><a href="#o-que-voce-vai-conquistar">O que você vai conquistar</a><a href="#o-que-esta-incluido">O que está incluído</a><a href="#conteudo-do-curso">Conteúdo do curso</a><a href="#o-que-voce-vai-aprender">O que você vai aprender</a><a href="#para-quem-e-este-curso">Para quem é este curso</a><a href="#perguntas-frequentes">Perguntas frequentes</a></nav>
+<section>
+  <h2>Ficha do curso</h2>
+  <dl class="facts"><div><dt>Área</dt><dd>Concursos Públicos</dd></div><div><dt>Preço</dt><dd>R$ 99,90</dd></div><div><dt>O que tem dentro</dt><dd>609 aulas · 609 videoaulas · 77 h 40 min de vídeo · 1.121 questões · 2.436 cards de revisão</dd></div></dl>
+  <p class="sub">Preço em 14/12/2026; vale sempre o da página do curso.</p>
+</section>
+<section id="o-que-voce-vai-conquistar">
+  <h2>O que você vai conquistar</h2>
+  <p>O VII Concurso para Defensor Público Federal tem regulamento (Resolução CSDPU 255/2026), mas ainda não tem edital, banca organizadora, vagas nem programa detalhado. Quem espera o edital para começar perde meses: as 24 disciplinas já estão fixadas e o conteúdo muda pouco.</p>
+  <p>Este curso organiza o estudo pelo programa do último concurso (Edital 1/2017, Cebraspe), reagrupado nas 24 disciplinas da Resolução 255/2026. São 92 aulas próprias no ângulo da Defensoria, com vídeo e audiobook, e 517 aulas em vídeo de outros cursos da Academy nos pontos em que o conteúdo coincide.</p>
+  <p>Quando o edital sair, o primeiro trabalho é comparar o programa novo com este e ajustar o curso. O curso não promete aprovação.</p>
+</section>
+<section id="o-que-esta-incluido">
+  <h2>O que está incluído</h2>
+  <ul><li>Programa de referência com 319 pontos em 24 disciplinas (Edital 1/2017 do Cebraspe, reagrupado conforme a Resolução CSDPU 255/2026). 33 pontos ainda não têm questão.</li><li>92 aulas próprias no ângulo da Defensoria, cada uma com texto de estudo, resumos em três tamanhos, revisão de véspera e destaques.</li><li>609 videoaulas animadas, cerca de 77 horas: 92 das aulas próprias e 517 das aulas reunidas de outros cursos da Academy, ligadas por referência, sem cópia.</li><li>1.121 questões: 681 oficiais de 2007, 2010 e 2017 e 440 autorais. As autorais objetivas têm comentário alternativa por alternativa. 2.436 cards de revisão.</li><li>12 simulados discursivos e orais autorais (8 discursivos e 4 orais, 72 questões), para treino, e prova com relógio.</li><li>Audiobook das 92 aulas próprias, cerca de 8 horas, com narração em voz sintética.</li><li>A LC 80/1994 na íntegra, com busca, e 143 enunciados das Câmaras de Coordenação e Revisão, 89 súmulas e 402 temas da TNU para consulta.</li><li>Jornada de estudo: desafio de 21 dias, 12 simulações de decisão, Villela Lab com 15 itens e 16 recursos de estudo.</li><li>Tutor Villela deste curso, cobrado à parte por uso, com saldo pré-pago.</li><li>Acesso por 1 ano, com as atualizações do período.</li></ul>
+</section>
+<section id="conteudo-do-curso">
+  <h2>Conteúdo do curso</h2>
+  <ul><li>Defensor Público da União (DPU) — programa de paradigma para o VII Concurso — 609 aulas</li></ul>
+</section>
+<section id="o-que-voce-vai-aprender">
+  <h2>O que você vai aprender</h2>
+  <ul><li>As 24 disciplinas da Resolução CSDPU 255/2026, em 4 grupos, com o programa de 2017 como paradigma</li><li>O ângulo da Defensoria: vulnerabilidade, acesso à justiça, tutela coletiva e prerrogativas, em aulas próprias</li><li>Direito Civil, Processo Civil, Consumidor, Penal, Processo Penal, Constitucional, Administrativo e Tributário</li><li>Trabalho, Previdenciário, Militar, Direito Internacional, Direitos Humanos e Humanística</li><li>Princípios Institucionais da Defensoria e o formato das provas pela Resolução 255/2026</li></ul>
+</section>
+<section id="para-quem-e-este-curso">
+  <h2>Para quem é este curso</h2>
+  <ul><li>Bacharel em Direito que quer se antecipar ao concurso de Defensor Público Federal e estudar já pelo programa de referência</li><li>Quem aceita começar antes do edital, sabendo que o curso será ajustado quando ele sair</li><li>Quem quer estudar as 24 disciplinas da Resolução CSDPU 255/2026 numa só trilha</li><li>Não é para quem procura atalho nem promessa de resultado: o concurso ainda nem tem edital</li></ul>
+</section>
+<section id="perguntas-frequentes">
+  <h2>Perguntas frequentes</h2>
+  <h3>O concurso de Defensor Público da União está aberto?</h3>
+  <p>Não. A Resolução CSDPU 255/2026 fixou o regulamento do VII Concurso, mas ainda não há edital, banca organizadora, vagas nem programa detalhado. O programa será elaborado pelas Bancas e publicado depois. Este curso usa como referência o programa do Edital 1/2017 (Cebraspe), reagrupado nas 24 disciplinas da Resolução 255/2026.</p>
+  <h3>O que o curso tem hoje?</h3>
+  <p>609 aulas, todas com vídeo (92 próprias e 517 reunidas de outros cursos), 1.121 questões (681 oficiais e 440 autorais), 2.436 cards, audiobook das 92 aulas próprias, 12 simulados discursivos e orais, a LC 80/1994 na íntegra com busca, jurisprudência para consulta, jornada de estudo e Tutor. Números de 27 de novembro de 2026; vídeos em 7 de dezembro.</p>
+  <h3>As aulas são as mesmas dos outros cursos?</h3>
+  <p>As 92 aulas próprias foram escritas para este curso, com o ângulo da Defensoria. As aulas reunidas são as dos cursos de origem, sem cópia: se o curso de origem é atualizado, a aula aqui também é. Elas foram escritas para outras carreiras, por isso nem todas trazem o ângulo da Defensoria.</p>
+  <h3>Existem videoaulas, Tutor Villela, jornada de estudo e audiobook?</h3>
+  <p>Sim. As 609 aulas têm videoaula animada: as 517 reunidas trazem as dos cursos de origem, e as 92 próprias têm vídeo com narração em voz sintética. Não há aulas gravadas com avatar. As próprias têm também audiobook (92 capítulos, cerca de 8 horas, com voz sintética). A jornada de estudo está no curso. O Tutor Villela também, cobrado à parte, por uso.</p>
+  <h3>O que acontece quando sair o edital?</h3>
+  <p>O primeiro trabalho é comparar o programa do edital com o programa de referência, ponto a ponto, e ajustar o curso. As atualizações publicadas durante o seu ano de acesso estão incluídas.</p>
+  <h3>Quais são a garantia e o prazo de acesso?</h3>
+  <p>O acesso é de 1 ano a partir da compra. A garantia é de 7 dias: se o curso não for para você, peça o reembolso dentro do prazo, conforme a Política de Reembolso da Academy.</p>
+  <h3>O que o curso NÃO inclui hoje?</h3>
+  <p>O curso não promete aprovação nem resultado. Não tem aulas gravadas com avatar, material em PDF nem correção das suas peças e provas orais, e 33 pontos do programa ainda não têm questão. Muitas aulas próprias trazem pontos marcados &quot;a conferir&quot;. Das 681 questões oficiais, 393 são das provas de 2007 e 2010 e muitas não têm comentário: confira a vigência antes de decorar a resposta.</p>
+</section>
+<footer><a href="https://academia.villelastay.com.br/academy/cursos/curso-preparatorio-para-defensor-publico-da-uniao">Ir para a página do curso</a> · <a href="/campanhas/cursos/">Voltar para o conteúdo de todos os cursos</a></footer>
+</div>
+</body>
+</html>

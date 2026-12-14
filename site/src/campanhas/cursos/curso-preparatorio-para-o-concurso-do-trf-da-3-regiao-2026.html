@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<style>img{max-width:100%}.byline{margin:18px 0 0;font-size:14px;color:var(--band-ink)}
+.byline a{color:var(--band-accent);font-weight:600}
+.byline a:focus-visible{outline:2px solid var(--band-accent);outline-offset:2px}
+</style>
+<title>Curso Preparatório para o Concurso do TRF da 3ª Região (2026): conteúdo do curso</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: uma coluna de leitura; cada aula é uma linha com o número na margem e o conteúdo ao lado. */
+:root{
+  --bg:#F3F6FA; --surface:#FFFFFF; --ink:#0E1B2E; --muted:#56657A; --line:#D5DDE8;
+  --accent:#0A6F96; --accent-soft:#E2F1F7; --band:#0E1B2E; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+  --warn:#8A4B00; --warn-soft:#FBF0DF;
+  --display:"Newsreader",Georgia,"Times New Roman",serif;
+  --body:"Public Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0A1320; --surface:#111D30; --ink:#E7EDF5; --muted:#9DAEC4; --line:#24344D;
+    --accent:#5CCBF2; --accent-soft:#10293A; --band:#060D18; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+    --warn:#F1BE78; --warn-soft:#2B2110; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0A1320; --surface:#111D30; --ink:#E7EDF5; --muted:#9DAEC4; --line:#24344D;
+  --accent:#5CCBF2; --accent-soft:#10293A; --band:#060D18; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+  --warn:#F1BE78; --warn-soft:#2B2110; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;margin:0}
+.wrap{max-width:860px;margin-inline:auto;padding-inline:20px;padding-block:0 72px}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+header.top{background:var(--band);color:var(--band-ink)}
+header.top .wrap{padding-block:44px 40px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--band-accent);margin:0 0 14px}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(30px,5vw,46px);line-height:1.1;margin:0 0 14px;text-wrap:balance}
+header.top p.lead{max-width:62ch;margin:0;color:var(--band-ink);opacity:.88}
+
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin-block:28px 8px}
+nav.toc a{font-size:13px;font-weight:600;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+
+section{margin-top:52px}
+h2{font-family:var(--display);font-weight:600;font-size:28px;line-height:1.2;margin:0 0 8px;text-wrap:balance}
+h2 + p.sub{color:var(--muted);margin:0 0 22px;max-width:65ch}
+h3{font-size:18px;font-weight:700;line-height:1.3;margin:0 0 8px;text-wrap:balance}
+p{margin:0 0 12px;max-width:68ch}
+ul{margin:0 0 12px;padding-left:20px;max-width:68ch}
+li{margin-bottom:6px}
+strong{font-weight:700}
+
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.facts div{background:var(--surface);padding:14px 16px;min-width:0}
+.facts dt{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 2px}
+.facts dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
+
+.thesis{font-family:var(--display);font-size:clamp(22px,3.2vw,28px);line-height:1.3;border-left:3px solid var(--accent);padding-left:18px;margin:0 0 18px;max-width:30em}
+
+.block-title{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:36px 0 4px}
+.lesson{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;padding-block:22px;border-top:1px solid var(--line)}
+.lesson .n{font-family:var(--mono);font-size:22px;color:var(--accent);font-variant-numeric:tabular-nums;line-height:1.2}
+.lesson .body{min-width:0}
+.quote{background:var(--accent-soft);border-radius:8px;padding:10px 14px;margin:10px 0 0;max-width:68ch}
+.quote span{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.quote q{quotes:"“" "”";font-family:var(--display);font-size:18px;line-height:1.35}
+.quote q + q{display:block;margin-top:6px}
+
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 14px;border-bottom:1px solid var(--line)}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;white-space:nowrap}
+td.aula{font-family:var(--mono);font-size:13px;color:var(--muted);white-space:nowrap}
+
+.cases{display:grid;gap:14px}
+.case{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.case p:last-child{margin-bottom:0}
+
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.two > div{min-width:0}
+
+.care{background:var(--warn-soft);border-radius:10px;padding:18px 20px}
+.care h3{color:var(--warn)}
+.care ul{margin-bottom:0}
+
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media (max-width:520px){
+  .lesson{grid-template-columns:1fr;gap:4px}
+  td:first-child{white-space:normal}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">Conteúdo do curso · Villela Academy</p>
+    <h1>Curso Preparatório para o Concurso do TRF da 3ª Região (2026)</h1>
+    <p class="lead">TRF da 3ª Região, Edital nº 1/2026 (VUNESP): Analista Judiciário, Área Judiciária (JFMS), Oficial de Justiça (JFSP) e Conhecimentos Gerais. 366 aulas com vídeo, 1.775 questões, 1.464 cards e audiobook de 366 capítulos. Prova em 31/01/2027. Acesso por 1 ano.</p>
+    <p class="byline"><a href="/campanhas/cursos/">&larr; Conteúdo dos cursos</a> &nbsp;·&nbsp; <a href="https://academia.villelastay.com.br/academy/cursos/curso-preparatorio-para-o-concurso-do-trf-da-3-regiao-2026">Página do curso</a></p>
+  </div>
+</header>
+<div class="wrap">
+<nav class="toc"><a href="#o-que-voce-vai-conquistar">O que você vai conquistar</a><a href="#o-que-esta-incluido">O que está incluído</a><a href="#conteudo-do-curso">Conteúdo do curso</a><a href="#o-que-voce-vai-aprender">O que você vai aprender</a><a href="#para-quem-e-este-curso">Para quem é este curso</a><a href="#perguntas-frequentes">Perguntas frequentes</a></nav>
+<section>
+  <h2>Ficha do curso</h2>
+  <dl class="facts"><div><dt>Área</dt><dd>Concursos Públicos</dd></div><div><dt>Preço</dt><dd>R$ 69,90</dd></div><div><dt>O que tem dentro</dt><dd>635 aulas em 23 disciplinas · 635 videoaulas · 80 h 11 min de vídeo · 1.775 questões · 1.464 cards de revisão</dd></div></dl>
+  <p class="sub">Preço em 14/12/2026; vale sempre o da página do curso.</p>
+</section>
+<section id="o-que-voce-vai-conquistar">
+  <h2>O que você vai conquistar</h2>
+  <p>O curso organiza o estudo pelo programa do Edital nº 1, de 23 de outubro de 2026, do TRF da 3ª Região (Fundação VUNESP). A prova está marcada para 31 de janeiro de 2027, com cronograma sujeito a alterações: objetiva de 60 questões (24 de Conhecimentos Gerais, peso 1, e 36 de Conhecimentos Específicos, peso 2) e discursiva no mesmo dia.</p>
+  <p>São três percursos: Analista Judiciário, Área Judiciária; Oficial de Justiça Avaliador Federal; e Conhecimentos Gerais. Cada ponto do programa leva às aulas e às questões que o cobrem. Os números desta página foram medidos em 27 de novembro de 2026.</p>
+  <p>Curso livre, sem vínculo com o TRF-3 nem com a VUNESP. O curso não promete aprovação.</p>
+</section>
+<section id="o-que-esta-incluido">
+  <h2>O que está incluído</h2>
+  <ul><li>Programa oficial do Anexo VI: 213 pontos no Analista, 190 no Oficial e 70 em Conhecimentos Gerais, com o texto do edital. Todos os pontos têm aula e questão ligadas.</li><li>366 aulas distintas, todas com videoaula: 132 escritas para o TRF-3 e 234 dos cursos de Juiz do Trabalho, Procurador do Trabalho e Magistratura do TJDFT, as mesmas, sem cópia.</li><li>Por percurso: Analista 280 aulas, Oficial de Justiça 266 e Conhecimentos Gerais 89. As aulas comuns aparecem em mais de um percurso.</li><li>Aulas com desafio, explicação, exemplo, recordação, prática, aplicação e síntese. Nas 132 próprias, leitura em vários tamanhos, revisão de véspera e destaques.</li><li>1.775 questões distintas: 828 de provas anteriores e 947 autorais, estas comentadas alternativa por alternativa.</li><li>1.464 cards de revisão espaçada, plano de estudo pela data da prova, tela com a próxima tarefa e caderno de erros.</li><li>Audiobook com 366 capítulos, cerca de 46 horas, para ouvir no player do site.</li><li>41 PDFs: 23 de revisão de véspera, 12 de legislação e 6 de jurisprudência.</li><li>Legislação e jurisprudência ligadas aos pontos do programa, com 26/10/2026 como data de referência.</li><li>Jornada de estudo: desafio de 21 dias, 6 simulações de decisão, Villela Lab com 8 itens e 21 recursos de estudo.</li><li>Prova com relógio, por sorteio, em cada percurso. Acesso por 1 ano, com as atualizações do período.</li><li>Tutor Villela deste curso, cobrado à parte por uso, com saldo pré-pago: você vê o valor antes de cada uso.</li></ul>
+</section>
+<section id="conteudo-do-curso">
+  <h2>Conteúdo do curso</h2>
+  <ul><li>TRF-3 (2026) — Analista Judiciário, Área Judiciária — Método de estudo — 7 aulas</li><li>TRF-3 (2026) — Analista Judiciário, Área Judiciária — Direito Civil — 16 aulas</li><li>TRF-3 (2026) — Analista Judiciário, Área Judiciária — Direito Processual Civil — 56 aulas</li><li>TRF-3 (2026) — Analista Judiciário, Área Judiciária — Direito Constitucional — 31 aulas</li><li>TRF-3 (2026) — Analista Judiciário, Área Judiciária — Direito Administrativo e Administração Pública — 41 aulas</li><li>TRF-3 (2026) — Analista Judiciário, Área Judiciária — Direito Penal — 40 aulas</li><li>TRF-3 (2026) — Analista Judiciário, Área Judiciária — Direito Processual Penal — 36 aulas</li><li>TRF-3 (2026) — Analista Judiciário, Área Judiciária — Direito Tributário — 20 aulas</li><li>TRF-3 (2026) — Analista Judiciário, Área Judiciária — Direito Previdenciário — 14 aulas</li><li>TRF-3 (2026) — Analista Judiciário, Área Judiciária — Direito Ambiental — 19 aulas</li><li>TRF-3 (2026) — Oficial de Justiça Avaliador Federal — Método de estudo — 7 aulas</li><li>TRF-3 (2026) — Oficial de Justiça Avaliador Federal — Direito Civil — 19 aulas</li><li>TRF-3 (2026) — Oficial de Justiça Avaliador Federal — Direito Processual Civil — 57 aulas</li><li>TRF-3 (2026) — Oficial de Justiça Avaliador Federal — Direito Constitucional — 32 aulas</li><li>TRF-3 (2026) — Oficial de Justiça Avaliador Federal — Direito Administrativo e Administração Pública — 32 aulas</li><li>TRF-3 (2026) — Oficial de Justiça Avaliador Federal — Direito Penal — 39 aulas</li><li>TRF-3 (2026) — Oficial de Justiça Avaliador Federal — Direito Processual Penal — 28 aulas</li><li>TRF-3 (2026) — Oficial de Justiça Avaliador Federal — Direito Tributário — 19 aulas</li><li>TRF-3 (2026) — Oficial de Justiça Avaliador Federal — Direito Previdenciário — 14 aulas</li><li>TRF-3 (2026) — Oficial de Justiça Avaliador Federal — Direito Ambiental — 19 aulas</li><li>TRF-3 (2026) — Conhecimentos Gerais — Método de estudo — 7 aulas</li><li>TRF-3 (2026) — Conhecimentos Gerais — Língua Portuguesa e Raciocínio Analítico — 18 aulas</li><li>TRF-3 (2026) — Conhecimentos Gerais — Raciocínio Lógico-Matemático — 4 aulas</li><li>TRF-3 (2026) — Conhecimentos Gerais — Ética no Serviço Público e Integridade — 19 aulas</li><li>TRF-3 (2026) — Conhecimentos Gerais — Noções de Direitos Humanos e Fundamentais e de Acessibilidade — 20 aulas</li><li>TRF-3 (2026) — Conhecimentos Gerais — Informática, Inteligência Artificial e Inovação — 21 aulas</li></ul>
+</section>
+<section id="o-que-voce-vai-aprender">
+  <h2>O que você vai aprender</h2>
+  <ul><li>Direito Administrativo e Administração Pública: 41 aulas no Analista, 32 no Oficial</li><li>Direito Constitucional: 31 aulas no Analista, 32 no Oficial</li><li>Direito Civil: 16 aulas no Analista, 19 no Oficial</li><li>Direito Processual Civil: 56 aulas no Analista, 57 no Oficial</li><li>Direito Penal: 40 aulas no Analista, 39 no Oficial</li><li>Direito Processual Penal: 36 aulas no Analista, 28 no Oficial</li><li>Direito Tributário: 20 aulas no Analista, 19 no Oficial</li><li>Direito Previdenciário: 14 aulas no Analista, 14 no Oficial</li><li>Direito Ambiental: 19 aulas no Analista, 19 no Oficial</li><li>Língua Portuguesa e Raciocínio Analítico: 18 aulas</li><li>Raciocínio Lógico-Matemático: 4 aulas</li><li>Ética no Serviço Público e Integridade: 19 aulas</li><li>Noções de Direitos Humanos e Fundamentais e de Acessibilidade: 20 aulas</li><li>Informática, Inteligência Artificial e Inovação, com Sustentabilidade e Meio Ambiente: 21 aulas</li><li>Método de estudo para esta prova: 7 aulas</li></ul>
+</section>
+<section id="para-quem-e-este-curso">
+  <h2>Para quem é este curso</h2>
+  <ul><li>Quem vai prestar Analista Judiciário, Área Judiciária (JFMS), no concurso do TRF-3</li><li>Quem vai prestar Oficial de Justiça Avaliador Federal (JFSP)</li><li>Técnico de Contabilidade (JFSP): serve o percurso de Conhecimentos Gerais; os Específicos do cargo não estão no curso</li><li>Cargos de TI: serve parte dos Conhecimentos Gerais, sem Informática, IA e Inovação; os Específicos não estão no curso</li></ul>
+</section>
+<section id="perguntas-frequentes">
+  <h2>Perguntas frequentes</h2>
+  <h3>O curso já está completo?</h3>
+  <p>Todos os pontos dos três percursos têm aula e questão ligadas, e as 366 aulas distintas têm vídeo. Há também audiobook, PDFs, jornada, Tutor e o acervo de legislação e jurisprudência. Ter aula ligada não garante o mesmo aprofundamento em todos os pontos, algumas aulas trazem pontos marcados &quot;a conferir&quot; e o conteúdo passa por revisão contínua. Números de 27 de novembro de 2026.</p>
+  <h3>Posso escolher o cargo e ver só o que cai para ele?</h3>
+  <p>Hoje não. O curso tem três percursos, e o aluno escolhe entre eles: Analista Judiciário, Área Judiciária (JFMS), Oficial de Justiça Avaliador Federal (JFSP) e Conhecimentos Gerais. Não há filtro por cargo. Quem presta Analista ou Oficial estuda os Conhecimentos Gerais no percurso próprio deles, separado do percurso dos Específicos.</p>
+  <h3>Os Conhecimentos Gerais valem igualmente para todos os cargos do edital?</h3>
+  <p>Não. O Anexo VI traz dois blocos. Oficial de Justiça (JFSP), Analista Judiciário, Área Judiciária (JFMS), e Técnico de Contabilidade (JFSP) têm seis disciplinas: Língua Portuguesa e Raciocínio Analítico; Raciocínio Lógico-Matemático; Ética no Serviço Público e Integridade; Direitos Humanos e Acessibilidade; Informática, Inteligência Artificial e Inovação; Sustentabilidade e Meio Ambiente. Os cinco cargos de Tecnologia da Informação têm as mesmas, sem Informática, Inteligência Artificial e Inovação. Para esses cinco cargos, os pontos CG.5.1 a CG.5.15 do curso não caem. Em todos os oito cargos são 24 questões de Gerais. No curso, Sustentabilidade aparece nos pontos CG.5.16 a CG.5.19.</p>
+  <h3>Todo ponto do edital tem aula?</h3>
+  <p>Sim: os 213 pontos do Analista, os 190 do Oficial e os 70 de Conhecimentos Gerais têm aula e questão ligadas. A ligação entre cada questão e o ponto do programa ainda está marcada como sugerida, sem revisão registrada. Ter aula ligada não quer dizer que todos os pontos tenham o mesmo aprofundamento.</p>
+  <h3>De onde vêm as aulas herdadas?</h3>
+  <p>Das 366 aulas distintas, 234 vêm dos cursos de Magistratura do TJDFT (116), Juiz do Trabalho (94) e Procurador do Trabalho (24), da Villela Academy. São as mesmas aulas, sem cópia: o que é corrigido lá aparece corrigido aqui. Elas foram escritas para outros editais, com data de referência de 2023 ou 2024, e podem trazer exemplos desses concursos. O edital do TRF-3 considera a legislação vigente até a publicação dele. Confira a vigência na fonte oficial.</p>
+  <h3>Cada aula tem videoaula?</h3>
+  <p>Sim. As 366 aulas distintas têm vídeo: as 132 próprias do TRF-3 e as 234 que vêm de outros cursos. O audiobook tem um capítulo para cada uma.</p>
+  <h3>A página mostra 635 aulas. Por que o texto fala em 366?</h3>
+  <p>A contagem automática da página soma os três percursos, e a aula que serve a mais de um percurso entra mais de uma vez: 280 + 266 + 89 = 635 aulas e videoaulas, cerca de 80 horas de vídeo. Contando cada aula uma vez, são 366. O total de questões e o de cards já contam cada item uma vez só.</p>
+  <h3>Como são as questões?</h3>
+  <p>São 1.775 distintas. As 828 de provas anteriores são de concursos como TRF-3 2023, ENAM, TJDFT, TJSP, TJRJ, MPSP e TCE-SP; 492 delas trazem gabarito preliminar, e parte não tem comentário. As 947 autorais foram escritas para este curso, com comentário alternativa por alternativa. O conteúdo é produzido com apoio de ferramentas e passa por revisão contínua: confira a vigência antes de decorar a resposta.</p>
+  <h3>Há prova com relógio?</h3>
+  <p>Cada percurso monta prova com relógio, por sorteio. No concurso, a objetiva tem 24 questões de Gerais e 36 de Específicos, e a habilitação pede pelo menos 12 acertos em Gerais, 18 em Específicos e média 6,00. Use a prova do curso como treino e confira as regras no edital. O curso não tem questões discursivas nem correção de redação ou de estudo de caso.</p>
+  <h3>O que está incluído no preço e o que é pago à parte?</h3>
+  <p>Incluído no preço: as aulas, as videoaulas, o audiobook, os PDFs, as questões, os cards, a prova com relógio, o plano de estudo, o caderno de erros, a jornada, a legislação e jurisprudência e o certificado. O Tutor Villela e os recursos com inteligência artificial são cobrados à parte, por uso, com saldo pré-pago: você vê o valor antes de cada uso e paga só o que usar.</p>
+  <h3>Por quanto tempo tenho acesso?</h3>
+  <p>Por 1 ano a partir da compra, com as atualizações do período, no computador e no celular.</p>
+  <h3>O curso garante aprovação?</h3>
+  <p>Não. A Villela Academy, do Grupo Villela Stay, oferece um curso livre, sem vínculo com o Tribunal Regional Federal da 3ª Região nem com a Fundação VUNESP. O curso organiza o estudo pelo edital e mede o que você demonstra saber. O conteúdo é produzido com apoio de ferramentas e passa por revisão contínua.</p>
+</section>
+<footer><a href="https://academia.villelastay.com.br/academy/cursos/curso-preparatorio-para-o-concurso-do-trf-da-3-regiao-2026">Ir para a página do curso</a> · <a href="/campanhas/cursos/">Voltar para o conteúdo de todos os cursos</a></footer>
+</div>
+</body>
+</html>

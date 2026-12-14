@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<style>img{max-width:100%}.byline{margin:18px 0 0;font-size:14px;color:var(--band-ink)}
+.byline a{color:var(--band-accent);font-weight:600}
+.byline a:focus-visible{outline:2px solid var(--band-accent);outline-offset:2px}
+</style>
+<title>Horta na Prática: conteúdo do curso</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: uma coluna de leitura; cada aula é uma linha com o número na margem e o conteúdo ao lado. */
+:root{
+  --bg:#F3F6FA; --surface:#FFFFFF; --ink:#0E1B2E; --muted:#56657A; --line:#D5DDE8;
+  --accent:#0A6F96; --accent-soft:#E2F1F7; --band:#0E1B2E; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+  --warn:#8A4B00; --warn-soft:#FBF0DF;
+  --display:"Newsreader",Georgia,"Times New Roman",serif;
+  --body:"Public Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0A1320; --surface:#111D30; --ink:#E7EDF5; --muted:#9DAEC4; --line:#24344D;
+    --accent:#5CCBF2; --accent-soft:#10293A; --band:#060D18; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+    --warn:#F1BE78; --warn-soft:#2B2110; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0A1320; --surface:#111D30; --ink:#E7EDF5; --muted:#9DAEC4; --line:#24344D;
+  --accent:#5CCBF2; --accent-soft:#10293A; --band:#060D18; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+  --warn:#F1BE78; --warn-soft:#2B2110; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;margin:0}
+.wrap{max-width:860px;margin-inline:auto;padding-inline:20px;padding-block:0 72px}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+header.top{background:var(--band);color:var(--band-ink)}
+header.top .wrap{padding-block:44px 40px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--band-accent);margin:0 0 14px}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(30px,5vw,46px);line-height:1.1;margin:0 0 14px;text-wrap:balance}
+header.top p.lead{max-width:62ch;margin:0;color:var(--band-ink);opacity:.88}
+
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin-block:28px 8px}
+nav.toc a{font-size:13px;font-weight:600;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+
+section{margin-top:52px}
+h2{font-family:var(--display);font-weight:600;font-size:28px;line-height:1.2;margin:0 0 8px;text-wrap:balance}
+h2 + p.sub{color:var(--muted);margin:0 0 22px;max-width:65ch}
+h3{font-size:18px;font-weight:700;line-height:1.3;margin:0 0 8px;text-wrap:balance}
+p{margin:0 0 12px;max-width:68ch}
+ul{margin:0 0 12px;padding-left:20px;max-width:68ch}
+li{margin-bottom:6px}
+strong{font-weight:700}
+
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.facts div{background:var(--surface);padding:14px 16px;min-width:0}
+.facts dt{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 2px}
+.facts dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
+
+.thesis{font-family:var(--display);font-size:clamp(22px,3.2vw,28px);line-height:1.3;border-left:3px solid var(--accent);padding-left:18px;margin:0 0 18px;max-width:30em}
+
+.block-title{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:36px 0 4px}
+.lesson{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;padding-block:22px;border-top:1px solid var(--line)}
+.lesson .n{font-family:var(--mono);font-size:22px;color:var(--accent);font-variant-numeric:tabular-nums;line-height:1.2}
+.lesson .body{min-width:0}
+.quote{background:var(--accent-soft);border-radius:8px;padding:10px 14px;margin:10px 0 0;max-width:68ch}
+.quote span{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.quote q{quotes:"“" "”";font-family:var(--display);font-size:18px;line-height:1.35}
+.quote q + q{display:block;margin-top:6px}
+
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 14px;border-bottom:1px solid var(--line)}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;white-space:nowrap}
+td.aula{font-family:var(--mono);font-size:13px;color:var(--muted);white-space:nowrap}
+
+.cases{display:grid;gap:14px}
+.case{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.case p:last-child{margin-bottom:0}
+
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.two > div{min-width:0}
+
+.care{background:var(--warn-soft);border-radius:10px;padding:18px 20px}
+.care h3{color:var(--warn)}
+.care ul{margin-bottom:0}
+
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media (max-width:520px){
+  .lesson{grid-template-columns:1fr;gap:4px}
+  td:first-child{white-space:normal}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">Conteúdo do curso · Villela Academy</p>
+    <h1>Horta na Prática</h1>
+    <p class="lead">25 videoaulas animadas, de cerca de 8 minutos, cada uma com o artigo da aula em PDF, para planejar, implantar e cuidar de uma horta sem agrotóxico: ervas em manilhas, folhas e legumes em canteiros, na chácara que recebe hóspedes. Coleção Viver de Chácara.</p>
+    <p class="byline"><a href="/campanhas/cursos/">&larr; Conteúdo dos cursos</a> &nbsp;·&nbsp; <a href="https://academia.villelastay.com.br/academy/cursos/horta-na-pratica">Página do curso</a></p>
+  </div>
+</header>
+<div class="wrap">
+<nav class="toc"><a href="#o-que-voce-vai-conquistar">O que você vai conquistar</a><a href="#amostras-gratis">Amostras grátis</a><a href="#o-que-esta-incluido">O que está incluído</a><a href="#conteudo-do-curso">Conteúdo do curso</a><a href="#o-que-voce-vai-aprender">O que você vai aprender</a><a href="#para-quem-e-este-curso">Para quem é este curso</a><a href="#bonus">Bônus</a><a href="#perguntas-frequentes">Perguntas frequentes</a></nav>
+<section>
+  <h2>Ficha do curso</h2>
+  <dl class="facts"><div><dt>Área</dt><dd>Viver de Chácara</dd></div><div><dt>Preço</dt><dd>R$ 39,90</dd></div><div><dt>O que tem dentro</dt><dd>25 aulas · 50 conteúdos (vídeo, artigo, material) · 3 h 24 min de conteúdo · 25 materiais</dd></div></dl>
+  <p class="sub">Preço em 14/12/2026; vale sempre o da página do curso.</p>
+</section>
+<section id="o-que-voce-vai-conquistar">
+  <h2>O que você vai conquistar</h2>
+  <p>Na casa que recebe hóspedes, a horta precisa dar tempero e folha à mesa, deixar quem chega colher sem estragar e atravessar a seca sem depender de alguém ali todo dia. O curso começa pelo lugar: sol, água, escoamento e distância da cozinha. Ensina a desenhar canteiros e manilhas, fazer composto, preparar a terra, plantar, colher, organizar a ronda e o calendário e escrever a regra para o hóspede. Separa o que você faz do que contrata e do que só consulta. Você termina com o projeto da sua horta no papel.</p>
+</section>
+<section id="amostras-gratis">
+  <h2>Amostras grátis</h2>
+  <p>25 trechos das aulas para assistir agora, sem cadastro.</p>
+  <p>Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 1 · 43 sAntes de decidir o tamanho, conte quem cuida da horta e quando.No curso, os destinos da horta e o que existe separado do que é projeto.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 2 · 47 sAntes de cavar, saiba o que há embaixo, mesmo para um canteiro raso.A aula completa mostra quem faz cada serviço e o caminho do alimento limpo.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 3 · 45 sO dedo na manilha e a pá no canteiro respondem antes do regador.No curso, como observar o sol, o vento, o solo e a água do lugar.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 4 · 42 sCada época do ano pede um nome ao lado, e não só uma tarefa.A aula completa trata das águas, da seca e do veranico.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 5 · 41 sErva, folha, fruto e raiz fazem perguntas diferentes a quem cuida.No curso, o ciclo de cada grupo e a lista da cozinha.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 6 · 41 sPoucas ferramentas, escolhidas pela função, limpas e com lugar certo.A aula inteira vai da ferramenta à manilha, à semente e à muda.</p>
+  <p>Ver mais 19 amostras</p>
+  <p>Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 7 · 47 sLer o lugar é anotar o que se viu, e não o que se imagina.No curso, a ficha do lugar e a amostra de solo identificada.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 8 · 38 sNo papel quadriculado, árvores e canos entram antes dos canteiros.A aula completa mostra o croqui com as ruas e a marcação no chão.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 9 · 38 sDuas distâncias e três passos dizem quantas plantas o desenho comporta.No curso, a conta é comparada com o que a casa realmente come.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 10 · 44 sLinha de custo com preço em branco mostra o que ainda falta cotar.A aula inteira monta o calendário e as linhas de gasto sem inventar preço.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 11 · 41 sA composteira tem lugar certo, longe de quarto, cozinha e poço.No curso, o que entra, o que fica fora e o combinado da cozinha.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 12 · 37 sCobertura morta: o material seco que protege a superfície da terra.A aula completa mostra a pilha em camadas e os sinais do composto pronto.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 13 · 43 sCanteiro pronto é canteiro em que ninguém pisa.No curso, a montagem passo a passo, do que há embaixo à primeira rega.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 14 · 39 sO primeiro dos nove passos é conferir se a água sai da manilha.Esta aula é a degustação grátis do curso, na Villela Academy.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 15 · 42 sMuda plantada, gotejador no lugar e etiqueta no mesmo dia.No curso, semente e muda e o plantio das ervas, uma por manilha.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 16 · 48 sA manilha e o canteiro não secam juntos.A aula inteira mostra a visita à horta: rega, capina e anotação.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 17 · 37 sO jeito de colher muda o que se faz com o lugar depois.No curso, o ponto de colheita e a rotação dos canteiros.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 18 · 43 sA regra da horta para o hóspede cabe numa folha curta.A aula completa trata das etiquetas, do caminho e da véspera da chegada.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 19 · 42 sPlanta doente que avança sai inteira da horta, sem espalhar.No curso, as frentes de prevenção sem agrotóxico e a ronda.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 20 · 44 sO teste da ausência pergunta quem olha quando ninguém aparece.A aula inteira monta a lista de saída da casa.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 21 · 43 sVários sintomas se parecem, e o nome certo pede quem entende.No curso, o caminho do sinal à decisão e a hora de chamar o agrônomo.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 22 · 45 sDividir a sobra é simples; pôr na cesta do hóspede pede consulta.A aula completa trata de congelar, secar, compartilhar e registrar.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 23 · 48 sAntes de vender um maço de ervas, há perguntas e quem responda.No curso, as consultas e o registro de cada resposta.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 24 · 36 sO projeto da horta pode ser todo feito no papel.A aula inteira junta o desenho, as quantidades, o calendário e o composto.Seu navegador não toca este vídeo. Abrir a amostra.</p>
+  <p>Aula 25 · 47 sA rotina começa no que se anota a cada visita.No curso, os quadros da rotina, os custos sem preço e a avaliação.</p>
+  <p>Comprar agora e assistir às aulas completas →</p>
+</section>
+<section id="o-que-esta-incluido">
+  <h2>O que está incluído</h2>
+  <ul><li>Escolher o lugar da horta pelo sol, pela água, pelo escoamento e pela distância da cozinha</li><li>Pôr cada serviço em uma das três colunas: o que você faz, o que contrata e o que só consulta</li><li>Seguir o caminho do alimento limpo, da água da rega até a cozinha</li><li>Desenhar canteiros e manilhas e calcular área e quantidades com os seus números</li><li>Colher a amostra de solo como o laboratório pedir e levar o laudo a quem interpreta</li><li>Fazer composto, saber o que não entra nele e reconhecer quando está pronto</li><li>Implantar um canteiro e preparar uma manilha já assentada</li><li>Organizar plantio, colheita, rotação e o calendário da seca e das águas</li><li>Receber o hóspede na horta: o que ele colhe, onde lava e o que não toca</li><li>Prevenir e controlar pragas sem agrotóxico e saber quando chamar o agrônomo</li><li>Registrar o excedente e saber o que consultar antes de vender</li></ul>
+</section>
+<section id="conteudo-do-curso">
+  <h2>Conteúdo do curso</h2>
+  <h3>Aula 01 — A horta da chácara que recebe hóspedes</h3>
+  <p class="sub">2 conteúdos · 9 min</p>
+  <ul><li>1.1 A horta da chácara que recebe hóspedes</li><li>1.2 Artigo da aula — A horta que recebe hóspedes</li></ul>
+  <h3>Aula 02 — Segurança, alimento limpo e limites</h3>
+  <p class="sub">2 conteúdos · 9 min</p>
+  <ul><li>2.1 Segurança, alimento limpo e limites</li><li>2.2 Artigo da aula — Segurança e alimento limpo</li></ul>
+  <h3>Aula 03 — Sol, solo e água</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>3.1 Sol, solo e água</li><li>3.2 Artigo da aula — Sol, solo e água</li></ul>
+  <h3>Aula 04 — O ano no Cerrado: seca, águas e veranico</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>4.1 O ano no Cerrado: seca, águas e veranico</li><li>4.2 Artigo da aula — O ano no Cerrado</li></ul>
+  <h3>Aula 05 — Erva, folha, fruto e raiz</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>5.1 Erva, folha, fruto e raiz</li><li>5.2 Artigo da aula — Erva, folha, fruto e raiz</li></ul>
+  <h3>Aula 06 — Ferramentas, recipientes, semente e muda</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>6.1 Ferramentas, recipientes, semente e muda</li><li>6.2 Artigo da aula — Ferramentas, manilha, semente e muda</li></ul>
+  <h3>Aula 07 — Ler o lugar e colher a amostra de solo</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>7.1 Ler o lugar e colher a amostra de solo</li><li>7.2 Artigo da aula — O lugar e a amostra de solo</li></ul>
+  <h3>Aula 08 — O desenho dos canteiros e das manilhas</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>8.1 O desenho dos canteiros e das manilhas</li><li>8.2 Artigo da aula — O desenho dos canteiros</li></ul>
+  <h3>Aula 09 — Quanto plantar</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>9.1 Quanto plantar</li><li>9.2 Artigo da aula — Quanto plantar</li></ul>
+  <h3>Aula 10 — Calendário e linhas de custo</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>10.1 Calendário e linhas de custo</li><li>10.2 Artigo da aula — Calendário e custo</li></ul>
+  <h3>Aula 11 — Composto: o que entra e o que não entra</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>11.1 Composto: o que entra e o que não entra</li><li>11.2 Artigo da aula — Composto: o que entra</li></ul>
+  <h3>Aula 12 — Composto pronto e cobertura do solo</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>12.1 Composto pronto e cobertura do solo</li><li>12.2 Artigo da aula — Composto pronto e cobertura</li></ul>
+  <h3>Aula 13 — Montar um canteiro</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>13.1 Montar um canteiro</li><li>13.2 Artigo da aula — Montar um canteiro</li></ul>
+  <h3>Aula 14 — Preparar uma manilha</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>14.1 Preparar uma manilha</li><li>14.2 Artigo da aula — Preparar uma manilha</li></ul>
+  <h3>Aula 15 — Semear, transplantar e plantar as sete ervas</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>15.1 Semear, transplantar e plantar as sete ervas</li><li>15.2 Artigo da aula — Semear e plantar as ervas</li></ul>
+  <h3>Aula 16 — A visita à horta: rega, capina e anotação</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>16.1 A visita à horta: rega, capina e anotação</li><li>16.2 Artigo da aula — A visita à horta</li></ul>
+  <h3>Aula 17 — Colher, continuar colhendo e girar os canteiros</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>17.1 Colher, continuar colhendo e girar os canteiros</li><li>17.2 Artigo da aula — Colher e girar os canteiros</li></ul>
+  <h3>Aula 18 — O hóspede na horta</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>18.1 O hóspede na horta</li><li>18.2 Artigo da aula — O hóspede na horta</li></ul>
+  <h3>Aula 19 — Prevenir e controlar sem agrotóxico</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>19.1 Prevenir e controlar sem agrotóxico</li><li>19.2 Artigo da aula — Prevenir sem agrotóxico</li></ul>
+  <h3>Aula 20 — A horta com a casa vazia</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>20.1 A horta com a casa vazia</li><li>20.2 Artigo da aula — A casa vazia</li></ul>
+  <h3>Aula 21 — Diagnóstico: antes de culpar a praga</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>21.1 Diagnóstico: antes de culpar a praga</li><li>21.2 Artigo da aula — Diagnóstico</li></ul>
+  <h3>Aula 22 — O excedente e o registro da colheita</h3>
+  <p class="sub">2 conteúdos · 9 min</p>
+  <ul><li>22.1 O excedente e o registro da colheita</li><li>22.2 Artigo da aula — Excedente e registro</li></ul>
+  <h3>Aula 23 — Antes de vender: o que consultar</h3>
+  <p class="sub">2 conteúdos · 9 min</p>
+  <ul><li>23.1 Antes de vender: o que consultar</li><li>23.2 Artigo da aula — Antes de vender</li></ul>
+  <h3>Aula 24 — Projeto integrador: o desenho e o calendário</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>24.1 Projeto integrador: o desenho e o calendário</li><li>24.2 Artigo da aula — Projeto: desenho e calendário</li></ul>
+  <h3>Aula 25 — Projeto integrador: rotina, custos e próximos passos</h3>
+  <p class="sub">2 conteúdos · 8 min</p>
+  <ul><li>25.1 Projeto integrador: rotina, custos e próximos passos</li><li>25.2 Artigo da aula — Projeto: rotina e próximos passos</li></ul>
+</section>
+<section id="o-que-voce-vai-aprender">
+  <h2>O que você vai aprender</h2>
+  <ul><li>Aula 1: A horta da chácara que recebe hóspedes</li><li>Aula 2: Segurança, alimento limpo e limites</li><li>Aula 3: Sol, solo e água</li><li>Aula 4: O ano no Cerrado: seca, águas e veranico</li><li>Aula 5: Erva, folha, fruto e raiz</li><li>Aula 6: Ferramentas, recipientes, semente e muda</li><li>Aula 7: Ler o lugar e colher a amostra de solo</li><li>Aula 8: O desenho dos canteiros e das manilhas</li><li>Aula 9: Quanto plantar</li><li>Aula 10: Calendário e linhas de custo</li><li>Aula 11: Composto: o que entra e o que não entra</li><li>Aula 12: Composto pronto e cobertura do solo</li><li>Aula 13: Montar um canteiro</li><li>Aula 14: Preparar uma manilha</li><li>Aula 15: Semear, transplantar e plantar as sete ervas</li><li>Aula 16: A visita à horta: rega, capina e anotação</li><li>Aula 17: Colher, continuar colhendo e girar os canteiros</li><li>Aula 18: O hóspede na horta</li><li>Aula 19: Prevenir e controlar sem agrotóxico</li><li>Aula 20: A horta com a casa vazia</li><li>Aula 21: Diagnóstico: antes de culpar a praga</li><li>Aula 22: O excedente e o registro da colheita</li><li>Aula 23: Antes de vender: o que consultar</li><li>Aula 24: Projeto integrador: o desenho e o calendário</li><li>Aula 25: Projeto integrador: rotina, custos e próximos passos</li></ul>
+</section>
+<section id="para-quem-e-este-curso">
+  <h2>Para quem é este curso</h2>
+  <ul><li>Dono de chácara que aluga por temporada e quer tempero e folha para a casa e para o hóspede</li><li>Caseiro ou jardineiro que cuida da horta de outra pessoa</li><li>Quem já tem irrigação na horta e quer resolver o cultivo</li><li>Quem pensa em vender o excedente e quer saber o que perguntar antes</li></ul>
+</section>
+<section id="bonus">
+  <h2>Bônus</h2>
+  <ul><li>Quiz comentado em cada aula: 125 questões com a explicação de cada alternativa</li><li>Caderno de trabalho em cada aula: o que aprendi, o que pratiquei, as três tarefas da aula e o resultado esperado</li><li>Tutor Villela: tire dúvidas sobre o conteúdo do curso e vá ao trecho da aula em que o assunto aparece</li><li>Jornada com 9 selos de competência, níveis e medalhas, calculados pelo que você faz</li><li>Diagnóstico inicial e teste final (20 questões), para comparar onde você começou e onde chegou</li><li>Villela Lab: 6 missões práticas e o projeto final da sua horta, que pode ser feito no papel</li><li>Desafio de 21 dias, com uma ação curta por dia</li><li>5 simulações de decisão</li><li>10 resumos e modelos para consultar e imprimir</li><li>Audiobook do curso: os 25 capítulos para ouvir no celular, no carro ou no fone</li></ul>
+</section>
+<section id="perguntas-frequentes">
+  <h2>Perguntas frequentes</h2>
+  <h3>Preciso ter experiência com horta?</h3>
+  <p>Não. O curso não exige conhecimento anterior. Quem ainda não tem a horta pode fazer os exercícios no papel, com o exemplo do curso.</p>
+  <h3>O que significa &quot;sem agrotóxico&quot; neste curso?</h3>
+  <p>Descreve o modo de cultivar: composto, prevenção, observação e controle manual. Não é certificação de produto orgânico, não é promessa de ausência de risco e não substitui a lavagem do que se come.</p>
+  <h3>O curso diz quanto adubo ou calcário usar?</h3>
+  <p>Não. Corretivo e adubo dependem da análise do solo e da orientação de um agrônomo. O curso ensina a colher a amostra e a levar as perguntas certas.</p>
+  <h3>O curso foi revisado por agrônomo?</h3>
+  <p>Não. O conteúdo não passou por revisão de agrônomo e não substitui a orientação de um profissional. Onde há número de cultivo, a fonte é citada.</p>
+  <h3>O exemplo do curso é um modelo a copiar?</h3>
+  <p>Não. As manilhas de ervas e os canteiros são um caso de ensino, e os canteiros são um projeto. Você mede o seu espaço e decide com os seus dados.</p>
+  <h3>As aulas são filmadas numa horta?</h3>
+  <p>São videoaulas animadas, de cerca de oito minutos cada, e cada aula vem com o artigo em PDF, com checklists, fichas e tarefas.</p>
+  <h3>O que é o Tutor Villela?</h3>
+  <p>É o assistente de inteligência artificial do curso. Responde às dúvidas com base no conteúdo do curso e não substitui o agrônomo, a vigilância sanitária nem o profissional habilitado.</p>
+  <h3>Por quanto tempo tenho acesso? Tem certificado?</h3>
+  <p>O acesso é de 1 ano a partir da compra. Ao concluir todas as aulas, você recebe o Certificado da Villela Academy, que registra a conclusão e não é habilitação profissional.</p>
+  <h3>O que é a coleção Viver de Chácara?</h3>
+  <p>É a coleção de livros e cursos sobre como cuidar, melhorar e rentabilizar uma chácara. Estão no ar também Piscineiro, Paisagismo, Pedreiro Completo, Construção com Contêineres, Decoração de Interiores e Irrigação na Prática.</p>
+</section>
+<footer><a href="https://academia.villelastay.com.br/academy/cursos/horta-na-pratica">Ir para a página do curso</a> · <a href="/campanhas/cursos/">Voltar para o conteúdo de todos os cursos</a></footer>
+</div>
+</body>
+</html>

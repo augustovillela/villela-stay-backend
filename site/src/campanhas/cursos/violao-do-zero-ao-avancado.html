@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<style>img{max-width:100%}.byline{margin:18px 0 0;font-size:14px;color:var(--band-ink)}
+.byline a{color:var(--band-accent);font-weight:600}
+.byline a:focus-visible{outline:2px solid var(--band-accent);outline-offset:2px}
+</style>
+<title>Violão: do Zero ao Avançado: conteúdo do curso</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: uma coluna de leitura; cada aula é uma linha com o número na margem e o conteúdo ao lado. */
+:root{
+  --bg:#F3F6FA; --surface:#FFFFFF; --ink:#0E1B2E; --muted:#56657A; --line:#D5DDE8;
+  --accent:#0A6F96; --accent-soft:#E2F1F7; --band:#0E1B2E; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+  --warn:#8A4B00; --warn-soft:#FBF0DF;
+  --display:"Newsreader",Georgia,"Times New Roman",serif;
+  --body:"Public Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0A1320; --surface:#111D30; --ink:#E7EDF5; --muted:#9DAEC4; --line:#24344D;
+    --accent:#5CCBF2; --accent-soft:#10293A; --band:#060D18; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+    --warn:#F1BE78; --warn-soft:#2B2110; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0A1320; --surface:#111D30; --ink:#E7EDF5; --muted:#9DAEC4; --line:#24344D;
+  --accent:#5CCBF2; --accent-soft:#10293A; --band:#060D18; --band-ink:#F2F6FB; --band-accent:#5CCBF2;
+  --warn:#F1BE78; --warn-soft:#2B2110; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;margin:0}
+.wrap{max-width:860px;margin-inline:auto;padding-inline:20px;padding-block:0 72px}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+header.top{background:var(--band);color:var(--band-ink)}
+header.top .wrap{padding-block:44px 40px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--band-accent);margin:0 0 14px}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(30px,5vw,46px);line-height:1.1;margin:0 0 14px;text-wrap:balance}
+header.top p.lead{max-width:62ch;margin:0;color:var(--band-ink);opacity:.88}
+
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin-block:28px 8px}
+nav.toc a{font-size:13px;font-weight:600;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+
+section{margin-top:52px}
+h2{font-family:var(--display);font-weight:600;font-size:28px;line-height:1.2;margin:0 0 8px;text-wrap:balance}
+h2 + p.sub{color:var(--muted);margin:0 0 22px;max-width:65ch}
+h3{font-size:18px;font-weight:700;line-height:1.3;margin:0 0 8px;text-wrap:balance}
+p{margin:0 0 12px;max-width:68ch}
+ul{margin:0 0 12px;padding-left:20px;max-width:68ch}
+li{margin-bottom:6px}
+strong{font-weight:700}
+
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.facts div{background:var(--surface);padding:14px 16px;min-width:0}
+.facts dt{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 2px}
+.facts dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
+
+.thesis{font-family:var(--display);font-size:clamp(22px,3.2vw,28px);line-height:1.3;border-left:3px solid var(--accent);padding-left:18px;margin:0 0 18px;max-width:30em}
+
+.block-title{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:36px 0 4px}
+.lesson{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;padding-block:22px;border-top:1px solid var(--line)}
+.lesson .n{font-family:var(--mono);font-size:22px;color:var(--accent);font-variant-numeric:tabular-nums;line-height:1.2}
+.lesson .body{min-width:0}
+.quote{background:var(--accent-soft);border-radius:8px;padding:10px 14px;margin:10px 0 0;max-width:68ch}
+.quote span{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.quote q{quotes:"“" "”";font-family:var(--display);font-size:18px;line-height:1.35}
+.quote q + q{display:block;margin-top:6px}
+
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 14px;border-bottom:1px solid var(--line)}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;white-space:nowrap}
+td.aula{font-family:var(--mono);font-size:13px;color:var(--muted);white-space:nowrap}
+
+.cases{display:grid;gap:14px}
+.case{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.case p:last-child{margin-bottom:0}
+
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.two > div{min-width:0}
+
+.care{background:var(--warn-soft);border-radius:10px;padding:18px 20px}
+.care h3{color:var(--warn)}
+.care ul{margin-bottom:0}
+
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media (max-width:520px){
+  .lesson{grid-template-columns:1fr;gap:4px}
+  td:first-child{white-space:normal}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">Conteúdo do curso · Villela Academy</p>
+    <h1>Violão: do Zero ao Avançado</h1>
+    <p class="lead">Curso completo de violão: do primeiro acorde ao violão solo, em 58 capítulos com videoaula, exercícios e plano de prática.</p>
+    <p class="byline"><a href="/campanhas/cursos/">&larr; Conteúdo dos cursos</a> &nbsp;·&nbsp; <a href="https://academia.villelastay.com.br/academy/cursos/violao-do-zero-ao-avancado">Página do curso</a></p>
+  </div>
+</header>
+<div class="wrap">
+<nav class="toc"><a href="#o-que-voce-vai-conquistar">O que você vai conquistar</a><a href="#o-que-esta-incluido">O que está incluído</a><a href="#conteudo-do-curso">Conteúdo do curso</a><a href="#o-que-voce-vai-aprender">O que você vai aprender</a><a href="#para-quem-e-este-curso">Para quem é este curso</a><a href="#perguntas-frequentes">Perguntas frequentes</a></nav>
+<section>
+  <h2>Ficha do curso</h2>
+  <dl class="facts"><div><dt>Área</dt><dd>Música</dd></div><div><dt>Preço</dt><dd>R$ 49,90</dd></div><div><dt>O que tem dentro</dt><dd>7 aulas · 58 conteúdos (vídeo, artigo, material) · 3 h 40 min de conteúdo · 58 materiais</dd></div></dl>
+  <p class="sub">Preço em 14/12/2026; vale sempre o da página do curso.</p>
+</section>
+<section id="o-que-voce-vai-conquistar">
+  <h2>O que você vai conquistar</h2>
+  <p>Estudar violão com método, do primeiro passo ao repertório, com um plano semanal de prática com BPM e critério de sucesso em cada capítulo.</p>
+</section>
+<section id="o-que-esta-incluido">
+  <h2>O que está incluído</h2>
+  <ul><li>58 videoaulas animadas e narradas, uma por capítulo (3 h 40 min no total)</li><li>58 capítulos, uma aula por capítulo, na ordem certa</li><li>Diagramas, tablaturas e partituras corretos e conferidos</li><li>Plano de prática semanal com BPM e critério de sucesso em cada capítulo</li><li>O livro completo em PDF para baixar e imprimir</li><li>Mesmo conteúdo do Musique: assinantes do Musique já têm acesso</li></ul>
+</section>
+<section id="conteudo-do-curso">
+  <h2>Conteúdo do curso</h2>
+  <h3>Parte I — Primeiros passos</h3>
+  <p class="sub">8 conteúdos · 33 min</p>
+  <ul><li>01. O violão: partes, tipos, cordas e como escolher</li><li>02. Afinação: afinador, ouvido, harmônicos e problemas</li><li>03. Postura e as duas mãos</li><li>04. Lendo diagramas, cifras, tablaturas e pauta</li><li>05. Primeiros acordes: Em, Am, E, A</li><li>06. D, C, G, Dm e o kit básico</li><li>07. Trocas de acordes e as primeiras músicas</li><li>08. Pulso, compasso e as primeiras batidas</li></ul>
+  <h3>Parte II — Acordes</h3>
+  <p class="sub">12 conteúdos · 50 min</p>
+  <ul><li>09. Acordes de sétima em posição aberta</li><li>10. A pestana: fundamentos e exercícios</li><li>11. Acordes com pestana: formas de E e de A</li><li>12. Sétimas e menores com pestana</li><li>13. Power chords e quintas</li><li>14. Suspensos, add9 e sextas</li><li>15. Tétrades e extensões: 7M, 9, 11 e 13</li><li>16. Inversões e baixos (slash chords)</li><li>17. Diminutos, aumentados e meio-diminutos</li><li>18. Voicings nas cordas agudas (tríades fechadas, drop 2)</li><li>19. Dicionário de acordes I (Dó a Fá♯)</li><li>20. Dicionário de acordes II (Sol a Si, menores e sétimas)</li></ul>
+  <h3>Parte III — Mão direita e ritmos</h3>
+  <p class="sub">11 conteúdos · 42 min</p>
+  <ul><li>21. Polegar, baixo alternado e independência</li><li>22. Arpejos básicos (p-i-m-a)</li><li>23. Dedilhado clássico e estudos de Carcassi e Sor</li><li>24. Fingerstyle e travis picking</li><li>25. Rasqueados, palhetada e abafamentos</li><li>26. Samba no violão</li><li>27. Bossa nova</li><li>28. Choro, baião e forró</li><li>29. MPB, sertanejo e pagode</li><li>30. Valsa, rock, pop, reggae e blues</li><li>31. Flamenco e ritmos latinos</li></ul>
+  <h3>Parte IV — Leitura e teoria no braço</h3>
+  <p class="sub">10 conteúdos · 37 min</p>
+  <ul><li>32. As notas no braço (casas 0 a 12)</li><li>33. Pauta e clave de sol para o violão</li><li>34. Ritmo escrito: figuras, compassos e síncope</li><li>35. Tablatura completa</li><li>36. Intervalos no braço</li><li>37. Escala maior e suas posições</li><li>38. Campo harmônico maior e menor</li><li>39. Cadências e progressões</li><li>40. Tonalidade, transposição e capotraste</li><li>41. Modos e outras escalas</li></ul>
+  <h3>Parte V — Técnica</h3>
+  <p class="sub">7 conteúdos · 24 min</p>
+  <ul><li>42. Ligados, glissandos e vibrato</li><li>43. Bends, harmônicos e efeitos</li><li>44. Abafamento, percussão e golpes</li><li>45. Escalas, velocidade e precisão</li><li>46. Tremolo e rasgueado avançado</li><li>47. Melodia e solo</li><li>48. Acompanhar um cantor e tocar em grupo</li></ul>
+  <h3>Parte VI — Estilo e repertório</h3>
+  <p class="sub">6 conteúdos · 23 min</p>
+  <ul><li>49. Violão solo: harmonizar uma melodia</li><li>50. Violão no choro (e o violão de 7 cordas)</li><li>51. Bossa nova: harmonia e repertório</li><li>52. MPB: harmonia e repertório</li><li>53. Pop, rock e sertanejo: repertório</li><li>54. Arranjo e composição ao violão</li></ul>
+  <h3>Parte VII — Prática</h3>
+  <p class="sub">4 conteúdos · 13 min</p>
+  <ul><li>55. Rotinas de estudo (30 min, 1 h, 2 h)</li><li>56. Problemas comuns, dor e prevenção de lesões</li><li>57. Gravar, tocar ao vivo e amplificar</li><li>58. Próximos passos e glossário</li></ul>
+</section>
+<section id="o-que-voce-vai-aprender">
+  <h2>O que você vai aprender</h2>
+  <ul><li>Parte I — Primeiros passos</li><li>Parte II — Acordes</li><li>Parte III — Mão direita e ritmos</li><li>Parte IV — Leitura e teoria no braço</li><li>Parte V — Técnica</li><li>Parte VI — Estilo e repertório</li><li>Parte VII — Prática</li></ul>
+</section>
+<section id="para-quem-e-este-curso">
+  <h2>Para quem é este curso</h2>
+  <ul><li>Quem quer aprender do zero, com método</li><li>Quem toca de ouvido e quer arrumar a base e avançar</li></ul>
+</section>
+<section id="perguntas-frequentes">
+  <h2>Perguntas frequentes</h2>
+  <h3>Tem videoaula?</h3>
+  <p>Sim. Cada um dos 58 capítulos tem uma videoaula curta, com narração, animações e, quando o assunto pede, exemplos sonoros sintetizados (3 h 40 min no total). São aulas animadas, sem professor filmado. O texto completo de cada capítulo continua em PDF ilustrado, com os exercícios.</p>
+  <h3>Sou assinante do Musique, preciso comprar?</h3>
+  <p>Não. Quem assina o Musique ganha acesso aos cursos de música da Academia pelo mesmo e-mail enquanto a assinatura estiver ativa.</p>
+  <h3>Preciso ter o instrumento?</h3>
+  <p>Para praticar, sim. A leitura e a teoria dos primeiros capítulos podem ser estudadas antes de comprar o instrumento.</p>
+</section>
+<footer><a href="https://academia.villelastay.com.br/academy/cursos/violao-do-zero-ao-avancado">Ir para a página do curso</a> · <a href="/campanhas/cursos/">Voltar para o conteúdo de todos os cursos</a></footer>
+</div>
+</body>
+</html>
