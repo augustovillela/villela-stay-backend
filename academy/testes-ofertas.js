@@ -7,7 +7,7 @@ const cfg=require('./campanha.json'),express=require('express'),app=express();
 const u={id:'aluno',email:'aluno@example.org',nome:'Aluno'};
 for(const id of ['prod','aluno'])db.prepare('INSERT INTO users(id,nome,email,criado_em,email_verificado) VALUES(?,?,?,?,1)').run(id,id,id+'@example.org',nowISO());
 db.prepare("INSERT INTO producer_profiles(user_id,nome_publico,status,criado_em) VALUES('prod','Villela Academy','aprovado',?)").run(nowISO());
-for(const [i,s] of [...cfg.concursos.map(c=>c.slug),...cfg.ia,...cfg.chacara].entries())
+for(const [i,s] of [...cfg.concursos.map(c=>c.slug),...cfg.ia,...cfg.chacara,...cfg.musica,...cfg.pessoal,cfg.gastronomia].entries())
  db.prepare("INSERT INTO products(id,producer_id,slug,titulo,status,preco_centavos,criado_em) VALUES(?,'prod',?,?,'publicado',14900,?)").run('p'+i,s,s,nowISO());
 for(const slug of ['o-locador-inteligente',...cfg.livros]){
   const b=lv.Books.criar({titulo:slug,autor:'Villela',preco_pdf:1900,preco_combo:8600,ativo:1});
@@ -27,6 +27,8 @@ const api=(req,res,next)=>{req.usuario=u;next()};
 app.use(express.urlencoded({extended:true}));
 of.montar(app,api,api,api);of.instalar();
 require('./paginas').registrarPaginas(app,{notificar:async()=>{}});
+function produtor(req,res,next){req.usuario={id:'prod',papeis:['produtor']};next()}
+require('./rotas-conteudo').registrarRotasConteudo(app,{requireUsuario:produtor,requirePapel:()=>produtor});
 const piloto=require('../nucleo/piloto-precos');
 piloto.registrar(app,api,api);
 for(const [name,[slug,regular,oferta]] of Object.entries(piloto.planos)){
@@ -40,7 +42,7 @@ for(const [name,[slug,regular,oferta]] of Object.entries(piloto.planos)){
 }
 console.log('Pilotos de seis sistemas OK');
 assert.equal(of.publicados.size,7);
-assert.equal(ct.Marketplace.listar().length,68);
+assert.equal(ct.Marketplace.listar().length,82);
 assert.equal(ct.Marketplace.porSlug(cfg.ia[3]).preco_promo_centavos,5990);
 const id='of-'+of.anual;
 let mp;
@@ -55,6 +57,30 @@ async function rodar(){
    assert.equal((await fetch(base+'evento',{method:'POST',body:new URLSearchParams({pagina:s,evento:'visita'})})).status,204);
   }
   assert.equal(db.prepare('SELECT SUM(n) n FROM campanha_eventos').get().n,6);
+  const lista=await (await fetch(base+'../api/produtor/produtos')).json();
+  const precos=new Map(ct.Marketplace.listar().map(p=>[p.id,p.preco_promo_centavos]));
+  assert.equal(precos.size,82);
+  for(const p of lista.produtos){
+    if(precos.has(p.id)){
+      assert(p.preco_promo_centavos>0);
+      assert.equal(p.preco_promo_centavos,precos.get(p.id));
+      assert.equal(p.preco_centavos,14900);
+    }
+  }
+  const edicao=await (await fetch(base+'../api/produtor/produtos/p51')).json();
+  assert.equal(edicao.produto.preco_promo_centavos,5990);
+  assert.equal(edicao.produto.preco_centavos,14900);
+  for(const [slug] of of.produtos){
+    const p=lista.produtos.find(p=>p.slug===slug);
+    assert.equal(p.capa_media_id,'capa-'+slug);
+    for(const url of ['../capa/'+p.id,'../api/media/'+p.capa_media_id]){
+      const r=await fetch(base+url);assert.equal(r.status,200);
+      assert.equal(r.headers.get('content-type'),'image/jpeg');
+      const jpg=Buffer.from(await r.arrayBuffer());
+      assert.equal(jpg.toString('base64'),require('./capas-ofertas.json')[slug]);
+    }
+  }
+  console.log('Preços do produtor, editor, vitrine e sete capas públicas e privadas OK');
   for(const c of cfg.concursos){
     const html=await (await fetch(base+'../cursos/'+c.slug)).text();
     assert(html.includes('Compra avulsa')&&html.includes('29,90 por mês')&&html.includes('239,90 por ano'),c.slug);

@@ -1,6 +1,6 @@
 'use strict';
 const {db, transacao, nowISO}=require('./db');
-const {concursos,ia,chacara,livros}=require('./campanha.json');
+const {concursos,ia,chacara,livros,musica,pessoal,gastronomia}=require('./campanha.json');
 const fs=require('node:fs'), path=require('node:path');
 const mensal='villela-concursos-mensal', anual='villela-concursos-anual';
 const produtos=[
@@ -12,7 +12,7 @@ const produtos=[
   ['ia-advocacia','Claude + Claude Jurídico',7990,[ia[1],ia[3]]],
   ['chacara-completa','Viver de Chácara • 12 cursos',14990,chacara]
 ];
-const valores=new Map([...concursos.map(c=>[c.slug,c.preco]),...ia.map((s,i)=>[s,[3990,3990,3990,5990,5990,5990,3990,4990][i]]),...chacara.map(s=>[s,3990])]);
+const valores=new Map([...concursos.map(c=>[c.slug,c.preco]),...ia.map((s,i)=>[s,[3990,3990,3990,5990,5990,5990,3990,4990][i]]),...chacara.map(s=>[s,3990]),...musica.map(s=>[s,4990]),...pessoal.map(s=>[s,4990]),[gastronomia,5990]]);
 const pdfs={'ia-completa-livros':livros,[ia[3]]:livros.slice(3,5),[ia[4]]:['o-locador-inteligente',livros[7]]};
 const relacionados=new Map([[ia[0],livros[0]],[ia[1],livros[2]],[ia[2],livros[6]],[ia[3],livros[3]],[ia[4],livros[7]]]);
 const publicados=new Set();
@@ -38,7 +38,30 @@ function instalar(){
     }
   });
   for(const s of prontos)publicados.add(s);
+  // As imagens são locais e vinculadas pela mesma tabela usada pelos uploads.
+  // Preserva capas enviadas pelo produtor e recompõe arquivos ausentes no disco.
+  for(const [slug] of produtos){
+    try{instalarCapa(slug,dono)}catch(e){console.error('[academy] capa indisponível',slug,e.message)}
+  }
   for(const p of lista.values())ids.add(p.id);
+}
+function instalarCapa(slug,dono){
+  const p=db.prepare("SELECT id,capa_media_id FROM products WHERE id=? AND slug=? AND producer_id=?").get(id(slug),slug,dono);
+  if(!p)return;
+  const mediaId='capa-'+slug;
+  if(p.capa_media_id && p.capa_media_id!==mediaId)return;
+  const storage=require('./storage');
+  const rel=mediaId+'.jpg';
+  const bytes=Buffer.from(require('./capas-ofertas.json')[slug],'base64');
+  const hash=require('node:crypto').createHash('sha256').update(bytes).digest('hex');
+  const anterior=db.prepare('SELECT * FROM media_files WHERE id=?').get(mediaId);
+  if(anterior && (anterior.owner_user_id!==dono || anterior.file_path!==rel || anterior.sha256!==hash))return;
+  if(!anterior || !fs.existsSync(storage.caminhoLocal(rel)) || fs.statSync(storage.caminhoLocal(rel)).size!==bytes.length)fs.writeFileSync(storage.caminhoLocal(rel),bytes);
+  transacao(()=>{
+    db.prepare("INSERT OR IGNORE INTO media_files (id,owner_user_id,nome,mime,tamanho,sha256,file_path,storage,confirmado,criado_em) VALUES (?,?,?,'image/jpeg',?,?,?,'local',1,?)")
+      .run(mediaId,dono,rel,bytes.length,hash,rel,nowISO());
+    db.prepare("UPDATE products SET capa_media_id=? WHERE id=? AND COALESCE(capa_media_id,'')=''").run(mediaId,p.id);
+  });
 }
 function preco(p){
   if(p && ids.has(p.id) && valores.has(p.slug) && p.status==='publicado' && p.preco_centavos>valores.get(p.slug) && (!p.preco_promo_centavos||p.preco_promo_centavos>valores.get(p.slug)))p.preco_promo_centavos=valores.get(p.slug);

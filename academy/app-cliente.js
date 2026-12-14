@@ -621,6 +621,15 @@
       (rodape ? '<div class="pr-rodape">' + rodape + '</div>' : '') + '</div>';
   }
 
+  function cicloProduto(p) {
+    return p.tipo==='clube' ? (p.slug==='villela-concursos-anual' ? '/ano' : '/mês') : '';
+  }
+  function precoDoProdutor(p) {
+    var promo = p.preco_promo_centavos && p.preco_promo_centavos < p.preco_centavos;
+    var valor = promo ? p.preco_promo_centavos : p.preco_centavos;
+    return (promo ? '<s style="font-size:.78em;font-weight:400;opacity:.8">'+brl(p.preco_centavos)+'</s> ' : '') +
+      (valor ? '<strong>'+brl(valor)+cicloProduto(p)+'</strong>' : 'Grátis');
+  }
   function prCapa(p) { return p.capa_media_id ? 'background-image:url(/academy/api/media/' + esc(p.capa_media_id) + ')' : ''; }
   function prStatus(p) {
     var rot = { rascunho: 'rascunho', em_revisao: 'em revisão', aprovado: 'aprovado', publicado: 'publicado', pausado: 'pausado', rejeitado: 'rejeitado', suspenso: 'suspenso', removido: 'removido', excluido: 'excluído' };
@@ -661,7 +670,7 @@
               '<div class="corpo"><div class="linha">' + prStatus(p) + '<span>' + esc(TIPOS_PROD[p.tipo] || p.tipo) + '</span></div>' +
               '<h4>' + esc(p.titulo) + '</h4>' +
               (p.status === 'rejeitado' && p.motivo_status ? '<p class="al-fino">Motivo: ' + esc(p.motivo_status) + '</p>' : '') +
-              '<div class="linha"><span class="preco">' + (p.preco_centavos ? brl(p.preco_centavos) : 'Grátis') + '</span></div>' +
+              '<div class="linha"><span class="preco">' + precoDoProdutor(p) + '</span></div>' +
               '<div class="acoes"><button class="al-bt peq" data-abre="' + p.id + '">' + prIco('lapis', 15) + ' Editar</button>' +
               (p.status === 'publicado' ? '<a class="al-bt peq fan" href="/academy/cursos/' + esc(p.slug) + '" target="_blank" rel="noopener">Ver página</a>' : '') +
               '</div></div></div>';
@@ -742,7 +751,7 @@
       '<div style="margin:8px 0">' + linha('Status', prStatus(p)) +
       linha('Conteúdo', num(mods.length, 'módulo', 'módulos') + ', ' + num(aulas, 'aula', 'aulas')) +
       linha('Alunos matriculados', v.matriculados || 0) + linha('Compras pagas', v.compras || 0) +
-      linha('Preço', p.preco_centavos ? brl(p.preco_centavos) : 'Grátis') +
+      linha('Preço', (p.preco_promo_centavos || p.preco_centavos) ? brl(p.preco_promo_centavos || p.preco_centavos) + cicloProduto(p) : 'Grátis') +
       linha('Criado em', dt(p.criado_em)) + linha('Código', esc(p.id)) + '</div>';
   }
 
@@ -979,7 +988,7 @@
     var aulas = (estrutura || []).reduce(function (n, m) { return n + m.aulas.length; }, 0);
     var itens = [
       [!!p.titulo, 'Título preenchido'],
-      [p.tipo === 'clube' ? (p.preco_centavos > 0) : true, p.tipo === 'clube' ? 'Mensalidade maior que zero' : null],
+      [p.tipo === 'clube' ? (p.preco_centavos > 0) : true, p.tipo === 'clube' ? 'Preço da assinatura maior que zero' : null],
       [aulas > 0, 'Pelo menos 1 aula publicada em um módulo' + (aulas ? ' (você tem ' + aulas + ')' : ' — hoje: nenhuma')],
     ].filter(function (i) { return i[1]; });
     var faltam = itens.filter(function (i) { return !i[0]; }).length;
@@ -1053,10 +1062,12 @@
         '<button class="al-bt" id="b-salvar">Salvar alterações</button><span id="e-msg" class="erro"></span>');
 
       // ---- preço ----
-      html += sec('dinheiro', 'Preço e afiliados', p.tipo === 'clube' ? 'clube: a mensalidade é obrigatória' : '0,00 publica como gratuito',
+      html += sec('dinheiro', 'Preço e afiliados', p.tipo === 'clube' ? 'Assinatura com renovação automática' : '0,00 publica como gratuito',
         '<div class="pr-campos">' +
-          '<div><label>Preço (R$)' + (p.tipo === 'clube' ? ' * — mensalidade' : '') + '</label>' +
-            '<input id="e-preco" value="' + (p.preco_centavos / 100).toFixed(2).replace('.', ',') + '"></div>' +
+          '<div><label for="e-preco">Preço de tabela (R$)' + cicloProduto(p) + '</label>' +
+            '<input id="e-preco" value="' + (p.preco_centavos / 100).toFixed(2).replace('.', ',') + '">' +
+            (p.preco_promo_centavos && p.preco_promo_centavos < p.preco_centavos ?
+              '<p class="pr-ajuda"><strong>Preço promocional na vitrine</strong><br>'+precoDoProdutor(p)+'</p>' : '') + '</div>' +
           '<div><label>Comissão do afiliado (%)</label><input id="e-afpct" value="' + (p.afiliado_pct == null ? '' : p.afiliado_pct) + '">' +
             '<p class="pr-ajuda">Vazio = padrão da plataforma. 0 = este produto não aceita afiliados.</p></div>' +
         '</div>',

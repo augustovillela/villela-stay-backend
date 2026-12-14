@@ -25,9 +25,11 @@ function registrarRotasConteudo(app, { requireUsuario, requirePapel }) {
   const P = [requireUsuario, requirePapel('produtor')];
   const ADM = [requireUsuario, requirePapel('admin')];
 
+  // Projeta a mesma oferta da vitrine sem gravar o desconto no preço de tabela.
+  const produtoDoPainel = p => require('./ofertas').preco({...p});
   // ============================ PRODUTOR ============================
   app.get('/academy/api/produtor/produtos', ...P, h((req, res) => {
-    res.json({ produtos: ct.Produtos.doProdutor(req.usuario.id), categorias: ct.Categorias.listar(), tipos: ct.TIPOS_PRODUTO });
+    res.json({ produtos: ct.Produtos.doProdutor(req.usuario.id).map(produtoDoPainel), categorias: ct.Categorias.listar(), tipos: ct.TIPOS_PRODUTO });
   }));
   app.post('/academy/api/produtor/produtos', ...P, h((req, res) => {
     const p = ct.Produtos.criar(req.usuario.id, req.body || {});
@@ -36,12 +38,12 @@ function registrarRotasConteudo(app, { requireUsuario, requirePapel }) {
   }));
   app.get('/academy/api/produtor/produtos/:id', ...P, h((req, res) => {
     const p = ct.Produtos.obterDoDono(req.params.id, req.usuario.id);
-    res.json({ produto: p, estrutura: ct.Produtos.estrutura(p.id), tipos_aula: ct.TIPOS_AULA, categorias: ct.Categorias.listar(), vinculos: quarentena.vinculos(p.id) });
+    res.json({ produto: produtoDoPainel(p), estrutura: ct.Produtos.estrutura(p.id), tipos_aula: ct.TIPOS_AULA, categorias: ct.Categorias.listar(), vinculos: quarentena.vinculos(p.id) });
   }));
   app.patch('/academy/api/produtor/produtos/:id', ...P, h((req, res) => {
     const p = ct.Produtos.editar(req.params.id, req.usuario.id, req.body || {});
     aud(req, 'produto.editar', 'products', p.id, '');
-    res.json({ ok: true, produto: p });
+    res.json({ ok: true, produto: produtoDoPainel(p) });
   }));
   // categoria nova quando nenhuma das existentes serve. Nome equivalente não
   // duplica: devolve a que já existe. Só entra no filtro público do marketplace

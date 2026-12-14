@@ -166,7 +166,7 @@ function landingHTML() {
 // tela — Atualizar" (app-cliente.js › conferirVersao); nunca recarrega sozinha. ⚠️ Alterou um arquivo de tela
 // (app-*.js, aluno.css, estude.css)? Suba o número dele aqui. O pacote dos motores (/academy/estude-motores.js) é
 // pedido pela própria tela (app-estudo.js › comMotores) e tem o `?v=` dele lá.
-const V_SCRIPTS = { jornada: 5, ecossistema: 3, carteira: 3, estude: 16, aluno: 15, app: 15 };
+const V_SCRIPTS = { jornada: 5, ecossistema: 3, carteira: 3, estude: 16, aluno: 15, app: 16 };
 const V_FOLHAS = { aluno: 5, estude: 8 };
 const script = (n) => `<script src="/academy/${n}.js?v=${V_SCRIPTS[n]}"></script>`;
 const folha = (n) => `<link rel="stylesheet" href="/academy/${n}.css?v=${V_FOLHAS[n]}">`;
@@ -765,7 +765,7 @@ function checkoutHTML(slug) {
   const clube = p.tipo === 'clube';
   const corpo = `<div class="sec"><div class="wrap" style="max-width:560px">
     <h2>${clube ? 'Assinar clube' : `Finalizar ${valor ? 'compra' : 'matrícula'}`}</h2>
-    <div class="card"><b>${esc(p.titulo)}</b><br><span class="sub" style="text-align:left;margin:0">por ${esc(p.produtor_nome)}</span>
+    <div class="card">${p.capa_media_id && p.id.startsWith('of-') ? '<img style="width:100%;aspect-ratio:16/9;display:block;border-radius:12px;margin-bottom:16px" alt="" src="/academy/capa/'+esc(p.id)+'?v='+esc(p.capa_media_id)+'">' : ''}<b>${esc(p.titulo)}</b><br><span class="sub" style="text-align:left;margin:0">por ${esc(p.produtor_nome)}</span>
       <p style="font-size:1.5rem;font-weight:800;color:var(--villela-navy);margin:10px 0 0">${valor ? brl(valor) + (clube ? (p.slug===require('./ofertas').anual?'/ano':'/mês') : '') : 'Grátis'}</p>
       ${p.preco_promo_centavos ? `<p class="sub" style="text-align:left;margin:0"><s>${brl(p.preco_centavos)}</s> preço promocional</p>` : ''}
     </div>
