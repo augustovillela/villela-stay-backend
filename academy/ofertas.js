@@ -112,8 +112,8 @@ function montar(app,auth,staff,admin){
   });
   app.get('/staff/api/academy/campanhas',staff,admin,(req,res)=>res.json({
     eventos:db.prepare('SELECT * FROM campanha_eventos ORDER BY dia DESC LIMIT 3000').all(),
-    livros:require('../livraria/db').db.prepare("SELECT cupom_codigo pacote,status,count(*) n,sum(valor_total) centavos FROM orders WHERE teste=0 AND cupom_codigo LIKE 'PACOTE%' GROUP BY cupom_codigo,status").all(),
-    vendas:db.prepare("SELECT product_id,status,count(*) n,sum(valor_centavos) valor FROM orders WHERE product_id LIKE 'of-%' GROUP BY product_id,status").all(),
+    livros:require('../livraria/db').db.prepare("SELECT cupom_codigo pacote,status,count(*) n,sum(valor_total) centavos FROM orders WHERE teste=0 AND cupom_codigo LIKE 'PACOTE%' AND tem_impresso=0 GROUP BY cupom_codigo,status").all(),
+    vendas:db.prepare("SELECT product_id,produto_titulo produto,status,count(*) n,sum(valor_centavos) valor FROM orders WHERE product_id LIKE 'of-%' OR product_id IN (SELECT id FROM products WHERE slug='claude-ai-na-pratica-juridica') GROUP BY product_id,produto_titulo,status").all(),
     assinaturas:db.prepare("SELECT product_id,status,count(*) n FROM subscriptions WHERE product_id LIKE 'of-%' GROUP BY product_id,status").all()
   }));
   app.get('/academy/api/ofertas/preco/:id',auth,(req,res)=>{

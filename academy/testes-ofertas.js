@@ -18,7 +18,7 @@ for(const slug of ['o-locador-inteligente',...cfg.livros]){
 const cliente={nome:u.nome,email:u.email};
 for(const p of require('../livraria/digitais.json')){
   const exp=packs.expandir(lv,{pacotes:[p.slug]});
-  const ped=lv.Orders.criar({customer:cliente,items:exp.items,desconto_pacote:exp.desconto});
+  const ped=lv.Orders.criar({customer:cliente,items:exp.items,desconto_pacote:exp.desconto,rotulo_pacote:exp.rotulo});
   assert.equal(ped.valor_total,p.preco);assert(!ped.tem_impresso);assert(ped.tem_pdf);
   assert.equal(exp.items.length,p.livros.length);
 }
@@ -65,6 +65,10 @@ async function rodar(){
     if(slug===of.anual)assert(html.includes('/ano')&&!html.includes('Assinatura mensal'));
   }
   console.log('48 páginas de cursos e 7 checkouts OK');
+  const painel=await (await fetch(base+'../../staff/api/academy/campanhas')).json();
+  assert.equal(painel.eventos.length,6);
+  assert.equal(painel.livros.length,7);
+  assert.equal(painel.assinaturas.length,0);
   const a=await bill.criarAssinatura(u,id,base);assert.equal(mp.auto_recurring.frequency,12);assert.equal(mp.auto_recurring.transaction_amount,239.9);
   assert.equal(ct.temAcesso(u.id,'p0'),false);
   const pre=status=>bill.aplicarPreapproval({status,external_reference:'academy-sub:'+a.assinatura_id,id:'mock'});

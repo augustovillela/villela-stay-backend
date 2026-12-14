@@ -1,0 +1,49 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Campanhas • Villela</title>
+<style>*{box-sizing:border-box}body{background:#f6f6ef;color:#103a39;margin:32px auto;padding:0 5%;max-width:1260px;font:16px/1.5 system-ui}h1,h2{font-family:Georgia,serif;font-weight:400}h1{font-size:44px;margin:20px 0}section{margin:20px 0;padding:18px 24px;background:white;border-radius:12px;overflow:auto}a{color:#175949}table{width:100%;text-align:left;border-collapse:collapse}td,th{padding:12px 8px;border-bottom:1px solid #ddd}button,input,select{padding:11px;font:inherit;border-radius:5px;border:1px solid #9daaaa;max-width:100%;margin:5px 0}button{background:#154847;color:white;cursor:pointer}p{max-width:76ch}output{display:block;font-weight:bold;margin:10px 0}</style>
+<a href="/staff/">← Portal Staff</a><h1>Campanhas Villela</h1>
+<div id="estado" role="status">Carregando os resultados…</div>
+<main hidden><section><h2>Interesse por oferta</h2><p>Últimos 30 dias, inclusive hoje, no horário de Brasília. Uma mesma pessoa pode visitar a página mais de uma vez. Abrir o pagamento ou o WhatsApp conta como clique.</p><div id="paginas"></div></section>
+<section><h2>Pedidos e assinaturas</h2><p>Totais acumulados por produto em todos os canais. As cobranças das assinaturas aparecem nos pedidos. Os valores pagos são brutos. As assinaturas ativas aparecem separadamente.</p><div id="vendas"></div><h3>Assinaturas de concursos</h3><div id="assinaturas"></div><h3>Pacotes de livros digitais</h3><div id="livros"></div></section>
+<section><h2>Teste de mensalidades</h2><p>Escolha uma conta sem histórico de assinatura paga. O desconto vale para novas adesões ao plano de entrada mensal. Retirar a oferta preserva os contratos em vigor.</p><form><select id="produto" aria-label="Sistema"><option value="crm">CRM · R$ 39,90</option><option value="vsm">Stay Manager · R$ 59,90</option><option value="legal-saas">Legal · R$ 79,90</option><option value="vdocs">Docs · R$ 49,90</option><option value="vpe">Projects · R$ 79,90</option><option value="music">Musique · R$ 19,90</option></select> <input id="conta" required placeholder="ID da conta no sistema" aria-label="ID da conta" pattern="[a-zA-Z0-9_\-]{1,100}"> <button value="on">Incluir no teste</button> <button value="off">Retirar oferta</button></form><output></output><div id="piloto"></div></section></main>
+<script>
+const el=id=>document.getElementById(id)
+const moeda=n=>(n/100).toLocaleString('pt-BR',{style:'currency',currency:'BRL'})
+async function api(path,data){
+ const r=await fetch('/staff/api/academy/'+path,data?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)}:{cache:'no-store'})
+ if(!r.ok)throw Error(r.status===401||r.status===403?'Entre no Portal Staff com uma conta administradora e reabra esta página.':(await r.json()).erro||'Não foi possível consultar os dados.')
+ return r.json()
+}
+function table(id,cols,rows){
+ const t=document.createElement('table')
+ for(const [i,row] of [cols,...rows].entries()){
+  const tr=t.insertRow()
+  for(const x of row){const c=document.createElement(i?'td':'th');c.textContent=x;tr.append(c)}
+ }
+ if(!rows.length)t.insertRow().insertCell().textContent='Sem registros.'
+ el(id).replaceChildren(t)
+}
+async function refresh(){
+ const [d,p]=await Promise.all([api('campanhas'),api('piloto-precos')])
+ const hoje=new Date(Date.now()-3*3600000-29*86400000).toISOString().slice(0,10)
+ const labels={concursos:'Concursos','biblioteca-ia':'Biblioteca IA','claude-advogados':'Claude jurídico','formacao-ia':'Formação IA','viver-de-chacara':'Viver de Chácara',musique:'Musique'}
+ table('paginas',['Campanha','Visitas','Amostras','Pagamento','WhatsApp','Cliques na oferta / visitas'],Object.keys(labels).map(k=>{
+  const n=e=>d.eventos.filter(r=>r.pagina===k&&r.evento===e&&r.dia>=hoje).reduce((a,r)=>a+r.n,0)
+  const v=n('visita'),c=n('checkout')+n('anual'),w=n('contato')
+  return [labels[k],v,n('amostra'),c,w,v?((c+w)*100/v).toFixed(1)+'%':'—']
+ }))
+ table('vendas',['Produto','Situação','Pedidos','Valor'],d.vendas.map(x=>[x.produto||x.product_id,x.status,x.n,moeda(x.valor)]))
+ table('assinaturas',['Plano','Situação','Assinaturas'],d.assinaturas.map(x=>[x.product_id.replace('of-villela-concursos-',''),x.status,x.n]))
+ table('livros',['Pacote','Situação','Pedidos','Valor'],d.livros.map(x=>[x.pacote.replace('PACOTE ',''),x.status,x.n,moeda(x.centavos)]))
+ table('piloto',['Sistema','Contas incluídas','Assinaturas ativas','Valor mensal'],p.map(x=>[x.sistema,x.contas,x.ativas,moeda(x.mensal_centavos)]))
+ el('estado').textContent='Atualizado em '+new Date().toLocaleString('pt-BR')
+ document.querySelector('main').hidden=false
+}
+document.querySelector('form').onsubmit=async e=>{
+ e.preventDefault()
+ const ativar=e.submitter.value==='on',conta=el('conta').value.trim(),sistema=el('produto').value
+ if(!confirm((ativar?'Incluir':'Retirar')+' a conta '+conta+' no teste de '+el('produto').selectedOptions[0].text+'?'))return
+ const out=document.querySelector('output')
+ try{await api('piloto-precos',{sistema,conta,ativar});out.textContent=ativar?'Conta incluída.':'Oferta retirada.';await refresh()}catch(err){out.textContent=err.message}
+}
+refresh().catch(e=>el('estado').textContent=e.message)
+</script></html>

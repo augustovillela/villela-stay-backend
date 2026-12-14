@@ -31,6 +31,8 @@ function registrar(app,auth,admin){
     if(!Object.hasOwn(planos,sistema)||typeof conta!=='string'||!/^[a-zA-Z0-9_-]{1,100}$/.test(conta)||typeof ativar!=='boolean')return res.sendStatus(400);
     if(ativar){
       const db=require('../'+sistema+'/db').db;
+      const tabela=sistema==='music'?'contas_music':'tenants';
+      if(!db.prepare('SELECT 1 FROM '+tabela+' WHERE id=?').get(conta))return res.status(404).json({erro:'Conta não encontrada nesse sistema.'});
       if(!elegivel(db,sistema,conta))return res.status(409).json({erro:'Conta com histórico de assinatura.'});
       store.prepare("INSERT OR IGNORE INTO piloto_preco VALUES(?,?,datetime('now'))").run(sistema,conta);
     }else store.prepare('DELETE FROM piloto_preco WHERE sistema=? AND conta=?').run(sistema,conta);
