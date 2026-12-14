@@ -74,6 +74,8 @@ const texto = (res, status, corpo, extra = {}) => { res.writeHead(status, { 'con
 /** Repassa tudo que chega em reforce.* para o processo do Reforce. Montar ANTES dos leitores de corpo. */
 function repassar(req, res, next) {
   if (!String(req.hostname || '').toLowerCase().startsWith('reforce.')) return next();
+  // o Render testa a saúde com um dos domínios do serviço: /health é SEMPRE do backend (14/12/2026: derrubou o deploy)
+  if (req.path === '/health') return next();
   if (req.path === '/robots.txt') return texto(res, 200, 'User-agent: *\nDisallow: /\n'); // acesso só por convite
   if (!pronto) return texto(res, 503, 'O Reforce está ligando. Tente de novo em um minuto.', { 'retry-after': '60' });
   const headers = { ...req.headers, 'x-forwarded-for': req.ip || '' };
