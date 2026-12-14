@@ -105,7 +105,7 @@ function landingHTML() {
       <span class="badge">Escola online do Grupo Villela Stay</span>
       <h1>Formação profissional que cabe na sua semana.</h1>
       <p><b>Aprenda, aplique e transforme</b> — cursos com aula em vídeo, artigo em PDF e material para usar no trabalho. Com certificado da Villela Academy e acesso de 1 ano.</p>
-      <p style="margin-top:26px"><a class="btn" href="#cursos">Ver os cursos</a>
+      <p style="margin-top:26px"><a class="btn" href="#cursos">Ver os cursos</a> <a class="btn g" href="/academy/ofertas/index.html#combos">Combos e assinaturas</a>
       &nbsp;<a class="btn g" href="/academy/app#cadastro">Criar conta grátis</a>
       &nbsp;<a class="btn o" href="/academy/app">Já sou aluno</a></p>
     </div></div>
@@ -224,7 +224,7 @@ function shellPublico({ titulo, descricao, url, corpo, imagem, imagemDim, jsonld
     ${HEAD_MARCA}
     <link rel="stylesheet" href="/assets/brand/villela-ui.css?v=7"><link rel="stylesheet" href="/academy/publico.css?v=6"><style>${CSS} .top{background:var(--villela-navy);padding:12px 0}.top a{color:#F8F9FA;text-decoration:none;margin-right:16px}
     .estrela{color:var(--villela-gold)}</style><link rel="stylesheet" href="/assets/brand/villela-saas.css?v=7"></head><body class="vx" data-vertical="academy">
-    <div class="top"><div class="wrap" style="display:flex;align-items:center;gap:18px;flex-wrap:wrap">${marca({ escuro: true, altura: 28 })}<span style="flex:1"></span><a href="/academy/marketplace">Marketplace</a><a href="https://villelastay.com.br/campanhas/cursos/">Conteúdo dos cursos</a><a href="/academy/app">Entrar</a></div></div>
+    <div class="top"><div class="wrap" style="display:flex;align-items:center;gap:18px;flex-wrap:wrap">${marca({ escuro: true, altura: 28 })}<span style="flex:1"></span><a href="/academy/marketplace">Marketplace</a><a href="/academy/ofertas/index.html#combos">Combos e assinaturas</a><a href="https://villelastay.com.br/campanhas/cursos/">Conteúdo dos cursos</a><a href="/academy/app">Entrar</a></div></div>
     ${corpo}
     <footer>Villela Academy · Aprenda, aplique e transforme<br>
       <span style="opacity:.9">📲 Disponível como app para o seu celular — <a href="/academy/ajuda/manual" style="color:var(--villela-gold)">abra o painel e instale</a></span><br>
@@ -317,19 +317,22 @@ function marketplaceHTML({ q, categoria }) {
   const itens = emSecoes ? secoes.flatMap(x => x.cursos) : achados;
   // <h1> de verdade: a vitrine abria com <h2> e ficava SEM h1 — o buscador não
   // tinha o título da página em lugar nenhum do corpo.
+  const combos = require("./vitrine-combos")("marketplace",q,categoria);
   const corpo = `<div class="sec"><div class="wrap" style="max-width:1180px"><h1 style="font-family:'Lora',Georgia,serif;font-size:1.7rem;color:var(--villela-navy);text-align:center;margin-bottom:8px">${categoria ? `Cursos de ${esc(ct.catRotulo(categoria))}` : 'Cursos online da Villela Academy'}</h1>
     <p class="sub">Cursos e produtos digitais dos produtores da Villela Academy — currículo aberto, materiais inclusos e certificado.</p>
     ${secoes.length ? `<p class="pv-total"><b>${contagem(itens)}</b> em ${secoes.length} ${secoes.length === 1 ? 'área' : 'áreas'}</p>` : ''}
     <form class="pv-busca" method="get" action="/academy/marketplace">
       <input name="q" value="${esc(q || '')}" placeholder="Buscar curso, e-book, mentoria..." aria-label="Buscar">
       <button type="submit">Buscar</button></form>
+    ${combos && itens.length ? '<p style="text-align:center"><a href="#avulsos">Ir direto aos cursos avulsos ↓</a></p>' : ''}
+    ${combos}<div id="avulsos"></div>
     ${secoes.length
       // os links ?categoria= continuam na página (no fim), para quem filtra e para o buscador
       ? `${indiceDeSecoes(secoes)}${atalhosDeCursos(secoes)}${secoes.map(secaoHTML).join('')}
     <div class="pv-filtros"><p class="sub">Ver uma área separadamente</p>${barraDeAreas('')}</div>`
       : `${barraDeAreas(categoria)}
     ${itens.length ? `<div class="pv-vitrine">${itens.map(cardProduto).join('')}</div>`
-      : '<p class="sub">Nenhum produto encontrado' + (q || categoria ? ' com esse filtro.' : ' ainda — os primeiros produtores estão chegando.') + '</p>'}`}
+      : combos ? '' : '<p class="sub">Nenhum produto encontrado' + (q || categoria ? ' com esse filtro.' : ' ainda — os primeiros produtores estão chegando.') + '</p>'}`}
   </div></div>`;
   return shellPublico({
     titulo: categoria ? `Cursos de ${ct.catRotulo(categoria)}` : 'Cursos online, e-books e mentorias',
@@ -593,7 +596,8 @@ function cursoHTML(slug) {
     <div class="in">
       ${precoHtml}
       ${require('./ofertas').alternativas(p)}
-      ${require('./campanha.json').ia.includes(p.slug)?'<p><a href="/academy/ofertas/formacao-ia.html">Ver os 8 cursos com 8 livros digitais</a></p>':''}
+      ${require('./campanha.json').chacara.includes(p.slug)?'<p><a href="/academy/ofertas/viver-de-chacara.html#combos">Ver combo com os 12 cursos</a></p>':''}
+      ${require('./campanha.json').ia.includes(p.slug)?'<p><a href="/academy/ofertas/formacao-ia.html#combos">Comparar combos de IA com e sem livros</a></p>':''}
       ${avisoIA(p)}
       ${emBreve
         ? `<p class="pv-embreve" id="em-breve"><b>Em breve.</b> Este curso ainda está sendo montado e ainda não está à venda. A página já mostra o que ele vai ter; quando abrir, o preço é o que está aqui.</p>`

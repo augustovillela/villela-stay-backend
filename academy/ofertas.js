@@ -121,10 +121,16 @@ function montar(app,auth,staff,admin){
     if(url)html=html.replace(/data-event="contato" href="[^"]+"/g,'data-event="checkout" href="'+url+'"')
       .replace('Atendimento pelo WhatsApp da Villela.','Pagamento pelo Mercado Pago.')
       .replace('Escolha a oferta e envie a mensagem pronta pelo WhatsApp. A equipe Villela orienta o pagamento e o acesso. Abrir a conversa não gera cobrança.','Abra a oferta, confira os dados e o valor antes de confirmar o pagamento. '+(i===0?'A renovação é automática conforme o intervalo escolhido.':'O acesso é liberado após a confirmação do pagamento.'));
-    if(i===3&&publicados.has('ia-ferramentas')&&publicados.has('ia-advocacia'))html=html.replace('<section id="duvidas">','<section><h2>Outras combinações</h2><p><a href="/academy/checkout/ia-ferramentas">ChatGPT, Claude e Google AI por R$ 89,90</a></p><p><a href="/academy/checkout/ia-advocacia">Claude e Claude Jurídico por R$ 79,90</a></p></section><section id="duvidas">');
     if(i===3&&publicados.has('ia-completa'))html=html.replace('Os oito cursos juntos custam R$ 149,90.', '<a href="/academy/checkout/ia-completa">Comprar somente os oito cursos por R$ 149,90</a>.');
     if(i===0&&publicados.has(anual))html=html.replace(/data-event="anual" href="[^"]+"/,'data-event="anual" href="/academy/checkout/'+anual+'"');
-    app.get('/academy/ofertas/'+s+'.html',(req,res)=>res.type('html').send(html));
+    if(s!=='index')html=html.replace('<nav>','<a href="/academy/ofertas/index.html#combos">Combos e assinaturas</a><nav>').replace('Escolha entre oito cursos e oito livros digitais.', 'Estude com oito cursos e oito livros digitais.');
+    app.get('/academy/ofertas/'+s+'.html',(req,res)=>{
+      const cards=s==='musique'?'':require('./vitrine-combos')(s);
+      const corpo=s==='index'
+        ? html.replace('<h1>Campanhas Villela</h1>',()=>'<h1>Ofertas Villela Academy</h1>'+cards+'<h2>Conheça cada campanha</h2>')
+        : html.replace('</article>',()=>'</article>'+cards);
+      res.type('html').send(corpo);
+    });
   });
   app.get('/academy/ofertas/',(req,res)=>res.redirect('/academy/ofertas/index.html'));
   app.post('/academy/ofertas/evento',(req,res)=>{

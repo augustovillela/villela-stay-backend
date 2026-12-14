@@ -57,6 +57,11 @@ async function rodar(){
    assert.equal((await fetch(base+'evento',{method:'POST',body:new URLSearchParams({pagina:s,evento:'visita'})})).status,204);
   }
   assert.equal(db.prepare('SELECT SUM(n) n FROM campanha_eventos').get().n,6);
+  for(const [url,n] of [['../marketplace',7],['index.html',7],['formacao-ia.html',4],['concursos.html',2],['claude-advogados.html',1],['biblioteca-ia.html',1],['viver-de-chacara.html',1],['../marketplace?q=combos',5]]){
+    const html=await (await fetch(base+url)).text();
+    assert.equal(html.split('class="vc-card"').length-1,n,url);
+    if(n===7)for(const [slug] of of.produtos)assert(html.includes('href="/academy/checkout/'+slug+'"'),slug);
+  }
   const lista=await (await fetch(base+'../api/produtor/produtos')).json();
   const precos=new Map(ct.Marketplace.listar().map(p=>[p.id,p.preco_promo_centavos]));
   assert.equal(precos.size,82);
