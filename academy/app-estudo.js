@@ -2625,7 +2625,7 @@
         var i = 0;
         function mostrar() {
           if (i >= r.questoes.length) {
-            out.innerHTML = '<p class="al-sub">Você passou por todas as ' + r.questoes.length + ' questões disponíveis aqui. Acertar de novo a mesma questão não conta como domínio — o próximo passo é o simulado, que usa questões reservadas.</p>' +
+            out.innerHTML = '<p class="al-sub">Você passou por todas as ' + r.questoes.length + ' questões disponíveis aqui. Acertar de novo a mesma questão não conta como domínio — o próximo passo é o simulado.</p>' +
               '<div class="es-linha"><button class="al-bt" id="es-pr-sim">Ir para a prova</button><button class="al-bt fan" id="es-pr-hj">Ver a próxima tarefa</button></div>';
             el('es-pr-sim').onclick = function () { ir('prova'); }; el('es-pr-hj').onclick = function () { ir('hoje'); };
             return;
@@ -2825,7 +2825,7 @@
       var p = E.painel;
       alvo.innerHTML = '<div class="jr-caixa"><h3>Montar a prova</h3>' +
         '<p class="al-sub">A prova é fixada no início: questões, ordem, regra e prazo. O relógio é o do servidor — recarregar a página ou trocar de aparelho não reinicia o tempo, e a aba Prova mostra "continuar" enquanto ela estiver aberta.</p>' +
-        '<div class="es-form"><label class="es-campo">Tipo<select id="es-pv-modo"><option value="treino">Treino cronometrado</option><option value="simulado">Simulado (metade de questões reservadas, que não saem no Praticar; metade do banco)</option></select></label>' +
+        '<div class="es-form"><label class="es-campo">Tipo<select id="es-pv-modo"><option value="treino">Treino cronometrado</option><option value="simulado">Simulado (questões sorteadas do banco; quando o curso tem questões reservadas, elas ocupam até metade)</option></select></label>' +
         '<label class="es-campo">Questões<input id="es-pv-n" type="number" min="1" max="200" value="10"></label>' +
         '<label class="es-campo">Duração em minutos<input id="es-pv-dur" type="number" min="0" max="600" placeholder="automática"></label>' +
         '<label class="es-campo">Matéria (disciplina e ponto do edital)<select id="es-pv-comp"><option value="">Todas as matérias</option>' + opcoesComp('') + '</select></label></div>' +
