@@ -661,7 +661,7 @@ async function rodar({ t, req }) {
     assert.equal(tr.st, 200, tr.texto);
     assert.ok(JSON.parse(db.prepare('SELECT congelado FROM est_tentativas WHERE id = ?').get(tr.json.id).congelado).itens.every(i => usoDe.get(i.id) !== 'reservada'));
     // e a tela diz o que o simulado usa
-    assert.ok(/Simulado \(metade de questões reservadas, que não saem no Praticar; metade do banco\)/.test(TELA));
+    assert.ok(/Simulado \(questões sorteadas do banco; quando o curso tem questões reservadas, elas ocupam até metade\)/.test(TELA));
   });
 
   await t('réplica R3-M1 e baixas 1 a 4, na tela: o leitor reaberto pelo endereço não grava o corpo vazio; Fechar o leitor VOLTA no histórico em vez de empilhar; F5 numa porta pula o passo fantasma; abas com role e aria-selected; a aula interativa é diálogo com o foco dentro', async () => {
