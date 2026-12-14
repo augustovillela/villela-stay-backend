@@ -7,7 +7,6 @@ import { criarContasDemonstrativas, SENHA_DEMO } from './semente.js';
 import { criarServidor } from './server.js';
 import { aplicarRetencao, criarResponsavel, redefinirSenha } from './contas.js';
 import { liberarSemRevisao } from './liberacao.js';
-import { definirAvisoGlobal, AVISO_SEM_REVISAO } from './html.js';
 import { criarCorretor } from './corretor.js';
 import { criarRevisor, exportarDecisoes, importarDecisoes, juntarDecisoes } from './revisao.js';
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
@@ -109,7 +108,6 @@ Senha (mostrada só agora, entregue por canal seguro): ${r.senha}`);
   const db = abrir();
   if (semRevisao) {
     liberarSemRevisao(db);
-    definirAvisoGlobal(AVISO_SEM_REVISAO);
     console.log('ATENÇÃO: conteúdo SEM revisão humana liberado ao estudante.' + (producao ? ` Decisão registrada em ${process.env.ACEITE_SEM_REVISAO}.` : ''));
   }
   // Toda partida carrega o que houver de novo (é idempotente). Conteúdo alterado vira versão nova e volta a

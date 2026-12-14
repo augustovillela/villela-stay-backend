@@ -173,9 +173,9 @@ export async function tratarApp(db, req, res, url, { agora = () => new Date().to
 <p><label>Apelido (não use o nome completo) <input name="apelido" maxlength="30" required></label></p>
 <p><label>Série em que está matriculado <select name="serie_id">${series.map((s) => `<option value="${esc(s.id)}">${esc(s.etapa === 'Ensino Médio' ? 'Médio' : 'Fundamental')} · ${esc(s.rotulo)}</option>`).join('')}</select></label></p>
 <p><label>Senha do estudante (8 caracteres ou mais) <input name="senha" type="password" minlength="8" autocomplete="new-password" required></label></p>
-<p class="aviso">${esc(TEXTO_CONSENTIMENTO)} (Texto em rascunho, pendente de revisão jurídica.)</p>
+<p class="aviso">${esc(TEXTO_CONSENTIMENTO)}</p>
 <p><label><input type="checkbox" name="consentimento" value="true" required> Li e autorizo.</label></p><button>Criar conta</button></form>`;
-      html(res, 200, pagina({ titulo: 'Estudantes que você acompanha', trilha: [{ nome: 'Início', href: '/' }, { nome: 'Responsável' }], corpo: `<ul class="grade">${lista.map((e) => `<li><a class="cartao" href="/responsavel/estudante/${esc(e.id)}"><strong>${esc(e.nome)}</strong><span>${esc(e.serie || 'sem matrícula')}</span></a></li>`).join('')}</ul>${form}<p><a href="/conta/senha">Trocar minha senha</a></p>${logout(sessao)}` }));
+      html(res, 200, pagina({ titulo: 'Estudantes que você acompanha', trilha: [{ nome: 'Início', href: '/' }, { nome: 'Responsável' }], corpo: `<ul class="grade">${lista.map((e) => `<li><a class="cartao" href="/responsavel/estudante/${esc(e.id)}"><strong>${esc(e.nome)}</strong><span>${esc(e.serie || 'sem matrícula')}</span><span>Usuário para entrar: ${esc(e.login)}</span></a></li>`).join('')}</ul>${form}<p><a href="/conta/senha">Trocar minha senha</a></p>${logout(sessao)}` }));
       return true;
     }
     if (r[1] === 'estudante' && r[2]) {
@@ -473,7 +473,7 @@ function iaHtml(db, s, estId, ligada) {
   const lista = problemasDoEstudante(db, estId, 20);
   if (!ligada && !autorizada && !lista.length) return '';
   const textos = lista.map((x) => `<li>${x.precisa_de_adulto ? '<strong>Leia com atenção.</strong> ' : ''}${esc(x.criado_em.slice(0, 10))} · ${esc(x.habilidade)}<br>${esc(x.problema)}${x.resposta ? `<br>Resposta esperada: ${esc(x.resposta)}` : ''}${x.avaliacao && !x.precisa_de_adulto ? `<br>Comentário da IA: ${esc(x.avaliacao.o_que_ficou_bom)} ${esc(x.avaliacao.o_que_melhorar)}` : ''}</li>`).join('');
-  return `<h2>Avaliação por inteligência artificial</h2><p class="aviso">${esc(TEXTO_CONSENTIMENTO_IA)} (Texto em rascunho, pendente de revisão jurídica.)</p>
+  return `<h2>Avaliação por inteligência artificial</h2><p class="aviso">${esc(TEXTO_CONSENTIMENTO_IA)}</p>
 <form method="post" action="/responsavel/estudante/${esc(estId)}/ia"><input type="hidden" name="csrf" value="${esc(s.csrf)}"><p><label><input type="checkbox" name="autorizo" value="1"${autorizada ? ' checked' : ''}> Li e autorizo</label></p><button>Salvar</button></form>
 <h3>Problemas criados</h3>${textos ? `<ul>${textos}</ul>` : '<p>Nenhum ainda.</p>'}`;
 }

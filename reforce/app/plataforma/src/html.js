@@ -44,7 +44,6 @@ ${trilha.length ? `<nav aria-label="Trilha"><ol>${migalhas}</ol></nav>` : ''}
 ${corpo}
 <hr><form class="busca" action="/busca" method="get" role="search">
 <label>Buscar habilidade ou tema <input name="q" type="search" size="28"></label><button>Buscar</button></form>
-<p class="aviso">Este catálogo segue a BNCC. Quando a BNCC define uma habilidade para um bloco de anos ou para todo o Ensino Médio, a distribuição entre as séries é a sequência pedagógica proposta pelo curso e ainda não passou por revisão humana.</p>
 </main></body></html>`;
 }
 

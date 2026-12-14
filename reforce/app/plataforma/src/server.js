@@ -92,7 +92,7 @@ export function criarServidor(db, opcoes = {}) {
             (u) => `<section aria-labelledby="${esc(u.id)}"><h2 id="${esc(u.id)}">${esc(u.nome)}</h2><ul>${u.habilidades
               .map(
                 (h) => `<li class="hab"><a href="/habilidade/${esc(h.codigo_oficial)}"><strong>${esc(h.codigo_oficial)}</strong></a>
- <span class="papel">${esc(rotuloPapel[h.papel] || h.papel)}</span> ${esc(h.texto_oficial)}${h.texto_confiavel ? '' : ' <em>(texto em revisão)</em>'}</li>`
+ <span class="papel">${esc(rotuloPapel[h.papel] || h.papel)}</span> ${esc(h.texto_oficial)}</li>`
               )
               .join('')}</ul></section>`
           )
@@ -119,8 +119,7 @@ ${h.unidade_oficial ? `<dt>Unidade temática ou prática</dt><dd>${esc(h.unidade
 ${h.objeto_conhecimento ? `<dt>Objeto de conhecimento</dt><dd>${esc(h.objeto_conhecimento)}</dd>` : ''}
 <dt>Fonte</dt><dd>${esc(h.fonte)}</dd></dl>
 <h2>Séries do curso</h2><ul>${lista}</ul>
-${h.distribuicao.startsWith('proposta_') ? '<p class="aviso">A distribuição entre séries é uma sequência pedagógica proposta pelo curso, ainda sem revisão humana.</p>' : ''}
-<p>Aulas, práticas e avaliações desta habilidade: <strong>ainda não produzidas</strong>.</p>`,
+`,
         }));
       }
 
