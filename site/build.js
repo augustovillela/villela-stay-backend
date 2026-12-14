@@ -2069,6 +2069,7 @@ const PACOTES_TEMPORADA = [
   },
   {
     slug: 'reveillon-2027', emoji: '🎆',
+    reservadas: ['GD01H'], // Casa Modernista já alugada para 29/12/2026 a 02/01/2027 (Augusto, 14/12/2026)
     nome: t('Réveillon 2026/2027', "New Year's Eve 2026/2027", 'Fin de Año 2026/2027'),
     entrada: '29/12/2026', saida: '02/01/2027',
     periodo: t('29/12/2026 a 02/01/2027 · 4 diárias', '29 December 2026 – 2 January 2027 · 4 nights', '29/12/2026 al 02/01/2027 · 4 noches'),
@@ -2080,7 +2081,7 @@ const PACOTES_TEMPORADA = [
       ['🏡', t('Quatro dias de casa cheia', 'Four days with the house full', 'Cuatro días con la casa llena'), t('Chega antes da correria do dia 31 e vai embora com calma no dia 2.', 'Arrive before the 31st rush and leave calmly on the 2nd.', 'Llega antes del ajetreo del 31 y vete con calma el día 2.')],
       ['💸', t('Menos que um hotel no Réveillon', "Less than a New Year's hotel", 'Menos que un hotel en Año Nuevo'), t('O valor da casa dividido pelo grupo sai por menos do que um quarto de hotel nessa semana.', 'The house price split across the group costs less than a hotel room that week.', 'El precio de la casa dividido por el grupo sale por menos que una habitación de hotel esa semana.')]
     ],
-    escassez: t('O Réveillon esgota cedo: são só 4 casas para o período, confirmadas por ordem de reserva.', "New Year's Eve sells out early: only 4 houses for the period, confirmed in booking order.", 'Fin de Año se agota pronto: solo 4 casas para el período, confirmadas por orden de reserva.')
+    escassez: t('O Réveillon esgota cedo: a Casa Modernista já foi alugada e restam só 3 casas, confirmadas por ordem de reserva.', "New Year's Eve sells out early: Casa Modernista is already booked and only 3 houses are left, confirmed in booking order.", 'Fin de Año se agota pronto: la Casa Modernista ya está reservada y solo quedan 3 casas, confirmadas por orden de reserva.')
   },
   {
     slug: 'carnaval-2027', emoji: '🎭',
