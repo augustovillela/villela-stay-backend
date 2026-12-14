@@ -46,7 +46,7 @@ function estado(tenantId) {
     interno: !!t.interno,
     plano: plano ? { nome: plano.nome, slug: plano.slug, preco_centavos: plano.preco_centavos, preco_anual_centavos: plano.preco_anual_centavos || 0,
       ciclo: plano.subscription.ciclo || 'mensal', valor_cobrado_centavos: plano.subscription.valor_centavos || 0, status: plano.subscription.status, recorrencia_mp: !!plano.subscription.mp_preapproval_id } : null,
-    planos: repo.listarPlanos().filter(p => p.preco_centavos > 0), // enterprise = sob consulta
+    planos: repo.listarPlanos().filter(p => p.preco_centavos > 0).map(p=>require('../nucleo/piloto-precos').aplicar(db,'vpe',tenantId,p)), // enterprise = sob consulta
     pagamentos,
   };
 }
@@ -58,7 +58,7 @@ async function assinar(tenantId, planoSlug, user, baseUrl, ip, ciclo) {
   if (!ativo()) throw new Error('Pagamento online indisponível — fale com a Villela para ativar seu plano.');
   const t = repo.obterTenant(tenantId);
   if (t && t.interno) throw new Error('O workspace interno da Villela não usa cobrança.');
-  const plano = repo.planoPorSlug(planoSlug);
+  const plano = require('../nucleo/piloto-precos').aplicar(db,'vpe',tenantId,repo.planoPorSlug(planoSlug));
   if (!plano || !plano.ativo || !plano.preco_centavos) throw new Error('Plano inválido para assinatura online.');
   const anual = cic === 'anual';
   if (anual && !(plano.preco_anual_centavos > 0)) throw new Error('Este plano não tem preço anual: escolha o ciclo mensal.');

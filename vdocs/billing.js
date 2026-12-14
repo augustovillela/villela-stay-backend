@@ -49,7 +49,7 @@ function estado(tenantId) {
     online_disponivel: ativo(),
     plano: plano ? { nome: plano.nome, slug: plano.slug, preco_centavos: plano.preco_centavos, preco_anual_centavos: plano.preco_anual_centavos || 0,
       ciclo: plano.subscription.ciclo || 'mensal', valor_cobrado_centavos: plano.subscription.valor_centavos || 0, status: plano.subscription.status, recorrencia_mp: !!plano.subscription.mp_preapproval_id } : null,
-    planos: repo.listarPlanos().filter(p => p.preco_centavos > 0), // enterprise = sob consulta
+    planos: repo.listarPlanos().filter(p => p.preco_centavos > 0).map(p=>require('../nucleo/piloto-precos').aplicar(db,'vdocs',tenantId,p)), // enterprise = sob consulta
     pagamentos,
   };
 }
@@ -62,7 +62,7 @@ async function assinar(tenantId, planoSlug, user, baseUrl, ip, ciclo) {
   const cic = String(ciclo || 'mensal').trim().toLowerCase();
   if (!['mensal', 'anual'].includes(cic)) throw new Error('Ciclo inválido: use mensal ou anual.');
   if (!ativo()) throw new Error('Pagamento online indisponível — fale com a Villela Docs para ativar seu plano.');
-  const plano = repo.planoPorSlug(planoSlug);
+  const plano = require('../nucleo/piloto-precos').aplicar(db,'vdocs',tenantId,repo.planoPorSlug(planoSlug));
   if (!plano || !plano.ativo || !plano.preco_centavos) throw new Error('Plano inválido para assinatura online.');
   const anual = cic === 'anual';
   if (anual && !(plano.preco_anual_centavos > 0)) throw new Error('Este plano não tem preço anual: escolha o ciclo mensal.');

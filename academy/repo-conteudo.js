@@ -657,7 +657,7 @@ function foraDoAr(p, userId) {
 function temAcesso(userId, productId) {
   const u = db.prepare('SELECT cortesia FROM users WHERE id = ?').get(userId);
   if (u && u.cortesia === 1) return true; // acesso de cortesia vitalício a todo o catálogo
-  if (Matriculas.ativa(userId, productId)) return true;
+  if (Matriculas.ativa(userId, productId) || require('./ofertas').acesso(userId, productId)) return true;
   if (db.prepare("SELECT 1 FROM subscriptions WHERE user_id = ? AND product_id = ? AND status = 'ativa'").get(userId, productId)) return true;
   return !!db.prepare(`SELECT 1 FROM subscriptions s JOIN club_items ci ON ci.club_product_id = s.product_id
     WHERE s.user_id = ? AND s.status = 'ativa' AND ci.product_id = ?`).get(userId, productId);
@@ -898,7 +898,7 @@ const Matriculas = {
   // tinha por onde entrar no curso, mesmo com o checkout dizendo "você já tem
   // acesso". Aqui as duas visões voltam a bater.
   doAlunoComAcesso(userId) {
-    const matriculas = this.doAluno(userId);
+    const matriculas = require('./ofertas').biblioteca(userId,this.doAluno(userId));
     const u = db.prepare('SELECT cortesia FROM users WHERE id = ?').get(userId);
     if (!u || u.cortesia !== 1) return matriculas;
     const ja = new Set(matriculas.map(e => e.product_id));
@@ -1122,7 +1122,7 @@ const Marketplace = {
       FROM products p JOIN producer_profiles pr ON pr.user_id = p.producer_id
       WHERE p.status IN ('publicado', ?) ORDER BY (p.status = ?) ASC, p.atualizado_em DESC`)
       .all(EM_BREVE, EM_BREVE);
-    rows = rows.map(marcarEmBreve);
+    rows = rows.filter(p=>!p.id.startsWith('of-')).map(require('./ofertas').preco).map(marcarEmBreve);
     if (categoria) {
       const naCat = new Set(db.prepare('SELECT product_id FROM product_categories WHERE slug = ?').all(categoria).map(r => r.product_id));
       rows = rows.filter(r => r.categoria === categoria || naCat.has(r.id));
@@ -1140,7 +1140,7 @@ const Marketplace = {
     const p = db.prepare(`SELECT p.*, pr.nome_publico AS produtor_nome, pr.slug AS produtor_slug, pr.bio AS produtor_bio
       FROM products p JOIN producer_profiles pr ON pr.user_id = p.producer_id
       WHERE p.slug = ? AND p.status IN ('publicado', ?)`).get(String(slug || ''), EM_BREVE);
-    const n = marcarEmBreve(normProduto(p));
+    const n = marcarEmBreve(require('./ofertas').preco(normProduto(p)));
     return n ? { ...n, categorias: Produtos.categoriasDe(n.id, n.categoria) } : null;
   },
   produtorPorSlug(slug) {

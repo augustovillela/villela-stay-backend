@@ -466,8 +466,7 @@ function pacote(p) {
       <a class="btn btn-lg" href="/checkout?pacote=${esc(p.slug)}">Comprar o pacote</a>
     </div>
     <p class="muted" style="margin:14px 0 0">
-      Todos os títulos vão <strong>impressos</strong> e cada um acompanha o <strong>PDF</strong>,
-      liberado assim que o pagamento é confirmado.
+      ${p.digital ? 'Você recebe os PDFs após a confirmação do pagamento. O preço avulso considera os guias já incluídos como bônus.' : 'Todos os títulos vão impressos e cada um acompanha o PDF, liberado assim que o pagamento é confirmado.'}
     </p>
     ${p.nota ? `<p class="lv-nota">${p.nota}</p>` : ''}
     <h2 style="margin-top:26px">O que vem no pacote</h2>
@@ -562,7 +561,7 @@ function paginaLivro(b) {
 function checkout(b, tipoInicial, pac) {
   const opcoes = [];
   if (pac) {
-    opcoes.push({ tipo: 'pacote', nome: `${pac.livros.length} livros impressos + os PDFs`, preco: pac.preco });
+    opcoes.push({ tipo: 'pacote', nome: pac.digital ? pac.titulo + " • PDFs" : `${pac.livros.length} livros impressos + os PDFs`, preco: pac.preco });
   } else {
   if (b.preco_pdf != null) opcoes.push({ tipo: 'pdf', nome: 'PDF (download imediato)', preco: b.preco_pdf });
   if (b.preco_impresso != null) opcoes.push({ tipo: 'impresso', nome: 'Impresso (enviado à sua casa)', preco: b.preco_impresso });
@@ -590,8 +589,8 @@ function checkout(b, tipoInicial, pac) {
           <div class="campo"><label>Cidade *</label><input id="cidade" required></div>
         </div>
         <div id="entrega">
-          <h3>Endereço para entrega</h3>
-          <p class="muted" style="font-size:13px;margin:-4px 0 10px">Usamos este endereço para a remessa do exemplar impresso e para o seu cadastro.</p>
+          <h3>${pac?.digital ? "Endereço de cadastro" : "Endereço para entrega"}</h3>
+          <p class="muted" style="font-size:13px;margin:-4px 0 10px">${pac?.digital ? "Entrega exclusivamente digital." : "Usamos este endereço para a remessa do exemplar impresso e para o seu cadastro."}</p>
           <div class="row2"><div class="campo"><label>CEP *</label><input id="cep" required autocomplete="postal-code" inputmode="numeric" placeholder="00000-000"></div><div class="campo"><label>Bairro *</label><input id="bairro" required></div></div>
           <div class="campo"><label>Logradouro (rua / avenida) *</label><input id="logradouro" required autocomplete="street-address"></div>
           <div class="row2"><div class="campo"><label>Número *</label><input id="numero" required autocomplete="off"></div><div class="campo"><label>Complemento</label><input id="complemento" placeholder="apto, bloco (opcional)"></div></div>
@@ -604,9 +603,9 @@ function checkout(b, tipoInicial, pac) {
     </div>
     <div><div class="resumo">
       <h3 style="margin-top:0">Resumo</h3>
-      <p><strong>${esc(b.titulo)}</strong></p>
+      <p><strong>${esc(pac ? pac.titulo : b.titulo)}</strong></p>
       <div style="display:flex;justify-content:space-between"><span>Subtotal</span><span id="r-sub">—</span></div>
-      <div class="campo" style="margin-top:14px"><label>Cupom de desconto</label>
+      <div ${pac ? "hidden" : ""} class="campo" style="margin-top:14px"><label>Cupom de desconto</label>
         <div style="display:flex;gap:8px"><input id="cupom" style="flex:1"><button type="button" class="btn btn-ghost" onclick="aplicarCupom()">Aplicar</button></div>
         <div id="cupom-msg" class="muted" style="font-size:13px;margin-top:6px"></div></div>
       <div style="display:flex;justify-content:space-between;margin-top:10px"><span>Desconto</span><span id="r-desc">R$ 0,00</span></div>

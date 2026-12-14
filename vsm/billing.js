@@ -44,7 +44,7 @@ function estado(tenantId) {
     plano: t.plano ? { slug: t.plano.slug, nome: t.plano.nome, preco_centavos: t.plano.preco_centavos, preco_anual_centavos: t.plano.preco_anual_centavos || 0 } : null,
     assinatura: sub ? { status: sub.status, proximo_venc: sub.proximo_venc, recorrencia_mp: !!sub.mp_preapproval_id, ciclo: sub.ciclo || 'mensal', valor_centavos: sub.valor_centavos || 0 } : null,
     trial_expira_em: t.trial_expira_em || '',
-    planos_disponiveis: repo.Planos.listar().filter(p => p.slug !== 'trial'),
+    planos_disponiveis: repo.Planos.listar().filter(p => p.slug !== 'trial').map(p=>require('../nucleo/piloto-precos').aplicar(db,'vsm',tenantId,p)),
     mp_ativo: ativo(),
     faturas: db.prepare('SELECT valor_centavos, competencia, vencimento, status, pago_em FROM invoices WHERE tenant_id = ? ORDER BY criado_em DESC LIMIT 12').all(String(tenantId)),
   };
@@ -54,7 +54,7 @@ function estado(tenantId) {
 // ciclo: 'mensal' (padrao) | 'anual' - anual = cobranca UNICA por ano (preapproval de 12 meses no Mercado Pago)
 async function assinar(tenantId, planoSlug, quemEmail, baseUrl, ip, ciclo = 'mensal') {
   if (!ativo()) throw new Error('Pagamento online indisponível no momento — fale com o suporte para ativar seu plano.');
-  const plano = repo.Planos.porSlug(planoSlug);
+  const plano = require('../nucleo/piloto-precos').aplicar(db,'vsm',tenantId,repo.Planos.porSlug(planoSlug));
   if (!plano || !plano.ativo || !plano.preco_centavos) throw new Error('Plano inválido para assinatura online.');
   ciclo = String(ciclo || 'mensal');
   if (!['mensal', 'anual'].includes(ciclo)) throw new Error('Ciclo inválido: escolha mensal ou anual.');

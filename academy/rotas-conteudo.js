@@ -212,7 +212,7 @@ function registrarRotasConteudo(app, { requireUsuario, requirePapel }) {
           estude: { slug: u.slug, unidade: u.unidade } };
       }
     }
-    res.json({ cursos, assinaturas, continuar });
+    res.json({ cursos, assinaturas, continuar, livros:require('./ofertas').arquivos(req.usuario.id) });
   }));
   // estrutura do curso p/ estudo (matrícula ativa OU aulas gratuitas)
   app.get('/academy/api/aluno/cursos/:productId', requireUsuario, requirePapel('aluno'), h((req, res) => {

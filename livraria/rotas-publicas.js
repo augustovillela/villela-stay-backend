@@ -81,6 +81,7 @@ function registrarRotasPublicas(app, deps) {
     const p = pacotes.porSlug(req.params.slug);
     if (!p) return res.redirect(302, '/livros');
     const r = pacotes.resumo(repo, p);
+    if (p.digital && !r.completo) return res.status(409).send("Coleção indisponível");
     if (r.livros.length < 2) return res.redirect(302, '/livros');
     res.type('html').send(storefront.pacote(r));
   });
@@ -98,6 +99,7 @@ function registrarRotasPublicas(app, deps) {
       const pc = pacotes.porSlug(String(req.query.pacote));
       if (!pc) return res.redirect(302, '/livros');
       const r = pacotes.resumo(repo, pc);
+      if (pc.digital && !r.completo) return res.status(409).send("Coleção indisponível");
       if (r.livros.length < 2) return res.redirect(302, '/livros');
       return res.type('html').send(storefront.checkout(r.livros[0], 'pacote', r));
     }

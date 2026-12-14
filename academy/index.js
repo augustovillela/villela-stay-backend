@@ -123,6 +123,8 @@ function montar(app, injected = {}) {
   registrarRotasStaff(app, { requireAuth, requireAdmin, requirePublishOrAdmin: guardaPA, jwtSecret });
   registrarRotasCheckoutStaff(app, { requireAuth, requireAdmin });
   const cliente = registrarRotasCliente(app, { jwtSecret });
+  require('../nucleo/piloto-precos').registrar(app,requireAuth,requireAdmin);
+  require('./ofertas').montar(app, cliente.requireUsuario, requireAuth, requireAdmin);
   registrarRotasConteudo(app, { requireUsuario: cliente.requireUsuario, requirePapel: cliente.requirePapel });
   registrarRotasCheckout(app, { requireUsuario: cliente.requireUsuario, requirePapel: cliente.requirePapel });
   registrarRotasAfiliado(app, { requireUsuario: cliente.requireUsuario, requirePapel: cliente.requirePapel });

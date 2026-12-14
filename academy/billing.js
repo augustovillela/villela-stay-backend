@@ -75,7 +75,7 @@ const _avisoAssinatura = (sub, titulo, fazer, extras = []) => montarAviso({
   campos: [
     ['Assinante', _contato(_usuario(sub.user_id), sub.user_id)],
     ['Produto', sub.produto_titulo],
-    ['Valor', reais(sub.valor_centavos) + '/mês'],
+    ['Valor', reais(sub.valor_centavos) + (sub.product_id==='of-villela-concursos-anual'?'/ano':'/mês')],
     ...extras,
     ['Preapproval MP', sub.mp_preapproval_id],
   ],
@@ -131,8 +131,10 @@ async function criarCheckout(usuario, productId, baseUrl, refCodigo) {
   if (!p || p.status !== 'publicado') throw new Error('Produto não disponível para compra.');
   if (p.tipo === 'clube') throw new Error('Clube é assinatura recorrente — use /academy/api/assinar.');
   if (ct.temAcesso(usuario.id, p.id)) throw new Error('Você já tem acesso a este produto.');
-  const pendente = db.prepare("SELECT * FROM orders WHERE user_id = ? AND product_id = ? AND status = 'pendente'").get(usuario.id, p.id);
-  const valor = p.preco_promo_centavos || p.preco_centavos || 0;
+  const ofertas=require('./ofertas');
+  if(ofertas.pdfs[p.slug]?.some(s=>!ofertas.arquivo(s))) throw Error('Os PDFs desta oferta estão temporariamente indisponíveis.');
+  const valor=ofertas.valorFinal(p,usuario.id);
+  const pendente = db.prepare("SELECT * FROM orders WHERE user_id = ? AND product_id = ? AND status = 'pendente' AND valor_centavos=?").get(usuario.id,p.id,valor);
   const { pct, fixo } = _comissaoCfg();
   const atrib = valor ? af.atribuir(refCodigo, usuario.id, p) : null;
   const comissaoAfiliado = atrib ? Math.round(valor * atrib.pct / 100) : 0;
@@ -201,7 +203,9 @@ function aplicarPagamento(pay) {
 
   const st = String(pay.status || '');
   if (st === 'approved') {
+    if (order.status === 'reembolsada') return { resultado:'ignorado' };
     if (order.status === 'paga') return { resultado: 'ja-paga' }; // idempotente
+    if ((order.product_id.startsWith('of-') || require('./campanha.json').ia.includes(ct.Produtos.obter(order.product_id)?.slug)) && (Math.round(Number(pay.transaction_amount)*100)!==order.valor_centavos || (pay.currency_id && pay.currency_id!=='BRL'))) return {resultado:'valor-divergente'};
     transacao(() => {
       db.prepare("UPDATE orders SET status = 'paga', mp_payment_id = ?, pago_em = ?, atualizado_em = ? WHERE id = ?")
         .run(s(pay.id, 40), nowISO(), nowISO(), order.id);
@@ -303,6 +307,14 @@ const Assinaturas = {
 async function criarAssinatura(usuario, productId, baseUrl) {
   const p = ct.Produtos.obter(productId);
   if (!p || p.status !== 'publicado' || p.tipo !== 'clube') throw new Error('Clube não disponível para assinatura.');
+  if(p.id.startsWith('of-')){
+    const existente=db.prepare("SELECT * FROM subscriptions WHERE user_id=? AND product_id LIKE 'of-villela-concursos-%' AND status IN ('ativa','pendente','pausada') ORDER BY criado_em DESC LIMIT 1").get(usuario.id);
+    if(existente){
+      const url=db.prepare('SELECT url FROM campanha_pendente WHERE id=?').get(existente.id)?.url;
+      if(url && existente.product_id===p.id && existente.status==='pendente')return {assinatura_id:existente.id,init_point:url};
+      throw Error('Já existe uma assinatura ou solicitação de Concursos. Confira seu painel.');
+    }
+  }
   if (Assinaturas.ativaDoUsuario(usuario.id, p.id)) throw new Error('Você já tem uma assinatura deste clube.');
   if (!ativo()) throw new Error('Pagamento online indisponível no momento.');
   const valor = p.preco_promo_centavos || p.preco_centavos;
@@ -311,17 +323,27 @@ async function criarAssinatura(usuario, productId, baseUrl) {
   db.prepare(`INSERT INTO subscriptions (id, user_id, product_id, produto_titulo, producer_id, valor_centavos,
     plataforma_pct, status, criado_em) VALUES (?, ?, ?, ?, ?, ?, ?, 'pendente', ?)`)
     .run(id, usuario.id, p.id, p.titulo, p.producer_id, valor, pct, nowISO());
-  const pre = await _mpFetch('/preapproval', {
+  let pre;
+  try { pre = await _mpFetch('/preapproval', {
     method: 'POST',
     body: JSON.stringify({
       reason: `Villela Academy — ${s(p.titulo, 100)}`,
       external_reference: 'academy-sub:' + id,
       payer_email: usuario.email,
-      auto_recurring: { frequency: 1, frequency_type: 'months', transaction_amount: Math.round(valor) / 100, currency_id: 'BRL' },
+      auto_recurring: { frequency: p.slug===require('./ofertas').anual ? 12 : 1, frequency_type: 'months', transaction_amount: Math.round(valor) / 100, currency_id: 'BRL' },
       back_url: `${baseUrl}/academy/obrigado-assinatura?assinatura=${id}`,
       status: 'pending',
     }),
   });
+    if(p.id.startsWith('of-')){
+      const url=pre.init_point||pre.sandbox_init_point;
+      if(!url)throw Error('Pagamento indisponível. Tente novamente.');
+      db.prepare('INSERT OR REPLACE INTO campanha_pendente VALUES(?,?)').run(id,url);
+    }
+  } catch(e) {
+    if(p.id.startsWith('of-'))db.prepare("UPDATE subscriptions SET status='cancelada' WHERE id=? AND status='pendente'").run(id);
+    throw e;
+  }
   db.prepare('UPDATE subscriptions SET mp_preapproval_id = ?, atualizado_em = ? WHERE id = ?').run(s(pre.id, 80), nowISO(), id);
   return { assinatura_id: id, init_point: pre.init_point || pre.sandbox_init_point || '' };
 }
@@ -332,6 +354,7 @@ function aplicarPreapproval(pre) {
   if (!ref.startsWith('academy-sub:')) return { resultado: 'ignorado' };
   const sub = Assinaturas.obter(ref.slice('academy-sub:'.length));
   if (!sub) return { resultado: 'ignorado' };
+  if(sub.product_id.startsWith('of-') && sub.status==='cancelada')return {resultado:'ignorado'};
   const mapa = { authorized: 'ativa', paused: 'pausada', cancelled: 'cancelada' };
   const novo = mapa[String(pre.status || '')];
   if (!novo || sub.status === novo) return { resultado: 'sem-acao' };
@@ -350,6 +373,7 @@ function aplicarPreapproval(pre) {
 
 // cobrança recorrente aprovada → vira pedido tipo 'assinatura' (idempotente por payment id)
 function registrarCobrancaAssinatura(sub, pay) {
+  if(sub.product_id.startsWith('of-') && pay.status==='approved' && (Math.round(Number(pay.transaction_amount)*100)!==sub.valor_centavos || pay.currency_id!=='BRL'))return {resultado:'valor-divergente'};
   if (String(pay.status || '') !== 'approved') return { resultado: 'sem-acao:' + pay.status };
   if (db.prepare('SELECT 1 FROM orders WHERE mp_payment_id = ? AND subscription_id = ?').get(String(pay.id), sub.id)) return { resultado: 'ja-registrada' };
   const comissao = Math.min(sub.valor_centavos,
@@ -359,7 +383,7 @@ function registrarCobrancaAssinatura(sub, pay) {
     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 'paga', 'assinatura', ?, ?, ?, ?)`)
     .run(novoId(), sub.user_id, sub.product_id, sub.produto_titulo, sub.producer_id, sub.valor_centavos, sub.plataforma_pct,
       comissao, sub.valor_centavos - comissao, sub.id, String(pay.id), nowISO(), nowISO());
-  if (sub.status !== 'ativa') Assinaturas.mudarStatus(sub, 'ativa'); // pagamento em dia reativa
+  if (sub.status !== 'ativa' && sub.status !== 'cancelada') Assinaturas.mudarStatus(sub, 'ativa'); // pagamento em dia reativa
   return { resultado: 'cobranca-registrada' };
 }
 
@@ -371,7 +395,7 @@ async function cancelarAssinatura(subId, quem, { exigirProvedor = false } = {}) 
   const sub = Assinaturas.obter(subId);
   if (!sub) throw new Error('Assinatura não encontrada.');
   if (['cancelada'].includes(sub.status)) return { ok: true, status: sub.status };
-  if (exigirProvedor && sub.mp_preapproval_id && sub.status !== 'pendente' && !ativo()) {
+  if ((exigirProvedor || sub.product_id.startsWith('of-')) && sub.mp_preapproval_id && sub.status !== 'pendente' && !ativo()) {
     throw new Error('Mercado Pago indisponível: a assinatura não pôde ser cancelada no provedor.');
   }
   if (sub.mp_preapproval_id && ativo()) {

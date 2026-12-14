@@ -1,0 +1,98 @@
+[
+  {
+    "slug": "claude-profissional",
+    "titulo": "Claude Profissional",
+    "preco": 2990,
+    "livros": [
+      "claude-ai-na-pratica",
+      "claude-ai-na-pratica-juridica",
+      "claude-ai-para-advogados-guia-visual"
+    ],
+    "digital": true,
+    "chamada": "3 livros em PDF. Entrega digital, sem impressão."
+  },
+  {
+    "slug": "chatgpt-produtividade",
+    "titulo": "ChatGPT e Produtividade",
+    "preco": 2990,
+    "livros": [
+      "chatgpt-ai-na-pratica",
+      "chatgpt-ai-na-pratica-guia-visual",
+      "como-ser-superprodutivo-com-ia"
+    ],
+    "digital": true,
+    "chamada": "3 livros em PDF. Entrega digital, sem impressão."
+  },
+  {
+    "slug": "ia-essencial",
+    "titulo": "IA Essencial",
+    "preco": 3990,
+    "livros": [
+      "chatgpt-ai-na-pratica",
+      "chatgpt-ai-na-pratica-guia-visual",
+      "claude-ai-na-pratica",
+      "google-ai-na-pratica"
+    ],
+    "digital": true,
+    "chamada": "4 livros em PDF. Entrega digital, sem impressão."
+  },
+  {
+    "slug": "ia-negocios",
+    "titulo": "IA para Negócios",
+    "preco": 4990,
+    "livros": [
+      "chatgpt-ai-na-pratica",
+      "chatgpt-ai-na-pratica-guia-visual",
+      "claude-ai-na-pratica",
+      "como-ser-superprodutivo-com-ia",
+      "google-ai-na-pratica"
+    ],
+    "digital": true,
+    "chamada": "5 livros em PDF. Entrega digital, sem impressão."
+  },
+  {
+    "slug": "biblioteca-ia",
+    "titulo": "Biblioteca Completa de IA",
+    "preco": 6990,
+    "livros": [
+      "chatgpt-ai-na-pratica",
+      "chatgpt-ai-na-pratica-guia-visual",
+      "claude-ai-na-pratica",
+      "claude-ai-na-pratica-juridica",
+      "claude-ai-para-advogados-guia-visual",
+      "como-ser-superprodutivo-com-ia",
+      "google-ai-na-pratica",
+      "o-locador-inteligente-na-era-da-ia"
+    ],
+    "digital": true,
+    "chamada": "8 livros em PDF. Entrega digital, sem impressão."
+  },
+  {
+    "slug": "hospedagem-inteligente",
+    "titulo": "Hospedagem Inteligente",
+    "preco": 2990,
+    "livros": [
+      "o-locador-inteligente",
+      "o-locador-inteligente-na-era-da-ia"
+    ],
+    "digital": true,
+    "chamada": "2 livros em PDF. Entrega digital, sem impressão."
+  },
+  {
+    "slug": "biblioteca-ia-campanha",
+    "titulo": "Biblioteca de IA • campanha",
+    "preco": 4990,
+    "livros": [
+      "chatgpt-ai-na-pratica",
+      "chatgpt-ai-na-pratica-guia-visual",
+      "claude-ai-na-pratica",
+      "claude-ai-na-pratica-juridica",
+      "claude-ai-para-advogados-guia-visual",
+      "como-ser-superprodutivo-com-ia",
+      "google-ai-na-pratica",
+      "o-locador-inteligente-na-era-da-ia"
+    ],
+    "digital": true,
+    "chamada": "8 livros em PDF. Entrega digital, sem impressão."
+  }
+]

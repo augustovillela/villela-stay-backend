@@ -166,7 +166,7 @@ function landingHTML() {
 // tela — Atualizar" (app-cliente.js › conferirVersao); nunca recarrega sozinha. ⚠️ Alterou um arquivo de tela
 // (app-*.js, aluno.css, estude.css)? Suba o número dele aqui. O pacote dos motores (/academy/estude-motores.js) é
 // pedido pela própria tela (app-estudo.js › comMotores) e tem o `?v=` dele lá.
-const V_SCRIPTS = { jornada: 5, ecossistema: 3, carteira: 3, estude: 16, aluno: 14, app: 15 };
+const V_SCRIPTS = { jornada: 5, ecossistema: 3, carteira: 3, estude: 16, aluno: 15, app: 15 };
 const V_FOLHAS = { aluno: 5, estude: 8 };
 const script = (n) => `<script src="/academy/${n}.js?v=${V_SCRIPTS[n]}"></script>`;
 const folha = (n) => `<link rel="stylesheet" href="/academy/${n}.css?v=${V_FOLHAS[n]}">`;
@@ -583,7 +583,7 @@ function cursoHTML(slug) {
 
   const precoHtml = gratis
     ? '<div class="pv-preco"><b>Grátis</b></div>'
-    : `<div class="pv-preco">${p.preco_promo_centavos ? `<s>${brl(p.preco_centavos)}</s>` : ''}<b>${brl(valor)}</b>${ehClube ? '<span class="mes">/mês</span>' : ''}</div>
+    : `<div class="pv-preco">${p.preco_promo_centavos ? `<s>${brl(p.preco_centavos)}</s>` : ''}<b>${brl(valor)}</b>${ehClube ? '<span class="mes">/'+(p.slug===require('./ofertas').anual?'ano':'mês')+'</span>' : ''}</div>
        <p class="pv-parcela">${ehClube ? 'cancele quando quiser, sem multa' : 'Pix com liberação imediata ou cartão'}</p>`;
 
   const cartao = `<aside class="pv-compra">
@@ -592,6 +592,8 @@ function cursoHTML(slug) {
         : (capaUrl ? `<img class="capa" src="${capaUrl}" alt="Capa do curso ${esc(p.titulo)}">` : ''))}
     <div class="in">
       ${precoHtml}
+      ${require('./ofertas').alternativas(p)}
+      ${require('./campanha.json').ia.includes(p.slug)?'<p><a href="/academy/ofertas/formacao-ia.html">Ver os 8 cursos com 8 livros digitais</a></p>':''}
       ${avisoIA(p)}
       ${emBreve
         ? `<p class="pv-embreve" id="em-breve"><b>Em breve.</b> Este curso ainda está sendo montado e ainda não está à venda. A página já mostra o que ele vai ter; quando abrir, o preço é o que está aqui.</p>`
@@ -697,7 +699,7 @@ function cursoHTML(slug) {
        preço e botão; só aparece abaixo de 980 px (publico.css), que é quando o cartão sai do lado. Tem de ser o
        ÚLTIMO elemento do corpo: o CSS abre espaço no <footer> que vem logo depois, para a barra não cobri-lo. */''}
   <div class="pv-barra" role="region" aria-label="Preço e compra">
-    <div class="pv-barra-preco">${gratis ? '<b>Grátis</b>' : `${p.preco_promo_centavos ? `<s>${brl(p.preco_centavos)}</s>` : ''}<b>${brl(valor)}</b>${ehClube ? '<span class="mes">/mês</span>' : ''}`}</div>
+    <div class="pv-barra-preco">${gratis ? '<b>Grátis</b>' : `${p.preco_promo_centavos ? `<s>${brl(p.preco_centavos)}</s>` : ''}<b>${brl(valor)}</b>${ehClube ? '<span class="mes">/'+(p.slug===require('./ofertas').anual?'ano':'mês')+'</span>' : ''}`}</div>
     ${emBreve ? `<p class="pv-embreve"><b>Em breve.</b> Ainda não está à venda.</p>` : `<a class="pv-bt" href="${destino}">${cta}</a>`}
   </div>`;
 
@@ -764,12 +766,13 @@ function checkoutHTML(slug) {
   const corpo = `<div class="sec"><div class="wrap" style="max-width:560px">
     <h2>${clube ? 'Assinar clube' : `Finalizar ${valor ? 'compra' : 'matrícula'}`}</h2>
     <div class="card"><b>${esc(p.titulo)}</b><br><span class="sub" style="text-align:left;margin:0">por ${esc(p.produtor_nome)}</span>
-      <p style="font-size:1.5rem;font-weight:800;color:var(--villela-navy);margin:10px 0 0">${valor ? brl(valor) + (clube ? '/mês' : '') : 'Grátis'}</p>
+      <p style="font-size:1.5rem;font-weight:800;color:var(--villela-navy);margin:10px 0 0">${valor ? brl(valor) + (clube ? (p.slug===require('./ofertas').anual?'/ano':'/mês') : '') : 'Grátis'}</p>
       ${p.preco_promo_centavos ? `<p class="sub" style="text-align:left;margin:0"><s>${brl(p.preco_centavos)}</s> preço promocional</p>` : ''}
     </div>
+    ${require('./ofertas').pdfs[p.slug]?'<p>Inclui os PDFs na biblioteca da Academia após o pagamento.</p>':''}
     <div class="card" id="cx-box"><p class="sub">Carregando…</p></div>
     <p class="sub">Pagamento processado pelo Mercado Pago. O acesso é liberado automaticamente após a confirmação.
-      ${clube ? 'Assinatura mensal com renovação automática — cancele quando quiser no painel.' : ''}
+      ${clube ? 'Assinatura '+(p.slug===require('./ofertas').anual?'anual':'mensal')+' com renovação automática — cancele quando quiser no painel.' : ''}
       Ao ${clube ? 'assinar' : 'comprar'} você concorda com os <a href="/academy/termos" target="_blank">Termos</a> e a <a href="/academy/reembolso" target="_blank">Política de Reembolso</a>.</p>
     ${avisoIA(p)}
   </div></div>
@@ -792,7 +795,15 @@ function checkoutHTML(slug) {
     function formPagar(me){
       box.innerHTML='<p>Olá, <b>'+me.usuario.nome.replace(/</g,'&lt;')+'</b>! O acesso será liberado nesta conta ('+me.usuario.email.replace(/</g,'&lt;')+').</p>'+
         '<p><button class="btn" id="b-pagar">${clube ? '🔁 Assinar com Mercado Pago' : (valor ? '💳 Pagar com Mercado Pago' : '🎁 Confirmar matrícula grátis')}</button></p>';
-      document.getElementById('b-pagar').onclick=pagar;
+      var bt=document.getElementById('b-pagar');
+      bt.onclick=pagar;
+      if(!CLUBE && ${JSON.stringify(require('./campanha.json').ia.includes(p.slug))}){
+        bt.disabled=true;
+        fetch('/academy/api/ofertas/preco/${esc(p.id)}',{cache:'no-store'}).then(function(r){if(!r.ok)throw Error();return r.json()}).then(function(d){
+          if(d.valor!==${valor}){var msg=document.createElement('p');msg.textContent='Crédito do livro aplicado. Total a pagar '+(d.valor/100).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});box.prepend(msg);}
+          bt.disabled=false;
+        }).catch(function(){bt.textContent='Atualize a página para conferir o valor';});
+      }
     }
     function formLogin(){
       box.innerHTML='<p><b>Entre para continuar</b> — o acesso fica vinculado à sua conta.</p>'+

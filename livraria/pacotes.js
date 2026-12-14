@@ -21,6 +21,7 @@
 'use strict';
 
 const PACOTES = [
+  ...require('./digitais.json'),
   {
     slug: 'combo-claude',
     titulo: 'Combo Claude AI',
@@ -95,13 +96,21 @@ function livrosDe(repo, pacote) {
 /** Resumo para exibir na vitrine e na página do pacote. */
 function resumo(repo, pacote) {
   const livros = livrosDe(repo, pacote);
+  if (pacote.digital) {
+    const completo = livros.length === pacote.livros.length && livros.every(b => b.preco_pdf === 1900 && repo.Files.ativo(b.id));
+    const principais = livros.filter(b => !b.slug.endsWith('-guia-visual'));
+    const soma = principais.reduce((t,b) => t + b.preco_pdf, 0);
+    const desconto = soma - pacote.preco;
+    return { ...pacote, livros, soma, desconto, desconto_pct: Math.round(100*desconto/soma), completo: completo && desconto > 0 };
+  }
   const soma = livros.reduce((t, b) => t + precoDe(b), 0);
   const desconto = Math.round(soma * pacote.desconto_pct / 100);
   return { ...pacote, livros, soma, desconto, preco: soma - desconto, completo: livros.length === (pacote.livros || []).length };
 }
 
 function listar(repo) {
-  return PACOTES.map(p => resumo(repo, p)).filter(p => p.livros.length > 1);
+  return PACOTES.filter(p=>p.slug !== 'biblioteca-ia-campanha').map(p => resumo(repo,p))
+    .filter(p => p.digital ? p.completo : p.livros.length > 1);
 }
 
 /**
@@ -117,6 +126,13 @@ function expandir(repo, { pacotes = [], items = [] } = {}) {
   const escolhidos = (pacotes || []).map(porSlug).filter(Boolean);
   if (!escolhidos.length) return { items, desconto: 0, rotulo: '' };
 
+  if (escolhidos.some(p=>p.digital)) {
+    if (pacotes.length !== 1 || items.length) throw Error('Compre um pacote digital por pedido.');
+    const p=resumo(repo,escolhidos[0]);
+    if (!p.completo) throw Error('Coleção digital indisponível.');
+    return {items:p.livros.map(b=>({book_id:b.id,tipo:'pdf',quantidade:1})),
+      desconto:p.livros.reduce((t,b)=>t+b.preco_pdf,0)-p.preco,rotulo:p.titulo};
+  }
   const vistos = new Set();
   const doPacote = [];
   let somaPacote = 0;

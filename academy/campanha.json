@@ -1,0 +1,230 @@
+{
+  "concursos": [
+    {
+      "slug": "curso-preparatorio-para-o-exame-de-ordem-oab",
+      "preco": 6990
+    },
+    {
+      "slug": "curso-preparatorio-para-a-magistratura-federal-trf-1-e-demais-trfs",
+      "preco": 9990
+    },
+    {
+      "slug": "curso-preparatorio-para-o-concurso-de-juiz-de-direito-substituto-do-tjdft",
+      "preco": 9990
+    },
+    {
+      "slug": "juiz-do-trabalho-trt-10a-regiao-concurso-paradigma",
+      "preco": 9990
+    },
+    {
+      "slug": "curso-preparatorio-de-procurador-da-republica",
+      "preco": 9990
+    },
+    {
+      "slug": "procurador-do-trabalho-23-concurso-do-mpt",
+      "preco": 9990
+    },
+    {
+      "slug": "curso-preparatorio-para-o-concurso-de-promotor-de-justica-do-distrito-federal-m",
+      "preco": 9990
+    },
+    {
+      "slug": "curso-preparatorio-para-analista-da-defensoria-publica-do-df-direito",
+      "preco": 6990
+    },
+    {
+      "slug": "curso-preparatorio-para-defensor-publico-da-uniao",
+      "preco": 9990
+    },
+    {
+      "slug": "curso-preparatorio-para-procurador-do-distrito-federal",
+      "preco": 9990
+    },
+    {
+      "slug": "curso-preparatorio-para-advogado-da-uniao-agu",
+      "preco": 9990
+    },
+    {
+      "slug": "curso-preparatorio-para-analista-e-tecnico-judiciario-e-oficial-de-justica-jus",
+      "preco": 6990
+    },
+    {
+      "slug": "curso-preparatorio-para-delegado-de-policia-civil-do-distrito-federal",
+      "preco": 9990
+    },
+    {
+      "slug": "curso-preparatorio-para-delegado-de-policia-federal",
+      "preco": 9990
+    },
+    {
+      "slug": "curso-preparatorio-para-o-concurso-do-trf-da-3-regiao-2026",
+      "preco": 6990
+    },
+    {
+      "slug": "curso-preparatorio-para-procurador-da-fazenda-nacional-pgfn",
+      "preco": 9990
+    },
+    {
+      "slug": "curso-preparatorio-para-procurador-do-banco-central",
+      "preco": 9990
+    },
+    {
+      "slug": "curso-preparatorio-para-procurador-federal-pgf",
+      "preco": 9990
+    },
+    {
+      "slug": "direito-administrativo",
+      "preco": 1990
+    },
+    {
+      "slug": "direito-agrario",
+      "preco": 1990
+    },
+    {
+      "slug": "direito-ambiental",
+      "preco": 1990
+    },
+    {
+      "slug": "direito-civil",
+      "preco": 1990
+    },
+    {
+      "slug": "direito-constitucional",
+      "preco": 1990
+    },
+    {
+      "slug": "direito-da-saude",
+      "preco": 1990
+    },
+    {
+      "slug": "direito-digital",
+      "preco": 1990
+    },
+    {
+      "slug": "direito-do-consumidor",
+      "preco": 1990
+    },
+    {
+      "slug": "direito-do-trabalho",
+      "preco": 1990
+    },
+    {
+      "slug": "direito-economico",
+      "preco": 1990
+    },
+    {
+      "slug": "direito-eleitoral",
+      "preco": 1990
+    },
+    {
+      "slug": "direito-empresarial",
+      "preco": 1990
+    },
+    {
+      "slug": "direito-esportivo",
+      "preco": 1990
+    },
+    {
+      "slug": "direito-financeiro",
+      "preco": 1990
+    },
+    {
+      "slug": "direito-institucional",
+      "preco": 1990
+    },
+    {
+      "slug": "direito-internacional",
+      "preco": 1990
+    },
+    {
+      "slug": "direito-notarial-e-registral",
+      "preco": 1990
+    },
+    {
+      "slug": "direito-penal",
+      "preco": 1990
+    },
+    {
+      "slug": "direito-penal-militar-e-processo-penal-militar",
+      "preco": 1990
+    },
+    {
+      "slug": "direito-portuario-e-maritimo",
+      "preco": 1990
+    },
+    {
+      "slug": "direito-previdenciario",
+      "preco": 1990
+    },
+    {
+      "slug": "direito-processual-civil",
+      "preco": 1990
+    },
+    {
+      "slug": "direito-processual-do-trabalho",
+      "preco": 1990
+    },
+    {
+      "slug": "direito-processual-penal",
+      "preco": 1990
+    },
+    {
+      "slug": "direito-tributario",
+      "preco": 1990
+    },
+    {
+      "slug": "direito-urbanistico-e-imobiliario",
+      "preco": 1990
+    },
+    {
+      "slug": "direitos-humanos",
+      "preco": 1990
+    },
+    {
+      "slug": "estatuto-da-crianca-e-do-adolescente-eca",
+      "preco": 1990
+    },
+    {
+      "slug": "formas-consensuais-de-solucao-de-conflitos",
+      "preco": 1990
+    },
+    {
+      "slug": "teoria-do-direito",
+      "preco": 1990
+    }
+  ],
+  "ia": [
+    "chatgpt-ai-na-pratica",
+    "claude-ai-na-pratica",
+    "google-ai-na-pratica",
+    "claude-ai-na-pratica-juridica",
+    "o-locador-inteligente-na-era-da-inteligencia-artificial",
+    "a-segunda-onda-da-ia",
+    "grok-ai-na-pratica",
+    "inteligencia-artificial-agentica-na-pratica"
+  ],
+  "chacara": [
+    "pedreiro-completo-na-pratica",
+    "construcao-com-conteineres-na-pratica",
+    "irrigacao-na-pratica",
+    "paisagismo-na-pratica",
+    "piscineiro-na-pratica",
+    "decoracao-de-interiores-na-pratica",
+    "bombeiro-hidraulico-na-pratica",
+    "eletricista-na-pratica",
+    "horta-na-pratica",
+    "marcenaria-na-pratica",
+    "pintura-na-pratica",
+    "serralheria-e-solda-na-pratica"
+  ],
+  "livros": [
+    "chatgpt-ai-na-pratica",
+    "chatgpt-ai-na-pratica-guia-visual",
+    "claude-ai-na-pratica",
+    "claude-ai-na-pratica-juridica",
+    "claude-ai-para-advogados-guia-visual",
+    "como-ser-superprodutivo-com-ia",
+    "google-ai-na-pratica",
+    "o-locador-inteligente-na-era-da-ia"
+  ]
+}

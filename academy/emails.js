@@ -92,7 +92,7 @@ const Emails = {
   assinatura(u, sub, estado, base) {
     const tit = { ativa: '🎉 Assinatura ativa!', pausada: '⚠️ Problema na cobrança', cancelada: 'Assinatura cancelada' }[estado];
     const corpo = {
-      ativa: `<p>Sua assinatura de <b>${esc(sub.produto_titulo)}</b> (${brl(sub.valor_centavos)}/mês) está ativa.</p>${botao(base + '/academy/app', 'Acessar o clube')}`,
+      ativa: `<p>Sua assinatura de <b>${esc(sub.produto_titulo)}</b> (${brl(sub.valor_centavos)}${sub.product_id==='of-villela-concursos-anual'?'/ano':'/mês'}) está ativa.</p>${botao(base + '/academy/app', 'Acessar o clube')}`,
       pausada: `<p>Não conseguimos processar a mensalidade de <b>${esc(sub.produto_titulo)}</b> e o acesso foi pausado. Regularize o pagamento no Mercado Pago para voltar.</p>`,
       cancelada: `<p>Sua assinatura de <b>${esc(sub.produto_titulo)}</b> foi cancelada e o acesso encerrado. Você pode assinar de novo quando quiser.</p>`,
     }[estado];

@@ -261,7 +261,7 @@ const sincronizarSemErro = (contaId) => sincronizar(contaId).catch((e) => ({ res
 // ------------------------------------------------------------------ assinar
 async function assinar(contaId, { plano: pedido = 'starter', ciclo: cicloPedido = 'mensal' } = {}) {
   if (!['mensal', 'anual'].includes(cicloPedido)) throw new ErroAssinatura('Ciclo inválido: use mensal ou anual.');
-  const escolhido = planoPorSlug(pedido);
+  const escolhido = require('../nucleo/piloto-precos').aplicar(db,'music',contaId,planoPorSlug(pedido));
   if (!escolhido) throw new ErroAssinatura('Plano inválido.');
   const c = contas.Contas.porId(contaId);
   if (!c) throw new ErroAssinatura('Conta não encontrada.', 404);
@@ -470,9 +470,9 @@ function estadoDaConta(contaId) {
   const reg = db.prepare('SELECT * FROM cortesia_academia WHERE conta_id = ?').get(contaId);
   const uso = acessoDaConta(contaId);
   return {
-    plano: { nome: p.nome, preco_cents: p.preco_cents, carencia_dias: p.carencia_dias, teste_dias: p.teste_dias,
+    plano: { nome: p.nome, preco_cents: require('../nucleo/piloto-precos').aplicar(db,'music',contaId,planoPorSlug('starter')).preco_cents, carencia_dias: p.carencia_dias, teste_dias: p.teste_dias,
       avaliacao: { nome: NOME_AVALIACAO, preco_cents: 0, dias: p.teste_dias },
-      planos: catalogo() },
+      planos: catalogo().map(x=>require('../nucleo/piloto-precos').aplicar(db,'music',contaId,x)) },
     banda: (() => {
       const t = assinaturaBandaDoTitular(contaId);
       if (t) return { papel: 'titular', assinatura_id: t.id, status: t.status, vagas: t.vagas, ocupadas: vagasDe(t.id) };

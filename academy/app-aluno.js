@@ -162,6 +162,7 @@
           ? '<div class="al-topo"><p class="al-sub">' + cursos.length + ' curso' + (cursos.length > 1 ? 's' : '') + ' na sua biblioteca</p></div>'
           : '';
 
+        if (d.livros && d.livros.length) h+='<h3>Meus livros em PDF</h3>'+d.livros.map(function(l){return '<p><a href="/academy/api/ofertas/pdf/'+encodeURIComponent(l.slug)+'">'+esc(l.titulo)+'</a></p>';}).join('');
         if (d.continuar) {
           h += '<div class="al-retomar"><div class="capa" style="' + capaCss(d.continuar) + '"></div><div class="txt">' +
             '<p class="al-rotulo">Continuar de onde parou</p>' +
@@ -196,8 +197,10 @@
           h += '<div class="al-secao"><h3>Minhas assinaturas</h3></div><div class="al-caixa" style="padding:6px 18px">' +
             d.assinaturas.map(function (a) {
               return '<div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid var(--al-borda2)">' +
-                '<b>' + esc(a.produto_titulo) + '</b><span class="al-fino">' + brl(a.valor_centavos) + '/mês · ' + esc(D.STATUS_ASSINATURA[a.status] || a.status) + '</span>' +
-                (a.status === 'ativa' ? '<span style="margin-left:auto;display:flex;gap:8px">' +
+                '<b>' + esc(a.produto_titulo) + '</b><span class="al-fino">' + brl(a.valor_centavos) + (a.product_id==='of-villela-concursos-anual'?'/ano · ':'/mês · ') + esc(D.STATUS_ASSINATURA[a.status] || a.status) + '</span>' +
+                (a.product_id.indexOf('of-villela-concursos-')===0 && ['ativa','pendente','pausada'].includes(a.status) ?
+                  '<button class="al-bt peq fan" data-cancsub="'+esc(a.id)+'">Cancelar</button>' :
+                  a.status === 'ativa' ? '<span style="margin-left:auto;display:flex;gap:8px">' +
                   '<button class="al-bt peq" data-curso="' + esc(a.product_id) + '">Abrir clube</button>' +
                   '<button class="al-bt peq fan" data-cancsub="' + esc(a.id) + '">Cancelar</button></span>' : '') + '</div>';
             }).join('') + '</div>';
