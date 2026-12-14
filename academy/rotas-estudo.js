@@ -189,6 +189,14 @@ function registrarRotasEstudoStaff(app, { requirePublishOrAdmin, requireAuth, re
     aud(req, 'estudo.status', produto.id, JSON.stringify(r));
     res.json({ ok: true, alterados: r });
   }));
+  // percurso criado por engano: só rascunho e sem dado de aluno. FORA dos tokens de API de propósito (apaga).
+  app.post('/staff/api/academy/estudo/escopo/remover', ...PA, h((req, res) => {
+    const b = req.body || {};
+    const { produto } = imp.produtorDono(b);
+    const r = est.removerEscopo(produto, b);
+    aud(req, 'estudo.escopo.remover', produto.id, JSON.stringify(r));
+    res.json({ ok: true, ...r });
+  }));
   app.get('/staff/api/academy/estudo/resumo', ...PA, h((req, res) => {
     const { produto } = imp.produtorDono(req.query || {});
     res.json({ resumo: est.resumo(produto.id) });

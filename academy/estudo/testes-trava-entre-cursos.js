@@ -310,6 +310,40 @@ async function rodar({ t, req }) {
     }
   });
 
+  await t('desvincular_questoes: tira também o vínculo de competência, só do escopo que pede', async () => {
+    const q = linha(1), idB = eB().id, idA = eA().id;
+    const comps = (e) => db.prepare(`SELECT codigo FROM est_questao_vinculos WHERE questao_id = ? AND escopo_id = ? AND alvo = 'competencia'`).all(q.id, e).map(x => x.codigo);
+    const [cod] = comps(idB), deA = comps(idA);
+    assert.ok(cod);
+    const r = await importar(pidB, { escopo: ESCOPO(SB), desvincular_questoes: [{ hash: q.hash, competencias: [cod, 'nao-ha'] }] });
+    assert.equal(r.st, 200, r.texto);
+    assert.equal(r.json.importado.questoes_desvinculadas.removidos, 1, r.texto);
+    assert.deepEqual([comps(idB), comps(idA)], [[], deA]);
+  });
+
+  await t('escopo/remover: só rascunho, com confirmação e sem dado de aluno; apaga o percurso e deixa as questões no banco', async () => {
+    const SX = 'percurso-por-engano';
+    let r = await importar(pidB, { ...BASE(SX), questoes: [Q(7)] });
+    assert.equal(r.st, 200, r.texto);
+    const e = db.prepare('SELECT * FROM est_escopos WHERE slug = ? AND product_id = ?').get(SX, pidB);
+    const remover = (corpo) => chave('POST', '/staff/api/academy/estudo/escopo/remover', { produtor_email: PROD, produto_id: pidB, escopo: SX, ...corpo });
+    assert.equal((await remover({})).st, 400, 'sem confirmar');
+    db.prepare(`UPDATE est_escopos SET status = 'publicado' WHERE id = ?`).run(e.id);
+    assert.equal((await remover({ confirmar: SX })).st, 409, 'publicado não sai');
+    db.prepare(`UPDATE est_escopos SET status = 'rascunho' WHERE id = ?`).run(e.id);
+    const aluno = db.prepare('SELECT producer_id FROM est_questoes WHERE id = ?').get(linha(7).id).producer_id;
+    db.prepare(`INSERT INTO est_notas_aula (user_id, escopo_id, unidade, texto, atualizado_em) VALUES (?, ?, 'u', 'x', 'x')`).run(aluno, e.id);
+    r = await remover({ confirmar: SX });
+    assert.equal(r.st, 409, 'com registro de gente não sai'); assert.ok(/est_notas_aula/.test(r.json.erro), r.texto);
+    db.prepare('DELETE FROM est_notas_aula WHERE escopo_id = ?').run(e.id);
+    r = await remover({ confirmar: SX });
+    assert.equal(r.st, 200, r.texto);
+    assert.equal(r.json.removidos.est_escopos, 1);
+    assert.equal(db.prepare('SELECT COUNT(*) n FROM est_questao_vinculos WHERE escopo_id = ?').get(e.id).n, 0);
+    assert.ok(linha(7), 'a questão continua no banco');
+    assert.equal((await remover({ confirmar: SX })).st, 404);
+  });
+
   await t('desarquivar_questoes: a questão que outro curso também usa fica como está, salvo reescrever_compartilhada, e a resposta diz qual', async () => {
     const h = hash(2);
     let r = await importar(pidA, { escopo: ESCOPO(SA), arquivar_questoes: [h], reescrever_compartilhada: true });

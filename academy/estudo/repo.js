@@ -847,23 +847,30 @@ function importar_(produto, dados = {}, opcoes = {}) {
     // está ligado não é erro (refazer a correção é seguro) e volta em `ausentes`; hash desconhecido é erro, e desfaz tudo.
     if (dados.desvincular_questoes != null) {
       const pedidos = dados.desvincular_questoes;
-      if (!Array.isArray(pedidos)) throw erro('desvincular_questoes deve ser uma lista de { hash, itens: [...] }.');
+      if (!Array.isArray(pedidos)) throw erro('desvincular_questoes deve ser uma lista de { hash, itens: [...], competencias: [...] }.');
       if (pedidos.length > 2000) throw erro('desvincular_questoes: no máximo 2000 questões por envio.');
       const des = rel.questoes_desvinculadas = { questoes: 0, removidos: 0, ausentes: [], sem_item_no_escopo: [] };
       const achar = db.prepare('SELECT id FROM est_questoes WHERE producer_id = ? AND hash = ?');
       const tirar = db.prepare(`DELETE FROM est_questao_vinculos WHERE questao_id = ? AND escopo_id = ? AND alvo = 'item' AND codigo = ?`);
+      const tirarComp = db.prepare(`DELETE FROM est_questao_vinculos WHERE questao_id = ? AND escopo_id = ? AND alvo = 'competencia' AND codigo = ?`);
       const resta = db.prepare(`SELECT 1 FROM est_questao_vinculos WHERE questao_id = ? AND escopo_id = ? AND alvo = 'item' LIMIT 1`);
+      const codigos = (v) => (Array.isArray(v) ? v.map(x => (typeof x === 'string' ? x.trim() : '')) : []);
       for (const [i, p] of pedidos.entries()) {
         const hash = typeof (p && p.hash) === 'string' ? p.hash.trim() : '';
-        const its = Array.isArray(p && p.itens) ? p.itens.map(x => (typeof x === 'string' ? x.trim() : '')) : [];
+        const its = codigos(p && p.itens);
+        const comps = codigos(p && p.competencias);
         if (!hash) throw erro(`desvincular_questoes ${i + 1}: informe o "hash".`);
-        if (!its.length || its.some(x => !x)) throw erro(`desvincular_questoes ${i + 1}: informe "itens" como lista de códigos.`);
+        if ((!its.length && !comps.length) || [...its, ...comps].some(x => !x)) throw erro(`desvincular_questoes ${i + 1}: informe "itens" e/ou "competencias" como lista de códigos.`);
         const q = achar.get(autor, hash);
         if (!q) throw erro(`desvincular_questoes ${i + 1}: a questão ${hash} não existe no banco deste produtor.`);
         let tirados = 0;
         for (const item of new Set(its)) {
           if (tirar.run(q.id, escopo.id, item).changes) tirados++;
           else des.ausentes.push({ hash, item });
+        }
+        for (const competencia of new Set(comps)) {
+          if (tirarComp.run(q.id, escopo.id, competencia).changes) tirados++;
+          else des.ausentes.push({ hash, competencia });
         }
         if (tirados) {
           des.questoes++; des.removidos += tirados;
@@ -912,6 +919,36 @@ function importar_(produto, dados = {}, opcoes = {}) {
 }
 
 // Publicar é ato separado da importação. Questão sem vínculo com o escopo não muda.
+// REMOVER PERCURSO criado por engano. Apaga o percurso e o que é só dele (programa, aulas, cartões, vínculos); as
+// questões ficam no banco do produtor. Só sai percurso em rascunho, com `confirmar` igual ao slug, sem aula incluída por
+// outro percurso e sem linha em nenhuma outra tabela: qualquer dado de aluno (ou tabela nova) faz a remoção ser recusada.
+const TABELAS_DO_PERCURSO = ['est_questao_vinculos', 'est_escopo_inclusoes', 'est_vinculos', 'est_cards', 'est_unidades',
+  'est_itens', 'est_competencias', 'est_versoes', 'est_lj_escopo_diplomas'];
+function removerEscopo(produto, dados = {}) { return semCache(() => removerEscopo_(produto, dados)); }
+function removerEscopo_(produto, dados = {}) {
+  const alvo = slug(dados.escopo);
+  const escopo = Escopos.doCursoPorSlug(produto.id, alvo);
+  if (!escopo) throw erro('Escopo não encontrado.', 404);
+  if (dados.confirmar !== escopo.slug) throw erro('Para remover, envie "confirmar" igual ao slug do percurso.');
+  if (escopo.status !== 'rascunho') throw erro('Só percurso em rascunho pode ser removido.', 409);
+  return transacao(() => {
+    if (db.prepare('SELECT 1 FROM est_escopo_inclusoes WHERE origem_escopo_id = ? AND escopo_id != ? LIMIT 1').get(escopo.id, escopo.id)) {
+      throw erro('Outro percurso inclui aulas deste; a remoção foi recusada.', 409);
+    }
+    const tabelas = db.prepare(`SELECT m.name FROM sqlite_master m JOIN pragma_table_info(m.name) c ON c.name = 'escopo_id' WHERE m.type = 'table'`).all().map(x => x.name);
+    for (const t of tabelas) {
+      if (TABELAS_DO_PERCURSO.includes(t)) continue;
+      if (db.prepare(`SELECT 1 FROM "${t}" WHERE escopo_id = ? LIMIT 1`).get(escopo.id)) throw erro(`O percurso tem registros em ${t}; a remoção foi recusada.`, 409);
+    }
+    const removidos = {};
+    for (const t of TABELAS_DO_PERCURSO) {
+      if (tabelas.includes(t)) removidos[t] = db.prepare(`DELETE FROM ${t} WHERE escopo_id = ?`).run(escopo.id).changes;
+    }
+    removidos.est_escopos = db.prepare('DELETE FROM est_escopos WHERE id = ?').run(escopo.id).changes;
+    return { escopo: escopo.slug, escopo_id: escopo.id, removidos };
+  });
+}
+
 function definirStatus(produto, dados = {}) { return semCache(() => definirStatus_(produto, dados)); }
 function definirStatus_(produto, dados = {}) {
   const escopo = Escopos.doCursoPorSlug(produto.id, slug(dados.escopo));
@@ -1093,5 +1130,5 @@ function resumo(productId) {
 
 module.exports = {
   Escopos, Questoes, itens, competencias, vinculos, unidades, unidadePorCodigo, cards, inclusoes, unidadesProprias, unidadesLeves, competenciasDaQuestao, competenciasDasQuestoes, comCache, memo, limparCache, esquecer,
-  importar, criarParticular, PARTICULARES_MAX, validarUnidade, definirStatus, cobertura, resumo, competenciasComPratica, questoesDoEscopo, unidadesDoEscopo, slug, erro, STATUS, TIPOS, EXTENSOES, BLOCOS,
+  importar, criarParticular, PARTICULARES_MAX, validarUnidade, definirStatus, removerEscopo, cobertura, resumo, competenciasComPratica, questoesDoEscopo, unidadesDoEscopo, slug, erro, STATUS, TIPOS, EXTENSOES, BLOCOS,
 };
