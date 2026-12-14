@@ -1,0 +1,14 @@
+{
+  "name": "curso-reforco-plataforma",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Plataforma do curso de reforço contínuo (1º EF ao 3º EM). Sem dependências: Node 22.13+ com node:sqlite.",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "migrar": "node src/cli.js migrar",
+    "carregar": "node src/cli.js carregar",
+    "iniciar": "node src/cli.js servir",
+    "test": "node --test --test-reporter=spec test/*.test.js"
+  }
+}

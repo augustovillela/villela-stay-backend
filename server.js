@@ -36,6 +36,10 @@ fs.mkdirSync(DATA_DIR, { recursive: true });
 const app = express();
 app.disable('x-powered-by'); // não anunciar o framework (auditoria de 11/10/2026, M5)
 app.set('trust proxy', 1); // Render põe 1 proxy na frente → req.ip = IP real do cliente (não o X-Forwarded-For forjável)
+// reforce.<domínio> vai inteiro para o processo do Reforce (reforce/index.js). Antes dos leitores de corpo,
+// para o pedido ser repassado sem ter sido consumido.
+const reforce = require('./reforce');
+app.use(reforce.repassar);
 // rawBody só do webhook do WhatsApp Business do CRM: a assinatura X-Hub-Signature-256 é do corpo EXATO
 app.use(express.json({ limit: '15mb', verify: (req, res, buf) => { if (req.url && req.url.startsWith('/crm/webhook/whatsapp/')) req.rawBody = buf; } })); // 15mb p/ aceitar PDFs em base64 no upload de relatórios
 app.use(express.urlencoded({ extended: true, limit: '1mb' })); // form-urlencoded (ex.: ingestão do Make → CRM)
@@ -5577,5 +5581,15 @@ if (process.env.MANUTENCAO_OFF !== '1') {
   setInterval(rodarManutencao, 24 * 3600 * 1000).unref(); // e a cada 24h
 }
 
+// Conta de família do Reforce (acesso só por convite). A senha volta uma única vez.
+app.post('/staff/api/reforce/conta', requirePublishOrAdmin, async (req, res) => {
+  res.setHeader('Cache-Control', 'no-store');
+  // trocar a senha entrega a conta (e os dados das crianças): só com sessão de admin, nunca pela chave
+  if (req.viaChave && req.body?.novaSenha) return res.status(403).json({ erro: 'senha nova só com sessão de administrador' });
+  try { res.json({ ok: true, saida: await reforce.conta(DATA_DIR, req.body || {}) }); }
+  catch (e) { res.status(400).json({ erro: e.message }); }
+});
+app.get('/staff/api/reforce/estado', requirePublishOrAdmin, (req, res) => res.json(reforce.estado()));
+
 const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => console.log(`Backend Villela Stay rodando na porta ${PORT}`));
+app.listen(PORT, () => { console.log(`Backend Villela Stay rodando na porta ${PORT}`); reforce.iniciar(DATA_DIR); });
