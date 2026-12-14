@@ -103,7 +103,9 @@ async function cursos() {
       preco: oferta && oferta.price ? Math.round(parseFloat(oferta.price) * 100) : null,
       // curso pausado na Academy ("em breve") sai como PreOrder: a vitrine não anuncia como à venda
       ...(/PreOrder$/.test((oferta && oferta.availability) || '') ? { emBreve: true } : {}),
-      url
+      url,
+      // curso anunciado e ainda não vendido: a página mostra "Em breve" no lugar do preço
+      ...(oferta && /PreOrder$/.test(oferta.availability || '') ? { emBreve: true } : {})
     });
   }
   return fora;

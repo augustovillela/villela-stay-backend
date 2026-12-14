@@ -1,5 +1,5 @@
 {
-  "coletadoEm": "2026-12-12T04:10:56.724Z",
+  "coletadoEm": "2026-12-14T01:31:19.088Z",
   "livros": [
     {
       "slug": "bandolim-brasileiro-do-zero-ao-avancado",
@@ -430,6 +430,14 @@
       "url": "https://academia.villelastay.com.br/academy/cursos/curso-preparatorio-para-advogado-da-uniao-agu"
     },
     {
+      "slug": "curso-preparatorio-para-analista-e-tecnico-judiciario-e-oficial-de-justica-jus",
+      "titulo": "Curso Preparatório para Analista e Técnico Judiciário e Oficial de Justiça — Justiça do Trabalho (TRTs)",
+      "resumo": "Preparação pelo programa dos concursos de servidores dos TRTs (paradigma: TRT-8, Edital 1/2026; provas de referência: TRT-10, Cebraspe) para Analista Judiciário (Área Judiciária e Administrativa), Oficial de Justiça Avaliador Federal e Técnico Judiciário (Administrativa). Acesso por 1 ano.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/Pw2zWm0ZwUcS?v=UWxj025rfIEu",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/curso-preparatorio-para-analista-e-tecnico-judiciario-e-oficial-de-justica-jus"
+    },
+    {
       "slug": "curso-preparatorio-para-delegado-de-policia-civil-do-distrito-federal",
       "titulo": "Curso Preparatório para Delegado de Polícia Civil do Distrito Federal",
       "resumo": "Preparação para o concurso de Delegado de Polícia Civil do DF (PCDF): aulas ligadas aos pontos do programa de 2026, com a legislação atualizada. Não há edital novo publicado.",
@@ -478,12 +486,52 @@
       "url": "https://academia.villelastay.com.br/academy/cursos/curso-preparatorio-para-procurador-federal-pgf"
     },
     {
+      "slug": "direito-administrativo",
+      "titulo": "Direito Administrativo",
+      "resumo": "Direito Administrativo em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/QDXfT06ugC_i?v=boAs4Q1ow38-",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/direito-administrativo"
+    },
+    {
       "slug": "direito-agrario",
       "titulo": "Direito Agrário",
       "resumo": "Direito Agrário em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
       "capa": "https://academia.villelastay.com.br/academy/capa/cWcYW2DRvOvB?v=avsxxzptT3cM",
       "preco": 14900,
       "url": "https://academia.villelastay.com.br/academy/cursos/direito-agrario"
+    },
+    {
+      "slug": "direito-ambiental",
+      "titulo": "Direito Ambiental",
+      "resumo": "Direito Ambiental em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/rH0xiLKlLbwg?v=fHf6RAf6ChOq",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/direito-ambiental"
+    },
+    {
+      "slug": "direito-civil",
+      "titulo": "Direito Civil",
+      "resumo": "Direito Civil em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/D1fTFb1Raul4?v=M0LvIgFs1w9e",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/direito-civil"
+    },
+    {
+      "slug": "direito-constitucional",
+      "titulo": "Direito Constitucional",
+      "resumo": "Direito Constitucional em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/QGd7lQGUxOyn?v=k-gKysGowJ4C",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/direito-constitucional"
+    },
+    {
+      "slug": "direito-da-saude",
+      "titulo": "Direito da Saúde",
+      "resumo": "Direito da Saúde em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/uMBzOcIXvCwc?v=0N3J3YI-icl9",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/direito-da-saude"
     },
     {
       "slug": "direito-digital",
@@ -502,6 +550,14 @@
       "url": "https://academia.villelastay.com.br/academy/cursos/direito-do-consumidor"
     },
     {
+      "slug": "direito-do-trabalho",
+      "titulo": "Direito do Trabalho",
+      "resumo": "Direito do Trabalho em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/wMDLZlTEMlNT?v=LaDocuyUFc1q",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/direito-do-trabalho"
+    },
+    {
       "slug": "direito-economico",
       "titulo": "Direito Econômico",
       "resumo": "Direito Econômico em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
@@ -516,6 +572,14 @@
       "capa": "https://academia.villelastay.com.br/academy/capa/viehT6Hu_gYN?v=trljLamJD4CA",
       "preco": 14900,
       "url": "https://academia.villelastay.com.br/academy/cursos/direito-eleitoral"
+    },
+    {
+      "slug": "direito-empresarial",
+      "titulo": "Direito Empresarial",
+      "resumo": "Direito Empresarial em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/wyRcWWOAnUHc?v=mcgsTLYnfqlk",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/direito-empresarial"
     },
     {
       "slug": "direito-esportivo",
@@ -542,12 +606,36 @@
       "url": "https://academia.villelastay.com.br/academy/cursos/direito-institucional"
     },
     {
+      "slug": "direito-internacional",
+      "titulo": "Direito Internacional",
+      "resumo": "Direito Internacional em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/0a8nzhT_UT6d?v=arqV3VzJW9fZ",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/direito-internacional"
+    },
+    {
       "slug": "direito-notarial-e-registral",
       "titulo": "Direito Notarial e Registral",
       "resumo": "Direito Notarial e Registral em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
       "capa": "https://academia.villelastay.com.br/academy/capa/hto-BwI93fMt?v=TzwYywy36Rrp",
       "preco": 14900,
       "url": "https://academia.villelastay.com.br/academy/cursos/direito-notarial-e-registral"
+    },
+    {
+      "slug": "direito-penal",
+      "titulo": "Direito Penal",
+      "resumo": "Direito Penal em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/CO9403tQmkPP?v=VtPs29tlSlI_",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/direito-penal"
+    },
+    {
+      "slug": "direito-penal-militar-e-processo-penal-militar",
+      "titulo": "Direito Penal Militar e Processo Penal Militar",
+      "resumo": "Direito Penal Militar e Processo Penal Militar em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/4h7FVee3Bq-G?v=YHKxAqQ2rGdi",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/direito-penal-militar-e-processo-penal-militar"
     },
     {
       "slug": "direito-portuario-e-maritimo",
@@ -558,12 +646,44 @@
       "url": "https://academia.villelastay.com.br/academy/cursos/direito-portuario-e-maritimo"
     },
     {
+      "slug": "direito-previdenciario",
+      "titulo": "Direito Previdenciário",
+      "resumo": "Direito Previdenciário em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/Nvwu204lMw5V?v=J7pMbU6XhRjn",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/direito-previdenciario"
+    },
+    {
+      "slug": "direito-processual-civil",
+      "titulo": "Direito Processual Civil",
+      "resumo": "Direito Processual Civil em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/ntQAvXRJKqbf?v=O6Tuv0zY14nS",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/direito-processual-civil"
+    },
+    {
       "slug": "direito-processual-do-trabalho",
       "titulo": "Direito Processual do Trabalho",
       "resumo": "Direito Processual do Trabalho em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
       "capa": "https://academia.villelastay.com.br/academy/capa/1bSKvjLjVXiu?v=PSujkz1zjc0u",
       "preco": 14900,
       "url": "https://academia.villelastay.com.br/academy/cursos/direito-processual-do-trabalho"
+    },
+    {
+      "slug": "direito-processual-penal",
+      "titulo": "Direito Processual Penal",
+      "resumo": "Direito Processual Penal em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/x1XcPgYwDQ7n?v=Mj34w-s_9uTY",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/direito-processual-penal"
+    },
+    {
+      "slug": "direito-tributario",
+      "titulo": "Direito Tributário",
+      "resumo": "Direito Tributário em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/Ojvgs9cyO5d-?v=iL6MOLYT5mGj",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/direito-tributario"
     },
     {
       "slug": "direito-urbanistico-e-imobiliario",
@@ -588,6 +708,14 @@
       "capa": "https://academia.villelastay.com.br/academy/capa/3gRAqdbmmHAF?v=xQvHTrCbSn-f",
       "preco": 14900,
       "url": "https://academia.villelastay.com.br/academy/cursos/estatuto-da-crianca-e-do-adolescente-eca"
+    },
+    {
+      "slug": "formas-consensuais-de-solucao-de-conflitos",
+      "titulo": "Formas Consensuais de Solução de Conflitos",
+      "resumo": "Formas Consensuais de Solução de Conflitos em capítulos, com aulas ativas, mapa mental, questões, cards e prova oral.",
+      "capa": "https://academia.villelastay.com.br/academy/capa/JqXjXHHbzXnO?v=AjQ2MI46FO3k",
+      "preco": 14900,
+      "url": "https://academia.villelastay.com.br/academy/cursos/formas-consensuais-de-solucao-de-conflitos"
     },
     {
       "slug": "teoria-do-direito",
@@ -675,6 +803,7 @@
       "resumo": "Curso para quem quer aprender música de verdade e não sabe por onde começar — ou acha que 'não tem ouvido'. 36 aulas curtas (cerca de 100 minutos de vídeo ao todo) e 26 exercícios corrigidos, sem instrumento obrigatório: voz e palmas bastam. O vídeo explica; o treino acontece no exercício, que a pla",
       "capa": "https://academia.villelastay.com.br/academy/capa/GuKBM6sZNPRv?v=_nbF-oheBTqB",
       "preco": 9700,
+      "emBreve": true,
       "url": "https://academia.villelastay.com.br/academy/cursos/ouvido-de-musico-a-base-que-serve-para-qualquer-instrumento"
     },
     {
@@ -872,7 +1001,7 @@
     {
       "slug": "reforce",
       "titulo": "Reforce",
-      "resumo": "Em construção. Conteúdo ainda sem revisão humana.",
+      "resumo": "Reforço escolar contínuo do 1º ano do Fundamental ao 3º ano do Médio.",
       "capa": "https://academia.villelastay.com.br/academy/capa/CHm0ZOMIlbIF?v=29OTDjWO7cqu",
       "preco": 24900,
       "url": "https://academia.villelastay.com.br/academy/cursos/reforce"
