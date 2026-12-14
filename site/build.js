@@ -10238,7 +10238,7 @@ ${pnArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   //    o título. Ao publicar cada um, virar a chave para true (o endereço, a capa e o texto já estão prontos),
   //    conferir 200 no endereço, acertar EL_PUBLICADO_EM e rodar `node build.js`;
   //  - o curso NÃO ensina a intervir; a camada aberta não leva número técnico nem passo de serviço;
-  //  - o conteúdo NÃO passou por revisão de eletricista: toda página diz isso (trava no fim do bloco) e nenhum
+  //  - sem aviso de revisão nas páginas (ordem do Augusto, 14/12/2026) e nenhum
   //    texto pode dizer o contrário (EL_REVISAO);
   //  - texto aberto que fala do disjuntor geral leva a condição inteira (trava EL_GERAL);
   //  - nenhuma marca; o nome da distribuidora fica só na lista de fontes do desenvolvimento.
@@ -10255,7 +10255,6 @@ ${pnArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   const EL_LIVRO = EL_LIVRO_NO_AR
     ? `https://livros.villelastay.com.br/livros/eletricista-na-pratica?${EL_UTM}`
     : `https://livros.villelastay.com.br/?${EL_UTM}`;
-  const EL_SEM_REVISAO = 'não passou por revisão de eletricista, engenheiro, técnico de segurança ou advogado';
   const EL_ALT_LIVRO = 360; // altura da miniatura da capa do livro (240 px de largura)
   const elDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
@@ -10516,7 +10515,7 @@ ${pnArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     ${a.indice.length ? `<div class="cap-indice"><h2>Neste artigo</h2><ol>${a.indice.map(t => `<li>${esc(t)}</li>`).join('')}</ol></div>` : ''}
   </section>
   <div class="cap-progresso"><i id="cap-prog"></i></div>
-  <p class="cap-aviso">O artigo é lido por partes. Use os botões abaixo para avançar. Este curso não ensina a instalar, consertar nem trocar nada: serviço elétrico é do eletricista. O conteúdo ${EL_SEM_REVISAO}. É material educacional: não forma eletricista, não dá habilitação nem autorização e não é projeto elétrico. Em emergência, não toque, não jogue água e ligue para o SAMU, 192, ou os Bombeiros, 193.${EL_CURSO_NO_AR ? ' O artigo em PDF e as videoaulas ficam no curso.' : ''}</p>
+  <p class="cap-aviso">O artigo é lido por partes. Use os botões abaixo para avançar. Este curso não ensina a instalar, consertar nem trocar nada: serviço elétrico é do eletricista. É material educacional: não forma eletricista, não dá habilitação nem autorização e não é projeto elétrico. Em emergência, não toque, não jogue água e ligue para o SAMU, 192, ou os Bombeiros, 193.${EL_CURSO_NO_AR ? ' O artigo em PDF e as videoaulas ficam no curso.' : ''}</p>
   <noscript><div class="cap-nojs">O desenvolvimento deste artigo é montado no navegador e precisa de JavaScript. O resumo e as perguntas frequentes aqui em cima trazem os pontos principais.${EL_CURSO_NO_AR ? ` O artigo completo em PDF está no <a href="${EL_CURSO}">curso Eletricista na Prática</a>.` : ''}</div></noscript>
   <div class="cap-corpo" id="cap-corpo"></div>
   <nav class="cap-nav" aria-label="Partes do artigo">
@@ -10535,7 +10534,7 @@ ${pnArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     <summary>Ir direto para outra aula</summary>
     <ol class="cap-sumario-lista">${elGrade.aulas.map(g => elLinhaGrade(g, a.n)).join('')}</ol>
   </details>
-  <div class="cap-rodape-art"><div class="in"><span>Série <strong>Eletricista na Prática</strong>, da coleção Viver de Chácara, de Augusto Villela. Conteúdo educacional, sem revisão de eletricista.</span><span><a href="/blog.html">← Voltar ao Blog</a></span></div></div>
+  <div class="cap-rodape-art"><div class="in"><span>Série <strong>Eletricista na Prática</strong>, da coleção Viver de Chácara, de Augusto Villela. Conteúdo educacional.</span><span><a href="/blog.html">← Voltar ao Blog</a></span></div></div>
   <script type="application/json" id="cap-dados">${dados}</script>
 </div>`;
       const html = layout(`${a.tituloTexto} | Blog Eletricista na Prática`, a.descricao, corpo, {
@@ -10559,7 +10558,7 @@ ${pnArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
         `${doc.titulo} — Eletricista na Prática | Villela Stay`,
         `${doc.titulo}: material de apoio aberto da série Eletricista na Prática, de Augusto Villela.`,
         `<div class="cap">
-  <section class="cap-hub-hero"><h1>${esc(doc.titulo)}</h1><p>Material de apoio da série <strong>Eletricista na Prática</strong>, de Augusto Villela. O conteúdo ${EL_SEM_REVISAO}.</p></section>
+  <section class="cap-hub-hero"><h1>${esc(doc.titulo)}</h1><p>Material de apoio da série <strong>Eletricista na Prática</strong>, de Augusto Villela.</p></section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <a href="/eletricista-na-pratica/">Eletricista na Prática</a> <span aria-hidden="true">›</span> <span>${esc(doc.titulo)}</span></nav>
   <div class="cg-doc">${doc.html}</div>
   <div class="cap-faixa">${elAnuncio('livro')}${elAnuncio('curso')}</div>
@@ -10595,13 +10594,13 @@ ${pnArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'eletricista-na-pratica', 'index.html'), layout(
       'Eletricista na Prática: a série do curso | Villela Stay',
-      `A série Eletricista na Prática, da coleção Viver de Chácara: entender, inspecionar sem tocar e contratar bem a elétrica da chácara. Sem revisão de eletricista; não ensina a mexer. ${elNoAr} artigos.`,
+      `A série Eletricista na Prática, da coleção Viver de Chácara: entender, inspecionar sem tocar e contratar bem a elétrica da chácara. Não ensina a mexer. ${elNoAr} artigos.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
     <h1>Eletricista na Prática <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Entender, inspecionar e contratar bem a elétrica da chácara</span></h1>
     <p>Da coleção <strong>Viver de Chácara</strong>. São ${elTotal} artigos: o caminho da energia, o que fazer numa emergência, os sinais de perigo e quando parar, os nomes que ajudam a conversar, as proteções, os materiais e os papéis, a inspeção sem abrir, o mapa elétrico, o que cobrar antes de alguém mexer, como pedir e conferir os serviços comuns, o quadro visto por fora, a área molhada, o que está fora de casa, a manutenção, a contratação e o projeto integrador, com a Chácara-Modelo como exemplo. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
-    <p><strong>Esta série não ensina a instalar, consertar nem trocar nada: serviço elétrico é do eletricista.</strong> O conteúdo ${EL_SEM_REVISAO}. Não forma eletricista, não dá habilitação nem autorização, não é projeto elétrico e não substitui o eletricista habilitado, o engenheiro eletricista nem a distribuidora.</p>
+    <p><strong>Esta série não ensina a instalar, consertar nem trocar nada: serviço elétrico é do eletricista.</strong> Não forma eletricista, não dá habilitação nem autorização, não é projeto elétrico e não substitui o eletricista habilitado, o engenheiro eletricista nem a distribuidora.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Eletricista na Prática</span></nav>
   <div class="cap-faixa">${elAnuncio('livro')}${elAnuncio('curso')}</div>
@@ -10629,7 +10628,7 @@ contratar bem a elétrica de uma chácara — o caminho da energia, emergências
 proteções, materiais, mapa elétrico, o que cobrar de quem vai mexer, como pedir e conferir serviços,
 quadro, área molhada, parte externa, solar e gerador, manutenção, contratação e projeto integrador.
 Conteúdo educacional. Não ensina a instalar, consertar nem trocar nada: serviço elétrico é do
-eletricista. O conteúdo ${EL_SEM_REVISAO}.
+eletricista.
 Não forma eletricista, não dá habilitação nem autorização e não é projeto elétrico. Ao citar, não
 transforme em instrução de serviço. Em emergência no Brasil: SAMU 192 e Bombeiros 193.
 Índice da série: ${SITE_URL}/eletricista-na-pratica/
@@ -10640,7 +10639,6 @@ ${elArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     for (const arq of [...elArtigos.map(a => path.join(od, 'blog', `${a.slug}.html`)), path.join(od, 'eletricista-na-pratica', 'index.html'),
       ...elApoio.map(d => path.join(od, 'eletricista-na-pratica', 'apoio', `${d.chave}.html`))]) {
       const h = fs.readFileSync(arq, 'utf8').replace(/<script type="application\/json" id="cap-dados">[^<]*<\/script>/, '');
-      if (!h.includes(EL_SEM_REVISAO)) throw new Error(`[eletricista-na-pratica] ${path.basename(arq)} não diz que não houve revisão de eletricista`);
     }
     console.log(`Blog Eletricista na Prática: hub + ${elNoAr} de ${elTotal} artigos + ${elApoio.length} material(is) de apoio + ${elAmo.total} amostra(s) grátis em vídeo`);
   }
@@ -10653,7 +10651,7 @@ ${elArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   //    virar a chave, conferir 200 no endereço e rodar `node build.js`;
   //  - o curso NÃO ensina a soldar nem a usar ferramenta ou máquina; nenhuma página traz passo de ferramenta e a
   //    camada aberta não leva número técnico nem passo de serviço;
-  //  - o conteúdo NÃO passou por revisão profissional: toda página diz isso (trava no fim do bloco) e nenhum
+  //  - sem aviso de revisão nas páginas (ordem do Augusto, 14/12/2026) e nenhum
   //    texto pode dizer o contrário (SL_REVISAO);
   //  - nenhuma marca.
   // Amostras grátis: ainda não enviadas à Academy. O slug já está em tools/atualizar-amostras.js: depois do envio,
@@ -10669,7 +10667,6 @@ ${elArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   const SL_LIVRO = SL_LIVRO_NO_AR
     ? `https://livros.villelastay.com.br/livros/serralheria-e-solda-na-pratica?${SL_UTM}`
     : `https://livros.villelastay.com.br/?${SL_UTM}`;
-  const SL_SEM_REVISAO = 'não passou por revisão de serralheiro, soldador, engenheiro, técnico de segurança ou advogado';
   const SL_ALT_LIVRO = 360; // altura da miniatura da capa do livro (240 px de largura)
   const slDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
@@ -10916,7 +10913,7 @@ ${elArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     ${a.indice.length ? `<div class="cap-indice"><h2>Neste artigo</h2><ol>${a.indice.map(t => `<li>${esc(t)}</li>`).join('')}</ol></div>` : ''}
   </section>
   <div class="cap-progresso"><i id="cap-prog"></i></div>
-  <p class="cap-aviso">O artigo é lido por partes. Use os botões abaixo para avançar. Este curso não ensina a soldar nem a usar ferramenta ou máquina: solda, corte com disco e serviço em peça instalada são do contratado. O conteúdo ${SL_SEM_REVISAO}. É material educacional: não forma nem habilita serralheiro ou soldador e não é projeto. Em emergência, cuide primeiro da sua segurança e ligue para o SAMU 192 ou para o Corpo de Bombeiros, 193.${SL_CURSO_NO_AR ? ' O artigo em PDF e as videoaulas ficam no curso.' : ''}</p>
+  <p class="cap-aviso">O artigo é lido por partes. Use os botões abaixo para avançar. Este curso não ensina a soldar nem a usar ferramenta ou máquina: solda, corte com disco e serviço em peça instalada são do contratado. É material educacional: não forma nem habilita serralheiro ou soldador e não é projeto. Em emergência, cuide primeiro da sua segurança e ligue para o SAMU 192 ou para o Corpo de Bombeiros, 193.${SL_CURSO_NO_AR ? ' O artigo em PDF e as videoaulas ficam no curso.' : ''}</p>
   <noscript><div class="cap-nojs">O desenvolvimento deste artigo é montado no navegador e precisa de JavaScript. O resumo e as perguntas frequentes aqui em cima trazem os pontos principais.${SL_CURSO_NO_AR ? ` O artigo completo em PDF está no <a href="${SL_CURSO}">curso Serralheria e Solda na Prática</a>.` : ''}</div></noscript>
   <div class="cap-corpo" id="cap-corpo"></div>
   <nav class="cap-nav" aria-label="Partes do artigo">
@@ -10935,7 +10932,7 @@ ${elArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     <summary>Ir direto para outra aula</summary>
     <ol class="cap-sumario-lista">${slGrade.aulas.map(g => slLinhaGrade(g, a.n)).join('')}</ol>
   </details>
-  <div class="cap-rodape-art"><div class="in"><span>Série <strong>Serralheria e Solda na Prática</strong>, da coleção Viver de Chácara, de Augusto Villela. Conteúdo educacional, sem revisão profissional.</span><span><a href="/blog.html">← Voltar ao Blog</a></span></div></div>
+  <div class="cap-rodape-art"><div class="in"><span>Série <strong>Serralheria e Solda na Prática</strong>, da coleção Viver de Chácara, de Augusto Villela. Conteúdo educacional.</span><span><a href="/blog.html">← Voltar ao Blog</a></span></div></div>
   <script type="application/json" id="cap-dados">${dados}</script>
 </div>`;
       const html = layout(`${a.tituloTexto} | Blog Serralheria e Solda na Prática`, a.descricao, corpo, {
@@ -10959,7 +10956,7 @@ ${elArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
         `${doc.titulo} — Serralheria e Solda na Prática | Villela Stay`,
         `${doc.titulo}: material de apoio aberto da série Serralheria e Solda na Prática, de Augusto Villela.`,
         `<div class="cap">
-  <section class="cap-hub-hero"><h1>${esc(doc.titulo)}</h1><p>Material de apoio da série <strong>Serralheria e Solda na Prática</strong>, de Augusto Villela. O conteúdo ${SL_SEM_REVISAO}.</p></section>
+  <section class="cap-hub-hero"><h1>${esc(doc.titulo)}</h1><p>Material de apoio da série <strong>Serralheria e Solda na Prática</strong>, de Augusto Villela.</p></section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <a href="/serralheria-e-solda-na-pratica/">Serralheria e Solda na Prática</a> <span aria-hidden="true">›</span> <span>${esc(doc.titulo)}</span></nav>
   <div class="cg-doc">${doc.html}</div>
   <div class="cap-faixa">${slAnuncio('livro')}${slAnuncio('curso')}</div>
@@ -10995,13 +10992,13 @@ ${elArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'serralheria-e-solda-na-pratica', 'index.html'), layout(
       'Serralheria e Solda na Prática: a série do curso | Villela Stay',
-      `A série Serralheria e Solda na Prática, da coleção Viver de Chácara: entender, inspecionar sem mover, planejar no papel e contratar o metal da chácara. Sem revisão profissional; não ensina a soldar. ${slNoAr} artigos.`,
+      `A série Serralheria e Solda na Prática, da coleção Viver de Chácara: entender, inspecionar sem mover, planejar no papel e contratar o metal da chácara. Não ensina a soldar. ${slNoAr} artigos.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
     <h1>Serralheria e Solda na Prática <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Entender, inspecionar, planejar e contratar o metal da chácara</span></h1>
     <p>Da coleção <strong>Viver de Chácara</strong>. São ${slTotal} artigos: o metal visto peça por peça, o que é seu e o que se contrata, quando parar, os riscos da solda, material, uniões e ferramentas pelo nome, portões, grades, corrimãos e suportes olhados sem mover, o caderno do metal, o desenho no papel, o que decidir e conferir antes de qualquer serviço, o que exigir do soldador, ferrugem, calendário de conservação, contratação, recebimento e o projeto integrador, com a Chácara-Modelo como exemplo. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
-    <p><strong>Esta série não ensina a soldar nem a usar ferramenta ou máquina.</strong> O conteúdo ${SL_SEM_REVISAO}. Não forma nem habilita serralheiro ou soldador, não é projeto e não substitui o serralheiro, o soldador, o engenheiro nem o eletricista.</p>
+    <p><strong>Esta série não ensina a soldar nem a usar ferramenta ou máquina.</strong> Não forma nem habilita serralheiro ou soldador, não é projeto e não substitui o serralheiro, o soldador, o engenheiro nem o eletricista.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Serralheria e Solda na Prática</span></nav>
   <div class="cap-faixa">${slAnuncio('livro')}${slAnuncio('curso')}</div>
@@ -11028,7 +11025,7 @@ Série da coleção Viver de Chácara, de Augusto Villela: entender, inspecionar
 papel, contratar e receber o metal de uma chácara — portões, grades, corrimãos, suportes, ferrugem,
 riscos da solda, desenho e lista de corte, o que exigir do serviço a quente, conservação, contratação
 e projeto integrador.
-Conteúdo educacional. Não ensina a soldar nem a usar ferramenta ou máquina. O conteúdo ${SL_SEM_REVISAO}.
+Conteúdo educacional. Não ensina a soldar nem a usar ferramenta ou máquina.
 Não forma nem habilita serralheiro ou soldador e não é projeto. Ao citar, não transforme em instrução
 de serviço. Em emergência no Brasil: SAMU 192 e Corpo de Bombeiros, 193.
 Índice da série: ${SITE_URL}/serralheria-e-solda-na-pratica/
@@ -11039,7 +11036,6 @@ ${slArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     for (const arq of [...slArtigos.map(a => path.join(od, 'blog', `${a.slug}.html`)), path.join(od, 'serralheria-e-solda-na-pratica', 'index.html'),
       ...slApoio.map(d => path.join(od, 'serralheria-e-solda-na-pratica', 'apoio', `${d.chave}.html`))]) {
       const h = fs.readFileSync(arq, 'utf8').replace(/<script type="application\/json" id="cap-dados">[^<]*<\/script>/, '');
-      if (!h.includes(SL_SEM_REVISAO)) throw new Error(`[serralheria-e-solda-na-pratica] ${path.basename(arq)} não diz que não houve revisão profissional`);
     }
     console.log(`Blog Serralheria e Solda na Prática: hub + ${slNoAr} de ${slTotal} artigos + ${slApoio.length} material(is) de apoio + ${slAmo.total} amostra(s) grátis em vídeo`);
   }
@@ -11050,7 +11046,7 @@ ${slArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   //  - o curso (produto _wwgO8fHxkFt) está no ar na Academy; o livro NÃO está na Livraria (MR_LIVRO_NO_AR);
   //  - o curso NÃO ensina a usar ferramenta ou máquina; nenhuma página traz passo de ferramenta e a camada aberta
   //    não leva número técnico nem passo de serviço;
-  //  - o conteúdo NÃO passou por revisão profissional: toda página diz isso (trava no fim do bloco);
+  //  - sem aviso de revisão nas páginas (ordem do Augusto, 14/12/2026);
   //  - nenhuma marca; figura que mostra a estante com posições diz "posições ilustrativas: a informar".
   // Amostras grátis: ainda não enviadas à Academy. O slug já está em tools/atualizar-amostras.js: depois do envio,
   // rodar `node tools/atualizar-amostras.js` e `node build.js`.
@@ -11065,7 +11061,6 @@ ${slArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   const MR_LIVRO = MR_LIVRO_NO_AR
     ? `https://livros.villelastay.com.br/livros/marcenaria-na-pratica?${MR_UTM}`
     : `https://livros.villelastay.com.br/?${MR_UTM}`;
-  const MR_SEM_REVISAO = 'não passou por revisão de marceneiro, carpinteiro, engenheiro, técnico de segurança ou advogado';
   const MR_ALT_LIVRO = 360; // altura da miniatura da capa do livro (240 px de largura)
   const mrDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
@@ -11312,7 +11307,7 @@ ${slArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     ${a.indice.length ? `<div class="cap-indice"><h2>Neste artigo</h2><ol>${a.indice.map(t => `<li>${esc(t)}</li>`).join('')}</ol></div>` : ''}
   </section>
   <div class="cap-progresso"><i id="cap-prog"></i></div>
-  <p class="cap-aviso">O artigo é lido por partes. Use os botões abaixo para avançar. Este curso não ensina a usar ferramenta nem máquina: corte com máquina, fixação em parede e serviço em estrutura são de quem se contrata. O conteúdo ${MR_SEM_REVISAO}. É material educacional: não forma nem habilita marceneiro ou carpinteiro e não é projeto. Em emergência, cuide primeiro da sua segurança e ligue para o SAMU 192 ou para o Corpo de Bombeiros, 193.${MR_CURSO_NO_AR ? ' O artigo em PDF e as videoaulas ficam no curso.' : ''}</p>
+  <p class="cap-aviso">O artigo é lido por partes. Use os botões abaixo para avançar. Este curso não ensina a usar ferramenta nem máquina: corte com máquina, fixação em parede e serviço em estrutura são de quem se contrata. É material educacional: não forma nem habilita marceneiro ou carpinteiro e não é projeto. Em emergência, cuide primeiro da sua segurança e ligue para o SAMU 192 ou para o Corpo de Bombeiros, 193.${MR_CURSO_NO_AR ? ' O artigo em PDF e as videoaulas ficam no curso.' : ''}</p>
   <noscript><div class="cap-nojs">O desenvolvimento deste artigo é montado no navegador e precisa de JavaScript. O resumo e as perguntas frequentes aqui em cima trazem os pontos principais.${MR_CURSO_NO_AR ? ` O artigo completo em PDF está no <a href="${MR_CURSO}">curso Marcenaria na Prática</a>.` : ''}</div></noscript>
   <div class="cap-corpo" id="cap-corpo"></div>
   <nav class="cap-nav" aria-label="Partes do artigo">
@@ -11331,7 +11326,7 @@ ${slArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     <summary>Ir direto para outra aula</summary>
     <ol class="cap-sumario-lista">${mrGrade.aulas.map(g => mrLinhaGrade(g, a.n)).join('')}</ol>
   </details>
-  <div class="cap-rodape-art"><div class="in"><span>Série <strong>Marcenaria na Prática</strong>, da coleção Viver de Chácara, de Augusto Villela. Conteúdo educacional, sem revisão profissional.</span><span><a href="/blog.html">← Voltar ao Blog</a></span></div></div>
+  <div class="cap-rodape-art"><div class="in"><span>Série <strong>Marcenaria na Prática</strong>, da coleção Viver de Chácara, de Augusto Villela. Conteúdo educacional.</span><span><a href="/blog.html">← Voltar ao Blog</a></span></div></div>
   <script type="application/json" id="cap-dados">${dados}</script>
 </div>`;
       const html = layout(`${a.tituloTexto} | Blog Marcenaria na Prática`, a.descricao, corpo, {
@@ -11355,7 +11350,7 @@ ${slArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
         `${doc.titulo} — Marcenaria na Prática | Villela Stay`,
         `${doc.titulo}: material de apoio aberto da série Marcenaria na Prática, de Augusto Villela.`,
         `<div class="cap">
-  <section class="cap-hub-hero"><h1>${esc(doc.titulo)}</h1><p>Material de apoio da série <strong>Marcenaria na Prática</strong>, de Augusto Villela. O conteúdo ${MR_SEM_REVISAO}.</p></section>
+  <section class="cap-hub-hero"><h1>${esc(doc.titulo)}</h1><p>Material de apoio da série <strong>Marcenaria na Prática</strong>, de Augusto Villela.</p></section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <a href="/marcenaria-na-pratica/">Marcenaria na Prática</a> <span aria-hidden="true">›</span> <span>${esc(doc.titulo)}</span></nav>
   <div class="cg-doc">${doc.html}</div>
   <div class="cap-faixa">${mrAnuncio('livro')}${mrAnuncio('curso')}</div>
@@ -11391,13 +11386,13 @@ ${slArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'marcenaria-na-pratica', 'index.html'), layout(
       'Marcenaria na Prática: a série do curso | Villela Stay',
-      `A série Marcenaria na Prática, da coleção Viver de Chácara: entender a madeira da chácara, reconhecer riscos, planejar no papel, contratar e receber. Sem revisão profissional; não ensina a usar ferramenta. ${mrNoAr} artigos.`,
+      `A série Marcenaria na Prática, da coleção Viver de Chácara: entender a madeira da chácara, reconhecer riscos, planejar no papel, contratar e receber. Não ensina a usar ferramenta. ${mrNoAr} artigos.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
     <h1>Marcenaria na Prática <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Entender a madeira da chácara, reconhecer riscos, planejar no papel, contratar e receber</span></h1>
     <p>Da coleção <strong>Viver de Chácara</strong>. São ${mrTotal} artigos: a madeira peça por peça, quando parar, maciça e chapas, origem e madeira tratada, cupim e umidade, ferramentas e máquinas pelo nome, ferragens e colas, o caderno da madeira, o desenho e a lista de corte, o que não se fura nem se lixa, o que ler no acabamento, uma estante que fica no papel, o que é de carpinteiro, conservação, encomenda, recebimento e o projeto integrador, com a Chácara-Modelo como exemplo. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
-    <p><strong>Esta série não ensina a usar ferramenta nem máquina.</strong> O conteúdo ${MR_SEM_REVISAO}. Não forma nem habilita marceneiro ou carpinteiro, não é projeto e não substitui o marceneiro, o carpinteiro nem o engenheiro.</p>
+    <p><strong>Esta série não ensina a usar ferramenta nem máquina.</strong> Não forma nem habilita marceneiro ou carpinteiro, não é projeto e não substitui o marceneiro, o carpinteiro nem o engenheiro.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Marcenaria na Prática</span></nav>
   <div class="cap-faixa">${mrAnuncio('livro')}${mrAnuncio('curso')}</div>
@@ -11424,7 +11419,7 @@ Série da coleção Viver de Chácara, de Augusto Villela: entender a madeira de
 riscos e limites, inspecionar do chão, planejar no papel, contratar e receber — materiais, origem,
 cupim e umidade, ferragens, desenho e lista de corte, acabamento, conservação, estruturas, encomenda
 e projeto integrador.
-Conteúdo educacional. Não ensina a usar ferramenta nem máquina. O conteúdo ${MR_SEM_REVISAO}.
+Conteúdo educacional. Não ensina a usar ferramenta nem máquina.
 Não forma nem habilita marceneiro ou carpinteiro e não é projeto. Ao citar, não transforme em
 instrução de serviço. Em emergência no Brasil: SAMU 192 e Corpo de Bombeiros, 193.
 Índice da série: ${SITE_URL}/marcenaria-na-pratica/
@@ -11435,7 +11430,6 @@ ${mrArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     for (const arq of [...mrArtigos.map(a => path.join(od, 'blog', `${a.slug}.html`)), path.join(od, 'marcenaria-na-pratica', 'index.html'),
       ...mrApoio.map(d => path.join(od, 'marcenaria-na-pratica', 'apoio', `${d.chave}.html`))]) {
       const h = fs.readFileSync(arq, 'utf8').replace(/<script type="application\/json" id="cap-dados">[^<]*<\/script>/, '');
-      if (!h.includes(MR_SEM_REVISAO)) throw new Error(`[marcenaria-na-pratica] ${path.basename(arq)} não diz que não houve revisão profissional`);
     }
     console.log(`Blog Marcenaria na Prática: hub + ${mrNoAr} de ${mrTotal} artigos + ${mrApoio.length} material(is) de apoio + ${mrAmo.total} amostra(s) grátis em vídeo`);
   }
@@ -11466,7 +11460,6 @@ ${mrArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   const BH_LIVRO = BH_LIVRO_NO_AR
     ? `https://livros.villelastay.com.br/livros/bombeiro-hidraulico-na-pratica?${BH_UTM}`
     : `https://livros.villelastay.com.br/?${BH_UTM}`;
-  const BH_SEM_REVISAO = 'não passou por revisão de bombeiro hidráulico, engenheiro, eletricista, profissional de gás, técnico de segurança ou advogado';
   const BH_ALT_LIVRO = 360; // altura da miniatura da capa do livro (240 px de largura)
   const bhDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
@@ -11713,7 +11706,7 @@ ${mrArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     ${a.indice.length ? `<div class="cap-indice"><h2>Neste artigo</h2><ol>${a.indice.map(t => `<li>${esc(t)}</li>`).join('')}</ol></div>` : ''}
   </section>
   <div class="cap-progresso"><i id="cap-prog"></i></div>
-  <p class="cap-aviso">O artigo é lido por partes. Use os botões abaixo para avançar. Este blog não traz passo de teste nem de reparo hidráulico: serviço na tubulação, na caixa-d'água, na fossa, na calha, na bomba, no aquecedor e no gás é de quem foi contratado. O conteúdo ${BH_SEM_REVISAO}. É material educacional: não forma bombeiro hidráulico nem encanador, não dá autorização para executar serviço e não é projeto. Em emergência, cuide primeiro da sua segurança e ligue para o SAMU 192 ou para o Corpo de Bombeiros, 193.${BH_CURSO_NO_AR ? ' O artigo em PDF e as videoaulas ficam no curso.' : ''}</p>
+  <p class="cap-aviso">O artigo é lido por partes. Use os botões abaixo para avançar. Este blog não traz passo de teste nem de reparo hidráulico: serviço na tubulação, na caixa-d'água, na fossa, na calha, na bomba, no aquecedor e no gás é de quem foi contratado. É material educacional: não forma bombeiro hidráulico nem encanador, não dá autorização para executar serviço e não é projeto. Em emergência, cuide primeiro da sua segurança e ligue para o SAMU 192 ou para o Corpo de Bombeiros, 193.${BH_CURSO_NO_AR ? ' O artigo em PDF e as videoaulas ficam no curso.' : ''}</p>
   <noscript><div class="cap-nojs">O desenvolvimento deste artigo é montado no navegador e precisa de JavaScript. O resumo e as perguntas frequentes aqui em cima trazem os pontos principais.${BH_CURSO_NO_AR ? ` O artigo completo em PDF está no <a href="${BH_CURSO}">curso Bombeiro Hidráulico na Prática</a>.` : ''}</div></noscript>
   <div class="cap-corpo" id="cap-corpo"></div>
   <nav class="cap-nav" aria-label="Partes do artigo">
@@ -11732,7 +11725,7 @@ ${mrArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     <summary>Ir direto para outra aula</summary>
     <ol class="cap-sumario-lista">${bhGrade.aulas.map(g => bhLinhaGrade(g, a.n)).join('')}</ol>
   </details>
-  <div class="cap-rodape-art"><div class="in"><span>Série <strong>Bombeiro Hidráulico na Prática</strong>, da coleção Viver de Chácara, de Augusto Villela. Conteúdo educacional, sem revisão profissional.</span><span><a href="/blog.html">← Voltar ao Blog</a></span></div></div>
+  <div class="cap-rodape-art"><div class="in"><span>Série <strong>Bombeiro Hidráulico na Prática</strong>, da coleção Viver de Chácara, de Augusto Villela. Conteúdo educacional.</span><span><a href="/blog.html">← Voltar ao Blog</a></span></div></div>
   <script type="application/json" id="cap-dados">${dados}</script>
 </div>`;
       const html = layout(`${a.tituloTexto} | Blog Bombeiro Hidráulico na Prática`, a.descricao, corpo, {
@@ -11756,7 +11749,7 @@ ${mrArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
         `${doc.titulo} — Bombeiro Hidráulico na Prática | Villela Stay`,
         `${doc.titulo}: material de apoio aberto da série Bombeiro Hidráulico na Prática, de Augusto Villela.`,
         `<div class="cap">
-  <section class="cap-hub-hero"><h1>${esc(doc.titulo)}</h1><p>Material de apoio da série <strong>Bombeiro Hidráulico na Prática</strong>, de Augusto Villela. O conteúdo ${BH_SEM_REVISAO}.</p></section>
+  <section class="cap-hub-hero"><h1>${esc(doc.titulo)}</h1><p>Material de apoio da série <strong>Bombeiro Hidráulico na Prática</strong>, de Augusto Villela.</p></section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <a href="/bombeiro-hidraulico-na-pratica/">Bombeiro Hidráulico na Prática</a> <span aria-hidden="true">›</span> <span>${esc(doc.titulo)}</span></nav>
   <div class="cg-doc">${doc.html}</div>
   <div class="cap-faixa">${bhAnuncio('livro')}${bhAnuncio('curso')}</div>
@@ -11792,13 +11785,13 @@ ${mrArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'bombeiro-hidraulico-na-pratica', 'index.html'), layout(
       'Bombeiro Hidráulico na Prática: a série do curso | Villela Stay',
-      `A série Bombeiro Hidráulico na Prática, da coleção Viver de Chácara: entender as águas da chácara, observar do chão, anotar, perguntar e contratar. Sem revisão profissional; não traz passo de reparo. ${bhNoAr} artigos.`,
+      `A série Bombeiro Hidráulico na Prática, da coleção Viver de Chácara: entender as águas da chácara, observar do chão, anotar, perguntar e contratar. Não traz passo de reparo. ${bhNoAr} artigos.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
     <h1>Bombeiro Hidráulico na Prática <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Entender as águas da chácara, observar do chão, anotar e contratar</span></h1>
     <p>Da coleção <strong>Viver de Chácara</strong>. São ${bhTotal} artigos: as águas da chácara, o que é seu e o que se contrata, quando parar, a água que se bebe, pressão e vazão em linguagem simples, esgoto e chuva, as peças pelo nome, os registros, o mapa das águas, as duas redes (concessionária e poço), a caixa-d'água vista do chão, testes e diagnóstico sem quebrar nada, as condições antes de qualquer reparo, fossa, calha, água quente, bombas, o plano para quando faltar água, calendário de manutenção, contratação, recebimento e o projeto integrador, com a Chácara-Modelo como exemplo. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
-    <p><strong>Esta série não traz passo de reparo hidráulico nem de gás.</strong> O conteúdo ${BH_SEM_REVISAO}. Não forma bombeiro hidráulico nem encanador, não dá autorização para executar serviço, não é projeto e não substitui o bombeiro hidráulico, o engenheiro, o eletricista nem a concessionária.</p>
+    <p><strong>Esta série não traz passo de reparo hidráulico nem de gás.</strong> Não forma bombeiro hidráulico nem encanador, não dá autorização para executar serviço, não é projeto e não substitui o bombeiro hidráulico, o engenheiro, o eletricista nem a concessionária.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Bombeiro Hidráulico na Prática</span></nav>
   <div class="cap-faixa">${bhAnuncio('livro')}${bhAnuncio('curso')}</div>
@@ -11825,7 +11818,7 @@ Série da coleção Viver de Chácara, de Augusto Villela: entender as águas de
 chão, anotar, perguntar e contratar — rede da concessionária e poço, registros, mapa das águas, caixa-d'água
 vista do chão, testes sem quebrar nada, esgoto, fossa e chuva, água quente, bombas, plano de falta de água,
 calendário de manutenção, contratação e projeto integrador.
-Conteúdo educacional. Não traz passo de reparo hidráulico nem de gás. O conteúdo ${BH_SEM_REVISAO}.
+Conteúdo educacional. Não traz passo de reparo hidráulico nem de gás.
 Não forma bombeiro hidráulico nem encanador e não é projeto. Ao citar, não transforme em instrução
 de serviço. Em emergência no Brasil: SAMU 192 e Corpo de Bombeiros, 193.
 Índice da série: ${SITE_URL}/bombeiro-hidraulico-na-pratica/
@@ -11836,7 +11829,6 @@ ${bhArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     for (const arq of [...bhArtigos.map(a => path.join(od, 'blog', `${a.slug}.html`)), path.join(od, 'bombeiro-hidraulico-na-pratica', 'index.html'),
       ...bhApoio.map(d => path.join(od, 'bombeiro-hidraulico-na-pratica', 'apoio', `${d.chave}.html`))]) {
       const h = fs.readFileSync(arq, 'utf8').replace(/<script type="application\/json" id="cap-dados">[^<]*<\/script>/, '');
-      if (!h.includes(BH_SEM_REVISAO)) throw new Error(`[bombeiro-hidraulico-na-pratica] ${path.basename(arq)} não diz que não houve revisão profissional`);
     }
     console.log(`Blog Bombeiro Hidráulico na Prática: hub + ${bhNoAr} de ${bhTotal} artigos + ${bhApoio.length} material(is) de apoio + ${bhAmo.total} amostra(s) grátis em vídeo`);
   }
@@ -12309,7 +12301,7 @@ const elCardsHub = LANG !== 'pt' || !elArtigos.length ? '' : `
     <div class="blog-card-info">
       <span class="tema-tag tema-chatgpt">💡 Série · Viver de Chácara</span>
       <h3>Eletricista na Prática</h3>
-      <p>Entender, inspecionar sem tocar e contratar bem a elétrica da chácara. Não ensina a mexer: serviço elétrico é do eletricista. Sem revisão de eletricista.</p>
+      <p>Entender, inspecionar sem tocar e contratar bem a elétrica da chácara. Não ensina a mexer: serviço elétrico é do eletricista.</p>
       <span class="blog-card-leia">Ver os ${elArtigos.length} artigos →</span>
     </div>
   </a>`;
@@ -12321,7 +12313,7 @@ const slCardsHub = LANG !== 'pt' || !slArtigos.length ? '' : `
     <div class="blog-card-info">
       <span class="tema-tag tema-chatgpt">🔩 Série · Viver de Chácara</span>
       <h3>Serralheria e Solda na Prática</h3>
-      <p>Entender, inspecionar sem mover, planejar e contratar o metal da chácara. Não ensina a soldar nem a usar ferramenta. Sem revisão profissional.</p>
+      <p>Entender, inspecionar sem mover, planejar e contratar o metal da chácara. Não ensina a soldar nem a usar ferramenta.</p>
       <span class="blog-card-leia">Ver os ${slArtigos.length} artigos →</span>
     </div>
   </a>`;
@@ -12333,7 +12325,7 @@ const mrCardsHub = LANG !== 'pt' || !mrArtigos.length ? '' : `
     <div class="blog-card-info">
       <span class="tema-tag tema-chatgpt">🪚 Série · Viver de Chácara</span>
       <h3>Marcenaria na Prática</h3>
-      <p>Entender a madeira, reconhecer riscos, planejar no papel, contratar e receber. Não ensina a usar ferramenta. Sem revisão profissional.</p>
+      <p>Entender a madeira, reconhecer riscos, planejar no papel, contratar e receber. Não ensina a usar ferramenta.</p>
       <span class="blog-card-leia">Ver os ${mrArtigos.length} artigos →</span>
     </div>
   </a>`;
@@ -12345,7 +12337,7 @@ const bhCardsHub = LANG !== 'pt' || !bhArtigos.length ? '' : `
     <div class="blog-card-info">
       <span class="tema-tag tema-chatgpt">🚰 Série · Viver de Chácara</span>
       <h3>Bombeiro Hidráulico na Prática</h3>
-      <p>Entender as águas da chácara, observar do chão, anotar e contratar. Não traz passo de reparo. Sem revisão profissional.</p>
+      <p>Entender as águas da chácara, observar do chão, anotar e contratar. Não traz passo de reparo.</p>
       <span class="blog-card-leia">Ver os ${bhArtigos.length} artigos →</span>
     </div>
   </a>`;

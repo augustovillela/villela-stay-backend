@@ -9,8 +9,8 @@
    "Não. Os exemplos acontecem na Chácara-Modelo, uma propriedade inventada para ensinar. Caderno, lápis, trena e celular com câmera bastam."
   ],
   [
-   "Algum marceneiro ou carpinteiro revisou o conteúdo?",
-   "Não. Ele não passou por revisão de marceneiro, carpinteiro, engenheiro, técnico de segurança ou advogado, e não substitui o profissional."
+   "O curso substitui o marceneiro ou o carpinteiro?",
+   "Não. Ele é conteúdo educativo e não substitui o profissional."
   ]
  ],
  "02-seguranca-limites-e-quando-parar": [
@@ -240,7 +240,7 @@
  "18-o-projeto-e-as-pecas": [
   [
    "A estante do curso já existe ou foi testada?",
-   "Não. É um projeto no papel, que não foi revisado por marceneiro nem declara capacidade de peso."
+   "Não. É um projeto no papel, que não declara capacidade de peso."
   ],
   [
    "Preciso construir a estante?",
