@@ -29,7 +29,7 @@ fetch('/academy/api/login',{method:'POST',headers:{'content-type':'application/j
 .catch(function(){e.textContent='Sem conexão. Tente de novo.'})});</script></body></html>`;
 
 /** `resolver(req)` devolve { usuario } ou null (do verificador de sessão da Academia). */
-function registrar(app, { jwtSecret, resolver }) {
+function registrar(app, { jwtSecret, resolver, temCurso = () => true }) {
   const chave = derivarChave(jwtSecret);
   app.get('/academy/reforce/entrar', (req, res) => {
     const destino = hostDoReforce(req.hostname);
@@ -37,6 +37,8 @@ function registrar(app, { jwtSecret, resolver }) {
     res.setHeader('Cache-Control', 'no-store');
     const s = resolver(req);
     if (!s) return res.status(200).type('html').send(PAGINA_ENTRAR);
+    // a sala de treino é de quem tem o curso Reforce na Academia; quem não tem vai para a página do curso
+    if (!temCurso(s.usuario)) return res.redirect(302, '/academy/cursos/reforce');
     const passe = criarPasse(chave, { uid: s.usuario.id, nome: s.usuario.nome, email: s.usuario.email, verificado: !!s.usuario.email_verificado });
     res.redirect(302, `https://${destino}/sso?t=${encodeURIComponent(passe)}`);
   });

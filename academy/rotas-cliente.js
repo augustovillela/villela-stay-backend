@@ -41,7 +41,12 @@ function registrarRotasCliente(app, { jwtSecret }) {
     sessaoValida: (jti) => repo.Sessoes.valida(jti),
   });
   // login único: a Academia entrega ao Reforce (reforce.<domínio>) um passe assinado de uso único
-  require('../reforce/sso').registrar(app, { jwtSecret, resolver: resolverSessao });
+  require('../reforce/sso').registrar(app, {
+    jwtSecret, resolver: resolverSessao,
+    // matrícula ativa no curso de slug `reforce` (ou administrador da plataforma)
+    temCurso: (u) => !!require('./db').db.prepare("SELECT 1 FROM enrollments e JOIN products p ON p.id = e.product_id WHERE e.user_id = ? AND e.status = 'ativa' AND p.slug = 'reforce'").get(u.id)
+      || repo.podeAgirComo(u, 'admin'),
+  });
   // autorização por papel (produtor/afiliado exigem perfil aprovado)
   const requirePapel = (papel) => (req, res, next) => {
     if (!repo.podeAgirComo(req.usuario, papel)) {
