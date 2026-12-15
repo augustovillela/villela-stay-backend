@@ -9,6 +9,7 @@ import { recomendar, abrirPercurso, contextoDoEstudante } from './percursos.js';
 import { jornada } from './trilha.js';
 import { postIt, todasHtml, ligarDicas } from './dicas.js';
 import { configR2 } from './r2.js';
+import { chaveSso, criarToken, lerToken, consumir, contaDaAcademy, criarResponsavelDaAcademy, botaoAcademia, paginaPasseInvalido, paginaVincular, paginaEntrando } from './sso.js';
 import { tratarEstudante, tratarProfessor, ehProfessor, convidarProfessor, removerProfessor, professoresHtml, jornadaHtml, servirVideo } from './rotas-trilha.js';
 import { estudantesDoResponsavel, podeVer, painel, exportar } from './responsavel.js';
 import { ESTADOS } from './dominio.js';
@@ -63,7 +64,7 @@ export async function tratarApp(db, req, res, url, { agora = () => new Date().to
   const api = partes[0] === 'api';
   const r = api ? partes.slice(1) : partes;
   const raiz = r[0];
-  const donos = ['entrar', 'sair', 'aluno', 'estudar', 'atividade', 'percurso', 'responsavel', 'revisao', 'conta', 'criar', 'trilha', 'prova', 'video', 'professor', 'dicas'];
+  const donos = ['entrar', 'sair', 'aluno', 'estudar', 'atividade', 'percurso', 'responsavel', 'revisao', 'conta', 'criar', 'trilha', 'prova', 'video', 'professor', 'dicas', 'sso'];
   if (!donos.includes(raiz)) return false;
 
   const sessao = sessaoDoPedido(db, req, agora());
@@ -80,7 +81,7 @@ export async function tratarApp(db, req, res, url, { agora = () => new Date().to
   // O formulário de revisão leva até 16 observações de uma vez; só quem já é revisor pode mandar tanto.
   const limite = raiz === 'revisao' && sessao?.conta.papel === 'editor' ? 200_000 : 20_000;
   if (ehPost) { try { corpo = await corpoDoPedido(req, limite); } catch (e) { erro(res, e); return true; } }
-  if (ehPost && raiz !== 'entrar') {
+  if (ehPost && raiz !== 'entrar' && raiz !== 'sso') { // sso: o vínculo assinado e de uso único já cumpre o papel do token CSRF
     const tok = req.headers['x-csrf-token'] || corpo.csrf;
     if (!csrfConfere(sessao, tok)) { json(res, 403, { erro: 'token de segurança inválido ou ausente' }); return true; }
   }
@@ -97,11 +98,55 @@ export async function tratarApp(db, req, res, url, { agora = () => new Date().to
     return true;
   }
 
+  // ---------------- login único com a Academy ----------------
+  if (raiz === 'sso') {
+    const chaveS = chaveSso();
+    if (!chaveS || api) { json(res, 404, { erro: 'não encontrado' }); return true; }
+    const agoraS = agora();
+    const entrar = (conta, extra = {}) => {
+      const s = criarSessao(db, conta.id, agoraS);
+      const destino = ehProfessor(db, conta.id) ? '/professor' : { responsavel: '/responsavel', editor: '/revisao' }[conta.papel] || '/trilha';
+      html(res, 200, paginaEntrando(destino), { 'set-cookie': cookieSessao(s.token, { seguro }), ...extra });
+    };
+    if (!ehPost && r[1] === undefined) {
+      const d = lerToken(chaveS, 'passe', url.searchParams.get('t'), agoraS);
+      if (!d || !consumir(db, d, agoraS)) { html(res, 400, paginaPasseInvalido(req)); return true; }
+      const conta = contaDaAcademy(db, d.u);
+      if (conta) { entrar(conta); return true; }
+      html(res, 200, paginaVincular(req, criarToken(chaveS, 'vinc', { u: d.u, nome: d.nome }, agoraS, 15 * 60000), d.nome));
+      return true;
+    }
+    if (ehPost && (r[1] === 'vincular' || r[1] === 'novo')) {
+      const d = lerToken(chaveS, 'vinc', String(corpo.v ?? ''), agoraS);
+      if (!d) { html(res, 400, paginaPasseInvalido(req)); return true; }
+      if (contaDaAcademy(db, d.u)) { html(res, 409, pagina({ titulo: 'Já ligada', corpo: '<div class="caixa"><p>Esta conta da Academy já está ligada a uma conta do Reforce. Volte e use “Entrar com a conta da Academy”.</p></div>' })); return true; }
+      if (r[1] === 'novo') {
+        if (!consumir(db, d, agoraS)) { html(res, 400, paginaPasseInvalido(req)); return true; }
+        entrar(criarResponsavelDaAcademy(db, d.u, d.nome, agoraS));
+        return true;
+      }
+      const ip = ipDoPedido(req, confiarProxy);
+      const login = String(corpo.login ?? '').slice(0, TAM_MAX_LOGIN);
+      const senha = String(corpo.senha ?? '').slice(0, TAM_MAX_SENHA);
+      const chave = `l:${login.toLowerCase()}|${ip}`, chaveIp = `ip:${ip}`;
+      if (limitador?.bloqueado(chave) || limitadorIp?.bloqueado(chaveIp)) { json(res, 429, { erro: 'muitas tentativas; aguarde alguns minutos' }); return true; }
+      const c = db.prepare('SELECT id, papel, segredo_hash, academy_id FROM contas WHERE login = ?').get(login);
+      if (!(await verificarSenha(senha, c?.segredo_hash)) || !c || c.academy_id) { limitador?.falha(chave); limitadorIp?.falha(chaveIp); json(res, 401, { erro: 'usuário ou senha inválidos' }); return true; }
+      if (!consumir(db, d, agoraS)) { html(res, 400, paginaPasseInvalido(req)); return true; }
+      db.prepare('UPDATE contas SET academy_id = ? WHERE id = ? AND academy_id IS NULL').run(d.u, c.id);
+      limitador?.zera(chave);
+      entrar(c);
+      return true;
+    }
+    json(res, 404, { erro: 'não encontrado' });
+    return true;
+  }
+
   // ---------------- conta ----------------
   if (raiz === 'entrar') {
     if (!ehPost) {
       if (api) { json(res, 405, { erro: 'use POST' }); return true; }
-      html(res, 200, pagina({ titulo: 'Entrar', trilha: [{ nome: 'Início', href: '/' }, { nome: 'Entrar' }], corpo: `<div class="caixa"><p>Entre para ver a sua próxima atividade.</p><form method="post" action="/entrar"><p><label>Usuário <input name="login" autocomplete="username" autocapitalize="none" required></label></p><p><label>Senha <input name="senha" type="password" autocomplete="current-password" required></label></p><p class="grande"><button>Entrar</button></p></form></div><p class="recado">Contas de crianças são criadas e mantidas pelo responsável. Esqueceu a senha? Peça ajuda a ele.</p>` }));
+      html(res, 200, pagina({ titulo: 'Entrar', trilha: [{ nome: 'Início', href: '/' }, { nome: 'Entrar' }], corpo: `<div class="caixa"><p>Entre para ver a sua próxima atividade.</p><form method="post" action="/entrar"><p><label>Usuário <input name="login" autocomplete="username" autocapitalize="none" required></label></p><p><label>Senha <input name="senha" type="password" autocomplete="current-password" required></label></p><p class="grande"><button>Entrar</button></p></form></div>${botaoAcademia(req)}<p class="recado">Contas de crianças são criadas e mantidas pelo responsável. Esqueceu a senha? Peça ajuda a ele.</p>` }));
       return true;
     }
     const ip = ipDoPedido(req, confiarProxy);

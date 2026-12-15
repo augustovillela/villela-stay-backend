@@ -5592,4 +5592,4 @@ app.post('/staff/api/reforce/conta', requirePublishOrAdmin, async (req, res) => 
 app.get('/staff/api/reforce/estado', requirePublishOrAdmin, (req, res) => res.json(reforce.estado()));
 
 const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => { console.log(`Backend Villela Stay rodando na porta ${PORT}`); reforce.iniciar(DATA_DIR); });
+app.listen(PORT, () => { console.log(`Backend Villela Stay rodando na porta ${PORT}`); reforce.iniciar(DATA_DIR, JWT_SECRET); });

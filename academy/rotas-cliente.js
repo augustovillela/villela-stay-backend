@@ -35,11 +35,13 @@ function registrarRotasCliente(app, { jwtSecret }) {
   // autenticação: JWT válido + sessão não revogada + usuário ativo.
   // Mesma regra de antes — agora no núcleo, para /academy e /music
   // lerem a MESMA sessão em vez de cada um ter a sua.
-  const { requireUsuario } = sessaoAcademy.criarVerificador({
+  const { requireUsuario, resolver: resolverSessao } = sessaoAcademy.criarVerificador({
     jwtSecret,
     buscarUsuario: (uid) => repo.Usuarios.porId(uid),
     sessaoValida: (jti) => repo.Sessoes.valida(jti),
   });
+  // login único: a Academia entrega ao Reforce (reforce.<domínio>) um passe assinado de uso único
+  require('../reforce/sso').registrar(app, { jwtSecret, resolver: resolverSessao });
   // autorização por papel (produtor/afiliado exigem perfil aprovado)
   const requirePapel = (papel) => (req, res, next) => {
     if (!repo.podeAgirComo(req.usuario, papel)) {

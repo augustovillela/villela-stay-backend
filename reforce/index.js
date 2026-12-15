@@ -11,6 +11,7 @@ const zlib = require('zlib');
 const { spawn, execFile } = require('child_process');
 const { pathToFileURL } = require('url');
 
+let ssoChave = '';
 const PORTA = Number(process.env.REFORCE_PORTA || 3917);
 const PACOTE = 'pacote/conteudo.json.gz';
 const RAIZ = path.join(os.tmpdir(), 'reforce-app');
@@ -25,6 +26,7 @@ function ambiente(dataDir) {
   const c = r2();
   return {
     PATH: process.env.PATH, TZ: process.env.TZ || 'UTC', NODE_ENV: 'production', HOST: '127.0.0.1', PORTA: String(PORTA), CONFIAR_PROXY: '1',
+    SSO_SEGREDO: ssoChave,
     CAMINHO_BANCO: path.join(dataDir, 'reforce', 'curso.db'),
     // Decisão do responsável pela operação: publicar sem revisão humana, com aviso em todas as páginas.
     LIBERAR_SEM_REVISAO: '1', ACEITE_SEM_REVISAO: '2026-12-14',
@@ -96,7 +98,8 @@ function conta(dataDir, { usuario, novaSenha }) {
   });
 }
 
-function iniciar(dataDir) {
+function iniciar(dataDir, jwtSecret) {
+  if (jwtSecret) ssoChave = require('./sso').derivarChave(jwtSecret);
   if (process.env.REFORCE_OFF === '1' || !r2()) { console.log('[reforce] desligado (sem REFORCE_R2_* ou REFORCE_OFF=1)'); return; }
   ligar(dataDir);
 }

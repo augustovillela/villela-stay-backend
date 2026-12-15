@@ -318,7 +318,7 @@
         '<span>' + ico('texto', 15) + ' ' + C.d.estrutura.length + ' aulas</span>' +
         (C.aulas.length > C.d.estrutura.length ? '<span>' + ico('play', 15) + ' ' + C.aulas.length + ' conteúdos</span>' : '') +
         (totalSeg ? '<span>' + ico('relogio', 15) + ' ' + dur(totalSeg) + ' de conteúdo</span>' : '') +
-        '</div>' + botaoAudiobook(d.audiobook) + '<div id="al-jornada"></div><div id="al-estude"></div><div id="al-extras"></div></div>' +
+        '</div>' + botaoSalaReforce(p, d) + botaoAudiobook(d.audiobook) + '<div id="al-jornada"></div><div id="al-estude"></div><div id="al-extras"></div></div>' +
         (d.matriculado ? '' : '<div class="aviso">Você não está matriculado — só as aulas de degustação estão liberadas. ' +
           '<a href="/academy/cursos/' + esc(p.slug || '') + '">Ver a página do curso →</a></div>') +
         avisoGotejamento(d.gotejamento) +
@@ -1222,6 +1222,11 @@
     var AB = { pid: '', produto: null, faixas: [], i: -1, audio: null, links: {}, sono: null, tentou: 0 };
     var VELOCIDADES = [0.75, 1, 1.25, 1.5, 1.75, 2];
 
+    // Reforce: a sala de treino mora em reforce.<domínio>; o login é o da Academia (passe assinado em /academy/reforce/entrar)
+    function botaoSalaReforce(p, d) {
+      if (!d.matriculado || !p || p.slug !== 'reforce') return '';
+      return '<a class="al-bt" id="al-sala" style="text-decoration:none" href="/academy/reforce/entrar">' + ico('play', 18) + ' Entrar na sala de estudo</a>';
+    }
     function botaoAudiobook(fx) {
       fx = fx || [];
       if (!fx.length) return '';
