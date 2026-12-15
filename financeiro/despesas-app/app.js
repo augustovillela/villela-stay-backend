@@ -8,7 +8,7 @@
   const formLocal = $('form-local');
   const estado = {
     usuario: null, ultimoUsuario: '', empresa: '', podeLancar: false, podeCadastrar: false, tipos: [], pastas: [], locais: [], arquivo: null, enviando: false,
-    chave: '', tela: 'nova', filtro: 'pendentes', pagina: 0, consulta: 0, revisao: null, cadastro: null,
+    chave: '', tela: 'nova', triagemFoco: '', filtro: 'pendentes', pagina: 0, consulta: 0, revisao: null, cadastro: null,
   };
   const LIMITE = 8 * 1024 * 1024;
 
@@ -104,6 +104,7 @@
     $('abrir-nova').hidden = !estado.podeLancar;
     $('abrir-tipo').hidden = $('abrir-local').hidden = !estado.podeCadastrar;
     if (!mesmoUsuario || contaAnterior !== estado.empresa) {
+      estado.triagemFoco = '';
       limparDespesa();
       relatorio.filtros = null;
       relatorio.pagina = 0;
@@ -149,6 +150,7 @@
   $('empresa').addEventListener('change', async ev => {
     const selecionada = ev.currentTarget.value;
     estado.empresa = selecionada;
+    estado.triagemFoco = '';
     relatorio.filtros = null;
     relatorio.pagina = 0;
     consultaPrecos.filtros = null;
@@ -222,11 +224,9 @@
       mensagem('Enviando para triagem…');
       const { despesa } = await api('/despesas/cupom', { chave: estado.chave, arquivo: anexo, ocr });
       limparDespesa();
-      estado.filtro = 'pendentes';
-      estado.pagina = 0;
-      await mudarTela('triagem');
-      mensagem(despesa.leitura === 'lida' ? 'Comprovante enviado. Confira os dados lidos na triagem.'
-        : 'Comprovante enviado. Preencha na triagem os dados que não puderam ser lidos.');
+      await abrirDespesaEmGastos(despesa);
+      mensagem(despesa.leitura === 'lida' ? 'Cupom em Gastos mensais. Confira os dados na triagem quando quiser.'
+        : 'Cupom em Gastos mensais. Os dados que faltam podem ser preenchidos na triagem.');
     } catch (e) { mensagem(e.message, true); }
     finally { bloquearEnvio(false); }
   });
@@ -250,7 +250,8 @@
         limparDespesa();
         atualizarCategorias($('tipo'));
         atualizarLocais($('local-manual'));
-        mensagem('Despesa de ' + despesa.local + ' enviada para triagem.');
+        await abrirDespesaEmGastos(despesa);
+        mensagem('Despesa de ' + despesa.local + ' registrada em Gastos mensais e disponível na triagem.');
       } finally {
         for (const campo of segurados) campo.disabled = false;
         bloquearEnvio(false);
@@ -356,7 +357,10 @@
   }
 
   for (const [id, tela] of [['abrir-nova', 'nova'], ['abrir-triagem', 'triagem'], ['abrir-relatorio', 'relatorio'], ['abrir-precos', 'precos']]) {
-    $(id).addEventListener('click', () => mudarTela(tela).catch(e => mensagem(e.message, true)));
+    $(id).addEventListener('click', () => {
+      if (tela === 'triagem') estado.triagemFoco = '';
+      mudarTela(tela).catch(e => mensagem(e.message, true));
+    });
   }
 
   const moeda = (centavos, codigo) => new Intl.NumberFormat('pt-BR', {
@@ -514,6 +518,7 @@
       const { despesa } = await api('/despesas/' + encodeURIComponent(id) + '/' + acao, dados);
       if (empresa !== estado.empresa || estado.tela !== 'triagem') return;
       mensagem(sucesso);
+      if (acao !== 'classificar') estado.triagemFoco = '';
       const item = formulario.closest('article');
       if (acao === 'classificar') {
         item.replaceWith(itemDaTriagem(despesa));
@@ -531,8 +536,23 @@
     const lista = $('lista');
     lista.replaceChildren(criar('p', 'Carregando despesas…', 'ajuda lista-aviso'));
     $('paginacao').hidden = true;
+    $('triagem-todos').hidden = !estado.triagemFoco;
     for (const filtro of ['pendentes', 'confirmadas', 'propaganda']) {
       $(filtro).setAttribute('aria-pressed', estado.filtro === filtro);
+    }
+    if (estado.triagemFoco) {
+      try {
+        const { despesa } = await api('/despesas/' + encodeURIComponent(estado.triagemFoco) + '/itens');
+        if (atual !== estado.consulta) return;
+        estado.filtro = despesa.lote_id ? 'confirmadas' : 'pendentes';
+        for (const filtro of ['pendentes', 'confirmadas', 'propaganda']) {
+          $(filtro).setAttribute('aria-pressed', estado.filtro === filtro);
+        }
+        lista.replaceChildren(itemDaTriagem(despesa));
+      } catch (e) {
+        if (atual === estado.consulta) lista.replaceChildren(criar('p', e.message, 'erro lista-aviso'));
+      }
+      return;
     }
     const q = new URLSearchParams({ estado: estado.filtro, pagina: estado.pagina });
     let dados;
@@ -560,11 +580,13 @@
 
   for (const id of ['pendentes', 'confirmadas', 'propaganda']) {
     $(id).addEventListener('click', () => {
+      estado.triagemFoco = '';
       estado.filtro = id;
       estado.pagina = 0;
       carregarTriagem();
     });
   }
+  $('triagem-todos').addEventListener('click', () => { estado.triagemFoco = ''; estado.pagina = 0; carregarTriagem(); });
   $('anterior').addEventListener('click', () => { estado.pagina--; carregarTriagem(); });
   $('proxima').addEventListener('click', () => { estado.pagina++; carregarTriagem(); });
 
@@ -725,6 +747,13 @@
     return { mes: dataLocal().slice(0, 7), tipo: '', local: '', produto: '' };
   }
 
+  function abrirDespesaEmGastos(despesa) {
+    relatorio.lista = 'geral';
+    relatorio.pagina = 0;
+    relatorio.filtros = { ...filtrosPadrao(), mes: (despesa.data_gasto || dataLocal()).slice(0, 7) };
+    return mudarTela('relatorio');
+  }
+
   function atualizarOpcoesRelatorio(locais) {
     const categoria = $('categoria-relatorio');
     const local = $('local-relatorio');
@@ -745,8 +774,8 @@
     $('relatorio-geral').setAttribute('aria-pressed', lista === 'geral');
     $('relatorio-itens').setAttribute('aria-pressed', lista === 'itens');
     $('aviso-relatorio').textContent = lista === 'geral'
-      ? 'Despesas contabilizadas pelo app, pelo mês da compra.'
-      : 'Itens registrados nos cupons contabilizados. Cupons sem itens registrados aparecem só na lista geral.';
+      ? 'Inclui despesas pendentes e contabilizadas. Gastos sem valor ou moeda ficam visíveis e aguardam os dados para entrar na soma.'
+      : 'Inclui itens de cupons pendentes e contabilizados. Os valores com moeda identificada entram na soma.';
     const registros = $('lista-relatorio');
     registros.replaceChildren(criar('p', 'Carregando…', 'ajuda lista-aviso'));
     $('totais-relatorio').replaceChildren();
@@ -778,11 +807,25 @@
   function linhaRelatorio(r, lista) {
     const item = criar('article', '', 'item item-resumo');
     const detalhe = criar('div', '');
-    const nome = lista === 'itens' ? r.produto : r.nome;
-    detalhe.append(criar('strong', nome), criar('p', [r.local, r.tipo, dataBR(r.data)].filter(Boolean).join(' · '), 'ajuda'));
+    const nome = lista === 'itens' ? r.produto : r.nome || r.arquivo_nome || 'Despesa sem nome';
+    const data = r.data ? dataBR(r.data) : 'Enviado em ' + dataBR(r.data_gasto || '');
+    const status = { pendente: 'Triagem pendente', contabilizada: 'Contabilizada', estornada: 'Estornada no razão' };
+    detalhe.append(criar('strong', nome), criar('p', [r.local, r.tipo, data, status[r.estado_contabil]].filter(Boolean).join(' · '), 'ajuda'));
     const valores = criar('div', '', 'acoes');
-    valores.append(criar('span', moeda(lista === 'itens' ? r.produto_cents : r.valor_cents, r.moeda), 'valor'));
+    const cents = lista === 'itens' ? r.produto_cents : r.valor_cents;
+    const valor = cents == null ? 'Valor pendente' : r.moeda ? moeda(cents, r.moeda) : valorEmTexto(cents) + ' · sem moeda';
+    valores.append(criar('span', valor, 'valor'));
     valores.append(botaoItens(r));
+    if (r.estado_contabil === 'pendente') {
+      const revisar = criar('button', 'Abrir na triagem');
+      revisar.type = 'button';
+      revisar.onclick = () => {
+        estado.triagemFoco = r.id;
+        estado.filtro = 'pendentes';
+        mudarTela('triagem').catch(e => mensagem(e.message, true));
+      };
+      valores.append(revisar);
+    }
     item.append(detalhe, valores);
     return item;
   }

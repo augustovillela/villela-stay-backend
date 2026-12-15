@@ -11,7 +11,7 @@
   <link rel="icon" href="/assets/brand/villela-finance/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/finance/despesas/app.css?v=4">
   <script src="/finance/despesas/ocr.js?v=2" defer></script>
-  <script src="/finance/despesas/app.js?v=5" defer></script>
+  <script src="/finance/despesas/app.js?v=6" defer></script>
 </head>
 <body>
   <header class="barra">
@@ -92,6 +92,7 @@
           <button id="confirmadas" type="button" aria-pressed="false">Contabilizadas</button>
           <button id="propaganda" type="button" aria-pressed="false">Só propaganda</button>
         </div>
+        <button id="triagem-todos" type="button" hidden>Ver toda a triagem</button>
         <div id="lista" aria-live="polite"></div>
         <div id="paginacao" class="filtros paginacao" hidden>
           <button id="anterior" type="button">Anterior</button>
@@ -136,7 +137,7 @@
           </div>
           <button type="submit" class="principal">Comparar preços</button>
         </form>
-        <p class="ajuda aviso-precos">A comparação usa os preços por unidade, quilo ou litro dos seus cupons e mantém as quantidades do mês-base.</p>
+        <p class="ajuda aviso-precos">A comparação usa os preços por unidade, quilo ou litro dos cupons com dados suficientes e mantém as quantidades do mês-base.</p>
         <div id="serie-precos" aria-live="polite"></div>
         <div id="produtos-precos"></div>
       </section>
