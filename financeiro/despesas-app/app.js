@@ -385,10 +385,22 @@
     return el;
   }
 
-  function linkComprovante(d) {
-    const link = criar('a', 'Baixar comprovante');
-    link.href = '/finance/api/despesas/' + encodeURIComponent(d.id) + '/arquivo?empresa=' + encodeURIComponent(estado.empresa);
+  function linkComprovante(d, visualizar = false) {
+    const link = criar('a', visualizar ? 'Visualizar comprovante' : 'Baixar comprovante');
+    const params = new URLSearchParams({ empresa: estado.empresa });
+    if (visualizar) {
+      params.set('visualizar', '1');
+      link.target = '_blank';
+      link.rel = 'noopener';
+    }
+    link.href = '/finance/api/despesas/' + encodeURIComponent(d.id) + '/arquivo?' + params;
     return link;
+  }
+
+  function linksComprovante(d) {
+    const opcoes = criar('div', '', 'links-comprovante');
+    if (d.arquivo_nome) opcoes.append(linkComprovante(d, true), linkComprovante(d));
+    return opcoes;
   }
 
   function itemDaTriagem(d) {
@@ -807,6 +819,8 @@
           ? (t.quantidade === 1 ? 'item' : 'itens') : (t.quantidade === 1 ? 'despesa' : 'despesas');
         return criar('p', valorNoRelatorio(t.valor_cents, t.moeda) + ' · ' + t.quantidade + ' ' + unidade);
       });
+      const medidas = (dados.medidas || []).map(r => quantidadeDoItem.format(r.quantidade_mil / 1000) + ' ' + rotuloUnidade(r.unidade));
+      if (medidas.length) totais.push(criar('p', 'Quantidade registrada · ' + medidas.join(' · '), 'ajuda'));
       $('totais-relatorio').replaceChildren(...totais);
       mostrarConferencia(dados.conferencia);
       $('paginacao-relatorio').hidden = !pagina && !dados.temMais;
@@ -829,9 +843,13 @@
     painel.append(criar('summary', 'Conferir diferença entre cupons e itens'));
     const resumo = criar('div', '');
     for (const t of conferencia.totais) {
-      const diferenca = t.cupons_cents - t.itens_cents;
-      resumo.append(criar('p', 'Cupons ' + moeda(t.cupons_cents, t.moeda) + ' · Itens ' + moeda(t.itens_cents, t.moeda)
-        + ' · Diferença ' + moeda(Math.abs(diferenca), t.moeda), 'ajuda'));
+      const desconto = t.desconto_cents || 0;
+      const acrescimo = t.acrescimo_cents || 0;
+      const ajustado = t.itens_cents - desconto + acrescimo;
+      const diferenca = t.cupons_cents - ajustado;
+      resumo.append(criar('p', ['Cupons ' + moeda(t.cupons_cents, t.moeda), 'Itens ' + moeda(t.itens_cents, t.moeda),
+        desconto && 'Descontos ' + moeda(desconto, t.moeda), acrescimo && 'Acréscimos ' + moeda(acrescimo, t.moeda),
+        'Diferença ' + moeda(Math.abs(diferenca), t.moeda)].filter(Boolean).join(' · '), 'ajuda'));
     }
     resumo.append(criar('p', 'A comparação usa cupons com total informado. Descontos, acréscimos e itens ainda não registrados podem gerar diferença.', 'ajuda'));
     for (const c of conferencia.diferencas) {
@@ -839,11 +857,18 @@
       const info = criar('div', '');
       info.append(criar('strong', c.nome || c.local || 'Comprovante'),
         criar('p', [dataBR(c.data_gasto), 'Cupom ' + moeda(c.valor_cents, c.moeda),
-          'Itens ' + moeda(c.itens_cents, c.moeda)].filter(Boolean).join(' · '), 'ajuda'));
+          'Itens ' + moeda(c.itens_cents, c.moeda),
+          c.desconto_cents && 'Desconto ' + moeda(c.desconto_cents, c.moeda),
+          c.acrescimo_cents && 'Acréscimo ' + moeda(c.acrescimo_cents, c.moeda)].filter(Boolean).join(' · '), 'ajuda'));
+      const diferenca = c.valor_cents - (c.ajustado_cents ?? c.itens_cents);
+      if (diferenca) info.append(criar('p', 'Diferença a conferir ' + moeda(Math.abs(diferenca), c.moeda), 'ajuda'));
       const botao = criar('button', 'Conferir itens');
       botao.type = 'button';
       botao.onclick = () => abrirItens(c.id, botao).catch(e => mensagem(e.message, true));
-      linha.append(info, botao);
+      const acoes = criar('div', '', 'acoes');
+      acoes.append(botao);
+      if (c.arquivo_nome) acoes.append(linksComprovante(c));
+      linha.append(info, acoes);
       resumo.append(linha);
     }
     if (conferencia.temMais) resumo.append(criar('p', 'Aplique um filtro para encontrar outros cupons com diferença.', 'ajuda'));
@@ -859,6 +884,16 @@
     return valorEmTexto(Number(cents)) + ' · sem moeda';
   }
 
+  const quantidadeDoItem = new Intl.NumberFormat('pt-BR', { maximumFractionDigits: 3 });
+
+  function medidaNaLista(r) {
+    if (!r.quantidade_mil || !r.unidade) return 'Quantidade pendente';
+    const quantidade = r.quantidade_mil / 1000;
+    const unidade = rotuloUnidade(r.unidade);
+    const preco = r.moeda && r.produto_cents != null ? valorNoRelatorio(r.produto_cents / quantidade, r.moeda) : '';
+    return quantidadeDoItem.format(quantidade) + ' ' + unidade + (preco ? ' · ' + preco + '/' + unidade : '');
+  }
+
   function linhaRelatorio(r, lista) {
     const item = criar('article', '', 'item item-resumo');
     const detalhe = criar('div', '');
@@ -867,7 +902,12 @@
     const data = dataBR(r.data) || (dataEnvio ? 'Enviado em ' + dataEnvio : 'Data pendente');
     const status = { pendente: 'Triagem pendente', contabilizada: 'Contabilizada', estornada: 'Estornada no razão' };
     detalhe.append(criar('strong', nome), criar('p', [r.local, r.tipo, data, status[r.estado_contabil]].filter(Boolean).join(' · '), 'ajuda'));
+    if (lista === 'itens') {
+      detalhe.append(criar('p', medidaNaLista(r), 'ajuda'));
+      if (r.valor_incerto) detalhe.append(criar('p', 'Valor desse item a conferir na foto', 'ajuda'));
+    }
     const valores = criar('div', '', 'acoes');
+    if (r.arquivo_nome) valores.append(linksComprovante(r));
     const cents = lista === 'itens' ? r.produto_cents : r.valor_cents;
     valores.append(criar('span', valorNoRelatorio(cents, r.moeda), 'valor'));
     valores.append(botaoItens(r));
@@ -908,13 +948,18 @@
     const { despesa, itens } = await api('/despesas/' + encodeURIComponent(id) + '/itens');
     if (empresa !== estado.empresa || $('itens-cupom').open) return;
     editorItens = { despesa, botao };
+    preencherAjustes(despesa);
     const total = despesa.valor_cents == null ? '' : despesa.moeda
       ? moeda(despesa.valor_cents, despesa.moeda) : valorEmTexto(despesa.valor_cents);
     $('descricao-itens').textContent = [despesa.nome, despesa.local, dataBR(despesa.data), total].filter(Boolean).join(' · ');
+    $('itens-comprovante').hidden = !despesa.arquivo_nome;
+    $('itens-comprovante').replaceChildren(linksComprovante(despesa));
     $('grupos-itens').replaceChildren(...estado.tipos.map(t => new Option(t.nome)));
     $('ler-itens').hidden = !estado.podeLancar || !despesa.arquivo_nome;
     $('adicionar-item').hidden = !estado.podeLancar;
     formItens.querySelector('[type="submit"]').hidden = !estado.podeLancar;
+    formItens.elements.desconto.readOnly = !estado.podeLancar;
+    formItens.elements.acrescimo.readOnly = !estado.podeLancar;
     erroForm(formItens);
     mostrarLinhasItens(itens);
     $('itens-cupom').showModal();
@@ -963,25 +1008,39 @@
       unidade.disabled = true;
     }
     linha.append(medidas);
+    if (item.valor_incerto) linha.append(criar('p', 'Confira o valor dessa linha na foto.', 'ajuda alerta-produto'));
     $('linhas-itens').append(linha);
     return nome.querySelector('input');
+  }
+
+  function preencherAjustes(ajustes) {
+    formItens.elements.desconto.value = ajustes.desconto_cents ? valorEmTexto(ajustes.desconto_cents) : '';
+    formItens.elements.acrescimo.value = ajustes.acrescimo_cents ? valorEmTexto(ajustes.acrescimo_cents) : '';
   }
 
   function mostrarSomaItens() {
     const valores = [...$('linhas-itens').querySelectorAll('input[name="valor"]')];
     if (!valores.length) { $('soma-itens').textContent = 'Nenhum item registrado neste comprovante.'; return; }
-    if (valores.some(c => !/^\d+(?:[,.]\d{1,2})?$/.test(c.value.trim()))) {
+    const campos = [...valores, formItens.elements.desconto, formItens.elements.acrescimo];
+    if (campos.some(c => c.value.trim() && !/^\d+(?:[,.]\d{1,2})?$/.test(c.value.trim()))) {
       $('soma-itens').textContent = '';
       return;
     }
-    const total = valores.reduce((soma, campo) => {
+    const emCentavos = campo => {
       const [inteiro, decimal = ''] = campo.value.trim().split(/[,.]/);
-      return soma + Number(inteiro) * 100 + Number(decimal.padEnd(2, '0'));
-    }, 0);
+      return Number(inteiro) * 100 + Number(decimal.padEnd(2, '0'));
+    };
+    const total = valores.reduce((soma, campo) => soma + emCentavos(campo), 0);
+    const desconto = emCentavos(formItens.elements.desconto);
+    const acrescimo = emCentavos(formItens.elements.acrescimo);
+    const ajustado = total - desconto + acrescimo;
     const d = editorItens.despesa;
-    const soma = d.moeda ? moeda(total, d.moeda) : valorEmTexto(total);
-    const divergencia = d.valor_cents != null && total !== d.valor_cents ? ' · Confira a diferença em relação ao total do cupom.' : '';
-    $('soma-itens').textContent = 'Soma dos itens · ' + soma + divergencia;
+    const formatar = cents => d.moeda ? moeda(cents, d.moeda) : valorEmTexto(cents);
+    $('soma-itens').textContent = [
+      'Soma dos itens ' + formatar(total),
+      desconto || acrescimo ? 'Com ajustes ' + formatar(ajustado) : '',
+      d.valor_cents != null && ajustado !== d.valor_cents ? 'Diferença a conferir ' + formatar(Math.abs(d.valor_cents - ajustado)) : '',
+    ].filter(Boolean).join(' · ');
   }
 
   $('adicionar-item').addEventListener('click', () => adicionarLinhaItem().focus());
@@ -989,7 +1048,7 @@
 
   $('ler-itens').addEventListener('click', async () => {
     const atual = editorItens;
-    if ($('linhas-itens').childElementCount && !window.confirm('Substituir os itens que estão na tela pelas sugestões da foto?')) return;
+    if ($('linhas-itens').childElementCount && !window.confirm('Substituir os itens e ajustes que estão na tela pelas sugestões da foto?')) return;
     const botao = $('ler-itens');
     botao.disabled = true;
     const salvar = formItens.querySelector('[type="submit"]');
@@ -1009,9 +1068,10 @@
         },
       });
       if (!ocr) throw new Error('A foto não pôde ser lida. Você pode adicionar os itens manualmente.');
-      const { itens } = await api('/despesas/' + id + '/itens/sugerir', { ocr });
+      const { itens, ajustes } = await api('/despesas/' + id + '/itens/sugerir', { ocr });
       if (atual !== editorItens || !$('itens-cupom').open) return;
       if (!itens.length) throw new Error('Nenhum item foi identificado. Você pode adicioná-los manualmente.');
+      if (ajustes) preencherAjustes(ajustes);
       mostrarLinhasItens(itens);
     } catch (e) {
       if (atual === editorItens) { mostrarSomaItens(); erroForm(formItens, e.message); }
@@ -1036,6 +1096,8 @@
       }));
       const { despesa } = await api('/despesas/' + encodeURIComponent(atual.despesa.id) + '/itens', {
         versao: atual.despesa.itens_versao, itens,
+        desconto: formItens.elements.desconto.value,
+        acrescimo: formItens.elements.acrescimo.value,
       });
       if (atual !== editorItens) return;
       $('itens-cupom').close();

@@ -45,9 +45,11 @@ eliminação, propaganda e reenvio idempotente. A suíte roda com npm run test:f
 
 ## Itens do cupom e gastos mensais
 
-Quando o leitor identifica linhas de produto, ele registra o nome impresso e
-o valor total da linha. Quantidade e preço unitário ajudam na identificação,
-mas o detalhamento soma o valor da linha. Os itens são independentes do
+Quando o leitor identifica linhas de produto, ele registra o nome, a quantidade,
+a unidade e o total da linha. Ele calcula a multiplicação quando a foto informa
+quantidade e preço unitário e confere se os valores observados fecham com o
+cupom. Um valor ambíguo que não fecha fica marcado para revisão.
+Descontos e acréscimos encontrados nos totais do cupom são mostrados em separado. Os itens são independentes do
 lançamento contábil. É possível corrigir, incluir ou remover itens no botão
 **Itens do cupom** sem alterar o valor lançado no razão. Uma diferença entre
 a soma dos itens e o total do cupom pode apontar descontos, acréscimos ou
@@ -64,7 +66,9 @@ soma as linhas de produto registradas. As correções feitas na triagem atualiza
 o mesmo registro, inclusive quando a alteração de data muda o mês. É possível filtrar por categoria, estabelecimento
 e parte do nome do produto. Os valores originais de reais e dólares aparecem
 separados. Na lista detalhada sem filtro por produto, a conferência mostra
-cupons cujo total difere da soma dos itens e permite abrir cada comprovante.
+cupons com ajustes ou com diferença restante e permite abrir cada comprovante.
+As duas listas oferecem **Visualizar comprovante** em outra aba e
+**Baixar comprovante**.
 
 ## Conciliar cupom com o extrato
 

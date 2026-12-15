@@ -1266,7 +1266,7 @@ const gravarPastaDespesa = (tipo, nome, chave) => {
 
 const DATA_GASTO = "COALESCE(NULLIF(d.data, ''), date(d.criado_em, '-3 hours'))";
 const CAMPOS_DESPESA = `d.id, d.nome, d.tipo_id, t.nome AS tipo, p.nome AS pasta,
-  d.pasta_id, d.destino, d.leitura, d.itens_versao, d.data, ${DATA_GASTO} AS data_gasto, d.local, d.moeda, d.valor_cents,
+  d.pasta_id, d.destino, d.leitura, d.itens_versao, d.desconto_cents, d.acrescimo_cents, d.data, ${DATA_GASTO} AS data_gasto, d.local, d.moeda, d.valor_cents,
   d.arquivo_nome, d.criado_em, d.lote_id, d.confirmado_em, d.valor_base_cents, d.transacao_banco_id,
   (SELECT COUNT(*) FROM fin_despesa_itens i WHERE i.tenant_id = d.tenant_id
     AND i.entidade_id = d.entidade_id AND i.despesa_id = d.id) AS quantidade_itens`;
@@ -1314,22 +1314,24 @@ const eliminarDespesaCapturada = (id) => exec(
   { id, ent: tenancy.entidadeAtual() });
 
 const itensDaDespesa = (id) => q(
-  `SELECT id, nome, valor_cents, quantidade_mil, unidade, grupo FROM fin_despesa_itens
+  `SELECT id, nome, valor_cents, quantidade_mil, unidade, grupo, valor_incerto FROM fin_despesa_itens
      WHERE tenant_id = :tenant AND entidade_id = :ent AND despesa_id = :id ORDER BY ordem`,
   { id, ent: tenancy.entidadeAtual() });
 
-function substituirItensDaDespesa(id, versao, itens) {
-  const escopo = { id, ent: tenancy.entidadeAtual(), versao };
-  const alterada = exec(`UPDATE fin_despesas_capturadas SET itens_versao = itens_versao + 1
+function substituirItensDaDespesa(id, versao, itens, ajustes = {}) {
+  const escopo = { id, ent: tenancy.entidadeAtual(), versao,
+    desconto: ajustes.desconto_cents ?? null, acrescimo: ajustes.acrescimo_cents ?? null };
+  const alterada = exec(`UPDATE fin_despesas_capturadas SET itens_versao = itens_versao + 1,
+    desconto_cents = COALESCE(:desconto, desconto_cents), acrescimo_cents = COALESCE(:acrescimo, acrescimo_cents)
     WHERE tenant_id = :tenant AND entidade_id = :ent AND id = :id AND destino = '' AND itens_versao = :versao`, escopo);
   if (alterada.changes !== 1) return false;
   apagarItensDaDespesa(id);
   itens.forEach((item, ordem) => exec(
     `INSERT INTO fin_despesa_itens (id, tenant_id, entidade_id, despesa_id, ordem, nome, nome_chave, valor_cents,
-      quantidade_mil, unidade, grupo, criado_em, criado_por)
-     VALUES (:item, :tenant, :ent, :id, :ordem, :nome, :chave, :valor_cents, :quantidade, :unidade, :grupo, :agora, :ator)`,
+      quantidade_mil, unidade, grupo, valor_incerto, criado_em, criado_por)
+     VALUES (:item, :tenant, :ent, :id, :ordem, :nome, :chave, :valor_cents, :quantidade, :unidade, :grupo, :incerto, :agora, :ator)`,
     { ...escopo, ...item, quantidade: item.quantidade_mil ?? null, unidade: item.unidade || '',
-      grupo: item.grupo || '', ordem, item: novoId(), agora: nowISO(), ator: tenancy.userAtual() }
+      grupo: item.grupo || '', incerto: item.valor_incerto ? 1 : 0, ordem, item: novoId(), agora: nowISO(), ator: tenancy.userAtual() }
   ));
   return true;
 }
@@ -1354,7 +1356,7 @@ function relatorioDespesasCapturadas({ inicio, fim, tipo, local, produto, detalh
     d.arquivo_nome, d.lote_id, t.nome AS tipo,
     CASE WHEN l.status = 'estornado' THEN 'estornada' WHEN l.status = 'contabilizado' THEN 'contabilizada'
       ELSE 'pendente' END AS estado_contabil`;
-  const produtos = detalhado ? ', i.nome AS produto, i.valor_cents AS produto_cents' : '';
+  const produtos = detalhado ? ', i.nome AS produto, i.valor_cents AS produto_cents, i.quantidade_mil, i.unidade, i.valor_incerto' : '';
   const ordem = detalhado ? ', i.ordem' : '';
   const registros = q(`SELECT ${colunas}${produtos} ${sql}
     ORDER BY data_gasto DESC, d.criado_em DESC, d.id DESC${ordem} LIMIT 31 OFFSET :offset`, bind);
@@ -1364,19 +1366,24 @@ function relatorioDespesasCapturadas({ inicio, fim, tipo, local, produto, detalh
   const locais = q(`SELECT DISTINCT d.local AS nome FROM fin_despesas_capturadas d
     WHERE ${mes} AND d.local <> '' ORDER BY d.local COLLATE NOCASE`, bind).map(l => l.nome);
   const conferencia = detalhado && !produto ? conferirValoresDosCupons(mes, bind) : null;
-  return { registros: registros.slice(0, 30), temMais: registros.length > 30, totais, locais, conferencia };
+  const medidas = detalhado ? q(`SELECT i.unidade, SUM(i.quantidade_mil) AS quantidade_mil
+    ${sql} AND i.quantidade_mil > 0 AND i.unidade <> '' GROUP BY i.unidade ORDER BY i.unidade`, bind) : [];
+  return { registros: registros.slice(0, 30), temMais: registros.length > 30, totais, locais, conferencia, medidas };
 }
 
 function conferirValoresDosCupons(mes, bind) {
-  const cupons = `SELECT d.id, d.nome, d.local, d.moeda, d.valor_cents, ${DATA_GASTO} AS data_gasto,
+  const cupons = `SELECT d.id, d.nome, d.local, d.moeda, d.valor_cents, d.arquivo_nome,
+    d.desconto_cents, d.acrescimo_cents, ${DATA_GASTO} AS data_gasto,
     COALESCE((SELECT SUM(i.valor_cents) FROM fin_despesa_itens i
       WHERE i.tenant_id = d.tenant_id AND i.entidade_id = d.entidade_id AND i.despesa_id = d.id), 0) AS itens_cents
     FROM fin_despesas_capturadas d WHERE ${mes} AND d.moeda IN ('BRL','USD') AND d.valor_cents IS NOT NULL
     ${bind.tipo ? 'AND d.tipo_id = :tipo' : ''} ${bind.local ? 'AND d.local = :local COLLATE NOCASE' : ''}`;
-  const totais = q(`SELECT moeda, SUM(valor_cents) AS cupons_cents, SUM(itens_cents) AS itens_cents
-     FROM (${cupons}) GROUP BY moeda ORDER BY moeda`, bind);
-  const diferencas = q(`SELECT * FROM (${cupons}) WHERE valor_cents <> itens_cents
-    ORDER BY ABS(valor_cents - itens_cents) DESC, data_gasto DESC, id LIMIT 21`, bind);
+  const totais = q(`SELECT moeda, SUM(valor_cents) AS cupons_cents, SUM(itens_cents) AS itens_cents,
+    SUM(desconto_cents) AS desconto_cents, SUM(acrescimo_cents) AS acrescimo_cents
+    FROM (${cupons}) GROUP BY moeda ORDER BY moeda`, bind);
+  const diferencas = q(`SELECT *, itens_cents + acrescimo_cents - desconto_cents AS ajustado_cents FROM (${cupons})
+    WHERE valor_cents <> ajustado_cents OR acrescimo_cents <> 0 OR desconto_cents <> 0
+    ORDER BY ABS(valor_cents - ajustado_cents) DESC, data_gasto DESC, id LIMIT 21`, bind);
   return { totais, diferencas: diferencas.slice(0, 20), temMais: diferencas.length > 20 };
 }
 
