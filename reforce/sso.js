@@ -6,8 +6,10 @@ const crypto = require('crypto');
 
 const derivarChave = (jwtSecret) => crypto.createHmac('sha256', String(jwtSecret)).update('reforce-sso-v1').digest('hex');
 
-function criarPasse(chave, { uid, nome }, agora = Date.now()) {
-  const corpo = Buffer.from(JSON.stringify({ u: String(uid), nome: String(nome || '').slice(0, 80), n: crypto.randomBytes(12).toString('base64url'), e: agora + 60_000 })).toString('base64url');
+function criarPasse(chave, { uid, nome, email, verificado }, agora = Date.now()) {
+  // `h`: marca (SHA-256) do e-mail, só se a Academia já o confirmou — é o que reconhece o estudante convidado pelo responsável
+  const h = verificado && email ? crypto.createHash('sha256').update(String(email).trim().toLowerCase()).digest('hex') : undefined;
+  const corpo = Buffer.from(JSON.stringify({ h, u: String(uid), nome: String(nome || '').slice(0, 80), n: crypto.randomBytes(12).toString('base64url'), e: agora + 60_000 })).toString('base64url');
   const sig = crypto.createHmac('sha256', chave).update(`passe.${corpo}`).digest('base64url');
   return `passe.${corpo}.${sig}`;
 }
@@ -35,7 +37,7 @@ function registrar(app, { jwtSecret, resolver }) {
     res.setHeader('Cache-Control', 'no-store');
     const s = resolver(req);
     if (!s) return res.status(200).type('html').send(PAGINA_ENTRAR);
-    const passe = criarPasse(chave, { uid: s.usuario.id, nome: s.usuario.nome });
+    const passe = criarPasse(chave, { uid: s.usuario.id, nome: s.usuario.nome, email: s.usuario.email, verificado: !!s.usuario.email_verificado });
     res.redirect(302, `https://${destino}/sso?t=${encodeURIComponent(passe)}`);
   });
 }

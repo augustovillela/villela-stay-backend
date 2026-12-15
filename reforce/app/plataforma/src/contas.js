@@ -1,4 +1,4 @@
-import { randomUUID, randomBytes } from 'node:crypto';
+import { randomUUID, randomBytes, createHash } from 'node:crypto';
 import { hashSenha, verificarSenha } from './seguranca.js';
 import { transacao } from './db.js';
 import { slug } from './carga.js';
@@ -82,10 +82,17 @@ export async function trocarSenhaPropria(db, contaId, { atual, nova, sessaoAtual
 }
 
 /** Cria a conta do estudante a partir do responsável, com consentimento e vínculo. O login é gerado (não é o nome). */
-export function criarEstudante(db, { responsavelId, apelido, serieId, senha, consentimento, anoLetivo, agora = agoraPadrao() }) {
+export const hashEmail = (email) => createHash('sha256').update(String(email).trim().toLowerCase()).digest('hex');
+
+export function criarEstudante(db, { responsavelId, apelido, serieId, senha, email, consentimento, anoLetivo, agora = agoraPadrao() }) {
   if (consentimento !== true && consentimento !== 'true' && consentimento !== 'on') throw new ErroPublico('é preciso aceitar o termo de consentimento');
   const ap = validarApelido(apelido);
   if (!ap.ok) throw new ErroPublico(`apelido inválido: ${ap.motivo}`);
+  const mail = String(email ?? '').trim().toLowerCase();
+  if (mail && !/^[^@\s]{1,64}@[^@\s]{1,200}\.[^@\s]{2,}$/.test(mail)) throw new ErroPublico('e-mail inválido');
+  const convite = mail ? hashEmail(mail) : null;
+  if (convite && db.prepare('SELECT 1 FROM contas WHERE convite_hash = ?').get(convite)) throw new ErroPublico('já existe um convite para esse e-mail', 409);
+  if (mail && !senha) senha = randomBytes(18).toString('base64url'); // entra pela Academia; esta senha ninguém conhece
   const se = validarSenha(senha);
   if (!se.ok) throw new ErroPublico(se.motivo);
   if (!db.prepare('SELECT 1 FROM series WHERE id = ?').get(serieId)) throw new ErroPublico('série inexistente');
@@ -97,12 +104,12 @@ export function criarEstudante(db, { responsavelId, apelido, serieId, senha, con
   do { login = `${slug(ap.valor) || 'aluno'}-${randomBytes(2).toString('hex')}`; } while (db.prepare('SELECT 1 FROM contas WHERE login = ?').get(login));
   const id = randomUUID();
   transacao(db, () => {
-    db.prepare("INSERT INTO contas (id, papel, nome_exibicao, criada_em, login, segredo_hash) VALUES (?,'estudante',?,?,?,?)").run(id, ap.valor, agora, login, hashSenha(senha));
+    db.prepare("INSERT INTO contas (id, papel, nome_exibicao, criada_em, login, segredo_hash, convite_hash) VALUES (?,'estudante',?,?,?,?,?)").run(id, ap.valor, agora, login, hashSenha(senha), convite);
     db.prepare('INSERT INTO matriculas (estudante_id, serie_id, ano_letivo) VALUES (?,?,?)').run(id, serieId, anoLetivo || new Date(agora).getUTCFullYear());
     db.prepare('INSERT INTO vinculos (responsavel_id, estudante_id, criado_em) VALUES (?,?,?)').run(responsavelId, id, agora);
     db.prepare('INSERT INTO consentimentos (id, responsavel_id, estudante_id, versao_texto, aceito_em) VALUES (?,?,?,?,?)').run(randomUUID(), responsavelId, id, VERSAO_TEXTO_CONSENTIMENTO, agora);
   });
-  return { id, login, apelido: ap.valor, serie_id: serieId };
+  return { id, login, apelido: ap.valor, serie_id: serieId, convidado: !!convite };
 }
 
 /** Liga ou desliga a descrição completa das figuras para o estudante (acessibilidade). */
