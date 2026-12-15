@@ -162,6 +162,12 @@ const F = {
   },
 
   // -------------------------------------------------------- moldura
+  urlDespesas() {
+    const params = new URLSearchParams({ tela: 'relatorio' });
+    const empresa = F.empresaId || F.eu.empresa.id;
+    if (empresa) params.set('empresa', empresa);
+    return '/finance/despesas/?' + params.toString();
+  },
   telaApp() {
     const e = F.eu;
     const abas = F.abasDoApp();
@@ -183,12 +189,16 @@ const F = {
           </div>
         </header>
         ${F.avisoDaConta()}
-        <div class="menu"><a class="btn btn-ghost" href="/finance/despesas/">Despesas</a>${abas.map(([id, rot]) =>
-          `<button class="btn ${F.tab === id ? '' : 'btn-ghost'}" onclick="F.ir('${id}')">${rot}</button>`).join('')}</div>
+        <nav class="menu" aria-label="Seções do Finance"><a id="f-despesas" class="btn btn-ghost" href="${F.esc(F.urlDespesas())}">Despesas</a>${abas.map(([id, rot]) =>
+          `<button class="btn ${F.tab === id ? '' : 'btn-ghost'}" onclick="F.ir('${id}')">${rot}</button>`).join('')}</nav>
         <div id="f-corpo"><p class="sub">Carregando…</p></div>
       </div>`;
     const sel = F.el('f-empresa');
-    if (sel) sel.onchange = () => { F.empresaId = sel.value; F.pintar(); };
+    if (sel) sel.onchange = () => {
+      F.empresaId = sel.value;
+      F.el('f-despesas').href = F.urlDespesas();
+      F.pintar();
+    };
     F.pintar();
   },
 
