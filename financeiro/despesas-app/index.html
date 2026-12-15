@@ -9,9 +9,9 @@
   <link rel="manifest" href="/finance/despesas/manifest.webmanifest">
   <link rel="apple-touch-icon" href="/assets/brand/villela-finance/favicon-192.png">
   <link rel="icon" href="/assets/brand/villela-finance/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/finance/despesas/app.css?v=5">
+  <link rel="stylesheet" href="/finance/despesas/app.css?v=6">
   <script src="/finance/despesas/ocr.js?v=3" defer></script>
-  <script src="/finance/despesas/app.js?v=8" defer></script>
+  <script src="/finance/despesas/app.js?v=9" defer></script>
 </head>
 <body>
   <header class="barra">
@@ -147,6 +147,7 @@
   <dialog id="itens-cupom" aria-labelledby="itens-titulo">
     <h2 id="itens-titulo">Itens do cupom</h2>
     <p id="descricao-itens" class="ajuda"></p>
+    <div id="itens-comprovante" hidden></div>
     <div class="filtros acoes-itens">
       <button id="ler-itens" type="button">Ler itens da foto</button>
       <button id="adicionar-item" type="button">Adicionar produto</button>
@@ -154,6 +155,10 @@
     <form id="form-itens">
       <div id="linhas-itens"></div>
       <datalist id="grupos-itens"></datalist>
+      <div class="duas-colunas">
+        <label>Desconto do cupom<input name="desconto" inputmode="decimal" type="text" maxlength="26" placeholder="0,00"></label>
+        <label>Acréscimo do cupom<input name="acrescimo" inputmode="decimal" type="text" maxlength="26" placeholder="0,00"></label>
+      </div>
       <p id="soma-itens" class="ajuda"></p>
       <p class="erro" role="alert" hidden></p>
       <div class="dialog-acoes">

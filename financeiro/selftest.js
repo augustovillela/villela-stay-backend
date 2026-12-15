@@ -5766,7 +5766,7 @@ testeAsync('HTTP: itens por produto e relatório mensal preservam o lançamento 
   assert.strictEqual(comProduto.totais[0].valor_cents, 1450);
   assert.strictEqual(comProduto.conferencia, null);
   const conferencia = (await get(consulta + '&lista=itens')).corpo.conferencia;
-  assert.deepStrictEqual(conferencia.totais, [{ moeda: 'BRL', cupons_cents: 2349, itens_cents: 2300 }]);
+  assert.deepStrictEqual(conferencia.totais, [{ moeda: 'BRL', cupons_cents: 2349, itens_cents: 2300, desconto_cents: 0, acrescimo_cents: 0 }]);
   assert.deepStrictEqual(conferencia.diferencas.map(c => [c.id, c.valor_cents, c.itens_cents]), [[despesa.id, 2349, 2300]]);
   assert.deepStrictEqual((await get(consulta, cookieB)).corpo.totais, []);
   assert.deepStrictEqual((await get(consulta.replace('2026-12', '2026-11'))).corpo.totais, []);
@@ -5912,6 +5912,60 @@ testeAsync('HTTP: gasto entra antes da contabilidade e acompanha correções sem
   assert.deepStrictEqual(novaLista.corpo.totais, [{ moeda: 'BRL', valor_cents: 3390, quantidade: 1 }]);
   assert.deepStrictEqual(novaLista.corpo.registros.map(x => [x.id, x.nome, x.estado_contabil]),
     [[d.id, 'Gasto corrigido', 'contabilizada']]);
+});
+
+testeAsync('HTTP: o cupom fecha com quantidades e ajustes, e o arquivo pode ser visto ou baixado', async () => {
+  const raiz = '/finance/api/despesas';
+  const post = (caminho, corpo) => pedir('POST', raiz + caminho, { corpo, cookie: cookieA });
+  const get = caminho => pedir('GET', raiz + caminho, { cookie: cookieA });
+  const tipo = (await post('/tipos', { nome: 'Teste de quantidades no cupom' })).corpo.tipo;
+  const ocr = { confianca: 95, texto: [
+    'MERCEARIA MODELO', 'CNPJ 11.111.111/0001-00', 'Emissão: 11/12/2026',
+    'CODIGO DESCRICAO QTD UN VL UNIT VL TOTAL',
+    '001 789123456 SALADA DE FRUTAS 2 UN X 5,40',
+    '002 789123457 BANANA', '0,750 KG X 8,00',
+    '003 789123458 PAO DE QUEIJO 3 UN 2,50',
+    '004 789123459 SUCO 1 UN 4,00 4,00',
+    'Qtde total de itens 4', 'Valor total R$ 28,30', 'Desconto R$ 2,40', 'Acréscimo R$ 0,50',
+    'Valor a pagar R$ 26,40', 'Forma de pagamento', 'Valor Pago R$ 30,00', 'Troco R$ 3,60',
+  ].join('\n') };
+  const arquivo = Buffer.from('%PDF-1.4\n%%EOF\n');
+  const r = await post('/cupom', { chave: cryptoNode.randomUUID(), ocr,
+    arquivo: { nome: 'exemplo.pdf', base64: arquivo.toString('base64') } });
+  assert.strictEqual(r.status, 200, r.cru);
+  const despesa = r.corpo.despesa;
+  assert.deepStrictEqual([despesa.valor_cents, despesa.desconto_cents, despesa.acrescimo_cents], [2640, 240, 50]);
+  const rota = '/' + despesa.id;
+  const lidos = (await get(rota + '/itens')).corpo.itens;
+  assert.deepStrictEqual(lidos.map(i => [i.valor_cents, i.quantidade_mil, i.unidade, i.valor_incerto]),
+    [[1080, 2000, 'UN', 0], [600, 750, 'KG', 0], [750, 3000, 'UN', 0], [400, 1000, 'UN', 0]]);
+  assert.strictEqual(lidos.reduce((s, i) => s + i.valor_cents, 0) - despesa.desconto_cents + despesa.acrescimo_cents, despesa.valor_cents);
+
+  const semTotal = await post(rota + '/itens/sugerir', { ocr: {
+    ...ocr, texto: 'CODIGO DESCRICAO QTD UN VL UNIT\n001 789123456 BANANA 2 UN 5,00\n002 789123457 MACA 2 UN 5,00',
+  } });
+  assert.deepEqual(semTotal.corpo.itens.map(i => [i.valor_cents, i.valor_incerto]), [[500, true], [500, true]]);
+  await post(rota + '/classificar', { tipoId: tipo.id });
+  const relatorio = (await get('/relatorio?lista=itens&mes=2026-12&tipo=' + tipo.id)).corpo;
+  assert.deepStrictEqual(relatorio.medidas, [{ unidade: 'KG', quantidade_mil: 750 }, { unidade: 'UN', quantidade_mil: 6000 }]);
+  assert.deepStrictEqual(relatorio.conferencia.totais,
+    [{ moeda: 'BRL', cupons_cents: 2640, itens_cents: 2830, desconto_cents: 240, acrescimo_cents: 50 }]);
+  assert.strictEqual(relatorio.conferencia.diferencas[0].ajustado_cents, 2640);
+  assert.strictEqual(relatorio.registros[0].arquivo_nome, 'exemplo.pdf');
+
+  const url = base + raiz + rota + '/arquivo';
+  const ver = await fetch(url + '?visualizar=1', { headers: { Cookie: cookieA } });
+  assert.strictEqual(ver.status, 200);
+  assert.match(ver.headers.get('content-disposition'), /^inline/);
+  assert.match(ver.headers.get('content-type'), /^application\/pdf/);
+  assert.deepStrictEqual(Buffer.from(await ver.arrayBuffer()), arquivo);
+  const baixar = await fetch(url, { headers: { Cookie: cookieA } });
+  assert.match(baixar.headers.get('content-disposition'), /^attachment/);
+  await baixar.arrayBuffer();
+  assert.strictEqual((await get(rota + '/itens')).corpo.despesa.lote_id, null);
+  const outraEmpresa = await fetch(url + '?visualizar=1', { headers: { Cookie: cookieB } });
+  assert.strictEqual(outraEmpresa.status, 404);
+  await outraEmpresa.arrayBuffer();
 });
 
 testeAsync('HTTP: fecha o servidor', () => new Promise(r => servidor.close(r)));

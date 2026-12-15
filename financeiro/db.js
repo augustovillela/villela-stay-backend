@@ -608,6 +608,20 @@ const MIGRACOES = [
       }
     },
   },
+  {
+    nome: 'fin-0023-descontos-e-acrescimos-dos-cupons',
+    aplicar() {
+      if (!temColuna('fin_despesa_itens', 'valor_incerto')) {
+        db.exec('ALTER TABLE fin_despesa_itens ADD COLUMN valor_incerto INTEGER NOT NULL DEFAULT 0 CHECK (valor_incerto IN (0, 1))');
+      }
+      for (const coluna of ['desconto_cents', 'acrescimo_cents']) {
+        if (!temColuna('fin_despesas_capturadas', coluna)) {
+          db.exec(`ALTER TABLE fin_despesas_capturadas ADD COLUMN ${coluna}
+            INTEGER NOT NULL DEFAULT 0 CHECK (${coluna} >= 0)`);
+        }
+      }
+    },
+  },
 ];
 
 for (const m of MIGRACOES) {

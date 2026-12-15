@@ -8,7 +8,7 @@ const ledger = require('./ledger');
 const entitlements = require('./entitlements');
 const { normalizarMedida } = require('./medidas-cupom');
 const { calcularCesta } = require('./cesta-precos');
-const { dataValida, lerCamposDoCupom, lerItensDoCupom, chaveProduto } = require('./cupom-ocr');
+const { dataValida, lerCamposDoCupom, lerDetalhesDoCupom, chaveProduto } = require('./cupom-ocr');
 
 const LIMITE_ARQUIVO = 8 * 1024 * 1024;
 const BASE = '/finance/api/despesas';
@@ -127,12 +127,14 @@ function registrar(d, automatico = false) {
     const repetida = repo.despesaPorEnvio(chave);
     if (repetida) return repetida;
     const despesa = repo.gravarDespesaCapturada({ ...dados, chave, ...anexo });
-    const itens = automatico ? lerItensDoCupom(d.ocr).map(item => ({ ...item, chave: chaveProduto(item.nome) })) : [];
-    if (itens.length) repo.substituirItensDaDespesa(despesa.id, despesa.itens_versao, itens);
+    const leitura = automatico ? lerDetalhesDoCupom(d.ocr, dados.valor) : null;
+    const itens = leitura ? leitura.itens.map(item => ({ ...item, chave: chaveProduto(item.nome) })) : [];
+    const registrarLeitura = leitura && (itens.length || leitura.ajustes.desconto_cents || leitura.ajustes.acrescimo_cents);
+    if (registrarLeitura) repo.substituirItensDaDespesa(despesa.id, despesa.itens_versao, itens, leitura.ajustes);
     auditoria.registrar('despesa.enviar', {
       objetoTipo: 'despesa', objetoId: despesa.id, detalhe: { moeda: dados.moeda, valor_cents: dados.valor, comprovante: !!anexo.arquivo, leitura: dados.leitura, itens: itens.length },
     });
-    return itens.length ? repo.despesaCapturada(despesa.id) : despesa;
+    return registrarLeitura ? repo.despesaCapturada(despesa.id) : despesa;
   });
 }
 
@@ -222,11 +224,14 @@ function salvarItens(id, dados) {
     return { nome, chave, grupo, ...medida,
       valor_cents: valorMonetario(item.valor, 'o valor da linha ' + (i + 1), { aceitaZero: true }) };
   });
+  const ajustes = {};
+  if (dados.desconto != null) ajustes.desconto_cents = valorMonetario(dados.desconto || '0', 'o desconto do cupom', { aceitaZero: true });
+  if (dados.acrescimo != null) ajustes.acrescimo_cents = valorMonetario(dados.acrescimo || '0', 'o acréscimo do cupom', { aceitaZero: true });
   return transacao(() => {
-    if (!repo.substituirItensDaDespesa(id, versao, itens)) {
+    if (!repo.substituirItensDaDespesa(id, versao, itens, ajustes)) {
       falhar('Os itens mudaram nesta despesa. Reabra a lista para conferir a versão mais recente.', 409);
     }
-    auditoria.registrar('despesa.itens.salvar', { objetoTipo: 'despesa', objetoId: id, detalhe: { itens: itens.length } });
+    auditoria.registrar('despesa.itens.salvar', { objetoTipo: 'despesa', objetoId: id, detalhe: { itens: itens.length, ...ajustes } });
     return { despesa: repo.despesaCapturada(id), itens: repo.itensDaDespesa(id) };
   });
 }
@@ -383,7 +388,12 @@ function registrarRotasDespesas(app, rota) {
   app.get(BASE + '/:id/arquivo' , privar, ...rota((req, res) => {
     const arquivo = arquivoDaEmpresa(req.params.id);
     res.set('X-Content-Type-Options', 'nosniff');
-    res.attachment(arquivo.nome).type(arquivo.mime).send(Buffer.from(arquivo.dados));
+    res.attachment(arquivo.nome).type(arquivo.mime);
+    if (req.query.visualizar === '1') {
+      res.set('Content-Disposition', String(res.get('Content-Disposition')).replace(/^attachment/i, 'inline'));
+      res.set('Content-Security-Policy', "default-src 'none'; frame-ancestors 'none'; base-uri 'none'");
+    }
+    res.send(Buffer.from(arquivo.dados));
   }, leitura));
   const conciliacao = { ...envio, modulo: 'bancos' };
   app.post(BASE + '/:id/extrato/sugestoes', privar, ...rota(req => sugerirConciliacao(req.params.id, req.body || {}), conciliacao));
@@ -396,8 +406,8 @@ function registrarRotasDespesas(app, rota) {
   }, leitura));
   app.post(BASE + '/:id/itens', privar, ...rota(req => salvarItens(req.params.id, req.body || {}), envio));
   app.post(BASE + '/:id/itens/sugerir', privar, ...rota(req => {
-    despesaAtiva(req.params.id);
-    return { itens: lerItensDoCupom(req.body?.ocr) };
+    const despesa = despesaAtiva(req.params.id);
+    return lerDetalhesDoCupom(req.body?.ocr, despesa.valor_cents);
   }, envio));
   for (const [caminho, acao] of [['classificar', ''], ['propaganda', 'propaganda'], ['eliminar', 'eliminada']]) {
     app.post(BASE + '/:id/' + caminho, privar, ...rota(req => ({

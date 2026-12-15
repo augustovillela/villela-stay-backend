@@ -40,15 +40,11 @@ function totalDoCupom(linhas) {
     const linha = linhas[i];
     const chave = normalizar(linha);
     if (/\b(sub[ -]?total|itens|tributos?|impostos?|descontos?|troco|economia|parcela)\b/.test(chave)) continue;
-    const explicito = /\btotal\s+(?:a pagar|pago|da compra|da venda|geral|liquido)\b|\bvalor\s+(?:a pagar|total|liquido)\b|\bamount due\b/.test(chave);
-    if (!explicito && !/^\s*(?:grand\s+)?total(?:\s|:|$)/.test(chave)) continue;
-    const numeros = linha.match(/\b\d+(?:[.,]\d{3})*[.,]\d{2}\b/g) ||
-      linhas[i + 1]?.match(/^\s*(?:(?:US|R)\$|USD|BRL|\$)?\s*(\d+(?:[.,]\d{3})*[.,]\d{2})\s*$/i)?.slice(1);
-    if (numeros?.length !== 1) continue;
-    try {
-      const valor = dinheiro.paraCentavos(numeros[0]);
-      if (valor > 0) valores.push({ valor, pontuacao: explicito ? 2 : 1 });
-    } catch { /* Número impreciso ou ilegível fica para revisão. */ }
+    const devido = /\b(?:total|valor)\s+(?:a pagar|liquido)\b|\bamount due\b/.test(chave);
+    const explicito = /\btotal\s+(?:pago|da compra|da venda|geral)\b|\bvalor\s+total\b/.test(chave);
+    if (!devido && !explicito && !/^\s*(?:grand\s+)?total(?:\s|:|$)/.test(chave)) continue;
+    const valor = valoresImpressos(linhas, i);
+    if (valor > 0) valores.push({ valor, pontuacao: devido ? 3 : explicito ? 2 : 1 });
   }
   const melhor = Math.max(0, ...valores.map(v => v.pontuacao));
   const candidatos = new Set(valores.filter(v => v.pontuacao === melhor).map(v => v.valor));
@@ -81,7 +77,7 @@ function categoriaDoCupom(local, tipos) {
 }
 
 function lerCamposDoCupom(resultado, tipos) {
-  const texto = typeof resultado?.texto === 'string' ? resultado.texto.trim().slice(0, 16000) : '';
+  const texto = typeof resultado?.texto === 'string' ? resultado.texto.trim().slice(0, 48000) : '';
   if (!texto || typeof resultado.confianca !== 'number' || resultado.confianca < 48) {
     return { nome: '', local: '', data: '', valor: null, moeda: '', tipo: null, leitura: 'ilegivel' };
   }
@@ -97,20 +93,113 @@ function lerCamposDoCupom(resultado, tipos) {
   return { nome: local, local, data, valor, moeda, tipo, leitura: local || data || valor || moeda ? 'lida' : 'ilegivel' };
 }
 
-const TOTAL_ITEM = /(\d+(?:[.,]\d{3})*[.,]\d{2})\s*$/;
-const CABECALHO_ITENS = /\b(?:descricao|produto[s]?)\b.*\b(?:vlr?|valor|total|qtd|quantidade|unitario)\b|\b(?:cod(?:igo)?|item)\s+(?:descr(?:icao)?|produto[s]?)\b/;
+const TOTAL_ITEM = /(\d+(?:[.,]\d{3})*[.,]\d{2,4})(?:\s+(?:F|I|T|N|S)\d{1,2})?\s*$/i;
+const CABECALHO_ITENS = /\b(?:descri[cç][aã]o|produto[s]?)\b.*\b(?:vlr?|valor|total|qtd|quantidade|qtde|unit[aá]rio)\b|\b(?:cod(?:igo)?|item)\s+(?:descr(?:icao)?|produto[s]?)\b/;
 const FIM_ITENS = /^(?:qtd(?:e|\.?)?\s+total|quantidade\s+total|valor\s+(?:total|a pagar)|total|sub[ -]?total|forma\s+de\s+pagamento|forma\s+pagamento|pagamento|troco|tributos|consulta|chave\s+de\s+acesso|informacoes?\s+adicionais)\b/;
-const NAO_ITEM = /^(?:cnpj|cpf|cep|loja|caixa|coo|data|hora|emissao|emitido|operador|nota|cupom|danfe|recibo|endere[cç]o|rodovia|rua|avenida|pix|credito|debito|cartao|aprox|desconto|acrescimo|dinheiro)\b/;
+const NAO_ITEM = /^(?:cnpj|cpf|cep|loja|caixa|coo|data|hora|emissao|emitido|operador|nota|cupom|danfe|nfs?-?e\b|recibo|endere[cç]o|rodovia|rua|avenida|pix|credito|debito|cartao|aprox|desconto|acrescimo|dinheiro)\b/;
 const CODIGO_ITEM = /^(?:(?:\d{1,3}[ .-]+)?\d{4,14}(?:[/-]\d{2,6})?[ \t.-]+|\d{1,3}[.)]\s+)/;
-const UNIDADE_ITEM = /(?:^|\s)(\d+(?:[,.]\d{1,3})?)\s*(X|UNID|UND|UN|KG|G|ML|LT|L|CX|PCT|PC|PÇ|BD)\b/gi;
+const UNIDADE_ITEM = /(?:^|[\s:])(\d+(?:[,.]\d{1,3})?)\s*(X|×|UNID|UND|UN|KG|G|ML|LT|L|CX|PCT|PC|PÇ|BD)(?=\s|[=:x×]|$)/gi;
 const ultimaQuantidade = linha => [...linha.matchAll(UNIDADE_ITEM)].at(-1);
+const NUMEROS_ITEM = /\d+(?:[.,]\d{3})*[.,]\d{2,4}/g;
 
 function chaveProduto(nome) {
   return normalizar(nome).replace(/[^a-z0-9]+/g, ' ').trim();
 }
 
-function lerItensDoCupom(resultado) {
-  if (typeof resultado?.texto !== 'string' || typeof resultado.confianca !== 'number' || resultado.confianca < 48) return [];
+function valoresImpressos(linhas, i) {
+  const numeros = linhas[i].match(/\b\d+(?:[.,]\d{3})*[.,]\d{2}\b/g) ||
+    linhas[i + 1]?.match(/^\s*(?:(?:US|R)\$|USD|BRL|\$)?\s*[+-]?\s*(\d+(?:[.,]\d{3})*[.,]\d{2})\s*-?\s*$/i)?.slice(1);
+  if (numeros?.length !== 1) return null;
+  try { return dinheiro.paraCentavos(numeros[0]); }
+  catch { return null; }
+}
+
+function ajustesDoCupom(linhas) {
+  const descontos = new Set();
+  const acrescimos = new Set();
+  let noResumo = false;
+  for (let i = 0; i < linhas.length; i++) {
+    const linha = normalizar(linhas[i]);
+    if (/^(?:forma\s+(?:de\s+)?pagamento|troco|tributos|chave\s+de\s+acesso)\b/.test(linha)) noResumo = false;
+    if (/^(?:qtd(?:e|\.?)?\s+total|quantidade\s+total|(?:valor\s+)?total|sub[ -]?total)\b/.test(linha)) noResumo = true;
+    const ajuste = /^(?:valor\s+)?(?:total\s+d[eo]s?\s+)?(descontos?|acrescimos?)\b/.exec(linha);
+    if (!ajuste || /\b(?:do item|por item|do produto|da unidade)\b/.test(linha)) continue;
+    if (!noResumo && !/\b(?:total|do cupom|na compra|geral)\b/.test(linha)) continue;
+    const valor = valoresImpressos(linhas, i);
+    if (valor != null) (ajuste[1].startsWith('desconto') ? descontos : acrescimos).add(valor);
+  }
+  return {
+    desconto_cents: descontos.size === 1 ? descontos.values().next().value : 0,
+    acrescimo_cents: acrescimos.size === 1 ? acrescimos.values().next().value : 0,
+  };
+}
+
+function multiplicarPreco(medida, preco) {
+  const quantidade = normalizarMedida(medida[1], 'UN')?.quantidade_mil;
+  if (!quantidade || !preco) return null;
+  const corte = Math.max(preco.lastIndexOf(','), preco.lastIndexOf('.'));
+  const inteiro = preco.slice(0, corte).replace(/\D/g, '');
+  const fracao = preco.slice(corte + 1).padEnd(4, '0');
+  const centavos = Number((BigInt(quantidade) * BigInt(inteiro + fracao) + 50000n) / 100000n);
+  return Number.isSafeInteger(centavos) ? centavos : null;
+}
+
+function itemDaLinha(linha, valor, anterior) {
+  const medida = ultimaQuantidade(linha.slice(0, valor.index));
+  const semPreco = medida ? linha.slice(0, medida.index) : linha.slice(0, valor.index);
+  const descricao = semPreco.replace(CODIGO_ITEM, '').trim()
+    .replace(/(?:\s+(?:(?:US|R)?\$)?\s*\d+(?:[.,]\d{3})*[.,]\d{2,4})+\s*$/i, '')
+    .replace(/(?:US\$|R\$|\$|[|:;.-])+\s*$/i, '').trim();
+  const nome = (!/[A-Za-zÀ-ÿ]{2}/.test(descricao) ? anterior : descricao).slice(0, 160);
+  if (chaveProduto(nome).length < 3 || !/[A-Za-zÀ-ÿ]{2}/.test(nome) || NAO_ITEM.test(normalizar(nome))) return null;
+  const valorImpresso = multiplicarPreco(['', '1'], valor[1]);
+  if (valorImpresso == null) return null;
+  if (!medida) return { nome, valor_cents: valorImpresso };
+
+  const unidade = medida[2] === '×' ? 'X' : medida[2];
+  const dados = normalizarMedida(medida[1], unidade);
+  const valores = linha.slice(medida.index + medida[0].length).match(NUMEROS_ITEM) || [];
+  if (!valores.length || !dados) return { nome, valor_cents: valorImpresso, ...dados };
+
+  const calculado = multiplicarPreco(medida, valores[0]);
+  const multiplicacao = /^[X×]$/i.test(medida[2]) ||
+    /^\s*[x×*]\s*/i.test(linha.slice(medida.index + medida[0].length));
+  if (calculado !== null && multiplicacao && valores.length === 1) return { nome, valor_cents: calculado, ...dados };
+  return { nome, valor_cents: valorImpresso, ...dados,
+    alternativa: calculado !== valorImpresso ? calculado : null };
+}
+
+// Para colunas sem rótulo legível, só troca o valor se houver uma única
+// combinação das leituras impressas e dos produtos quantidade × preço que feche o cupom.
+function conciliarValores(itens, alvo) {
+  if (!Number.isSafeInteger(alvo)) return false;
+  const soma = itens.reduce((t, i) => t + i.valor_cents, 0);
+  if (soma === alvo) return true;
+  const pendentes = itens.filter(i => i.alternativa != null);
+  if (!Number.isSafeInteger(soma) || !pendentes.length || pendentes.length > 24) return false;
+  const diferenca = alvo - soma;
+  let estados = new Map([[0, []]]);
+  for (const item of pendentes) {
+    const passo = item.alternativa - item.valor_cents;
+    const proximos = new Map(estados);
+    for (const [saldo, escolhas] of estados) {
+      const comItem = saldo + passo;
+      const combinacao = escolhas ? [...escolhas, item] : null;
+      proximos.set(comItem, proximos.has(comItem) ? null : combinacao);
+    }
+    if (proximos.size > 5000) return false;
+    estados = proximos;
+  }
+  const escolhas = estados.get(diferenca);
+  if (!escolhas) return false;
+  escolhas.forEach(item => { item.valor_cents = item.alternativa; });
+  return true;
+}
+
+function lerDetalhesDoCupom(resultado, totalConhecido) {
+  if (typeof resultado?.texto !== 'string' || typeof resultado.confianca !== 'number' || resultado.confianca < 48) {
+    return { itens: [], ajustes: { desconto_cents: 0, acrescimo_cents: 0 } };
+  }
   const linhas = resultado.texto.slice(0, 48000).split(/\r?\n/).map(l => l.trim()).filter(Boolean);
   const itens = [];
   let tabela = false;
@@ -123,31 +212,27 @@ function lerItensDoCupom(resultado) {
 
     const valor = linha.match(TOTAL_ITEM);
     const temCodigo = CODIGO_ITEM.test(linha);
-    const unidade = ultimaQuantidade(linha);
     if (!valor) {
       anterior = (tabela || temCodigo) && /[A-Za-zÀ-ÿ]{2}/.test(linha) && linha.length <= 160
         ? linha.replace(CODIGO_ITEM, '') : '';
       continue;
     }
-    if (!tabela && !temCodigo && !unidade && !anterior) continue;
-    let descricao = linha.slice(0, valor.index).replace(CODIGO_ITEM, '').trim();
-    const quantidade = ultimaQuantidade(descricao);
-    if (quantidade) descricao = descricao.slice(0, quantidade.index);
-    descricao = descricao.replace(/(?:\s+(?:(?:US|R)?\$)?\s*\d+(?:[.,]\d{3})*[.,]\d{2})+\s*$/i, '')
-      .replace(/(?:US\$|R\$|\$|[|:;.-])+\s*$/i, '').trim();
-    const usaAnterior = !/[A-Za-zÀ-ÿ]{2}/.test(descricao) && (unidade || /^\s*(?:R\$|\$)?\s*\d/.test(linha));
-    const nome = (usaAnterior ? anterior : descricao).slice(0, 160);
-    anterior = '';
-    if (chaveProduto(nome).length < 3 || !/[A-Za-zÀ-ÿ]{2}/.test(nome) || NAO_ITEM.test(normalizar(nome))) continue;
+    if (!tabela && !temCodigo && !ultimaQuantidade(linha) && !anterior) continue;
     try {
-      const valorCents = dinheiro.paraCentavos(valor[1]);
-      const medida = quantidade || unidade;
-      const dados = medida ? normalizarMedida(medida[1], medida[2]) : null;
-      if (valorCents >= 0) itens.push({ nome, valor_cents: valorCents, ...dados });
-    } catch { /* Linha ambígua ou inválida segue sem sugestão. */ }
+      const item = itemDaLinha(linha, valor, anterior);
+      if (item) itens.push(item);
+    } catch { /* Linha incompleta permanece para conferência. */ }
+    anterior = '';
     if (itens.length === 500) break;
   }
-  return itens;
+
+  const ajustes = ajustesDoCupom(linhas);
+  const total = totalConhecido ?? totalDoCupom(linhas);
+  const alvo = total == null ? null : total + ajustes.desconto_cents - ajustes.acrescimo_cents;
+  const fechou = conciliarValores(itens, alvo);
+  return { itens: itens.map(({ alternativa, ...item }) => ({
+    ...item, valor_incerto: alternativa != null && !fechou,
+  })), ajustes };
 }
 
-module.exports = { dataValida, lerCamposDoCupom, lerItensDoCupom, chaveProduto };
+module.exports = { dataValida, lerCamposDoCupom, lerDetalhesDoCupom, chaveProduto };
