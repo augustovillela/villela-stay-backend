@@ -88,7 +88,7 @@ export async function tratarApp(db, req, res, url, { agora = () => new Date().to
   if (raiz === 'entrar') {
     if (!ehPost) {
       if (api) { json(res, 405, { erro: 'use POST' }); return true; }
-      html(res, 200, pagina({ titulo: 'Entrar', trilha: [{ nome: 'Início', href: '/' }, { nome: 'Entrar' }], corpo: `<form method="post" action="/entrar"><p><label>Usuário <input name="login" autocomplete="username" required></label></p><p><label>Senha <input name="senha" type="password" autocomplete="current-password" required></label></p><button>Entrar</button></form><p class="aviso">Contas de crianças são criadas e mantidas pelo responsável.</p>` }));
+      html(res, 200, pagina({ titulo: 'Entrar', trilha: [{ nome: 'Início', href: '/' }, { nome: 'Entrar' }], corpo: `<div class="caixa"><p>Entre para ver a sua próxima atividade.</p><form method="post" action="/entrar"><p><label>Usuário <input name="login" autocomplete="username" autocapitalize="none" required></label></p><p><label>Senha <input name="senha" type="password" autocomplete="current-password" required></label></p><p class="grande"><button>Entrar</button></p></form></div><p class="recado">Contas de crianças são criadas e mantidas pelo responsável. Esqueceu a senha? Peça ajuda a ele.</p>` }));
       return true;
     }
     const ip = ipDoPedido(req, confiarProxy);

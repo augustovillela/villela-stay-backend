@@ -15,6 +15,8 @@ import { habilidadePorCodigo, serieDaHabilidade } from './aprendizagem.js';
 import { itemParaEstudante } from './avaliacao.js';
 import { renderFigura } from './figuras.js';
 import * as t from './trilha.js';
+import { pistasDaTentativa, registrarPista } from './aprendizagem.js';
+import { percurso, marco, foraDaTela, FRASE } from './visual.js';
 import { configR2, enderecoDoVideo } from './r2.js';
 
 const pc = (n) => `${Math.round(n * 100)}%`;
@@ -68,20 +70,71 @@ export function servirVideo(req, res, codigo) {
 }
 
 // ---------------- estudante ----------------
+const dia = (iso) => new Intl.DateTimeFormat('sv-SE', { timeZone: 'America/Sao_Paulo' }).format(new Date(iso));
+const URGENCIA = { prova_aberta: 0, revisao: 1, licao: 2, entrada: 3 };
+/** No empate, Português e Matemática vêm antes: são a base das outras matérias. */
+const BASE = ['Língua Portuguesa', 'Matemática'];
+const base = (nome) => (BASE.includes(nome) ? BASE.indexOf(nome) : BASE.length);
+
+// A criança não lê ano nem "fraco": o que para os pais é teste e reforço, para ela é aquecimento e revisão.
+const ROTULO_ALUNO = { ...t.ROTULO_PROVA, entrada: 'Aquecimento' };
+function textoAluno(db, eid, p) {
+  if (p.tipo === 'prova_aberta') return `Terminar: ${ROTULO_ALUNO[t.provaDoEstudante(db, eid, p.prova_id).tipo]}`;
+  if (p.tipo === 'entrada') return 'Fazer um aquecimento';
+  if (p.tipo === 'revisao') return 'Revisar o que você já aprendeu';
+  if (p.tipo !== 'licao') return p.texto;
+  const ano = (id) => t.seriesTodas(db).find((x) => x.id === id)?.ordem;
+  const revisao = p.motivo !== 'próxima lição da trilha' || ano(p.serie_id) < t.matriculaDe(db, eid)?.ordem;
+  return `${revisao ? 'Revisar' : 'Aprender'}: ${aulaDaHabilidade(db, p.codigo)?.titulo || 'próxima lição'}`;
+}
+
+/** O que o sistema registrou de fato: último teste concluído e dias desde então. */
+function ultimoTreino(db, eid, agora) {
+  const p = db.prepare('SELECT tipo, nota, concluida_em FROM provas WHERE estudante_id = ? AND concluida_em IS NOT NULL ORDER BY concluida_em DESC LIMIT 1').get(eid);
+  if (!p) return null;
+  return { ...p, hoje: dia(p.concluida_em) === dia(agora), dias: Math.floor((Date.parse(agora) - Date.parse(p.concluida_em)) / 86_400_000) };
+}
+
+function proximaHtml(db, s, passos, comecou, ultimo) {
+  const alvo = passos.filter((x) => x.p.tipo !== 'em_dia').sort((a, b) => URGENCIA[a.p.tipo] - URGENCIA[b.p.tipo] || (b.ja - a.ja) || base(a.c.nome) - base(b.c.nome))[0];
+  if (!alvo) return `<section class="proxima" aria-labelledby="prox"><h2 id="prox">${passos.length ? 'Tudo em dia' : 'Sua trilha está sendo preparada'}</h2><p class="frase">${passos.length ? FRASE.excelencia : 'Ainda não há conteúdo disponível para o seu ano.'}</p></section>`;
+  const { c, p } = alvo;
+  const nome = textoAluno(db, s.conta.id, p);
+  const frase = ultimo && ultimo.dias >= 4 ? FRASE.voltar
+    : !comecou ? FRASE.comecar
+    : p.tipo === 'prova_aberta' ? FRASE.capricho
+    : p.tipo === 'licao' && p.motivo !== 'próxima lição da trilha' ? FRASE.errar
+    : FRASE.explicar;
+  return `<section class="proxima" aria-labelledby="prox"><span class="materia">${esc(c.nome)}</span><h2 id="prox">${esc(nome)}</h2><p class="frase">${frase}</p><div class="grande">${botao(s, `/trilha/${c.id}/continuar`, comecou ? 'Continuar estudando' : 'Começar minha atividade')}</div></section>`;
+}
+
 function inicioHtml(db, eid, s, agora) {
   const m = t.matriculaDe(db, eid);
   const comps = m ? t.componentesDisponiveis(db, m.ordem) : [];
-  const cards = comps.map((c) => {
-    const p = t.proximoPasso(db, eid, c.id, { agora });
-    return `<li class="hab"><a href="/trilha/${esc(c.id)}"><strong>${esc(c.nome)}</strong></a><br>${esc(p.texto)}${p.tipo === 'em_dia' ? '' : botao(s, `/trilha/${c.id}/continuar`, 'Continuar')}</li>`;
-  }).join('');
+  const libs = t.liberacoesDe(db, eid);
+  const comecou = !!db.prepare('SELECT 1 FROM provas WHERE estudante_id = ?').get(eid);
+  const passos = comps.map((c) => {
+    const doAno = t.mapaDoComponente(db, c.id).filter((h) => h.serie_id === m.id);
+    return {
+      c, p: t.proximoPasso(db, eid, c.id, { agora }),
+      ja: db.prepare('SELECT COUNT(*) AS n FROM provas WHERE estudante_id = ? AND componente_id = ?').get(eid, c.id).n,
+      liberadas: doAno.filter((h) => libs.has(h.id)).length, total: doAno.length,
+    };
+  });
+  const cards = [...passos].sort((a, b) => base(a.c.nome) - base(b.c.nome)).map(({ c, p, liberadas, total }) => `<li><a href="/trilha/${esc(c.id)}"><strong>${esc(c.nome)}</strong></a><p>${esc(textoAluno(db, eid, p))}</p>${liberadas ? `<label>${liberadas} de ${total} habilidades deste ano<progress max="${total}" value="${liberadas}"></progress></label>` : ''}${p.tipo === 'em_dia' ? '' : botao(s, `/trilha/${c.id}/continuar`, 'Continuar')}</li>`).join('');
+  const ultimo = ultimoTreino(db, eid, agora);
+  const festa = ultimo?.hoje ? marco(ultimo.tipo === 'revisao' ? 'Revisão concluída. Você fez o treino de hoje!' : 'Atividade concluída. Você fez o treino de hoje!') : '';
   const anos = t.seriesTodas(db).map((x) => `<option value="${esc(x.id)}"${x.id === m?.id ? ' selected' : ''}>${esc(x.rotulo)}${x.etapa === 'Ensino Médio' ? ' do Médio' : ''}</option>`).join('');
   return pagina({
     titulo: `Olá, ${s.conta.nome}`, trilha: [{ nome: 'Início', href: '/' }, { nome: 'Minha trilha' }],
-    corpo: `<form method="post" action="/trilha/ano">${oculto(s)}<p><label>Em que ano você está? <select name="serie_id">${anos}</select></label> <button>Salvar</button></p></form>
+    corpo: `${proximaHtml(db, s, passos, comecou, ultimo)}${festa}
+${libs.size ? marco(`Você já liberou ${libs.size} ${libs.size === 1 ? 'habilidade' : 'habilidades'}. Cada treino conta.`) : ''}
 <h2>Suas matérias</h2><p>Aperte <strong>Continuar</strong>: o curso escolhe o próximo passo. Com ${pc(t.NOTA_MINIMA)} ou mais, o conteúdo é liberado.</p>
-<ul>${cards || '<li>Ainda não há conteúdo disponível para o seu ano.</li>'}</ul>
-<p><a href="/trilha/minha-jornada">Ver minha jornada</a> · <a href="/aluno">Ver o detalhe por habilidade</a></p>${sair(s)}`,
+<ul class="materias">${cards || '<li>Ainda não há conteúdo disponível para o seu ano.</li>'}</ul>
+${foraDaTela(agora, m?.ordem)}
+${comecou ? '' : `<h2>Seu caminho em cada aula</h2>${percurso()}`}
+<p class="acoes"><a class="botao claro" href="/trilha/minha-jornada">Ver minha jornada</a></p>
+<form method="post" action="/trilha/ano">${oculto(s)}<p><label>Em que ano você está? <select name="serie_id">${anos}</select></label> <button>Salvar</button></p></form>${sair(s)}`,
   });
 }
 
@@ -99,7 +152,7 @@ function materiaHtml(db, eid, comp, sid, s, agora) {
     const habs = b.habs.map((h) => `<li>${libs.has(h.id) ? '✅' : '⬜'} <a href="/trilha/licao/${esc(h.codigo_oficial)}">${esc(h.codigo_oficial)}</a> ${esc(h.texto_oficial.slice(0, 90))}</li>`).join('');
     return `<section class="revisar"><h3>${esc(b.titulo)}</h3><p>${n === b.habs.length ? '<strong>Unidade liberada.</strong>' : `${n} de ${b.habs.length} liberadas.`}</p><ul>${habs}</ul>${botao(s, `/trilha/${comp}/bloco`, n === b.habs.length ? 'Refazer a prova' : 'Fazer a prova da unidade', { serie_id: escolhida.id, bloco: b.id })}</section>`;
   }).join('');
-  return tela(t.nomeComponente(db, comp), `<p><strong>Próximo passo:</strong> ${esc(p.texto)}${p.motivo ? ` (${esc(p.motivo)})` : ''}</p>${p.tipo === 'em_dia' ? '' : botao(s, `/trilha/${comp}/continuar`, 'Continuar')}
+  return tela(t.nomeComponente(db, comp), `<p><strong>Próximo passo:</strong> ${esc(textoAluno(db, eid, p))}</p>${p.tipo === 'em_dia' ? '' : botao(s, `/trilha/${comp}/continuar`, 'Continuar')}
 <h2>Escolher o ano</h2><p>Você pode estudar qualquer ano: ${links}</p>${blocos}`);
 }
 
@@ -107,26 +160,47 @@ function licaoHtml(db, h, s, apresentacao, completa) {
   const aula = aulaDaHabilidade(db, h.codigo_oficial);
   const ap = aula?.apresentacoes[apresentacao] || aula?.apresentacoes.padrao;
   const video = temVideo(h.codigo_oficial)
-    ? `<video controls preload="metadata" style="max-width:100%" src="/video/${esc(h.codigo_oficial)}">Seu navegador não toca este vídeo.</video>`
+    ? `<video controls preload="metadata" src="/video/${esc(h.codigo_oficial)}">Seu navegador não toca este vídeo.</video>`
     : '<p class="aviso">Esta lição ainda não tem vídeo.</p>';
   const blocos = ap ? ap.blocos.map((b) => `<section><h3>${esc(b.titulo)}</h3><p>${esc(b.texto)}</p>${b.figura ? renderFigura(b.figura, { descricaoCompleta: completa }) : ''}</section>`).join('') : '';
-  return tela(`${h.codigo_oficial} · ${aula?.titulo || 'Lição'}`, `<p><em>${esc(h.texto_oficial)}</em></p>${video}${ap?.intro ? `<p>${esc(ap.intro)}</p>` : ''}${ap?.mediacao ? `<p class="aviso">${esc(ap.mediacao)}</p>` : ''}${blocos}
-<h2>Agora é sua vez</h2><p>São até 5 questões. Com ${pc(t.NOTA_MINIMA)} ou mais, esta habilidade é liberada.</p>${botao(s, `/trilha/licao/${h.codigo_oficial}`, 'Fazer o teste da lição')}`,
-  [{ nome: t.nomeComponente(db, h.componente_id), href: `/trilha/${h.componente_id}?serie=${serieDaHabilidade(db, h.id)}` }]);
+  return tela(aula?.titulo || 'Lição', `<p><em>${esc(h.texto_oficial)}</em></p>${video}${ap?.intro ? `<p>${esc(ap.intro)}</p>` : ''}${ap?.mediacao ? `<p class="aviso">${esc(ap.mediacao)}</p>` : ''}${blocos}
+<p class="recado">${FRASE.ajuda}</p>
+<h2>Agora é sua vez</h2><p>São até 5 questões. Com ${pc(t.NOTA_MINIMA)} ou mais, esta habilidade é liberada.</p><div class="grande">${botao(s, `/trilha/licao/${h.codigo_oficial}`, 'Fazer o teste da lição')}</div>`,
+  [{ nome: t.nomeComponente(db, h.componente_id), href: `/trilha/${h.componente_id}` }]);
 }
 
-function questaoHtml(prova, q, s, apresentacao, completa) {
+/** A matéria da habilidade, para ler antes de responder. Sem a atividade de "agora você" nem o recado ao adulto. */
+function leituraHtml(db, habilidadeId, apresentacao, completa, aberta) {
+  const h = db.prepare('SELECT codigo_oficial FROM habilidades WHERE id = ?').get(habilidadeId);
+  const aula = h && aulaDaHabilidade(db, h.codigo_oficial);
+  const ap = aula?.apresentacoes[apresentacao] || aula?.apresentacoes.padrao || aula?.apresentacoes.crianca;
+  if (!ap) return '';
+  const blocos = ap.blocos.filter((b) => b.tipo !== 'pratica_guiada')
+    .map((b) => `<h3>${esc(b.titulo)}</h3><p>${esc(b.texto)}</p>${b.figura ? renderFigura(b.figura, { descricaoCompleta: completa }) : ''}`).join('');
+  return `<details class="leitura"${aberta ? ' open' : ''}><summary>${aberta ? 'Primeiro, leia' : 'Quer relembrar? Abra a matéria'}: ${esc(aula.titulo)}</summary>${ap.intro ? `<p>${esc(ap.intro)}</p>` : ''}${blocos}</details>`;
+}
+
+function dicasHtml(db, prova, q, s) {
+  const pistas = q.item.pistas || [];
+  const n = Math.min(pistasDaTentativa(db, q.tentativa.id), pistas.length);
+  const vistas = pistas.slice(0, n).map((p, i) => `<p class="recado"><strong>Dica ${i + 1}.</strong> ${esc(p)}</p>`).join('');
+  const pedir = n < pistas.length ? `<form method="post" action="/prova/${esc(prova.id)}">${oculto(s)}<input type="hidden" name="tentativa_id" value="${esc(q.tentativa.id)}"><input type="hidden" name="dica" value="1"><button class="claro">${n ? 'Quero outra dica' : 'Travou? Peça uma dica'}</button></form>` : '';
+  return vistas + pedir;
+}
+
+function questaoHtml(db, prova, q, s, apresentacao, completa) {
   const it = itemParaEstudante(q.item, { apresentacao, descricaoCompleta: completa });
   const resposta = it.tipo === 'escolha'
     ? `<fieldset><legend>Escolha uma resposta</legend>${it.opcoes.map((o) => `<p><label><input type="radio" name="opcao" value="${esc(o.id)}" required> ${esc(o.texto)}</label></p>`).join('')}</fieldset>`
     : '<p><label>Sua resposta (um número) <input name="valor" inputmode="decimal" autocomplete="off" required size="8"></label></p>';
-  return tela(`${t.ROTULO_PROVA[prova.tipo]}: questão ${q.numero} de ${q.total}`, `<progress max="${q.total}" value="${q.numero - 1}" style="width:100%"></progress>
-<p><strong>${esc(it.enunciado)}</strong></p>${it.figura_html || ''}<form method="post" action="/prova/${esc(prova.id)}">${oculto(s)}<input type="hidden" name="tentativa_id" value="${esc(q.tentativa.id)}">${resposta}<button>Responder</button></form>`);
+  return tela(`${ROTULO_ALUNO[prova.tipo]}: questão ${q.numero} de ${q.total}`, `<progress max="${q.total}" value="${q.numero - 1}" style="width:100%"></progress>
+${prova.tipo === 'entrada' && q.numero === 1 ? '<p class="recado">É só um aquecimento. Errar faz parte: leia com calma e pense.</p>' : ''}${leituraHtml(db, q.tentativa.habilidade_id, apresentacao, completa, prova.tipo !== 'revisao')}
+<h2>${prova.tipo === 'revisao' ? 'Pergunta' : 'Agora pense e responda'}</h2><p><strong>${esc(it.enunciado)}</strong></p>${it.figura_html || ''}<form method="post" action="/prova/${esc(prova.id)}">${oculto(s)}<input type="hidden" name="tentativa_id" value="${esc(q.tentativa.id)}">${resposta}<div class="grande"><button>Responder</button></div></form>${dicasHtml(db, prova, q, s)}`);
 }
 
 function comentarioHtml(prova, out) {
-  return tela(out.correta ? 'Resposta certa' : 'Ainda não foi desta vez', `<p role="status"><strong>${out.correta ? 'Você acertou.' : 'Resposta incorreta.'}</strong></p>${out.explicacao ? `<h2>Como pensar</h2><p>${esc(out.explicacao)}</p>` : ''}
-<p><a class="cartao" href="/prova/${esc(prova.id)}"><strong>${out.concluida ? 'Ver o resultado' : 'Continuar'}</strong></a></p>`);
+  return tela(out.correta ? 'Resposta certa' : 'Ainda não foi desta vez', `<p role="status"><strong>${out.correta ? 'Você acertou.' : 'Resposta incorreta.'}</strong></p>${out.correta ? '' : `<p class="recado">Tudo bem errar: é assim que se aprende. ${FRASE.errar}</p>`}${out.explicacao ? `<h2>Como pensar</h2><p>${esc(out.explicacao)}</p>` : ''}
+<p class="acoes"><a class="botao grande" href="/prova/${esc(prova.id)}">${out.concluida ? 'Ver o resultado' : 'Continuar'}</a></p>`);
 }
 
 function resultadoHtml(db, prova, s) {
@@ -135,19 +209,39 @@ function resultadoHtml(db, prova, s) {
   const passou = prova.nota >= t.NOTA_MINIMA;
   const erradas = [...new Set(qs.filter((q) => q.correta !== 1).map((q) => q.habilidade_id))]
     .map((id) => db.prepare('SELECT codigo_oficial, texto_oficial FROM habilidades WHERE id = ?').get(id));
-  const frase = prova.tipo === 'entrada'
-    ? (passou ? 'Você está firme neste ano. A trilha começa daqui para a frente.' : 'Vamos reforçar a base antes de avançar.')
-    : passou ? 'Conteúdo liberado. Muito bem!' : 'Ainda falta um pouco. O curso vai voltar ao que você errou.';
-  return tela(`${t.ROTULO_PROVA[prova.tipo]}: resultado`, `<p role="status"><strong>${certas} de ${qs.length} (${pc(prova.nota)}).</strong> ${frase}</p>
-${erradas.length ? `<h2>Para reforçar</h2><ul>${erradas.map((h) => `<li><a href="/trilha/licao/${esc(h.codigo_oficial)}">${esc(h.codigo_oficial)}</a> ${esc(h.texto_oficial.slice(0, 100))}</li>`).join('')}</ul>` : ''}
-${botao(s, `/trilha/${prova.componente_id}/continuar`, 'Continuar')}<p><a href="/trilha">Voltar às matérias</a></p>`);
+  const entrada = prova.tipo === 'entrada';
+  // quem não passou não vê nota baixa na cara: vê o próximo passo (a família continua vendo as notas na jornada)
+  const placar = passou ? `<strong>${certas} de ${qs.length} (${pc(prova.nota)}).</strong> ` : certas ? `<strong>Você já acertou ${certas}.</strong> ` : '';
+  const frase = entrada
+    ? (passou ? 'Muito bem! Sua trilha está pronta.' : 'Pronto! Vamos começar com uns exercícios de revisão.')
+    : passou ? 'Conteúdo liberado. Muito bem!' : 'Vamos rever a matéria com calma e tentar de novo.';
+  return tela(`${ROTULO_ALUNO[prova.tipo]}: resultado`, `<p role="status">${placar}${frase}</p>
+${passou ? marco(prova.tipo === 'revisao' ? 'Revisão concluída. Você fez o treino de hoje!' : 'Atividade concluída. Você fez o treino de hoje!') : ''}<p class="recado">${passou ? (certas === qs.length ? FRASE.familia : FRASE.excelencia) : FRASE.ajuda}</p>
+${erradas.length ? `<h2>Para revisar</h2><ul>${erradas.map((h) => `<li><a href="/trilha/licao/${esc(h.codigo_oficial)}">${esc(aulaDaHabilidade(db, h.codigo_oficial)?.titulo || h.codigo_oficial)}</a></li>`).join('')}</ul>` : ''}
+<div class="grande">${botao(s, `/trilha/${prova.componente_id}/continuar`, 'Continuar')}</div><p><a href="/trilha">Voltar às matérias</a></p>`);
 }
 
-/** Bloco da jornada, igual para estudante, responsável e professor. */
+/** O que a própria criança vê: conquistas e o que revisar, sem nota, ano ou "fraco". */
+function minhaJornadaHtml(db, eid, agora) {
+  const libs = t.liberacoesDe(db, eid).size;
+  const titulos = [...new Set(t.reforcosDe(db, eid).map((f) => f.codigo_oficial))].slice(0, 12)
+    .map((c) => `<li><a href="/trilha/licao/${esc(c)}">${esc(aulaDaHabilidade(db, c)?.titulo || 'Lição')}</a></li>`).join('');
+  const testes = db.prepare('SELECT COUNT(*) AS n FROM provas WHERE estudante_id = ? AND concluida_em IS NOT NULL').get(eid).n;
+  return `${marco(libs ? `Você já liberou ${libs} ${libs === 1 ? 'habilidade' : 'habilidades'}.` : testes ? 'Você já começou a treinar.' : 'Sua jornada começa na primeira atividade.')}
+<p>Atividades concluídas: <strong>${testes}</strong></p><h2>Para revisar</h2>${titulos ? `<ul>${titulos}</ul>` : '<p>Nada na fila de revisão.</p>'}<p class="recado">${FRASE.excelencia}</p>${foraDaTela(agora, t.matriculaDe(db, eid)?.ordem)}`;
+}
+
+/** Jornada para responsável e professor: a situação como ela é. */
 export function jornadaHtml(j) {
   const materias = j.materias.map((m) => `<h3>${esc(m.componente)}</h3><p>${m.comeca_em ? `Pelo teste de entrada, a trilha começa no <strong>${esc(m.comeca_em)}</strong>.` : 'Teste de entrada ainda não concluído.'}</p>${m.series.length ? `<table><thead><tr><th>Ano</th><th>Habilidades liberadas</th></tr></thead><tbody>${m.series.map((x) => `<tr><td>${esc(x.serie)}</td><td>${x.liberadas} de ${x.total}</td></tr>`).join('')}</tbody></table>` : ''}`).join('');
   const testes = j.testes.map((p) => `<tr><td>${esc(p.concluida_em.slice(0, 10))}</td><td>${esc(p.teste)}</td><td>${esc(p.componente)}</td><td>${esc(p.serie)}</td><td>${pc(p.nota)} ${p.aprovado ? '✅' : '❌'}</td></tr>`).join('');
-  return `<h2>Jornada</h2>${materias || '<p>Ainda não há testes feitos.</p>'}
+  const atrasos = j.materias.filter((m) => m.anos_abaixo > 0)
+    .map((m) => `<li><strong>${esc(m.componente)}</strong>: ${m.anos_abaixo} ${m.anos_abaixo === 1 ? 'ano' : 'anos'} abaixo (começa no ${esc(m.comeca_em)}).</li>`).join('');
+  const erros = (j.erros || []).map((e) => `<li>${esc(e.quando.slice(0, 10))} · ${esc(e.componente)} · ${esc(e.habilidade)}: ${esc(e.pergunta)}</li>`).join('');
+  return `<h2>Situação real</h2>${j.matriculado ? `<p>Matriculado no <strong>${esc(j.matriculado)}</strong>.</p>` : ''}${atrasos ? `<p class="aviso">Está abaixo do ano escolar em:</p><ul>${atrasos}</ul>` : `<p>${j.materias.some((m) => m.comeca_em) ? 'Nenhuma matéria avaliada ficou abaixo do ano escolar.' : 'Ainda não há avaliação concluída.'}</p>`}
+<p>Seu filho ou aluno não vê este quadro: para ele, o sistema mostra só exercícios de revisão.</p>
+<h2>Perguntas erradas (as mais recentes)</h2>${erros ? `<ul>${erros}</ul>` : '<p>Nenhuma.</p>'}
+<h2>Jornada</h2>${materias || '<p>Ainda não há testes feitos.</p>'}
 <h2>O que está fraco</h2>${j.fracos.length ? `<ul>${j.fracos.map((f) => `<li><strong>${esc(f.habilidade)}</strong> (${esc(f.componente)}): ${esc(f.texto.slice(0, 90))} <em>${esc(f.motivo)}</em></li>`).join('')}</ul>` : '<p>Nada na fila de reforço.</p>'}
 <h2>Notas dos testes</h2>${testes ? `<table><thead><tr><th>Data</th><th>Teste</th><th>Matéria</th><th>Ano</th><th>Nota</th></tr></thead><tbody>${testes}</tbody></table>` : '<p>Nenhum teste concluído.</p>'}`;
 }
@@ -159,6 +253,12 @@ export function tratarEstudante({ db, req, res, r, corpo, url, sessao, agora, ap
   if (r[0] === 'prova') {
     const prova = t.provaDoEstudante(db, eid, r[1]);
     if (!prova) { html(res, 404, tela('Teste não encontrado', '<p><a href="/trilha">Voltar às matérias</a></p>')); return true; }
+    if (ehPost && corpo.dica) {
+      const atual = t.questaoAtual(db, eid, prova);
+      if (atual && atual.tentativa.id === corpo.tentativa_id && pistasDaTentativa(db, atual.tentativa.id) < (atual.item.pistas || []).length) registrarPista(db, { estudanteId: eid, tentativaId: atual.tentativa.id, agora: agora() });
+      redireciona(res, `/prova/${prova.id}`);
+      return true;
+    }
     if (ehPost) {
       const resposta = corpo.opcao !== undefined ? { opcao: corpo.opcao } : { valor: corpo.valor };
       const out = t.responderProva(db, eid, prova.id, { tentativaId: corpo.tentativa_id, resposta, agora: agora() });
@@ -169,7 +269,7 @@ export function tratarEstudante({ db, req, res, r, corpo, url, sessao, agora, ap
     }
     if (prova.concluida_em) { html(res, 200, resultadoHtml(db, prova, sessao)); return true; }
     const q = t.questaoAtual(db, eid, prova);
-    if (q) { html(res, 200, questaoHtml(prova, q, sessao, apresentacao, completa)); return true; }
+    if (q) { html(res, 200, questaoHtml(db, prova, q, sessao, apresentacao, completa)); return true; }
     db.prepare('DELETE FROM provas WHERE id = ?').run(prova.id); // todas as questões saíram do ar
     redireciona(res, `/trilha/${prova.componente_id}`);
     return true;
@@ -191,7 +291,7 @@ export function tratarEstudante({ db, req, res, r, corpo, url, sessao, agora, ap
     redireciona(res, '/trilha');
     return true;
   }
-  if (r[1] === 'minha-jornada') { html(res, 200, tela('Minha jornada', jornadaHtml(t.jornada(db, eid)))); return true; }
+  if (r[1] === 'minha-jornada') { html(res, 200, tela('Minha jornada', minhaJornadaHtml(db, eid, agora()))); return true; }
   if (r[1] === 'licao' && r[2]) {
     const h = habilidadePorCodigo(db, r[2]);
     if (!h || !aulaDaHabilidade(db, h.codigo_oficial)) { html(res, 404, tela('Lição não disponível', '<p><a href="/trilha">Voltar às matérias</a></p>')); return true; }

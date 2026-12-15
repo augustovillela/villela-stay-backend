@@ -1,3 +1,4 @@
+import { MAPA, percurso, FRASE } from './visual.js';
 import { createServer } from 'node:http';
 import { esc, pagina, rotuloPapel } from './html.js';
 import * as q from './consultas.js';
@@ -62,7 +63,13 @@ export function criarServidor(db, opcoes = {}) {
             .filter((s) => s.etapa === etapa)
             .map((s) => `<li><a class="cartao" href="/serie/${esc(s.id)}"><strong>${esc(s.rotulo)}</strong><span>${esc(s.faixa_etaria)}</span></a></li>`)
             .join('')}</ul>`;
-        return html(res, 200, pagina({ titulo: 'Escolha uma série', corpo: `<p>Cada série tem a própria grade de matérias, unidades e habilidades.</p>${bloco('Ensino Fundamental')}${bloco('Ensino Médio')}` }));
+        return html(res, 200, pagina({ titulo: 'Cada treino conta', semTitulo: true, corpo: `<div class="abertura"><div><h1>Cada treino conta</h1>
+<p>Entenda o que parecia difícil, pratique no seu ritmo e veja o quanto você já avançou.</p>
+<div class="acoes"><a class="botao grande" href="/entrar">Começar minha atividade</a><a class="botao claro" href="#series">Ver o que se estuda</a></div></div>${MAPA}</div>
+<h2>Um lugar para entender, ganhar confiança e criar o hábito</h2>${percurso()}
+<p class="recado">${FRASE.comecar}</p>
+<p>O acesso é criado pela família. Quem já tem usuário entra e encontra a próxima atividade pronta.</p>
+<h2 id="series">Escolha uma série</h2><p>Cada série tem a própria grade de matérias, unidades e habilidades.</p>${bloco('Ensino Fundamental').replace('<h2>', '<h3>').replace('</h2>', '</h3>')}${bloco('Ensino Médio').replace('<h2>', '<h3>').replace('</h2>', '</h3>')}` }));
       }
 
       if (r0 === 'serie' && r1 && !r2) {

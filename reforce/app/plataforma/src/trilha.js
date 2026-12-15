@@ -15,7 +15,11 @@ export const NOTA_MINIMA = 0.7;
 export const INTERVALOS_REVISAO = [7, 21, 60];
 export const MAX_POR_BLOCO = 6;
 const QUESTOES_LICAO = 5;
-const QUESTOES_PROVA = 10;
+const QUESTOES_PROVA = 8;
+const QUESTOES_ENTRADA = 6;
+/** Para não desanimar: o teste de entrada para depois de tantos erros seguidos, e só desce uma série. */
+export const ERROS_SEGUIDOS = 2;
+const MAX_TESTES_DE_ENTRADA = 2;
 export const ROTULO_PROVA = { entrada: 'Teste de entrada', licao: 'Teste da lição', bloco: 'Prova da unidade', revisao: 'Revisão' };
 
 const agoraPadrao = () => new Date().toISOString();
@@ -102,9 +106,11 @@ function escolherItens(db, est, habId, n, preferencia) {
   const visto = new Map();
   for (const r of db.prepare('SELECT item_id, MAX(emitida_em) AS t FROM tentativas WHERE estudante_id = ? AND habilidade_id = ? GROUP BY item_id').all(est, habId)) visto.set(r.item_id, r.t);
   const peso = (i) => { const p = preferencia.indexOf(i.funcao); return p < 0 ? preferencia.length : p; };
-  return itensDaHabilidade(db, habId)
-    .filter((i) => preferencia.includes(i.funcao))
-    .sort((a, b) => (visto.get(a.id) || '').localeCompare(visto.get(b.id) || '') || peso(a) - peso(b) || a.dificuldade - b.dificuldade || a.id.localeCompare(b.id))
+  const todos = itensDaHabilidade(db, habId).filter((i) => preferencia.includes(i.funcao));
+  // as mais difíceis só entram quando não há outra
+  const faceis = todos.filter((i) => i.dificuldade < 3);
+  return (faceis.length ? faceis : todos)
+    .sort((a, b) => (visto.get(a.id) || '').localeCompare(visto.get(b.id) || '') || a.dificuldade - b.dificuldade || peso(a) - peso(b) || a.id.localeCompare(b.id))
     .slice(0, n);
 }
 
@@ -122,7 +128,8 @@ function montarQuestoes(db, est, habs, tipo, total) {
   for (let volta = 0; out.length < total && volta < total; volta++) {
     for (const x of porHab) if (out.length < total && x.itens[volta]) out.push({ habilidade_id: x.h.id, item: x.itens[volta] });
   }
-  return out;
+  // começa pelas fáceis: os primeiros acertos dão coragem para as seguintes (a revisão segue a ordem das habilidades)
+  return tipo === 'revisao' ? out : out.sort((a, b) => a.item.dificuldade - b.item.dificuldade);
 }
 
 function criarProva(db, est, { tipo, componenteId, serieId, alvo = null, habs, total }, agora) {
@@ -150,9 +157,9 @@ export function iniciarEntrada(db, est, componenteId, { agora = agoraPadrao() } 
   if (!sid) throw new ErroPublico('o teste de entrada desta matéria já foi concluído', 409);
   const habs = mapaDoComponente(db, componenteId).filter((h) => h.serie_id === sid);
   // amostra espalhada pela série, uma questão por habilidade
-  const passo = Math.max(1, habs.length / QUESTOES_PROVA);
-  const amostra = habs.length <= QUESTOES_PROVA ? habs : Array.from({ length: QUESTOES_PROVA }, (_, i) => habs[Math.floor(i * passo)]);
-  return criarProva(db, est, { tipo: 'entrada', componenteId, serieId: sid, habs: amostra, total: Math.min(QUESTOES_PROVA, Math.max(5, amostra.length)) }, agora);
+  const passo = Math.max(1, habs.length / QUESTOES_ENTRADA);
+  const amostra = habs.length <= QUESTOES_ENTRADA ? habs : Array.from({ length: QUESTOES_ENTRADA }, (_, i) => habs[Math.floor(i * passo)]);
+  return criarProva(db, est, { tipo: 'entrada', componenteId, serieId: sid, habs: amostra, total: Math.min(QUESTOES_ENTRADA, Math.max(5, amostra.length)) }, agora);
 }
 
 export function iniciarLicao(db, est, codigo, { agora = agoraPadrao() } = {}) {
@@ -191,7 +198,10 @@ export function responderProva(db, est, provaId, { tentativaId, resposta, agora 
   const out = registrarResposta(db, { estudanteId: est, tentativaId: q.tentativa_id, resposta, agora });
   db.prepare('UPDATE prova_questoes SET correta = ? WHERE prova_id = ? AND ordem = ?').run(out.correta ? 1 : 0, p.id, q.ordem);
   const falta = db.prepare('SELECT COUNT(*) c FROM prova_questoes WHERE prova_id = ? AND correta IS NULL').get(p.id).c;
-  if (falta) return { prova: p, concluida: false, ...out };
+  const ultimas = questoesDe(db, p.id).filter((x) => x.correta !== null).slice(-ERROS_SEGUIDOS);
+  const travou = p.tipo === 'entrada' && ultimas.length === ERROS_SEGUIDOS && ultimas.every((x) => x.correta === 0);
+  if (falta && !travou) return { prova: p, concluida: false, ...out };
+  if (falta) db.prepare('DELETE FROM prova_questoes WHERE prova_id = ? AND correta IS NULL').run(p.id);
   concluirProva(db, est, p, agora);
   return { ...out, prova: provaDoEstudante(db, est, p.id), concluida: true };
 }
@@ -223,12 +233,15 @@ function concluirProva(db, est, p, agora) {
 
   if (p.tipo === 'entrada') {
     for (const [hab, x] of porHab) if (x.certas < x.total) reforcar(db, est, hab, `errou no teste de entrada do ${rotulo}`, agora);
-    const desceMais = !passou && serieDaEntrada(db, est, p.componente_id);
+    const feitos = db.prepare("SELECT COUNT(*) AS n FROM provas WHERE estudante_id = ? AND componente_id = ? AND tipo = 'entrada' AND concluida_em IS NOT NULL").get(est, p.componente_id).n;
+    const desceMais = !passou && feitos < MAX_TESTES_DE_ENTRADA && serieDaEntrada(db, est, p.componente_id);
     if (desceMais) return;
     // passou nesta série: a trilha começa na seguinte. Não passou e não há anterior: começa nesta mesma.
     const m = matriculaDe(db, est);
     const acima = seriesTodas(db).find((s) => s.ordem === serie(db, p.serie_id).ordem + 1);
-    const inicio = passou && acima && acima.ordem <= m.ordem ? acima.id : p.serie_id;
+    // travou também no segundo teste: começa uma série abaixo, sem testar de novo
+    const abaixo = !passou && serieDaEntrada(db, est, p.componente_id);
+    const inicio = passou && acima && acima.ordem <= m.ordem ? acima.id : abaixo || p.serie_id;
     db.prepare('INSERT OR REPLACE INTO entradas (estudante_id, componente_id, serie_inicio, concluida_em) VALUES (?,?,?,?)').run(est, p.componente_id, inicio, agora);
     return;
   }
@@ -310,6 +323,13 @@ export function jornada(db, est) {
       WHERE p.estudante_id = ? AND p.concluida_em IS NOT NULL ORDER BY p.concluida_em DESC`
   ).all(est).map((p) => ({ ...p, teste: ROTULO_PROVA[p.tipo], aprovado: p.nota >= NOTA_MINIMA }));
   const comps = new Set([...provas.map((p) => p.componente_id), ...fracos.map((f) => f.componente_id)]);
+  const m = matriculaDe(db, est);
+  const erros = db.prepare(
+    `SELECT t.item_id, t.item_versao, t.respondida_em, h.codigo_oficial, c.nome AS componente
+       FROM prova_questoes q JOIN provas p ON p.id = q.prova_id JOIN tentativas t ON t.id = q.tentativa_id
+       JOIN habilidades h ON h.id = q.habilidade_id JOIN componentes c ON c.id = p.componente_id
+      WHERE p.estudante_id = ? AND q.correta = 0 ORDER BY t.respondida_em DESC LIMIT 20`
+  ).all(est).map((x) => ({ quando: x.respondida_em, componente: x.componente, habilidade: x.codigo_oficial, pergunta: buscarItem(db, x.item_id, x.item_versao)?.enunciado || '' }));
   const materias = [...comps].map((id) => {
     const porSerie = new Map();
     for (const h of mapaDoComponente(db, id)) {
@@ -318,10 +338,11 @@ export function jornada(db, est) {
       porSerie.set(h.serie_id, x);
     }
     const e = entradaDe(db, est, id);
-    return { componente_id: id, componente: nomeComponente(db, id), comeca_em: e ? serie(db, e.serie_inicio).rotulo : null, series: [...porSerie.values()].filter((x) => x.liberadas || e) };
+    const anosAbaixo = e && m ? Math.max(0, m.ordem - serie(db, e.serie_inicio).ordem) : 0;
+    return { componente_id: id, componente: nomeComponente(db, id), comeca_em: e ? serie(db, e.serie_inicio).rotulo : null, anos_abaixo: anosAbaixo, series: [...porSerie.values()].filter((x) => x.liberadas || e) };
   }).sort((a, b) => a.componente.localeCompare(b.componente, 'pt-BR'));
   return {
-    nota_minima: NOTA_MINIMA, materias,
+    nota_minima: NOTA_MINIMA, matriculado: m?.rotulo || null, materias, erros,
     fracos: fracos.map((f) => ({ habilidade: f.codigo_oficial, componente: nomeComponente(db, f.componente_id), texto: f.texto_oficial, motivo: f.motivo })),
     testes: provas,
   };
