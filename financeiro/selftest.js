@@ -5703,6 +5703,61 @@ testeAsync('HTTP: cupom vai direto para triagem com sugestões, e aceita complet
   assert.strictEqual((await post('/' + d.id + '/eliminar', {})).status, 200);
 });
 
+testeAsync('HTTP: itens por produto e relatório mensal preservam o lançamento único do cupom', async () => {
+  const baseDespesas = '/finance/api/despesas';
+  const post = (caminho, corpo) => pedir('POST', baseDespesas + caminho, { cookie: cookieA, corpo });
+  const get = (caminho, cookie = cookieA) => pedir('GET', baseDespesas + caminho, { cookie });
+  const categoria = (await post('/tipos', { nome: 'Mercado (teste de itens)' })).corpo.tipo;
+  const fotografia = { nome: 'mercado.png', base64: 'iVBORw0KGgo=' };
+  const ocr = { confianca: 90, texto: [
+    'OBA HORTIFRUT', 'CNPJ 11.111.111/0001-11', 'EMISSÃO: 11/12/2026',
+    'CODIGO DESCRICAO QTD UN VL UNIT VL TOTAL',
+    '001 7891234567890 SALADA DE FRUTAS 1 UN 14,99 14,99',
+    '002 7891234567891 BANANA PRATA',
+    '0,750 KG X 8,00 6,00',
+    '003 7891234567891 BANANA PRATA 1 UN 2,50 2,50',
+    '004 7891234567888 BRINDE FIEL 1 UN 0,00 0,00',
+    'VALOR TOTAL R$ 23,49', 'TROCO R$ 10,00',
+  ].join('\n') };
+  const payload = { chave: cryptoNode.randomUUID(), arquivo: fotografia, ocr };
+  const envio = await post('/cupom', payload);
+  assert.strictEqual(envio.status, 200, envio.cru);
+  const despesa = envio.corpo.despesa;
+  assert.strictEqual(despesa.quantidade_itens, 4);
+  assert.strictEqual((await post('/cupom', payload)).corpo.despesa.quantidade_itens, 4);
+  const rota = '/' + despesa.id;
+  const lidos = await get(rota + '/itens');
+  assert.deepStrictEqual(lidos.corpo.itens.map(i => [i.nome, i.valor_cents]),
+    [['SALADA DE FRUTAS', 1499], ['BANANA PRATA', 600], ['BANANA PRATA', 250], ['BRINDE FIEL', 0]]);
+  assert.strictEqual((await get(rota + '/itens', cookieB)).status, 404);
+  const consulta = '/relatorio?mes=2026-12&tipo=' + categoria.id;
+  assert.deepStrictEqual((await get(consulta)).corpo.totais, [], 'cupom pendente apareceu no relatório');
+  const contas = (await get('/contas')).corpo;
+  const aprovar = { contaId: contas.despesas[0].id, contrapartidaId: contas.contrapartidas[0].id,
+    nome: 'Compras no Oba', local: 'Oba Hortifrut', tipoId: categoria.id };
+  const confirmada = await post(rota + '/confirmar', aprovar);
+  assert.strictEqual(confirmada.status, 200, confirmada.cru);
+  const loteId = confirmada.corpo.despesa.lote_id;
+  assert.strictEqual(naA(() => repo.lotePorId(loteId)).total_cents, 2349);
+  const geral = (await get(consulta)).corpo;
+  assert.deepStrictEqual(geral.totais, [{ moeda: 'BRL', valor_cents: 2349, quantidade: 1 }]);
+  assert.strictEqual(geral.registros[0].id, despesa.id);
+  const caminhoProduto = consulta + '&lista=itens&local=Oba%20Hortifrut&produto=SALADA%20de%20FRÚTAS';
+  const detalhada = (await get(encodeURI(caminhoProduto).replaceAll('%25', '%'))).corpo;
+  assert.deepStrictEqual(detalhada.totais, [{ moeda: 'BRL', valor_cents: 1499, quantidade: 1 }]);
+  assert.strictEqual(detalhada.registros[0].produto, 'SALADA DE FRUTAS');
+
+  const antes = (await get(rota + '/itens')).corpo;
+  const ajuste = await post(rota + '/itens', { versao: antes.despesa.itens_versao,
+    itens: [{ nome: 'Salada de frutas', valor: '14,50' }, { nome: 'Banana Prata', valor: '8,50' }] });
+  assert.strictEqual(ajuste.status, 200, ajuste.cru);
+  assert.strictEqual((await post(rota + '/itens', { versao: antes.despesa.itens_versao, itens: [] })).status, 409);
+  assert.strictEqual(naA(() => repo.lotePorId(loteId)).total_cents, 2349);
+  assert.strictEqual((await get(consulta + '&lista=itens&produto=salada')).corpo.totais[0].valor_cents, 1450);
+  assert.deepStrictEqual((await get(consulta, cookieB)).corpo.totais, []);
+  assert.deepStrictEqual((await get(consulta.replace('2026-12', '2026-11'))).corpo.totais, []);
+});
+
 testeAsync('HTTP: fecha o servidor', () => new Promise(r => servidor.close(r)));
 
 // =====================================================================
