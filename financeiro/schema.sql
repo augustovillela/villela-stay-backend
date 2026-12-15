@@ -112,6 +112,53 @@ CREATE TABLE IF NOT EXISTS usage_records (
 );
 CREATE UNIQUE INDEX IF NOT EXISTS idx_fin_uso ON usage_records(tenant_id, metrica, competencia);
 
+-- ======================= DESPESAS EM TRIAGEM ===========================
+CREATE TABLE IF NOT EXISTS fin_despesa_tipos (
+  id TEXT PRIMARY KEY,
+  tenant_id TEXT NOT NULL REFERENCES tenants(id) ON DELETE CASCADE,
+  entidade_id TEXT NOT NULL REFERENCES fin_entidades(id),
+  nome TEXT NOT NULL,
+  nome_chave TEXT NOT NULL,
+  UNIQUE (tenant_id, entidade_id, nome_chave)
+);
+
+CREATE TABLE IF NOT EXISTS fin_despesa_pastas (
+  id TEXT PRIMARY KEY,
+  tenant_id TEXT NOT NULL REFERENCES tenants(id) ON DELETE CASCADE,
+  entidade_id TEXT NOT NULL REFERENCES fin_entidades(id),
+  tipo_id TEXT NOT NULL REFERENCES fin_despesa_tipos(id),
+  nome TEXT NOT NULL,
+  nome_chave TEXT NOT NULL,
+  UNIQUE (tenant_id, entidade_id, tipo_id, nome_chave)
+);
+
+CREATE TABLE IF NOT EXISTS fin_despesas_capturadas (
+  id TEXT PRIMARY KEY,
+  tenant_id TEXT NOT NULL REFERENCES tenants(id) ON DELETE CASCADE,
+  entidade_id TEXT NOT NULL REFERENCES fin_entidades(id),
+  tipo_id TEXT NOT NULL REFERENCES fin_despesa_tipos(id),
+  pasta_id TEXT REFERENCES fin_despesa_pastas(id),
+  nome TEXT NOT NULL,
+  destino TEXT NOT NULL DEFAULT '' CHECK (destino IN ('', 'propaganda', 'eliminada')),
+  chave_envio TEXT NOT NULL,
+  data TEXT NOT NULL,
+  local TEXT NOT NULL,
+  moeda TEXT NOT NULL CHECK (moeda IN ('BRL', 'USD')),
+  valor_cents INTEGER NOT NULL CHECK (valor_cents > 0),
+  arquivo_nome TEXT NOT NULL DEFAULT '',
+  arquivo_mime TEXT NOT NULL DEFAULT '',
+  arquivo BLOB,
+  criado_em TEXT NOT NULL,
+  criado_por TEXT NOT NULL,
+  lote_id TEXT REFERENCES fin_lotes(id),
+  confirmado_em TEXT NOT NULL DEFAULT '',
+  confirmado_por TEXT NOT NULL DEFAULT '',
+  valor_base_cents INTEGER CHECK (valor_base_cents > 0),
+  UNIQUE (tenant_id, entidade_id, chave_envio)
+);
+CREATE INDEX IF NOT EXISTS idx_fin_despesas_triagem
+  ON fin_despesas_capturadas(tenant_id, entidade_id, destino, lote_id, criado_em DESC);
+
 -- ========================== AUDITORIA ================================
 -- Encadeada por hash: alterar/remover uma linha quebra a cadeia e o
 -- selftest detecta. É o "quem fez, quando, por quê, com que evidência".
@@ -225,7 +272,7 @@ CREATE TABLE IF NOT EXISTS fin_lotes (
   data           TEXT NOT NULL,                   -- data do fato (YYYY-MM-DD)
   competencia    TEXT NOT NULL,                   -- YYYY-MM (define o período)
   memo           TEXT NOT NULL DEFAULT '',
-  origem         TEXT NOT NULL DEFAULT 'manual',  -- manual|banco|stays|mercadopago|migracao|fechamento
+  origem         TEXT NOT NULL DEFAULT 'manual',  -- manual|banco|stays|mercadopago|migracao|fechamento|despesa_mobile
   origem_ref     TEXT NOT NULL DEFAULT '',        -- id no sistema de origem
   -- Chave de idempotência: mesmo comando externo nunca gera dois lotes.
   idempotencia   TEXT NOT NULL DEFAULT '',

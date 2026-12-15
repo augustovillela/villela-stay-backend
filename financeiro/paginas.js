@@ -327,10 +327,18 @@ const appHTML = () => `<!doctype html><html lang="pt-BR"><head>
 <link rel="manifest" href="/finance/manifest.webmanifest">
 <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/finance/sw.js').catch(function(){})})}</script>
 </head><body class="vx" data-vertical="finance"><main id="app"><p style="padding:32px;text-align:center">Carregando…</p></main>
-<script src="/finance/app-investimentos.js?v=1"></script><script src="/finance/app.js?v=3"></script><script src="/finance/comunicados.js" data-cor="#0F5C4A" defer></script></body></html>`;
+<script src="/finance/app-investimentos.js?v=1"></script><script src="/finance/app.js?v=4"></script><script src="/finance/comunicados.js" data-cor="#0F5C4A" defer></script></body></html>`;
 
 function registrarPaginas(app, { express }) {
   app.get('/finance', (_req, res) => res.type('html').send(landingHTML()));
+  const pastaDespesas = require('path').join(__dirname, 'despesas-app');
+  app.get('/finance/despesas', (req, res) => {
+    if (req.path.endsWith('/')) return res.sendFile('index.html', { root: pastaDespesas });
+    return res.redirect(302, '/finance/despesas/');
+  });
+  for (const arquivo of ['app.js', 'app.css']) {
+    app.get('/finance/despesas/' + arquivo, (_req, res) => res.sendFile(arquivo, { root: pastaDespesas }));
+  }
   app.get('/finance/app', (_req, res) => res.type('html').send(appHTML()));
   app.get('/finance/app.js', (_req, res) =>
     res.type('application/javascript; charset=utf-8').sendFile(require('path').join(__dirname, 'app-cliente.js')));
@@ -342,7 +350,7 @@ function registrarPaginas(app, { express }) {
   });
   // Robots: a landing é pública; o app e a API, não.
   app.get('/finance/robots.txt', (_req, res) => res.type('text/plain').send(
-    'User-agent: *\nAllow: /finance\nDisallow: /finance/api\nDisallow: /finance/app\n'));
+    'User-agent: *\nAllow: /finance\nDisallow: /finance/api\nDisallow: /finance/app\nDisallow: /finance/despesas/\n'));
 }
 
 module.exports = { registrarPaginas, landingHTML, appHTML, registrarInteresse, listarInteressados };

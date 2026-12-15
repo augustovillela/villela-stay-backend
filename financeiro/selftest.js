@@ -5594,6 +5594,73 @@ testeAsync('MFA: sessão aberta recupera o fator somente com a senha atual', asy
     'o novo fator ficou ativo antes da confirmação do QR');
 });
 
+testeAsync('HTTP: despesas móveis, classificação, comprovante privado e processamento idempotente', async () => {
+  const rota = '/finance/api/despesas';
+  const post = (caminho, corpo) => pedir('POST', rota + caminho, { cookie: cookieA, corpo });
+  const get = (caminho, cookie = cookieA, cabecalhos = {}) => pedir('GET', rota + caminho, { cookie, cabecalhos });
+  assert.strictEqual((await get('', '')).status, 401);
+  const tipoR = await post('/tipos', { nome: 'Viagens do aplicativo' });
+  assert.strictEqual(tipoR.status, 200, tipoR.cru);
+  const tipoId = tipoR.corpo.tipo.id;
+  assert.strictEqual((await post('/tipos', { nome: 'VIAGENS DO APLICATIVO' })).corpo.tipo.id, tipoId);
+  const pastaR = await post('/pastas', { nome: 'Comprovantes', tipoId });
+  assert.strictEqual(pastaR.status, 200, pastaR.cru);
+  const pastaId = pastaR.corpo.pasta.id;
+  const outra = (await post('/tipos', { nome: 'Alimentação do aplicativo' })).corpo.tipo.id;
+  const pdf = Buffer.from('%PDF-1.4\n%%EOF\n');
+  const corpo = {
+    chave: cryptoNode.randomUUID(), nome: 'Voo a trabalho', data: '2026-12-05', local: 'Brasília',
+    tipoId, pastaId, valor: '1,234.56', moeda: 'USD', arquivo: { nome: 'recibo.pdf', base64: pdf.toString('base64') },
+  };
+  assert.strictEqual((await post('', { ...corpo, tipoId: outra })).status, 400);
+  assert.strictEqual((await post('', { ...corpo, data: '2026-02-30' })).status, 400);
+  assert.strictEqual((await post('', { ...corpo, arquivo: { nome: 'arquivo.pdf', base64: 'AAAA' } })).status, 400);
+  const capturada = await post('', corpo);
+  assert.strictEqual(capturada.status, 200, capturada.cru);
+  const d = capturada.corpo.despesa;
+  assert.strictEqual(d.valor_cents, 123456);
+  assert.strictEqual(d.moeda, 'USD');
+  assert.strictEqual(d.lote_id, null);
+  assert.strictEqual((await post('', corpo)).corpo.despesa.id, d.id);
+  const caminho = '/' + d.id;
+  assert.strictEqual((await get(caminho + '/arquivo')).cru, pdf.toString());
+  assert.strictEqual((await get(caminho + '/arquivo', cookieB)).status, 404);
+  assert.strictEqual((await get('', cookieB)).corpo.despesas.some(x => x.id === d.id), false);
+
+  const caixa = await get('/contas');
+  assert.strictEqual(caixa.status, 200, caixa.cru);
+  const contaId = caixa.corpo.despesas[0].id;
+  const contrapartidaId = caixa.corpo.contrapartidas[0].id;
+  const classe = { nome: 'Passagem aérea', tipoId, pastaId };
+  assert.strictEqual((await post(caminho + '/classificar', classe)).corpo.despesa.nome, classe.nome);
+  const revisao = { ...classe, contaId, contrapartidaId, valorBRL: '6500,12' };
+  assert.strictEqual((await post(caminho + '/confirmar', { ...revisao, valorBRL: '' })).status, 400);
+  const confirmada = await post(caminho + '/confirmar', revisao);
+  assert.strictEqual(confirmada.status, 200, confirmada.cru);
+  const loteId = confirmada.corpo.despesa.lote_id;
+  assert.ok(loteId);
+  assert.strictEqual(confirmada.corpo.despesa.valor_base_cents, 650012);
+  assert.strictEqual((await post(caminho + '/confirmar', revisao)).corpo.despesa.lote_id, loteId);
+  const lote = naA(() => repo.lotePorId(loteId));
+  assert.strictEqual(lote.status, 'contabilizado');
+  assert.strictEqual(lote.total_cents, 650012);
+  assert.strictEqual((await post(caminho + '/eliminar', {})).status, 409);
+
+  const enviarBRL = async nome => {
+    const resp = await post('', { ...corpo, nome, chave: cryptoNode.randomUUID(), moeda: 'BRL', valor: '19,90' });
+    assert.strictEqual(resp.status, 200, resp.cru);
+    return '/' + resp.corpo.despesa.id;
+  };
+  const promocional = await enviarBRL('Cupom de propaganda');
+  assert.strictEqual((await post(promocional + '/propaganda', classe)).corpo.despesa.destino, 'propaganda');
+  assert.strictEqual((await post(promocional + '/confirmar', revisao)).status, 409);
+  assert.strictEqual((await get('?estado=propaganda')).corpo.despesas[0].destino, 'propaganda');
+  const eliminada = await enviarBRL('Registro equivocado');
+  assert.strictEqual((await post(eliminada + '/eliminar', {})).corpo.despesa.destino, 'eliminada');
+  assert.strictEqual((await get(eliminada + '/arquivo')).status, 404);
+  assert.strictEqual((await get('')).corpo.despesas.length, 0);
+});
+
 testeAsync('HTTP: fecha o servidor', () => new Promise(r => servidor.close(r)));
 
 // =====================================================================

@@ -93,8 +93,9 @@ function prepararLinhas(entidadeId, linhas) {
  * `idempotencia` é a chave do comando externo — a mesma chave devolve o
  * lote já existente em vez de duplicar (webhook reenviado, importação
  * repetida, clique duplo).
+ * concluirNaTransacao vincula o lote novo ao registro de origem antes do commit.
  */
-function lancar(d) {
+function lancar(d, concluirNaTransacao) {
   const entidadeId = d.entidadeId || tenancy.entidadeAtual();
   const entidade = repo.entidadePorId(entidadeId);
   if (!entidade) throw new ErroContabil('Empresa não encontrada nesta conta.');
@@ -146,6 +147,7 @@ function lancar(d) {
       motivo: d.memo || '',
       detalhe: { numero: lote.numero, competencia, total_cents: total, origem: lote.origem, origem_ref: lote.origem_ref, linhas: gravadas.length },
     });
+    if (concluirNaTransacao) concluirNaTransacao(lote);
     return { lote, linhas: gravadas };
   });
 

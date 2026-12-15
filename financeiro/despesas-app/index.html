@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1b2a4a">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Despesas · Villela Finance</title>
+  <link rel="manifest" href="/finance/despesas/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/assets/brand/villela-finance/favicon-192.png">
+  <link rel="icon" href="/assets/brand/villela-finance/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/finance/despesas/app.css?v=1">
+  <script src="/finance/despesas/app.js?v=1" defer></script>
+</head>
+<body>
+  <header class="barra">
+    <div class="barra-interna">
+      <a href="/finance/app" class="marca"><span aria-hidden="true">V</span>Villela Finance</a>
+      <button id="sair" class="sair" type="button" hidden>Sair</button>
+    </div>
+  </header>
+  <main>
+    <div id="inicio" class="painel">Carregando sua sessão…</div>
+    <section id="login" class="painel" hidden>
+      <h1>Despesas</h1>
+      <p class="ajuda">Use sua conta do Villela Finance.</p>
+      <form id="form-login">
+        <label>E-mail<input name="email" type="email" autocomplete="username" autocapitalize="none" required></label>
+        <label>Senha<input name="senha" type="password" autocomplete="current-password" required></label>
+        <p id="erro-login" role="alert" class="erro" hidden></p>
+        <button class="principal" type="submit">Entrar</button>
+      </form>
+    </section>
+    <section id="aplicativo" hidden>
+      <div class="cabecalho">
+        <h1>Despesas</h1>
+        <label class="empresa">Empresa<select id="empresa" aria-label="Empresa"></select></label>
+      </div>
+      <nav aria-label="Despesas">
+        <button id="abrir-nova" type="button" aria-pressed="true">Nova despesa</button>
+        <button id="abrir-triagem" type="button" aria-pressed="false">Triagem</button>
+      </nav>
+      <div id="mensagem" class="mensagem" role="status" hidden></div>
+      <section id="nova" class="painel" aria-labelledby="nova-titulo">
+        <h2 id="nova-titulo">Nova despesa</h2>
+        <form id="form-despesa">
+          <label>Nome da despesa<input name="nome" maxlength="180" placeholder="Ex. Material de limpeza" required></label>
+          <div class="duas-colunas">
+            <label>Data<input type="date" id="data" name="data" required></label>
+            <div>
+              <label for="tipo">Categoria</label>
+              <div class="com-acao">
+                <select id="tipo" name="tipoId" required></select>
+                <button id="abrir-tipo" type="button" class="mais" aria-label="Cadastrar categoria">+</button>
+              </div>
+            </div>
+          </div>
+          <label>Local da despesa<input name="local" maxlength="180" placeholder="Ex. Mercado Central" required></label>
+          <div class="duas-colunas valores">
+            <label>Valor<input name="valor" type="text" inputmode="decimal" maxlength="26" placeholder="0,00" required></label>
+            <label>Moeda<select name="moeda"><option value="BRL">Real (BRL)</option><option value="USD">Dólar (USD)</option></select></label>
+          </div>
+          <fieldset>
+            <legend>Comprovante <span class="ajuda">(opcional)</span></legend>
+            <div class="anexos">
+              <label class="arquivo-acao">Tirar foto<input id="camera" type="file" accept="image/*" capture="environment" aria-label="Tirar foto do comprovante"></label>
+              <label class="arquivo-acao">Escolher arquivo<input id="arquivo" type="file" accept="image/*,.pdf,application/pdf" aria-label="Escolher foto ou PDF do comprovante"></label>
+            </div>
+            <div id="anexo-atual" class="anexo-atual" hidden>
+              <span id="nome-arquivo"></span><button id="remover-arquivo" type="button">Remover</button>
+            </div>
+            <p class="ajuda">Foto ou PDF de até 8 MB.</p>
+          </fieldset>
+          <button class="principal" type="submit">Enviar para triagem</button>
+        </form>
+      </section>
+      <section id="triagem" class="painel" aria-labelledby="triagem-titulo" hidden>
+        <h2 id="triagem-titulo">Triagem de despesas</h2>
+        <div class="filtros" aria-label="Status da despesa">
+          <button id="pendentes" type="button" aria-pressed="true">Pendentes</button>
+          <button id="confirmadas" type="button" aria-pressed="false">Contabilizadas</button>
+          <button id="propaganda" type="button" aria-pressed="false">Só propaganda</button>
+        </div>
+        <div id="lista" aria-live="polite"></div>
+        <div id="paginacao" class="filtros paginacao" hidden>
+          <button id="anterior" type="button">Anterior</button>
+          <button id="proxima" type="button">Próxima</button>
+        </div>
+      </section>
+    </section>
+  </main>
+  <dialog id="novo-tipo" aria-labelledby="tipo-titulo">
+    <h2 id="tipo-titulo">Cadastrar categoria</h2>
+    <form id="form-tipo">
+      <label>Nome da categoria<input name="nome" maxlength="80" required autofocus></label>
+      <p class="erro" role="alert" hidden></p>
+      <div class="dialog-acoes"><button type="button" data-fechar>Cancelar</button><button type="submit" class="principal">Cadastrar</button></div>
+    </form>
+  </dialog>
+  <dialog id="nova-pasta" aria-labelledby="pasta-titulo">
+    <h2 id="pasta-titulo">Cadastrar pasta</h2>
+    <p id="pasta-categoria" class="ajuda"></p>
+    <form id="form-pasta">
+      <label>Nome da pasta<input name="nome" maxlength="80" required autofocus></label>
+      <p class="erro" role="alert" hidden></p>
+      <div class="dialog-acoes"><button type="button" data-fechar>Cancelar</button><button type="submit" class="principal">Cadastrar</button></div>
+    </form>
+  </dialog>
+  <dialog id="revisar" aria-labelledby="revisar-titulo">
+    <h2 id="revisar-titulo">Revisar despesa</h2>
+    <p id="resumo" class="ajuda"></p>
+    <div id="comprovante-revisao"></div>
+    <form id="form-revisao">
+      <label>Conta de despesa<select name="contaId" required></select></label>
+      <label>Conta de contrapartida<select name="contrapartidaId" required></select></label>
+      <label id="valor-brl" hidden>Valor contabilizado em reais<input name="valorBRL" maxlength="26" type="text" inputmode="decimal" placeholder="0,00"></label>
+      <p class="ajuda">Ao confirmar, a despesa será registrada no razão da empresa.</p>
+      <p class="erro" role="alert" hidden></p>
+      <div class="dialog-acoes"><button type="button" data-fechar>Cancelar</button><button type="submit" class="principal">Confirmar e contabilizar</button></div>
+    </form>
+  </dialog>
+</body>
+</html>
