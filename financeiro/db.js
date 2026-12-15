@@ -584,6 +584,30 @@ const MIGRACOES = [
         ON fin_despesas_capturadas (tenant_id, entidade_id, data) WHERE lote_id IS NOT NULL;`);
     },
   },
+  {
+    nome: 'fin-0021-despesas-vinculo-extrato',
+    aplicar() {
+      if (!temColuna('fin_despesas_capturadas', 'transacao_banco_id')) {
+        db.exec('ALTER TABLE fin_despesas_capturadas ADD COLUMN transacao_banco_id TEXT REFERENCES fin_transacoes_banco(id)');
+      }
+      db.exec(`CREATE UNIQUE INDEX IF NOT EXISTS idx_fin_despesas_transacao
+        ON fin_despesas_capturadas(tenant_id, transacao_banco_id) WHERE transacao_banco_id IS NOT NULL;
+      CREATE INDEX IF NOT EXISTS idx_fin_tb_despesas
+        ON fin_transacoes_banco(tenant_id, entidade_id, valor_cents, data);`);
+    },
+  },
+  {
+    nome: 'fin-0022-despesas-medidas-e-grupos',
+    aplicar() {
+      for (const [coluna, definicao] of [
+        ['quantidade_mil', 'INTEGER CHECK (quantidade_mil > 0)'],
+        ['unidade', "TEXT NOT NULL DEFAULT '' CHECK (unidade IN ('', 'UN', 'KG', 'L'))"],
+        ['grupo', "TEXT NOT NULL DEFAULT ''"],
+      ]) {
+        if (!temColuna('fin_despesa_itens', coluna)) db.exec(`ALTER TABLE fin_despesa_itens ADD COLUMN ${coluna} ${definicao}`);
+      }
+    },
+  },
 ];
 
 for (const m of MIGRACOES) {

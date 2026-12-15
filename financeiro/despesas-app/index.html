@@ -9,9 +9,9 @@
   <link rel="manifest" href="/finance/despesas/manifest.webmanifest">
   <link rel="apple-touch-icon" href="/assets/brand/villela-finance/favicon-192.png">
   <link rel="icon" href="/assets/brand/villela-finance/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/finance/despesas/app.css?v=3">
+  <link rel="stylesheet" href="/finance/despesas/app.css?v=4">
   <script src="/finance/despesas/ocr.js?v=2" defer></script>
-  <script src="/finance/despesas/app.js?v=3" defer></script>
+  <script src="/finance/despesas/app.js?v=5" defer></script>
 </head>
 <body>
   <header class="barra">
@@ -41,6 +41,7 @@
         <button id="abrir-nova" type="button" aria-pressed="true">Nova despesa</button>
         <button id="abrir-triagem" type="button" aria-pressed="false">Triagem</button>
         <button id="abrir-relatorio" type="button" aria-pressed="false">Gastos mensais</button>
+        <button id="abrir-precos" type="button" aria-pressed="false">Variação de preços</button>
       </nav>
       <div id="mensagem" class="mensagem" role="status" hidden></div>
       <section id="nova" class="painel" aria-labelledby="nova-titulo">
@@ -122,6 +123,23 @@
           <button id="proxima-relatorio" type="button">Próxima</button>
         </div>
       </section>
+      <section id="precos" class="painel" aria-labelledby="precos-titulo" hidden>
+        <h2 id="precos-titulo">Variação de preços da sua cesta</h2>
+        <form id="form-precos">
+          <div class="duas-colunas">
+            <label>Mês-base<input type="month" name="inicio" required></label>
+            <label>Mês final<input type="month" name="fim" required></label>
+          </div>
+          <div class="duas-colunas">
+            <label>Grupo do produto<select id="grupo-precos" name="grupo"></select></label>
+            <label>Produto<input type="search" name="produto" maxlength="160" placeholder="Ex. salada de frutas"></label>
+          </div>
+          <button type="submit" class="principal">Comparar preços</button>
+        </form>
+        <p class="ajuda aviso-precos">A comparação usa os preços por unidade, quilo ou litro dos seus cupons e mantém as quantidades do mês-base.</p>
+        <div id="serie-precos" aria-live="polite"></div>
+        <div id="produtos-precos"></div>
+      </section>
     </section>
   </main>
   <dialog id="itens-cupom" aria-labelledby="itens-titulo">
@@ -133,6 +151,7 @@
     </div>
     <form id="form-itens">
       <div id="linhas-itens"></div>
+      <datalist id="grupos-itens"></datalist>
       <p id="soma-itens" class="ajuda"></p>
       <p class="erro" role="alert" hidden></p>
       <div class="dialog-acoes">
@@ -164,6 +183,21 @@
       <label>Nome da pasta<input name="nome" maxlength="80" required autofocus></label>
       <p class="erro" role="alert" hidden></p>
       <div class="dialog-acoes"><button type="button" data-fechar>Cancelar</button><button type="submit" class="principal">Cadastrar</button></div>
+    </form>
+  </dialog>
+  <dialog id="conciliar-cupom" aria-labelledby="conciliar-titulo">
+    <h2 id="conciliar-titulo">Conciliar com extrato</h2>
+    <p id="conciliar-resumo" class="ajuda"></p>
+    <form id="form-conciliar-cupom">
+      <label id="conciliar-reais" hidden>Valor em reais no extrato<input name="valorBRL" type="text" maxlength="26" inputmode="decimal" placeholder="0,00"></label>
+      <button type="button" id="buscar-saidas">Buscar saídas</button>
+      <p id="conciliar-aviso" class="ajuda"></p>
+      <a id="abrir-extrato" href="/finance/app#extrato" hidden>Abrir extrato no Finance</a>
+      <label id="escolher-saida" hidden>Saída do extrato<select name="transacaoId" required disabled></select></label>
+      <p id="detalhe-saida" class="ajuda" hidden></p>
+      <label id="conta-da-saida" hidden>Conta contábil da despesa<select name="contaId" required disabled></select></label>
+      <p class="erro" role="alert" hidden></p>
+      <div class="dialog-acoes"><button type="button" data-fechar>Cancelar</button><button type="submit" class="principal" disabled>Confirmar conciliação</button></div>
     </form>
   </dialog>
   <dialog id="revisar" aria-labelledby="revisar-titulo">

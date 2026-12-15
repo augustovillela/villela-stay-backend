@@ -107,6 +107,7 @@
       limparDespesa();
       relatorio.filtros = null;
       relatorio.pagina = 0;
+      consultaPrecos.filtros = null;
     }
     const tela = !estado.podeLancar && estado.tela === 'nova' ? 'triagem' : estado.tela;
     await mudarTela(tela);
@@ -150,6 +151,7 @@
     estado.empresa = selecionada;
     relatorio.filtros = null;
     relatorio.pagina = 0;
+    consultaPrecos.filtros = null;
     limparDespesa();
     estado.pagina = 0;
     mensagem();
@@ -337,11 +339,14 @@
     $('nova').hidden = tela !== 'nova';
     $('triagem').hidden = tela !== 'triagem';
     $('relatorio').hidden = tela !== 'relatorio';
+    $('precos').hidden = tela !== 'precos';
     $('abrir-nova').setAttribute('aria-pressed', tela === 'nova');
     $('abrir-triagem').setAttribute('aria-pressed', tela === 'triagem');
     $('abrir-relatorio').setAttribute('aria-pressed', tela === 'relatorio');
     if (tela === 'triagem') return carregarTriagem();
+    $('abrir-precos').setAttribute('aria-pressed', tela === 'precos');
     if (tela === 'relatorio') return mostrarRelatorio();
+    if (tela === 'precos') return mostrarPrecos();
     const selecionada = $('tipo').value;
     const local = $('local-manual').value;
     await carregarCategorias();
@@ -350,7 +355,7 @@
     if (!$('data').value) $('data').value = dataLocal();
   }
 
-  for (const [id, tela] of [['abrir-nova', 'nova'], ['abrir-triagem', 'triagem'], ['abrir-relatorio', 'relatorio']]) {
+  for (const [id, tela] of [['abrir-nova', 'nova'], ['abrir-triagem', 'triagem'], ['abrir-relatorio', 'relatorio'], ['abrir-precos', 'precos']]) {
     $(id).addEventListener('click', () => mudarTela(tela).catch(e => mensagem(e.message, true)));
   }
 
@@ -401,6 +406,8 @@
       acoes.append(razao);
     }
     if (!d.destino) acoes.append(botaoItens(d));
+    if (d.transacao_banco_id) acoes.append(criar('span', 'Conciliada com extrato', 'ajuda'));
+    if (d.lote_id && d.arquivo_nome && !d.transacao_banco_id && estado.podeLancar) acoes.append(botaoConciliar(d));
     const resumo = criar('div', '', 'item-resumo');
     resumo.append(detalhes, acoes);
     item.append(resumo);
@@ -464,6 +471,7 @@
     propaganda.onclick = () => agirNaTriagem(triagem, d.id, 'propaganda', 'Despesa marcada como só propaganda.');
     salvar.onclick = () => agirNaTriagem(triagem, d.id, 'classificar', 'Classificação salva.');
     botoes.append(processar, eliminar, propaganda, salvar);
+    if (d.arquivo_nome) botoes.append(botaoConciliar(d, triagem));
     triagem.append(nomeLabel, campoDeTriagem('Local da despesa', local, () => abrirLocal(local)), data, valores, campos, botoes);
     return triagem;
   }
@@ -590,6 +598,115 @@
     }, erro => erroForm(formRevisao, erro));
   });
 
+  const formConciliar = $('form-conciliar-cupom');
+  let conciliacaoCupom = null;
+
+  function botaoConciliar(d, formulario) {
+    const botao = criar('button', 'Conciliar com extrato');
+    botao.type = 'button';
+    botao.onclick = () => {
+      if (formulario && !formulario.reportValidity()) return;
+      const classe = formulario ? Object.fromEntries(new FormData(formulario)) : {};
+      abrirConciliacao(d, classe);
+    };
+    return botao;
+  }
+
+  function abrirConciliacao(d, classe) {
+    conciliacaoCupom = { despesa: d, empresa: estado.empresa, classe, saidas: [], busca: 0 };
+    formConciliar.reset();
+    erroForm(formConciliar);
+    const nome = d.lote_id ? d.nome : classe.nome;
+    const valor = d.lote_id ? moeda(d.valor_base_cents, 'BRL') : classe.moeda + ' ' + classe.valor;
+    $('conciliar-resumo').textContent = [nome, valor].filter(Boolean).join(' · ');
+    const converter = !d.lote_id && classe.moeda === 'USD';
+    $('conciliar-reais').hidden = !converter;
+    formConciliar.elements.valorBRL.required = converter;
+    $('abrir-extrato').href = '/finance/app#extrato?' + new URLSearchParams({ empresa: estado.empresa });
+    $('abrir-extrato').hidden = true;
+    $('conciliar-aviso').textContent = converter ? 'Informe o valor em reais que saiu da conta bancária.' : '';
+    atualizarSaidas([]);
+    $('conciliar-cupom').showModal();
+    if (!converter) buscarSaidas();
+  }
+
+  function atualizarSaidas(saidas, contas = []) {
+    conciliacaoCupom.saidas = saidas;
+    const select = formConciliar.elements.transacaoId;
+    const temSaidas = saidas.length > 0;
+    $('escolher-saida').hidden = !temSaidas;
+    select.disabled = !temSaidas;
+    const opcoesSaida = saidas.map(s => ({ id: s.id, nome: [s.banco, dataBR(s.data), moeda(s.valor_cents, 'BRL'),
+      s.contraparte || s.descricao].filter(Boolean).join(' · ') }));
+    opcoes(select, opcoesSaida, 'Selecione a saída');
+    opcoes(formConciliar.elements.contaId, contas.map(c => ({ id: c.id, nome: c.codigo + ' · ' + c.nome })), 'Selecione');
+    detalharSaida();
+  }
+
+  function detalharSaida() {
+    const saida = conciliacaoCupom.saidas.find(s => s.id === formConciliar.elements.transacaoId.value);
+    $('detalhe-saida').hidden = !saida;
+    $('conta-da-saida').hidden = !saida?.precisaConta;
+    formConciliar.elements.contaId.disabled = !saida?.precisaConta;
+    formConciliar.querySelector('[type="submit"]').disabled = !saida;
+    if (saida) $('detalhe-saida').textContent = saida.precisaConta
+      ? 'Ao confirmar, a saída selecionada será usada no lançamento da despesa.'
+      : 'Ao confirmar, o comprovante será associado ao lançamento existente.';
+  }
+
+  async function buscarSaidas() {
+    const atual = conciliacaoCupom;
+    const conversao = formConciliar.elements.valorBRL;
+    if (conversao.required && !conversao.reportValidity()) return;
+    const busca = ++atual.busca;
+    const botao = $('buscar-saidas');
+    botao.disabled = true;
+    erroForm(formConciliar);
+    atualizarSaidas([]);
+    $('abrir-extrato').hidden = true;
+    $('conciliar-aviso').textContent = 'Buscando no extrato…';
+    const emReais = conversao.value;
+    try {
+      const caminho = '/despesas/' + encodeURIComponent(atual.despesa.id) + '/extrato/sugestoes';
+      const { saidas, contas, temContas } = await api(caminho, { ...atual.classe, valorBRL: emReais });
+      if (atual !== conciliacaoCupom || atual.empresa !== estado.empresa || atual.busca !== busca) return;
+      atualizarSaidas(saidas, contas);
+      $('abrir-extrato').hidden = !!saidas.length;
+      $('conciliar-aviso').textContent = saidas.length ? 'Confira o estabelecimento e a data antes de escolher a saída.'
+        : temContas ? 'Nenhuma saída compatível de mesmo valor foi encontrada perto da data do cupom.'
+          : 'Cadastre ou importe uma conta do Mercado Pago ou do C6 na área de extratos.';
+    } catch (e) {
+      if (atual === conciliacaoCupom && atual.busca === busca) {
+        $('conciliar-aviso').textContent = '';
+        erroForm(formConciliar, e.message);
+      }
+    } finally {
+      if (atual === conciliacaoCupom) botao.disabled = false;
+    }
+  }
+
+  $('buscar-saidas').addEventListener('click', buscarSaidas);
+  formConciliar.elements.transacaoId.addEventListener('change', detalharSaida);
+  formConciliar.elements.valorBRL.addEventListener('input', () => {
+    conciliacaoCupom.busca++;
+    $('buscar-saidas').disabled = false;
+    $('conciliar-aviso').textContent = '';
+    atualizarSaidas([]);
+  });
+  formConciliar.addEventListener('submit', ev => {
+    ev.preventDefault();
+    const atual = conciliacaoCupom;
+    erroForm(formConciliar);
+    submeter(formConciliar, async () => {
+      const dados = { ...atual.classe, ...Object.fromEntries(new FormData(formConciliar)) };
+      await api('/despesas/' + encodeURIComponent(atual.despesa.id) + '/extrato/conciliar', dados);
+      if (atual !== conciliacaoCupom || atual.empresa !== estado.empresa) return;
+      $('conciliar-cupom').close();
+      mensagem('Comprovante conciliado com a movimentação do extrato.');
+      await carregarTriagem();
+    }, e => erroForm(formConciliar, e));
+  });
+
   const formRelatorio = $('form-relatorio');
   const formItens = $('form-itens');
   const relatorio = { lista: 'geral', pagina: 0, pedido: 0, filtros: null };
@@ -696,6 +813,7 @@
     const total = despesa.valor_cents == null ? '' : despesa.moeda
       ? moeda(despesa.valor_cents, despesa.moeda) : valorEmTexto(despesa.valor_cents);
     $('descricao-itens').textContent = [despesa.nome, despesa.local, dataBR(despesa.data), total].filter(Boolean).join(' · ');
+    $('grupos-itens').replaceChildren(...estado.tipos.map(t => new Option(t.nome)));
     $('ler-itens').hidden = !estado.podeLancar || !despesa.arquivo_nome;
     $('adicionar-item').hidden = !estado.podeLancar;
     formItens.querySelector('[type="submit"]').hidden = !estado.podeLancar;
@@ -717,6 +835,24 @@
     nome.querySelector('input').maxLength = 160;
     valor.querySelector('input').inputMode = 'decimal';
     linha.append(nome, valor);
+    const medidas = criar('div', '', 'medidas-produto');
+    const qtd = campoEditavel('Quantidade', 'quantidade', item.quantidade_mil == null ? '' : String(item.quantidade_mil / 1000).replace('.', ','));
+    qtd.querySelector('input').required = false;
+    qtd.querySelector('input').inputMode = 'decimal';
+    const unidadeLabel = criar('label', 'Unidade');
+    const unidade = document.createElement('select');
+    unidade.name = 'unidade';
+    opcoes(unidade, [
+      { id: '', nome: 'Selecione' }, { id: 'UN', nome: 'un' }, { id: 'KG', nome: 'kg' },
+      { id: 'G', nome: 'g' }, { id: 'L', nome: 'L' }, { id: 'ML', nome: 'mL' },
+    ], '', item.unidade || '');
+    unidadeLabel.append(unidade);
+    const grupo = campoEditavel('Grupo do produto', 'grupo', item.grupo || '');
+    grupo.querySelector('input').required = false;
+    grupo.querySelector('input').maxLength = 80;
+    grupo.querySelector('input').setAttribute('list', 'grupos-itens');
+    grupo.querySelector('input').placeholder = 'Categoria do cupom';
+    medidas.append(qtd, unidadeLabel, grupo);
     if (estado.podeLancar) {
       const remover = criar('button', '×');
       remover.type = 'button';
@@ -725,7 +861,10 @@
       linha.append(remover);
     } else {
       for (const input of linha.querySelectorAll('input')) input.readOnly = true;
+      for (const input of medidas.querySelectorAll('input')) input.readOnly = true;
+      unidade.disabled = true;
     }
+    linha.append(medidas);
     $('linhas-itens').append(linha);
     return nome.querySelector('input');
   }
@@ -788,6 +927,9 @@
       const itens = [...$('linhas-itens').querySelectorAll('.linha-produto')].map(linha => ({
         nome: linha.querySelector('input[name="produto"]').value,
         valor: linha.querySelector('input[name="valor"]').value,
+        quantidade: linha.querySelector('input[name="quantidade"]').value,
+        grupo: linha.querySelector('input[name="grupo"]').value,
+        unidade: linha.querySelector('select[name="unidade"]').value,
       }));
       const { despesa } = await api('/despesas/' + encodeURIComponent(atual.despesa.id) + '/itens', {
         versao: atual.despesa.itens_versao, itens,
@@ -799,6 +941,100 @@
       else atual.botao.textContent = despesa.quantidade_itens === 1 ? '1 item'
         : despesa.quantidade_itens ? despesa.quantidade_itens + ' itens' : 'Itens do cupom';
     }, e => erroForm(formItens, e));
+  });
+
+const formPrecos = $('form-precos');
+  const consultaPrecos = { filtros: null, pedido: 0 };
+
+  function mesesPadrao() {
+    const hoje = new Date();
+    const anterior = new Date(hoje.getFullYear(), hoje.getMonth() - 1, 1);
+    const inicio = anterior.getFullYear() + '-' + String(anterior.getMonth() + 1).padStart(2, '0');
+    return { inicio, fim: dataLocal().slice(0, 7), produto: '', grupo: '' };
+  }
+
+  const formatoVariacao = new Intl.NumberFormat('pt-BR', {
+    style: 'percent', maximumFractionDigits: 2, signDisplay: 'exceptZero',
+  });
+  const percentual = valor => valor == null ? 'Dados insuficientes' : formatoVariacao.format(valor / 100);
+  const mesBR = mes => mes.slice(5, 7) + '/' + mes.slice(0, 4);
+  const rotuloUnidade = u => ({ UN: 'un', KG: 'kg', L: 'L' }[u] || u);
+
+  function resultadoPrecos(titulo) {
+    const secao = criar('section', '', 'preco-resultado');
+    secao.append(criar('h3', titulo));
+    return secao;
+  }
+
+  function grupoDoMes(r) {
+    const item = criar('article', '', 'item item-resumo');
+    const descricao = criar('div', '');
+    descricao.append(criar('strong', r.nome + ' · ' + r.moeda),
+      criar('p', r.comparados + ' de ' + r.produtosBase + ' produtos da base com comparação', 'ajuda'));
+    item.append(descricao, criar('strong', percentual(r.variacao)));
+    return item;
+  }
+
+  function precoDoProduto(r) {
+    const item = criar('article', '', 'item item-resumo');
+    const descricao = criar('div', '');
+    const unidade = rotuloUnidade(r.unidade);
+    const dinheiro = v => v == null ? 'Sem compra' : moeda(v, r.moeda) + '/' + unidade;
+    descricao.append(criar('strong', r.nome),
+      criar('p', r.grupo + ' · ' + mesBR(r.mes) + ' · ' + r.moeda, 'ajuda'),
+      criar('p', 'Base ' + dinheiro(r.precoBase) + ' · Mês ' + dinheiro(r.precoAtual), 'ajuda'));
+    item.append(descricao, criar('strong', percentual(r.variacao)));
+    return item;
+  }
+
+  async function mostrarPrecos() {
+    consultaPrecos.filtros ||= mesesPadrao();
+    const filtros = consultaPrecos.filtros;
+    const atual = ++consultaPrecos.pedido;
+    formPrecos.elements.inicio.value = filtros.inicio;
+    formPrecos.elements.fim.value = filtros.fim;
+    formPrecos.elements.produto.value = filtros.produto;
+    const serie = $('serie-precos');
+    const produtos = $('produtos-precos');
+    produtos.replaceChildren();
+    serie.replaceChildren(criar('p', 'Comparando os preços…', 'ajuda lista-aviso'));
+    let dados;
+    try { dados = await api('/despesas/cesta?' + new URLSearchParams(filtros)); }
+    catch (e) {
+      if (atual === consultaPrecos.pedido) serie.replaceChildren(criar('p', e.message, 'erro lista-aviso'));
+      return;
+    }
+    if (atual !== consultaPrecos.pedido || estado.tela !== 'precos') return;
+    const grupos = [{ id: '', nome: 'Todos' }, ...dados.grupos.map(g => ({ id: g, nome: g }))];
+    if (filtros.grupo && !dados.grupos.includes(filtros.grupo)) grupos.push({ id: filtros.grupo, nome: filtros.grupo });
+    opcoes($('grupo-precos'), grupos, '', filtros.grupo);
+    const resumo = resultadoPrecos('Comparação por mês e grupo');
+    const meses = [...new Set(dados.serie.map(r => r.mes))].reverse();
+    for (const mes of meses) {
+      const linhas = dados.serie.filter(r => r.mes === mes);
+      const detalhes = criar('details', '', 'preco-resultado');
+      detalhes.open = mes === filtros.fim;
+      detalhes.append(criar('summary', mesBR(mes) + (mes === filtros.inicio ? ' · base' : '')),
+        ...linhas.map(grupoDoMes));
+      resumo.append(detalhes);
+    }
+    if (!meses.length) {
+      resumo.append(criar('p', 'Nenhum item com quantidade registrada nos meses selecionados.', 'ajuda'));
+    } else if (!dados.serie.some(r => r.mes !== filtros.inicio && r.comparados > 0)) {
+      resumo.append(criar('p', 'Para medir a variação, o mesmo produto precisa ter preço e quantidade no mês-base e em outro mês.', 'ajuda'));
+    }
+    serie.replaceChildren(resumo);
+    if (dados.precos.length) {
+      const tabela = resultadoPrecos('Preço por produto');
+      tabela.append(...dados.precos.map(precoDoProduto));
+      produtos.replaceChildren(tabela);
+    }
+  }
+
+  formPrecos.addEventListener('submit', ev => {
+    ev.preventDefault();
+    consultaPrecos.filtros = Object.fromEntries(new FormData(formPrecos));
+    mostrarPrecos();
   });
 
   carregarSessao().catch(e => {

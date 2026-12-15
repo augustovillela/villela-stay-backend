@@ -84,6 +84,14 @@ dialog #resumo, #comprovante-revisao:not(:empty) { margin-block: 0 .85rem; }
   gap: .45rem; align-items: end; padding-bottom: .7rem;
 }
 .linha-produto button { padding-inline: .55rem; }
+.medidas-produto {
+  grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, .8fr) minmax(0, 1.4fr); gap: .45rem;
+}
+#precos form { margin-block: 1rem; }
+.aviso-precos { margin-bottom: .7rem; }
+.preco-resultado { margin-top: 1.1rem; }
+.preco-resultado summary { cursor: pointer; font-weight: 680; }
+.preco-resultado .item { padding-block: .65rem; }
 #itens-cupom { width: min(40rem, calc(100% - 1.5rem)); }
 #soma-itens:empty { display: none; }
 .dialog-acoes { justify-content: flex-end; }
