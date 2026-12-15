@@ -5661,6 +5661,48 @@ testeAsync('HTTP: despesas móveis, classificação, comprovante privado e proce
   assert.strictEqual((await get('')).corpo.despesas.length, 0);
 });
 
+testeAsync('HTTP: cupom vai direto para triagem com sugestões, e aceita completar dados antes do razão', async () => {
+  const rota = '/finance/api/despesas';
+  const post = (caminho, corpo) => pedir('POST', rota + caminho, { cookie: cookieA, corpo });
+  const categoria = await post('/tipos', { nome: 'Alimentação' });
+  const local = await post('/locais', { nome: 'Restaurante do Lago' });
+  assert.strictEqual(categoria.status, 200, categoria.cru);
+  assert.strictEqual(local.status, 200, local.cru);
+  assert.strictEqual((await post('/locais', { nome: ' RESTAURANTE  DO LAGO ' })).corpo.local.id, local.corpo.local.id);
+  const listaB = await pedir('GET', rota + '/tipos', { cookie: cookieB });
+  assert.ok(!listaB.corpo.locais.some(l => l.id === local.corpo.local.id));
+
+  const arquivo = { nome: 'cupom.png', base64: 'iVBORw0KGgo=' };
+  const dados = {
+    chave: cryptoNode.randomUUID(), arquivo, ocr: { confianca: 87, texto: [
+      'RESTAURANTE DO LAGO', 'CNPJ 11.111.111/0001-11', 'Emissão: 12/12/2026 13:45',
+      'Subtotal R$ 45,00', 'Valor a pagar R$ 42,50', 'Troco R$ 7,50',
+    ].join('\n') },
+  };
+  const lida = await post('/cupom', dados);
+  assert.strictEqual(lida.status, 200, lida.cru);
+  const d = lida.corpo.despesa;
+  assert.deepStrictEqual([d.leitura, d.data, d.local, d.moeda, d.valor_cents, d.tipo_id, d.lote_id],
+    ['lida', '2026-12-12', 'Restaurante do Lago', 'BRL', 4250, categoria.corpo.tipo.id, null]);
+  assert.strictEqual((await post('/cupom', dados)).corpo.despesa.id, d.id);
+
+  const ilegivel = await post('/cupom', { ...dados, chave: cryptoNode.randomUUID(), ocr: null });
+  assert.strictEqual(ilegivel.status, 200, ilegivel.cru);
+  const vazio = ilegivel.corpo.despesa;
+  assert.deepStrictEqual([vazio.leitura, vazio.nome, vazio.moeda, vazio.valor_cents, vazio.tipo_id, vazio.data],
+    ['ilegivel', '', '', null, null, '']);
+  const opcoes = await pedir('GET', rota + '/contas', { cookie: cookieA });
+  const contas = { contaId: opcoes.corpo.despesas[0].id, contrapartidaId: opcoes.corpo.contrapartidas[0].id };
+  assert.strictEqual((await post('/' + vazio.id + '/confirmar', contas)).status, 400);
+  const correcoes = { nome: 'Almoço', local: local.corpo.local.nome, tipoId: categoria.corpo.tipo.id,
+    data: '2026-12-13', moeda: 'BRL', valor: '43,25' };
+  const confirmada = await post('/' + vazio.id + '/confirmar', { ...contas, ...correcoes });
+  assert.strictEqual(confirmada.status, 200, confirmada.cru);
+  assert.strictEqual(confirmada.corpo.despesa.valor_cents, 4325);
+  assert.strictEqual(naA(() => repo.lotePorId(confirmada.corpo.despesa.lote_id)).data, correcoes.data);
+  assert.strictEqual((await post('/' + d.id + '/eliminar', {})).status, 200);
+});
+
 testeAsync('HTTP: fecha o servidor', () => new Promise(r => servidor.close(r)));
 
 // =====================================================================

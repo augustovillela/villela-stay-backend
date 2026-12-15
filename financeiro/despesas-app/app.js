@@ -5,8 +5,9 @@
   const formTipo = $('form-tipo');
   const formRevisao = $('form-revisao');
   const formPasta = $('form-pasta');
+  const formLocal = $('form-local');
   const estado = {
-    usuario: null, ultimoUsuario: '', empresa: '', podeLancar: false, podeCadastrar: false, tipos: [], pastas: [], arquivo: null,
+    usuario: null, ultimoUsuario: '', empresa: '', podeLancar: false, podeCadastrar: false, tipos: [], pastas: [], locais: [], arquivo: null, enviando: false,
     chave: '', tela: 'nova', filtro: 'pendentes', pagina: 0, consulta: 0, revisao: null, cadastro: null,
   };
   const LIMITE = 8 * 1024 * 1024;
@@ -62,14 +63,23 @@
 
   async function carregarCategorias() {
     const empresa = estado.empresa;
-    const { tipos, pastas } = await api('/despesas/tipos');
+    const { tipos, pastas, locais } = await api('/despesas/tipos');
     if (empresa !== estado.empresa) return;
     estado.tipos = tipos;
     estado.pastas = pastas;
+    estado.locais = locais;
   }
 
   function atualizarCategorias(select, selecionada) {
     opcoes(select, estado.tipos, estado.tipos.length ? 'Selecione' : 'Cadastre uma categoria', selecionada);
+  }
+
+  function atualizarLocais(select, selecionado = '') {
+    const itens = estado.locais.map(l => ({ id: l.nome, nome: l.nome }));
+    if (selecionado && !itens.some(l => l.id === selecionado)) {
+      itens.unshift({ id: selecionado, nome: selecionado });
+    }
+    opcoes(select, itens, 'Selecione um local', selecionado);
   }
 
   function atualizarPastas(select, categoria, selecionada) {
@@ -92,7 +102,7 @@
     $('inicio').hidden = $('login').hidden = true;
     $('aplicativo').hidden = $('sair').hidden = false;
     $('abrir-nova').hidden = !estado.podeLancar;
-    $('abrir-tipo').hidden = !estado.podeCadastrar;
+    $('abrir-tipo').hidden = $('abrir-local').hidden = !estado.podeCadastrar;
     if (!mesmoUsuario || contaAnterior !== estado.empresa) limparDespesa();
     const tela = estado.podeLancar ? estado.tela : 'triagem';
     await mudarTela(tela);
@@ -139,10 +149,14 @@
     catch (e) { mensagem(e.message, true); }
   });
 
+  const arquivoPDF = arquivo => !!arquivo && (arquivo.type === 'application/pdf' || /\.pdf$/i.test(arquivo.name));
+
   function definirArquivo(arquivo) {
     estado.arquivo = arquivo;
     $('anexo-atual').hidden = !arquivo;
     $('nome-arquivo').textContent = arquivo?.name || '';
+    $('enviar-cupom').disabled = !arquivo || estado.enviando;
+    $('enviar-cupom').textContent = arquivoPDF(arquivo) ? 'Enviar comprovante à triagem' : 'Ler e enviar à triagem';
     $('arquivo').value = $('camera').value = '';
   }
 
@@ -164,7 +178,8 @@
   function limparDespesa() {
     form.reset();
     $('data').value = dataLocal();
-    opcoes($('tipo'), [], 'Carregando tipos');
+    opcoes($('tipo'), [], 'Carregando categorias');
+    opcoes($('local-manual'), [], 'Carregando locais');
     definirArquivo(null);
     estado.chave = '';
   }
@@ -178,16 +193,44 @@
     });
   }
 
+  function bloquearEnvio(ativo) {
+    estado.enviando = ativo;
+    $('empresa').disabled = ativo || $('empresa').options.length < 2;
+    $('sair').disabled = $('arquivo').disabled = $('camera').disabled = $('remover-arquivo').disabled = ativo;
+    $('enviar-cupom').disabled = ativo || !estado.arquivo;
+  }
+
+  $('enviar-cupom').addEventListener('click', async () => {
+    if (estado.enviando || !estado.arquivo) return;
+    bloquearEnvio(true);
+    const arquivo = estado.arquivo;
+    mensagem(arquivoPDF(arquivo) ? 'Preparando o comprovante…' : 'Lendo o comprovante…');
+    try {
+      estado.chave ||= crypto.randomUUID();
+      const anexo = await codificarArquivo(arquivo);
+      const ocr = arquivoPDF(arquivo) ? null : await LeituraDeCupom.ler(arquivo);
+      mensagem('Enviando para triagem…');
+      const { despesa } = await api('/despesas/cupom', { chave: estado.chave, arquivo: anexo, ocr });
+      limparDespesa();
+      estado.filtro = 'pendentes';
+      estado.pagina = 0;
+      await mudarTela('triagem');
+      mensagem(despesa.leitura === 'lida' ? 'Comprovante enviado. Confira os dados lidos na triagem.'
+        : 'Comprovante enviado. Preencha na triagem os dados que não puderam ser lidos.');
+    } catch (e) { mensagem(e.message, true); }
+    finally { bloquearEnvio(false); }
+  });
+
   form.addEventListener('submit', ev => {
     ev.preventDefault();
+    if (estado.enviando) return;
     mensagem();
     submeter(form, async () => {
       const dados = Object.fromEntries(new FormData(form));
       const empresa = estado.empresa;
       const segurados = [...form.elements].filter(c => !c.disabled);
       for (const campo of segurados) campo.disabled = true;
-      $('empresa').disabled = true;
-      $('sair').disabled = true;
+      bloquearEnvio(true);
       try {
         estado.chave ||= crypto.randomUUID();
         dados.chave = estado.chave;
@@ -196,11 +239,11 @@
         if (empresa !== estado.empresa) return;
         limparDespesa();
         atualizarCategorias($('tipo'));
+        atualizarLocais($('local-manual'));
         mensagem('Despesa de ' + despesa.local + ' enviada para triagem.');
       } finally {
         for (const campo of segurados) campo.disabled = false;
-        $('empresa').disabled = $('empresa').options.length < 2;
-        $('sair').disabled = false;
+        bloquearEnvio(false);
       }
     }, erro => mensagem(erro, true));
   });
@@ -226,6 +269,31 @@
       $('novo-tipo').close();
       destino.focus();
     }, erro => erroForm(formTipo, erro));
+  });
+
+  function abrirLocal(destino) {
+    estado.cadastro = { destino };
+    formLocal.reset();
+    if (destino.value && !estado.locais.some(l => l.nome === destino.value)) {
+      formLocal.elements.nome.value = destino.value;
+    }
+    erroForm(formLocal);
+    $('novo-local').showModal();
+  }
+  $('abrir-local').addEventListener('click', () => abrirLocal($('local-manual')));
+  formLocal.addEventListener('submit', ev => {
+    ev.preventDefault();
+    erroForm(formLocal);
+    const { destino } = estado.cadastro;
+    submeter(formLocal, async () => {
+      const { local } = await api('/despesas/locais', Object.fromEntries(new FormData(formLocal)));
+      await carregarCategorias();
+      for (const select of document.querySelectorAll('select[name="local"]')) {
+        atualizarLocais(select, select === destino ? local.nome : select.value);
+      }
+      $('novo-local').close();
+      destino.focus();
+    }, erro => erroForm(formLocal, erro));
   });
 
   function abrirPasta(categoria, destino) {
@@ -264,8 +332,10 @@
     $('abrir-triagem').setAttribute('aria-pressed', tela === 'triagem');
     if (tela === 'triagem') return carregarTriagem();
     const selecionada = $('tipo').value;
+    const local = $('local-manual').value;
     await carregarCategorias();
     atualizarCategorias($('tipo'), selecionada);
+    atualizarLocais($('local-manual'), local);
     if (!$('data').value) $('data').value = dataLocal();
   }
 
@@ -277,6 +347,8 @@
     style: 'currency', currency: codigo,
   }).format(centavos / 100);
   const dataBR = data => data.split('-').reverse().join('/');
+  const valorEmTexto = cents => cents == null ? '' :
+    Math.floor(cents / 100) + ',' + String(cents % 100).padStart(2, '0');
 
   function criar(tag, texto, classe) {
     const el = document.createElement(tag);
@@ -294,13 +366,23 @@
   function itemDaTriagem(d) {
     const item = criar('article', '', 'item');
     const detalhes = criar('div', '');
-    detalhes.append(criar('strong', d.nome), criar('p', [d.local, d.tipo, d.pasta, dataBR(d.data)].filter(Boolean).join(' · '), 'ajuda'));
+    detalhes.append(criar('strong', d.nome || 'Comprovante sem nome'));
+    const info = [d.local !== d.nome && d.local, d.tipo, d.pasta, dataBR(d.data)].filter(Boolean).join(' · ');
+    if (info) detalhes.append(criar('p', info, 'ajuda'));
+    if (d.leitura !== 'manual' && !d.destino && !d.lote_id) {
+      const rotulo = d.leitura === 'lida' ? 'Dados lidos do comprovante. Confira antes de processar.'
+        : 'Dados não reconhecidos. Complete os campos na triagem.';
+      detalhes.append(criar('p', rotulo, 'ajuda'));
+    }
     if (d.arquivo_nome) detalhes.append(linkComprovante(d));
     if (d.lote_id && d.moeda !== 'BRL') {
       detalhes.append(criar('p', 'No razão · ' + moeda(d.valor_base_cents, 'BRL'), 'ajuda'));
     }
     const acoes = criar('div', '', 'acoes');
-    acoes.append(criar('span', moeda(d.valor_cents, d.moeda), 'valor'));
+    if (d.valor_cents != null) {
+      const valor = d.moeda ? moeda(d.valor_cents, d.moeda) : valorEmTexto(d.valor_cents) + ' · sem moeda';
+      acoes.append(criar('span', valor, 'valor'));
+    }
     if (d.lote_id) {
       const razao = criar('a', 'Ver no razão');
       const q = new URLSearchParams({ empresa: estado.empresa, mes: d.data.slice(0, 7) });
@@ -328,6 +410,21 @@
     categoria.required = true;
     const pasta = document.createElement('select');
     pasta.name = 'pastaId';
+    const local = document.createElement('select');
+    local.name = 'local';
+    local.required = true;
+    atualizarLocais(local, d.local);
+    const data = campoEditavel('Data', 'data', d.data, 'date');
+    const valor = campoEditavel('Valor', 'valor', valorEmTexto(d.valor_cents));
+    valor.querySelector('input').inputMode = 'decimal';
+    const moedaLabel = criar('label', 'Moeda');
+    const moedas = document.createElement('select');
+    moedas.name = 'moeda';
+    moedas.required = true;
+    opcoes(moedas, [{ id: 'BRL', nome: 'Real (BRL)' }, { id: 'USD', nome: 'Dólar (USD)' }], 'Selecione', d.moeda);
+    moedaLabel.append(moedas);
+    const valores = criar('div', '', 'duas-colunas valores');
+    valores.append(valor, moedaLabel);
     const campos = criar('div', '', 'duas-colunas');
     campos.append(
       campoDeTriagem('Categoria', categoria, () => abrirCategoria(categoria)),
@@ -355,8 +452,20 @@
     propaganda.onclick = () => agirNaTriagem(triagem, d.id, 'propaganda', 'Despesa marcada como só propaganda.');
     salvar.onclick = () => agirNaTriagem(triagem, d.id, 'classificar', 'Classificação salva.');
     botoes.append(processar, eliminar, propaganda, salvar);
-    triagem.append(nomeLabel, campos, botoes);
+    triagem.append(nomeLabel, campoDeTriagem('Local da despesa', local, () => abrirLocal(local)), data, valores, campos, botoes);
     return triagem;
+  }
+
+  function campoEditavel(rotulo, nome, valor, tipo = 'text') {
+    const label = criar('label', rotulo);
+    const input = document.createElement('input');
+    input.name = nome;
+    input.type = tipo;
+    input.value = valor;
+    input.required = true;
+    if (tipo === 'text') input.maxLength = 26;
+    label.append(input);
+    return label;
   }
 
   function campoDeTriagem(rotulo, select, abrir) {
@@ -367,7 +476,9 @@
     if (estado.podeCadastrar) {
       const mais = criar('button', '+', 'mais');
       mais.type = 'button';
-      mais.setAttribute('aria-label', rotulo === 'Categoria' ? 'Cadastrar categoria' : 'Cadastrar pasta da categoria');
+      const acoes = { Categoria: 'Cadastrar categoria', 'Pasta da categoria': 'Cadastrar pasta da categoria',
+        'Local da despesa': 'Cadastrar local da despesa' };
+      mais.setAttribute('aria-label', acoes[rotulo]);
       mais.onclick = abrir;
       caixa.append(mais);
     }
@@ -375,7 +486,6 @@
   }
 
   async function agirNaTriagem(formulario, id, acao, sucesso) {
-    if (acao !== 'eliminar' && !formulario.reportValidity()) return;
     const dados = Object.fromEntries(new FormData(formulario));
     const empresa = estado.empresa;
     const botoes = [...formulario.querySelectorAll('button')];
@@ -448,11 +558,11 @@
     const opcoesConta = (select, itens) => opcoes(select, itens.map(c => ({ id: c.id, nome: c.codigo + ' · ' + c.nome })), 'Selecione');
     opcoesConta(formRevisao.elements.contaId, contas.despesas);
     opcoesConta(formRevisao.elements.contrapartidaId, contas.contrapartidas);
-    $('resumo').textContent = [classe.nome, d.local, estado.tipos.find(t => t.id === classe.tipoId)?.nome,
-      estado.pastas.find(p => p.id === classe.pastaId)?.nome, dataBR(d.data), moeda(d.valor_cents, d.moeda)].filter(Boolean).join(' · ');
+    $('resumo').textContent = [classe.nome, classe.local, estado.tipos.find(t => t.id === classe.tipoId)?.nome,
+      estado.pastas.find(p => p.id === classe.pastaId)?.nome, dataBR(classe.data), classe.moeda + ' ' + classe.valor].filter(Boolean).join(' · ');
     $('comprovante-revisao').replaceChildren(...(d.arquivo_nome ? [linkComprovante(d)] : []));
-    $('valor-brl').hidden = d.moeda === 'BRL';
-    formRevisao.elements.valorBRL.required = d.moeda === 'USD';
+    $('valor-brl').hidden = classe.moeda === 'BRL';
+    formRevisao.elements.valorBRL.required = classe.moeda === 'USD';
     $('revisar').showModal();
   }
 

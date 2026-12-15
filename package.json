@@ -58,6 +58,7 @@
     "@modelcontextprotocol/express": "^2.0.0",
     "@modelcontextprotocol/node": "^2.1.2",
     "@modelcontextprotocol/server": "^2.0.0",
+    "@tesseract.js-data/por": "1.0.0",
     "bcryptjs": "^2.4.3",
     "compression": "^1.8.1",
     "cookie-parser": "^1.4.6",
@@ -71,6 +72,7 @@
     "pg": "^8.22.0",
     "qrcode": "^1.5.4",
     "qs": "^6.17.1",
+    "tesseract.js": "7.0.0",
     "web-push": "^3.6.7",
     "yauzl": "^3.4.0",
     "zod": "^4.4.3"

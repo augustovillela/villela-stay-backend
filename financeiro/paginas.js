@@ -331,12 +331,13 @@ const appHTML = () => `<!doctype html><html lang="pt-BR"><head>
 
 function registrarPaginas(app, { express }) {
   app.get('/finance', (_req, res) => res.type('html').send(landingHTML()));
+  require('./cupom-ocr-assets').montar(app);
   const pastaDespesas = require('path').join(__dirname, 'despesas-app');
   app.get('/finance/despesas', (req, res) => {
     if (req.path.endsWith('/')) return res.sendFile('index.html', { root: pastaDespesas });
     return res.redirect(302, '/finance/despesas/');
   });
-  for (const arquivo of ['app.js', 'app.css']) {
+  for (const arquivo of ['app.js', 'app.css', 'ocr.js']) {
     app.get('/finance/despesas/' + arquivo, (_req, res) => res.sendFile(arquivo, { root: pastaDespesas }));
   }
   app.get('/finance/app', (_req, res) => res.type('html').send(appHTML()));
