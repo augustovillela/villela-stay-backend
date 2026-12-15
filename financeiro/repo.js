@@ -1363,7 +1363,21 @@ function relatorioDespesasCapturadas({ inicio, fim, tipo, local, produto, detalh
     ${sql} AND d.moeda IN ('BRL','USD') AND ${campoValor} IS NOT NULL GROUP BY d.moeda ORDER BY d.moeda`, bind);
   const locais = q(`SELECT DISTINCT d.local AS nome FROM fin_despesas_capturadas d
     WHERE ${mes} AND d.local <> '' ORDER BY d.local COLLATE NOCASE`, bind).map(l => l.nome);
-  return { registros: registros.slice(0, 30), temMais: registros.length > 30, totais, locais };
+  const conferencia = detalhado && !produto ? conferirValoresDosCupons(mes, bind) : null;
+  return { registros: registros.slice(0, 30), temMais: registros.length > 30, totais, locais, conferencia };
+}
+
+function conferirValoresDosCupons(mes, bind) {
+  const cupons = `SELECT d.id, d.nome, d.local, d.moeda, d.valor_cents, ${DATA_GASTO} AS data_gasto,
+    COALESCE((SELECT SUM(i.valor_cents) FROM fin_despesa_itens i
+      WHERE i.tenant_id = d.tenant_id AND i.entidade_id = d.entidade_id AND i.despesa_id = d.id), 0) AS itens_cents
+    FROM fin_despesas_capturadas d WHERE ${mes} AND d.moeda IN ('BRL','USD') AND d.valor_cents IS NOT NULL
+    ${bind.tipo ? 'AND d.tipo_id = :tipo' : ''} ${bind.local ? 'AND d.local = :local COLLATE NOCASE' : ''}`;
+  const totais = q(`SELECT moeda, SUM(valor_cents) AS cupons_cents, SUM(itens_cents) AS itens_cents
+     FROM (${cupons}) GROUP BY moeda ORDER BY moeda`, bind);
+  const diferencas = q(`SELECT * FROM (${cupons}) WHERE valor_cents <> itens_cents
+    ORDER BY ABS(valor_cents - itens_cents) DESC, data_gasto DESC, id LIMIT 21`, bind);
+  return { totais, diferencas: diferencas.slice(0, 20), temMais: diferencas.length > 20 };
 }
 
 const saidasParaCupom = ({ valor, data }) => q(
