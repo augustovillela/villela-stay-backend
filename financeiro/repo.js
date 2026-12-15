@@ -1226,7 +1226,79 @@ const registrarInstrumentoMercado = (d) => {
   return instrumento;
 };
 
+// --------------------------------------------------------- despesas móveis
+const tiposDespesa = () => q(
+  'SELECT id, nome FROM fin_despesa_tipos WHERE tenant_id = :tenant AND entidade_id = :ent ORDER BY nome COLLATE NOCASE',
+  { ent: tenancy.entidadeAtual() });
+const gravarTipoDespesa = (nome, chave) => {
+  const dados = { id: novoId(), ent: tenancy.entidadeAtual(), nome, chave };
+  exec(`INSERT INTO fin_despesa_tipos(id, tenant_id, entidade_id, nome, nome_chave)
+        VALUES (:id, :tenant, :ent, :nome, :chave)
+        ON CONFLICT(tenant_id, entidade_id, nome_chave) DO NOTHING`, dados);
+  return um(`SELECT id, nome FROM fin_despesa_tipos
+    WHERE tenant_id = :tenant AND entidade_id = :ent AND nome_chave = :chave`, dados);
+};
+
+const pastasDespesa = () => q(
+  'SELECT id, tipo_id, nome FROM fin_despesa_pastas WHERE tenant_id = :tenant AND entidade_id = :ent ORDER BY nome COLLATE NOCASE',
+  { ent: tenancy.entidadeAtual() });
+const gravarPastaDespesa = (tipo, nome, chave) => {
+  const dados = { id: novoId(), ent: tenancy.entidadeAtual(), tipo, nome, chave };
+  exec(`INSERT INTO fin_despesa_pastas(id, tenant_id, entidade_id, tipo_id, nome, nome_chave)
+        VALUES (:id, :tenant, :ent, :tipo, :nome, :chave)
+        ON CONFLICT(tenant_id, entidade_id, tipo_id, nome_chave) DO NOTHING`, dados);
+  return um(`SELECT id, tipo_id, nome FROM fin_despesa_pastas
+    WHERE tenant_id = :tenant AND entidade_id = :ent AND tipo_id = :tipo AND nome_chave = :chave`, dados);
+};
+
+const CAMPOS_DESPESA = `d.id, d.nome, d.tipo_id, t.nome AS tipo, p.nome AS pasta,
+  d.pasta_id, d.destino, d.data, d.local, d.moeda, d.valor_cents,
+  d.arquivo_nome, d.criado_em, d.lote_id, d.confirmado_em, d.valor_base_cents`;
+const FILTRO_DESPESA = `FROM fin_despesas_capturadas d JOIN fin_despesa_tipos t
+  ON t.id = d.tipo_id AND t.tenant_id = d.tenant_id AND t.entidade_id = d.entidade_id
+  LEFT JOIN fin_despesa_pastas p
+  ON p.id = d.pasta_id AND p.tenant_id = d.tenant_id AND p.entidade_id = d.entidade_id AND p.tipo_id = d.tipo_id
+  WHERE d.tenant_id = :tenant AND d.entidade_id = :ent`;
+const listarDespesasCapturadas = (estado, pagina) => q(
+  `SELECT ${CAMPOS_DESPESA} ${FILTRO_DESPESA} AND d.destino = :destino
+    AND d.lote_id IS ${estado === 'confirmadas' ? 'NOT NULL' : 'NULL'}
+    ORDER BY d.criado_em DESC, d.id DESC LIMIT 31 OFFSET :offset`,
+  { ent: tenancy.entidadeAtual(), offset: pagina * 30, destino: estado === 'propaganda' ? 'propaganda' : '' });
+const despesaCapturada = (id) => um(
+  `SELECT ${CAMPOS_DESPESA} ${FILTRO_DESPESA} AND d.id = :id`, { ent: tenancy.entidadeAtual(), id });
+const despesaPorEnvio = (chave) => um(
+  `SELECT ${CAMPOS_DESPESA} ${FILTRO_DESPESA} AND d.chave_envio = :chave`, { ent: tenancy.entidadeAtual(), chave });
+const arquivoDespesa = (id) => um(
+  `SELECT arquivo_nome AS nome, arquivo_mime AS mime, arquivo AS dados FROM fin_despesas_capturadas
+     WHERE tenant_id = :tenant AND entidade_id = :ent AND id = :id AND arquivo IS NOT NULL`,
+  { ent: tenancy.entidadeAtual(), id });
+function gravarDespesaCapturada(d) {
+  const id = novoId();
+  exec(`INSERT INTO fin_despesas_capturadas(id, tenant_id, entidade_id, tipo_id, pasta_id, nome, chave_envio, data, local,
+          moeda, valor_cents, arquivo_nome, arquivo_mime, arquivo, criado_em, criado_por)
+        VALUES (:id, :tenant, :ent, :tipo, :pasta, :nome, :chave, :data, :local,
+          :moeda, :valor, :arquivoNome, :mime, :arquivo, :agora, :ator)`,
+  { ...d, id, ent: tenancy.entidadeAtual(), agora: nowISO(), ator: tenancy.userAtual() });
+  return despesaCapturada(id);
+}
+const confirmarDespesaCapturada = (id, lote, valor, classe) => exec(
+  `UPDATE fin_despesas_capturadas SET lote_id = :lote, valor_base_cents = :valor, nome = :nome,
+     tipo_id = :tipo, pasta_id = :pasta, confirmado_em = :agora, confirmado_por = :ator
+     WHERE tenant_id = :tenant AND entidade_id = :ent AND id = :id AND lote_id IS NULL AND destino = ''`,
+  { id, lote, valor, ...classe, ent: tenancy.entidadeAtual(), agora: nowISO(), ator: tenancy.userAtual() });
+const classificarDespesaCapturada = (id, classe, destino) => exec(
+  `UPDATE fin_despesas_capturadas SET nome = :nome, tipo_id = :tipo, pasta_id = :pasta, destino = :destino
+     WHERE tenant_id = :tenant AND entidade_id = :ent AND id = :id AND lote_id IS NULL AND destino = ''`,
+  { id, ...classe, destino, ent: tenancy.entidadeAtual() });
+const eliminarDespesaCapturada = (id) => exec(
+  `UPDATE fin_despesas_capturadas SET destino = 'eliminada', arquivo = NULL, arquivo_nome = '', arquivo_mime = ''
+     WHERE tenant_id = :tenant AND entidade_id = :ent AND id = :id AND lote_id IS NULL AND destino = ''`,
+  { id, ent: tenancy.entidadeAtual() });
+
 module.exports = {
+  tiposDespesa, gravarTipoDespesa, pastasDespesa, gravarPastaDespesa,
+  classificarDespesaCapturada, eliminarDespesaCapturada, listarDespesasCapturadas, despesaCapturada, despesaPorEnvio,
+  arquivoDespesa, gravarDespesaCapturada, confirmarDespesaCapturada,
   q, um, exec, qPlataforma, umPlataforma, execPlataforma, verificarSql,
   criarTenant, tenantPorId, tenantPorSlug, listarTenants, atualizarTenant,
   listarPlanos, planoPorSlug, planoPorId, upsertPlano, atualizarPrecoPlano, atualizarPrecoAnualPlano, ciclosVigentes,

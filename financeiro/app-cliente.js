@@ -183,7 +183,7 @@ const F = {
           </div>
         </header>
         ${F.avisoDaConta()}
-        <div class="menu">${abas.map(([id, rot]) =>
+        <div class="menu"><a class="btn btn-ghost" href="/finance/despesas/">Despesas</a>${abas.map(([id, rot]) =>
           `<button class="btn ${F.tab === id ? '' : 'btn-ghost'}" onclick="F.ir('${id}')">${rot}</button>`).join('')}</div>
         <div id="f-corpo"><p class="sub">Carregando…</p></div>
       </div>`;

@@ -52,6 +52,8 @@ const consultasPatrimoniais = require('./consultas-patrimoniais');
 const investimentosAcesso = require('./investimentos-acesso');
 const { registrarRotasInvestimentos } = require('./rotas-investimentos');
 
+const { registrarRotasDespesas } = require('./despesas');
+
 const COOKIE = 'fin_sess';
 const DIAS = 30;
 
@@ -75,6 +77,7 @@ function registrarRotasApp(app, { jwtSecret, express }) {
   if (!jwtSecret || !express) throw new Error('financeiro/rotas-app: faltam deps (jwtSecret, express).');
   const seguro = process.env.NODE_ENV === 'production';
   const corpo = express.json({ limit: '8mb' });
+  const corpoComComprovante = express.json({ limit: '12mb' });
 
   /**
    * Lê a sessão. As consultas pré-contexto vivem todas em `sessao.js` —
@@ -94,7 +97,7 @@ function registrarRotasApp(app, { jwtSecret, express }) {
    * O handler devolve o objeto de resposta (ou usa `res` e não devolve).
    */
   const rota = (fn, { permissao = '', modulo = '', medida = '', json: comJson = false } = {}) => {
-    const meios = comJson ? [corpo] : [];
+    const meios = comJson ? [comJson === 'comprovante' ? corpoComComprovante : corpo] : [];
     meios.push((req, res) => {
       const u = usuarioDaSessao(req);
       if (!u) return res.status(401).json({ erro: 'Sessão expirada. Entre de novo.' });
@@ -178,6 +181,7 @@ function registrarRotasApp(app, { jwtSecret, express }) {
   }));
 
   registrarRotasInvestimentos(app, rota);
+  registrarRotasDespesas(app, rota);
 
   // --------------------------------------------------------- estrutura
   app.get('/finance/api/plano-contas', ...rota((req) => {

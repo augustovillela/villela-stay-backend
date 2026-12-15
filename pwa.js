@@ -77,6 +77,12 @@ const PRODUTOS = [
     tema: '#14265C', fundo: '#F7F8FF',
   },
   {
+    slug: 'despesas', base: '/finance/despesas', inicio: '/finance/despesas/', escopo: '/finance/despesas/',
+    nome: 'Despesas Villela Finance', curto: 'Despesas', marca: 'villela-finance',
+    desc: 'Registre despesas, anexe comprovantes e acompanhe a triagem.',
+    tema: '#1b2a4a', fundo: '#f0f4f3',
+  },
+  {
     slug: 'finance', base: '/finance', inicio: '/finance/app', escopo: '/finance/',
     nome: 'Villela Finance', curto: 'Finance', marca: 'villela-finance',
     desc: 'ERP financeiro: razão, extrato conciliado, contas a pagar e receber, fechamento e caixa.',
