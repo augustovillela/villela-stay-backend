@@ -9,8 +9,9 @@
   <link rel="manifest" href="/finance/despesas/manifest.webmanifest">
   <link rel="apple-touch-icon" href="/assets/brand/villela-finance/favicon-192.png">
   <link rel="icon" href="/assets/brand/villela-finance/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/finance/despesas/app.css?v=1">
-  <script src="/finance/despesas/app.js?v=1" defer></script>
+  <link rel="stylesheet" href="/finance/despesas/app.css?v=2">
+  <script src="/finance/despesas/ocr.js?v=1" defer></script>
+  <script src="/finance/despesas/app.js?v=2" defer></script>
 </head>
 <body>
   <header class="barra">
@@ -43,6 +44,19 @@
       <div id="mensagem" class="mensagem" role="status" hidden></div>
       <section id="nova" class="painel" aria-labelledby="nova-titulo">
         <h2 id="nova-titulo">Nova despesa</h2>
+          <fieldset>
+            <legend>Enviar comprovante</legend>
+            <div class="anexos">
+              <label class="arquivo-acao">Tirar foto<input id="camera" type="file" accept="image/*" capture="environment" aria-label="Tirar foto do comprovante"></label>
+              <label class="arquivo-acao">Escolher arquivo<input id="arquivo" type="file" accept="image/*,.pdf,application/pdf" aria-label="Escolher foto ou PDF do comprovante"></label>
+            </div>
+            <div id="anexo-atual" class="anexo-atual" hidden>
+              <span id="nome-arquivo"></span><button id="remover-arquivo" type="button">Remover</button>
+            </div>
+            <button id="enviar-cupom" class="principal" type="button" disabled>Ler e enviar à triagem</button>
+            <p class="ajuda">Selecione uma foto ou PDF de até 8 MB. As fotos podem ser lidas automaticamente. Confira e complete os dados na triagem.</p>
+          </fieldset>
+        <h3 class="manual-titulo">Preencher à mão</h3>
         <form id="form-despesa">
           <label>Nome da despesa<input name="nome" maxlength="180" placeholder="Ex. Material de limpeza" required></label>
           <div class="duas-colunas">
@@ -55,22 +69,17 @@
               </div>
             </div>
           </div>
-          <label>Local da despesa<input name="local" maxlength="180" placeholder="Ex. Mercado Central" required></label>
+          <div>
+            <label for="local-manual">Local da despesa</label>
+            <div class="com-acao">
+              <select name="local" id="local-manual" required></select>
+              <button id="abrir-local" type="button" class="mais" aria-label="Cadastrar local da despesa">+</button>
+            </div>
+          </div>
           <div class="duas-colunas valores">
             <label>Valor<input name="valor" type="text" inputmode="decimal" maxlength="26" placeholder="0,00" required></label>
             <label>Moeda<select name="moeda"><option value="BRL">Real (BRL)</option><option value="USD">Dólar (USD)</option></select></label>
           </div>
-          <fieldset>
-            <legend>Comprovante <span class="ajuda">(opcional)</span></legend>
-            <div class="anexos">
-              <label class="arquivo-acao">Tirar foto<input id="camera" type="file" accept="image/*" capture="environment" aria-label="Tirar foto do comprovante"></label>
-              <label class="arquivo-acao">Escolher arquivo<input id="arquivo" type="file" accept="image/*,.pdf,application/pdf" aria-label="Escolher foto ou PDF do comprovante"></label>
-            </div>
-            <div id="anexo-atual" class="anexo-atual" hidden>
-              <span id="nome-arquivo"></span><button id="remover-arquivo" type="button">Remover</button>
-            </div>
-            <p class="ajuda">Foto ou PDF de até 8 MB.</p>
-          </fieldset>
           <button class="principal" type="submit">Enviar para triagem</button>
         </form>
       </section>
@@ -93,6 +102,14 @@
     <h2 id="tipo-titulo">Cadastrar categoria</h2>
     <form id="form-tipo">
       <label>Nome da categoria<input name="nome" maxlength="80" required autofocus></label>
+      <p class="erro" role="alert" hidden></p>
+      <div class="dialog-acoes"><button type="button" data-fechar>Cancelar</button><button type="submit" class="principal">Cadastrar</button></div>
+    </form>
+  </dialog>
+  <dialog id="novo-local" aria-labelledby="local-titulo">
+    <h2 id="local-titulo">Cadastrar local da despesa</h2>
+    <form id="form-local">
+      <label>Nome do local<input name="nome" maxlength="180" required autofocus></label>
       <p class="erro" role="alert" hidden></p>
       <div class="dialog-acoes"><button type="button" data-fechar>Cancelar</button><button type="submit" class="principal">Cadastrar</button></div>
     </form>

@@ -5,6 +5,7 @@ const repo = require('./repo');
 const dinheiro = require('./dinheiro');
 const auditoria = require('./auditoria');
 const ledger = require('./ledger');
+const { dataValida, lerCamposDoCupom } = require('./cupom-ocr');
 
 const LIMITE_ARQUIVO = 8 * 1024 * 1024;
 const BASE = '/finance/api/despesas';
@@ -27,12 +28,6 @@ function valorPositivo(valor, campo) {
   const centavos = dinheiro.paraCentavos(numero, campo);
   if (centavos <= 0) falhar('Informe ' + campo + ' maior que zero.');
   return centavos;
-}
-
-function dataValida(data) {
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(data) || data.startsWith('0000')) return false;
-  const instante = new Date(data + 'T00:00:00Z');
-  return Number.isFinite(+instante) && instante.toISOString().slice(0, 10) === data;
 }
 
 function tipoArquivo(buffer) {
@@ -69,42 +64,68 @@ function criarTipo(nomeRecebido) {
   return repo.gravarTipoDespesa(nome, chave);
 }
 
+const chaveLocal = nome => nome.normalize('NFC').toLocaleLowerCase('pt-BR');
+function criarLocal(nomeRecebido) {
+  const nome = texto(nomeRecebido, 180, 'o nome do local').replace(/\s+/g, ' ');
+  return repo.gravarLocalDespesa(nome, chaveLocal(nome));
+}
+
 function criarPasta(d) {
   if (!repo.tiposDespesa().some(t => t.id === d.tipoId)) falhar('Selecione a categoria da nova pasta.');
   const nome = texto(d.nome, 80, 'o nome da pasta').replace(/\s+/g, ' ');
   return repo.gravarPastaDespesa(d.tipoId, nome, nome.normalize('NFC').toLocaleLowerCase('pt-BR'));
 }
 
-function classificar(d) {
-  const tipo = repo.tiposDespesa().find(t => t.id === d.tipoId);
-  if (!tipo) falhar('Selecione uma categoria desta empresa.');
-  const pasta = d.pastaId || null;
-  if (pasta && !repo.pastasDespesa().some(p => p.id === pasta && p.tipo_id === tipo.id)) {
+function dadosDespesa(d, anterior = {}, completo = true) {
+  function campo(chave, valorAnterior, limite, rotulo) {
+    const v = d[chave] ?? valorAnterior ?? '';
+    if (!completo && typeof v === 'string' && !v.trim()) return '';
+    return texto(v, limite, rotulo);
+  }
+  const nome = campo('nome', anterior.nome, 180, 'o nome da despesa');
+  const local = campo('local', anterior.local, 180, 'o local da despesa');
+  const data = campo('data', anterior.data, 10, 'a data da despesa');
+  if (data && !dataValida(data)) falhar('Informe uma data de despesa válida.');
+  const moeda = campo('moeda', anterior.moeda, 3, 'a moeda');
+  if (moeda && moeda !== 'BRL' && moeda !== 'USD') falhar('Selecione real ou dólar.');
+  const valorOriginal = d.valor === undefined ? anterior.valor_cents ?? null
+    : !completo && typeof d.valor === 'string' && !d.valor.trim() ? null : valorPositivo(d.valor, 'o valor da despesa');
+  if (completo && !valorOriginal) falhar('Informe o valor da despesa maior que zero.');
+
+  const tipo = (d.tipoId ?? anterior.tipo_id) || null;
+  if ((completo || tipo) && !repo.tiposDespesa().some(t => t.id === tipo)) falhar('Selecione uma categoria desta empresa.');
+  const pasta = (d.pastaId ?? anterior.pasta_id) || null;
+  if (pasta && !repo.pastasDespesa().some(p => p.id === pasta && p.tipo_id === tipo)) {
     falhar('Escolha uma pasta que pertença à categoria selecionada.');
   }
-  return { nome: texto(d.nome, 180, 'o nome da despesa'), tipo: tipo.id, pasta };
+  return { nome, local, data, moeda, valorOriginal, tipo, pasta };
 }
 
-function registrar(d) {
+function registrar(d, automatico = false) {
   const chave = texto(d.chave, 65, 'a chave de envio');
   if (!/^[\da-f-]{36}$/i.test(chave)) falhar('Chave de envio inválida. Reabra o formulário.');
   const anterior = repo.despesaPorEnvio(chave);
   if (anterior) return anterior;
-  const data = texto(d.data, 10, 'a data da despesa');
-  if (!dataValida(data)) falhar('Informe uma data de despesa válida.');
-  const classe = classificar(d);
-  const local = texto(d.local, 180, 'o local da despesa');
-  const moeda = d.moeda;
-  if (moeda !== 'BRL' && moeda !== 'USD') falhar('Selecione real ou dólar.');
-  const valor = valorPositivo(d.valor, 'o valor da despesa');
   const anexo = lerArquivo(d.arquivo);
+  if (automatico && !anexo.arquivo) falhar('Anexe uma foto do comprovante.');
+  let dados;
+  if (automatico) {
+    dados = { ...lerCamposDoCupom(d.ocr, repo.tiposDespesa()), pasta: null };
+    if (dados.local) {
+      const conhecido = repo.locaisDespesa().find(l => chaveLocal(l.nome) === chaveLocal(dados.local));
+      if (conhecido) dados.nome = dados.local = conhecido.nome;
+    }
+  } else {
+    const { valorOriginal: valor, ...campos } = dadosDespesa(d);
+    dados = { ...campos, valor, leitura: 'manual' };
+  }
 
   return transacao(() => {
     const repetida = repo.despesaPorEnvio(chave);
     if (repetida) return repetida;
-    const despesa = repo.gravarDespesaCapturada({ ...classe, chave, data, local, moeda, valor, ...anexo });
+    const despesa = repo.gravarDespesaCapturada({ ...dados, chave, ...anexo });
     auditoria.registrar('despesa.enviar', {
-      objetoTipo: 'despesa', objetoId: despesa.id, detalhe: { moeda, valor_cents: valor, comprovante: !!anexo.arquivo },
+      objetoTipo: 'despesa', objetoId: despesa.id, detalhe: { moeda: dados.moeda, valor_cents: dados.valor, comprovante: !!anexo.arquivo, leitura: dados.leitura },
     });
     return despesa;
   });
@@ -125,16 +146,16 @@ function confirmar(id, d) {
   if (!despesa) falhar('Despesa não encontrada nesta empresa.', 404);
   if (despesa.lote_id) return despesa;
   if (despesa.destino) falhar('Esta despesa já saiu da triagem.', 409);
-  const classe = classificar(d);
+  const classe = dadosDespesa(d, despesa);
   const contas = contasDaTriagem();
   if (!contas.despesas.some(c => c.id === d.contaId) || !contas.contrapartidas.some(c => c.id === d.contrapartidaId)) {
     falhar('Selecione a conta da despesa e a conta de contrapartida desta empresa.');
   }
-  const valor = despesa.moeda === 'BRL' ? despesa.valor_cents : valorPositivo(d.valorBRL, 'o valor contabilizado em reais');
-  const memo = classe.nome + ' · ' + despesa.local;
+  const valor = classe.moeda === 'BRL' ? classe.valorOriginal : valorPositivo(d.valorBRL, 'o valor contabilizado em reais');
+  const memo = classe.nome + ' · ' + classe.local;
   const ref = { refTipo: 'despesa_capturada', refId: despesa.id };
   const resultado = ledger.lancar({
-    data: despesa.data, memo, origem: 'despesa_mobile', origemRef: despesa.id,
+    data: classe.data, memo, origem: 'despesa_mobile', origemRef: despesa.id,
     idempotencia: 'despesa-mobile:' + despesa.id,
     linhas: [
       { ...ref, contaId: d.contaId, debitoCents: valor },
@@ -146,7 +167,7 @@ function confirmar(id, d) {
     }
     auditoria.registrar('despesa.confirmar', {
       objetoTipo: 'despesa', objetoId: despesa.id,
-      detalhe: { loteId: lote.id, moeda: despesa.moeda, valor_original_cents: despesa.valor_cents, valor_cents: valor },
+      detalhe: { loteId: lote.id, moeda: classe.moeda, valor_original_cents: classe.valorOriginal, valor_cents: valor },
     });
   });
   if (resultado.duplicado) {
@@ -164,7 +185,7 @@ function destinar(id, acao, d) {
     if (acao && despesa.destino === acao) return despesa;
     if (despesa.lote_id || despesa.destino) falhar('Esta despesa já saiu da triagem.', 409);
     const resultado = acao === 'eliminada' ? repo.eliminarDespesaCapturada(id)
-      : repo.classificarDespesaCapturada(id, classificar(d), acao);
+      : repo.classificarDespesaCapturada(id, dadosDespesa(d, despesa, false), acao);
     if (resultado.changes !== 1) falhar('Esta despesa já saiu da triagem.', 409);
     auditoria.registrar('despesa.' + (acao || 'classificar'), { objetoTipo: 'despesa', objetoId: id });
     return repo.despesaCapturada(id);
@@ -175,8 +196,9 @@ function registrarRotasDespesas(app, rota) {
   const privar = (_req, res, next) => { res.set('Cache-Control', 'private, no-store'); next(); };
   const leitura = { permissao: 'ler' };
   const envio = { permissao: 'lancar', modulo: 'razao', json: true };
-  app.get(BASE + '/tipos', privar, ...rota(() => ({ tipos: repo.tiposDespesa(), pastas: repo.pastasDespesa() }), leitura));
+  app.get(BASE + '/tipos', privar, ...rota(() => ({ tipos: repo.tiposDespesa(), pastas: repo.pastasDespesa(), locais: repo.locaisDespesa() }), leitura));
   app.post(BASE + '/tipos', privar, ...rota(req => ({ tipo: criarTipo(req.body?.nome) }), { ...envio, permissao: 'cadastrar' }));
+  app.post(BASE + '/locais', privar, ...rota(req => ({ local: criarLocal(req.body?.nome) }), { ...envio, permissao: 'cadastrar' }));
   app.post(BASE + '/pastas', privar, ...rota(req => ({ pasta: criarPasta(req.body || {}) }), { ...envio, permissao: 'cadastrar' }));
   app.get(BASE + '/contas', privar, ...rota(contasDaTriagem, { permissao: 'lancar' }));
   app.get(BASE, privar, ...rota(req => {
@@ -186,7 +208,8 @@ function registrarRotasDespesas(app, rota) {
     return { despesas: despesas.slice(0, 30), temMais: despesas.length > 30 };
   }, leitura));
   app.post(BASE, privar, ...rota(req => ({ despesa: registrar(req.body || {}) }), { ...envio, json: 'comprovante' }));
-  app.get(BASE + '/:id/arquivo', privar, ...rota((req, res) => {
+  app.post(BASE + '/cupom', privar, ...rota(req => ({ despesa: registrar(req.body || {}, true) }), { ...envio, json: 'comprovante' }));
+  app.get(BASE + '/:id/arquivo' , privar, ...rota((req, res) => {
     const arquivo = arquivoDaEmpresa(req.params.id);
     res.set('X-Content-Type-Options', 'nosniff');
     res.attachment(arquivo.nome).type(arquivo.mime).send(Buffer.from(arquivo.dados));

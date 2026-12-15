@@ -122,6 +122,17 @@ CREATE TABLE IF NOT EXISTS fin_despesa_tipos (
   UNIQUE (tenant_id, entidade_id, nome_chave)
 );
 
+CREATE TABLE IF NOT EXISTS fin_despesa_locais (
+  id TEXT PRIMARY KEY,
+  tenant_id TEXT NOT NULL REFERENCES tenants(id) ON DELETE CASCADE,
+  entidade_id TEXT NOT NULL REFERENCES fin_entidades(id),
+  nome TEXT NOT NULL,
+  nome_chave TEXT NOT NULL,
+  criado_em TEXT NOT NULL,
+  criado_por TEXT NOT NULL,
+  UNIQUE (tenant_id, entidade_id, nome_chave)
+);
+
 CREATE TABLE IF NOT EXISTS fin_despesa_pastas (
   id TEXT PRIMARY KEY,
   tenant_id TEXT NOT NULL REFERENCES tenants(id) ON DELETE CASCADE,

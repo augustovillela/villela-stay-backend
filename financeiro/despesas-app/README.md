@@ -22,6 +22,22 @@ retira o item da triagem e apaga o comprovante na base ativa. As duas ações de
 registro de auditoria. Uma despesa contabilizada deve seguir o fluxo de estorno
 do razão caso precise de correção.
 
+## Leitura de cupom e locais
+
+**Ler e enviar à triagem** tenta extrair o estabelecimento, a data, o valor total
+e a moeda de uma foto antes de enviá-la. O app sugere uma categoria entre as
+categorias já cadastradas quando há uma correspondência clara. Na ausência de
+uma leitura confiável, o comprovante segue para a triagem com os campos pendentes.
+O catálogo de locais pertence a cada empresa e fica disponível no seletor do
+lançamento manual e da triagem. Na triagem é possível cadastrar um novo local
+usando a sugestão lida como ponto de partida.
+
+A leitura roda no navegador com Tesseract.js e um modelo em português servido
+pelo próprio Finance. As fotos e os dados não são enviados a um serviço externo
+de OCR. PDFs anexados seguem para revisão manual. Alguns formatos de imagem,
+como HEIC, dependem de o navegador conseguir abrir a foto. Veja o registro da
+[decisão técnica](OCR.md).
+
 O aplicativo abre pela aba **Despesas** no painel assinante. O link depende do
 deploy normal do backend. As tabelas são criadas na inicialização do Finance.
 O teste integrado cobre captura, classificação, segregação por conta, download,

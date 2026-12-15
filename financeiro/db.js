@@ -502,6 +502,65 @@ const MIGRACOES = [
       db.exec('UPDATE plans SET preco_anual_cents = preco_cents * 10 WHERE preco_cents > 0 AND preco_anual_cents = 0');
     },
   },
+  {
+    // A triagem de cupom admite campos pendentes. A troca transacional copia todos
+    // os registros e anexos existentes, preservando IDs, vínculos e índices.
+    nome: 'fin-0019-despesas-cupom-campos-pendentes',
+    aplicar() {
+      const tabela = 'fin_despesas_capturadas';
+      if (temColuna(tabela, 'leitura')) return;
+      const campos = colunas(tabela).join(', ');
+      db.exec('BEGIN IMMEDIATE');
+      try {
+        db.exec(`CREATE TABLE fin_despesas_capturadas_ocr (
+          id TEXT PRIMARY KEY,
+            tenant_id TEXT NOT NULL REFERENCES tenants(id) ON DELETE CASCADE,
+            entidade_id TEXT NOT NULL REFERENCES fin_entidades(id),
+            tipo_id TEXT REFERENCES fin_despesa_tipos(id),
+            pasta_id TEXT REFERENCES fin_despesa_pastas(id),
+            nome TEXT NOT NULL,
+            destino TEXT NOT NULL DEFAULT '' CHECK (destino IN ('', 'propaganda', 'eliminada')),
+            chave_envio TEXT NOT NULL,
+            data TEXT NOT NULL,
+            local TEXT NOT NULL,
+            moeda TEXT NOT NULL CHECK (moeda IN ('', 'BRL', 'USD')),
+            valor_cents INTEGER CHECK (valor_cents > 0),
+            arquivo_nome TEXT NOT NULL DEFAULT '',
+            arquivo_mime TEXT NOT NULL DEFAULT '',
+            arquivo BLOB,
+            criado_em TEXT NOT NULL,
+            criado_por TEXT NOT NULL,
+            lote_id TEXT REFERENCES fin_lotes(id),
+            confirmado_em TEXT NOT NULL DEFAULT '',
+            confirmado_por TEXT NOT NULL DEFAULT '',
+            valor_base_cents INTEGER CHECK (valor_base_cents > 0),
+            leitura TEXT NOT NULL DEFAULT 'manual' CHECK (leitura IN ('manual', 'lida', 'ilegivel')),
+            UNIQUE (tenant_id, entidade_id, chave_envio)
+          );
+          INSERT INTO fin_despesas_capturadas_ocr (${campos}) SELECT ${campos} FROM fin_despesas_capturadas;
+          DROP TABLE fin_despesas_capturadas;
+          ALTER TABLE fin_despesas_capturadas_ocr RENAME TO fin_despesas_capturadas;
+          CREATE INDEX idx_fin_despesas_triagem
+            ON fin_despesas_capturadas(tenant_id, entidade_id, destino, lote_id, criado_em DESC);`);
+        const locais = db.prepare(`SELECT DISTINCT tenant_id, entidade_id, local FROM fin_despesas_capturadas
+          WHERE destino <> 'eliminada' AND local <> '' ORDER BY tenant_id, entidade_id, local`).all();
+        const inserir = db.prepare(`INSERT INTO fin_despesa_locais
+          (id, tenant_id, entidade_id, nome, nome_chave, criado_em, criado_por)
+          VALUES (?, ?, ?, ?, ?, ?, 'migracao')
+          ON CONFLICT(tenant_id, entidade_id, nome_chave) DO NOTHING`);
+        const agora = new Date().toISOString();
+        for (const r of locais) {
+          const nome = r.local.trim().replace(/\s+/g, ' ');
+          if (nome) inserir.run(crypto.randomBytes(9).toString('base64url'), r.tenant_id, r.entidade_id,
+            nome, nome.normalize('NFC').toLocaleLowerCase('pt-BR'), agora);
+        }
+        db.exec('COMMIT');
+      } catch (erro) {
+        db.exec('ROLLBACK');
+        throw erro;
+      }
+    },
+  },
 ];
 
 for (const m of MIGRACOES) {
