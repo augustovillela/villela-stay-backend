@@ -54,7 +54,8 @@ a soma dos itens e o total do cupom pode apontar descontos, acréscimos ou
 linhas ilegíveis e merece revisão.
 
 Para um comprovante que já estava no sistema, abra **Itens do cupom** e
-escolha **Ler itens da foto**. Revise a sugestão antes de salvá-la.
+escolha **Ler itens da foto**. Fotos compridas são lidas em partes sobrepostas.
+Revise os nomes e valores identificados antes de salvar a lista.
 
 Em **Gastos mensais**, as despesas pendentes e contabilizadas aparecem no mês
 da compra. Enquanto a data do cupom estiver pendente, vale o mês do envio.
@@ -62,7 +63,8 @@ A **Lista geral** soma os valores com moeda informada e a **Lista detalhada**
 soma as linhas de produto registradas. As correções feitas na triagem atualizam
 o mesmo registro, inclusive quando a alteração de data muda o mês. É possível filtrar por categoria, estabelecimento
 e parte do nome do produto. Os valores originais de reais e dólares aparecem
-separados. Cupons sem itens registrados aparecem somente na lista geral.
+separados. Na lista detalhada sem filtro por produto, a conferência mostra
+cupons cujo total difere da soma dos itens e permite abrir cada comprovante.
 
 ## Conciliar cupom com o extrato
 

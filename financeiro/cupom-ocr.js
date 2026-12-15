@@ -101,7 +101,7 @@ const TOTAL_ITEM = /(\d+(?:[.,]\d{3})*[.,]\d{2})\s*$/;
 const CABECALHO_ITENS = /\b(?:descricao|produto[s]?)\b.*\b(?:vlr?|valor|total|qtd|quantidade|unitario)\b|\b(?:cod(?:igo)?|item)\s+(?:descr(?:icao)?|produto[s]?)\b/;
 const FIM_ITENS = /^(?:qtd(?:e|\.?)?\s+total|quantidade\s+total|valor\s+(?:total|a pagar)|total|sub[ -]?total|forma\s+de\s+pagamento|forma\s+pagamento|pagamento|troco|tributos|consulta|chave\s+de\s+acesso|informacoes?\s+adicionais)\b/;
 const NAO_ITEM = /^(?:cnpj|cpf|cep|loja|caixa|coo|data|hora|emissao|emitido|operador|nota|cupom|danfe|recibo|endere[cç]o|rodovia|rua|avenida|pix|credito|debito|cartao|aprox|desconto|acrescimo|dinheiro)\b/;
-const CODIGO_ITEM = /^(?:(?:\d{1,3}[ .-]+)?\d{4,14}[ \t.-]+|\d{1,3}[.)]\s+)/;
+const CODIGO_ITEM = /^(?:(?:\d{1,3}[ .-]+)?\d{4,14}(?:[/-]\d{2,6})?[ \t.-]+|\d{1,3}[.)]\s+)/;
 const UNIDADE_ITEM = /(?:^|\s)(\d+(?:[,.]\d{1,3})?)\s*(X|UNID|UND|UN|KG|G|ML|LT|L|CX|PCT|PC|PÇ|BD)\b/gi;
 const ultimaQuantidade = linha => [...linha.matchAll(UNIDADE_ITEM)].at(-1);
 

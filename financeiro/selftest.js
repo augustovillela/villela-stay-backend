@@ -5756,7 +5756,12 @@ testeAsync('HTTP: itens por produto e relatório mensal preservam o lançamento 
   assert.strictEqual(ajuste.status, 200, ajuste.cru);
   assert.strictEqual((await post(rota + '/itens', { versao: antes.despesa.itens_versao, itens: [] })).status, 409);
   assert.strictEqual(naA(() => repo.lotePorId(loteId)).total_cents, 2349);
-  assert.strictEqual((await get(consulta + '&lista=itens&produto=salada')).corpo.totais[0].valor_cents, 1450);
+  const comProduto = (await get(consulta + '&lista=itens&produto=salada')).corpo;
+  assert.strictEqual(comProduto.totais[0].valor_cents, 1450);
+  assert.strictEqual(comProduto.conferencia, null);
+  const conferencia = (await get(consulta + '&lista=itens')).corpo.conferencia;
+  assert.deepStrictEqual(conferencia.totais, [{ moeda: 'BRL', cupons_cents: 2349, itens_cents: 2300 }]);
+  assert.deepStrictEqual(conferencia.diferencas.map(c => [c.id, c.valor_cents, c.itens_cents]), [[despesa.id, 2349, 2300]]);
   assert.deepStrictEqual((await get(consulta, cookieB)).corpo.totais, []);
   assert.deepStrictEqual((await get(consulta.replace('2026-12', '2026-11'))).corpo.totais, []);
 });

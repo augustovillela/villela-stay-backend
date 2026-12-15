@@ -84,6 +84,9 @@ dialog #resumo, #comprovante-revisao:not(:empty) { margin-block: 0 .85rem; }
   gap: .45rem; align-items: end; padding-bottom: .7rem;
 }
 .linha-produto button { padding-inline: .55rem; }
+.conferencia-cupom { margin: .8rem 0; padding: .65rem .85rem; border: 1px solid var(--borda); border-radius: .65rem; }
+.conferencia-cupom summary { font-weight: 680; cursor: pointer; }
+.conferencia-cupom p { margin-top: .35rem; }
 .medidas-produto {
   grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, .8fr) minmax(0, 1.4fr); gap: .45rem;
 }

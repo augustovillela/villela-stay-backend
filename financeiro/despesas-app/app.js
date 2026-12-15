@@ -220,7 +220,9 @@
     try {
       estado.chave ||= crypto.randomUUID();
       const anexo = await codificarArquivo(arquivo);
-      const ocr = arquivoPDF(arquivo) ? null : await LeituraDeCupom.ler(arquivo);
+      const ocr = arquivoPDF(arquivo) ? null : await LeituraDeCupom.ler(arquivo, {
+        progresso: (parte, total) => mensagem('Lendo parte ' + parte + ' de ' + total + ' do comprovante…'),
+      });
       mensagem('Enviando para triagem…');
       const { despesa } = await api('/despesas/cupom', { chave: estado.chave, arquivo: anexo, ocr });
       limparDespesa();
@@ -366,7 +368,11 @@
   const moeda = (centavos, codigo) => new Intl.NumberFormat('pt-BR', {
     style: 'currency', currency: codigo,
   }).format(centavos / 100);
-  const dataBR = data => data.split('-').reverse().join('/');
+  function dataBR(data) {
+    if (typeof data !== 'string') return '';
+    const partes = /^(\d{4})-(\d{2})-(\d{2})(?:$|[T ])/.exec(data);
+    return partes ? [partes[3], partes[2], partes[1]].join('/') : '';
+  }
   const valorEmTexto = cents => cents == null ? '' :
     Math.floor(cents / 100) + ',' + String(cents % 100).padStart(2, '0');
 
@@ -779,42 +785,89 @@
     const registros = $('lista-relatorio');
     registros.replaceChildren(criar('p', 'Carregando…', 'ajuda lista-aviso'));
     $('totais-relatorio').replaceChildren();
+    $('conferencia-relatorio').hidden = true;
+    $('conferencia-relatorio').replaceChildren();
     $('paginacao-relatorio').hidden = true;
     const parametros = new URLSearchParams({ ...filtros, lista, pagina });
-    let dados;
-    try { [dados] = await Promise.all([api('/despesas/relatorio?' + parametros), carregarCategorias()]); }
-    catch (e) {
-      if (leitura === relatorio.pedido) registros.replaceChildren(criar('p', e.message, 'erro lista-aviso'));
-      return;
+    try {
+      const [dados] = await Promise.all([api('/despesas/relatorio?' + parametros), carregarCategorias()]);
+      if (leitura !== relatorio.pedido || estado.tela !== 'relatorio') return;
+      const vazio = lista === 'geral' ? 'Nenhuma despesa nesse período e nesses filtros.'
+        : 'Nenhum item encontrado nesse período e nesses filtros.';
+      const registrosValidos = dados.registros.filter(r => r && typeof r === 'object');
+      const linhas = registrosValidos.length ? registrosValidos.map(r => linhaRelatorio(r, lista))
+        : [criar('p', vazio, 'ajuda lista-aviso')];
+      registros.replaceChildren(...linhas);
+
+      atualizarOpcoesRelatorio(dados.locais);
+      const totais = dados.totais.map(t => {
+        const unidade = lista === 'itens'
+          ? (t.quantidade === 1 ? 'item' : 'itens') : (t.quantidade === 1 ? 'despesa' : 'despesas');
+        return criar('p', valorNoRelatorio(t.valor_cents, t.moeda) + ' · ' + t.quantidade + ' ' + unidade);
+      });
+      $('totais-relatorio').replaceChildren(...totais);
+      mostrarConferencia(dados.conferencia);
+      $('paginacao-relatorio').hidden = !pagina && !dados.temMais;
+      $('anterior-relatorio').disabled = pagina === 0;
+      $('proxima-relatorio').disabled = !dados.temMais;
+    } catch (e) {
+      if (leitura !== relatorio.pedido || estado.tela !== 'relatorio') return;
+      const aviso = criar('p', e.message || 'Não foi possível exibir as despesas. Tente consultar novamente.', 'erro lista-aviso');
+      aviso.setAttribute('role', 'alert');
+      if (!registros.querySelector('article')) registros.replaceChildren(aviso);
+      else registros.append(aviso);
     }
-    if (leitura !== relatorio.pedido || estado.tela !== 'relatorio') return;
-    atualizarOpcoesRelatorio(dados.locais);
-    for (const t of dados.totais) {
-      const unidade = lista === 'itens'
-        ? (t.quantidade === 1 ? 'item' : 'itens') : (t.quantidade === 1 ? 'despesa' : 'despesas');
-      $('totais-relatorio').append(criar('p', moeda(t.valor_cents, t.moeda) + ' · ' + t.quantidade + ' ' + unidade));
+  }
+
+  function mostrarConferencia(conferencia) {
+    if (!conferencia?.diferencas.length) return;
+    const lugar = $('conferencia-relatorio');
+    const painel = criar('details', '', 'conferencia-cupom');
+    painel.open = true;
+    painel.append(criar('summary', 'Conferir diferença entre cupons e itens'));
+    const resumo = criar('div', '');
+    for (const t of conferencia.totais) {
+      const diferenca = t.cupons_cents - t.itens_cents;
+      resumo.append(criar('p', 'Cupons ' + moeda(t.cupons_cents, t.moeda) + ' · Itens ' + moeda(t.itens_cents, t.moeda)
+        + ' · Diferença ' + moeda(Math.abs(diferenca), t.moeda), 'ajuda'));
     }
-    const vazio = lista === 'geral' ? 'Nenhuma despesa nesse período e nesses filtros.'
-      : 'Nenhum item encontrado nesse período e nesses filtros.';
-    registros.replaceChildren(...(dados.registros.length
-      ? dados.registros.map(r => linhaRelatorio(r, lista))
-      : [criar('p', vazio, 'ajuda lista-aviso')]));
-    $('paginacao-relatorio').hidden = !pagina && !dados.temMais;
-    $('anterior-relatorio').disabled = pagina === 0;
-    $('proxima-relatorio').disabled = !dados.temMais;
+    resumo.append(criar('p', 'A comparação usa cupons com total informado. Descontos, acréscimos e itens ainda não registrados podem gerar diferença.', 'ajuda'));
+    for (const c of conferencia.diferencas) {
+      const linha = criar('article', '', 'item item-resumo');
+      const info = criar('div', '');
+      info.append(criar('strong', c.nome || c.local || 'Comprovante'),
+        criar('p', [dataBR(c.data_gasto), 'Cupom ' + moeda(c.valor_cents, c.moeda),
+          'Itens ' + moeda(c.itens_cents, c.moeda)].filter(Boolean).join(' · '), 'ajuda'));
+      const botao = criar('button', 'Conferir itens');
+      botao.type = 'button';
+      botao.onclick = () => abrirItens(c.id, botao).catch(e => mensagem(e.message, true));
+      linha.append(info, botao);
+      resumo.append(linha);
+    }
+    if (conferencia.temMais) resumo.append(criar('p', 'Aplique um filtro para encontrar outros cupons com diferença.', 'ajuda'));
+    painel.append(resumo);
+    lugar.replaceChildren(painel);
+    lugar.hidden = false;
+  }
+
+  function valorNoRelatorio(cents, codigo) {
+    if (cents == null || !Number.isFinite(Number(cents))) return 'Valor pendente';
+    const normalizado = typeof codigo === 'string' ? codigo.trim().toUpperCase() : '';
+    if (normalizado === 'BRL' || normalizado === 'USD') return moeda(Number(cents), normalizado);
+    return valorEmTexto(Number(cents)) + ' · sem moeda';
   }
 
   function linhaRelatorio(r, lista) {
     const item = criar('article', '', 'item item-resumo');
     const detalhe = criar('div', '');
     const nome = lista === 'itens' ? r.produto : r.nome || r.arquivo_nome || 'Despesa sem nome';
-    const data = r.data ? dataBR(r.data) : 'Enviado em ' + dataBR(r.data_gasto || '');
+    const dataEnvio = dataBR(r.data_gasto);
+    const data = dataBR(r.data) || (dataEnvio ? 'Enviado em ' + dataEnvio : 'Data pendente');
     const status = { pendente: 'Triagem pendente', contabilizada: 'Contabilizada', estornada: 'Estornada no razão' };
     detalhe.append(criar('strong', nome), criar('p', [r.local, r.tipo, data, status[r.estado_contabil]].filter(Boolean).join(' · '), 'ajuda'));
     const valores = criar('div', '', 'acoes');
     const cents = lista === 'itens' ? r.produto_cents : r.valor_cents;
-    const valor = cents == null ? 'Valor pendente' : r.moeda ? moeda(cents, r.moeda) : valorEmTexto(cents) + ' · sem moeda';
-    valores.append(criar('span', valor, 'valor'));
+    valores.append(criar('span', valorNoRelatorio(cents, r.moeda), 'valor'));
     valores.append(botaoItens(r));
     if (r.estado_contabil === 'pendente') {
       const revisar = criar('button', 'Abrir na triagem');
@@ -947,7 +1000,12 @@
         headers: { 'X-Empresa': estado.empresa }, credentials: 'same-origin', cache: 'no-store',
       });
       if (!resposta.ok) throw new Error('Não foi possível abrir o comprovante.');
-      const ocr = await LeituraDeCupom.ler(await resposta.blob());
+      const ocr = await LeituraDeCupom.ler(await resposta.blob(), {
+        detalhar: true,
+        progresso: (parte, total) => {
+          if (atual === editorItens && $('itens-cupom').open) $('soma-itens').textContent = 'Lendo parte ' + parte + ' de ' + total + ' da foto…';
+        },
+      });
       if (!ocr) throw new Error('A foto não pôde ser lida. Você pode adicionar os itens manualmente.');
       const { itens } = await api('/despesas/' + id + '/itens/sugerir', { ocr });
       if (atual !== editorItens || !$('itens-cupom').open) return;
