@@ -2,13 +2,14 @@
 (() => {
   const $ = id => document.getElementById(id);
   const form = $('form-despesa');
+  const atalho = new URLSearchParams(location.search);
   const formTipo = $('form-tipo');
   const formRevisao = $('form-revisao');
   const formPasta = $('form-pasta');
   const formLocal = $('form-local');
   const estado = {
     usuario: null, ultimoUsuario: '', empresa: '', podeLancar: false, podeCadastrar: false, tipos: [], pastas: [], locais: [], arquivo: null, enviando: false,
-    chave: '', tela: 'nova', triagemFoco: '', filtro: 'pendentes', pagina: 0, consulta: 0, revisao: null, cadastro: null,
+    chave: '', tela: atalho.get('tela') === 'relatorio' ? 'relatorio' : 'nova', triagemFoco: '', filtro: 'pendentes', pagina: 0, consulta: 0, revisao: null, cadastro: null,
   };
   const LIMITE = 8 * 1024 * 1024;
 
@@ -94,7 +95,8 @@
     const contaAnterior = estado.empresa;
     const mesmoUsuario = estado.ultimoUsuario === eu.usuario.id;
     estado.usuario = estado.ultimoUsuario = eu.usuario.id;
-    estado.empresa = eu.empresa.id;
+    const empresaDoAtalho = atalho.get('empresa');
+    estado.empresa = eu.empresas.some(e => e.id === empresaDoAtalho) ? empresaDoAtalho : eu.empresa.id;
     estado.podeLancar = !!eu.perfil?.permissoes.includes('lancar') && !eu.plano.bloqueiaEscrita;
     estado.podeCadastrar = !!eu.perfil?.permissoes.includes('cadastrar') && !eu.plano.bloqueiaEscrita;
     opcoes($('empresa'), eu.empresas, '', estado.empresa);

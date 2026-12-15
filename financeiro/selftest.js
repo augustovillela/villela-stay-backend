@@ -5508,6 +5508,12 @@ testeAsync('marca: a landing e o app usam a identidade OFICIAL, não a improvisa
   }
 });
 
+testeAsync('navegação: o menu inicial do Finance mostra o atalho para Gastos mensais', async () => {
+  const html = require('./paginas').landingHTML();
+  const menu = html.match(/<nav>[\s\S]*?<\/nav>/)?.[0] || '';
+  assert.ok(menu.includes('href="/finance/despesas/?tela=relatorio">Despesas</a>'));
+});
+
 testeAsync('marca: a vertical `finance` existe no design system do grupo', async () => {
   const css = fs.readFileSync(path.join(__dirname, '..', 'assets', 'brand', 'villela-ui.css'), 'utf8');
   assert.ok(/\[data-vertical="finance"\][^}]*#159A78/.test(css),

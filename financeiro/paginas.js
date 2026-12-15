@@ -63,7 +63,7 @@ input,select,textarea{width:100%;padding:11px;border:1px solid #ccc;border-radiu
 .aviso{background:#FEF3C7;border:1px solid #FDE68A;border-radius:10px;padding:14px 16px;color:#7C5E10;font-size:.94rem}
 footer{background:var(--navy);color:#c3cbd9;padding:32px 0;text-align:center;font-size:.9rem}
 footer a{color:#9FC5E8}
-@media(max-width:640px){.hero h1{font-size:1.85rem}header.top nav{display:none}}`;
+@media(max-width:640px){.hero h1{font-size:1.85rem}header.top nav a:not(.acesso-finance){display:none}}`;
 
 const SITE_FIN = 'https://finance.villelastay.com.br';
 const HEAD = (titulo, descricao, caminho = '/finance') => `<!doctype html><html lang="pt-BR"><head>
@@ -101,7 +101,8 @@ const TOPO = `<header class="top"><div class="wrap">
     <a href="#nao">O que não faz</a>
     <a href="#planos">Planos</a>
     <a href="#avise">Quero ser avisado</a>
-    <a href="/finance/app">Entrar</a>
+    <a class="acesso-finance" href="/finance/despesas/?tela=relatorio">Despesas</a>
+    <a class="acesso-finance" href="/finance/app">Entrar</a>
   </nav>
 </div></header>`;
 
@@ -327,7 +328,7 @@ const appHTML = () => `<!doctype html><html lang="pt-BR"><head>
 <link rel="manifest" href="/finance/manifest.webmanifest">
 <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/finance/sw.js').catch(function(){})})}</script>
 </head><body class="vx" data-vertical="finance"><main id="app"><p style="padding:32px;text-align:center">Carregando…</p></main>
-<script src="/finance/app-investimentos.js?v=1"></script><script src="/finance/app.js?v=4"></script><script src="/finance/comunicados.js" data-cor="#0F5C4A" defer></script></body></html>`;
+<script src="/finance/app-investimentos.js?v=1"></script><script src="/finance/app.js?v=5"></script><script src="/finance/comunicados.js" data-cor="#0F5C4A" defer></script></body></html>`;
 
 function registrarPaginas(app, { express }) {
   app.get('/finance', (_req, res) => res.type('html').send(landingHTML()));
