@@ -103,8 +103,12 @@
     $('aplicativo').hidden = $('sair').hidden = false;
     $('abrir-nova').hidden = !estado.podeLancar;
     $('abrir-tipo').hidden = $('abrir-local').hidden = !estado.podeCadastrar;
-    if (!mesmoUsuario || contaAnterior !== estado.empresa) limparDespesa();
-    const tela = estado.podeLancar ? estado.tela : 'triagem';
+    if (!mesmoUsuario || contaAnterior !== estado.empresa) {
+      limparDespesa();
+      relatorio.filtros = null;
+      relatorio.pagina = 0;
+    }
+    const tela = !estado.podeLancar && estado.tela === 'nova' ? 'triagem' : estado.tela;
     await mudarTela(tela);
   }
 
@@ -135,6 +139,8 @@
       $('lista').replaceChildren();
       estado.empresa = '';
       estado.tela = 'nova';
+      relatorio.filtros = null;
+      relatorio.pagina = 0;
       exibirLogin();
     } catch (e) { mensagem(e.message, true); }
   });
@@ -142,6 +148,8 @@
   $('empresa').addEventListener('change', async ev => {
     const selecionada = ev.currentTarget.value;
     estado.empresa = selecionada;
+    relatorio.filtros = null;
+    relatorio.pagina = 0;
     limparDespesa();
     estado.pagina = 0;
     mensagem();
@@ -328,9 +336,12 @@
     estado.tela = tela;
     $('nova').hidden = tela !== 'nova';
     $('triagem').hidden = tela !== 'triagem';
+    $('relatorio').hidden = tela !== 'relatorio';
     $('abrir-nova').setAttribute('aria-pressed', tela === 'nova');
     $('abrir-triagem').setAttribute('aria-pressed', tela === 'triagem');
+    $('abrir-relatorio').setAttribute('aria-pressed', tela === 'relatorio');
     if (tela === 'triagem') return carregarTriagem();
+    if (tela === 'relatorio') return mostrarRelatorio();
     const selecionada = $('tipo').value;
     const local = $('local-manual').value;
     await carregarCategorias();
@@ -339,7 +350,7 @@
     if (!$('data').value) $('data').value = dataLocal();
   }
 
-  for (const [id, tela] of [['abrir-nova', 'nova'], ['abrir-triagem', 'triagem']]) {
+  for (const [id, tela] of [['abrir-nova', 'nova'], ['abrir-triagem', 'triagem'], ['abrir-relatorio', 'relatorio']]) {
     $(id).addEventListener('click', () => mudarTela(tela).catch(e => mensagem(e.message, true)));
   }
 
@@ -389,6 +400,7 @@
       razao.href = '/finance/app#lancamentos?' + q;
       acoes.append(razao);
     }
+    if (!d.destino) acoes.append(botaoItens(d));
     const resumo = criar('div', '', 'item-resumo');
     resumo.append(detalhes, acoes);
     item.append(resumo);
@@ -576,6 +588,217 @@
       mensagem('Despesa contabilizada no razão.');
       await carregarTriagem();
     }, erro => erroForm(formRevisao, erro));
+  });
+
+  const formRelatorio = $('form-relatorio');
+  const formItens = $('form-itens');
+  const relatorio = { lista: 'geral', pagina: 0, pedido: 0, filtros: null };
+  let editorItens = null;
+
+  function botaoItens(d) {
+    const quantidade = d.quantidade_itens;
+    const texto = quantidade === 1 ? '1 item' : quantidade ? quantidade + ' itens' : 'Itens do cupom';
+    const botao = criar('button', texto);
+    botao.type = 'button';
+    botao.onclick = () => abrirItens(d.id, botao).catch(e => mensagem(e.message, true));
+    return botao;
+  }
+
+  function filtrosPadrao() {
+    return { mes: dataLocal().slice(0, 7), tipo: '', local: '', produto: '' };
+  }
+
+  function atualizarOpcoesRelatorio(locais) {
+    const categoria = $('categoria-relatorio');
+    const local = $('local-relatorio');
+    const filtros = relatorio.filtros;
+    opcoes(categoria, [{ id: '', nome: 'Todas' }, ...estado.tipos], '', filtros.tipo);
+    const nomes = [...new Set([...locais, ...estado.locais.map(l => l.nome), filtros.local].filter(Boolean))];
+    nomes.sort((a, b) => a.localeCompare(b, 'pt-BR'));
+    opcoes(local, [{ id: '', nome: 'Todos' }, ...nomes.map(nome => ({ id: nome, nome }))], '', filtros.local);
+  }
+
+  async function mostrarRelatorio() {
+    if (!relatorio.filtros) relatorio.filtros = filtrosPadrao();
+    const { filtros, lista, pagina } = relatorio;
+    const leitura = ++relatorio.pedido;
+    $('mes-relatorio').value = filtros.mes;
+    formRelatorio.elements.produto.value = filtros.produto;
+    $('filtro-produto').hidden = lista === 'geral';
+    $('relatorio-geral').setAttribute('aria-pressed', lista === 'geral');
+    $('relatorio-itens').setAttribute('aria-pressed', lista === 'itens');
+    $('aviso-relatorio').textContent = lista === 'geral'
+      ? 'Despesas contabilizadas pelo app, pelo mês da compra.'
+      : 'Itens registrados nos cupons contabilizados. Cupons sem itens registrados aparecem só na lista geral.';
+    const registros = $('lista-relatorio');
+    registros.replaceChildren(criar('p', 'Carregando…', 'ajuda lista-aviso'));
+    $('totais-relatorio').replaceChildren();
+    $('paginacao-relatorio').hidden = true;
+    const parametros = new URLSearchParams({ ...filtros, lista, pagina });
+    let dados;
+    try { [dados] = await Promise.all([api('/despesas/relatorio?' + parametros), carregarCategorias()]); }
+    catch (e) {
+      if (leitura === relatorio.pedido) registros.replaceChildren(criar('p', e.message, 'erro lista-aviso'));
+      return;
+    }
+    if (leitura !== relatorio.pedido || estado.tela !== 'relatorio') return;
+    atualizarOpcoesRelatorio(dados.locais);
+    for (const t of dados.totais) {
+      const unidade = lista === 'itens'
+        ? (t.quantidade === 1 ? 'item' : 'itens') : (t.quantidade === 1 ? 'despesa' : 'despesas');
+      $('totais-relatorio').append(criar('p', moeda(t.valor_cents, t.moeda) + ' · ' + t.quantidade + ' ' + unidade));
+    }
+    const vazio = lista === 'geral' ? 'Nenhuma despesa nesse período e nesses filtros.'
+      : 'Nenhum item encontrado nesse período e nesses filtros.';
+    registros.replaceChildren(...(dados.registros.length
+      ? dados.registros.map(r => linhaRelatorio(r, lista))
+      : [criar('p', vazio, 'ajuda lista-aviso')]));
+    $('paginacao-relatorio').hidden = !pagina && !dados.temMais;
+    $('anterior-relatorio').disabled = pagina === 0;
+    $('proxima-relatorio').disabled = !dados.temMais;
+  }
+
+  function linhaRelatorio(r, lista) {
+    const item = criar('article', '', 'item item-resumo');
+    const detalhe = criar('div', '');
+    const nome = lista === 'itens' ? r.produto : r.nome;
+    detalhe.append(criar('strong', nome), criar('p', [r.local, r.tipo, dataBR(r.data)].filter(Boolean).join(' · '), 'ajuda'));
+    const valores = criar('div', '', 'acoes');
+    valores.append(criar('span', moeda(lista === 'itens' ? r.produto_cents : r.valor_cents, r.moeda), 'valor'));
+    valores.append(botaoItens(r));
+    item.append(detalhe, valores);
+    return item;
+  }
+
+  formRelatorio.addEventListener('submit', ev => {
+    ev.preventDefault();
+    relatorio.filtros = Object.fromEntries(new FormData(formRelatorio));
+    relatorio.pagina = 0;
+    mostrarRelatorio();
+  });
+  for (const lista of ['geral', 'itens']) {
+    $('relatorio-' + lista).addEventListener('click', () => {
+      relatorio.lista = lista;
+      relatorio.filtros = Object.fromEntries(new FormData(formRelatorio));
+      relatorio.pagina = 0;
+      mostrarRelatorio();
+    });
+  }
+  $('anterior-relatorio').addEventListener('click', () => { relatorio.pagina--; mostrarRelatorio(); });
+  $('proxima-relatorio').addEventListener('click', () => { relatorio.pagina++; mostrarRelatorio(); });
+
+  async function abrirItens(id, botao) {
+    if ($('itens-cupom').open) return;
+    const empresa = estado.empresa;
+    const { despesa, itens } = await api('/despesas/' + encodeURIComponent(id) + '/itens');
+    if (empresa !== estado.empresa || $('itens-cupom').open) return;
+    editorItens = { despesa, botao };
+    const total = despesa.valor_cents == null ? '' : despesa.moeda
+      ? moeda(despesa.valor_cents, despesa.moeda) : valorEmTexto(despesa.valor_cents);
+    $('descricao-itens').textContent = [despesa.nome, despesa.local, dataBR(despesa.data), total].filter(Boolean).join(' · ');
+    $('ler-itens').hidden = !estado.podeLancar || !despesa.arquivo_nome;
+    $('adicionar-item').hidden = !estado.podeLancar;
+    formItens.querySelector('[type="submit"]').hidden = !estado.podeLancar;
+    erroForm(formItens);
+    mostrarLinhasItens(itens);
+    $('itens-cupom').showModal();
+  }
+
+  function mostrarLinhasItens(itens) {
+    $('linhas-itens').replaceChildren();
+    for (const item of itens) adicionarLinhaItem(item);
+    mostrarSomaItens();
+  }
+
+  function adicionarLinhaItem(item = {}) {
+    const linha = criar('div', '', 'linha-produto');
+    const nome = campoEditavel('Produto', 'produto', item.nome || '');
+    const valor = campoEditavel('Valor do item', 'valor', valorEmTexto(item.valor_cents));
+    nome.querySelector('input').maxLength = 160;
+    valor.querySelector('input').inputMode = 'decimal';
+    linha.append(nome, valor);
+    if (estado.podeLancar) {
+      const remover = criar('button', '×');
+      remover.type = 'button';
+      remover.setAttribute('aria-label', 'Remover item');
+      remover.onclick = () => { linha.remove(); mostrarSomaItens(); };
+      linha.append(remover);
+    } else {
+      for (const input of linha.querySelectorAll('input')) input.readOnly = true;
+    }
+    $('linhas-itens').append(linha);
+    return nome.querySelector('input');
+  }
+
+  function mostrarSomaItens() {
+    const valores = [...$('linhas-itens').querySelectorAll('input[name="valor"]')];
+    if (!valores.length) { $('soma-itens').textContent = 'Nenhum item registrado neste comprovante.'; return; }
+    if (valores.some(c => !/^\d+(?:[,.]\d{1,2})?$/.test(c.value.trim()))) {
+      $('soma-itens').textContent = '';
+      return;
+    }
+    const total = valores.reduce((soma, campo) => {
+      const [inteiro, decimal = ''] = campo.value.trim().split(/[,.]/);
+      return soma + Number(inteiro) * 100 + Number(decimal.padEnd(2, '0'));
+    }, 0);
+    const d = editorItens.despesa;
+    const soma = d.moeda ? moeda(total, d.moeda) : valorEmTexto(total);
+    const divergencia = d.valor_cents != null && total !== d.valor_cents ? ' · Confira a diferença em relação ao total do cupom.' : '';
+    $('soma-itens').textContent = 'Soma dos itens · ' + soma + divergencia;
+  }
+
+  $('adicionar-item').addEventListener('click', () => adicionarLinhaItem().focus());
+  formItens.addEventListener('input', mostrarSomaItens);
+
+  $('ler-itens').addEventListener('click', async () => {
+    const atual = editorItens;
+    if ($('linhas-itens').childElementCount && !window.confirm('Substituir os itens que estão na tela pelas sugestões da foto?')) return;
+    const botao = $('ler-itens');
+    botao.disabled = true;
+    const salvar = formItens.querySelector('[type="submit"]');
+    salvar.disabled = true;
+    erroForm(formItens);
+    $('soma-itens').textContent = 'Lendo a foto…';
+    try {
+      const id = encodeURIComponent(atual.despesa.id);
+      const resposta = await fetch('/finance/api/despesas/' + id + '/arquivo', {
+        headers: { 'X-Empresa': estado.empresa }, credentials: 'same-origin', cache: 'no-store',
+      });
+      if (!resposta.ok) throw new Error('Não foi possível abrir o comprovante.');
+      const ocr = await LeituraDeCupom.ler(await resposta.blob());
+      if (!ocr) throw new Error('A foto não pôde ser lida. Você pode adicionar os itens manualmente.');
+      const { itens } = await api('/despesas/' + id + '/itens/sugerir', { ocr });
+      if (atual !== editorItens || !$('itens-cupom').open) return;
+      if (!itens.length) throw new Error('Nenhum item foi identificado. Você pode adicioná-los manualmente.');
+      mostrarLinhasItens(itens);
+    } catch (e) {
+      if (atual === editorItens) { mostrarSomaItens(); erroForm(formItens, e.message); }
+    } finally {
+      botao.disabled = false;
+      salvar.disabled = false;
+    }
+  });
+
+  formItens.addEventListener('submit', ev => {
+    ev.preventDefault();
+    if (!estado.podeLancar) return;
+    const atual = editorItens;
+    erroForm(formItens);
+    submeter(formItens, async () => {
+      const itens = [...$('linhas-itens').querySelectorAll('.linha-produto')].map(linha => ({
+        nome: linha.querySelector('input[name="produto"]').value,
+        valor: linha.querySelector('input[name="valor"]').value,
+      }));
+      const { despesa } = await api('/despesas/' + encodeURIComponent(atual.despesa.id) + '/itens', {
+        versao: atual.despesa.itens_versao, itens,
+      });
+      if (atual !== editorItens) return;
+      $('itens-cupom').close();
+      mensagem('Itens do cupom salvos.');
+      if (estado.tela === 'relatorio' && relatorio.lista === 'itens') await mostrarRelatorio();
+      else atual.botao.textContent = despesa.quantidade_itens === 1 ? '1 item'
+        : despesa.quantidade_itens ? despesa.quantidade_itens + ' itens' : 'Itens do cupom';
+    }, e => erroForm(formItens, e));
   });
 
   carregarSessao().catch(e => {

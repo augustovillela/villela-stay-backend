@@ -4,7 +4,7 @@ const dinheiro = require('./dinheiro');
 const normalizar = texto => texto.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const CATEGORIAS = [
   { categoria: /\b(alimentacao|refeicoes|restaurantes?|lanches?)\b/, loja: /\b(restaurante|lanchonete|pizzaria|churrascaria|cafeteria|bistro|hamburgueria|padaria)\b/ },
-  { categoria: /\b(mercado|supermercado|compras)\b/, loja: /\b(supermercado|hipermercado|atacarejo|hortifruti|mercearia)\b/ },
+  { categoria: /\b(mercados?|supermercados?|compras)\b/, loja: /\b(supermercado|hipermercado|atacarejo|hortifruti?|mercearia)\b/ },
   { categoria: /\b(combustiveis?|abastecimento|transporte)\b/, loja: /\b(posto|combustiveis?|auto posto)\b/ },
   { categoria: /\b(hospedagem|hoteis?|viagem|viagens)\b/, loja: /\b(hotel|pousada|hostel)\b/ },
   { categoria: /\b(saude|farmacia|medicamentos)\b/, loja: /\b(farmacia|drogaria)\b/ },
@@ -96,4 +96,54 @@ function lerCamposDoCupom(resultado, tipos) {
   return { nome: local, local, data, valor, moeda, tipo, leitura: local || data || valor || moeda ? 'lida' : 'ilegivel' };
 }
 
-module.exports = { dataValida, lerCamposDoCupom };
+const TOTAL_ITEM = /(\d+(?:[.,]\d{3})*[.,]\d{2})\s*$/;
+const CABECALHO_ITENS = /\b(?:descricao|produto[s]?)\b.*\b(?:vlr?|valor|total|qtd|quantidade|unitario)\b|\b(?:cod(?:igo)?|item)\s+(?:descr(?:icao)?|produto[s]?)\b/;
+const FIM_ITENS = /^(?:qtd(?:e|\.?)?\s+total|quantidade\s+total|valor\s+(?:total|a pagar)|total|sub[ -]?total|forma\s+de\s+pagamento|forma\s+pagamento|pagamento|troco|tributos|consulta|chave\s+de\s+acesso|informacoes?\s+adicionais)\b/;
+const NAO_ITEM = /^(?:cnpj|cpf|cep|loja|caixa|coo|data|hora|emissao|emitido|operador|nota|cupom|danfe|recibo|endere[cç]o|rodovia|rua|avenida|pix|credito|debito|cartao|aprox|desconto|acrescimo|dinheiro)\b/;
+const CODIGO_ITEM = /^(?:(?:\d{1,3}[ .-]+)?\d{4,14}[ \t.-]+|\d{1,3}[.)]\s+)/;
+const UNIDADE_ITEM = /(?:^|\s)\d+(?:[,.]\d{1,4})?\s*(?:X\b|UND?\b|UNID\b|KG\b|G\b|L\b|ML\b|CX\b|PCT\b|PC\b|PÇ\b|BD\b|LT\b)/i;
+
+function chaveProduto(nome) {
+  return normalizar(nome).replace(/[^a-z0-9]+/g, ' ').trim();
+}
+
+function lerItensDoCupom(resultado) {
+  if (typeof resultado?.texto !== 'string' || typeof resultado.confianca !== 'number' || resultado.confianca < 48) return [];
+  const linhas = resultado.texto.slice(0, 48000).split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+  const itens = [];
+  let tabela = false;
+  let anterior = '';
+  for (const linha of linhas) {
+    const chave = normalizar(linha);
+    if (!TOTAL_ITEM.test(linha) && CABECALHO_ITENS.test(chave)) { tabela = true; anterior = ''; continue; }
+    if (FIM_ITENS.test(chave) && (tabela || itens.length)) break;
+    if (NAO_ITEM.test(chave)) { anterior = ''; continue; }
+
+    const valor = linha.match(TOTAL_ITEM);
+    const temCodigo = CODIGO_ITEM.test(linha);
+    const unidade = linha.match(UNIDADE_ITEM);
+    if (!valor) {
+      anterior = (tabela || temCodigo) && /[A-Za-zÀ-ÿ]{2}/.test(linha) && linha.length <= 160
+        ? linha.replace(CODIGO_ITEM, '') : '';
+      continue;
+    }
+    if (!tabela && !temCodigo && !unidade && !anterior) continue;
+    let descricao = linha.slice(0, valor.index).replace(CODIGO_ITEM, '').trim();
+    const quantidade = descricao.match(UNIDADE_ITEM);
+    if (quantidade) descricao = descricao.slice(0, quantidade.index);
+    descricao = descricao.replace(/(?:\s+(?:(?:US|R)?\$)?\s*\d+(?:[.,]\d{3})*[.,]\d{2})+\s*$/i, '')
+      .replace(/(?:US\$|R\$|\$|[|:;.-])+\s*$/i, '').trim();
+    const usaAnterior = !/[A-Za-zÀ-ÿ]{2}/.test(descricao) && (unidade || /^\s*(?:R\$|\$)?\s*\d/.test(linha));
+    const nome = (usaAnterior ? anterior : descricao).slice(0, 160);
+    anterior = '';
+    if (chaveProduto(nome).length < 3 || !/[A-Za-zÀ-ÿ]{2}/.test(nome) || NAO_ITEM.test(normalizar(nome))) continue;
+    try {
+      const valorCents = dinheiro.paraCentavos(valor[1]);
+      if (valorCents >= 0) itens.push({ nome, valor_cents: valorCents });
+    } catch { /* Linha ambígua ou inválida segue sem sugestão. */ }
+    if (itens.length === 500) break;
+  }
+  return itens;
+}
+
+module.exports = { dataValida, lerCamposDoCupom, lerItensDoCupom, chaveProduto };

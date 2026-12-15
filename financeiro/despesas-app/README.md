@@ -42,3 +42,22 @@ O aplicativo abre pela aba **Despesas** no painel assinante. O link depende do
 deploy normal do backend. As tabelas são criadas na inicialização do Finance.
 O teste integrado cobre captura, classificação, segregação por conta, download,
 eliminação, propaganda e reenvio idempotente. A suíte roda com npm run test:finance.
+
+## Itens do cupom e gastos mensais
+
+Quando o leitor identifica linhas de produto, ele registra o nome impresso e
+o valor total da linha. Quantidade e preço unitário ajudam na identificação,
+mas o detalhamento soma o valor da linha. Os itens são independentes do
+lançamento contábil. É possível corrigir, incluir ou remover itens no botão
+**Itens do cupom** sem alterar o valor lançado no razão. Uma diferença entre
+a soma dos itens e o total do cupom pode apontar descontos, acréscimos ou
+linhas ilegíveis e merece revisão.
+
+Para um comprovante que já estava no sistema, abra **Itens do cupom** e
+escolha **Ler itens da foto**. Revise a sugestão antes de salvá-la.
+
+Em **Gastos mensais**, a **Lista geral** soma as despesas contabilizadas pelo
+aplicativo pelo mês da compra. A **Lista detalhada** soma as linhas de produto
+registradas nessas despesas. É possível filtrar por categoria, estabelecimento
+e parte do nome do produto. Os valores originais de reais e dólares aparecem
+separados. Cupons sem itens registrados aparecem somente na lista geral.

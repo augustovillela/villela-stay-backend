@@ -70,6 +70,22 @@ fieldset .ajuda { margin-top: .6rem; }
 dialog { width: min(32rem, calc(100% - 1.5rem)); max-height: 88dvh; color: #1b2a4a; }
 dialog::backdrop { background: #142336a6; }
 dialog #resumo, #comprovante-revisao:not(:empty) { margin-block: 0 .85rem; }
+#form-relatorio { margin-block: 1rem; }
+.totais-relatorio:not(:empty) {
+  margin-block: .7rem;
+  padding: .65rem .85rem;
+  border-radius: .65rem;
+  background: #edf7f3;
+  font-weight: 700;
+}
+.acoes-itens { margin-block: .6rem; }
+.linha-produto {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(5.5rem, .45fr) auto;
+  gap: .45rem; align-items: end; padding-bottom: .7rem;
+}
+.linha-produto button { padding-inline: .55rem; }
+#itens-cupom { width: min(40rem, calc(100% - 1.5rem)); }
+#soma-itens:empty { display: none; }
 .dialog-acoes { justify-content: flex-end; }
 @media (max-width: 355px) { .duas-colunas { grid-template-columns: 1fr; } }
 

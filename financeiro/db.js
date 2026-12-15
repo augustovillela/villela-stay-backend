@@ -561,6 +561,29 @@ const MIGRACOES = [
       }
     },
   },
+  {
+    nome: 'fin-0020-despesas-itens-do-cupom',
+    aplicar() {
+      if (!temColuna('fin_despesas_capturadas', 'itens_versao')) {
+        db.exec('ALTER TABLE fin_despesas_capturadas ADD COLUMN itens_versao INTEGER NOT NULL DEFAULT 0');
+      }
+      db.exec(`CREATE TABLE IF NOT EXISTS fin_despesa_itens (
+        id TEXT PRIMARY KEY,
+        tenant_id TEXT NOT NULL REFERENCES tenants(id) ON DELETE CASCADE,
+        entidade_id TEXT NOT NULL REFERENCES fin_entidades(id),
+        despesa_id TEXT NOT NULL REFERENCES fin_despesas_capturadas(id) ON DELETE CASCADE,
+        ordem INTEGER NOT NULL,
+        nome TEXT NOT NULL,
+        nome_chave TEXT NOT NULL,
+        valor_cents INTEGER NOT NULL CHECK (valor_cents >= 0),
+        criado_em TEXT NOT NULL,
+        criado_por TEXT NOT NULL,
+        UNIQUE (tenant_id, entidade_id, despesa_id, ordem)
+      );
+      CREATE INDEX IF NOT EXISTS idx_fin_despesas_mes
+        ON fin_despesas_capturadas (tenant_id, entidade_id, data) WHERE lote_id IS NOT NULL;`);
+    },
+  },
 ];
 
 for (const m of MIGRACOES) {

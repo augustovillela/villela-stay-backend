@@ -9,9 +9,9 @@
   <link rel="manifest" href="/finance/despesas/manifest.webmanifest">
   <link rel="apple-touch-icon" href="/assets/brand/villela-finance/favicon-192.png">
   <link rel="icon" href="/assets/brand/villela-finance/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/finance/despesas/app.css?v=2">
-  <script src="/finance/despesas/ocr.js?v=1" defer></script>
-  <script src="/finance/despesas/app.js?v=2" defer></script>
+  <link rel="stylesheet" href="/finance/despesas/app.css?v=3">
+  <script src="/finance/despesas/ocr.js?v=2" defer></script>
+  <script src="/finance/despesas/app.js?v=3" defer></script>
 </head>
 <body>
   <header class="barra">
@@ -40,6 +40,7 @@
       <nav aria-label="Despesas">
         <button id="abrir-nova" type="button" aria-pressed="true">Nova despesa</button>
         <button id="abrir-triagem" type="button" aria-pressed="false">Triagem</button>
+        <button id="abrir-relatorio" type="button" aria-pressed="false">Gastos mensais</button>
       </nav>
       <div id="mensagem" class="mensagem" role="status" hidden></div>
       <section id="nova" class="painel" aria-labelledby="nova-titulo">
@@ -96,8 +97,50 @@
           <button id="proxima" type="button">Próxima</button>
         </div>
       </section>
+      <section id="relatorio" class="painel" aria-labelledby="relatorio-titulo" hidden>
+        <h2 id="relatorio-titulo">Gastos mensais</h2>
+        <div class="filtros" aria-label="Tipo de lista">
+          <button id="relatorio-geral" type="button" aria-pressed="true">Lista geral</button>
+          <button id="relatorio-itens" type="button" aria-pressed="false">Lista detalhada</button>
+        </div>
+        <form id="form-relatorio">
+          <div class="duas-colunas">
+            <label>Mês<input type="month" name="mes" id="mes-relatorio" required></label>
+            <label>Categoria<select id="categoria-relatorio" name="tipo"></select></label>
+          </div>
+          <div class="duas-colunas">
+            <label>Estabelecimento<select id="local-relatorio" name="local"></select></label>
+            <label id="filtro-produto" hidden>Produto<input name="produto" type="search" maxlength="160" placeholder="Ex. salada de frutas"></label>
+          </div>
+          <button type="submit" class="principal">Consultar</button>
+        </form>
+        <p id="aviso-relatorio" class="ajuda"></p>
+        <div id="totais-relatorio" class="totais-relatorio" aria-live="polite"></div>
+        <div id="lista-relatorio"></div>
+        <div id="paginacao-relatorio" class="filtros paginacao" hidden>
+          <button id="anterior-relatorio" type="button">Anterior</button>
+          <button id="proxima-relatorio" type="button">Próxima</button>
+        </div>
+      </section>
     </section>
   </main>
+  <dialog id="itens-cupom" aria-labelledby="itens-titulo">
+    <h2 id="itens-titulo">Itens do cupom</h2>
+    <p id="descricao-itens" class="ajuda"></p>
+    <div class="filtros acoes-itens">
+      <button id="ler-itens" type="button">Ler itens da foto</button>
+      <button id="adicionar-item" type="button">Adicionar produto</button>
+    </div>
+    <form id="form-itens">
+      <div id="linhas-itens"></div>
+      <p id="soma-itens" class="ajuda"></p>
+      <p class="erro" role="alert" hidden></p>
+      <div class="dialog-acoes">
+        <button type="button" data-fechar>Fechar</button>
+        <button type="submit" class="principal">Salvar itens</button>
+      </div>
+    </form>
+  </dialog>
   <dialog id="novo-tipo" aria-labelledby="tipo-titulo">
     <h2 id="tipo-titulo">Cadastrar categoria</h2>
     <form id="form-tipo">

@@ -1265,8 +1265,10 @@ const gravarPastaDespesa = (tipo, nome, chave) => {
 };
 
 const CAMPOS_DESPESA = `d.id, d.nome, d.tipo_id, t.nome AS tipo, p.nome AS pasta,
-  d.pasta_id, d.destino, d.leitura, d.data, d.local, d.moeda, d.valor_cents,
-  d.arquivo_nome, d.criado_em, d.lote_id, d.confirmado_em, d.valor_base_cents`;
+  d.pasta_id, d.destino, d.leitura, d.itens_versao, d.data, d.local, d.moeda, d.valor_cents,
+  d.arquivo_nome, d.criado_em, d.lote_id, d.confirmado_em, d.valor_base_cents,
+  (SELECT COUNT(*) FROM fin_despesa_itens i WHERE i.tenant_id = d.tenant_id
+    AND i.entidade_id = d.entidade_id AND i.despesa_id = d.id) AS quantidade_itens`;
 const FILTRO_DESPESA = `FROM fin_despesas_capturadas d LEFT JOIN fin_despesa_tipos t
   ON t.id = d.tipo_id AND t.tenant_id = d.tenant_id AND t.entidade_id = d.entidade_id
   LEFT JOIN fin_despesa_pastas p
@@ -1310,7 +1312,56 @@ const eliminarDespesaCapturada = (id) => exec(
      WHERE tenant_id = :tenant AND entidade_id = :ent AND id = :id AND lote_id IS NULL AND destino = ''`,
   { id, ent: tenancy.entidadeAtual() });
 
+const itensDaDespesa = (id) => q(
+  `SELECT id, nome, valor_cents FROM fin_despesa_itens
+     WHERE tenant_id = :tenant AND entidade_id = :ent AND despesa_id = :id ORDER BY ordem`,
+  { id, ent: tenancy.entidadeAtual() });
+
+function substituirItensDaDespesa(id, versao, itens) {
+  const escopo = { id, ent: tenancy.entidadeAtual(), versao };
+  const alterada = exec(`UPDATE fin_despesas_capturadas SET itens_versao = itens_versao + 1
+    WHERE tenant_id = :tenant AND entidade_id = :ent AND id = :id AND destino = '' AND itens_versao = :versao`, escopo);
+  if (alterada.changes !== 1) return false;
+  apagarItensDaDespesa(id);
+  itens.forEach((item, ordem) => exec(
+    `INSERT INTO fin_despesa_itens (id, tenant_id, entidade_id, despesa_id, ordem, nome, nome_chave, valor_cents, criado_em, criado_por)
+     VALUES (:item, :tenant, :ent, :id, :ordem, :nome, :chave, :valor_cents, :agora, :ator)`,
+    { ...escopo, ...item, ordem, item: novoId(), agora: nowISO(), ator: tenancy.userAtual() }
+  ));
+  return true;
+}
+
+const apagarItensDaDespesa = (id) => exec(
+  'DELETE FROM fin_despesa_itens WHERE tenant_id = :tenant AND entidade_id = :ent AND despesa_id = :id',
+  { id, ent: tenancy.entidadeAtual() });
+
+function relatorioDespesasCapturadas({ inicio, fim, tipo, local, produto, detalhado, pagina }) {
+  const vinculo = `FROM fin_despesas_capturadas d
+    JOIN fin_lotes l ON l.id = d.lote_id AND l.tenant_id = d.tenant_id AND l.entidade_id = d.entidade_id
+    LEFT JOIN fin_despesa_tipos t ON t.id = d.tipo_id AND t.tenant_id = d.tenant_id AND t.entidade_id = d.entidade_id
+    ${detalhado ? `JOIN fin_despesa_itens i ON i.despesa_id = d.id AND i.tenant_id = d.tenant_id AND i.entidade_id = d.entidade_id` : ''}`;
+  const mes = `d.tenant_id = :tenant AND d.entidade_id = :ent AND
+    d.lote_id IS NOT NULL AND d.data >= :inicio AND d.data <= :fim AND l.status = 'contabilizado'`;
+  const sql = `${vinculo} WHERE ${mes}
+    ${tipo ? 'AND d.tipo_id = :tipo' : ''}
+    ${local ? 'AND d.local = :local COLLATE NOCASE' : ''}
+    ${detalhado && produto ? 'AND instr(i.nome_chave, :produto) > 0' : ''}`;
+  const bind = { inicio, fim, tipo, local, produto, ent: tenancy.entidadeAtual(), offset: pagina * 30 };
+  const colunas = 'd.id, d.nome, d.data, d.local, d.moeda, d.valor_cents, d.arquivo_nome, t.nome AS tipo';
+  const produtos = detalhado ? ', i.nome AS produto, i.valor_cents AS produto_cents' : '';
+  const ordem = detalhado ? ', i.ordem' : '';
+  const registros = q(`SELECT ${colunas}${produtos} ${sql}
+    ORDER BY d.data DESC, d.id DESC${ordem} LIMIT 31 OFFSET :offset`, bind);
+  const totais = q(`SELECT d.moeda, SUM(${detalhado ? 'i.valor_cents' : 'd.valor_cents'}) AS valor_cents, COUNT(*) AS quantidade
+    ${sql} GROUP BY d.moeda ORDER BY d.moeda`, bind);
+  const locais = q(`SELECT DISTINCT d.local AS nome FROM fin_despesas_capturadas d
+    JOIN fin_lotes l ON l.id = d.lote_id AND l.tenant_id = d.tenant_id AND l.entidade_id = d.entidade_id
+    WHERE ${mes} AND d.local <> '' ORDER BY d.local COLLATE NOCASE`, bind).map(l => l.nome);
+  return { registros: registros.slice(0, 30), temMais: registros.length > 30, totais, locais };
+}
+
 module.exports = {
+  itensDaDespesa, substituirItensDaDespesa, apagarItensDaDespesa, relatorioDespesasCapturadas,
   locaisDespesa, gravarLocalDespesa, tiposDespesa, gravarTipoDespesa, pastasDespesa, gravarPastaDespesa,
   classificarDespesaCapturada, eliminarDespesaCapturada, listarDespesasCapturadas, despesaCapturada, despesaPorEnvio,
   arquivoDespesa, gravarDespesaCapturada, confirmarDespesaCapturada,

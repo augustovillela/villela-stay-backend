@@ -22,7 +22,7 @@ const LeituraDeCupom = (() => {
       const imagem = new Image();
       imagem.src = url;
       await imagem.decode();
-      const escala = Math.min(1, 2200 / Math.max(imagem.naturalWidth, imagem.naturalHeight));
+      const escala = Math.min(1, 1800 / imagem.naturalWidth, 3600 / imagem.naturalHeight);
       const tela = document.createElement('canvas');
       tela.width = Math.max(1, Math.round(imagem.naturalWidth * escala));
       tela.height = Math.max(1, Math.round(imagem.naturalHeight * escala));
@@ -50,7 +50,7 @@ const LeituraDeCupom = (() => {
       });
       if (terminou) { await worker.terminate(); return null; }
       const { data } = await worker.recognize(foto);
-      return { texto: data.text.slice(0, 16000), confianca: data.confidence };
+      return { texto: data.text.slice(0, 48000), confianca: data.confidence };
     };
     try {
       return await Promise.race([trabalho(), new Promise(resolve => { prazo = setTimeout(() => resolve(null), 35000); })]);
