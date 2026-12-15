@@ -60,6 +60,9 @@ fieldset label:focus-within{border-color:var(--marca)}
 video{width:100%;border-radius:1rem;background:#000}
 .leitura{background:var(--cartao);border:1px solid var(--borda);border-left:6px solid var(--amarelo);border-radius:1rem;padding:.6rem 1rem;margin:.8rem 0}
 .leitura summary{cursor:pointer;font-weight:800;padding:.4rem 0}.leitura h3{margin:.8rem 0 .1rem;font-size:1rem}.leitura p{margin:.2rem 0 .5rem}
+.postit{background:#fff3a6;border-radius:.3rem .3rem 1.2rem .3rem;box-shadow:0 6px 16px rgba(19,42,82,.2);padding:.6rem 1rem;margin:1rem 0;transform:rotate(-.6deg)}
+.postit summary{cursor:pointer;font-weight:800;padding:.4rem 0}.postit p{margin:.4rem 0}.postit ol{margin:.4rem 0;padding-left:1.3rem}
+@media (min-width:75rem){.postit{position:fixed;right:1rem;bottom:1rem;width:19rem;max-height:75vh;overflow:auto;margin:0;z-index:5}}
 .aviso{background:var(--avisofundo);color:var(--aviso);border-left:5px solid #e0a100;padding:.6rem .85rem;border-radius:.6rem}
 .papel{font-size:.85rem;border:1px solid var(--borda);border-radius:1rem;padding:0 .5rem;white-space:nowrap}
 figure.figura{margin:1rem 0}figcaption{margin-top:.5rem;font-size:.95rem}li.hab{margin:.5rem 0}

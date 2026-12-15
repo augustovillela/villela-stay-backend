@@ -15,6 +15,7 @@ import { habilidadePorCodigo, serieDaHabilidade } from './aprendizagem.js';
 import { itemParaEstudante } from './avaliacao.js';
 import { renderFigura } from './figuras.js';
 import * as t from './trilha.js';
+import { postIt } from './dicas.js';
 import { pistasDaTentativa, registrarPista } from './aprendizagem.js';
 import { percurso, marco, foraDaTela, FRASE } from './visual.js';
 import { configR2, enderecoDoVideo } from './r2.js';
@@ -127,7 +128,7 @@ function inicioHtml(db, eid, s, agora) {
   const anos = t.seriesTodas(db).map((x) => `<option value="${esc(x.id)}"${x.id === m?.id ? ' selected' : ''}>${esc(x.rotulo)}${x.etapa === 'Ensino Médio' ? ' do Médio' : ''}</option>`).join('');
   return pagina({
     titulo: `Olá, ${s.conta.nome}`, trilha: [{ nome: 'Início', href: '/' }, { nome: 'Minha trilha' }],
-    corpo: `${proximaHtml(db, s, passos, comecou, ultimo)}${festa}
+    corpo: `${proximaHtml(db, s, passos, comecou, ultimo)}${festa}${postIt(db, s, 'estudante', agora)}
 ${libs.size ? marco(`Você já liberou ${libs.size} ${libs.size === 1 ? 'habilidade' : 'habilidades'}. Cada treino conta.`) : ''}
 <h2>Suas matérias</h2><p>Aperte <strong>Continuar</strong>: o curso escolhe o próximo passo. Com ${pc(t.NOTA_MINIMA)} ou mais, o conteúdo é liberado.</p>
 <ul class="materias">${cards || '<li>Ainda não há conteúdo disponível para o seu ano.</li>'}</ul>

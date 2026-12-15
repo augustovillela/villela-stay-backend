@@ -7,6 +7,7 @@ import { ErroPublico, respostaDeErro } from './erros.js';
 import { itemParaEstudante, rotuloErro } from './avaliacao.js';
 import { recomendar, abrirPercurso, contextoDoEstudante } from './percursos.js';
 import { jornada } from './trilha.js';
+import { postIt, todasHtml, ligarDicas } from './dicas.js';
 import { configR2 } from './r2.js';
 import { tratarEstudante, tratarProfessor, ehProfessor, convidarProfessor, removerProfessor, professoresHtml, jornadaHtml, servirVideo } from './rotas-trilha.js';
 import { estudantesDoResponsavel, podeVer, painel, exportar } from './responsavel.js';
@@ -62,7 +63,7 @@ export async function tratarApp(db, req, res, url, { agora = () => new Date().to
   const api = partes[0] === 'api';
   const r = api ? partes.slice(1) : partes;
   const raiz = r[0];
-  const donos = ['entrar', 'sair', 'aluno', 'estudar', 'atividade', 'percurso', 'responsavel', 'revisao', 'conta', 'criar', 'trilha', 'prova', 'video', 'professor'];
+  const donos = ['entrar', 'sair', 'aluno', 'estudar', 'atividade', 'percurso', 'responsavel', 'revisao', 'conta', 'criar', 'trilha', 'prova', 'video', 'professor', 'dicas'];
   if (!donos.includes(raiz)) return false;
 
   const sessao = sessaoDoPedido(db, req, agora());
@@ -82,6 +83,18 @@ export async function tratarApp(db, req, res, url, { agora = () => new Date().to
   if (ehPost && raiz !== 'entrar') {
     const tok = req.headers['x-csrf-token'] || corpo.csrf;
     if (!csrfConfere(sessao, tok)) { json(res, 403, { erro: 'token de segurança inválido ou ausente' }); return true; }
+  }
+
+  // ---------------- dicas "você sabia?" ----------------
+  if (raiz === 'dicas') {
+    if (!sessao) { redireciona(res, '/entrar'); return true; }
+    const publico = sessao.conta.papel;
+    if (professor || !['estudante', 'responsavel'].includes(publico)) { json(res, 404, { erro: 'não encontrado' }); return true; }
+    const volta = publico === 'estudante' ? '/trilha' : '/responsavel';
+    if (ehPost && ['ligar', 'desligar'].includes(r[1])) { ligarDicas(db, sessao.conta.id, r[1] === 'ligar'); redireciona(res, volta); return true; }
+    if (ehPost || r[1]) { json(res, 404, { erro: 'não encontrado' }); return true; }
+    html(res, 200, pagina({ titulo: 'Você sabia?', trilha: [{ nome: 'Início', href: '/' }, { nome: 'Voltar', href: volta }, { nome: 'Você sabia?' }], corpo: todasHtml(db, sessao, publico) }));
+    return true;
   }
 
   // ---------------- conta ----------------
@@ -175,7 +188,7 @@ export async function tratarApp(db, req, res, url, { agora = () => new Date().to
 <p><label>Senha do estudante (8 caracteres ou mais) <input name="senha" type="password" minlength="8" autocomplete="new-password" required></label></p>
 <p class="aviso">${esc(TEXTO_CONSENTIMENTO)}</p>
 <p><label><input type="checkbox" name="consentimento" value="true" required> Li e autorizo.</label></p><button>Criar conta</button></form>`;
-      html(res, 200, pagina({ titulo: 'Estudantes que você acompanha', trilha: [{ nome: 'Início', href: '/' }, { nome: 'Responsável' }], corpo: `<ul class="grade">${lista.map((e) => `<li><a class="cartao" href="/responsavel/estudante/${esc(e.id)}"><strong>${esc(e.nome)}</strong><span>${esc(e.serie || 'sem matrícula')}</span><span>Usuário para entrar: ${esc(e.login)}</span></a></li>`).join('')}</ul>${form}<p><a href="/conta/senha">Trocar minha senha</a></p>${logout(sessao)}` }));
+      html(res, 200, pagina({ titulo: 'Estudantes que você acompanha', trilha: [{ nome: 'Início', href: '/' }, { nome: 'Responsável' }], corpo: `${postIt(db, sessao, 'responsavel', agora())}<ul class="grade">${lista.map((e) => `<li><a class="cartao" href="/responsavel/estudante/${esc(e.id)}"><strong>${esc(e.nome)}</strong><span>${esc(e.serie || 'sem matrícula')}</span><span>Usuário para entrar: ${esc(e.login)}</span></a></li>`).join('')}</ul>${form}<p><a href="/conta/senha">Trocar minha senha</a></p>${logout(sessao)}` }));
       return true;
     }
     if (r[1] === 'estudante' && r[2]) {

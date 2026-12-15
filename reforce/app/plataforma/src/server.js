@@ -3,6 +3,8 @@ import { createServer } from 'node:http';
 import { esc, pagina, rotuloPapel } from './html.js';
 import * as q from './consultas.js';
 import { tratarApp } from './rotas.js';
+import { sessaoDoPedido } from './seguranca.js';
+import { aulaDaHabilidade } from './conteudo.js';
 import { criarLimitador } from './seguranca.js';
 import { temCopiaRecente } from './backup.js';
 
@@ -54,6 +56,8 @@ export function criarServidor(db, opcoes = {}) {
       const api = a === 'api';
       const rota = api ? partes.slice(1) : partes;
       const [r0, r1, r2] = rota;
+      // as aulas (vídeo, texto e questões) abrem para o estudante que entrou; quem visita vê o sumário
+      const papel = () => sessaoDoPedido(db, req, (opcoes.agora || (() => new Date().toISOString()))())?.conta.papel;
 
       if (!r0) {
         const series = q.listarSeries(db);
@@ -65,11 +69,11 @@ export function criarServidor(db, opcoes = {}) {
             .join('')}</ul>`;
         return html(res, 200, pagina({ titulo: 'Cada treino conta', semTitulo: true, corpo: `<div class="abertura"><div><h1>Cada treino conta</h1>
 <p>Entenda o que parecia difícil, pratique no seu ritmo e veja o quanto você já avançou.</p>
-<div class="acoes"><a class="botao grande" href="/entrar">Começar minha atividade</a><a class="botao claro" href="#series">Ver o que se estuda</a></div></div>${MAPA}</div>
+<div class="acoes"><a class="botao grande" href="${papel() === 'estudante' ? '/trilha' : '/entrar'}">Começar minha atividade</a><a class="botao claro" href="#series">Ver o que se estuda</a></div></div>${MAPA}</div>
 <h2>Um lugar para entender, ganhar confiança e criar o hábito</h2>${percurso()}
 <p class="recado">${FRASE.comecar}</p>
 <p>O acesso é criado pela família. Quem já tem usuário entra e encontra a próxima atividade pronta.</p>
-<h2 id="series">Escolha uma série</h2><p>Cada série tem a própria grade de matérias, unidades e habilidades.</p>${bloco('Ensino Fundamental').replace('<h2>', '<h3>').replace('</h2>', '</h3>')}${bloco('Ensino Médio').replace('<h2>', '<h3>').replace('</h2>', '</h3>')}` }));
+<h2 id="series">Escolha uma série</h2><p>Escolha a série e a matéria para ver as aulas. Para assistir e praticar, entre com o usuário do estudante.</p>${bloco('Ensino Fundamental').replace('<h2>', '<h3>').replace('</h2>', '</h3>')}${bloco('Ensino Médio').replace('<h2>', '<h3>').replace('</h2>', '</h3>')}` }));
       }
 
       if (r0 === 'serie' && r1 && !r2) {
@@ -94,11 +98,17 @@ export function criarServidor(db, opcoes = {}) {
         const unidades = q.unidadesDoComponente(db, s.id, comp.id);
         if (!unidades.length) return naoEncontrado(res, api ? 'json' : '');
         if (api) return json(res, 200, { serie: s, componente: comp, unidades });
+        const aluno = papel() === 'estudante';
+        const abrirAula = (codigo) => {
+          const aula = aulaDaHabilidade(db, codigo);
+          if (!aula) return '';
+          return `<strong>${esc(aula.titulo)}</strong> ${aluno ? `<a href="/trilha/licao/${esc(codigo)}">Assistir e praticar</a>` : '<a href="/entrar">Entre para assistir</a>'}<br>`;
+        };
         const corpo = unidades
           .map(
             (u) => `<section aria-labelledby="${esc(u.id)}"><h2 id="${esc(u.id)}">${esc(u.nome)}</h2><ul>${u.habilidades
               .map(
-                (h) => `<li class="hab"><a href="/habilidade/${esc(h.codigo_oficial)}"><strong>${esc(h.codigo_oficial)}</strong></a>
+                (h) => `<li class="hab">${abrirAula(h.codigo_oficial)}<a href="/habilidade/${esc(h.codigo_oficial)}"><strong>${esc(h.codigo_oficial)}</strong></a>
  <span class="papel">${esc(rotuloPapel[h.papel] || h.papel)}</span> ${esc(h.texto_oficial)}</li>`
               )
               .join('')}</ul></section>`
