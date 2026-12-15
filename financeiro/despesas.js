@@ -5,6 +5,9 @@ const repo = require('./repo');
 const dinheiro = require('./dinheiro');
 const auditoria = require('./auditoria');
 const ledger = require('./ledger');
+const entitlements = require('./entitlements');
+const { normalizarMedida } = require('./medidas-cupom');
+const { calcularCesta } = require('./cesta-precos');
 const { dataValida, lerCamposDoCupom, lerItensDoCupom, chaveProduto } = require('./cupom-ocr');
 
 const LIMITE_ARQUIVO = 8 * 1024 * 1024;
@@ -195,14 +198,14 @@ function destinar(id, acao, d) {
   });
 }
 
-function despesaParaItens(id) {
+function despesaAtiva(id) {
   const despesa = repo.despesaCapturada(id);
   if (!despesa || despesa.destino) falhar('Despesa não encontrada nesta empresa.', 404);
   return despesa;
 }
 
 function salvarItens(id, dados) {
-  despesaParaItens(id);
+  despesaAtiva(id);
   const versao = dados.versao;
   if (!Number.isSafeInteger(versao) || versao < 0) falhar('Atualize a lista de itens antes de salvar.');
   if (!Array.isArray(dados.itens) || dados.itens.length > 500) falhar('Informe uma lista de até 500 itens.');
@@ -210,7 +213,14 @@ function salvarItens(id, dados) {
     const nome = texto(item?.nome, 160, 'o produto da linha ' + (i + 1));
     const chave = chaveProduto(nome);
     if (!chave) falhar('Informe um nome de produto válido na linha ' + (i + 1) + '.');
-    return { nome, chave, valor_cents: valorMonetario(item.valor, 'o valor da linha ' + (i + 1), { aceitaZero: true }) };
+    const grupo = item.grupo ? texto(item.grupo, 80, 'o grupo na linha ' + (i + 1)) : '';
+    if (grupo && !chaveProduto(grupo)) falhar('Informe um grupo válido na linha ' + (i + 1) + '.');
+    const medida = normalizarMedida(item.quantidade, item.unidade);
+    if (!medida && (item.unidade || String(item.quantidade ?? '').trim())) {
+      falhar('Informe uma quantidade positiva e uma unidade válida na linha ' + (i + 1) + '.');
+    }
+    return { nome, chave, grupo, ...medida,
+      valor_cents: valorMonetario(item.valor, 'o valor da linha ' + (i + 1), { aceitaZero: true }) };
   });
   return transacao(() => {
     if (!repo.substituirItensDaDespesa(id, versao, itens)) {
@@ -227,6 +237,111 @@ function paginaDaConsulta(valor) {
   return pagina;
 }
 
+function contasDoExtrato() {
+  return repo.listarContasBancarias(tenancy.entidadeAtual()).filter(c => {
+    const nome = chaveProduto(c.nome + ' ' + c.banco);
+    return c.moeda === 'BRL' && c.conta_id &&
+      (/\bc6(?:\b|bank)|\bmercado\s*pago\b/.test(nome) || /^mp$/.test(chaveProduto(c.banco)));
+  });
+}
+
+function loteConfereComSaida(loteId, contaBancoId, valor) {
+  const lote = repo.lotePorId(loteId);
+  if (!lote || lote.entidade_id !== tenancy.entidadeAtual() || lote.status !== 'contabilizado' ||
+      lote.estorno_de || lote.total_cents !== valor) return false;
+  const linhas = repo.linhasDoLote(loteId);
+  const creditosBanco = linhas.reduce((soma, l) => soma + (l.conta_id === contaBancoId ? l.credito_cents : 0), 0);
+  const debitosDespesa = linhas.reduce((soma, l) => soma + (l.natureza === 'despesa' ? l.debito_cents : 0), 0);
+  return creditosBanco === valor && debitosDespesa === valor;
+}
+
+function candidatosDoCupom(despesa, dados) {
+  const fixo = !!despesa.lote_id;
+  const classe = fixo ? null : dadosDespesa(dados, despesa);
+  const data = fixo ? despesa.data : classe.data;
+  const valor = fixo ? despesa.valor_base_cents
+    : classe.moeda === 'BRL' ? classe.valorOriginal : valorMonetario(dados.valorBRL, 'o valor em reais do extrato');
+  const contas = contasDoExtrato();
+  if (!valor || !contas.length) return { valor, classe, temContas: !!contas.length, saidas: [] };
+
+  const porId = new Map(contas.map(conta => [conta.id, conta]));
+  const saidas = repo.saidasParaCupom({ valor, data }).filter(t => {
+    const conta = porId.get(t.conta_bancaria_id);
+    if (!conta) return false;
+    if (fixo && t.lote_id && t.lote_id !== despesa.lote_id) return false;
+    const loteId = despesa.lote_id || t.lote_id;
+    return !loteId || loteConfereComSaida(loteId, conta.conta_id, valor);
+  }).slice(0, 50).map(t => {
+    const conta = porId.get(t.conta_bancaria_id);
+    return { id: t.id, data: t.data, descricao: t.descricao, contraparte: t.contraparte_nome,
+      valor_cents: -t.valor_cents, banco: conta.nome, contaBancoId: conta.conta_id, lote_id: t.lote_id };
+  });
+  return { valor, classe, saidas, temContas: true };
+}
+
+function sugerirConciliacao(id, dados) {
+  const despesa = despesaAtiva(id);
+  if (despesa.transacao_banco_id) falhar('Este comprovante já está conciliado.', 409);
+  const { saidas, temContas } = candidatosDoCupom(despesa, dados);
+  const contas = contasDaTriagem().despesas;
+  return { temContas, contas, saidas: saidas.map(t => ({
+    id: t.id, banco: t.banco, data: t.data, descricao: t.descricao, contraparte: t.contraparte,
+    valor_cents: t.valor_cents, precisaConta: !despesa.lote_id && !t.lote_id,
+  })) };
+}
+
+function conciliarCupom(id, dados, tenant) {
+  const despesa = despesaAtiva(id);
+  const transacaoId = texto(dados.transacaoId, 80, 'a movimentação do extrato');
+  if (despesa.transacao_banco_id === transacaoId) return despesa;
+  if (despesa.transacao_banco_id || repo.despesaDoExtrato(transacaoId)) {
+    falhar('O comprovante ou a movimentação já está vinculado a outra conciliação.', 409);
+  }
+  const { valor, classe, saidas } = candidatosDoCupom(despesa, dados);
+  const saida = saidas.find(t => t.id === transacaoId);
+  if (!saida) falhar('A saída selecionada não está mais disponível ou não confere com o comprovante.', 409);
+  const loteExistente = despesa.lote_id || saida.lote_id;
+  const vincular = lote => {
+    if (!despesa.lote_id && repo.confirmarDespesaCapturada(id, lote.id, valor, classe).changes !== 1) {
+      falhar('A despesa mudou. Reabra a triagem para conferir.', 409);
+    }
+    if (!saida.lote_id && repo.marcarSaidaConciliada(saida.id, lote.id).changes !== 1) {
+      falhar('A movimentação mudou. Atualize as sugestões de conciliação.', 409);
+    }
+    if (repo.vincularCupomAoExtrato(id, saida.id, lote.id).changes !== 1) {
+      falhar('O comprovante mudou. Atualize a triagem para conferir.', 409);
+    }
+    auditoria.registrar('despesa.conciliar_extrato', {
+      objetoTipo: 'despesa', objetoId: id,
+      detalhe: { transacaoId: saida.id, loteId: lote.id, valor_cents: valor, banco: saida.banco, lote_existente: !!loteExistente },
+    });
+  };
+
+  if (loteExistente) {
+    transacao(() => vincular(repo.lotePorId(loteExistente)));
+  } else {
+    entitlements.exigir(tenant, 'razao', { medida: 'lancamentos_mes' });
+    if (!contasDaTriagem().despesas.some(c => c.id === dados.contaId)) {
+      falhar('Selecione a conta contábil da despesa.');
+    }
+    const memo = classe.nome + ' · ' + classe.local;
+    const refBanco = { refTipo: 'transacao_banco', refId: saida.id };
+    const refCupom = { refTipo: 'despesa_capturada', refId: despesa.id };
+    const r = ledger.lancar({
+      data: saida.data, memo, origem: 'banco', origemRef: saida.id,
+      idempotencia: 'cupom-extrato:' + saida.id,
+      linhas: [
+        { ...refBanco, contaId: saida.contaBancoId, creditoCents: valor, memo: saida.descricao },
+        { ...refCupom, contaId: dados.contaId, debitoCents: valor },
+      ],
+    }, vincular);
+    if (r.duplicado && repo.despesaCapturada(id).transacao_banco_id !== saida.id) {
+      falhar('Já existe um lançamento com esta movimentação. Confira o razão.', 409);
+    }
+  }
+  return repo.despesaCapturada(id);
+}
+
 function relatorioMensal(query) {
   const mes = typeof query.mes === 'string' ? query.mes : '';
   if (!/^\d{4}-(0[1-9]|1[0-2])$/.test(mes) || mes.startsWith('0000')) falhar('Escolha o mês do relatório.');
@@ -235,6 +350,17 @@ function relatorioMensal(query) {
   const produto = typeof query.produto === 'string' ? chaveProduto(query.produto.slice(0, 160)) : '';
   return repo.relatorioDespesasCapturadas({ inicio: mes + '-01', fim: mes + '-31', tipo, local, produto,
     detalhado: query.lista === 'itens', pagina: paginaDaConsulta(query.pagina) });
+}
+
+function variacaoDePrecos(query) {
+  const validarMes = v => typeof v === 'string' && /^\d{4}-(0[1-9]|1[0-2])$/.test(v) && !v.startsWith('0000');
+  const { inicio, fim } = query;
+  if (!validarMes(inicio) || !validarMes(fim) || inicio > fim) falhar('Escolha o mês-base e um mês final igual ou posterior.');
+  const amostras = repo.amostrasCesta({ desde: inicio + '-01', ate: fim + '-31' });
+  const grupo = typeof query.grupo === 'string' ? chaveProduto(query.grupo.slice(0, 80)) : '';
+  const produto = typeof query.produto === 'string' ? chaveProduto(query.produto.slice(0, 160)) : '';
+  const grupos = [...new Set(amostras.map(a => a.grupo))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
+  return { ...calcularCesta(amostras, inicio, fim, { grupo, produto }), grupos };
 }
 
 function registrarRotasDespesas(app, rota) {
@@ -250,6 +376,7 @@ function registrarRotasDespesas(app, rota) {
     const despesas = repo.listarDespesasCapturadas(req.query.estado, paginaDaConsulta(req.query.pagina));
     return { despesas: despesas.slice(0, 30), temMais: despesas.length > 30 };
   }, leitura));
+  app.get(BASE + '/cesta', privar, ...rota(req => variacaoDePrecos(req.query), leitura));
   app.get(BASE + '/relatorio', privar, ...rota(req => relatorioMensal(req.query), leitura));
   app.post(BASE, privar, ...rota(req => ({ despesa: registrar(req.body || {}) }), { ...envio, json: 'comprovante' }));
   app.post(BASE + '/cupom', privar, ...rota(req => ({ despesa: registrar(req.body || {}, true) }), { ...envio, json: 'comprovante' }));
@@ -258,13 +385,18 @@ function registrarRotasDespesas(app, rota) {
     res.set('X-Content-Type-Options', 'nosniff');
     res.attachment(arquivo.nome).type(arquivo.mime).send(Buffer.from(arquivo.dados));
   }, leitura));
+  const conciliacao = { ...envio, modulo: 'bancos' };
+  app.post(BASE + '/:id/extrato/sugestoes', privar, ...rota(req => sugerirConciliacao(req.params.id, req.body || {}), conciliacao));
+  app.post(BASE + '/:id/extrato/conciliar', privar, ...rota(req => ({
+    despesa: conciliarCupom(req.params.id, req.body || {}, req.tenant),
+  }), conciliacao));
   app.get(BASE + '/:id/itens', privar, ...rota(req => {
-    const despesa = despesaParaItens(req.params.id);
+    const despesa = despesaAtiva(req.params.id);
     return { despesa, itens: repo.itensDaDespesa(despesa.id) };
   }, leitura));
   app.post(BASE + '/:id/itens', privar, ...rota(req => salvarItens(req.params.id, req.body || {}), envio));
   app.post(BASE + '/:id/itens/sugerir', privar, ...rota(req => {
-    despesaParaItens(req.params.id);
+    despesaAtiva(req.params.id);
     return { itens: lerItensDoCupom(req.body?.ocr) };
   }, envio));
   for (const [caminho, acao] of [['classificar', ''], ['propaganda', 'propaganda'], ['eliminar', 'eliminada']]) {

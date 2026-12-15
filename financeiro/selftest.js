@@ -5731,7 +5731,10 @@ testeAsync('HTTP: itens por produto e relatório mensal preservam o lançamento 
     [['SALADA DE FRUTAS', 1499], ['BANANA PRATA', 600], ['BANANA PRATA', 250], ['BRINDE FIEL', 0]]);
   assert.strictEqual((await get(rota + '/itens', cookieB)).status, 404);
   const consulta = '/relatorio?mes=2026-12&tipo=' + categoria.id;
-  assert.deepStrictEqual((await get(consulta)).corpo.totais, [], 'cupom pendente apareceu no relatório');
+  await post(rota + '/classificar', { tipoId: categoria.id });
+  const pendenteNoMes = (await get(consulta)).corpo;
+  assert.deepStrictEqual(pendenteNoMes.totais, [{ moeda: 'BRL', valor_cents: 2349, quantidade: 1 }]);
+  assert.strictEqual(pendenteNoMes.registros[0].estado_contabil, 'pendente');
   const contas = (await get('/contas')).corpo;
   const aprovar = { contaId: contas.despesas[0].id, contrapartidaId: contas.contrapartidas[0].id,
     nome: 'Compras no Oba', local: 'Oba Hortifrut', tipoId: categoria.id };
@@ -5756,6 +5759,148 @@ testeAsync('HTTP: itens por produto e relatório mensal preservam o lançamento 
   assert.strictEqual((await get(consulta + '&lista=itens&produto=salada')).corpo.totais[0].valor_cents, 1450);
   assert.deepStrictEqual((await get(consulta, cookieB)).corpo.totais, []);
   assert.deepStrictEqual((await get(consulta.replace('2026-12', '2026-11'))).corpo.totais, []);
+});
+
+testeAsync('HTTP: comprovante e saídas de C6 ou Mercado Pago compartilham um lançamento', async () => {
+  const baseCupom = '/finance/api/despesas';
+  const post = (caminho, corpo, cookie = cookieA) => pedir('POST', caminho, { corpo, cookie });
+  const valor = '58,50';
+  const data = '2026-12-16';
+  const categoria = (await post(baseCupom + '/tipos', { nome: 'Conciliação de cupons' })).corpo.tipo;
+  const opcoes = (await pedir('GET', baseCupom + '/contas', { cookie: cookieA })).corpo;
+  const contaId = opcoes.despesas[0].id;
+  const registrar = async (nome) => {
+    const r = await post(baseCupom, {
+      nome, local: 'Loja conciliada', tipoId: categoria.id, data, moeda: 'BRL', valor,
+      chave: cryptoNode.randomUUID(), arquivo: { nome: 'cupom.png', base64: 'iVBORw0KGgo=' },
+    });
+    assert.strictEqual(r.status, 200, r.cru);
+    return baseCupom + '/' + r.corpo.despesa.id;
+  };
+  const bancosDoTeste = naA(() => ['C6 Bank', 'Mercado Pago'].map(nome => {
+    const conta = repo.criarConta({
+      entidadeId: empresaA.id, codigo: nome === 'C6 Bank' ? '1.1.1.951' : '1.1.1.952',
+      nome: nome + ' cupons', natureza: 'ativo', saldoNormal: 'devedora', subledger: 'bancos',
+    });
+    const cb = repo.criarContaBancaria({ entidadeId: empresaA.id, nome: nome + ' cupons', banco: nome, contaId: conta.id });
+    const t = repo.inserirTransacao({ entidadeId: empresaA.id, contaBancariaId: cb.id, data,
+      valorCents: -5850, descricao: 'Saída de teste', fingerprint: 'cupom-' + nome });
+    return { cb, t };
+  }));
+  const [c6, mp] = bancosDoTeste;
+  const pendente = await registrar('Compra C6');
+  const candidatas = await post(pendente + '/extrato/sugestoes', {});
+  assert.strictEqual(candidatas.status, 200, candidatas.cru);
+  assert.ok(candidatas.corpo.saidas.some(t => t.id === c6.t.id && t.precisaConta));
+  assert.ok(candidatas.corpo.saidas.some(t => t.id === mp.t.id && t.precisaConta));
+  assert.strictEqual((await post(pendente + '/extrato/sugestoes', {}, cookieB)).status, 404);
+  const conciliada = await post(pendente + '/extrato/conciliar', { transacaoId: c6.t.id, contaId });
+  assert.strictEqual(conciliada.status, 200, conciliada.cru);
+  const d = conciliada.corpo.despesa;
+  assert.strictEqual(d.transacao_banco_id, c6.t.id);
+  assert.strictEqual(naA(() => repo.transacao(c6.t.id)).lote_id, d.lote_id);
+  assert.strictEqual(naA(() => repo.lotePorId(d.lote_id)).total_cents, 5850);
+  assert.strictEqual((await post(pendente + '/extrato/conciliar', { transacaoId: c6.t.id })).corpo.despesa.lote_id, d.lote_id);
+
+  const salvo = await registrar('Compra Mercado Pago');
+  const original = await post(salvo + '/confirmar', { contaId, contrapartidaId: mp.cb.conta_id });
+  assert.strictEqual(original.status, 200, original.cru);
+  const vinculado = await post(salvo + '/extrato/conciliar', { transacaoId: mp.t.id });
+  assert.strictEqual(vinculado.status, 200, vinculado.cru);
+  assert.strictEqual(vinculado.corpo.despesa.lote_id, original.corpo.despesa.lote_id);
+  const outro = await registrar('Outro comprovante');
+  assert.strictEqual((await post(outro + '/extrato/conciliar', { transacaoId: mp.t.id, contaId })).status, 409);
+});
+
+testeAsync('HTTP: inflação da cesta usa preço por medida e quantidades fixas do mês-base', async () => {
+  const raiz = '/finance/api/despesas';
+  const post = (caminho, corpo) => pedir('POST', raiz + caminho, { corpo, cookie: cookieA });
+  const get = (caminho, cookie = cookieA) => pedir('GET', raiz + caminho, { cookie });
+  const categoria = (await post('/tipos', { nome: 'Cesta própria (teste)' })).corpo.tipo;
+  const contas = (await get('/contas')).corpo;
+  const aprovar = { contaId: contas.despesas[0].id, contrapartidaId: contas.contrapartidas[0].id };
+
+  async function registrar(data, valor, itens, confirmar = true) {
+    const captura = await post('', {
+      nome: 'Compras da cesta', tipoId: categoria.id, data, local: 'Mercado', moeda: 'BRL', valor,
+      chave: cryptoNode.randomUUID(),
+    });
+    assert.strictEqual(captura.status, 200, captura.cru);
+    const caminho = '/' + captura.corpo.despesa.id;
+    const r = await post(caminho + '/itens', { versao: 0, itens });
+    assert.strictEqual(r.status, 200, r.cru);
+    if (confirmar) {
+      const confirmada = await post(caminho + '/confirmar', aprovar);
+      assert.strictEqual(confirmada.status, 200, confirmada.cru);
+    }
+  }
+
+  await registrar('2026-01-10', '70,00', [
+    { nome: 'Salada de frutas', quantidade: '4', unidade: 'UN', grupo: 'Alimentação', valor: '40,00' },
+    { nome: 'Detergente 500 ml', quantidade: '500', unidade: 'ML', grupo: 'Limpeza', valor: '20,00' },
+    { nome: 'Sabão em pó', quantidade: '1', unidade: 'KG', grupo: 'Limpeza', valor: '10,00' },
+  ]);
+  await registrar('2026-02-11', '48,00', [
+    { nome: 'SALADA DE FRUTAS', quantidade: '1', unidade: 'UN', grupo: 'Alimentação', valor: '12,00' },
+    { nome: 'Detergente 500 ml', quantidade: '1', unidade: 'L', grupo: 'Limpeza', valor: '36,00' },
+  ]);
+  await registrar('2026-02-12', '300,00', [
+    { nome: 'Salada de frutas', grupo: 'Alimentação', valor: '300,00' },
+  ], false);
+  const consulta = '/cesta?inicio=2026-01&fim=2026-02';
+  const r = await get(consulta);
+  assert.strictEqual(r.status, 200, r.cru);
+  const fev = r.corpo.serie.filter(x => x.mes === '2026-02');
+  const geral = fev.find(x => x.nome === 'Cesta completa');
+  assert.deepStrictEqual([geral.comparados, geral.produtosBase, Math.round(geral.variacao)], [2, 3, 10]);
+  assert.strictEqual(Math.round(fev.find(x => x.nome === 'Alimentação').variacao), 20);
+  assert.strictEqual(Math.round(fev.find(x => x.nome === 'Limpeza').variacao), -10);
+  const f = await get(consulta + '&produto=salada');
+  const item = f.corpo.precos.find(x => x.mes === '2026-02');
+  assert.deepStrictEqual([item.unidade, item.precoBase, item.precoAtual, Math.round(item.variacao)], ['UN', 1000, 1200, 20]);
+  assert.deepStrictEqual((await get(consulta, cookieB)).corpo.precos, []);
+  assert.strictEqual((await get('/cesta?inicio=2026-02&fim=2026-01')).status, 400);
+});
+
+testeAsync('HTTP: gasto entra antes da contabilidade e acompanha correções sem duplicar a despesa', async () => {
+  const raiz = '/finance/api/despesas';
+  const post = (caminho, corpo) => pedir('POST', raiz + caminho, { corpo, cookie: cookieA });
+  const get = caminho => pedir('GET', raiz + caminho, { cookie: cookieA });
+  const tipoA = (await post('/tipos', { nome: 'Pendentes no relatório (teste)' })).corpo.tipo;
+  const tipoB = (await post('/tipos', { nome: 'Corrigidas no relatório (teste)' })).corpo.tipo;
+  const nova = await post('/cupom', { chave: cryptoNode.randomUUID(),
+    arquivo: { nome: 'cupom-ilegivel.png', base64: 'iVBORw0KGgo=' }, ocr: null });
+  assert.strictEqual(nova.status, 200, nova.cru);
+  const d = nova.corpo.despesa;
+  assert.ok(/^\d{4}-\d{2}-\d{2}$/.test(d.data_gasto));
+  const mesDoEnvio = d.data_gasto.slice(0, 7);
+  const caminho = '/' + d.id;
+  const mes = await get('/relatorio?mes=' + mesDoEnvio);
+  assert.strictEqual(mes.status, 200, mes.cru);
+  const incompleta = mes.corpo.registros.find(r => r.id === d.id);
+  assert.ok(incompleta);
+  assert.deepStrictEqual([incompleta.data, incompleta.valor_cents, incompleta.estado_contabil], ['', null, 'pendente']);
+
+  const preenchida = await post(caminho + '/classificar',
+    { nome: 'Gasto temporário', data: '2026-05-13', local: 'Local temporário', tipoId: tipoA.id, moeda: 'BRL', valor: '32,80' });
+  assert.strictEqual(preenchida.status, 200, preenchida.cru);
+  const listaA = '/relatorio?mes=2026-05&tipo=' + tipoA.id;
+  const antes = await get(listaA);
+  assert.deepStrictEqual(antes.corpo.totais, [{ moeda: 'BRL', valor_cents: 3280, quantidade: 1 }]);
+  assert.strictEqual(antes.corpo.registros[0].estado_contabil, 'pendente');
+
+  const contas = (await get('/contas')).corpo;
+  const confirmada = await post(caminho + '/confirmar', {
+    nome: 'Gasto corrigido', data: '2026-06-14', local: 'Local corrigido', tipoId: tipoB.id, moeda: 'BRL', valor: '33,90',
+    contaId: contas.despesas[0].id, contrapartidaId: contas.contrapartidas[0].id,
+  });
+  assert.strictEqual(confirmada.status, 200, confirmada.cru);
+  assert.strictEqual(confirmada.corpo.despesa.id, d.id);
+  assert.deepStrictEqual((await get(listaA)).corpo.totais, []);
+  const novaLista = await get('/relatorio?mes=2026-06&tipo=' + tipoB.id + '&local=Local%20corrigido');
+  assert.deepStrictEqual(novaLista.corpo.totais, [{ moeda: 'BRL', valor_cents: 3390, quantidade: 1 }]);
+  assert.deepStrictEqual(novaLista.corpo.registros.map(x => [x.id, x.nome, x.estado_contabil]),
+    [[d.id, 'Gasto corrigido', 'contabilizada']]);
 });
 
 testeAsync('HTTP: fecha o servidor', () => new Promise(r => servidor.close(r)));

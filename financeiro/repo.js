@@ -1264,9 +1264,10 @@ const gravarPastaDespesa = (tipo, nome, chave) => {
     WHERE tenant_id = :tenant AND entidade_id = :ent AND tipo_id = :tipo AND nome_chave = :chave`, dados);
 };
 
+const DATA_GASTO = "COALESCE(NULLIF(d.data, ''), date(d.criado_em, '-3 hours'))";
 const CAMPOS_DESPESA = `d.id, d.nome, d.tipo_id, t.nome AS tipo, p.nome AS pasta,
-  d.pasta_id, d.destino, d.leitura, d.itens_versao, d.data, d.local, d.moeda, d.valor_cents,
-  d.arquivo_nome, d.criado_em, d.lote_id, d.confirmado_em, d.valor_base_cents,
+  d.pasta_id, d.destino, d.leitura, d.itens_versao, d.data, ${DATA_GASTO} AS data_gasto, d.local, d.moeda, d.valor_cents,
+  d.arquivo_nome, d.criado_em, d.lote_id, d.confirmado_em, d.valor_base_cents, d.transacao_banco_id,
   (SELECT COUNT(*) FROM fin_despesa_itens i WHERE i.tenant_id = d.tenant_id
     AND i.entidade_id = d.entidade_id AND i.despesa_id = d.id) AS quantidade_itens`;
 const FILTRO_DESPESA = `FROM fin_despesas_capturadas d LEFT JOIN fin_despesa_tipos t
@@ -1313,7 +1314,7 @@ const eliminarDespesaCapturada = (id) => exec(
   { id, ent: tenancy.entidadeAtual() });
 
 const itensDaDespesa = (id) => q(
-  `SELECT id, nome, valor_cents FROM fin_despesa_itens
+  `SELECT id, nome, valor_cents, quantidade_mil, unidade, grupo FROM fin_despesa_itens
      WHERE tenant_id = :tenant AND entidade_id = :ent AND despesa_id = :id ORDER BY ordem`,
   { id, ent: tenancy.entidadeAtual() });
 
@@ -1324,9 +1325,11 @@ function substituirItensDaDespesa(id, versao, itens) {
   if (alterada.changes !== 1) return false;
   apagarItensDaDespesa(id);
   itens.forEach((item, ordem) => exec(
-    `INSERT INTO fin_despesa_itens (id, tenant_id, entidade_id, despesa_id, ordem, nome, nome_chave, valor_cents, criado_em, criado_por)
-     VALUES (:item, :tenant, :ent, :id, :ordem, :nome, :chave, :valor_cents, :agora, :ator)`,
-    { ...escopo, ...item, ordem, item: novoId(), agora: nowISO(), ator: tenancy.userAtual() }
+    `INSERT INTO fin_despesa_itens (id, tenant_id, entidade_id, despesa_id, ordem, nome, nome_chave, valor_cents,
+      quantidade_mil, unidade, grupo, criado_em, criado_por)
+     VALUES (:item, :tenant, :ent, :id, :ordem, :nome, :chave, :valor_cents, :quantidade, :unidade, :grupo, :agora, :ator)`,
+    { ...escopo, ...item, quantidade: item.quantidade_mil ?? null, unidade: item.unidade || '',
+      grupo: item.grupo || '', ordem, item: novoId(), agora: nowISO(), ator: tenancy.userAtual() }
   ));
   return true;
 }
@@ -1337,30 +1340,81 @@ const apagarItensDaDespesa = (id) => exec(
 
 function relatorioDespesasCapturadas({ inicio, fim, tipo, local, produto, detalhado, pagina }) {
   const vinculo = `FROM fin_despesas_capturadas d
-    JOIN fin_lotes l ON l.id = d.lote_id AND l.tenant_id = d.tenant_id AND l.entidade_id = d.entidade_id
+    LEFT JOIN fin_lotes l ON l.id = d.lote_id AND l.tenant_id = d.tenant_id AND l.entidade_id = d.entidade_id
     LEFT JOIN fin_despesa_tipos t ON t.id = d.tipo_id AND t.tenant_id = d.tenant_id AND t.entidade_id = d.entidade_id
     ${detalhado ? `JOIN fin_despesa_itens i ON i.despesa_id = d.id AND i.tenant_id = d.tenant_id AND i.entidade_id = d.entidade_id` : ''}`;
   const mes = `d.tenant_id = :tenant AND d.entidade_id = :ent AND
-    d.lote_id IS NOT NULL AND d.data >= :inicio AND d.data <= :fim AND l.status = 'contabilizado'`;
+    d.destino = '' AND ${DATA_GASTO} BETWEEN :inicio AND :fim`;
   const sql = `${vinculo} WHERE ${mes}
     ${tipo ? 'AND d.tipo_id = :tipo' : ''}
     ${local ? 'AND d.local = :local COLLATE NOCASE' : ''}
     ${detalhado && produto ? 'AND instr(i.nome_chave, :produto) > 0' : ''}`;
   const bind = { inicio, fim, tipo, local, produto, ent: tenancy.entidadeAtual(), offset: pagina * 30 };
-  const colunas = 'd.id, d.nome, d.data, d.local, d.moeda, d.valor_cents, d.arquivo_nome, t.nome AS tipo';
+  const colunas = `d.id, d.nome, d.data, ${DATA_GASTO} AS data_gasto, d.local, d.moeda, d.valor_cents,
+    d.arquivo_nome, d.lote_id, t.nome AS tipo,
+    CASE WHEN l.status = 'estornado' THEN 'estornada' WHEN l.status = 'contabilizado' THEN 'contabilizada'
+      ELSE 'pendente' END AS estado_contabil`;
   const produtos = detalhado ? ', i.nome AS produto, i.valor_cents AS produto_cents' : '';
   const ordem = detalhado ? ', i.ordem' : '';
   const registros = q(`SELECT ${colunas}${produtos} ${sql}
-    ORDER BY d.data DESC, d.id DESC${ordem} LIMIT 31 OFFSET :offset`, bind);
-  const totais = q(`SELECT d.moeda, SUM(${detalhado ? 'i.valor_cents' : 'd.valor_cents'}) AS valor_cents, COUNT(*) AS quantidade
-    ${sql} GROUP BY d.moeda ORDER BY d.moeda`, bind);
+    ORDER BY data_gasto DESC, d.criado_em DESC, d.id DESC${ordem} LIMIT 31 OFFSET :offset`, bind);
+  const campoValor = detalhado ? 'i.valor_cents' : 'd.valor_cents';
+  const totais = q(`SELECT d.moeda, SUM(${campoValor}) AS valor_cents, COUNT(*) AS quantidade
+    ${sql} AND d.moeda IN ('BRL','USD') AND ${campoValor} IS NOT NULL GROUP BY d.moeda ORDER BY d.moeda`, bind);
   const locais = q(`SELECT DISTINCT d.local AS nome FROM fin_despesas_capturadas d
-    JOIN fin_lotes l ON l.id = d.lote_id AND l.tenant_id = d.tenant_id AND l.entidade_id = d.entidade_id
     WHERE ${mes} AND d.local <> '' ORDER BY d.local COLLATE NOCASE`, bind).map(l => l.nome);
   return { registros: registros.slice(0, 30), temMais: registros.length > 30, totais, locais };
 }
 
+const saidasParaCupom = ({ valor, data }) => q(
+  `SELECT t.id, t.conta_bancaria_id, t.data, t.valor_cents, t.descricao, t.contraparte_nome, t.lote_id
+   FROM fin_transacoes_banco t LEFT JOIN fin_despesas_capturadas d
+     ON d.transacao_banco_id = t.id AND d.tenant_id = t.tenant_id AND d.entidade_id = t.entidade_id
+   WHERE t.tenant_id = :tenant AND t.entidade_id = :ent AND t.valor_cents = :valor
+     AND t.data BETWEEN date(:data, '-10 days') AND date(:data, '+10 days')
+     AND ((t.status IN ('nova', 'sugerida') AND t.lote_id = '') OR (t.status = 'conciliada' AND t.lote_id <> ''))
+     AND d.id IS NULL
+   ORDER BY ABS(julianday(t.data) - julianday(:data)), t.data DESC, t.id`,
+  { ent: tenancy.entidadeAtual(), valor: -valor, data });
+
+const despesaDoExtrato = (transacaoId) => um(
+  `SELECT id FROM fin_despesas_capturadas WHERE tenant_id = :tenant AND entidade_id = :ent AND transacao_banco_id = :id`,
+  { ent: tenancy.entidadeAtual(), id: transacaoId });
+
+const vincularCupomAoExtrato = (id, transacaoId, lote) => exec(
+  `UPDATE fin_despesas_capturadas SET transacao_banco_id = :transacaoId
+     WHERE tenant_id = :tenant AND entidade_id = :ent AND id = :id
+       AND destino = '' AND lote_id = :lote AND transacao_banco_id IS NULL`,
+  { ent: tenancy.entidadeAtual(), id, transacaoId, lote });
+
+const marcarSaidaConciliada = (id, lote) => exec(
+  `UPDATE fin_transacoes_banco SET status = 'conciliada', lote_id = :lote, atualizado_em = :agora
+   WHERE tenant_id = :tenant AND entidade_id = :ent AND id = :id AND lote_id = ''
+     AND status IN ('nova', 'sugerida')`,
+  { ent: tenancy.entidadeAtual(), id, lote, agora: nowISO() });
+
+const amostrasCesta = ({ desde, ate }) => q(
+  `WITH grupos_produto AS (
+    SELECT i.nome_chave, MIN(i.grupo) AS grupo FROM fin_despesa_itens i
+    JOIN fin_despesas_capturadas d ON d.id = i.despesa_id AND d.tenant_id = i.tenant_id AND d.entidade_id = i.entidade_id
+    WHERE i.tenant_id = :tenant AND i.entidade_id = :ent AND d.destino = '' AND i.grupo <> ''
+    GROUP BY i.nome_chave HAVING COUNT(DISTINCT i.grupo COLLATE NOCASE) = 1
+  )
+  SELECT SUBSTR(d.data, 1, 7) AS mes, COALESCE(NULLIF(i.grupo, ''), g.grupo, t.nome, 'Sem grupo') AS grupo,
+          MIN(i.nome) AS nome, i.nome_chave, i.unidade, d.moeda,
+          SUM(i.valor_cents) AS valor_cents, SUM(i.quantidade_mil) AS quantidade_mil
+   FROM fin_despesa_itens i
+   JOIN fin_despesas_capturadas d ON d.id = i.despesa_id AND d.tenant_id = i.tenant_id AND d.entidade_id = i.entidade_id
+   LEFT JOIN fin_despesa_tipos t ON t.id = d.tipo_id AND t.tenant_id = d.tenant_id AND t.entidade_id = d.entidade_id
+   LEFT JOIN grupos_produto g ON g.nome_chave = i.nome_chave
+   WHERE i.tenant_id = :tenant AND i.entidade_id = :ent AND i.quantidade_mil > 0 AND i.unidade <> ''
+     AND d.destino = '' AND d.moeda IN ('BRL','USD') AND d.data BETWEEN :desde AND :ate
+   GROUP BY mes, COALESCE(NULLIF(i.grupo, ''), g.grupo, t.nome, 'Sem grupo'), i.nome_chave, i.unidade, d.moeda`,
+  { desde, ate, ent: tenancy.entidadeAtual() });
+
 module.exports = {
+  amostrasCesta,
+  saidasParaCupom, despesaDoExtrato, vincularCupomAoExtrato, marcarSaidaConciliada,
   itensDaDespesa, substituirItensDaDespesa, apagarItensDaDespesa, relatorioDespesasCapturadas,
   locaisDespesa, gravarLocalDespesa, tiposDespesa, gravarTipoDespesa, pastasDespesa, gravarPastaDespesa,
   classificarDespesaCapturada, eliminarDespesaCapturada, listarDespesasCapturadas, despesaCapturada, despesaPorEnvio,

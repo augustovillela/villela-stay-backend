@@ -6,7 +6,7 @@ No Galaxy, abra a página em Chrome ou Samsung Internet e use **Instalar** ou
 **Adicionar à tela inicial** no menu do navegador. A captura e o envio usam
 uma conexão com o Finance.
 
-A despesa enviada fica pendente até ser processada. O cadastro guarda o nome,
+A despesa enviada aparece em **Gastos mensais** como pendente de triagem até ser processada. O cadastro guarda o nome,
 a data, o local, a categoria, a moeda e o valor original em centavos. Categorias
 são compartilhadas na empresa. Cada pasta pertence à categoria em que foi criada.
 O comprovante é opcional e aceita foto ou PDF de até 8 MB. Apenas usuários
@@ -56,8 +56,41 @@ linhas ilegíveis e merece revisão.
 Para um comprovante que já estava no sistema, abra **Itens do cupom** e
 escolha **Ler itens da foto**. Revise a sugestão antes de salvá-la.
 
-Em **Gastos mensais**, a **Lista geral** soma as despesas contabilizadas pelo
-aplicativo pelo mês da compra. A **Lista detalhada** soma as linhas de produto
-registradas nessas despesas. É possível filtrar por categoria, estabelecimento
+Em **Gastos mensais**, as despesas pendentes e contabilizadas aparecem no mês
+da compra. Enquanto a data do cupom estiver pendente, vale o mês do envio.
+A **Lista geral** soma os valores com moeda informada e a **Lista detalhada**
+soma as linhas de produto registradas. As correções feitas na triagem atualizam
+o mesmo registro, inclusive quando a alteração de data muda o mês. É possível filtrar por categoria, estabelecimento
 e parte do nome do produto. Os valores originais de reais e dólares aparecem
 separados. Cupons sem itens registrados aparecem somente na lista geral.
+
+## Conciliar cupom com o extrato
+
+Na triagem, **Conciliar com extrato** procura saídas já importadas de contas
+ativas em reais do C6 e do Mercado Pago, pelo valor e por uma janela de dez
+dias em torno da data do comprovante. Em um cupom em USD o usuário informa
+o valor em reais que saiu da conta. A sugestão só vira vínculo depois que
+o usuário escolhe e confirma a movimentação.
+
+Quando existe um lote contábil compatível, a conciliação usa esse lote.
+Para uma saída que ainda não entrou no razão, é preciso escolher a conta
+contábil da despesa. O vínculo da saída e do cupom faz parte da gravação
+do lote. Uma movimentação pode vincular um único comprovante. Se tanto a
+saída quanto o cupom já tiverem lotes diferentes, o aplicativo exige revisar
+os lançamentos existentes antes de associá-los.
+
+## Variação de preços da cesta
+
+Os itens do cupom podem ter quantidade, unidade e grupo do produto.
+Gramas e mililitros são comparados em quilos e litros. Os grupos vêm da
+categoria do cupom quando o produto ainda não tem um grupo consistente.
+A identificação usa o nome normalizado do produto, a unidade e a moeda.
+Vale revisar marcas e tamanhos no nome do item para manter comparações
+entre os mesmos produtos.
+
+Escolha um mês-base e um mês final. O painel calcula o preço médio pago
+por medida em cada mês e compara produtos e grupos com o mês-base. A
+variação da cesta usa as quantidades compradas no mês-base e informa a
+cobertura dos produtos comparáveis em cada mês. Itens sem medida ou sem
+observação em ambos os meses ficam fora do cálculo de variação. As
+despesas ativas com data do cupom, medida e moeda abastecem o painel e as moedas ficam separadas.
