@@ -170,7 +170,6 @@
     $('anexo-atual').hidden = !arquivo;
     $('nome-arquivo').textContent = arquivo?.name || '';
     $('enviar-cupom').disabled = !arquivo || estado.enviando;
-    $('enviar-cupom').textContent = arquivoPDF(arquivo) ? 'Enviar comprovante à triagem' : 'Ler e enviar à triagem';
     $('arquivo').value = $('camera').value = '';
   }
 
@@ -218,7 +217,7 @@
     if (estado.enviando || !estado.arquivo) return;
     bloquearEnvio(true);
     const arquivo = estado.arquivo;
-    mensagem(arquivoPDF(arquivo) ? 'Preparando o comprovante…' : 'Lendo o comprovante…');
+    mensagem('Lendo o comprovante…');
     try {
       estado.chave ||= crypto.randomUUID();
       const anexo = await codificarArquivo(arquivo);
@@ -406,7 +405,7 @@
   function itemDaTriagem(d) {
     const item = criar('article', '', 'item');
     const detalhes = criar('div', '');
-    detalhes.append(criar('strong', d.nome || 'Comprovante sem nome'));
+    detalhes.append(criar('strong', d.nome || d.arquivo_nome || 'Comprovante sem nome'));
     const info = [d.local !== d.nome && d.local, d.tipo, d.pasta, dataBR(d.data)].filter(Boolean).join(' · ');
     if (info) detalhes.append(criar('p', info, 'ajuda'));
     if (d.leitura !== 'manual' && !d.destino && !d.lote_id) {
@@ -496,6 +495,12 @@
     salvar.onclick = () => agirNaTriagem(triagem, d.id, 'classificar', 'Classificação salva.');
     botoes.append(processar, eliminar, propaganda, salvar);
     if (d.arquivo_nome) botoes.append(botaoConciliar(d, triagem));
+    if (d.arquivo_mime === 'application/pdf' && d.leitura === 'ilegivel') {
+      const reler = criar('button', 'Ler dados do PDF');
+      reler.type = 'button';
+      reler.onclick = () => relerNaTriagem(triagem, d.id, reler);
+      botoes.append(reler);
+    }
     triagem.append(nomeLabel, campoDeTriagem('Local da despesa', local, () => abrirLocal(local)), data, valores, campos, botoes);
     return triagem;
   }
@@ -527,6 +532,21 @@
       caixa.append(mais);
     }
     return caixa;
+  }
+
+  async function relerNaTriagem(formulario, id, botao) {
+    if (botao.disabled) return;
+    const empresa = estado.empresa;
+    const campos = [...formulario.elements].filter(c => !c.disabled);
+    campos.forEach(c => { c.disabled = true; });
+    mensagem('Lendo o PDF…');
+    try {
+      const { despesa } = await api('/despesas/' + encodeURIComponent(id) + '/reler-pdf', {});
+      if (empresa !== estado.empresa || estado.tela !== 'triagem' || !formulario.isConnected) return;
+      formulario.closest('article').replaceWith(itemDaTriagem(despesa));
+      mensagem('Dados do PDF atualizados em Gastos mensais. Confira a despesa na triagem.');
+    } catch (e) { mensagem(e.message, true); }
+    finally { campos.forEach(c => { c.disabled = false; }); }
   }
 
   async function agirNaTriagem(formulario, id, acao, sucesso) {
@@ -956,6 +976,7 @@
     $('itens-comprovante').replaceChildren(linksComprovante(despesa));
     $('grupos-itens').replaceChildren(...estado.tipos.map(t => new Option(t.nome)));
     $('ler-itens').hidden = !estado.podeLancar || !despesa.arquivo_nome;
+    $('ler-itens').textContent = despesa.arquivo_mime === 'application/pdf' ? 'Ler itens do PDF' : 'Ler itens da foto';
     $('adicionar-item').hidden = !estado.podeLancar;
     formItens.querySelector('[type="submit"]').hidden = !estado.podeLancar;
     formItens.elements.desconto.readOnly = !estado.podeLancar;
@@ -1048,26 +1069,16 @@
 
   $('ler-itens').addEventListener('click', async () => {
     const atual = editorItens;
-    if ($('linhas-itens').childElementCount && !window.confirm('Substituir os itens e ajustes que estão na tela pelas sugestões da foto?')) return;
+    if ($('linhas-itens').childElementCount && !window.confirm('Substituir os itens e ajustes que estão na tela pelas sugestões do comprovante?')) return;
     const botao = $('ler-itens');
     botao.disabled = true;
     const salvar = formItens.querySelector('[type="submit"]');
     salvar.disabled = true;
     erroForm(formItens);
-    $('soma-itens').textContent = 'Lendo a foto…';
+    $('soma-itens').textContent = 'Lendo o comprovante…';
     try {
       const id = encodeURIComponent(atual.despesa.id);
-      const resposta = await fetch('/finance/api/despesas/' + id + '/arquivo', {
-        headers: { 'X-Empresa': estado.empresa }, credentials: 'same-origin', cache: 'no-store',
-      });
-      if (!resposta.ok) throw new Error('Não foi possível abrir o comprovante.');
-      const ocr = await LeituraDeCupom.ler(await resposta.blob(), {
-        detalhar: true,
-        progresso: (parte, total) => {
-          if (atual === editorItens && $('itens-cupom').open) $('soma-itens').textContent = 'Lendo parte ' + parte + ' de ' + total + ' da foto…';
-        },
-      });
-      if (!ocr) throw new Error('A foto não pôde ser lida. Você pode adicionar os itens manualmente.');
+      const ocr = atual.despesa.arquivo_mime === 'application/pdf' ? null : await lerFotoDosItens(id, atual);
       const { itens, ajustes } = await api('/despesas/' + id + '/itens/sugerir', { ocr });
       if (atual !== editorItens || !$('itens-cupom').open) return;
       if (!itens.length) throw new Error('Nenhum item foi identificado. Você pode adicioná-los manualmente.');
@@ -1080,6 +1091,21 @@
       salvar.disabled = false;
     }
   });
+
+  async function lerFotoDosItens(id, atual) {
+    const resposta = await fetch('/finance/api/despesas/' + id + '/arquivo', {
+      headers: { 'X-Empresa': estado.empresa }, credentials: 'same-origin', cache: 'no-store',
+    });
+    if (!resposta.ok) throw new Error('Não foi possível abrir o comprovante.');
+    const ocr = await LeituraDeCupom.ler(await resposta.blob(), {
+      detalhar: true,
+      progresso: (parte, total) => {
+        if (atual === editorItens && $('itens-cupom').open) $('soma-itens').textContent = 'Lendo parte ' + parte + ' de ' + total + ' da foto…';
+      },
+    });
+    if (!ocr) throw new Error('A foto não pôde ser lida. Você pode adicionar os itens manualmente.');
+    return ocr;
+  }
 
   formItens.addEventListener('submit', ev => {
     ev.preventDefault();

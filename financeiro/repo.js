@@ -1267,7 +1267,7 @@ const gravarPastaDespesa = (tipo, nome, chave) => {
 const DATA_GASTO = "COALESCE(NULLIF(d.data, ''), date(d.criado_em, '-3 hours'))";
 const CAMPOS_DESPESA = `d.id, d.nome, d.tipo_id, t.nome AS tipo, p.nome AS pasta,
   d.pasta_id, d.destino, d.leitura, d.itens_versao, d.desconto_cents, d.acrescimo_cents, d.data, ${DATA_GASTO} AS data_gasto, d.local, d.moeda, d.valor_cents,
-  d.arquivo_nome, d.criado_em, d.lote_id, d.confirmado_em, d.valor_base_cents, d.transacao_banco_id,
+  d.arquivo_nome, d.arquivo_mime, d.criado_em, d.lote_id, d.confirmado_em, d.valor_base_cents, d.transacao_banco_id,
   (SELECT COUNT(*) FROM fin_despesa_itens i WHERE i.tenant_id = d.tenant_id
     AND i.entidade_id = d.entidade_id AND i.despesa_id = d.id) AS quantidade_itens`;
 const FILTRO_DESPESA = `FROM fin_despesas_capturadas d LEFT JOIN fin_despesa_tipos t
@@ -1308,6 +1308,13 @@ const classificarDespesaCapturada = (id, classe, destino) => exec(
      data = :data, local = :local, moeda = :moeda, valor_cents = :valorOriginal
      WHERE tenant_id = :tenant AND entidade_id = :ent AND id = :id AND lote_id IS NULL AND destino = ''`,
   { id, ...classe, destino, ent: tenancy.entidadeAtual() });
+const completarLeituraDespesa = (id, dados) => exec(
+  `UPDATE fin_despesas_capturadas SET
+     nome = COALESCE(NULLIF(nome, ''), :nome), local = COALESCE(NULLIF(local, ''), :local),
+     data = COALESCE(NULLIF(data, ''), :data), moeda = COALESCE(NULLIF(moeda, ''), :moeda),
+     valor_cents = COALESCE(valor_cents, :valor), tipo_id = COALESCE(tipo_id, :tipo), leitura = :leitura
+     WHERE tenant_id = :tenant AND entidade_id = :ent AND id = :id AND lote_id IS NULL AND destino = ''`,
+  { id, ...dados, ent: tenancy.entidadeAtual() });
 const eliminarDespesaCapturada = (id) => exec(
   `UPDATE fin_despesas_capturadas SET destino = 'eliminada', arquivo = NULL, arquivo_nome = '', arquivo_mime = ''
      WHERE tenant_id = :tenant AND entidade_id = :ent AND id = :id AND lote_id IS NULL AND destino = ''`,
@@ -1439,7 +1446,7 @@ module.exports = {
   itensDaDespesa, substituirItensDaDespesa, apagarItensDaDespesa, relatorioDespesasCapturadas,
   locaisDespesa, gravarLocalDespesa, tiposDespesa, gravarTipoDespesa, pastasDespesa, gravarPastaDespesa,
   classificarDespesaCapturada, eliminarDespesaCapturada, listarDespesasCapturadas, despesaCapturada, despesaPorEnvio,
-  arquivoDespesa, gravarDespesaCapturada, confirmarDespesaCapturada,
+  arquivoDespesa, gravarDespesaCapturada, confirmarDespesaCapturada, completarLeituraDespesa,
   q, um, exec, qPlataforma, umPlataforma, execPlataforma, verificarSql,
   criarTenant, tenantPorId, tenantPorSlug, listarTenants, atualizarTenant,
   listarPlanos, planoPorSlug, planoPorId, upsertPlano, atualizarPrecoPlano, atualizarPrecoAnualPlano, ciclosVigentes,

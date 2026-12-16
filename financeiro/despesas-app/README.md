@@ -34,7 +34,7 @@ usando a sugestão lida como ponto de partida.
 
 A leitura roda no navegador com Tesseract.js e um modelo em português servido
 pelo próprio Finance. As fotos e os dados não são enviados a um serviço externo
-de OCR. PDFs anexados seguem para revisão manual. Alguns formatos de imagem,
+de OCR. O Finance extrai o texto dos PDFs digitais, incluindo a tabela de itens da NFC-e. PDFs escaneados sem texto seguem para revisão manual. Alguns formatos de imagem,
 como HEIC, dependem de o navegador conseguir abrir a foto. Veja o registro da
 [decisão técnica](OCR.md).
 
@@ -56,7 +56,7 @@ a soma dos itens e o total do cupom pode apontar descontos, acréscimos ou
 linhas ilegíveis e merece revisão.
 
 Para um comprovante que já estava no sistema, abra **Itens do cupom** e
-escolha **Ler itens da foto**. Fotos compridas são lidas em partes sobrepostas.
+escolha **Ler itens da foto** ou **Ler itens do PDF**. PDFs enviados antes da leitura automática podem ser recuperados com **Ler dados do PDF** na triagem. Fotos compridas são lidas em partes sobrepostas.
 Revise os nomes e valores identificados antes de salvar a lista.
 
 Em **Gastos mensais**, as despesas pendentes e contabilizadas aparecem no mês

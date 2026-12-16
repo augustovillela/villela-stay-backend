@@ -5600,6 +5600,52 @@ testeAsync('MFA: sessão aberta recupera o fator somente com a senha atual', asy
     'o novo fator ficou ativo antes da confirmação do QR');
 });
 
+testeAsync('HTTP: NFC-e em PDF é lida no envio e pode ser recuperada na triagem', async () => {
+  const { PDFDocument, StandardFonts } = require('pdf-lib');
+  const pdf = await PDFDocument.create();
+  const fonte = await pdf.embedFont(StandardFonts.Helvetica);
+  const pagina = linhas => {
+    const p = pdf.addPage();
+    linhas.forEach((texto, i) => p.drawText(texto, { x: 24, y: 760 - 18 * i, size: 11, font: fonte }));
+  };
+  pagina(['Visualizar NFC-e Detalhada Imprimir Danfe', 'DOCUMENTO AUXILIAR DA NOTA FISCAL DE CONSUMIDOR ELETRÔNICA']);
+  pagina([
+    'CNPJ: 00.000.000/0001-00', 'ST SMDB AREA ESPECIAL, BRASILIA', 'ATACADAO EXEMPLO S.A',
+    'DETERGENTE (Cód: 44) Vl. Total', 'Qtde.: 2.0000 UN: un Vl. Unit.: 3,40 6,80',
+    'DETERGENTE (Cód: 44) Vl. Total', 'Qtde.: 2.0000 UN: un Vl. Unit.: 3,40 6,80',
+    'TOMATE (Cód: 56) Vl. Total', 'Qtde.: 0.5000 UN: kg Vl. Unit.: 9,00 4,50',
+    'Qtd. total de itens: 3', 'Valor total R$: 18,10', 'Descontos R$: 1,00', 'Valor a pagar R$: 17,10',
+  ]);
+  pagina(['Data/Hora da Consulta: 16/12/2026', 'Número: 999 Série: 1 Emissão: 13/12/2026 15:07:57']);
+  const arquivo = Buffer.from(await pdf.save());
+  const base = '/finance/api/despesas';
+  const post = (caminho, corpo, cookie = cookieA) => pedir('POST', base + caminho, { cookie, corpo });
+  const corpo = { chave: cryptoNode.randomUUID(), arquivo: { nome: 'nfce.pdf', base64: arquivo.toString('base64') } };
+  const resp = await post('/cupom', corpo);
+  assert.strictEqual(resp.status, 200, resp.cru);
+  const d = resp.corpo.despesa;
+  assert.deepStrictEqual([d.data, d.nome, d.valor_cents, d.desconto_cents, d.quantidade_itens, d.lote_id],
+    ['2026-12-13', 'ATACADAO EXEMPLO S.A', 1710, 100, 3, null]);
+  assert.strictEqual((await post('/cupom', corpo)).corpo.despesa.id, d.id);
+  const sugestoes = await post('/' + d.id + '/itens/sugerir', {});
+  assert.deepStrictEqual(sugestoes.corpo.itens.map(i => [i.valor_cents, i.quantidade_mil, i.unidade]),
+    [[680, 2000, 'UN'], [680, 2000, 'UN'], [450, 500, 'KG']]);
+
+  const antigo = naA(() => repo.gravarDespesaCapturada({ nome: 'Nome conferido', local: '', data: '', moeda: '', valor: null,
+    leitura: 'ilegivel', tipo: null, pasta: null, chave: cryptoNode.randomUUID(), arquivoNome: 'nfce.pdf',
+    mime: 'application/pdf', arquivo }));
+  const caminho = '/' + antigo.id + '/reler-pdf';
+  assert.strictEqual((await post(caminho, {}, cookieB)).status, 404);
+  const recuperado = await post(caminho, {});
+  assert.strictEqual(recuperado.status, 200, recuperado.cru);
+  const r = recuperado.corpo.despesa;
+  assert.deepStrictEqual([r.id, r.nome, r.local, r.data, r.valor_cents, r.quantidade_itens, r.lote_id],
+    [antigo.id, 'Nome conferido', 'ATACADAO EXEMPLO S.A', '2026-12-13', 1710, 3, null]);
+  assert.strictEqual((await post(caminho, {})).status, 409);
+  await post('/' + d.id + '/eliminar', {});
+  await post('/' + antigo.id + '/eliminar', {});
+});
+
 testeAsync('HTTP: despesas móveis, classificação, comprovante privado e processamento idempotente', async () => {
   const rota = '/finance/api/despesas';
   const post = (caminho, corpo) => pedir('POST', rota + caminho, { cookie: cookieA, corpo });

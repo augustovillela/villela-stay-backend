@@ -12,6 +12,7 @@ const { dataValida, lerCamposDoCupom, lerDetalhesDoCupom, chaveProduto } = requi
 
 const LIMITE_ARQUIVO = 8 * 1024 * 1024;
 const BASE = '/finance/api/despesas';
+const PDF = 'application/pdf';
 
 function falhar(message, status = 400) {
   throw Object.assign(new Error(message), { status });
@@ -104,20 +105,34 @@ function dadosDespesa(d, anterior = {}, completo = true) {
   return { nome, local, data, moeda, valorOriginal, tipo, pasta };
 }
 
-function registrar(d, automatico = false) {
+async function lerComprovante(ocr, mime, arquivo, totalConhecido) {
+  const pdf = mime === PDF ? await require('./cupom-pdf').lerCupomPdf(arquivo) : null;
+  const leitura = pdf?.ocr ?? ocr;
+  const dados = lerCamposDoCupom(leitura, repo.tiposDespesa());
+  if (mime === PDF && !ocr && dados.valor == null && !dados.data && !pdf?.itens?.length) {
+    return { dados: lerCamposDoCupom(null, []), itens: [], ajustes: {} };
+  }
+  if (dados.local) {
+    const conhecido = repo.locaisDespesa().find(l => chaveLocal(l.nome) === chaveLocal(dados.local));
+    if (conhecido) dados.nome = dados.local = conhecido.nome;
+  }
+  const detalhes = lerDetalhesDoCupom(leitura, totalConhecido ?? dados.valor);
+  const itens = (pdf?.itens ?? detalhes.itens)
+    .map(item => ({ ...item, chave: chaveProduto(item.nome) })).filter(item => item.chave);
+  return { dados, ajustes: detalhes.ajustes, itens };
+}
+
+async function registrar(d, automatico = false) {
   const chave = texto(d.chave, 65, 'a chave de envio');
   if (!/^[\da-f-]{36}$/i.test(chave)) falhar('Chave de envio inválida. Reabra o formulário.');
   const anterior = repo.despesaPorEnvio(chave);
   if (anterior) return anterior;
   const anexo = lerArquivo(d.arquivo);
-  if (automatico && !anexo.arquivo) falhar('Anexe uma foto do comprovante.');
+  if (automatico && !anexo.arquivo) falhar('Anexe uma foto ou PDF do comprovante.');
+  const leitura = automatico ? await lerComprovante(d.ocr, anexo.mime, anexo.arquivo) : null;
   let dados;
-  if (automatico) {
-    dados = { ...lerCamposDoCupom(d.ocr, repo.tiposDespesa()), pasta: null };
-    if (dados.local) {
-      const conhecido = repo.locaisDespesa().find(l => chaveLocal(l.nome) === chaveLocal(dados.local));
-      if (conhecido) dados.nome = dados.local = conhecido.nome;
-    }
+  if (leitura) {
+    dados = { ...leitura.dados, pasta: null };
   } else {
     const { valorOriginal: valor, ...campos } = dadosDespesa(d);
     dados = { ...campos, valor, leitura: 'manual' };
@@ -127,8 +142,7 @@ function registrar(d, automatico = false) {
     const repetida = repo.despesaPorEnvio(chave);
     if (repetida) return repetida;
     const despesa = repo.gravarDespesaCapturada({ ...dados, chave, ...anexo });
-    const leitura = automatico ? lerDetalhesDoCupom(d.ocr, dados.valor) : null;
-    const itens = leitura ? leitura.itens.map(item => ({ ...item, chave: chaveProduto(item.nome) })) : [];
+    const itens = leitura?.itens ?? [];
     const registrarLeitura = leitura && (itens.length || leitura.ajustes.desconto_cents || leitura.ajustes.acrescimo_cents);
     if (registrarLeitura) repo.substituirItensDaDespesa(despesa.id, despesa.itens_versao, itens, leitura.ajustes);
     auditoria.registrar('despesa.enviar', {
@@ -204,6 +218,30 @@ function despesaAtiva(id) {
   const despesa = repo.despesaCapturada(id);
   if (!despesa || despesa.destino) falhar('Despesa não encontrada nesta empresa.', 404);
   return despesa;
+}
+
+async function relerPdfPendente(id) {
+  const pendente = () => {
+    const despesa = despesaAtiva(id);
+    if (despesa.lote_id || despesa.leitura !== 'ilegivel' || despesa.arquivo_mime !== PDF) {
+      falhar('A releitura está disponível para PDFs pendentes de leitura na triagem.', 409);
+    }
+    return despesa;
+  };
+  pendente();
+  const { dados, itens, ajustes } = await lerComprovante(null, PDF, arquivoDaEmpresa(id).dados);
+  if (dados.leitura === 'ilegivel') {
+    falhar('O PDF não contém dados legíveis da compra. Confira o comprovante e complete a triagem.');
+  }
+  return transacao(() => {
+    const despesa = pendente();
+    repo.completarLeituraDespesa(id, dados);
+    if (!despesa.itens_versao && (itens.length || ajustes.desconto_cents || ajustes.acrescimo_cents)) {
+      repo.substituirItensDaDespesa(id, despesa.itens_versao, itens, ajustes);
+    }
+    auditoria.registrar('despesa.reler_pdf', { objetoTipo: 'despesa', objetoId: id });
+    return repo.despesaCapturada(id);
+  });
 }
 
 function salvarItens(id, dados) {
@@ -383,8 +421,8 @@ function registrarRotasDespesas(app, rota) {
   }, leitura));
   app.get(BASE + '/cesta', privar, ...rota(req => variacaoDePrecos(req.query), leitura));
   app.get(BASE + '/relatorio', privar, ...rota(req => relatorioMensal(req.query), leitura));
-  app.post(BASE, privar, ...rota(req => ({ despesa: registrar(req.body || {}) }), { ...envio, json: 'comprovante' }));
-  app.post(BASE + '/cupom', privar, ...rota(req => ({ despesa: registrar(req.body || {}, true) }), { ...envio, json: 'comprovante' }));
+  app.post(BASE, privar, ...rota(async req => ({ despesa: await registrar(req.body || {}) }), { ...envio, json: 'comprovante' }));
+  app.post(BASE + '/cupom', privar, ...rota(async req => ({ despesa: await registrar(req.body || {}, true) }), { ...envio, json: 'comprovante' }));
   app.get(BASE + '/:id/arquivo' , privar, ...rota((req, res) => {
     const arquivo = arquivoDaEmpresa(req.params.id);
     res.set('X-Content-Type-Options', 'nosniff');
@@ -405,9 +443,14 @@ function registrarRotasDespesas(app, rota) {
     return { despesa, itens: repo.itensDaDespesa(despesa.id) };
   }, leitura));
   app.post(BASE + '/:id/itens', privar, ...rota(req => salvarItens(req.params.id, req.body || {}), envio));
-  app.post(BASE + '/:id/itens/sugerir', privar, ...rota(req => {
+  app.post(BASE + '/:id/reler-pdf', privar, ...rota(async req => ({
+    despesa: await relerPdfPendente(req.params.id),
+  }), envio));
+  app.post(BASE + '/:id/itens/sugerir', privar, ...rota(async req => {
     const despesa = despesaAtiva(req.params.id);
-    return lerDetalhesDoCupom(req.body?.ocr, despesa.valor_cents);
+    if (despesa.arquivo_mime !== PDF) return lerDetalhesDoCupom(req.body?.ocr, despesa.valor_cents);
+    const { itens, ajustes } = await lerComprovante(req.body?.ocr, PDF, arquivoDaEmpresa(despesa.id).dados, despesa.valor_cents);
+    return { itens, ajustes };
   }, envio));
   for (const [caminho, acao] of [['classificar', ''], ['propaganda', 'propaganda'], ['eliminar', 'eliminada']]) {
     app.post(BASE + '/:id/' + caminho, privar, ...rota(req => ({
