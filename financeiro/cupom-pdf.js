@@ -4,7 +4,7 @@ const dinheiro = require('./dinheiro');
 const { normalizarMedida } = require('./medidas-cupom');
 
 const MODELO_NFCE = /documento auxiliar da nota fiscal de consumidor eletr[oô]nica|\bdanfe\s+nfce?[- ]?e?\b/i;
-const PRODUTO = /^(.+?)\s*\(c[oó]d\.?\s*:\s*[\w.-]+\)\s*(?:vl\.?\s*total)?$/i;
+const PRODUTO = /^(.+?)\s*\(c[oó]d(?:igo)?\.?\s*:\s*[\w.-]+\s*\)\s*(?:vl\.?\s*total)?$/i;
 const PRECO = String.raw`\d+(?:\.\d{3})*,\d{2}`;
 const DETALHES = new RegExp(String.raw`^qtde?\.?\s*:\s*(\d+(?:[.,]\d+)?)\s+un\s*:\s*(\S+)\s+vl\.?\s*unit\.?\s*:\s*(?:R\$\s*)?${PRECO}(?:\d{1,2})?(?:\s+(?:R\$\s*)?(${PRECO}))?$`, 'i');
 
@@ -48,4 +48,4 @@ async function lerCupomPdf(arquivo) {
   }
 }
 
-module.exports = { lerCupomPdf };
+module.exports = { lerCupomPdf, interpretarNfce };

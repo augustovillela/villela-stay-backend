@@ -622,6 +622,19 @@ const MIGRACOES = [
       }
     },
   },
+  {
+    nome: 'fin-0024-codigo-fiscal-despesas',
+    aplicar() {
+      for (const coluna of ['chave_fiscal', 'consulta_fiscal']) {
+        if (!temColuna('fin_despesas_capturadas', coluna)) {
+          db.exec(`ALTER TABLE fin_despesas_capturadas ADD COLUMN ${coluna} TEXT NOT NULL DEFAULT ''`);
+        }
+      }
+      db.exec(`CREATE UNIQUE INDEX IF NOT EXISTS fin_despesa_chave_fiscal
+        ON fin_despesas_capturadas (tenant_id, entidade_id, chave_fiscal)
+        WHERE chave_fiscal <> '' AND destino <> 'eliminada'`);
+    },
+  },
 ];
 
 for (const m of MIGRACOES) {

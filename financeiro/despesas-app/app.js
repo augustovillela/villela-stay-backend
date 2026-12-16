@@ -3,6 +3,12 @@
   const $ = id => document.getElementById(id);
   const form = $('form-despesa');
   const atalho = new URLSearchParams(location.search);
+  const dialogCodigo = $('codigo-fiscal');
+  const formCodigo = $('form-codigo-fiscal');
+  const videoCodigo = $('codigo-fiscal-video');
+  let leitorCodigoCarregando;
+  let sessaoCamera;
+  let chaveParaCopiar = '';
   const formTipo = $('form-tipo');
   const formRevisao = $('form-revisao');
   const formPasta = $('form-pasta');
@@ -186,6 +192,156 @@
       definirArquivo(arquivo);
     });
   }
+  function carregarLeitorCodigo() {
+    if (!leitorCodigoCarregando) {
+      leitorCodigoCarregando = new Promise((resolve, reject) => {
+        const script = document.createElement('script');
+        script.src = '/finance/despesas/leitor/zxing-0.2.1.js';
+        script.onload = () => resolve(window.ZXingBrowser);
+        script.onerror = () => { script.remove(); reject(new Error('Leitor de códigos indisponível.')); };
+        document.head.append(script);
+      }).catch(e => { leitorCodigoCarregando = null; throw e; });
+    }
+    return leitorCodigoCarregando;
+  }
+
+  async function leitorParaCodigo() {
+    const { BrowserMultiFormatReader, BarcodeFormat } = await carregarLeitorCodigo();
+    const leitor = new BrowserMultiFormatReader(new Map(), { delayBetweenScanAttempts: 260 });
+    leitor.possibleFormats = [BarcodeFormat.QR_CODE, BarcodeFormat.CODE_128];
+    return leitor;
+  }
+
+  function pararCameraCodigo() {
+    const anterior = sessaoCamera;
+    sessaoCamera = null;
+    anterior?.controle?.stop();
+    videoCodigo.hidden = true;
+    $('codigo-fiscal-camera').disabled = false;
+  }
+
+  function apresentarCodigo(codigo) {
+    pararCameraCodigo();
+    formCodigo.elements.codigo.value = codigo;
+    $('codigo-fiscal-portal').hidden = true;
+    aviso($('codigo-fiscal-camera-status'), 'Código lido. Toque em Consultar e enviar.');
+    formCodigo.querySelector('[type="submit"]').focus();
+  }
+
+  async function ativarCameraCodigo() {
+    if (sessaoCamera || !dialogCodigo.open) return;
+    const sessao = {};
+    sessaoCamera = sessao;
+    $('codigo-fiscal-camera').disabled = true;
+    aviso($('codigo-fiscal-camera-status'), 'Abrindo a câmera…');
+    try {
+      const leitor = await leitorParaCodigo();
+      if (sessao !== sessaoCamera) return;
+      videoCodigo.hidden = false;
+      sessao.controle = await leitor.decodeFromConstraints({ audio: false, video: { facingMode: { ideal: 'environment' } } },
+        videoCodigo, (resultado, _erro, controle) => {
+          if (!resultado || sessao !== sessaoCamera) return;
+          sessao.controle = controle;
+          apresentarCodigo(resultado.getText());
+        });
+      if (sessao !== sessaoCamera) sessao.controle.stop();
+      else aviso($('codigo-fiscal-camera-status'));
+    } catch {
+      if (sessao !== sessaoCamera) return;
+      pararCameraCodigo();
+      aviso($('codigo-fiscal-camera-status'), 'Câmera indisponível. Leia o código de uma foto ou informe a chave de acesso.', true);
+    }
+  }
+
+  $('abrir-codigo-fiscal').addEventListener('click', () => {
+    if (estado.enviando) return;
+    formCodigo.reset();
+    chaveParaCopiar = '';
+    $('codigo-fiscal-portal').hidden = true;
+    aviso($('codigo-fiscal-status'));
+    aviso($('codigo-fiscal-camera-status'));
+    dialogCodigo.showModal();
+    ativarCameraCodigo();
+  });
+  $('fechar-codigo-fiscal').addEventListener('click', () => dialogCodigo.close());
+  $('codigo-fiscal-camera').addEventListener('click', ativarCameraCodigo);
+  dialogCodigo.addEventListener('close', pararCameraCodigo);
+  dialogCodigo.addEventListener('cancel', e => { if (estado.enviando) e.preventDefault(); });
+  window.addEventListener('pagehide', pararCameraCodigo);
+
+  $('codigo-fiscal-foto').addEventListener('change', async e => {
+    const foto = e.currentTarget.files[0];
+    e.currentTarget.value = '';
+    if (!foto) return;
+    pararCameraCodigo();
+    const url = URL.createObjectURL(foto);
+    try {
+      const leitor = await leitorParaCodigo();
+      const lido = await leitor.decodeFromImageUrl(url);
+      if (dialogCodigo.open) apresentarCodigo(lido.getText());
+    } catch {
+      if (dialogCodigo.open) aviso($('codigo-fiscal-camera-status'), 'Código ilegível na foto. Tente outra ou informe a chave de acesso.', true);
+    } finally { URL.revokeObjectURL(url); }
+  });
+
+  $('codigo-fiscal-pdf').addEventListener('change', e => {
+    const pdf = e.currentTarget.files[0];
+    e.currentTarget.value = '';
+    if (!pdf) return;
+    if (!pdf.size || pdf.size > LIMITE) {
+      aviso($('codigo-fiscal-status'), 'Escolha um PDF de até 8 MB.', true);
+      return;
+    }
+    dialogCodigo.close();
+    definirArquivo(pdf);
+    $('enviar-cupom').focus();
+  });
+
+  formCodigo.elements.codigo.addEventListener('input', () => {
+    $('codigo-fiscal-portal').hidden = true;
+    aviso($('codigo-fiscal-status'));
+  });
+  $('codigo-fiscal-copiar').addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(chaveParaCopiar);
+      aviso($('codigo-fiscal-status'), 'Chave copiada.');
+    } catch {
+      formCodigo.elements.codigo.value = chaveParaCopiar;
+      formCodigo.elements.codigo.select();
+    }
+  });
+
+  formCodigo.addEventListener('submit', e => {
+    e.preventDefault();
+    if (estado.enviando) return;
+    const codigo = formCodigo.elements.codigo.value.trim();
+    pararCameraCodigo();
+    $('codigo-fiscal-portal').hidden = true;
+    aviso($('codigo-fiscal-status'), 'Consultando a nota fiscal…');
+    submeter(formCodigo, async () => {
+      bloquearEnvio(true);
+      const controles = [formCodigo.elements.codigo, $('fechar-codigo-fiscal'), $('codigo-fiscal-foto'), $('codigo-fiscal-camera')];
+      controles.forEach(c => { c.disabled = true; });
+      try {
+        const { despesa, existente, consulta, chave } = await api('/despesas/codigo-fiscal', { codigo });
+        if (!despesa) {
+          chaveParaCopiar = chave;
+          $('codigo-fiscal-consulta').href = consulta;
+          $('codigo-fiscal-portal').hidden = false;
+          aviso($('codigo-fiscal-status'), 'Conclua a consulta no portal oficial para obter o PDF da nota.');
+          return;
+        }
+        dialogCodigo.close();
+        limparDespesa();
+        await abrirDespesaEmGastos(despesa);
+        mensagem(existente ? 'Esta nota já está cadastrada.' : 'Nota em Gastos mensais, disponível para conferência na triagem.');
+      } finally {
+        controles.forEach(c => { c.disabled = false; });
+        bloquearEnvio(false);
+      }
+    }, erro => aviso($('codigo-fiscal-status'), erro, true));
+  });
+
   $('remover-arquivo').addEventListener('click', () => definirArquivo(null));
 
   function limparDespesa() {
@@ -209,7 +365,7 @@
   function bloquearEnvio(ativo) {
     estado.enviando = ativo;
     $('empresa').disabled = ativo || $('empresa').options.length < 2;
-    $('sair').disabled = $('arquivo').disabled = $('camera').disabled = $('remover-arquivo').disabled = ativo;
+    $('sair').disabled = $('abrir-codigo-fiscal').disabled = $('arquivo').disabled = $('camera').disabled = $('remover-arquivo').disabled = ativo;
     $('enviar-cupom').disabled = ativo || !estado.arquivo;
   }
 
@@ -399,6 +555,13 @@
   function linksComprovante(d) {
     const opcoes = criar('div', '', 'links-comprovante');
     if (d.arquivo_nome) opcoes.append(linkComprovante(d, true), linkComprovante(d));
+    if (d.consulta_fiscal) {
+      const link = criar('a', 'Consultar nota fiscal');
+      link.href = d.consulta_fiscal;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      opcoes.append(link);
+    }
     return opcoes;
   }
 
@@ -413,7 +576,7 @@
         : 'Dados não reconhecidos. Complete os campos na triagem.';
       detalhes.append(criar('p', rotulo, 'ajuda'));
     }
-    if (d.arquivo_nome) detalhes.append(linkComprovante(d));
+    if (d.arquivo_nome || d.consulta_fiscal) detalhes.append(linksComprovante(d));
     if (d.lote_id && d.moeda !== 'BRL') {
       detalhes.append(criar('p', 'No razão · ' + moeda(d.valor_base_cents, 'BRL'), 'ajuda'));
     }
@@ -887,7 +1050,7 @@
       botao.onclick = () => abrirItens(c.id, botao).catch(e => mensagem(e.message, true));
       const acoes = criar('div', '', 'acoes');
       acoes.append(botao);
-      if (c.arquivo_nome) acoes.append(linksComprovante(c));
+      if (c.arquivo_nome || c.consulta_fiscal) acoes.append(linksComprovante(c));
       linha.append(info, acoes);
       resumo.append(linha);
     }
@@ -927,7 +1090,7 @@
       if (r.valor_incerto) detalhe.append(criar('p', 'Valor desse item a conferir na foto', 'ajuda'));
     }
     const valores = criar('div', '', 'acoes');
-    if (r.arquivo_nome) valores.append(linksComprovante(r));
+    if (r.arquivo_nome || r.consulta_fiscal) valores.append(linksComprovante(r));
     const cents = lista === 'itens' ? r.produto_cents : r.valor_cents;
     valores.append(criar('span', valorNoRelatorio(cents, r.moeda), 'valor'));
     valores.append(botaoItens(r));
@@ -972,7 +1135,7 @@
     const total = despesa.valor_cents == null ? '' : despesa.moeda
       ? moeda(despesa.valor_cents, despesa.moeda) : valorEmTexto(despesa.valor_cents);
     $('descricao-itens').textContent = [despesa.nome, despesa.local, dataBR(despesa.data), total].filter(Boolean).join(' · ');
-    $('itens-comprovante').hidden = !despesa.arquivo_nome;
+    $('itens-comprovante').hidden = !despesa.arquivo_nome && !despesa.consulta_fiscal;
     $('itens-comprovante').replaceChildren(linksComprovante(despesa));
     $('grupos-itens').replaceChildren(...estado.tipos.map(t => new Option(t.nome)));
     $('ler-itens').hidden = !estado.podeLancar || !despesa.arquivo_nome;

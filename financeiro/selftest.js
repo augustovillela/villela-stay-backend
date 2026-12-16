@@ -5600,6 +5600,59 @@ testeAsync('MFA: sessão aberta recupera o fator somente com a senha atual', asy
     'o novo fator ficou ativo antes da confirmação do QR');
 });
 
+testeAsync('HTTP: QR fiscal consulta a NFC-e do DF, registra uma única despesa e prevê verificação no portal', async () => {
+  const { identificarCodigo, consultarCodigo } = require('./codigo-fiscal');
+  const montarChave = s => s + '0123456789'.split('').find(d => identificarCodigo(s + d));
+  const chave = montarChave('5326120000000000010065001000000001112345678');
+  assert.strictEqual(chave.length, 44);
+  const qr = 'http://www.fazenda.df.gov.br/nfce/qrcode?p=' + chave + '|3|1';
+  const outraOrigem = 'https://www.fazenda.df.gov.br.exemplo.com/nfce/qrcode?p=' + chave + '|3|1';
+  const rota = '/finance/api/despesas/codigo-fiscal';
+  const post = (codigo, cookie = cookieA) => pedir('POST', rota, { cookie, corpo: { codigo } });
+  assert.strictEqual((await post(qr, '')).status, 401);
+  assert.strictEqual((await post(outraOrigem)).status, 400);
+  assert.strictEqual((await post('0789123000000')).status, 400);
+  const consultaManual = await post(chave);
+  assert.strictEqual(consultaManual.status, 200, consultaManual.cru);
+  assert.strictEqual(consultaManual.corpo.chave, chave);
+  assert.ok(new URL(consultaManual.corpo.consulta).pathname.endsWith('/Captcha'));
+  assert.strictEqual(await consultarCodigo(identificarCodigo(qr), async () =>
+    new Response(null, { status: 302, headers: { location: '/DecVisualizador/Nfce/Captcha' } })), null);
+
+  const html = `<span class="txtTopo">MERCADO EXEMPLO</span>
+    <table id="tabResult"><tr><td><span class="txtTit">DETERGENTE</span><span class="RCod">(Código: 123)</span>
+    <span class="Rqtd">Qtde.:2.0000</span><span class="RUN">UN: un</span>
+    <span class="RvlUnit">Vl. Unit.:3,25</span></td><td><span class="valor">6,50</span></td></tr></table>
+    <div id="totalNota"><div class="linhaShade"><label>Valor total R$:</label><span class="totalNumb">6,50</span></div>
+    <div class="linhaShade"><label>Descontos R$:</label><span class="totalNumb">0,50</span></div>
+    <div class="linhaTotal"><label>Valor a pagar R$:</label><span class="totalNumb">6,00</span></div></div>
+    <span class="chave">${chave.match(/.{4}/g).join(' ')}</span><div>Emissão: 13/12/2026 15:00</div>`;
+  const fetchOriginal = global.fetch;
+  let consultas = 0;
+  global.fetch = async (url, opcoes) => {
+    if (!String(url).startsWith('https://ww1.receita.fazenda.df.gov.br/')) return fetchOriginal(url, opcoes);
+    consultas++;
+    assert.strictEqual(opcoes.redirect, 'manual');
+    assert.strictEqual(new URL(url).searchParams.get('p'), chave + '|3|1');
+    return new Response(html, { headers: { 'content-type': 'text/html; charset=utf-8' } });
+  };
+  let d;
+  try {
+    const resposta = await post(qr);
+    assert.strictEqual(resposta.status, 200, resposta.cru);
+    d = resposta.corpo.despesa;
+    assert.ok(d, resposta.cru);
+    assert.deepStrictEqual([d.nome, d.data, d.valor_cents, d.desconto_cents, d.quantidade_itens, d.lote_id],
+      ['MERCADO EXEMPLO', '2026-12-13', 600, 50, 1, null]);
+    assert.strictEqual((await post(chave)).corpo.despesa.id, d.id);
+    assert.strictEqual((await post(chave, cookieB)).corpo.despesa, undefined);
+    const itens = await pedir('GET', '/finance/api/despesas/' + d.id + '/itens', { cookie: cookieA });
+    assert.deepStrictEqual(itens.corpo.itens.map(i => [i.nome, i.quantidade_mil, i.valor_cents]), [['DETERGENTE', 2000, 650]]);
+    assert.strictEqual(consultas, 1);
+  } finally { global.fetch = fetchOriginal; }
+  await pedir('POST', '/finance/api/despesas/' + d.id + '/eliminar', { cookie: cookieA, corpo: {} });
+});
+
 testeAsync('HTTP: NFC-e em PDF é lida no envio e pode ser recuperada na triagem', async () => {
   const { PDFDocument, StandardFonts } = require('pdf-lib');
   const pdf = await PDFDocument.create();

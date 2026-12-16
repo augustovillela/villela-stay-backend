@@ -907,7 +907,9 @@ const comIp = (ip, extra) => Object.assign({ 'X-Forwarded-For': ip }, extra || {
     const pp = r.headers['permissions-policy'];
     assert.ok(pp, 'sem Permissions-Policy');
     const mapa = Object.fromEntries(String(pp).split(',').map((d) => d.trim().split('=')));
-    // fechado para todo mundo: ninguém usa
+    // Política padrão. A câmera tem exceção apenas na página de despesas.
+    const despesas = await req('GET', '/finance/despesas/');
+    assert.strictEqual(despesas.headers['permissions-policy'], pp.replace('camera=()', 'camera=(self)'));
     for (const rec of ['camera', 'geolocation', 'payment', 'usb', 'bluetooth', 'serial', 'hid']) assert.equal(mapa[rec], '()', rec + ' devia estar fechado');
     // aberto só para a própria origem: algum produto usa
     for (const rec of ['microphone', 'display-capture', 'midi', 'screen-wake-lock', 'gyroscope', 'accelerometer']) assert.equal(mapa[rec], '(self)', rec + ' é usado por produto da casa');
