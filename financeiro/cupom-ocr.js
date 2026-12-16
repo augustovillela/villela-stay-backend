@@ -5,7 +5,7 @@ const { normalizarMedida } = require('./medidas-cupom');
 const normalizar = texto => texto.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const CATEGORIAS = [
   { categoria: /\b(alimentacao|refeicoes|restaurantes?|lanches?)\b/, loja: /\b(restaurante|lanchonete|pizzaria|churrascaria|cafeteria|bistro|hamburgueria|padaria)\b/ },
-  { categoria: /\b(mercados?|supermercados?|compras)\b/, loja: /\b(supermercado|hipermercado|atacarejo|hortifruti?|mercearia)\b/ },
+  { categoria: /\b(mercados?|supermercados?|compras)\b/, loja: /\b(supermercado|hipermercado|atacarejo|atacadao|atacado|hortifruti?|mercearia)\b/ },
   { categoria: /\b(combustiveis?|abastecimento|transporte)\b/, loja: /\b(posto|combustiveis?|auto posto)\b/ },
   { categoria: /\b(hospedagem|hoteis?|viagem|viagens)\b/, loja: /\b(hotel|pousada|hostel)\b/ },
   { categoria: /\b(saude|farmacia|medicamentos)\b/, loja: /\b(farmacia|drogaria)\b/ },
