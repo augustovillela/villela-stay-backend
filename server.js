@@ -98,9 +98,8 @@ const CSP_POLITICA = [
 //   midi             requestMIDIAccess no Musique (palco e Laboratório)                     -> (self)
 //   screen-wake-lock wakeLock no Musique (biblioteca e palco)                               -> (self)
 //   sensores         DeviceOrientation no tour 360 (giroscópio do celular)                  -> (self)
-//   camera           só a página de despesas sobrescreve para (self) ao escanear código fiscal
-//   geolocation, payment, usb, bluetooth, serial, hid: nenhum uso -> ()
-//     (o Mercado Pago é
+//   camera, geolocation, payment, usb, bluetooth, serial, hid: nenhum uso -> ()
+//     (a foto do staff é <input type="file" capture>, que esta política não governa; o Mercado Pago é
 //      redirecionamento, não a Payment Request API)
 // DE PROPÓSITO FORA DA LISTA: fullscreen, autoplay, picture-in-picture, encrypted-media, clipboard-write
 // e web-share. A aula embute vídeo de terceiro em <iframe allow="autoplay; fullscreen; picture-in-picture">;
