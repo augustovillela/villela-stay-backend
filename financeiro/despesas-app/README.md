@@ -34,7 +34,13 @@ usando a sugestão lida como ponto de partida.
 
 A leitura roda no navegador com Tesseract.js e um modelo em português servido
 pelo próprio Finance. As fotos e os dados não são enviados a um serviço externo
-de OCR. O Finance extrai o texto dos PDFs digitais, incluindo a tabela de itens da NFC-e. PDFs escaneados sem texto seguem para revisão manual. Alguns formatos de imagem,
+de OCR. O Finance extrai o texto dos PDFs digitais, incluindo a tabela de itens da NFC-e. PDFs escaneados sem texto seguem para revisão manual.
+
+Em **Ler código fiscal**, use a câmera, uma foto do código ou a chave de
+acesso de 44 dígitos. O Finance consulta automaticamente a NFC-e do DF
+quando o portal entrega os dados. Se a Fazenda exigir CAPTCHA ou liberar
+a consulta apenas no navegador, abra o portal oficial e anexe o PDF da nota
+para continuar. A leitura direta guarda o link oficial na despesa. Alguns formatos de imagem,
 como HEIC, dependem de o navegador conseguir abrir a foto. Veja o registro da
 [decisão técnica](OCR.md).
 

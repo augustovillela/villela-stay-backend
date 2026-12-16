@@ -1267,7 +1267,7 @@ const gravarPastaDespesa = (tipo, nome, chave) => {
 const DATA_GASTO = "COALESCE(NULLIF(d.data, ''), date(d.criado_em, '-3 hours'))";
 const CAMPOS_DESPESA = `d.id, d.nome, d.tipo_id, t.nome AS tipo, p.nome AS pasta,
   d.pasta_id, d.destino, d.leitura, d.itens_versao, d.desconto_cents, d.acrescimo_cents, d.data, ${DATA_GASTO} AS data_gasto, d.local, d.moeda, d.valor_cents,
-  d.arquivo_nome, d.arquivo_mime, d.criado_em, d.lote_id, d.confirmado_em, d.valor_base_cents, d.transacao_banco_id,
+  d.arquivo_nome, d.arquivo_mime, d.consulta_fiscal, d.criado_em, d.lote_id, d.confirmado_em, d.valor_base_cents, d.transacao_banco_id,
   (SELECT COUNT(*) FROM fin_despesa_itens i WHERE i.tenant_id = d.tenant_id
     AND i.entidade_id = d.entidade_id AND i.despesa_id = d.id) AS quantidade_itens`;
 const FILTRO_DESPESA = `FROM fin_despesas_capturadas d LEFT JOIN fin_despesa_tipos t
@@ -1284,6 +1284,9 @@ const despesaCapturada = (id) => um(
   `SELECT ${CAMPOS_DESPESA} ${FILTRO_DESPESA} AND d.id = :id`, { ent: tenancy.entidadeAtual(), id });
 const despesaPorEnvio = (chave) => um(
   `SELECT ${CAMPOS_DESPESA} ${FILTRO_DESPESA} AND d.chave_envio = :chave`, { ent: tenancy.entidadeAtual(), chave });
+const despesaPorChaveFiscal = (chave) => um(
+  `SELECT ${CAMPOS_DESPESA} ${FILTRO_DESPESA} AND d.chave_fiscal = :chave AND d.destino <> 'eliminada'`,
+  { ent: tenancy.entidadeAtual(), chave });
 const arquivoDespesa = (id) => um(
   `SELECT arquivo_nome AS nome, arquivo_mime AS mime, arquivo AS dados FROM fin_despesas_capturadas
      WHERE tenant_id = :tenant AND entidade_id = :ent AND id = :id AND arquivo IS NOT NULL`,
@@ -1291,10 +1294,10 @@ const arquivoDespesa = (id) => um(
 function gravarDespesaCapturada(d) {
   const id = novoId();
   exec(`INSERT INTO fin_despesas_capturadas(id, tenant_id, entidade_id, tipo_id, pasta_id, nome, chave_envio, data, local,
-          moeda, valor_cents, arquivo_nome, arquivo_mime, arquivo, criado_em, criado_por, leitura)
+          moeda, valor_cents, arquivo_nome, arquivo_mime, arquivo, criado_em, criado_por, leitura, chave_fiscal, consulta_fiscal)
         VALUES (:id, :tenant, :ent, :tipo, :pasta, :nome, :chave, :data, :local,
-          :moeda, :valor, :arquivoNome, :mime, :arquivo, :agora, :ator, :leitura)`,
-  { ...d, id, ent: tenancy.entidadeAtual(), agora: nowISO(), ator: tenancy.userAtual() });
+          :moeda, :valor, :arquivoNome, :mime, :arquivo, :agora, :ator, :leitura, :chaveFiscal, :consultaFiscal)`,
+  { chaveFiscal: '', consultaFiscal: '', ...d, id, ent: tenancy.entidadeAtual(), agora: nowISO(), ator: tenancy.userAtual() });
   return despesaCapturada(id);
 }
 const confirmarDespesaCapturada = (id, lote, valor, classe) => exec(
@@ -1360,7 +1363,7 @@ function relatorioDespesasCapturadas({ inicio, fim, tipo, local, produto, detalh
     ${detalhado && produto ? 'AND instr(i.nome_chave, :produto) > 0' : ''}`;
   const bind = { inicio, fim, tipo, local, produto, ent: tenancy.entidadeAtual(), offset: pagina * 30 };
   const colunas = `d.id, d.nome, d.data, ${DATA_GASTO} AS data_gasto, d.local, d.moeda, d.valor_cents,
-    d.arquivo_nome, d.lote_id, t.nome AS tipo,
+    d.arquivo_nome, d.consulta_fiscal, d.lote_id, t.nome AS tipo,
     CASE WHEN l.status = 'estornado' THEN 'estornada' WHEN l.status = 'contabilizado' THEN 'contabilizada'
       ELSE 'pendente' END AS estado_contabil`;
   const produtos = detalhado ? ', i.nome AS produto, i.valor_cents AS produto_cents, i.quantidade_mil, i.unidade, i.valor_incerto' : '';
@@ -1379,7 +1382,7 @@ function relatorioDespesasCapturadas({ inicio, fim, tipo, local, produto, detalh
 }
 
 function conferirValoresDosCupons(mes, bind) {
-  const cupons = `SELECT d.id, d.nome, d.local, d.moeda, d.valor_cents, d.arquivo_nome,
+  const cupons = `SELECT d.id, d.nome, d.local, d.moeda, d.valor_cents, d.arquivo_nome, d.consulta_fiscal,
     d.desconto_cents, d.acrescimo_cents, ${DATA_GASTO} AS data_gasto,
     COALESCE((SELECT SUM(i.valor_cents) FROM fin_despesa_itens i
       WHERE i.tenant_id = d.tenant_id AND i.entidade_id = d.entidade_id AND i.despesa_id = d.id), 0) AS itens_cents
@@ -1446,7 +1449,7 @@ module.exports = {
   itensDaDespesa, substituirItensDaDespesa, apagarItensDaDespesa, relatorioDespesasCapturadas,
   locaisDespesa, gravarLocalDespesa, tiposDespesa, gravarTipoDespesa, pastasDespesa, gravarPastaDespesa,
   classificarDespesaCapturada, eliminarDespesaCapturada, listarDespesasCapturadas, despesaCapturada, despesaPorEnvio,
-  arquivoDespesa, gravarDespesaCapturada, confirmarDespesaCapturada, completarLeituraDespesa,
+  arquivoDespesa, despesaPorChaveFiscal, gravarDespesaCapturada, confirmarDespesaCapturada, completarLeituraDespesa,
   q, um, exec, qPlataforma, umPlataforma, execPlataforma, verificarSql,
   criarTenant, tenantPorId, tenantPorSlug, listarTenants, atualizarTenant,
   listarPlanos, planoPorSlug, planoPorId, upsertPlano, atualizarPrecoPlano, atualizarPrecoAnualPlano, ciclosVigentes,

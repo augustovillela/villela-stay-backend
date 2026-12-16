@@ -12,6 +12,7 @@ const { dataValida, lerCamposDoCupom, lerDetalhesDoCupom, chaveProduto } = requi
 
 const LIMITE_ARQUIVO = 8 * 1024 * 1024;
 const BASE = '/finance/api/despesas';
+const { identificarCodigo, consultarCodigo } = require('./codigo-fiscal');
 const PDF = 'application/pdf';
 
 function falhar(message, status = 400) {
@@ -107,17 +108,21 @@ function dadosDespesa(d, anterior = {}, completo = true) {
 
 async function lerComprovante(ocr, mime, arquivo, totalConhecido) {
   const pdf = mime === PDF ? await require('./cupom-pdf').lerCupomPdf(arquivo) : null;
-  const leitura = pdf?.ocr ?? ocr;
-  const dados = lerCamposDoCupom(leitura, repo.tiposDespesa());
-  if (mime === PDF && !ocr && dados.valor == null && !dados.data && !pdf?.itens?.length) {
+  const resultado = analisarComprovante(pdf?.ocr ?? ocr, pdf?.itens, totalConhecido);
+  if (mime === PDF && !ocr && resultado.dados.valor == null && !resultado.dados.data && !resultado.itens.length) {
     return { dados: lerCamposDoCupom(null, []), itens: [], ajustes: {} };
   }
+  return resultado;
+}
+
+function analisarComprovante(leitura, itensEstruturados, totalConhecido) {
+  const dados = lerCamposDoCupom(leitura, repo.tiposDespesa());
   if (dados.local) {
     const conhecido = repo.locaisDespesa().find(l => chaveLocal(l.nome) === chaveLocal(dados.local));
     if (conhecido) dados.nome = dados.local = conhecido.nome;
   }
   const detalhes = lerDetalhesDoCupom(leitura, totalConhecido ?? dados.valor);
-  const itens = (pdf?.itens ?? detalhes.itens)
+  const itens = (itensEstruturados ?? detalhes.itens)
     .map(item => ({ ...item, chave: chaveProduto(item.nome) })).filter(item => item.chave);
   return { dados, ajustes: detalhes.ajustes, itens };
 }
@@ -138,10 +143,15 @@ async function registrar(d, automatico = false) {
     dados = { ...campos, valor, leitura: 'manual' };
   }
 
+  return gravarCaptura(chave, dados, anexo, leitura);
+}
+
+function gravarCaptura(chave, dados, anexo, leitura, fiscal) {
   return transacao(() => {
-    const repetida = repo.despesaPorEnvio(chave);
+    const repetida = fiscal && repo.despesaPorChaveFiscal(fiscal.chave) || repo.despesaPorEnvio(chave);
     if (repetida) return repetida;
-    const despesa = repo.gravarDespesaCapturada({ ...dados, chave, ...anexo });
+    const referencia = fiscal ? { chaveFiscal: fiscal.chave, consultaFiscal: fiscal.consulta } : {};
+    const despesa = repo.gravarDespesaCapturada({ ...dados, chave, ...anexo, ...referencia });
     const itens = leitura?.itens ?? [];
     const registrarLeitura = leitura && (itens.length || leitura.ajustes.desconto_cents || leitura.ajustes.acrescimo_cents);
     if (registrarLeitura) repo.substituirItensDaDespesa(despesa.id, despesa.itens_versao, itens, leitura.ajustes);
@@ -150,6 +160,22 @@ async function registrar(d, automatico = false) {
     });
     return registrarLeitura ? repo.despesaCapturada(despesa.id) : despesa;
   });
+}
+
+async function registrarCodigoFiscal(corpo) {
+  const fiscal = identificarCodigo(corpo.codigo);
+  if (!fiscal) falhar('Use o QR Code fiscal ou a chave de acesso de 44 dígitos da nota.');
+  const anterior = repo.despesaPorChaveFiscal(fiscal.chave);
+  if (anterior) return { despesa: anterior, existente: true };
+  const leitura = await consultarCodigo(fiscal);
+  if (!leitura) return { consulta: fiscal.consulta, chave: fiscal.chave };
+  const lida = analisarComprovante(leitura.ocr, leitura.itens);
+  if (!lida.dados.nome || !lida.dados.data || !lida.dados.valor) {
+    return { consulta: fiscal.consulta, chave: fiscal.chave };
+  }
+  const { randomUUID } = require('node:crypto');
+  const despesa = gravarCaptura(randomUUID(), { ...lida.dados, pasta: null }, lerArquivo(null), lida, fiscal);
+  return { despesa };
 }
 
 const contaDespesa = c => c.natureza === 'despesa';
@@ -422,6 +448,7 @@ function registrarRotasDespesas(app, rota) {
   app.get(BASE + '/cesta', privar, ...rota(req => variacaoDePrecos(req.query), leitura));
   app.get(BASE + '/relatorio', privar, ...rota(req => relatorioMensal(req.query), leitura));
   app.post(BASE, privar, ...rota(async req => ({ despesa: await registrar(req.body || {}) }), { ...envio, json: 'comprovante' }));
+  app.post(BASE + '/codigo-fiscal', privar, ...rota(req => registrarCodigoFiscal(req.body || {}), envio));
   app.post(BASE + '/cupom', privar, ...rota(async req => ({ despesa: await registrar(req.body || {}, true) }), { ...envio, json: 'comprovante' }));
   app.get(BASE + '/:id/arquivo' , privar, ...rota((req, res) => {
     const arquivo = arquivoDaEmpresa(req.params.id);

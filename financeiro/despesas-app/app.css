@@ -68,6 +68,9 @@ fieldset .ajuda { margin-top: .6rem; }
 .lista-aviso { padding-block: 1rem .25rem; }
 .paginacao { margin-top: .8rem; }
 dialog { width: min(32rem, calc(100% - 1.5rem)); max-height: 88dvh; color: #1b2a4a; }
+#codigo-fiscal-video { display: block; width: 100%; max-height: 40dvh; border-radius: .65rem; background: #1b2a4a; }
+#codigo-fiscal .dialog-acoes { align-items: center; justify-content: flex-start; }
+#codigo-fiscal-portal { padding: .75rem; border: 1px solid var(--borda); border-radius: .65rem; }
 dialog::backdrop { background: #142336a6; }
 dialog #resumo, #comprovante-revisao:not(:empty) { margin-block: 0 .85rem; }
 #form-relatorio { margin-block: 1rem; }

@@ -335,9 +335,15 @@ function registrarPaginas(app, { express }) {
   require('./cupom-ocr-assets').montar(app);
   const pastaDespesas = require('path').join(__dirname, 'despesas-app');
   app.get('/finance/despesas', (req, res) => {
-    if (req.path.endsWith('/')) return res.sendFile('index.html', { root: pastaDespesas });
+    if (req.path.endsWith('/')) {
+      const politica = String(res.get('Permissions-Policy') || 'camera=()');
+      res.set('Permissions-Policy', politica.replace('camera=()', 'camera=(self)'));
+      return res.sendFile('index.html', { root: pastaDespesas });
+    }
     return res.redirect(302, '/finance/despesas/');
   });
+  app.get('/finance/despesas/leitor/zxing-0.2.1.js', (_req, res) =>
+    res.sendFile(require.resolve('@zxing/browser/umd/zxing-browser.min.js'), { maxAge: '30d', immutable: true }));
   for (const arquivo of ['app.js', 'app.css', 'ocr.js']) {
     app.get('/finance/despesas/' + arquivo, (_req, res) => res.sendFile(arquivo, { root: pastaDespesas }));
   }

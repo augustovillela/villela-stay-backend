@@ -9,9 +9,9 @@
   <link rel="manifest" href="/finance/despesas/manifest.webmanifest">
   <link rel="apple-touch-icon" href="/assets/brand/villela-finance/favicon-192.png">
   <link rel="icon" href="/assets/brand/villela-finance/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/finance/despesas/app.css?v=6">
+  <link rel="stylesheet" href="/finance/despesas/app.css?v=7">
   <script src="/finance/despesas/ocr.js?v=3" defer></script>
-  <script src="/finance/despesas/app.js?v=10" defer></script>
+  <script src="/finance/despesas/app.js?v=11" defer></script>
 </head>
 <body>
   <header class="barra">
@@ -51,6 +51,7 @@
             <div class="anexos">
               <label class="arquivo-acao">Tirar foto<input id="camera" type="file" accept="image/*" capture="environment" aria-label="Tirar foto do comprovante"></label>
               <label class="arquivo-acao">Escolher arquivo<input id="arquivo" type="file" accept="image/*,.pdf,application/pdf" aria-label="Escolher foto ou PDF do comprovante"></label>
+              <button id="abrir-codigo-fiscal" type="button">Ler código fiscal</button>
             </div>
             <div id="anexo-atual" class="anexo-atual" hidden>
               <span id="nome-arquivo"></span><button id="remover-arquivo" type="button">Remover</button>
@@ -144,6 +145,34 @@
       </section>
     </section>
   </main>
+  <dialog id="codigo-fiscal" aria-labelledby="codigo-fiscal-titulo">
+    <h2 id="codigo-fiscal-titulo">Ler código fiscal</h2>
+    <p class="ajuda">Aponte a câmera para o QR Code ou para o código de barras da nota fiscal.</p>
+    <video id="codigo-fiscal-video" playsinline muted hidden aria-label="Imagem da câmera"></video>
+    <p id="codigo-fiscal-camera-status" class="ajuda" role="status" hidden></p>
+    <div class="dialog-acoes">
+      <button id="codigo-fiscal-camera" type="button">Ativar câmera</button>
+      <label class="arquivo-acao">Ler código de uma foto<input id="codigo-fiscal-foto" type="file" accept="image/*" capture="environment"></label>
+    </div>
+    <form id="form-codigo-fiscal">
+      <label>Chave de acesso ou link fiscal
+        <input name="codigo" type="text" maxlength="800" autocapitalize="none" spellcheck="false" required placeholder="Chave de 44 dígitos ou link do QR Code">
+      </label>
+      <p id="codigo-fiscal-status" class="ajuda" role="status" hidden></p>
+      <div id="codigo-fiscal-portal" hidden>
+        <p>Abra a consulta oficial. Se o portal pedir uma verificação, conclua-a e salve a nota em PDF. Depois, anexe o PDF aqui.</p>
+        <div class="dialog-acoes">
+          <a id="codigo-fiscal-consulta" target="_blank" rel="noopener noreferrer">Abrir consulta oficial</a>
+          <button id="codigo-fiscal-copiar" type="button">Copiar chave</button>
+          <label class="arquivo-acao">Anexar PDF da nota<input id="codigo-fiscal-pdf" type="file" accept=".pdf,application/pdf"></label>
+        </div>
+      </div>
+      <div class="dialog-acoes">
+        <button class="principal" type="submit">Consultar e enviar</button>
+        <button id="fechar-codigo-fiscal" type="button">Fechar</button>
+      </div>
+    </form>
+  </dialog>
   <dialog id="itens-cupom" aria-labelledby="itens-titulo">
     <h2 id="itens-titulo">Itens do cupom</h2>
     <p id="descricao-itens" class="ajuda"></p>
