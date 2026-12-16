@@ -5612,7 +5612,12 @@ testeAsync('HTTP: QR fiscal consulta a NFC-e do DF, registra uma única despesa 
   assert.strictEqual((await post(qr, '')).status, 401);
   assert.strictEqual((await post(outraOrigem)).status, 400);
   assert.strictEqual((await post('0789123000000')).status, 400);
-  const consultaManual = await post(chave);
+  const formatada = chave.match(/.{4}/g).join(' ');
+  const { extrairDoTexto } = require('./despesas-app/chave-fiscal');
+  assert.strictEqual(extrairDoTexto('Chave de acesso\n' + formatada), chave);
+  assert.strictEqual(extrairDoTexto('Chave de acesso\n' + formatada.slice(0, -1) + ((+chave[43] + 1) % 10)), '');
+  assert.strictEqual(extrairDoTexto(formatada + '\n' + montarChave(chave.slice(0, 42) + '1')), '');
+  const consultaManual = await post(formatada.replace(' ', '\n'));
   assert.strictEqual(consultaManual.status, 200, consultaManual.cru);
   assert.strictEqual(consultaManual.corpo.chave, chave);
   assert.ok(new URL(consultaManual.corpo.consulta).pathname.endsWith('/Captcha'));

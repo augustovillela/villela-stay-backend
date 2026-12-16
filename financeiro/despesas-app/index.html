@@ -11,7 +11,8 @@
   <link rel="icon" href="/assets/brand/villela-finance/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/finance/despesas/app.css?v=7">
   <script src="/finance/despesas/ocr.js?v=3" defer></script>
-  <script src="/finance/despesas/app.js?v=11" defer></script>
+  <script src="/finance/despesas/chave-fiscal.js?v=1" defer></script>
+  <script src="/finance/despesas/app.js?v=12" defer></script>
 </head>
 <body>
   <header class="barra">
@@ -147,16 +148,16 @@
   </main>
   <dialog id="codigo-fiscal" aria-labelledby="codigo-fiscal-titulo">
     <h2 id="codigo-fiscal-titulo">Ler código fiscal</h2>
-    <p class="ajuda">Aponte a câmera para o QR Code ou para o código de barras da nota fiscal.</p>
+    <p class="ajuda">Enquadre o QR Code ou mantenha o código de barras na horizontal, com as duas pontas visíveis.</p>
     <video id="codigo-fiscal-video" playsinline muted hidden aria-label="Imagem da câmera"></video>
     <p id="codigo-fiscal-camera-status" class="ajuda" role="status" hidden></p>
     <div class="dialog-acoes">
       <button id="codigo-fiscal-camera" type="button">Ativar câmera</button>
       <label class="arquivo-acao">Ler código de uma foto<input id="codigo-fiscal-foto" type="file" accept="image/*" capture="environment"></label>
     </div>
-    <form id="form-codigo-fiscal">
+    <form id="form-codigo-fiscal" novalidate>
       <label>Chave de acesso ou link fiscal
-        <input name="codigo" type="text" maxlength="800" autocapitalize="none" spellcheck="false" required placeholder="Chave de 44 dígitos ou link do QR Code">
+        <input name="codigo" type="text" aria-describedby="codigo-fiscal-status" maxlength="800" autocapitalize="none" spellcheck="false" required placeholder="Chave de 44 dígitos ou link do QR Code">
       </label>
       <p id="codigo-fiscal-status" class="ajuda" role="status" hidden></p>
       <div id="codigo-fiscal-portal" hidden>
