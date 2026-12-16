@@ -9,10 +9,10 @@
   <link rel="manifest" href="/finance/despesas/manifest.webmanifest">
   <link rel="apple-touch-icon" href="/assets/brand/villela-finance/favicon-192.png">
   <link rel="icon" href="/assets/brand/villela-finance/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/finance/despesas/app.css?v=7">
+  <link rel="stylesheet" href="/finance/despesas/app.css?v=8">
   <script src="/finance/despesas/ocr.js?v=3" defer></script>
   <script src="/finance/despesas/chave-fiscal.js?v=1" defer></script>
-  <script src="/finance/despesas/app.js?v=12" defer></script>
+  <script src="/finance/despesas/app.js?v=13" defer></script>
 </head>
 <body>
   <header class="barra">
@@ -159,7 +159,13 @@
       <label>Chave de acesso ou link fiscal
         <input name="codigo" type="text" aria-describedby="codigo-fiscal-status" maxlength="800" autocapitalize="none" spellcheck="false" required placeholder="Chave de 44 dígitos ou link do QR Code">
       </label>
-      <p id="codigo-fiscal-status" class="ajuda" role="status" hidden></p>
+      <div id="codigo-fiscal-acoes">
+        <div class="dialog-acoes">
+          <button id="consultar-codigo-fiscal" class="principal" type="button" aria-describedby="codigo-fiscal-status">Consultar e enviar</button>
+          <button id="fechar-codigo-fiscal" type="button">Fechar</button>
+        </div>
+        <p id="codigo-fiscal-status" class="ajuda" role="status" aria-live="polite"></p>
+      </div>
       <div id="codigo-fiscal-portal" hidden>
         <p>Abra a consulta oficial. Se o portal pedir uma verificação, conclua-a e salve a nota em PDF. Depois, anexe o PDF aqui.</p>
         <div class="dialog-acoes">
@@ -167,10 +173,6 @@
           <button id="codigo-fiscal-copiar" type="button">Copiar chave</button>
           <label class="arquivo-acao">Anexar PDF da nota<input id="codigo-fiscal-pdf" type="file" accept=".pdf,application/pdf"></label>
         </div>
-      </div>
-      <div class="dialog-acoes">
-        <button class="principal" type="submit">Consultar e enviar</button>
-        <button id="fechar-codigo-fiscal" type="button">Fechar</button>
       </div>
     </form>
   </dialog>

@@ -6,6 +6,7 @@
   const dialogCodigo = $('codigo-fiscal');
   const formCodigo = $('form-codigo-fiscal');
   const videoCodigo = $('codigo-fiscal-video');
+  const botaoConsultaCodigo = $('consultar-codigo-fiscal');
   let leitorCodigoCarregando;
   let sessaoCamera;
   let leituraFotoCodigo;
@@ -28,12 +29,12 @@
   const mensagem = (texto, erro) => aviso($('mensagem'), texto, erro);
   const erroForm = (alvo, erro = '') => aviso(alvo.querySelector('.erro'), erro, true);
 
-  async function api(caminho, corpo) {
+  async function api(caminho, corpo, { signal } = {}) {
     const headers = {};
     if (estado.empresa) headers['X-Empresa'] = estado.empresa;
     if (corpo !== undefined) headers['Content-Type'] = 'application/json';
     const resposta = await fetch('/finance/api' + caminho, {
-      method: corpo === undefined ? 'GET' : 'POST', headers, credentials: 'same-origin', cache: 'no-store',
+      method: corpo === undefined ? 'GET' : 'POST', headers, credentials: 'same-origin', cache: 'no-store', signal,
       body: corpo === undefined ? undefined : JSON.stringify(corpo),
     });
     const dados = await resposta.json().catch(() => ({}));
@@ -230,7 +231,7 @@
     $('codigo-fiscal-portal').hidden = true;
     aviso($('codigo-fiscal-status'));
     aviso($('codigo-fiscal-camera-status'), 'Chave fiscal reconhecida. Toque em Consultar e enviar.');
-    formCodigo.querySelector('[type="submit"]').focus();
+    botaoConsultaCodigo.focus();
   }
 
   async function ativarCameraCodigo() {
@@ -349,47 +350,73 @@
     }
   });
 
-  formCodigo.addEventListener('submit', e => {
-    e.preventDefault();
-    if (estado.enviando) return;
-    const campo = formCodigo.elements.codigo;
-    const codigo = campo.value.trim();
-    if (!ChaveFiscal.identificar(codigo)) {
-      aviso($('codigo-fiscal-status'), codigo
-        ? 'A chave ou link não é válido. Confira os 44 dígitos impressos ou leia o QR Code fiscal.'
-        : 'Nenhum código lido ainda. Enquadre o código, leia de uma foto ou informe a chave de 44 dígitos.', true);
-      campo.focus();
+  function retornoConsultaCodigo(texto, erro = false) {
+    const status = $('codigo-fiscal-status');
+    status.textContent = texto;
+    status.hidden = false;
+    status.classList.toggle('erro', erro);
+    if (texto && dialogCodigo.open) status.scrollIntoView({ block: 'nearest' });
+  }
+
+  async function consultarCodigoDoFormulario() {
+    if (botaoConsultaCodigo.disabled) return;
+    if (estado.enviando) {
+      retornoConsultaCodigo('Há um envio em andamento. Aguarde para consultar a nota.');
       return;
     }
+    const campo = formCodigo.elements.codigo;
+    const codigo = campo.value.trim();
+    if (!codigo) {
+      retornoConsultaCodigo('Nenhum código lido ainda. Enquadre o código, leia de uma foto ou informe a chave de 44 dígitos.', true);
+      return;
+    }
+    if (typeof ChaveFiscal === 'object' && !ChaveFiscal.identificar(codigo)) {
+      retornoConsultaCodigo('A chave ou link não é válido. Confira os 44 dígitos impressos ou leia o QR Code fiscal.', true);
+      return;
+    }
+    campo.blur();
     leituraFotoCodigo = null;
     pararCameraCodigo();
     $('codigo-fiscal-portal').hidden = true;
-    aviso($('codigo-fiscal-status'), 'Consultando a nota fiscal…');
-    const botao = formCodigo.querySelector('[type="submit"]');
-    submeter(formCodigo, async () => {
-      botao.textContent = 'Consultando…';
-      bloquearEnvio(true);
-      const controles = [formCodigo.elements.codigo, $('fechar-codigo-fiscal'), $('codigo-fiscal-foto'), $('codigo-fiscal-camera')];
-      controles.forEach(c => { c.disabled = true; });
-      try {
-        const { despesa, existente, consulta, chave } = await api('/despesas/codigo-fiscal', { codigo });
-        if (!despesa) {
-          chaveParaCopiar = chave;
-          $('codigo-fiscal-consulta').href = consulta;
-          $('codigo-fiscal-portal').hidden = false;
-          aviso($('codigo-fiscal-status'), 'Conclua a consulta no portal oficial para obter o PDF da nota.');
-          return;
-        }
-        dialogCodigo.close();
-        limparDespesa();
-        await abrirDespesaEmGastos(despesa);
-        mensagem(existente ? 'Esta nota já está cadastrada.' : 'Nota em Gastos mensais, disponível para conferência na triagem.');
-      } finally {
-        controles.forEach(c => { c.disabled = false; });
-        botao.textContent = 'Consultar e enviar';
-        bloquearEnvio(false);
+    retornoConsultaCodigo('Consultando a nota fiscal…');
+    botaoConsultaCodigo.textContent = 'Consultando…';
+    bloquearEnvio(true);
+    const controles = [botaoConsultaCodigo, campo, $('fechar-codigo-fiscal'), $('codigo-fiscal-foto'), $('codigo-fiscal-camera')];
+    controles.forEach(c => { c.disabled = true; });
+    const rede = new AbortController();
+    const prazo = setTimeout(() => rede.abort(), 16000);
+    try {
+      const { despesa, existente, consulta, chave } = await api('/despesas/codigo-fiscal', { codigo }, { signal: rede.signal });
+      if (!despesa) {
+        if (!consulta || !chave) throw new Error('O Finance não recebeu o resultado da consulta. Tente novamente.');
+        chaveParaCopiar = chave;
+        $('codigo-fiscal-consulta').href = consulta;
+        $('codigo-fiscal-portal').hidden = false;
+        retornoConsultaCodigo('Conclua a consulta no portal oficial para obter o PDF da nota.');
+        return;
       }
-    }, erro => aviso($('codigo-fiscal-status'), erro, true));
+      dialogCodigo.close();
+      limparDespesa();
+      await abrirDespesaEmGastos(despesa);
+      mensagem(existente ? 'Esta nota já está cadastrada.' : 'Nota em Gastos mensais, disponível para conferência na triagem.');
+    } catch (e) {
+      const texto = rede.signal.aborted || e instanceof TypeError
+        ? 'A consulta não respondeu. Confira a conexão e tente novamente.'
+        : e.message;
+      if (dialogCodigo.open) retornoConsultaCodigo(texto, true);
+      else if (estado.usuario) mensagem(texto, true);
+    } finally {
+      clearTimeout(prazo);
+      controles.forEach(c => { c.disabled = false; });
+      botaoConsultaCodigo.textContent = 'Consultar e enviar';
+      bloquearEnvio(false);
+    }
+  }
+
+  botaoConsultaCodigo.addEventListener('click', consultarCodigoDoFormulario);
+  formCodigo.addEventListener('submit', e => {
+    e.preventDefault();
+    consultarCodigoDoFormulario();
   });
 
   $('remover-arquivo').addEventListener('click', () => definirArquivo(null));

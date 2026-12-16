@@ -68,6 +68,10 @@ fieldset .ajuda { margin-top: .6rem; }
 .lista-aviso { padding-block: 1rem .25rem; }
 .paginacao { margin-top: .8rem; }
 dialog { width: min(32rem, calc(100% - 1.5rem)); max-height: 88dvh; color: #1b2a4a; }
+#codigo-fiscal { max-height: 88vh; max-height: 88dvh; overflow: auto; }
+#codigo-fiscal-acoes { display: grid; gap: .45rem; }
+#codigo-fiscal-status:not(:empty) { padding: .55rem .7rem; border-radius: .55rem; background: #edf7f3; }
+#codigo-fiscal-status.erro { background: #fcecea; }
 #codigo-fiscal-video { display: block; width: 100%; max-height: 40dvh; border-radius: .65rem; background: #1b2a4a; }
 #codigo-fiscal .dialog-acoes { align-items: center; justify-content: flex-start; }
 #codigo-fiscal-portal { padding: .75rem; border: 1px solid var(--borda); border-radius: .65rem; }
