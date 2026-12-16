@@ -344,7 +344,7 @@ function registrarPaginas(app, { express }) {
   });
   app.get('/finance/despesas/leitor/zxing-0.2.1.js', (_req, res) =>
     res.sendFile(require.resolve('@zxing/browser/umd/zxing-browser.min.js'), { maxAge: '30d', immutable: true }));
-  for (const arquivo of ['app.js', 'app.css', 'ocr.js']) {
+  for (const arquivo of ['app.js', 'app.css', 'ocr.js', 'chave-fiscal.js']) {
     app.get('/finance/despesas/' + arquivo, (_req, res) => res.sendFile(arquivo, { root: pastaDespesas }));
   }
   app.get('/finance/app', (_req, res) => res.type('html').send(appHTML()));

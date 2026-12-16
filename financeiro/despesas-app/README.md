@@ -37,7 +37,7 @@ pelo próprio Finance. As fotos e os dados não são enviados a um serviço exte
 de OCR. O Finance extrai o texto dos PDFs digitais, incluindo a tabela de itens da NFC-e. PDFs escaneados sem texto seguem para revisão manual.
 
 Em **Ler código fiscal**, use a câmera, uma foto do código ou a chave de
-acesso de 44 dígitos. O Finance consulta automaticamente a NFC-e do DF
+acesso de 44 dígitos. Se as barras da foto estiverem ilegíveis, o leitor tenta recuperar a chave impressa na mesma foto. O Finance consulta automaticamente a NFC-e do DF
 quando o portal entrega os dados. Se a Fazenda exigir CAPTCHA ou liberar
 a consulta apenas no navegador, abra o portal oficial e anexe o PDF da nota
 para continuar. A leitura direta guarda o link oficial na despesa. Alguns formatos de imagem,

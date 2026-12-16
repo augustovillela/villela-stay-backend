@@ -8,6 +8,7 @@
   const videoCodigo = $('codigo-fiscal-video');
   let leitorCodigoCarregando;
   let sessaoCamera;
+  let leituraFotoCodigo;
   let chaveParaCopiar = '';
   const formTipo = $('form-tipo');
   const formRevisao = $('form-revisao');
@@ -207,7 +208,9 @@
 
   async function leitorParaCodigo() {
     const { BrowserMultiFormatReader, BarcodeFormat } = await carregarLeitorCodigo();
-    const leitor = new BrowserMultiFormatReader(new Map(), { delayBetweenScanAttempts: 260 });
+    // O pacote para navegador não exporta DecodeHintType. TRY_HARDER é 3 na versão usada.
+    const TRY_HARDER = 3;
+    const leitor = new BrowserMultiFormatReader(new Map([[TRY_HARDER, true]]), { delayBetweenScanAttempts: 350 });
     leitor.possibleFormats = [BarcodeFormat.QR_CODE, BarcodeFormat.CODE_128];
     return leitor;
   }
@@ -215,6 +218,7 @@
   function pararCameraCodigo() {
     const anterior = sessaoCamera;
     sessaoCamera = null;
+    clearTimeout(anterior?.dica);
     anterior?.controle?.stop();
     videoCodigo.hidden = true;
     $('codigo-fiscal-camera').disabled = false;
@@ -224,7 +228,8 @@
     pararCameraCodigo();
     formCodigo.elements.codigo.value = codigo;
     $('codigo-fiscal-portal').hidden = true;
-    aviso($('codigo-fiscal-camera-status'), 'Código lido. Toque em Consultar e enviar.');
+    aviso($('codigo-fiscal-status'));
+    aviso($('codigo-fiscal-camera-status'), 'Chave fiscal reconhecida. Toque em Consultar e enviar.');
     formCodigo.querySelector('[type="submit"]').focus();
   }
 
@@ -238,14 +243,29 @@
       const leitor = await leitorParaCodigo();
       if (sessao !== sessaoCamera) return;
       videoCodigo.hidden = false;
-      sessao.controle = await leitor.decodeFromConstraints({ audio: false, video: { facingMode: { ideal: 'environment' } } },
+      const video = { facingMode: { ideal: 'environment' }, width: { ideal: 1920 }, height: { ideal: 1080 } };
+      sessao.controle = await leitor.decodeFromConstraints({ audio: false, video },
         videoCodigo, (resultado, _erro, controle) => {
           if (!resultado || sessao !== sessaoCamera) return;
           sessao.controle = controle;
-          apresentarCodigo(resultado.getText());
+          const codigo = resultado.getText();
+          if (!ChaveFiscal.identificar(codigo)) {
+            aviso($('codigo-fiscal-camera-status'), 'Esse código não contém a chave da nota. Procure o QR Code fiscal ou o código de barras junto da chave de 44 dígitos.');
+            return;
+          }
+          apresentarCodigo(codigo);
         });
-      if (sessao !== sessaoCamera) sessao.controle.stop();
-      else aviso($('codigo-fiscal-camera-status'));
+      if (sessao !== sessaoCamera) { sessao.controle.stop(); return; }
+      const trilha = videoCodigo.srcObject?.getVideoTracks()[0];
+      if (trilha?.getCapabilities?.().focusMode?.includes('continuous')) {
+        trilha.applyConstraints({ advanced: [{ focusMode: 'continuous' }] }).catch(() => {});
+      }
+      aviso($('codigo-fiscal-camera-status'), 'Posicione o código inteiro e espere a câmera focar.');
+      sessao.dica = setTimeout(() => {
+        if (sessao === sessaoCamera) {
+          aviso($('codigo-fiscal-camera-status'), 'Sem leitura ainda. Aproxime o código sem cortar as pontas ou use Ler código de uma foto.');
+        }
+      }, 12000);
     } catch {
       if (sessao !== sessaoCamera) return;
       pararCameraCodigo();
@@ -265,7 +285,10 @@
   });
   $('fechar-codigo-fiscal').addEventListener('click', () => dialogCodigo.close());
   $('codigo-fiscal-camera').addEventListener('click', ativarCameraCodigo);
-  dialogCodigo.addEventListener('close', pararCameraCodigo);
+  dialogCodigo.addEventListener('close', () => {
+    leituraFotoCodigo = null;
+    pararCameraCodigo();
+  });
   dialogCodigo.addEventListener('cancel', e => { if (estado.enviando) e.preventDefault(); });
   window.addEventListener('pagehide', pararCameraCodigo);
 
@@ -274,14 +297,28 @@
     e.currentTarget.value = '';
     if (!foto) return;
     pararCameraCodigo();
+    const leitura = {};
+    leituraFotoCodigo = leitura;
+    const ativa = () => dialogCodigo.open && leitura === leituraFotoCodigo && !estado.enviando;
+    aviso($('codigo-fiscal-camera-status'), 'Lendo o código na foto…');
     const url = URL.createObjectURL(foto);
+    let codigo = '';
     try {
       const leitor = await leitorParaCodigo();
       const lido = await leitor.decodeFromImageUrl(url);
-      if (dialogCodigo.open) apresentarCodigo(lido.getText());
+      if (ChaveFiscal.identificar(lido.getText())) codigo = lido.getText();
     } catch {
-      if (dialogCodigo.open) aviso($('codigo-fiscal-camera-status'), 'Código ilegível na foto. Tente outra ou informe a chave de acesso.', true);
+      // Uma foto com as barras desfocadas ainda pode ter a chave de acesso legível.
     } finally { URL.revokeObjectURL(url); }
+    if (!ativa()) return;
+    if (!codigo) {
+      aviso($('codigo-fiscal-camera-status'), 'Procurando a chave de 44 dígitos impressa na foto…');
+      const resultado = await LeituraDeCupom.ler(foto);
+      if (resultado?.texto && resultado.confianca >= 48) codigo = ChaveFiscal.extrairDoTexto(resultado.texto);
+    }
+    if (!ativa()) return;
+    if (codigo) apresentarCodigo(codigo);
+    else aviso($('codigo-fiscal-camera-status'), 'Não encontrei uma chave fiscal legível. Fotografe o código inteiro com os 44 dígitos impressos ou digite a chave abaixo.', true);
   });
 
   $('codigo-fiscal-pdf').addEventListener('change', e => {
@@ -298,6 +335,7 @@
   });
 
   formCodigo.elements.codigo.addEventListener('input', () => {
+    leituraFotoCodigo = null;
     $('codigo-fiscal-portal').hidden = true;
     aviso($('codigo-fiscal-status'));
   });
@@ -314,11 +352,22 @@
   formCodigo.addEventListener('submit', e => {
     e.preventDefault();
     if (estado.enviando) return;
-    const codigo = formCodigo.elements.codigo.value.trim();
+    const campo = formCodigo.elements.codigo;
+    const codigo = campo.value.trim();
+    if (!ChaveFiscal.identificar(codigo)) {
+      aviso($('codigo-fiscal-status'), codigo
+        ? 'A chave ou link não é válido. Confira os 44 dígitos impressos ou leia o QR Code fiscal.'
+        : 'Nenhum código lido ainda. Enquadre o código, leia de uma foto ou informe a chave de 44 dígitos.', true);
+      campo.focus();
+      return;
+    }
+    leituraFotoCodigo = null;
     pararCameraCodigo();
     $('codigo-fiscal-portal').hidden = true;
     aviso($('codigo-fiscal-status'), 'Consultando a nota fiscal…');
+    const botao = formCodigo.querySelector('[type="submit"]');
     submeter(formCodigo, async () => {
+      botao.textContent = 'Consultando…';
       bloquearEnvio(true);
       const controles = [formCodigo.elements.codigo, $('fechar-codigo-fiscal'), $('codigo-fiscal-foto'), $('codigo-fiscal-camera')];
       controles.forEach(c => { c.disabled = true; });
@@ -337,6 +386,7 @@
         mensagem(existente ? 'Esta nota já está cadastrada.' : 'Nota em Gastos mensais, disponível para conferência na triagem.');
       } finally {
         controles.forEach(c => { c.disabled = false; });
+        botao.textContent = 'Consultar e enviar';
         bloquearEnvio(false);
       }
     }, erro => aviso($('codigo-fiscal-status'), erro, true));

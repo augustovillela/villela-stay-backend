@@ -1,32 +1,19 @@
 'use strict';
 const { load } = require('cheerio');
 const { interpretarNfce } = require('./cupom-pdf');
+const ChaveFiscal = require('./despesas-app/chave-fiscal');
 
 const ORIGEM_DF = 'https://ww1.receita.fazenda.df.gov.br';
 const QR_DF = '/DecVisualizador/Nfce/qrcode';
 const NACIONAL = 'https://www.nfe.fazenda.gov.br/portal/consultaRecaptcha.aspx';
 
-function chaveValida(chave) {
-  if (!/^\d{44}$/.test(chave) || !['55', '65'].includes(chave.slice(20, 22))) return false;
-  let soma = 0;
-  for (let i = 42; i >= 0; i--) soma += Number(chave[i]) * (2 + (42 - i) % 8);
-  return Number(chave[43]) === (11 - soma % 11) % 11 % 10;
-}
-
 function identificarCodigo(valor) {
-  const codigo = typeof valor === 'string' ? valor.trim() : '';
-  if (codigo.length > 800) return null;
-  let chave = codigo.replace(/\s/g, '');
+  const identificacao = ChaveFiscal.identificar(valor);
+  if (!identificacao) return null;
+  const { chave, url, parametro } = identificacao;
   let consulta = null;
   let automatica = null;
-  if (!/^\d+$/.test(chave)) {
-    let url;
-    try { url = new URL(codigo); } catch { return null; }
-    if (!['http:', 'https:'].includes(url.protocol) || !url.hostname.endsWith('.gov.br') ||
-        url.username || url.password || url.port) return null;
-    const parametro = url.searchParams.get('p') || url.searchParams.get('chNFe');
-    chave = (parametro || '').split('|')[0];
-    if (!chaveValida(chave)) return null;
+  if (url) {
     url.protocol = 'https:';
     url.hash = '';
     consulta = url.href;
@@ -42,7 +29,6 @@ function identificarCodigo(valor) {
       consulta = automatica = oficial.href;
     }
   }
-  if (!chaveValida(chave)) return null;
   if (!consulta && chave.startsWith('53') && chave.slice(20, 22) === '65') {
     const portal = new URL('/DecVisualizador/Nfce/Captcha', ORIGEM_DF);
     portal.searchParams.set('Chave', chave);
