@@ -22,8 +22,8 @@ if (comando === 'migrar') {
   console.log('Migrações aplicadas agora:', migrar(abrir()).join(', ') || '(nenhuma, banco em dia)');
 } else if (comando === 'carregar') {
   const db = abrir();
-  console.log('Catálogo:', carregarCatalogo(db));
-  console.log('Conteúdo:', carregarConteudo(db));
+  console.log('Catálogo:', carregarCatalogo(db, { ampliacao: process.env.REFORCE_AMPLIACAO === '1' }));
+  console.log('Conteúdo:', carregarConteudo(db, { ampliacao: process.env.REFORCE_AMPLIACAO === '1' }));
 } else if (comando === 'semente') {
   if (producao || process.env.PERMITIR_SEMENTE !== '1') {
     console.error('A semente cria contas com senha pública e só roda em desenvolvimento: defina PERMITIR_SEMENTE=1 (e nunca NODE_ENV=production).');
@@ -112,8 +112,8 @@ Senha (mostrada só agora, entregue por canal seguro): ${r.senha}`);
   }
   // Toda partida carrega o que houver de novo (é idempotente). Conteúdo alterado vira versão nova e volta a
   // esperar revisão humana. Se a carga falhar, o servidor não sobe: melhor que servir conteúdo pela metade.
-  carregarCatalogo(db);
-  const carga = carregarConteudo(db);
+  carregarCatalogo(db, { ampliacao: process.env.REFORCE_AMPLIACAO === '1' });
+  const carga = carregarConteudo(db, { ampliacao: process.env.REFORCE_AMPLIACAO === '1' });
   console.log(`Conteúdo: ${carga.novas} novo(s), ${carga.novas_versoes} com versão nova, ${carga.inalteradas} sem mudança.`);
   const pastaBackup = process.env.PASTA_BACKUP;
   const reapagados = reaplicarExclusoes(db, { pastaBackup });

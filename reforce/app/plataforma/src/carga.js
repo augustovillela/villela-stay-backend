@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs';
+import { readFileSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { join } from 'node:path';
 import { RAIZ_PROJETO, transacao } from './db.js';
@@ -36,10 +36,18 @@ export function nomeUnidade(h) {
  * um arquivo alterado atualiza as habilidades e guarda o registro anterior em habilidade_versoes.
  * Dados de estudantes (eventos, percursos) apontam para ids estáveis e nunca são tocados.
  */
-export function carregarCatalogo(db, { caminho = join(RAIZ_PROJETO, 'catalogo', 'habilidades.json') } = {}) {
-  const bruto = readFileSync(caminho, 'utf8');
-  const versao = sha(bruto).slice(0, 12);
+export function carregarCatalogo(db, { caminho = join(RAIZ_PROJETO, 'catalogo', 'habilidades.json'), ampliacao = false } = {}) {
+  let bruto = readFileSync(caminho, 'utf8');
   const habilidades = JSON.parse(bruto);
+  // Ampliação além da BNCC (Ensino Médio por disciplina etc.): entra JUNTO, no mesmo carregamento — as tabelas derivadas
+  // (habilidade_serie, unidades) são refeitas por inteiro a cada chamada, então não pode ser uma segunda chamada.
+  const arqAmp = join(RAIZ_PROJETO, 'catalogo', 'habilidades-ampliacao.json');
+  if (ampliacao && existsSync(arqAmp)) {
+    const extra = readFileSync(arqAmp, 'utf8');
+    bruto += extra;
+    habilidades.push(...JSON.parse(extra));
+  }
+  const versao = sha(bruto).slice(0, 12);
   const agora = new Date().toISOString();
   const resumo = { versao, total: habilidades.length, novas: 0, alteradas: 0, inalteradas: 0 };
 

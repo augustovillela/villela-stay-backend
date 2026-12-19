@@ -1,4 +1,4 @@
-import { readFileSync, readdirSync } from 'node:fs';
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { join } from 'node:path';
 import { RAIZ_PLATAFORMA, transacao } from './db.js';
@@ -6,6 +6,7 @@ import { validarFigura } from './figuras.js';
 import { sqlLiberada } from './liberacao.js';
 
 const PASTA = join(RAIZ_PLATAFORMA, 'conteudo');
+const PASTA_AMPLIACAO = join(RAIZ_PLATAFORMA, 'conteudo-ampliacao');
 const sha = (s) => createHash('sha256').update(s).digest('hex');
 const FUNCOES = ['sondagem', 'pratica', 'transferencia', 'reavaliacao'];
 
@@ -41,14 +42,17 @@ function lerJson(nome) {
  * Carrega itens, aulas e pré-requisitos de conteudo/. Idempotente.
  * Conteúdo alterado ganha NOVA versão (as antigas ficam, porque eventos apontam para a versão que o estudante viu).
  */
-export function carregarConteudo(db, { pasta = PASTA } = {}) {
-  const arquivos = readdirSync(pasta).filter((f) => /^(itens-.*|aulas(-.*)?)\.json$/.test(f));
+export function carregarConteudo(db, { pasta = PASTA, ampliacao = false } = {}) {
+  const padrao = /^(itens-.*|aulas(-.*)?)\.json$/;
+  const arquivos = readdirSync(pasta).filter((f) => padrao.test(f)).map((f) => join(pasta, f));
+  // Conteúdo da ampliação (habilidades AMP-…) mora em conteudo-ampliacao/ e só entra junto do catálogo de ampliação.
+  if (ampliacao && existsSync(PASTA_AMPLIACAO)) arquivos.push(...readdirSync(PASTA_AMPLIACAO).filter((f) => padrao.test(f)).map((f) => join(PASTA_AMPLIACAO, f)));
   const agora = new Date().toISOString();
   const resumo = { itens: 0, aulas: 0, novas: 0, novas_versoes: 0, inalteradas: 0, arestas: 0 };
   const registros = [];
 
   for (const f of arquivos) {
-    const dados = JSON.parse(readFileSync(join(pasta, f), 'utf8'));
+    const dados = JSON.parse(readFileSync(f, 'utf8'));
     if (dados.itens) for (const it of dados.itens) registros.push({ tipo: 'item', conteudo: validarItem(it) });
     if (dados.aulas) for (const a of dados.aulas) {
       if (!a.id || !a.habilidade || !a.apresentacoes) throw new Error(`aula inválida: ${a.id}`);
