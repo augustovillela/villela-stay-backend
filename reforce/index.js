@@ -30,6 +30,8 @@ function ambiente(dataDir) {
     CAMINHO_BANCO: path.join(dataDir, 'reforce', 'curso.db'),
     // Decisão do responsável pela operação: publicar sem revisão humana, com aviso em todas as páginas.
     LIBERAR_SEM_REVISAO: '1', ACEITE_SEM_REVISAO: '2026-12-14',
+    // O ambiente do filho é fechado: sem repassar, a variável ligada no Render nunca chega e a ampliação não carrega.
+    REFORCE_AMPLIACAO: process.env.REFORCE_AMPLIACAO === '1' ? '1' : '0',
     VIDEOS_R2_ENDPOINT: c.endpoint, VIDEOS_R2_BUCKET: c.bucket, VIDEOS_R2_CHAVE: c.chave, VIDEOS_R2_SEGREDO: c.segredo,
   };
 }
