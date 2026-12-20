@@ -39,7 +39,7 @@ function codigosNoR2() {
 }
 export const temVideo = (codigo) => (configR2() ? codigosNoR2().has(codigo) : !!arquivoDoVideo(codigo));
 export function arquivoDoVideo(codigo, pasta = pastaVideos()) {
-  if (!/^[A-Z0-9]{6,14}$/.test(codigo)) return null;
+  if (!/^([A-Z0-9]{6,14}|AMP-[A-Z]{3}-E[MF]\d-\d{3})$/.test(codigo)) return null;
   const arq = join(pasta, `aula-${codigo}`, `aula-${codigo}.mp4`);
   try { return statSync(arq).isFile() ? arq : null; } catch { return null; }
 }
