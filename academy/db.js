@@ -760,6 +760,30 @@ const MIGRACOES = [
           CREATE INDEX IF NOT EXISTS ix_est_aula_estado_aberta ON est_aula_estado (user_id, aberta_em);`,
   },
   {
+    // CADERNO POR AULA do Estude (ADR do caderno guiado): o mesmo caderno Aprendi → Pratiquei → Apliquei → Resultado
+    // dos outros cursos (`aula_caderno`), mas preso à aula do ESCOPO (`est_unidades.codigo`), não a `lessons`.
+    //   est_aula_caderno      o conteúdo — por escopo e aula, nasce em rascunho; só o publicado chega ao aluno
+    //   est_caderno_respostas o que o aluno escreve em cada campo — é dele (exportação e exclusão da LGPD)
+    nome: 'estudo-caderno-por-aula-2026-12-20',
+    sql: `CREATE TABLE IF NOT EXISTS est_aula_caderno (
+            escopo_id     TEXT NOT NULL REFERENCES est_escopos(id),
+            unidade       TEXT NOT NULL,
+            dados         TEXT NOT NULL,
+            status        TEXT NOT NULL DEFAULT 'rascunho',
+            atualizado_em TEXT NOT NULL,
+            PRIMARY KEY (escopo_id, unidade)
+          );
+          CREATE TABLE IF NOT EXISTS est_caderno_respostas (
+            user_id       TEXT NOT NULL REFERENCES users(id),
+            escopo_id     TEXT NOT NULL REFERENCES est_escopos(id),
+            unidade       TEXT NOT NULL,
+            campo         TEXT NOT NULL,
+            texto         TEXT NOT NULL,
+            atualizado_em TEXT NOT NULL,
+            PRIMARY KEY (user_id, escopo_id, unidade, campo)
+          );`,
+  },
+  {
     // CERTIFICADO do curso que hospeda o Estude (decisão do Augusto, 11/10/2026: "emite certificado da Villela
     // Academy, sem validade para o MEC"): o registro guarda de que TIPO é (o texto do certificado muda) e a carga
     // horária, que é a soma dos tempos das aulas do percurso no dia da emissão. Os outros cursos ficam como eram.

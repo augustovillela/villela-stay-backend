@@ -515,6 +515,6 @@ function conversas(userId, productId, n = 20) {
 
 module.exports = { rotuloEstude, temBase, podeConversar, temAcessoAoCurso,
   FONTES, TIPOS_QUESTAO, podeRevisar, importar, definirStatus, resumo, resumoParaAluno,
-  quizParaAluno, corrigirQuiz, cadernoParaAluno, salvarResposta, cadernoCompleto, camposDoCaderno,
+  quizParaAluno, corrigirQuiz, cadernoParaAluno, salvarResposta, cadernoCompleto, camposDoCaderno, validarCaderno,
   promptsParaAluno, contextoTutor, historico, registrarConversa, conversas, buscar, tokens, validarQuestoes,
 };

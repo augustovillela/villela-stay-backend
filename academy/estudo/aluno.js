@@ -1400,6 +1400,75 @@ function anotarAula(usuario, produto, slugEscopo, codigo, texto, { lido_em, ao_s
     ON CONFLICT (user_id, escopo_id, unidade) DO UPDATE SET texto = excluded.texto, atualizado_em = excluded.atualizado_em`).run(usuario.id, c.escopo.id, u.codigo, t, agora);
   return { ok: true, texto: t, atualizado_em: t ? agora : '', juntado };
 }
+// ---- CADERNO GUIADO DA AULA: Aprendi → Pratiquei → Apliquei → Resultado ----
+// O conteúdo é nosso (`est_aula_caderno`, por escopo e aula, importado em rascunho); as respostas são do aluno
+// (`est_caderno_respostas`). Mesmo formato e mesma validação do caderno dos outros cursos (`interativo.js`).
+// Só chega ao aluno o PUBLICADO; quem revisa o curso vê também o rascunho. Aula sem caderno: `caderno: null`.
+const MAX_RESPOSTA_CADERNO = 8000;
+// o que cada campo do caderno guiado pergunta — é o enunciado que aparece ao lado da resposta no "Meu caderno"
+function rotuloDoCampoGuiado(d, campo) {
+  const n = Number(String(campo).split('_')[1]) - 1;
+  if (campo.startsWith('check_')) return { secao: 'Pratiquei', enunciado: (d.pratiquei.checklist || [])[n] || '' };
+  if (campo === 'exercicio') return { secao: 'Pratiquei', enunciado: d.pratiquei.exercicio };
+  if (campo.startsWith('tarefa_')) return { secao: 'Apliquei', enunciado: (d.apliquei.tarefas || [])[n] || '' };
+  if (campo === 'desafio') return { secao: 'Apliquei', enunciado: d.apliquei.desafio };
+  return { secao: 'Resultado', enunciado: 'O que você conseguiu fazer e o que ainda precisa rever.' };
+}
+function cadernoGuiado(usuario, produto, slugEscopo, codigo) {
+  const { c, u } = unidadeDoAluno(usuario, produto, slugEscopo, codigo);
+  const linha = db.prepare('SELECT dados, status FROM est_aula_caderno WHERE escopo_id = ? AND unidade = ?').get(c.escopo.id, u.codigo);
+  if (!linha || (linha.status !== 'publicado' && !c.revisor)) return { unidade: u.codigo, titulo: u.titulo, caderno: null, respostas: {} };
+  const respostas = {};
+  for (const r of db.prepare('SELECT campo, texto, atualizado_em FROM est_caderno_respostas WHERE user_id = ? AND escopo_id = ? AND unidade = ?').all(usuario.id, c.escopo.id, u.codigo)) respostas[r.campo] = { texto: r.texto, atualizado_em: r.atualizado_em };
+  return { unidade: u.codigo, titulo: u.titulo, status: linha.status, caderno: j.parse(linha.dados, {}), respostas };
+}
+function responderCadernoGuiado(usuario, produto, slugEscopo, codigo, campo, texto, { lido_em, ao_sair } = {}) {
+  const cad = cadernoGuiado(usuario, produto, slugEscopo, codigo);
+  if (!cad.caderno) throw erro('Esta aula não tem caderno para você.', 404);
+  const nome = s(campo, 40);
+  if (!it.camposDoCaderno(cad.caderno).includes(nome)) throw erro('Campo do caderno inválido.', 400);
+  const { c, u } = unidadeDoAluno(usuario, produto, slugEscopo, codigo);
+  const atual = db.prepare('SELECT texto, atualizado_em FROM est_caderno_respostas WHERE user_id = ? AND escopo_id = ? AND unidade = ? AND campo = ?').get(usuario.id, c.escopo.id, u.codigo, nome);
+  const { texto: t, juntado } = conferirTextoLido(atual, lido_em, s(textoDoAluno(texto), MAX_RESPOSTA_CADERNO), ao_sair === true, MAX_RESPOSTA_CADERNO);
+  const agora = nowISO();
+  if (!t) db.prepare('DELETE FROM est_caderno_respostas WHERE user_id = ? AND escopo_id = ? AND unidade = ? AND campo = ?').run(usuario.id, c.escopo.id, u.codigo, nome);
+  else db.prepare(`INSERT INTO est_caderno_respostas (user_id, escopo_id, unidade, campo, texto, atualizado_em) VALUES (?, ?, ?, ?, ?, ?)
+    ON CONFLICT (user_id, escopo_id, unidade, campo) DO UPDATE SET texto = excluded.texto, atualizado_em = excluded.atualizado_em`).run(usuario.id, c.escopo.id, u.codigo, nome, t, agora);
+  return { ok: true, campo: nome, texto: t, atualizado_em: t ? agora : '', juntado };
+}
+// STAFF (chave de publicação): importa os cadernos de um escopo, sempre em rascunho. Valida tudo ANTES de gravar:
+// um item ruim derruba o lote inteiro e nada é gravado. Aula que não mora no escopo é recusada.
+function importarCadernosGuiados(escopo, lista) {
+  if (!Array.isArray(lista) || !lista.length) throw erro('Envie `cadernos`: uma lista com a aula e o caderno de cada uma.', 400);
+  if (lista.length > 400) throw erro('No máximo 400 cadernos por envio.', 400);
+  const existentes = new Set(R.unidadesProprias(escopo.id, R.STATUS).map(u => u.codigo));
+  const prontos = [], vistos = new Set();
+  for (const x of lista) {
+    const cod = R.slug(x && x.unidade);
+    if (!existentes.has(cod)) throw erro(`Aula "${s(x && x.unidade, 60)}" não existe neste escopo.`, 400);
+    if (vistos.has(cod)) throw erro(`Aula "${cod}" repetida no envio.`, 400);
+    vistos.add(cod);
+    prontos.push([cod, it.validarCaderno(x, `caderno "${cod}"`)]);
+  }
+  transacao(() => {
+    for (const [cod, d] of prontos) {
+      // reimportar o que já está publicado mantém o status: o texto novo vale na hora e quem despublica é o staff
+      db.prepare(`INSERT INTO est_aula_caderno (escopo_id, unidade, dados, status, atualizado_em) VALUES (?, ?, ?, 'rascunho', ?)
+        ON CONFLICT (escopo_id, unidade) DO UPDATE SET dados = excluded.dados, atualizado_em = excluded.atualizado_em`).run(escopo.id, cod, j.str(d), nowISO());
+    }
+  });
+  return { importados: prontos.length, status: 'rascunho' };
+}
+function statusCadernosGuiados(escopo, status) {
+  if (!['rascunho', 'publicado'].includes(status)) throw erro('`status` deve ser rascunho ou publicado.', 400);
+  const n = db.prepare('UPDATE est_aula_caderno SET status = ?, atualizado_em = ? WHERE escopo_id = ?').run(status, nowISO(), escopo.id).changes;
+  return { alterados: n, status };
+}
+function resumoCadernosGuiados(escopo) {
+  const r = db.prepare('SELECT status, COUNT(*) n FROM est_aula_caderno WHERE escopo_id = ? GROUP BY status').all(escopo.id);
+  return Object.fromEntries(r.map(x => [x.status, x.n]));
+}
+
 // o que o aluno já escreveu NESTA aula — vai junto com a aula, para os campos voltarem preenchidos
 function escritoNaAula(userId, escopoId, unidade, u = null) {
   const tentativas = {};
@@ -1421,6 +1490,9 @@ function caderno(usuario, produto, slugEscopo) {
   const agrupar = (linhas, chave = 'unidade') => { const m = new Map(); for (const l of linhas) { if (!m.has(l[chave])) m.set(l[chave], []); m.get(l[chave]).push(l); } return m; };
   const tent = agrupar(por('SELECT unidade, bloco, texto, atualizado_em, bloco_ref FROM est_tentativas_bloco WHERE user_id = ? AND escopo_id = ? ORDER BY bloco'));
   const notas = new Map(por('SELECT unidade, texto, atualizado_em FROM est_notas_aula WHERE user_id = ? AND escopo_id = ?').map(n => [n.unidade, n]));
+  // o caderno guiado: as respostas do aluno, com o enunciado de cada campo (só de aula com caderno publicado — ou de quem revisa)
+  const guiados = new Map(db.prepare('SELECT unidade, dados, status FROM est_aula_caderno WHERE escopo_id = ?').all(eid).filter(g => g.status === 'publicado' || c.revisor).map(g => [g.unidade, j.parse(g.dados, {})]));
+  const guiado = agrupar(por('SELECT unidade, campo, texto, atualizado_em FROM est_caderno_respostas WHERE user_id = ? AND escopo_id = ? ORDER BY campo'));
   const marcas = agrupar(por("SELECT unidade, bloco, inicio, texto, cor, nota, criado_em FROM est_marcacoes WHERE user_id = ? AND escopo_id = ? AND nota != '' ORDER BY bloco, inicio"));
   // a anotação do caderno de erros é por QUESTÃO: fica na primeira aula que cobre uma competência dela
   const todas = grupos.flatMap(g => g.aulas);
@@ -1433,15 +1505,18 @@ function caderno(usuario, produto, slugEscopo) {
     const item = { questao: a.questao_id, enunciado: q ? s(q.enunciado, 400) : '(questão retirada do banco)', texto: a.texto, em: a.atualizado_em };
     if (u) { if (!anot.has(u.codigo)) anot.set(u.codigo, []); anot.get(u.codigo).push(item); } else avulsas.push(item);
   }
-  const total = { tentativas: 0, notas: 0, marcacoes: 0, anotacoes: avulsas.length };
+  const total = { tentativas: 0, notas: 0, marcacoes: 0, anotacoes: avulsas.length, guiado: 0 };
   const disciplinas = grupos.map(g => ({ codigo: g.codigo || '_metodo', nome: g.nome, aulas: g.aulas.map(u => {
     // o enunciado ao lado da tentativa é o do bloco em que ela foi escrita (reencontrado pela digital); bloco que saiu da aula: sem enunciado, com o aviso
     const t = tentativasNoLugar(u, tent.get(u.codigo) || []).sort((a, b) => (a.n < 0 ? 1e9 : a.n) - (b.n < 0 ? 1e9 : b.n)).map(p => { const b = p.n >= 0 ? u.blocos[p.n] : null, x = p.linha;
       return { bloco: p.n >= 0 ? p.n : x.bloco, tipo: b ? b.tipo : '', titulo: b ? b.titulo || '' : 'Exercício de uma versão anterior da aula', enunciado: b ? s(b.texto, 600) : '', texto: x.texto, em: x.atualizado_em, solta: p.n < 0 }; });
     const n = notas.get(u.codigo), m = (marcas.get(u.codigo) || []).map(x => ({ texto: x.texto, nota: x.nota, cor: x.cor, em: x.criado_em })), an = anot.get(u.codigo) || [];
-    total.tentativas += t.length; total.notas += n ? 1 : 0; total.marcacoes += m.length; total.anotacoes += an.length;
-    return { codigo: u.codigo, titulo: u.titulo, nota: n ? { texto: n.texto, em: n.atualizado_em } : null, tentativas: t, marcacoes: m, anotacoes: an };
-  }).filter(a => a.nota || a.tentativas.length || a.marcacoes.length || a.anotacoes.length) })).filter(d => d.aulas.length);
+    const dg = guiados.get(u.codigo), gd = dg ? (guiado.get(u.codigo) || []).filter(x => it.camposDoCaderno(dg).includes(x.campo))
+      .sort((x, y) => it.camposDoCaderno(dg).indexOf(x.campo) - it.camposDoCaderno(dg).indexOf(y.campo))
+      .map(x => ({ campo: x.campo, ...rotuloDoCampoGuiado(dg, x.campo), texto: x.texto, em: x.atualizado_em })) : [];
+    total.tentativas += t.length; total.notas += n ? 1 : 0; total.marcacoes += m.length; total.anotacoes += an.length; total.guiado += gd.length;
+    return { codigo: u.codigo, titulo: u.titulo, nota: n ? { texto: n.texto, em: n.atualizado_em } : null, tentativas: t, guiado: gd, marcacoes: m, anotacoes: an };
+  }).filter(a => a.nota || a.tentativas.length || a.guiado.length || a.marcacoes.length || a.anotacoes.length) })).filter(d => d.aulas.length);
   return { escopo: c.escopo.titulo, curso: produto.titulo, aluno: usuario.nome || '', total, disciplinas, avulsas };
 }
 
@@ -1566,7 +1641,7 @@ function progressoDoCurso_(userId, productId) {
 }
 
 module.exports = {
-  guardarTentativa, anotarAula, caderno, quizDaAula, registrarVideo, registrarLeitura, conclusao, progressoDoCurso, aulaEstudada, reguaDeEstudo, MODOS_DE_AFERICAO,
+  guardarTentativa, anotarAula, caderno, quizDaAula, cadernoGuiado, responderCadernoGuiado, importarCadernosGuiados, statusCadernosGuiados, resumoCadernosGuiados, registrarVideo, registrarLeitura, conclusao, progressoDoCurso, aulaEstudada, reguaDeEstudo, MODOS_DE_AFERICAO,
   QUIZ_DA_AULA, VIDEO_ASSISTIDO_PCT, PROVA_TOLERANCIA_SEG, SIMULADO_PCT_RESERVADAS, SEPARADOR_DE_ABAS, questoesEmProvaAberta, CERT_PCT_AULAS_ESTUDADAS, CERT_PROVAS_ENVIADAS, CERT_MODOS_DE_PROVA, CERT_SIMULADO_PCT_RESPONDIDAS, CERT_SIMULADO_QUESTOES_MIN, MODOS_DE_ESTUDO,
   CARDS_NOVOS_DIA, ERROS_POR_PAGINA, simuladoQueConta, provaAberta, formatoDoPercurso, vereditoDe, vistasDe, corrigirTentativa, focosDoEscopo,
   contexto, abrir, escopos, painel, unidade, animacoes, leitura, mapas, marcacoes, marcar, editarMarcacao, removerMarcacao, solucaoDoBloco, praticar, bancoDeQuestoes, oQueMudou, pedirPista, responder, erros, anotar,

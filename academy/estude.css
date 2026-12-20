@@ -517,6 +517,7 @@ body.es-em-prova .tv-fab,body.es-em-prova .tv-gaveta{display:none!important}
 .es-crono-sem ul{margin:0 0 0 18px;padding:0;font-size:.9rem}.es-crono-sem li{margin:2px 0}
 @media (max-width:640px){.es-jr-escada{grid-template-columns:1fr 1fr}}
 .es-salvo{margin:4px 0 0}
+.es-bloco.es-cg{border-top:2px solid var(--al-borda);margin-top:22px;padding-top:16px}.es-cg h5{margin:16px 0 6px;font-size:1rem}.es-cg-t{white-space:pre-line;margin:6px 0}.es-cg-campo{margin:10px 0}
 .es-bloco.es-quiz,.es-bloco.es-nota-aula{border-top:2px solid var(--al-borda);margin-top:22px;padding-top:16px}
 .es-cad-h{font-family:Lora,serif;font-size:1.1rem;color:var(--al-navy);margin:22px 0 8px}
 .es-cad-aula h4{margin:0;flex:1}

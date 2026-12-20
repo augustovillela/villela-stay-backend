@@ -1717,6 +1717,7 @@
           '<span id="es-un-fim" aria-hidden="true"></span></div>' +
           (temLeiJuris() ? '<div id="es-un-p-lei" class="es-un-painel" role="tabpanel" hidden></div><div id="es-un-p-juris" class="es-un-painel" role="tabpanel" hidden></div>' : '') +
           // o quiz mora DENTRO da aula, como nos outros cursos; as questões vêm do banco e são respondidas aqui
+          '<section class="es-bloco es-cg" id="es-un-cg" data-aula="' + esc(codigo) + '" hidden></section>' +
           '<section class="es-bloco es-quiz" id="es-un-quiz" data-aula="' + esc(codigo) + '"><h4>Quiz desta aula</h4><div id="es-un-quiz-cx"><p class="al-sub">Procurando as questões desta aula…</p></div></section>' +
           '<section class="es-bloco es-nota-aula"><h4>Minhas anotações desta aula</h4>' +
           '<textarea class="es-ta" id="es-un-nota" rows="4" maxlength="6000" placeholder="O que você quer lembrar desta aula. Salva sozinho.">' + esc((u.nota || {}).texto || '') + '</textarea>' +
@@ -1741,6 +1742,7 @@
         cada(alvo, '[data-ua]', function (b) { b.onclick = function () { abrirAbaDaAula(codigo, b.getAttribute('data-ua')); }; });
         if (temLeiJuris()) abrirAbaDaAula(codigo, ABA_AULA[codigo] || 'texto');
         ligarCadernoDaAula(alvo, codigo, u);
+        cadernoGuiadoDaAula(codigo);
         ligarFimDaLeitura(codigo, u.lida);
         quizDaAula(el('es-un-quiz-cx'), codigo, u.conta_pela_leitura);
         if (el('es-un-mapa')) el('es-un-mapa').onclick = function () { abrirMapa(codigo, abrirJanela()); };
@@ -1933,6 +1935,38 @@
       if (nota) salvarSozinho(nota, function (m) { if (el('es-un-nota-st')) el('es-un-nota-st').textContent = m; }, function (v, lido, aoSair) { return gravar('PUT', un + '/nota', corpo(v, lido, aoSair)); }, un + '/nota', notaLida.atualizado_em || '');
       if (el('es-un-cad')) el('es-un-cad').onclick = function () { ir('caderno'); };
     }
+    // CADERNO GUIADO DA AULA: Aprendi → Pratiquei → Apliquei → Resultado. A seção só aparece quando a aula tem caderno
+    // publicado; cada campo salva sozinho (mesma fila, mesma proteção de duas abas das tentativas) e vai para o "Meu caderno".
+    function cadernoGuiadoDaAula(codigo) {
+      var un = base() + '/unidades/' + encodeURIComponent(codigo) + '/caderno';
+      api('GET', un).then(function (r) {
+        var cx = el('es-un-cg');
+        if (!cx || cx.getAttribute('data-aula') !== codigo || !r.caderno) return; // saiu da aula, ou a aula não tem caderno
+        var d = r.caderno, resp = r.respostas || {};
+        var lista = function (xs) { return xs && xs.length ? '<ul>' + xs.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : ''; };
+        var campo = function (nome, enun) {
+          var v = resp[nome] || {};
+          return '<div class="es-cg-campo"><p class="es-cg-t">' + esc(enun) + '</p><textarea class="es-ta" data-cg="' + esc(nome) + '" rows="3" maxlength="8000" placeholder="Escreva aqui. Salva sozinho.">' + esc(v.texto || '') + '</textarea>' +
+            '<p class="al-fino" data-cgst="' + esc(nome) + '">' + (v.texto ? 'Guardado no seu caderno.' : '') + '</p></div>';
+        };
+        var h = '<h4>Caderno desta aula</h4>' + (r.status === 'rascunho' ? '<p class="es-nota-aba rev"><b>Rascunho.</b> Só quem revisa o curso vê este caderno.</p>' : '') +
+          '<h5>1. Aprendi</h5><p class="es-cg-t">' + esc(d.aprendi.resumo) + '</p>' + lista(d.aprendi.pontos) +
+          '<h5>2. Pratiquei</h5>' + (d.pratiquei.checklist || []).map(function (x, i) { return campo('check_' + (i + 1), x); }).join('') +
+          (d.pratiquei.exercicio ? campo('exercicio', d.pratiquei.exercicio) : '') +
+          '<h5>3. Apliquei</h5>' + (d.apliquei.tarefas || []).map(function (x, i) { return campo('tarefa_' + (i + 1), x); }).join('') +
+          (d.apliquei.desafio ? campo('desafio', 'Desafio: ' + d.apliquei.desafio) : '') +
+          '<h5>4. Resultado</h5>' + (d.resultado.esperado ? '<p class="es-cg-t"><b>O que se espera de você ao fim desta aula:</b> ' + esc(d.resultado.esperado) + '</p>' : '') +
+          campo('resultado', 'O que você conseguiu fazer e o que ainda precisa rever?') +
+          '<div class="es-linha"><button class="al-bt peq fan" id="es-cg-cad">📓 Abrir o meu caderno</button></div>';
+        cx.innerHTML = h; cx.hidden = false;
+        var corpo = function (v, lido, aoSair) { var c = { texto: v, lido_em: lido }; if (aoSair) c.ao_sair = true; return c; };
+        cada(cx, 'textarea[data-cg]', function (ta) {
+          var nome = ta.getAttribute('data-cg'), st = cx.querySelector('[data-cgst="' + nome + '"]'), via = un + '/' + encodeURIComponent(nome);
+          salvarSozinho(ta, function (m) { if (st) st.textContent = m; }, function (v, lido, aoSair) { return gravar('PUT', via, corpo(v, lido, aoSair)); }, via, (resp[nome] || {}).atualizado_em || '');
+        });
+        el('es-cg-cad').onclick = function () { ir('caderno'); };
+      }).catch(function () { /* o caderno guiado é um extra: sem ele a aula segue igual */ });
+    }
     // QUIZ DESTA AULA: até 5 questões do banco, respondidas aqui mesmo — pelas rotas do Praticar
     function quizDaAula(cx, codigo, contaPelaLeitura) {
       if (!cx) return;
@@ -2012,6 +2046,10 @@
     function aulaDoCaderno(a, paraPapel) {
       var h = '';
       if (a.nota) h += '<div class="cad-item"><p class="cad-rot">Minhas anotações desta aula</p><div class="cad-meu">' + texto(a.nota.texto) + '</div></div>';
+      h += (a.guiado || []).map(function (g) {
+        return '<div class="cad-item"><p class="cad-rot">Caderno da aula — ' + esc(g.secao) + ' · ' + dataBR(String(g.em).slice(0, 10)) + '</p>' +
+          (g.enunciado ? '<div class="cad-enun">' + texto(g.enunciado) + '</div>' : '') + '<div class="cad-meu">' + texto(g.texto) + '</div></div>';
+      }).join('');
       h += a.tentativas.map(function (t) {
         return '<div class="cad-item"><p class="cad-rot">' + esc(NOME_TENT[t.tipo] || 'Tentativa') + (t.titulo ? ' — ' + esc(t.titulo) : '') + ' · ' + dataBR(String(t.em).slice(0, 10)) + '</p>' +
           (t.enunciado ? '<div class="cad-enun">' + texto(t.enunciado) + '</div>' : '') + '<div class="cad-meu">' + texto(t.texto) + '</div></div>';
@@ -2052,9 +2090,9 @@
     function caderno(alvo) {
       var antes = E.antesDoCaderno;
       api('GET', base() + '/caderno').then(function (r) {
-        var t = r.total, n = t.tentativas + t.notas + t.marcacoes + t.anotacoes;
+        var t = r.total, n = t.tentativas + t.notas + t.marcacoes + t.anotacoes + (t.guiado || 0);
         alvo.innerHTML = '<div class="jr-caixa"><p class="al-rotulo">Para rever e imprimir</p><h3>Meu caderno</h3>' +
-          '<p class="al-sub">' + (n ? 'Tudo o que você escreveu neste percurso: ' + t.tentativas + ' tentativa(s) nos exercícios das aulas, ' + t.notas + ' aula(s) com anotação, ' + t.marcacoes + ' marcação(ões) com nota e ' + t.anotacoes + ' anotação(ões) do caderno de erros. Só você vê.'
+          '<p class="al-sub">' + (n ? 'Tudo o que você escreveu neste percurso: ' + t.tentativas + ' tentativa(s) nos exercícios das aulas, ' + (t.guiado || 0) + ' resposta(s) nos cadernos das aulas, ' + t.notas + ' aula(s) com anotação, ' + t.marcacoes + ' marcação(ões) com nota e ' + t.anotacoes + ' anotação(ões) do caderno de erros. Só você vê.'
             : 'O caderno ainda está em branco. Ele se enche sozinho: com o que você escreve nos exercícios de cada aula (antes de ver a solução), com "Minhas anotações desta aula", com as marcações da leitura que têm nota e com as anotações do caderno de erros.') + '</p>' +
           '<div class="es-linha">' + (n ? '<label class="es-campo es-cad-busca">Buscar no caderno<input type="search" id="es-cad-busca" placeholder="uma palavra, um artigo, uma súmula…"></label>' +
             '<button class="al-bt fan" id="es-cad-pdf">🖨️ Abrir para imprimir ou salvar em PDF</button>' : '') +

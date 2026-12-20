@@ -54,6 +54,9 @@ function registrarRotasEstudo(app, { requireUsuario, requirePapel }) {
   // `lido_em` (o `atualizado_em` que a tela leu) e `ao_sair` (envio de última hora): duas abas não se sobrescrevem — 409 com o texto atual
   const lido = (req) => ({ lido_em: b(req).lido_em, ao_sair: b(req).ao_sair });
   app.put(`${base}/unidades/:unidade/blocos/:n/tentativa`, ...AL, h((req, res) => { res.json(al.guardarTentativa(...a(req), req.params.unidade, req.params.n, b(req).texto, lido(req))); }));
+  // caderno guiado da aula (Aprendi → Pratiquei → Apliquei → Resultado): conteúdo publicado + respostas de quem pede
+  app.get(`${base}/unidades/:unidade/caderno`, ...AL, h((req, res) => { semCache(res); res.json(al.cadernoGuiado(...a(req), req.params.unidade)); }));
+  app.put(`${base}/unidades/:unidade/caderno/:campo`, ...AL, h((req, res) => { res.json(al.responderCadernoGuiado(...a(req), req.params.unidade, req.params.campo, b(req).texto, lido(req))); }));
   app.put(`${base}/unidades/:unidade/nota`, ...AL, h((req, res) => { res.json(al.anotarAula(...a(req), req.params.unidade, b(req).texto, lido(req))); }));
   app.put(`${base}/unidades/:unidade/video`, ...AL, h((req, res) => { res.json(al.registrarVideo(...a(req), req.params.unidade, b(req))); }));
   // chegou ao fim do texto da aula (abrir + ler até o fim é uma das formas de estudar a aula — a régua é `aulaEstudada`)
@@ -196,6 +199,31 @@ function registrarRotasEstudoStaff(app, { requirePublishOrAdmin, requireAuth, re
     const r = est.removerEscopo(produto, b);
     aud(req, 'estudo.escopo.remover', produto.id, JSON.stringify(r));
     res.json({ ok: true, ...r });
+  }));
+  // CADERNOS GUIADOS por aula (importação em rascunho; publicar é um passo à parte). Só toca o escopo informado.
+  const escopoDe = (b) => {
+    const { produto } = imp.produtorDono(b);
+    const escopo = est.Escopos.doCursoPorSlug(produto.id, est.slug(b.escopo));
+    if (!escopo) { const e = new Error('Escopo não encontrado.'); e.status = 404; throw e; }
+    return { produto, escopo };
+  };
+  app.post('/staff/api/academy/estudo/cadernos', ...PA, h((req, res) => {
+    const b = req.body || {};
+    const { produto, escopo } = escopoDe(b);
+    const r = al.importarCadernosGuiados(escopo, b.cadernos);
+    aud(req, 'estudo.cadernos.importar', produto.id, `${escopo.slug}: ${r.importados}`);
+    res.json({ ok: true, ...r });
+  }));
+  app.post('/staff/api/academy/estudo/cadernos/status', ...PA, h((req, res) => {
+    const b = req.body || {};
+    const { produto, escopo } = escopoDe(b);
+    const r = al.statusCadernosGuiados(escopo, s(b.status, 20));
+    aud(req, 'estudo.cadernos.status', produto.id, `${escopo.slug}: ${r.status} (${r.alterados})`);
+    res.json({ ok: true, ...r });
+  }));
+  app.get('/staff/api/academy/estudo/cadernos', ...PA, h((req, res) => {
+    const { escopo } = escopoDe(req.query || {});
+    res.json({ cadernos: al.resumoCadernosGuiados(escopo) });
   }));
   app.get('/staff/api/academy/estudo/resumo', ...PA, h((req, res) => {
     const { produto } = imp.produtorDono(req.query || {});

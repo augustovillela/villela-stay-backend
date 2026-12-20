@@ -227,7 +227,7 @@ async function rodar({ t, req }) {
     assert.equal((await req('PUT', `${esc()}/questoes/${idQ(7)}/anotacao`, { jar: 'nara', corpo: { texto: 'ANOTACAO-DA-NARA: confundi a regra com a exceção.' } })).st, 200);
     const c = await req('GET', `${esc()}/caderno`, { jar: 'nara' });
     assert.equal(c.st, 200, c.texto);
-    assert.deepEqual(c.json.total, { tentativas: 1, notas: 1, marcacoes: 1, anotacoes: 1 });
+    assert.deepEqual(c.json.total, { tentativas: 1, notas: 1, marcacoes: 1, anotacoes: 1, guiado: 0 });
     assert.deepEqual(c.json.disciplinas.map(d => d.aulas.map(a => a.codigo)), [['aula-um', 'aula-dois']], 'por disciplina e aula, só as aulas com algo escrito: ' + JSON.stringify(c.json.disciplinas.map(d => d.nome)));
     const [a1, a2] = c.json.disciplinas[0].aulas;
     assert.deepEqual([a1.nota.texto, a1.tentativas[0].texto, a1.tentativas[0].tipo, a1.marcacoes[0].nota], ['NOTA-DA-NARA: rever a exceção antes da prova.', 'TENTATIVA-DA-NARA: versão dois, mais completa.', 'pratica', 'MARCA-DA-NARA: cai em prova']);
@@ -235,7 +235,7 @@ async function rodar({ t, req }) {
     assert.deepEqual([a2.anotacoes.length, a2.anotacoes[0].texto], [1, 'ANOTACAO-DA-NARA: confundi a regra com a exceção.']);
     assert.ok(!/Solução guardada|"correta"/.test(c.texto), 'o caderno é o que ELA escreveu: nem solução nem gabarito');
     const lia = await req('GET', `${esc()}/caderno`, { jar: 'lia' });
-    assert.deepEqual([lia.json.total, lia.json.disciplinas], [{ tentativas: 0, notas: 0, marcacoes: 0, anotacoes: 0 }, []]);
+    assert.deepEqual([lia.json.total, lia.json.disciplinas], [{ tentativas: 0, notas: 0, marcacoes: 0, anotacoes: 0, guiado: 0 }, []]);
     assert.ok(!/DA-NARA/.test(lia.texto), 'nada da Nara no caderno da Lia');
     assert.ok(!/DA-NARA/.test((await req('GET', `${esc()}/caderno`, { jar: 'maria' })).texto), 'nem no da dona do curso');
     assert.equal((await req('GET', `${esc()}/caderno`, { jar: 'caio' })).st, 403);
@@ -588,6 +588,69 @@ async function rodar({ t, req }) {
     assert.deepEqual((await ped.expurgarAudios()).falhas, 0, 'a rotina de expurgo roda com a chave desligada');
   });
 
+  // ================= CADERNO GUIADO POR AULA (Aprendi → Pratiquei → Apliquei → Resultado) =================
+  await t('paridade/caderno guiado: importa em rascunho, o aluno só vê o publicado, salva por campo, "Meu caderno" e LGPD levam as respostas, e nada vaza', async () => {
+    const un = `${esc()}/unidades/aula-um`, nuns = `${esc()}/unidades/aula-dois`;
+    const CAD = (x = '') => ({ unidade: 'aula-um', aprendi: { resumo: 'RESUMO-GUIADO' + x + ': a regra geral e a exceção.', pontos: ['ponto um', 'ponto dois'] },
+      pratiquei: { checklist: ['Reli a regra', 'Separei a exceção'], exercicio: 'Aplique a regra a um caso seu.' },
+      apliquei: { tarefas: ['Resolva dez questões'], desafio: 'Explique a exceção em voz alta.' }, resultado: { esperado: 'Aplicar a regra sem consultar.' } });
+    // sem caderno: a aula responde "null" e a tela não mostra nada
+    let r = await req('GET', `${un}/caderno`, { jar: 'nara' });
+    assert.deepEqual([r.st, r.json.caderno], [200, null]);
+    // importação: recusa aula que não existe, caderno sem resumo e lote com item ruim (nada gravado)
+    assert.equal((await chave('POST', '/staff/api/academy/estudo/cadernos', E({ escopo: SLUG, cadernos: [{ ...CAD(), unidade: 'nao-existe' }] }))).st, 400);
+    assert.equal((await chave('POST', '/staff/api/academy/estudo/cadernos', E({ escopo: SLUG, cadernos: [CAD(), { unidade: 'aula-dois', aprendi: { resumo: '' }, apliquei: { desafio: 'x' } }] }))).st, 400);
+    assert.equal(db.prepare('SELECT COUNT(*) n FROM est_aula_caderno').get().n, 0, 'lote com erro não grava nada');
+    assert.equal((await chave('POST', '/staff/api/academy/estudo/cadernos', E({ escopo: 'escopo-fantasma', cadernos: [CAD()] }))).st, 404);
+    r = await chave('POST', '/staff/api/academy/estudo/cadernos', E({ escopo: SLUG, cadernos: [CAD()] }));
+    assert.deepEqual([r.st, r.json.importados, r.json.status], [200, 1, 'rascunho'], r.texto);
+    // rascunho: a aluna não vê, nem escreve
+    r = await req('GET', `${un}/caderno`, { jar: 'nara' });
+    assert.equal(r.json.caderno, null, 'rascunho não chega ao aluno');
+    assert.equal((await req('PUT', `${un}/caderno/resultado`, { jar: 'nara', corpo: { texto: 'não deve gravar' } })).st, 404);
+    // quem revisa o curso vê o rascunho (pelo servidor, com o dono do produto)
+    const dono = repo.Usuarios.porEmail(PROD), prod = ct.Produtos.obter(pid);
+    const rev = A.cadernoGuiado({ ...dono, papeis: dono.papeis || [] }, prod, SLUG, 'aula-um');
+    assert.ok(rev.caderno && rev.status === 'rascunho', 'o revisor vê o rascunho');
+    // publica
+    r = await chave('POST', '/staff/api/academy/estudo/cadernos/status', E({ escopo: SLUG, status: 'publicado' }));
+    assert.deepEqual([r.st, r.json.alterados], [200, 1], r.texto);
+    assert.equal((await chave('POST', '/staff/api/academy/estudo/cadernos/status', E({ escopo: SLUG, status: 'qualquer' }))).st, 400);
+    r = await req('GET', `${un}/caderno`, { jar: 'nara' });
+    assert.ok(/RESUMO-GUIADO/.test(r.json.caderno.aprendi.resumo) && r.json.status === 'publicado' && !Object.keys(r.json.respostas).length);
+    // salva por campo; campo que não existe é recusado; apagar o texto apaga a linha
+    r = await req('PUT', `${un}/caderno/check_1`, { jar: 'nara', corpo: { texto: 'CAD-DA-NARA: reli a regra.' } });
+    assert.deepEqual([r.st, r.json.texto], [200, 'CAD-DA-NARA: reli a regra.'], r.texto);
+    assert.equal((await req('PUT', `${un}/caderno/check_9`, { jar: 'nara', corpo: { texto: 'x' } })).st, 400);
+    assert.equal((await req('PUT', `${un}/caderno/tarefa_1`, { jar: 'nara', corpo: { texto: 'CAD-DA-NARA: fiz as dez questões.' } })).st, 200);
+    assert.equal((await req('PUT', `${un}/caderno/resultado`, { jar: 'nara', corpo: { texto: 'CAD-DA-NARA: apago depois' } })).st, 200);
+    assert.equal((await req('PUT', `${un}/caderno/resultado`, { jar: 'nara', corpo: { texto: '' } })).st, 200);
+    r = await req('GET', `${un}/caderno`, { jar: 'nara' });
+    assert.deepEqual(Object.keys(r.json.respostas).sort(), ['check_1', 'tarefa_1'], 'texto vazio apaga o campo');
+    assert.ok(r.json.respostas.check_1.atualizado_em);
+    // aula sem caderno não aceita resposta; a outra aluna vê o caderno em branco e o texto da Nara não vaza
+    assert.equal((await req('PUT', `${nuns}/caderno/resultado`, { jar: 'nara', corpo: { texto: 'x' } })).st, 404);
+    const daLia = await req('GET', `${un}/caderno`, { jar: 'lia' });
+    assert.deepEqual(Object.keys(daLia.json.respostas), []);
+    assert.ok(!/DA-NARA/.test(daLia.texto));
+    // "Meu caderno": as respostas aparecem na aula, na ordem do caderno, com o enunciado de cada campo
+    const mc = (await req('GET', `${esc()}/caderno`, { jar: 'nara' })).json;
+    const aula = mc.disciplinas.flatMap(d => d.aulas).find(a => a.codigo === 'aula-um');
+    assert.deepEqual(aula.guiado.map(g => [g.campo, g.secao, g.enunciado]), [['check_1', 'Pratiquei', 'Reli a regra'], ['tarefa_1', 'Apliquei', 'Resolva dez questões']]);
+    assert.equal(mc.total.guiado, 2);
+    assert.equal(JSON.stringify((await req('GET', `${esc()}/caderno`, { jar: 'lia' })).json).includes('CAD-DA-NARA'), false);
+    // reimportar um caderno publicado mantém o status e troca o texto; o que o aluno escreveu fica
+    assert.equal((await chave('POST', '/staff/api/academy/estudo/cadernos', E({ escopo: SLUG, cadernos: [CAD('-V2')] }))).st, 200);
+    r = await req('GET', `${un}/caderno`, { jar: 'nara' });
+    assert.ok(/RESUMO-GUIADO-V2/.test(r.json.caderno.aprendi.resumo) && Object.keys(r.json.respostas).length === 2);
+    assert.deepEqual((await chave('GET', `/staff/api/academy/estudo/cadernos?produtor_email=${PROD}&produto_id=${pid}&escopo=${SLUG}`)).json.cadernos, { publicado: 1 });
+    // a Lia escreve — a exportação e a exclusão (LGPD) levam o campo
+    assert.equal((await req('PUT', `${un}/caderno/exercicio`, { jar: 'lia', corpo: { texto: 'CADGUIADO-DA-LIA' } })).st, 200);
+    const ex = await req('GET', '/academy/api/me/exportar', { jar: 'lia' });
+    assert.equal(ex.json.aprendizagem.est_caderno_respostas.length, 1);
+    assert.ok(ex.texto.includes('CADGUIADO-DA-LIA') && !/CAD-DA-NARA/.test(ex.texto));
+  });
+
   // ================= D2. LGPD =================
   await t('paridade/LGPD: a exportação traz o que a aluna escreveu no Estude; excluir a conta apaga tudo — e o áudio sai na hora, antes do prazo', async () => {
     // a Lia escreve em todos os lugares
@@ -613,7 +676,7 @@ async function rodar({ t, req }) {
     assert.equal((await req('POST', '/academy/api/me/excluir', { jar: 'lia', corpo: { senha: 'errada' } })).st, 400);
     assert.equal((await req('POST', '/academy/api/me/excluir', { jar: 'lia', corpo: { senha: LIA.senha } })).st, 200);
     const n = (tabela) => db.prepare(`SELECT COUNT(*) n FROM ${tabela} WHERE user_id = ?`).get(liaId).n;
-    assert.deepEqual(['est_tentativas_bloco', 'est_notas_aula', 'est_marcacoes', 'est_anotacoes'].map(n), [0, 0, 0, 0], 'o que ela escreveu saiu');
+    assert.deepEqual(['est_tentativas_bloco', 'est_notas_aula', 'est_marcacoes', 'est_anotacoes', 'est_caderno_respostas'].map(n), [0, 0, 0, 0, 0], 'o que ela escreveu saiu');
     const tudo = JSON.stringify(db.prepare('SELECT * FROM est_pedidos WHERE user_id = ?').all(liaId));
     assert.ok(!/DA-LIA/.test(tudo), 'resposta, transcrição e contestação saíram dos pedidos');
     assert.equal(n('est_pedidos'), 2, 'os pedidos ficam (têm valor cobrado), sem o texto');
