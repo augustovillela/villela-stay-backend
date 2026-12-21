@@ -1957,8 +1957,8 @@ fs.writeFileSync(path.join(od, 'eventos.html'), eventos);
 
 // ------------------------- pacotes (página de vendas) -------------------------
 const DATAS_PACOTE = [
-  { emoji: '🎄', nome: t('Natal 2026', 'Christmas 2026', 'Navidad 2026'), periodo: t('22 a 26/12/2026 · 4 diárias', '22–26 December 2026 · 4 nights', '22 al 26/12/2026 · 4 noches') },
-  { emoji: '🎆', nome: t('Réveillon 2026/2027', "New Year's Eve 2026/2027", 'Fin de Año 2026/2027'), periodo: t('29/12/2026 a 02/01/2027 · 4 diárias', '29 Dec 2026 – 2 Jan 2027 · 4 nights', '29/12/2026 al 02/01/2027 · 4 noches') },
+  { emoji: '🎄', nome: t('Natal 2026', 'Christmas 2026', 'Navidad 2026'), periodo: t('23 a 26/12/2026 · 3 diárias', '23–26 December 2026 · 3 nights', '23 al 26/12/2026 · 3 noches') },
+  { emoji: '🎆', nome: t('Réveillon 2026/2027', "New Year's Eve 2026/2027", 'Fin de Año 2026/2027'), periodo: t('30/12/2026 a 02/01/2027 · 3 diárias', '30 Dec 2026 – 2 Jan 2027 · 3 nights', '30/12/2026 al 02/01/2027 · 3 noches') },
   { emoji: '🇧🇷', nome: t('Posse do Parlamento 2027', '2027 Congressional Inauguration', 'Toma de Posesión del Parlamento 2027'), periodo: t('1º de fevereiro de 2027 · 3 diárias', '1 February 2027 · 3 nights', '1º de febrero de 2027 · 3 noches') },
   { emoji: '🎭', nome: t('Carnaval 2027', 'Carnival 2027', 'Carnaval 2027'), periodo: t('06 a 10/02/2027 · 4 diárias', '6–10 February 2027 · 4 nights', '06 al 10/02/2027 · 4 noches') },
   // São DUAS marchas de organizadores diferentes, não duas formas de chamar a mesma:
@@ -2055,11 +2055,11 @@ const PACOTES_TEMPORADA = [
     slug: 'natal-2026', emoji: '🎄',
     reservadas: ['GD01H'], // Casa Modernista já alugada para 22 a 26/12/2026 (Augusto, 26/10/2026)
     nome: t('Natal 2026', 'Christmas 2026', 'Navidad 2026'),
-    entrada: '22/12/2026', saida: '26/12/2026',
-    periodo: t('22 a 26/12/2026 · 4 diárias', '22–26 December 2026 · 4 nights', '22 al 26/12/2026 · 4 noches'),
-    datas: t('check-in em 22 de dezembro às 14h · check-out em 26 de dezembro às 10h', 'check-in on 22 December at 2 PM · check-out on 26 December at 10 AM', 'entrada el 22 de diciembre a las 14h · salida el 26 de diciembre a las 10h'),
+    dias: 3, entrada: '23/12/2026', saida: '26/12/2026',
+    periodo: t('23 a 26/12/2026 · 3 diárias', '23–26 December 2026 · 3 nights', '23 al 26/12/2026 · 3 noches'),
+    datas: t('check-in em 23 de dezembro às 14h · check-out em 26 de dezembro às 10h', 'check-in on 23 December at 2 PM · check-out on 26 December at 10 AM', 'entrada el 23 de diciembre a las 14h · salida el 26 de diciembre a las 10h'),
     titulo: t('Natal em família numa casa inteira no Lago Sul', 'Christmas with the whole family in a private house in Lago Sul', 'Navidad en familia en una casa entera en Lago Sul'),
-    chamada: t('A ceia com todo mundo na mesma mesa, as crianças na piscina e ninguém dormindo em hotel. De 22 a 26 de dezembro, a casa é só da sua família.', 'Christmas dinner with everyone at one table, the kids in the pool and nobody sleeping in a hotel. From 22 to 26 December, the house is your family\'s alone.', 'La cena con todos en la misma mesa, los niños en la piscina y nadie durmiendo en hotel. Del 22 al 26 de diciembre, la casa es solo de tu familia.'),
+    chamada: t('A ceia com todo mundo na mesma mesa, as crianças na piscina e ninguém dormindo em hotel. De 23 a 26 de dezembro, a casa é só da sua família.', 'Christmas dinner with everyone at one table, the kids in the pool and nobody sleeping in a hotel. From 23 to 26 December, the house is your family\'s alone.', 'La cena con todos en la misma mesa, los niños en la piscina y nadie durmiendo en hotel. Del 23 al 26 de diciembre, la casa es solo de tu familia.'),
     porque: [
       ['🎄', t('A ceia na sua casa', 'Dinner in your own home', 'La cena en tu propia casa'), t('Cozinha completa e churrasqueira para a ceia do dia 24 e o almoço do dia 25, sem reserva de restaurante e sem pressa para ir embora.', 'A full kitchen and barbecue for Christmas Eve dinner and Christmas lunch, with no restaurant booking and no rush to leave.', 'Cocina completa y parrilla para la cena del 24 y el almuerzo del 25, sin reserva de restaurante y sin prisa por irse.')],
       ['👨‍👩‍👧‍👦', t('A família inteira junta', 'The whole family together', 'Toda la familia junta'), t('Avós, tios, primos e crianças sob o mesmo teto, cada núcleo com o seu quarto.', 'Grandparents, uncles, cousins and kids under one roof, each household with its own room.', 'Abuelos, tíos, primos y niños bajo el mismo techo, cada familia con su habitación.')],
@@ -2071,14 +2071,14 @@ const PACOTES_TEMPORADA = [
     slug: 'reveillon-2027', emoji: '🎆',
     reservadas: ['GD01H'], // Casa Modernista já alugada para 29/12/2026 a 02/01/2027 (Augusto, 14/12/2026)
     nome: t('Réveillon 2026/2027', "New Year's Eve 2026/2027", 'Fin de Año 2026/2027'),
-    entrada: '29/12/2026', saida: '02/01/2027',
-    periodo: t('29/12/2026 a 02/01/2027 · 4 diárias', '29 December 2026 – 2 January 2027 · 4 nights', '29/12/2026 al 02/01/2027 · 4 noches'),
-    datas: t('check-in em 29 de dezembro às 14h · check-out em 2 de janeiro às 10h', 'check-in on 29 December at 2 PM · check-out on 2 January at 10 AM', 'entrada el 29 de diciembre a las 14h · salida el 2 de enero a las 10h'),
+    dias: 3, entrada: '30/12/2026', saida: '02/01/2027',
+    periodo: t('30/12/2026 a 02/01/2027 · 3 diárias', '30 December 2026 – 2 January 2027 · 3 nights', '30/12/2026 al 02/01/2027 · 3 noches'),
+    datas: t('check-in em 30 de dezembro às 14h · check-out em 2 de janeiro às 10h', 'check-in on 30 December at 2 PM · check-out on 2 January at 10 AM', 'entrada el 30 de diciembre a las 14h · salida el 2 de enero a las 10h'),
     titulo: t('Réveillon com a sua turma, numa casa só de vocês', "New Year's Eve with your crowd, in a house that's yours alone", 'Fin de Año con tu grupo, en una casa solo para ustedes'),
     chamada: t('A virada com piscina, churrasco e as pessoas que você escolheu. Sem fila, sem ingresso de festa lotada e sem dividir o espaço com estranhos.', 'Ring in the new year with a pool, a barbecue and the people you chose. No queues, no tickets to a packed party and no sharing the space with strangers.', 'El Año Nuevo con piscina, parrilla y la gente que elegiste. Sin filas, sin entradas a fiestas llenas y sin compartir el espacio con desconocidos.'),
     porque: [
       ['🥂', t('A virada do seu jeito', 'The countdown your way', 'La medianoche a tu manera'), t('Ceia, brinde e piscina na mesma casa. Ninguém precisa dirigir de volta depois da meia-noite.', 'Dinner, a toast and the pool in the same house. Nobody has to drive home after midnight.', 'Cena, brindis y piscina en la misma casa. Nadie tiene que manejar de vuelta después de medianoche.')],
-      ['🏡', t('Quatro dias de casa cheia', 'Four days with the house full', 'Cuatro días con la casa llena'), t('Chega antes da correria do dia 31 e vai embora com calma no dia 2.', 'Arrive before the 31st rush and leave calmly on the 2nd.', 'Llega antes del ajetreo del 31 y vete con calma el día 2.')],
+      ['🏡', t('Três dias de casa cheia', 'Three days with the house full', 'Tres días con la casa llena'), t('Chega no dia 30, antes da correria do dia 31, e vai embora com calma no dia 2.', 'Arrive on the 30th, before the 31st rush, and leave calmly on the 2nd.', 'Llega el 30, antes del ajetreo del 31, y vete con calma el día 2.')],
       ['💸', t('Menos que um hotel no Réveillon', "Less than a New Year's hotel", 'Menos que un hotel en Año Nuevo'), t('O valor da casa dividido pelo grupo sai por menos do que um quarto de hotel nessa semana.', 'The house price split across the group costs less than a hotel room that week.', 'El precio de la casa dividido por el grupo sale por menos que una habitación de hotel esa semana.')]
     ],
     escassez: t('O Réveillon esgota cedo: a Casa Modernista já foi alugada e restam só 3 casas, confirmadas por ordem de reserva.', "New Year's Eve sells out early: Casa Modernista is already booked and only 3 houses are left, confirmed in booking order.", 'Fin de Año se agota pronto: la Casa Modernista ya está reservada y solo quedan 3 casas, confirmadas por orden de reserva.')
@@ -2144,20 +2144,26 @@ const reservadaEm = (p, id) => (p.reservadas || []).includes(id);
 const seloReservada = t('Já reservada', 'Already booked', 'Ya reservada');
 for (const p of PACOTES_TEMPORADA) {
   const caminho = `/${p.slug}.html`;
-  const livres = CASAS_TEMPORADA.filter(c => !reservadaEm(p, c.id));
+  const dias = p.dias || TEMPORADA_DIAS;
+  const CASAS_P = CASAS_TEMPORADA.map(c => ({ ...c, pacote: TEMPORADA_DIARIA * dias * c.hospedes + c.limpeza }));
+  const casaCat = CASAS_P.find(c => c.id === 'PL02I'), casaVil = CASAS_P.find(c => c.id === 'GI01I');
+  const comboOk = dias === 3 && !reservadaEm(p, 'PL02I') && !reservadaEm(p, 'GI01I');
+  const comboValor = CASAS_TEMPORADA.find(c => c.id === 'PL02I').pacote, comboPessoas = casaCat.hospedes + casaVil.hospedes;
+  const combo = comboOk ? `<p class="tp-aviso-reservada" style="border-left-color:#c9a96a">🏡🏡 ${t(`<strong>Grupo grande? Combo de ${comboPessoas} pessoas:</strong> Villa Catetinho + Casa Villela juntas por <strong>${real(comboValor)}</strong> (${dias} diárias, limpeza incluída). Quem reservar uma das duas primeiro leva as duas pelo preço da Villa Catetinho.`, `<strong>Big group? Combo for ${comboPessoas} guests:</strong> Villa Catetinho + Casa Villela together for <strong>${realEn(comboValor)}</strong> (${dias} nights, cleaning included). Whoever books one of the two first gets both at the Villa Catetinho price.`, `<strong>¿Grupo grande? Combo para ${comboPessoas} personas:</strong> Villa Catetinho + Casa Villela juntas por <strong>${real(comboValor)}</strong> (${dias} noches, limpieza incluida). Quien reserve una de las dos primero se lleva las dos al precio de la Villa Catetinho.`)}</p>` : '';
+  const livres = CASAS_P.filter(c => !reservadaEm(p, c.id));
   const barato = livres.reduce((a, c) => c.pacote < a.pacote ? c : a);
   const nLivres = livres.length;
   const msgWa = casa => casa
-    ? t(`Olá! Quero reservar a ${casa} para o pacote de ${p.nome} (${p.entrada} a ${p.saida}, 4 diárias). Somos um grupo de ___ pessoas.`, `Hi! I'd like to book ${casa} for the ${p.nome} package (${p.entrada} to ${p.saida}, 4 nights). We're a group of ___ people.`, `¡Hola! Quiero reservar la ${casa} para el paquete de ${p.nome} (${p.entrada} al ${p.saida}, 4 noches). Somos un grupo de ___ personas.`)
-    : t(`Olá! Quero reservar uma casa para o pacote de ${p.nome} (${p.entrada} a ${p.saida}, 4 diárias). Somos um grupo de ___ pessoas.`, `Hi! I'd like to book a house for the ${p.nome} package (${p.entrada} to ${p.saida}, 4 nights). We're a group of ___ people.`, `¡Hola! Quiero reservar una casa para el paquete de ${p.nome} (${p.entrada} al ${p.saida}, 4 noches). Somos un grupo de ___ personas.`);
+    ? t(`Olá! Quero reservar a ${casa} para o pacote de ${p.nome} (${p.entrada} a ${p.saida}, ${dias} diárias). Somos um grupo de ___ pessoas.`, `Hi! I'd like to book ${casa} for the ${p.nome} package (${p.entrada} to ${p.saida}, ${dias} nights). We're a group of ___ people.`, `¡Hola! Quiero reservar la ${casa} para el paquete de ${p.nome} (${p.entrada} al ${p.saida}, ${dias} noches). Somos un grupo de ___ personas.`)
+    : t(`Olá! Quero reservar uma casa para o pacote de ${p.nome} (${p.entrada} a ${p.saida}, ${dias} diárias). Somos um grupo de ___ pessoas.`, `Hi! I'd like to book a house for the ${p.nome} package (${p.entrada} to ${p.saida}, ${dias} nights). We're a group of ___ people.`, `¡Hola! Quiero reservar una casa para el paquete de ${p.nome} (${p.entrada} al ${p.saida}, ${dias} noches). Somos un grupo de ___ personas.`);
 
   const tabela = `<table class="tp-tabela">
     <thead><tr><th>${t('Casa', 'House', 'Casa')}</th><th>${t('Pessoas', 'Guests', 'Personas')}</th><th>${t('Por pessoa/dia', 'Per person/day', 'Por persona/día')}</th><th>${t('Pacote', 'Package', 'Paquete')}</th></tr></thead>
-    <tbody>${CASAS_TEMPORADA.map(c => `<tr><td><a href="#${c.id}">${esc(c.nome)}</a></td><td>${t('até', 'up to', 'hasta')} ${c.hospedes}</td><td>${precoTemporada(Math.ceil(c.pacote / c.hospedes / TEMPORADA_DIAS))}</td><td>${reservadaEm(p, c.id) ? `<strong class="tp-reservada">${seloReservada}</strong>` : `<strong>${precoTemporada(c.pacote)}</strong>`}</td></tr>`).join('')}</tbody>
+    <tbody>${CASAS_P.map(c => `<tr><td><a href="#${c.id}">${esc(c.nome)}</a></td><td>${t('até', 'up to', 'hasta')} ${c.hospedes}</td><td>${precoTemporada(Math.ceil(c.pacote / c.hospedes / dias))}</td><td>${reservadaEm(p, c.id) ? `<strong class="tp-reservada">${seloReservada}</strong>` : `<strong>${precoTemporada(c.pacote)}</strong>`}</td></tr>`).join('')}</tbody>
   </table>`;
 
   // Casa já reservada vai para o fim da lista: quem chega vê primeiro o que ainda pode reservar.
-  const casas = [...livres, ...CASAS_TEMPORADA.filter(c => reservadaEm(p, c.id))].map(c => {
+  const casas = [...livres, ...CASAS_P.filter(c => reservadaEm(p, c.id))].map(c => {
     const l = porId[c.id];
     const copy = COPY_SOBRE[c.id];
     const fotos = l ? fotosDaStays(l).slice(1, 5) : [];
@@ -2178,9 +2184,9 @@ for (const p of PACOTES_TEMPORADA) {
     ${destaques ? `<ul class="tp-destaques">${destaques}</ul>` : ''}
     ${comods ? `<ul class="tp-comod">${comods}</ul>` : ''}
     ${reservada ? '' : `<div class="preco-bloco">
-      <div class="preco-principal">${precoTemporada(c.pacote)} <span>· ${t(`casa completa, 4 diárias (${p.entrada} a ${p.saida})`, `whole house, 4 nights (${p.entrada} to ${p.saida})`, `casa entera, 4 noches (${p.entrada} al ${p.saida})`)}</span></div>
+      <div class="preco-principal">${precoTemporada(c.pacote)} <span>· ${t(`casa completa, ${dias} diárias (${p.entrada} a ${p.saida})`, `whole house, ${dias} nights (${p.entrada} to ${p.saida})`, `casa entera, ${dias} noches (${p.entrada} al ${p.saida})`)}</span></div>
       <div class="preco-detalhe">${t(`Com a casa cheia, sai por <strong>${precoTemporada(porPessoa)}</strong> por pessoa no período inteiro, com a limpeza incluída.`, `With the house full, it comes to <strong>${precoTemporada(porPessoa)}</strong> per person for the whole stay, cleaning included.`, `Con la casa llena, sale por <strong>${precoTemporada(porPessoa)}</strong> por persona en todo el período, con la limpieza incluida.`)}</div>
-      <div class="preco-composicao">${t(`R$ 150 por pessoa/dia × 4 dias × ${c.hospedes} hóspedes + ${real(TEMPORADA_LIMPEZA)} de limpeza`, `R$ 150 per person/day × 4 days × ${c.hospedes} guests + ${realEn(TEMPORADA_LIMPEZA)} cleaning fee`, `R$ 150 por persona/día × 4 días × ${c.hospedes} huéspedes + ${real(TEMPORADA_LIMPEZA)} de limpieza`)}</div>
+      <div class="preco-composicao">${t(`R$ 150 por pessoa/dia × ${dias} dias × ${c.hospedes} hóspedes + ${real(TEMPORADA_LIMPEZA)} de limpeza`, `R$ 150 per person/day × ${dias} days × ${c.hospedes} guests + ${realEn(TEMPORADA_LIMPEZA)} cleaning fee`, `R$ 150 por persona/día × ${dias} días × ${c.hospedes} huéspedes + ${real(TEMPORADA_LIMPEZA)} de limpieza`)}</div>
     </div>`}
     <details class="quartos">
       <summary>${t(`Ver a distribuição das camas (${c.quartos.length} acomodações)`, `See the bed layout (${c.quartos.length} rooms)`, `Ver la distribución de las camas (${c.quartos.length} habitaciones)`)}</summary>
@@ -2196,9 +2202,9 @@ for (const p of PACOTES_TEMPORADA) {
 
   const faq = [
     [t('O que está incluído no pacote?', "What's included in the package?", '¿Qué incluye el paquete?'),
-     t(`A casa inteira só para o seu grupo por 4 diárias (${p.entrada} a ${p.saida}), com piscina, churrasqueira, cozinha completa, roupa de cama e banho, Wi-Fi e a taxa de limpeza de ${real(TEMPORADA_LIMPEZA)} já somada ao valor.`, `The whole house for your group alone for 4 nights (${p.entrada} to ${p.saida}), with pool, barbecue, full kitchen, bed and bath linen, Wi-Fi and the ${realEn(TEMPORADA_LIMPEZA)} cleaning fee already added to the price.`, `La casa entera solo para tu grupo por 4 noches (${p.entrada} al ${p.saida}), con piscina, parrilla, cocina completa, ropa de cama y baño, Wi-Fi y la tarifa de limpieza de ${real(TEMPORADA_LIMPEZA)} ya sumada al precio.`)],
+     t(`A casa inteira só para o seu grupo por ${dias} diárias (${p.entrada} a ${p.saida}), com piscina, churrasqueira, cozinha completa, roupa de cama e banho, Wi-Fi e a taxa de limpeza de ${real(TEMPORADA_LIMPEZA)} já somada ao valor.`, `The whole house for your group alone for ${dias} nights (${p.entrada} to ${p.saida}), with pool, barbecue, full kitchen, bed and bath linen, Wi-Fi and the ${realEn(TEMPORADA_LIMPEZA)} cleaning fee already added to the price.`, `La casa entera solo para tu grupo por ${dias} noches (${p.entrada} al ${p.saida}), con piscina, parrilla, cocina completa, ropa de cama y baño, Wi-Fi y la tarifa de limpieza de ${real(TEMPORADA_LIMPEZA)} ya sumada al precio.`)],
     [t('Como o valor é calculado?', 'How is the price calculated?', '¿Cómo se calcula el precio?'),
-     t(`R$ 150 por pessoa por dia × 4 dias × a capacidade máxima da casa, mais ${real(TEMPORADA_LIMPEZA)} de limpeza. É o valor fechado da casa completa: com menos pessoas, o valor da casa é o mesmo.`, `R$ 150 per person per day × 4 days × the house's maximum capacity, plus a ${realEn(TEMPORADA_LIMPEZA)} cleaning fee. It is the fixed price for the whole house: with fewer people, the house price stays the same.`, `R$ 150 por persona por día × 4 días × la capacidad máxima de la casa, más ${real(TEMPORADA_LIMPEZA)} de limpieza. Es el precio cerrado de la casa entera: con menos personas, el precio de la casa es el mismo.`)],
+     t(`R$ 150 por pessoa por dia × ${dias} dias × a capacidade máxima da casa, mais ${real(TEMPORADA_LIMPEZA)} de limpeza. É o valor fechado da casa completa: com menos pessoas, o valor da casa é o mesmo.`, `R$ 150 per person per day × ${dias} days × the house's maximum capacity, plus a ${realEn(TEMPORADA_LIMPEZA)} cleaning fee. It is the fixed price for the whole house: with fewer people, the house price stays the same.`, `R$ 150 por persona por día × ${dias} días × la capacidad máxima de la casa, más ${real(TEMPORADA_LIMPEZA)} de limpieza. Es el precio cerrado de la casa entera: con menos personas, el precio de la casa es el mismo.`)],
     [t('Posso receber convidados que não vão dormir na casa?', 'Can I have guests who are not staying overnight?', '¿Puedo recibir invitados que no duermen en la casa?'),
      t(`Pode. Cada convidado custa R$ ${TEMPORADA_CONVIDADO} por pessoa por dia. A casa é residencial: som ambiente em volume moderado, controlado a partir das 22h e encerrado até meia-noite. Banda, DJ e som profissional não são permitidos.`, `Yes. Each guest costs R$ ${TEMPORADA_CONVIDADO} per person per day. The house is residential: background music at a moderate volume, turned down from 10 PM and off by midnight. Live bands, DJs and professional sound systems are not allowed.`, `Sí. Cada invitado cuesta R$ ${TEMPORADA_CONVIDADO} por persona por día. La casa es residencial: música ambiente a volumen moderado, controlada desde las 22h y apagada hasta la medianoche. No se permiten bandas, DJ ni sonido profesional.`)],
     [t('Quais os horários de entrada e saída?', 'What are the check-in and check-out times?', '¿Cuáles son los horarios de entrada y salida?'),
@@ -2209,11 +2215,11 @@ for (const p of PACOTES_TEMPORADA) {
   const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) };
   const produtosLd = {
     '@context': 'https://schema.org', '@type': 'ItemList',
-    itemListElement: CASAS_TEMPORADA.map((c, i) => ({
+    itemListElement: CASAS_P.map((c, i) => ({
       '@type': 'ListItem', position: i + 1,
       item: {
         '@type': 'Product',
-        name: t(`${p.nome} — ${c.nome} (4 diárias)`, `${p.nome} — ${c.nome} (4 nights)`, `${p.nome} — ${c.nome} (4 noches)`),
+        name: t(`${p.nome} — ${c.nome} (${dias} diárias)`, `${p.nome} — ${c.nome} (${dias} nights)`, `${p.nome} — ${c.nome} (${dias} noches)`),
         description: t(`Casa completa para até ${c.hospedes} hóspedes no Lago Sul, Brasília, de ${p.entrada} a ${p.saida}.`, `Whole house for up to ${c.hospedes} guests in Lago Sul, Brasília, from ${p.entrada} to ${p.saida}.`, `Casa entera para hasta ${c.hospedes} huéspedes en Lago Sul, Brasília, del ${p.entrada} al ${p.saida}.`),
         image: porId[c.id] ? porId[c.id].fotoPrincipal : undefined,
         offers: { '@type': 'Offer', price: c.pacote, priceCurrency: 'BRL', availability: reservadaEm(p, c.id) ? 'https://schema.org/SoldOut' : 'https://schema.org/InStock', url: `${SITE_URL}${L(caminho)}` }
@@ -2225,14 +2231,14 @@ for (const p of PACOTES_TEMPORADA) {
 
   const pagina = layout(
     t(`Pacote ${p.nome} em Brasília — casas completas no Lago Sul | Villela Stay`, `${p.nome} package in Brasília — whole houses in Lago Sul | Villela Stay`, `Paquete ${p.nome} en Brasília — casas enteras en Lago Sul | Villela Stay`),
-    t(`${p.nome}: ${p.entrada} a ${p.saida}, 4 diárias. Casas completas no Lago Sul para 15 a 24 pessoas, a partir de ${real(barato.pacote)} com limpeza incluída.`, `${p.nome}: ${p.entrada} to ${p.saida}, 4 nights. Whole houses in Lago Sul for 15 to 24 people, from ${realEn(barato.pacote)} with cleaning included.`, `${p.nome}: del ${p.entrada} al ${p.saida}, 4 noches. Casas enteras en Lago Sul para 15 a 24 personas, desde ${real(barato.pacote)} con limpieza incluida.`),
+    t(`${p.nome}: ${p.entrada} a ${p.saida}, ${dias} diárias. Casas completas no Lago Sul para 15 a 24 pessoas, a partir de ${real(barato.pacote)} com limpeza incluída.`, `${p.nome}: ${p.entrada} to ${p.saida}, ${dias} nights. Whole houses in Lago Sul for 15 to 24 people, from ${realEn(barato.pacote)} with cleaning included.`, `${p.nome}: del ${p.entrada} al ${p.saida}, ${dias} noches. Casas enteras en Lago Sul para 15 a 24 personas, desde ${real(barato.pacote)} con limpieza incluida.`),
     `
 ${heroData(CHAVE_DATA[p.emoji], `
   <h1>${p.titulo}</h1>
   <p>${p.chamada}</p>
   <div class="tp-periodo">${esc(p.nome)} · ${p.periodo}</div>
-  <p class="tp-a-partir">${nLivres < CASAS_TEMPORADA.length
-    ? t(`Restam <strong>${nLivres} de ${CASAS_TEMPORADA.length} casas</strong> para esta data · a partir de <strong>${real(barato.pacote)}</strong> com limpeza incluída`, `<strong>${nLivres} of ${CASAS_TEMPORADA.length} houses</strong> left for this date · from <strong>${realEn(barato.pacote)}</strong> with cleaning included`, `Quedan <strong>${nLivres} de ${CASAS_TEMPORADA.length} casas</strong> para esta fecha · desde <strong>${real(barato.pacote)}</strong> con limpieza incluida`)
+  <p class="tp-a-partir">${nLivres < CASAS_P.length
+    ? t(`Restam <strong>${nLivres} de ${CASAS_P.length} casas</strong> para esta data · a partir de <strong>${real(barato.pacote)}</strong> com limpeza incluída`, `<strong>${nLivres} of ${CASAS_P.length} houses</strong> left for this date · from <strong>${realEn(barato.pacote)}</strong> with cleaning included`, `Quedan <strong>${nLivres} de ${CASAS_P.length} casas</strong> para esta fecha · desde <strong>${real(barato.pacote)}</strong> con limpieza incluida`)
     : t(`4 casas completas para 15 a 24 pessoas · a partir de <strong>${real(barato.pacote)}</strong> com limpeza incluída`, `4 whole houses for 15 to 24 people · from <strong>${realEn(barato.pacote)}</strong> with cleaning included`, `4 casas enteras para 15 a 24 personas · desde <strong>${real(barato.pacote)}</strong> con limpieza incluida`)}</p>
 `)}
 <div class="pacotes-wrap">
@@ -2247,8 +2253,9 @@ ${heroData(CHAVE_DATA[p.emoji], `
 
   <section class="venda-bloco">
     <h2 class="secao-titulo">${t('O pacote', 'The package', 'El paquete')}</h2>
-    <p class="pacote-cond">${p.datas} · ${t('4 diárias', '4 nights', '4 noches')} · ${t(`convidado que não dorme na casa: R$ ${TEMPORADA_CONVIDADO} por pessoa/dia`, `guest not staying overnight: R$ ${TEMPORADA_CONVIDADO} per person/day`, `invitado que no duerme en la casa: R$ ${TEMPORADA_CONVIDADO} por persona/día`)}</p>
+    <p class="pacote-cond">${p.datas} · ${t(`${dias} diárias`, `${dias} nights`, `${dias} noches`)} · ${t(`convidado que não dorme na casa: R$ ${TEMPORADA_CONVIDADO} por pessoa/dia`, `guest not staying overnight: R$ ${TEMPORADA_CONVIDADO} per person/day`, `invitado que no duerme en la casa: R$ ${TEMPORADA_CONVIDADO} por persona/día`)}</p>
     ${tabela}
+    ${combo}
     <p class="aviso-escassez">⚠️ ${p.escassez}</p>
   </section>
 
@@ -2285,10 +2292,12 @@ const chipsDatas = DATAS_PACOTE.map(d =>
     // Marchas ainda sem landing: cartão informativo, sem link direto para o WhatsApp.
     : `<div class="chip-data">${iconeData(d.emoji, 52)}<span class="chip-texto"><strong>${esc(d.nome)}</strong><span>${esc(d.periodo)}</span></span></div>`).join('\n');
 
-const cardsCasas = CASAS_TEMPORADA.map(c => {
+const cardsCasas = CASAS_TEMPORADA.map(c0 => {
+  const c = { ...c0, pacote: TEMPORADA_DIARIA * 3 * c0.hospedes + c0.limpeza };
+  const pacote4 = c0.pacote;
   const l = porId[c.id];
   const porPessoa = Math.ceil(c.pacote / c.hospedes);
-  const porDia = Math.ceil(porPessoa / 4);
+  const porDia = Math.ceil(porPessoa / 3);
   return `
 <article class="casa-pacote">
   ${l ? img(l.fotoPrincipal, { alt: c.nome, width: 340, height: 280, sizes: '(max-width: 760px) 100vw, 340px' }) : '<img alt="" width="340" height="280">'}
@@ -2296,9 +2305,9 @@ const cardsCasas = CASAS_TEMPORADA.map(c => {
     <h3>${esc(c.nome)}</h3>
     <p class="casa-meta">🛌 ${t('até', 'up to', 'hasta')} ${c.hospedes} ${t('hóspedes', 'guests', 'huéspedes')} · 🕺 ${t('eventos para até', 'events for up to', 'eventos para hasta')} ${c.convidados} ${t('convidados', 'guests', 'invitados')} · 📍 ${esc(c.local)}</p>
     <div class="preco-bloco">
-      <div class="preco-principal">${precoTemporada(c.pacote)} <span>· ${t('pacote de 4 diárias com a casa completa', '4-night package with the whole house', 'paquete de 4 noches con la casa entera')}</span></div>
+      <div class="preco-principal">${precoTemporada(c.pacote)} <span>· ${t(`pacote de 3 diárias com a casa completa (Natal e Réveillon) · Carnaval, 4 diárias: ${real(pacote4)}`, `3-night package with the whole house (Christmas and New Year) · Carnival, 4 nights: ${realEn(pacote4)}`, `paquete de 3 noches con la casa entera (Navidad y Fin de Año) · Carnaval, 4 noches: ${real(pacote4)}`)}</span></div>
       <div class="preco-detalhe">${t(`Sai por ~<strong>${real(porPessoa)}</strong> por pessoa no total — cerca de <strong>${real(porDia)}/dia</strong>. Menos que uma diária de hotel simples nessas datas, com casa, piscina e cozinha inteiras para o seu grupo.`, `Comes to ~<strong>${real(porPessoa)}</strong> per person in total — about <strong>${real(porDia)}/day</strong>. Less than a basic hotel night on these dates, with a whole house, pool and kitchen for your group.`, `Sale por ~<strong>${real(porPessoa)}</strong> por persona en total — cerca de <strong>${real(porDia)}/día</strong>. Menos que una noche de hotel sencillo en estas fechas, con casa, piscina y cocina enteras para tu grupo.`)}</div>
-      <div class="preco-composicao">${t(`Composição: R$ 150/dia por pessoa × 4 dias × ${c.hospedes} hóspedes + ${real(c.limpeza)} de taxa de limpeza`, `Breakdown: R$ 150/day per person × 4 days × ${c.hospedes} guests + ${real(c.limpeza)} cleaning fee`, `Composición: R$ 150/día por persona × 4 días × ${c.hospedes} huéspedes + ${real(c.limpeza)} de tarifa de limpieza`)}</div>
+      <div class="preco-composicao">${t(`Composição: R$ 150/dia por pessoa × 3 dias × ${c.hospedes} hóspedes + ${real(c.limpeza)} de taxa de limpeza`, `Breakdown: R$ 150/day per person × 3 days × ${c.hospedes} guests + ${real(c.limpeza)} cleaning fee`, `Composición: R$ 150/día por persona × 3 días × ${c.hospedes} huéspedes + ${real(c.limpeza)} de tarifa de limpieza`)}</div>
     </div>
     <details class="quartos">
       <summary>${t(`Ver a distribuição das camas (${c.quartos.length} acomodações)`, `See the bed layout (${c.quartos.length} rooms)`, `Ver la distribución de las camas (${c.quartos.length} habitaciones)`)}</summary>
@@ -2347,8 +2356,8 @@ const pacotes = layout(
   </section>
 
   <section class="venda-bloco">
-    <h2 class="secao-titulo">${t('As 4 casas — pacotes de 4 diárias', 'The 4 houses — 4-night packages', 'Las 4 casas — paquetes de 4 noches')}</h2>
-    <p class="pacote-cond">${t('Natal (22 a 26/12/2026), Réveillon (29/12/2026 a 02/01/2027) e Carnaval (06 a 10/02/2027): 4 diárias, check-in às 14h e check-out às 10h, limpeza incluída. Escolha a data para ver os detalhes e reservar.', 'Christmas (22–26 Dec 2026), New Year (29 Dec 2026 – 2 Jan 2027) and Carnival (6–10 Feb 2027): 4 nights, check-in at 2 PM and check-out at 10 AM, cleaning included. Choose a date to see the details and book.', 'Navidad (22–26/12/2026), Fin de Año (29/12/2026 – 02/01/2027) y Carnaval (06–10/02/2027): 4 noches, entrada a las 14h y salida a las 10h, limpieza incluida. Elige la fecha para ver los detalles y reservar.')}</p>
+    <h2 class="secao-titulo">${t('As 4 casas — pacotes de 3 e 4 diárias', 'The 4 houses — 3 and 4-night packages', 'Las 4 casas — paquetes de 3 y 4 noches')}</h2>
+    <p class="pacote-cond">${t('Natal (23 a 26/12/2026) e Réveillon (30/12/2026 a 02/01/2027): 3 diárias. Carnaval (06 a 10/02/2027): 4 diárias. Check-in às 14h e check-out às 10h, limpeza incluída. Escolha a data para ver os detalhes e reservar.', 'Christmas (23–26 Dec 2026) and New Year (30 Dec 2026 – 2 Jan 2027): 3 nights. Carnival (6–10 Feb 2027): 4 nights. Check-in at 2 PM and check-out at 10 AM, cleaning included. Choose a date to see the details and book.', 'Navidad (23–26/12/2026) y Fin de Año (30/12/2026 – 02/01/2027): 3 noches. Carnaval (06–10/02/2027): 4 noches. Entrada a las 14h y salida a las 10h, limpieza incluida. Elige la fecha para ver los detalles y reservar.')}</p>
     ${cardsCasas}
   </section>
 
