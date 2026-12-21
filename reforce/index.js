@@ -33,6 +33,10 @@ function ambiente(dataDir) {
     // O ambiente do filho é fechado: sem repassar, a variável ligada no Render nunca chega e a ampliação não carrega.
     REFORCE_AMPLIACAO: process.env.REFORCE_AMPLIACAO === '1' ? '1' : '0',
     VIDEOS_R2_ENDPOINT: c.endpoint, VIDEOS_R2_BUCKET: c.bucket, VIDEOS_R2_CHAVE: c.chave, VIDEOS_R2_SEGREDO: c.segredo,
+    // Correção por IA do problema escrito pelo estudante: só liga com REFORCE_IA_CHAVE (e o responsável autoriza por estudante).
+    ...(process.env.REFORCE_IA_CHAVE ? { REFORCE_IA_CHAVE: process.env.REFORCE_IA_CHAVE } : {}),
+    ...(process.env.REFORCE_IA_MODELO ? { REFORCE_IA_MODELO: process.env.REFORCE_IA_MODELO } : {}),
+    ...(process.env.REFORCE_IA_LIMITE_DIA ? { REFORCE_IA_LIMITE_DIA: process.env.REFORCE_IA_LIMITE_DIA } : {}),
   };
 }
 
