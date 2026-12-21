@@ -78,12 +78,14 @@ function codigosAudioR2() {
   }
   return audiosR2;
 }
+/** Aulas com escuta: ampliação (AMP-XXX-EMn-NNN) e Língua Inglesa da BNCC (EF06LI01 a EF09LI19). */
+const CODIGO_AUDIO = /^(AMP-[A-Z]{3}-E[MF]\d-\d{3}|EF0[6-9]LI\d{2})$/;
 export function arquivoDoAudio(codigo, pasta = pastaAudios()) {
-  if (!/^AMP-[A-Z]{3}-E[MF]\d-\d{3}$/.test(codigo)) return null;
+  if (!CODIGO_AUDIO.test(codigo)) return null;
   const arq = join(pasta, `${codigo}.mp3`);
   try { return statSync(arq).isFile() ? arq : null; } catch { return null; }
 }
-export const temAudio = (codigo) => (configR2() ? /^AMP-[A-Z]{3}-E[MF]\d-\d{3}$/.test(codigo) && codigosAudioR2().has(codigo) : !!arquivoDoAudio(codigo));
+export const temAudio = (codigo) => (configR2() ? CODIGO_AUDIO.test(codigo) && codigosAudioR2().has(codigo) : !!arquivoDoAudio(codigo));
 /** Áudio de escuta (MP3) da aula. Com R2, redireciona ao endereço assinado; senão, entrega o arquivo local. Rota protegida como a do vídeo. */
 export function servirAudio(req, res, codigo) {
   const r2 = configR2();
