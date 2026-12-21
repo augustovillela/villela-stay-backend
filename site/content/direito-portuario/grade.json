@@ -316,8 +316,8 @@
   {
    "n": 53,
    "chave": "053-cap09-responsabilidade-solidaria-ogmo-e-op",
-   "titulo": "Responsabilidade solidária: OGMO e operador",
-   "tem_artigo": false
+   "titulo": "Responsabilidade solidária do OGMO e do operador portuário",
+   "tem_artigo": true
   },
   {
    "n": 54,
@@ -358,8 +358,8 @@
   {
    "n": 60,
    "chave": "060-cap10-afretamento-arts-2o-8o-9o-10-e-10-a",
-   "titulo": "Afretamento (arts. 2º, 8º, 9º, 10 e 10-A)",
-   "tem_artigo": false
+   "titulo": "Afretamento: casco nu, por tempo e por viagem",
+   "tem_artigo": true
   },
   {
    "n": 61,
@@ -400,14 +400,14 @@
   {
    "n": 67,
    "chave": "067-cap11-privilegios-maritimos",
-   "titulo": "Privilégios marítimos",
-   "tem_artigo": false
+   "titulo": "Privilégios marítimos: créditos que passam na frente da hipoteca",
+   "tem_artigo": true
   },
   {
    "n": 68,
    "chave": "068-cap11-arresto-penhora-e-venda-judicial-do",
    "titulo": "Arresto, penhora e venda judicial do navio",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 69,
@@ -437,7 +437,7 @@
    "n": 73,
    "chave": "073-cap12-agente-maritimo-consignatario-e-figu",
    "titulo": "Agente marítimo, consignatário e figuras vizinhas",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 74,
@@ -658,20 +658,20 @@
   {
    "n": 110,
    "chave": "110-cap17-a-plataforma-continental-estendida-e",
-   "titulo": "A plataforma continental estendida e o art. 76",
-   "tem_artigo": false
+   "titulo": "Plataforma continental estendida e o art. 76 da CNUDM",
+   "tem_artigo": true
   },
   {
    "n": 111,
    "chave": "111-cap17-o-acordo-bbnj-e-o-alto-mar",
-   "titulo": "O Acordo BBNJ e o alto-mar",
-   "tem_artigo": false
+   "titulo": "Acordo BBNJ: o tratado do alto-mar",
+   "tem_artigo": true
   },
   {
    "n": 112,
    "chave": "112-cap18-o-ponto-de-partida-jurisdicao-do-est",
-   "titulo": "O ponto de partida: jurisdição do Estado da bandeira e suas exceções e pirataria",
-   "tem_artigo": false
+   "titulo": "Jurisdição do Estado da bandeira, suas exceções e a pirataria",
+   "tem_artigo": true
   },
   {
    "n": 113,
@@ -682,20 +682,20 @@
   {
    "n": 114,
    "chave": "114-cap18-busca-e-salvamento-o-dever-de-socorr",
-   "titulo": "Busca e salvamento: o dever de socorro",
-   "tem_artigo": false
+   "titulo": "Busca e salvamento no mar: o dever de socorro",
+   "tem_artigo": true
   },
   {
    "n": 115,
    "chave": "115-cap18-migrantes-e-refugiados-no-mar",
-   "titulo": "Migrantes e refugiados no mar",
-   "tem_artigo": false
+   "titulo": "Migrantes e refugiados resgatados no mar",
+   "tem_artigo": true
   },
   {
    "n": 116,
    "chave": "116-cap18-a-imo-e-suas-convencoes-solas-marpol",
    "titulo": "A IMO e suas convenções: SOLAS, MARPOL e STCW",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 117,

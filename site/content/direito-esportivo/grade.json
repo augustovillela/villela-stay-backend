@@ -100,8 +100,8 @@
   {
    "n": 17,
    "chave": "017-cap03-principios-do-esporte",
-   "titulo": "Princípios do esporte",
-   "tem_artigo": false
+   "titulo": "Princípios fundamentais do esporte na LGE (art. 2º)",
+   "tem_artigo": true
   },
   {
    "n": 18,
@@ -208,8 +208,8 @@
   {
    "n": 35,
    "chave": "035-cap05-responsabilidade-dos-dirigentes",
-   "titulo": "Responsabilidade dos dirigentes",
-   "tem_artigo": false
+   "titulo": "Responsabilidade dos dirigentes de organizações esportivas",
+   "tem_artigo": true
   },
   {
    "n": 36,
@@ -262,14 +262,14 @@
   {
    "n": 44,
    "chave": "044-cap07-loterias-e-recursos-vinculados-a-clu",
-   "titulo": "Loterias e recursos vinculados a clubes e regime tributário do clube associação",
-   "tem_artigo": false
+   "titulo": "Loterias para clubes e regime tributário do clube associação",
+   "tem_artigo": true
   },
   {
    "n": 45,
    "chave": "045-cap07-tributacao-da-saf-o-tef",
-   "titulo": "Tributação da SAF: o TEF",
-   "tem_artigo": false
+   "titulo": "Tributação da SAF: o Regime de Tributação Específica do Futebol",
+   "tem_artigo": true
   },
   {
    "n": 46,
@@ -346,8 +346,8 @@
   {
    "n": 58,
    "chave": "058-cap09-a-lei-de-regencia-lei-pele-cbjd-e-a",
-   "titulo": "A lei de regência: Lei Pelé, CBJD e a Lei Geral do Esporte",
-   "tem_artigo": false
+   "titulo": "Justiça Desportiva: Lei Pelé, CBJD e Lei Geral do Esporte",
+   "tem_artigo": true
   },
   {
    "n": 59,
@@ -430,8 +430,8 @@
   {
    "n": 72,
    "chave": "072-cap10-infracoes-e-penas-o-essencial",
-   "titulo": "Infrações e penas: o essencial",
-   "tem_artigo": false
+   "titulo": "Infrações e penas na justiça desportiva: o essencial",
+   "tem_artigo": true
   },
   {
    "n": 73,
@@ -472,8 +472,8 @@
   {
    "n": 79,
    "chave": "079-cap11-regras-especificas-do-futebol-art-97",
-   "titulo": "Regras específicas do futebol (art. 97)",
-   "tem_artigo": false
+   "titulo": "Regras específicas do futebol para o atleta profissional (art. 97)",
+   "tem_artigo": true
   },
   {
    "n": 80,
@@ -484,8 +484,8 @@
   {
    "n": 81,
    "chave": "081-cap11-direito-de-arena-e-direito-de-imagem",
-   "titulo": "Direito de arena e direito de imagem (arts. 160 e 164)",
-   "tem_artigo": false
+   "titulo": "Direito de arena e direito de imagem na LGE (arts. 160 e 164)",
+   "tem_artigo": true
   },
   {
    "n": 82,
@@ -496,32 +496,32 @@
   {
    "n": 83,
    "chave": "083-cap11-trabalho-infantil-desportivo-e-apren",
-   "titulo": "Trabalho infantil desportivo e aprendizagem",
-   "tem_artigo": false
+   "titulo": "Trabalho infantil no esporte e aprendizagem",
+   "tem_artigo": true
   },
   {
    "n": 84,
    "chave": "084-cap11-poder-disciplinar-e-outras-observaco",
-   "titulo": "Poder disciplinar e outras observações",
-   "tem_artigo": false
+   "titulo": "Contrato de trabalho esportivo: competência e atuação do MPT",
+   "tem_artigo": true
   },
   {
    "n": 85,
    "chave": "085-cap12-caso-de-abertura-e-contrato-de-traba",
-   "titulo": "Caso de abertura e contrato de trabalho comum x contrato esportivo: o quadro de base",
-   "tem_artigo": false
+   "titulo": "Contrato de trabalho comum e contrato esportivo: quadro de base",
+   "tem_artigo": true
   },
   {
    "n": 86,
    "chave": "086-cap12-as-clausulas-indenizatoria-e-compens",
-   "titulo": "As cláusulas indenizatória e compensatória em profundidade",
-   "tem_artigo": false
+   "titulo": "Cláusulas indenizatória e compensatória no contrato do atleta",
+   "tem_artigo": true
   },
   {
    "n": 87,
    "chave": "087-cap12-mora-salarial-e-rescisao-indireta",
-   "titulo": "Mora salarial e rescisão indireta",
-   "tem_artigo": false
+   "titulo": "Mora salarial e rescisão indireta do atleta",
+   "tem_artigo": true
   },
   {
    "n": 88,
@@ -532,14 +532,14 @@
   {
    "n": 89,
    "chave": "089-cap12-solidariedade-e-indenizacao-de-forma",
-   "titulo": "Solidariedade e indenização de formação",
-   "tem_artigo": false
+   "titulo": "Solidariedade e indenização de formação no esporte",
+   "tem_artigo": true
   },
   {
    "n": 90,
    "chave": "090-cap12-jurisprudencia-trabalhista-luvas-bic",
-   "titulo": "Jurisprudência trabalhista: luvas, bichos, imagem e arena",
-   "tem_artigo": false
+   "titulo": "Luvas, bichos, imagem e arena na jurisprudência trabalhista",
+   "tem_artigo": true
   },
   {
    "n": 91,
@@ -550,8 +550,8 @@
   {
    "n": 92,
    "chave": "092-cap13-caso-de-abertura-e-fundamentos-o-que",
-   "titulo": "Caso de abertura e fundamentos: o que é responder civilmente",
-   "tem_artigo": false
+   "titulo": "Responsabilidade civil no esporte: o que é responder",
+   "tem_artigo": true
   },
   {
    "n": 93,
@@ -563,7 +563,7 @@
    "n": 94,
    "chave": "094-cap13-lesao-e-doenca-do-atleta-empregado-a",
    "titulo": "Lesão e doença do atleta empregado: acidente do trabalho",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 95,
@@ -574,14 +574,14 @@
   {
    "n": 96,
    "chave": "096-cap13-seguro-no-esporte-e-saude-do-atleta",
-   "titulo": "Seguro no esporte e saúde do atleta: o dever de cuidado",
-   "tem_artigo": false
+   "titulo": "Seguro no esporte e dever de cuidado com a saúde do atleta",
+   "tem_artigo": true
   },
   {
    "n": 97,
    "chave": "097-cap13-perda-de-uma-chance-e-outras-figuras",
-   "titulo": "Perda de uma chance e outras figuras de dano e casos de tragédia e de falhas na base",
-   "tem_artigo": false
+   "titulo": "Perda de uma chance e outros danos no esporte",
+   "tem_artigo": true
   },
   {
    "n": 98,
@@ -628,8 +628,8 @@
   {
    "n": 105,
    "chave": "105-cap15-ingressos-preco-e-meia-entrada",
-   "titulo": "Ingressos, preço e meia-entrada",
-   "tem_artigo": false
+   "titulo": "Ingressos, preço e meia-entrada em eventos esportivos",
+   "tem_artigo": true
   },
   {
    "n": 106,
@@ -640,14 +640,14 @@
   {
    "n": 107,
    "chave": "107-cap15-discriminacao-no-espetaculo-esportiv",
-   "titulo": "Discriminação no espetáculo esportivo",
-   "tem_artigo": false
+   "titulo": "Discriminação no espetáculo esportivo: camadas de proteção",
+   "tem_artigo": true
   },
   {
    "n": 108,
    "chave": "108-cap15-protecao-da-mulher-no-espetaculo",
-   "titulo": "Proteção da mulher no espetáculo",
-   "tem_artigo": false
+   "titulo": "Proteção da mulher no espetáculo esportivo",
+   "tem_artigo": true
   },
   {
    "n": 109,
@@ -664,20 +664,20 @@
   {
    "n": 111,
    "chave": "111-cap16-manipulacao-de-resultados",
-   "titulo": "Manipulação de resultados",
-   "tem_artigo": false
+   "titulo": "Manipulação de resultados esportivos na LGE",
+   "tem_artigo": true
   },
   {
    "n": 112,
    "chave": "112-cap16-apostas-esportivas",
-   "titulo": "Apostas esportivas",
-   "tem_artigo": false
+   "titulo": "Apostas esportivas no Brasil: antecedentes e vínculo com o esporte",
+   "tem_artigo": true
   },
   {
    "n": 113,
    "chave": "113-cap16-controle-de-dopagem",
-   "titulo": "Controle de dopagem",
-   "tem_artigo": false
+   "titulo": "Controle de dopagem na LGE (art. 174)",
+   "tem_artigo": true
   },
   {
    "n": 114,
@@ -689,7 +689,7 @@
    "n": 115,
    "chave": "115-cap16-fair-play-financeiro-e-financiamento",
    "titulo": "Fair play financeiro e financiamento do esporte",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 116,
