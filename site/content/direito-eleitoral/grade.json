@@ -1,0 +1,791 @@
+{
+ "total": 131,
+ "aulas": [
+  {
+   "n": 1,
+   "chave": "001-cap01-para-que-serve-a-historia-no-direito",
+   "titulo": "Para que serve a história no Direito Eleitoral",
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "chave": "002-cap01-primeira-republica-18891930-voto-abe",
+   "titulo": "Primeira República: voto aberto e controle local",
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "chave": "003-cap01-a-constituicao-de-1934-a-justica-ele",
+   "titulo": "Constituição de 1934: a Justiça Eleitoral no texto constitucional",
+   "tem_artigo": true
+  },
+  {
+   "n": 4,
+   "chave": "004-cap01-republica-de-1946-19461964",
+   "titulo": "República de 1946 e regime militar: o Código Eleitoral de 1965",
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "chave": "005-cap01-a-constituicao-de-1988",
+   "titulo": "Constituição de 1988 e o Direito Eleitoral",
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "chave": "006-cap01-mudancas-recentes-2024-a-2026",
+   "titulo": "Sobras eleitorais e a Lei Complementar 219/2025",
+   "tem_artigo": true
+  },
+  {
+   "n": 7,
+   "chave": "007-cap01-linha-do-tempo-e-tres-fios-condutore",
+   "titulo": "Linha do tempo do Direito Eleitoral e três fios condutores",
+   "tem_artigo": true
+  },
+  {
+   "n": 8,
+   "chave": "008-cap01-decisoes-essenciais",
+   "titulo": "Decisões essenciais do STF sobre anualidade, sobras e reeleição",
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "chave": "009-cap02-conceito-objeto-e-autonomia",
+   "titulo": "Direito Eleitoral: conceito, objeto e autonomia",
+   "tem_artigo": true
+  },
+  {
+   "n": 10,
+   "chave": "010-cap02-principios-que-atravessam-a-materia",
+   "titulo": "Princípios, hierarquia das fontes e reserva de lei eleitoral",
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "chave": "011-cap02-o-poder-normativo-da-justica-eleitor",
+   "titulo": "O poder normativo da Justiça Eleitoral",
+   "tem_artigo": true
+  },
+  {
+   "n": 12,
+   "chave": "012-cap02-a-funcao-consultiva",
+   "titulo": "Consulta na Justiça Eleitoral: função consultiva",
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "chave": "013-cap02-o-controle-das-resolucoes-do-tse-e-a",
+   "titulo": "Controle das resoluções do TSE e normas eleitorais no tempo",
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "chave": "014-cap02-interpretacao-e-integracao",
+   "titulo": "Interpretação e integração das normas eleitorais",
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "chave": "015-cap03-soberania-popular-e-formas-de-democr",
+   "titulo": "Soberania popular e formas de democracia",
+   "tem_artigo": true
+  },
+  {
+   "n": 16,
+   "chave": "016-cap03-sufragio-voto-e-escrutinio",
+   "titulo": "Sufrágio, voto e escrutínio: as diferenças",
+   "tem_artigo": true
+  },
+  {
+   "n": 17,
+   "chave": "017-cap03-voto-obrigatorio-e-facultativo",
+   "titulo": "Voto obrigatório e facultativo",
+   "tem_artigo": true
+  },
+  {
+   "n": 18,
+   "chave": "018-cap03-capacidade-eleitoral-ativa-e-passiva",
+   "titulo": "Capacidade eleitoral ativa e passiva",
+   "tem_artigo": true
+  },
+  {
+   "n": 19,
+   "chave": "019-cap03-direitos-politicos-positivos-e-negat",
+   "titulo": "Direitos políticos positivos e negativos",
+   "tem_artigo": true
+  },
+  {
+   "n": 20,
+   "chave": "020-cap04-principios-do-direito-eleitoral",
+   "titulo": "Princípios constitucionais do Direito Eleitoral",
+   "tem_artigo": true
+  },
+  {
+   "n": 21,
+   "chave": "021-cap04-anualidade-cf-art-16",
+   "titulo": "Anualidade eleitoral: o art. 16 da Constituição",
+   "tem_artigo": true
+  },
+  {
+   "n": 22,
+   "chave": "022-cap04-sistemas-eleitorais",
+   "titulo": "Sistemas eleitorais: majoritário, proporcional e misto",
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "chave": "023-cap04-coligacao-e-federacao",
+   "titulo": "Coligação e federação de partidos",
+   "tem_artigo": true
+  },
+  {
+   "n": 24,
+   "chave": "024-cap05-natureza-e-caracteristicas-da-justic",
+   "titulo": "Natureza e características da Justiça Eleitoral",
+   "tem_artigo": true
+  },
+  {
+   "n": 25,
+   "chave": "025-cap05-os-orgaos-e-a-composicao-cf-arts-118",
+   "titulo": "Órgãos da Justiça Eleitoral e composição (CF, arts. 118 a 121)",
+   "tem_artigo": true
+  },
+  {
+   "n": 26,
+   "chave": "026-cap05-as-funcoes-da-justica-eleitoral",
+   "titulo": "As funções da Justiça Eleitoral",
+   "tem_artigo": true
+  },
+  {
+   "n": 27,
+   "chave": "027-cap05-competencia",
+   "titulo": "Competência do TSE e dos demais órgãos eleitorais",
+   "tem_artigo": true
+  },
+  {
+   "n": 28,
+   "chave": "028-cap05-recursos-e-meios-de-impugnacao",
+   "titulo": "Recursos na Justiça Eleitoral: decisões do TSE e dos TREs",
+   "tem_artigo": true
+  },
+  {
+   "n": 29,
+   "chave": "029-cap05-divisao-geografica-e-a-organizacao-d",
+   "titulo": "Divisão geográfica do serviço eleitoral: zona, seção e local",
+   "tem_artigo": true
+  },
+  {
+   "n": 30,
+   "chave": "030-cap05-ministerio-publico-eleitoral-lc-75-1",
+   "titulo": "Ministério Público Eleitoral (LC 75/1993)",
+   "tem_artigo": true
+  },
+  {
+   "n": 31,
+   "chave": "031-cap06-o-que-e-um-partido-politico",
+   "titulo": "Partido político: natureza jurídica e função pública",
+   "tem_artigo": true
+  },
+  {
+   "n": 32,
+   "chave": "032-cap06-como-se-cria-um-partido-duas-etapas",
+   "titulo": "Como se cria um partido político: as duas etapas",
+   "tem_artigo": true
+  },
+  {
+   "n": 33,
+   "chave": "033-cap06-autonomia-partidaria-e-seu-limite",
+   "titulo": "Autonomia partidária e seu limite",
+   "tem_artigo": true
+  },
+  {
+   "n": 34,
+   "chave": "034-cap06-clausula-de-desempenho-barreira",
+   "titulo": "Cláusula de desempenho (cláusula de barreira)",
+   "tem_artigo": true
+  },
+  {
+   "n": 35,
+   "chave": "035-cap06-fidelidade-partidaria-e-perda-de-man",
+   "titulo": "Fidelidade partidária e perda de mandato",
+   "tem_artigo": true
+  },
+  {
+   "n": 36,
+   "chave": "036-cap06-prestacao-de-contas-partidarias",
+   "titulo": "Prestação de contas dos partidos e fontes vedadas",
+   "tem_artigo": true
+  },
+  {
+   "n": 37,
+   "chave": "037-cap06-fundo-partidario",
+   "titulo": "Fundo Partidário: origem e distribuição",
+   "tem_artigo": true
+  },
+  {
+   "n": 38,
+   "chave": "038-cap06-instrumentos-de-democracia-direta-pl",
+   "titulo": "Plebiscito, referendo e iniciativa popular",
+   "tem_artigo": true
+  },
+  {
+   "n": 39,
+   "chave": "039-cap06-jurisprudencia-e-normas-essenciais",
+   "titulo": "Fidelidade e partidos: jurisprudência e normas essenciais",
+   "tem_artigo": true
+  },
+  {
+   "n": 40,
+   "chave": "040-cap07-alistamento-eleitoral",
+   "titulo": "Alistamento eleitoral: conceito e quadro constitucional",
+   "tem_artigo": true
+  },
+  {
+   "n": 41,
+   "chave": "041-cap07-transferencia-e-cancelamento-da-insc",
+   "titulo": "Transferência e cancelamento da inscrição eleitoral",
+   "tem_artigo": true
+  },
+  {
+   "n": 42,
+   "chave": "042-cap07-domicilio-eleitoral-e-filiacao-parti",
+   "titulo": "Domicílio eleitoral e filiação partidária",
+   "tem_artigo": true
+  },
+  {
+   "n": 43,
+   "chave": "043-cap07-convencoes-partidarias",
+   "titulo": "Convenções partidárias: período e regras",
+   "tem_artigo": true
+  },
+  {
+   "n": 44,
+   "chave": "044-cap07-numero-de-candidatos-e-cota-de-gener",
+   "titulo": "Número de candidatos por partido e cota de gênero",
+   "tem_artigo": true
+  },
+  {
+   "n": 45,
+   "chave": "045-cap07-o-pedido-de-registro-de-candidatura",
+   "titulo": "Pedido de registro de candidatura: prazo e documentos",
+   "tem_artigo": true
+  },
+  {
+   "n": 46,
+   "chave": "046-cap07-impugnacao-do-registro",
+   "titulo": "Impugnação do registro de candidatura",
+   "tem_artigo": true
+  },
+  {
+   "n": 47,
+   "chave": "047-cap08-conceitos-basicos",
+   "titulo": "Capacidade eleitoral passiva: conceitos básicos",
+   "tem_artigo": true
+  },
+  {
+   "n": 48,
+   "chave": "048-cap08-as-condicoes-de-elegibilidade-cf-art",
+   "titulo": "Condições de elegibilidade e idades mínimas (CF, art. 14, § 3º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 49,
+   "chave": "049-cap08-inelegibilidades-constitucionais",
+   "titulo": "Inelegibilidades constitucionais: analfabetos e reeleição",
+   "tem_artigo": true
+  },
+  {
+   "n": 50,
+   "chave": "050-cap08-a-lc-64-1990-e-a-lei-da-ficha-limpa",
+   "titulo": "LC 64/1990 e Lei da Ficha Limpa: o que mudou",
+   "tem_artigo": true
+  },
+  {
+   "n": 51,
+   "chave": "051-cap08-desincompatibilizacao",
+   "titulo": "Desincompatibilização: afastamento do cargo antes da eleição",
+   "tem_artigo": true
+  },
+  {
+   "n": 52,
+   "chave": "052-cap08-afericao-suspensao-e-superveniencia",
+   "titulo": "Aferição das inelegibilidades, suspensão cautelar e superveniência",
+   "tem_artigo": true
+  },
+  {
+   "n": 53,
+   "chave": "053-cap08-direitos-politicos-perda-e-suspensao",
+   "titulo": "Perda e suspensão dos direitos políticos (CF, art. 15)",
+   "tem_artigo": true
+  },
+  {
+   "n": 54,
+   "chave": "054-cap09-por-que-existem-acoes-afirmativas-na",
+   "titulo": "Ações afirmativas na política: por que existem",
+   "tem_artigo": true
+  },
+  {
+   "n": 55,
+   "chave": "055-cap09-a-cota-de-genero-nas-candidaturas",
+   "titulo": "Cota de gênero nas candidaturas: o art. 10, § 3º",
+   "tem_artigo": true
+  },
+  {
+   "n": 56,
+   "chave": "056-cap09-fraude-a-cota-de-genero",
+   "titulo": "Fraude à cota de gênero e a Súmula 73 do TSE",
+   "tem_artigo": true
+  },
+  {
+   "n": 57,
+   "chave": "057-cap09-dinheiro-e-tempo-de-propaganda-para",
+   "titulo": "Recursos e tempo de propaganda para candidatas: a ADI 5.617",
+   "tem_artigo": true
+  },
+  {
+   "n": 58,
+   "chave": "058-cap09-pessoas-negras-recursos-e-peso-do-vo",
+   "titulo": "Pessoas negras: recursos e contagem em dobro dos votos",
+   "tem_artigo": true
+  },
+  {
+   "n": 59,
+   "chave": "059-cap09-violencia-politica-contra-a-mulher",
+   "titulo": "Violência política contra a mulher: a Lei 14.192/2021",
+   "tem_artigo": true
+  },
+  {
+   "n": 60,
+   "chave": "060-cap09-pessoas-com-deficiencia-e-outros-gru",
+   "titulo": "Pessoas com deficiência e outros grupos na política",
+   "tem_artigo": true
+  },
+  {
+   "n": 61,
+   "chave": "061-cap09-jurisprudencia-essencial",
+   "titulo": "Ações afirmativas: jurisprudência essencial",
+   "tem_artigo": true
+  },
+  {
+   "n": 62,
+   "chave": "062-cap10-por-que-o-financiamento-e-tema-de-pr",
+   "titulo": "Financiamento de campanha: por que importa e o modelo adotado",
+   "tem_artigo": true
+  },
+  {
+   "n": 63,
+   "chave": "063-cap10-pessoas-fisicas-e-autofinanciamento",
+   "titulo": "Doação de pessoas físicas e autofinanciamento (art. 23)",
+   "tem_artigo": true
+  },
+  {
+   "n": 64,
+   "chave": "064-cap10-gastos-eleitorais-e-limites",
+   "titulo": "Gastos eleitorais e seus limites (art. 26)",
+   "tem_artigo": true
+  },
+  {
+   "n": 65,
+   "chave": "065-cap10-fundos-publicos",
+   "titulo": "Fundo Partidário e FEFC no financiamento de campanha",
+   "tem_artigo": true
+  },
+  {
+   "n": 66,
+   "chave": "066-cap10-requisitos-para-arrecadar-e-gastar-e",
+   "titulo": "Requisitos para arrecadar e gastar e prestação de contas",
+   "tem_artigo": true
+  },
+  {
+   "n": 67,
+   "chave": "067-cap10-captacao-ou-gastos-ilicitos-de-recur",
+   "titulo": "Captação ou gastos ilícitos de recursos: o art. 30-A",
+   "tem_artigo": true
+  },
+  {
+   "n": 68,
+   "chave": "068-cap10-representacao-por-doacao-acima-do-li",
+   "titulo": "Doação acima do limite: representação e decisões essenciais",
+   "tem_artigo": true
+  },
+  {
+   "n": 69,
+   "chave": "069-cap11-conceitos-propaganda-eleitoral-parti",
+   "titulo": "Propaganda eleitoral, partidária e institucional: conceitos",
+   "tem_artigo": true
+  },
+  {
+   "n": 70,
+   "chave": "070-cap11-onde-bens-publicos-de-uso-comum-e-pa",
+   "titulo": "Propaganda em bens públicos, de uso comum e particulares",
+   "tem_artigo": true
+  },
+  {
+   "n": 71,
+   "chave": "071-cap11-como-meios-proibidos-e-permitidos-ar",
+   "titulo": "Meios de propaganda proibidos e permitidos (art. 39)",
+   "tem_artigo": true
+  },
+  {
+   "n": 72,
+   "chave": "072-cap11-radio-televisao-e-imprensa",
+   "titulo": "Propaganda no rádio, na televisão e na imprensa",
+   "tem_artigo": true
+  },
+  {
+   "n": 73,
+   "chave": "073-cap11-internet-impulsionamento-e-inteligen",
+   "titulo": "Propaganda na internet e inteligência artificial: visão geral",
+   "tem_artigo": true
+  },
+  {
+   "n": 74,
+   "chave": "074-cap11-direito-de-resposta-art-58",
+   "titulo": "Direito de resposta na propaganda eleitoral (art. 58)",
+   "tem_artigo": true
+  },
+  {
+   "n": 75,
+   "chave": "075-cap11-poder-de-policia-e-processamento-das",
+   "titulo": "Poder de polícia sobre a propaganda e processamento das representações",
+   "tem_artigo": true
+  },
+  {
+   "n": 76,
+   "chave": "076-cap12-por-que-um-capitulo-sobre-o-direito",
+   "titulo": "Direito eleitoral digital: por que um capítulo e o arcabouço normativo",
+   "tem_artigo": true
+  },
+  {
+   "n": 77,
+   "chave": "077-cap12-propaganda-eleitoral-na-internet-as",
+   "titulo": "Propaganda eleitoral na internet: as regras do jogo",
+   "tem_artigo": true
+  },
+  {
+   "n": 78,
+   "chave": "078-cap12-impulsionamento-de-conteudo",
+   "titulo": "Impulsionamento de conteúdo na campanha",
+   "tem_artigo": true
+  },
+  {
+   "n": 79,
+   "chave": "079-cap12-anonimato-perfis-falsos-e-disparo-em",
+   "titulo": "Anonimato, perfis falsos e disparo em massa",
+   "tem_artigo": true
+  },
+  {
+   "n": 80,
+   "chave": "080-cap12-desinformacao-honra-e-direito-de-res",
+   "titulo": "Desinformação, honra e direito de resposta na internet",
+   "tem_artigo": true
+  },
+  {
+   "n": 81,
+   "chave": "081-cap12-inteligencia-artificial-conteudo-sin",
+   "titulo": "Inteligência artificial, conteúdo sintético e deepfake na campanha",
+   "tem_artigo": true
+  },
+  {
+   "n": 82,
+   "chave": "082-cap12-responsabilidade-das-plataformas-o-r",
+   "titulo": "Responsabilidade das plataformas: regime geral e eleitoral",
+   "tem_artigo": true
+  },
+  {
+   "n": 83,
+   "chave": "083-cap12-protecao-de-dados-pessoais-e-campanh",
+   "titulo": "Proteção de dados pessoais e campanha eleitoral",
+   "tem_artigo": true
+  },
+  {
+   "n": 84,
+   "chave": "084-cap12-violencia-politica-de-genero-no-ambi",
+   "titulo": "Violência política de gênero no ambiente digital",
+   "tem_artigo": true
+  },
+  {
+   "n": 85,
+   "chave": "085-cap12-competencia-e-processo",
+   "titulo": "Direito eleitoral digital: competência e processo",
+   "tem_artigo": true
+  },
+  {
+   "n": 86,
+   "chave": "086-cap13-visao-do-capitulo-e-atos-preparatori",
+   "titulo": "Dia da eleição e ilícitos que cassam mandatos: visão do capítulo",
+   "tem_artigo": true
+  },
+  {
+   "n": 87,
+   "chave": "087-cap13-policia-dos-trabalhos-e-a-prisao-no",
+   "titulo": "Polícia dos trabalhos e prisão no período eleitoral",
+   "tem_artigo": true
+  },
+  {
+   "n": 88,
+   "chave": "088-cap13-apuracao-proclamacao-e-diplomacao",
+   "titulo": "Apuração, proclamação e diplomação",
+   "tem_artigo": true
+  },
+  {
+   "n": 89,
+   "chave": "089-cap13-nulidade-e-anulabilidade-da-votacao",
+   "titulo": "Nulidade e anulabilidade da votação (CE, arts. 220 e 221)",
+   "tem_artigo": true
+  },
+  {
+   "n": 90,
+   "chave": "090-cap13-captacao-ilicita-de-sufragio-lei-9-5",
+   "titulo": "Captação ilícita de sufrágio: o art. 41-A",
+   "tem_artigo": true
+  },
+  {
+   "n": 91,
+   "chave": "091-cap13-condutas-vedadas-a-agentes-publicos",
+   "titulo": "Condutas vedadas a agentes públicos (arts. 73 a 78)",
+   "tem_artigo": true
+  },
+  {
+   "n": 92,
+   "chave": "092-cap13-abuso-de-poder-lc-64-1990-art-22",
+   "titulo": "Abuso de poder na AIJE (LC 64/1990, art. 22)",
+   "tem_artigo": true
+  },
+  {
+   "n": 93,
+   "chave": "093-cap13-o-art-30-a-e-a-gravidade-como-fio-co",
+   "titulo": "Art. 30-A e a gravidade como fio condutor dos ilícitos",
+   "tem_artigo": true
+  },
+  {
+   "n": 94,
+   "chave": "094-cap14-por-que-estudar-a-urna-em-direito-el",
+   "titulo": "A urna eletrônica no Direito Eleitoral: valores e base normativa",
+   "tem_artigo": true
+  },
+  {
+   "n": 95,
+   "chave": "095-cap14-o-ciclo-do-voto-eletronico-passo-a-p",
+   "titulo": "O ciclo do voto eletrônico, passo a passo",
+   "tem_artigo": true
+  },
+  {
+   "n": 96,
+   "chave": "096-cap14-identificacao-do-eleitor-e-biometria",
+   "titulo": "Biometria e mecanismos de auditoria da urna",
+   "tem_artigo": true
+  },
+  {
+   "n": 97,
+   "chave": "097-cap14-o-voto-impresso-lei-stf-e-congresso",
+   "titulo": "Voto impresso: art. 59-A, ADI 5889 e Congresso",
+   "tem_artigo": true
+  },
+  {
+   "n": 98,
+   "chave": "098-cap14-responsabilizacao-por-ataques-ao-sis",
+   "titulo": "Responsabilização por ataques ao sistema eletrônico de votação",
+   "tem_artigo": true
+  },
+  {
+   "n": 99,
+   "chave": "099-cap14-cadeia-de-custodia-e-nulidades-da-vo",
+   "titulo": "Cadeia de custódia e nulidades da votação eletrônica",
+   "tem_artigo": true
+  },
+  {
+   "n": 100,
+   "chave": "100-cap14-fiscalizacao-publicidade-e-dados-con",
+   "titulo": "Fiscalização, publicidade e dados da urna: contrapesos",
+   "tem_artigo": true
+  },
+  {
+   "n": 101,
+   "chave": "101-cap15-vocabulario-o-que-cada-expressao-sig",
+   "titulo": "Eleição suplementar e renovação: vocabulário",
+   "tem_artigo": true
+  },
+  {
+   "n": 102,
+   "chave": "102-cap15-o-fundamento-por-que-existe-eleicao",
+   "titulo": "Por que existe eleição fora de época",
+   "tem_artigo": true
+  },
+  {
+   "n": 103,
+   "chave": "103-cap15-a-adi-5525-stf-2018",
+   "titulo": "A ADI 5525 (STF, 2018) e o art. 224 do Código Eleitoral",
+   "tem_artigo": true
+  },
+  {
+   "n": 104,
+   "chave": "104-cap15-eleicao-direta-ou-indireta-criterio",
+   "titulo": "Eleição direta ou indireta: o critério do tempo",
+   "tem_artigo": true
+  },
+  {
+   "n": 105,
+   "chave": "105-cap15-quem-concorre-na-nova-eleicao",
+   "titulo": "Quem pode concorrer na nova eleição",
+   "tem_artigo": true
+  },
+  {
+   "n": 106,
+   "chave": "106-cap15-calendario-e-regras-da-suplementar",
+   "titulo": "Calendário e regras da eleição suplementar",
+   "tem_artigo": true
+  },
+  {
+   "n": 107,
+   "chave": "107-cap15-majoritario-e-proporcional-o-que-mud",
+   "titulo": "Majoritário e proporcional: nova eleição e vacância no Executivo",
+   "tem_artigo": true
+  },
+  {
+   "n": 108,
+   "chave": "108-cap15-decisoes-essenciais",
+   "titulo": "Eleição suplementar: decisões essenciais",
+   "tem_artigo": true
+  },
+  {
+   "n": 109,
+   "chave": "109-cap16-como-ler-o-quadro-o-metodo-dos-seis",
+   "titulo": "Ilícitos eleitorais: o método dos seis campos",
+   "tem_artigo": true
+  },
+  {
+   "n": 110,
+   "chave": "110-cap16-a-matriz-principal",
+   "titulo": "Quadro dos ilícitos eleitorais: a matriz principal",
+   "tem_artigo": true
+  },
+  {
+   "n": 111,
+   "chave": "111-cap16-as-sancoes-uma-a-uma",
+   "titulo": "As sanções eleitorais, uma a uma",
+   "tem_artigo": true
+  },
+  {
+   "n": 112,
+   "chave": "112-cap16-casos-de-fronteira-e-figuras-que-a-p",
+   "titulo": "Casos de fronteira: caixa dois e outras figuras de prova",
+   "tem_artigo": true
+  },
+  {
+   "n": 113,
+   "chave": "113-cap16-como-combinar-as-acoes-um-roteiro-de",
+   "titulo": "Como combinar as ações eleitorais: um roteiro de escolha",
+   "tem_artigo": true
+  },
+  {
+   "n": 114,
+   "chave": "114-cap16-independencia-das-esferas-e-limite-d",
+   "titulo": "Independência das esferas e limite de duplicidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 115,
+   "chave": "115-cap17-as-acoes-no-tempo-e-a-airc-acao-de-i",
+   "titulo": "As ações eleitorais no tempo e a AIRC",
+   "tem_artigo": true
+  },
+  {
+   "n": 116,
+   "chave": "116-cap17-aije-e-representacoes-especiais",
+   "titulo": "AIJE e representações especiais",
+   "tem_artigo": true
+  },
+  {
+   "n": 117,
+   "chave": "117-cap17-aime-e-rced",
+   "titulo": "AIME e RCED: ações após a diplomação",
+   "tem_artigo": true
+  },
+  {
+   "n": 118,
+   "chave": "118-cap17-recursos-eleitorais-regras-gerais-ce",
+   "titulo": "Recursos eleitorais: regras gerais (CE, arts. 257 a 259)",
+   "tem_artigo": true
+  },
+  {
+   "n": 119,
+   "chave": "119-cap17-a-escada-recursal",
+   "titulo": "A escada recursal na Justiça Eleitoral",
+   "tem_artigo": true
+  },
+  {
+   "n": 120,
+   "chave": "120-cap17-rescisoria-habeas-corpus-e-mandado-d",
+   "titulo": "Ação rescisória, habeas corpus e mandado de segurança eleitorais",
+   "tem_artigo": true
+  },
+  {
+   "n": 121,
+   "chave": "121-cap18-natureza-e-panorama-e-regras-gerais",
+   "titulo": "Direito Penal Eleitoral: natureza, fontes e regras gerais",
+   "tem_artigo": true
+  },
+  {
+   "n": 122,
+   "chave": "122-cap18-principais-crimes-por-bem-juridico",
+   "titulo": "Principais crimes eleitorais por bem jurídico",
+   "tem_artigo": true
+  },
+  {
+   "n": 123,
+   "chave": "123-cap18-transporte-e-refeicoes-a-eleitores-l",
+   "titulo": "Transporte e refeições a eleitores (Lei 6.091/1974)",
+   "tem_artigo": true
+  },
+  {
+   "n": 124,
+   "chave": "124-cap18-crime-eleitoral-e-ilicito-civel-elei",
+   "titulo": "Crime eleitoral e ilícito cível-eleitoral: o mesmo fato",
+   "tem_artigo": true
+  },
+  {
+   "n": 125,
+   "chave": "125-cap18-o-rito-do-processo-penal-eleitoral",
+   "titulo": "O rito do processo penal eleitoral",
+   "tem_artigo": true
+  },
+  {
+   "n": 126,
+   "chave": "126-cap18-nulidades-e-preclusao-da-votacao-com",
+   "titulo": "Nulidades e preclusão da votação (arts. 219 a 224)",
+   "tem_artigo": true
+  },
+  {
+   "n": 127,
+   "chave": "127-cap19-como-ler-a-jurisprudencia-eleitoral",
+   "titulo": "Como ler a jurisprudência eleitoral",
+   "tem_artigo": false
+  },
+  {
+   "n": 128,
+   "chave": "128-cap19-financiamento-de-campanhas",
+   "titulo": "Financiamento de campanhas",
+   "tem_artigo": false
+  },
+  {
+   "n": 129,
+   "chave": "129-cap19-inelegibilidades-e-ficha-limpa",
+   "titulo": "Inelegibilidades e Ficha Limpa",
+   "tem_artigo": false
+  },
+  {
+   "n": 130,
+   "chave": "130-cap19-partidos-mandato-e-sistema-proporcio",
+   "titulo": "Partidos, mandato e sistema proporcional",
+   "tem_artigo": false
+  },
+  {
+   "n": 131,
+   "chave": "131-cap19-fraude-a-cota-de-genero",
+   "titulo": "Fraude à cota de gênero",
+   "tem_artigo": false
+  }
+ ]
+}
