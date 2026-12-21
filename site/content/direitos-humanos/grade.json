@@ -1,0 +1,683 @@
+{
+ "total": 113,
+ "aulas": [
+  {
+   "n": 1,
+   "chave": "001-cap01-conceito-e-terminologia",
+   "titulo": "Direitos humanos: conceito e terminologia",
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "chave": "002-cap01-fundamento-dos-direitos-humanos",
+   "titulo": "Fundamento dos direitos humanos: as correntes",
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "chave": "003-cap01-caracteristicas-dos-direitos-humanos",
+   "titulo": "Características dos direitos humanos",
+   "tem_artigo": true
+  },
+  {
+   "n": 4,
+   "chave": "004-cap01-dimensoes-geracoes-de-direitos",
+   "titulo": "Dimensões (gerações) dos direitos humanos",
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "chave": "005-cap01-universalismo-e-relativismo-cultural",
+   "titulo": "Universalismo e relativismo cultural",
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "chave": "006-cap01-os-direitos-humanos-na-constituicao",
+   "titulo": "Direitos humanos na Constituição de 1988: dispositivos estruturantes",
+   "tem_artigo": true
+  },
+  {
+   "n": 7,
+   "chave": "007-cap01-limites-colisao-e-protecao-progressi",
+   "titulo": "Limites, colisão e proteção progressiva dos direitos",
+   "tem_artigo": true
+  },
+  {
+   "n": 8,
+   "chave": "008-cap02-da-lei-natural-a-lei-posta",
+   "titulo": "Da lei natural à lei posta: jusnaturalismo clássico e moderno",
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "chave": "009-cap02-kant-a-dignidade-como-valor-sem-prec",
+   "titulo": "Kant: a dignidade como valor sem preço",
+   "tem_artigo": true
+  },
+  {
+   "n": 10,
+   "chave": "010-cap02-hannah-arendt-o-direito-a-ter-direit",
+   "titulo": "Hannah Arendt: o direito a ter direitos",
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "chave": "011-cap02-norberto-bobbio-historicidade-e-prot",
+   "titulo": "Bobbio e Amartya Sen: historicidade, proteção e capacidades",
+   "tem_artigo": true
+  },
+  {
+   "n": 12,
+   "chave": "012-cap02-jurgen-habermas-discurso-democracia",
+   "titulo": "Habermas: discurso, democracia e cooriginalidade dos direitos",
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "chave": "013-cap02-direitos-humanos-direitos-fundamenta",
+   "titulo": "Direitos humanos, fundamentais e da personalidade: três planos",
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "chave": "014-cap03-estrutura-dos-direitos-fundamentais",
+   "titulo": "Estrutura dos direitos fundamentais na Constituição de 1988",
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "chave": "015-cap03-o-art-5o-em-quadro",
+   "titulo": "O art. 5º da Constituição em quadro",
+   "tem_artigo": true
+  },
+  {
+   "n": 16,
+   "chave": "016-cap03-direitos-sociais-arts-6o-e-7o",
+   "titulo": "Direitos sociais: arts. 6º e 7º da Constituição",
+   "tem_artigo": true
+  },
+  {
+   "n": 17,
+   "chave": "017-cap03-clausulas-petreas",
+   "titulo": "Cláusulas pétreas: art. 60, § 4º, da Constituição",
+   "tem_artigo": true
+  },
+  {
+   "n": 18,
+   "chave": "018-cap03-eficacia-horizontal-dos-direitos-fun",
+   "titulo": "Eficácia horizontal dos direitos fundamentais",
+   "tem_artigo": true
+  },
+  {
+   "n": 19,
+   "chave": "019-cap03-proibicao-do-retrocesso",
+   "titulo": "Proibição do retrocesso nos direitos fundamentais",
+   "tem_artigo": true
+  },
+  {
+   "n": 20,
+   "chave": "020-cap03-minimo-existencial-e-reserva-do-poss",
+   "titulo": "Mínimo existencial e reserva do possível",
+   "tem_artigo": true
+  },
+  {
+   "n": 21,
+   "chave": "021-cap04-antecedentes-historicos",
+   "titulo": "Antecedentes históricos dos direitos humanos",
+   "tem_artigo": true
+  },
+  {
+   "n": 22,
+   "chave": "022-cap04-a-internacionalizacao-apos-1945",
+   "titulo": "A internacionalização dos direitos humanos após 1945",
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "chave": "023-cap04-outros-marcos-do-pos-guerra-visao-de",
+   "titulo": "Marcos do pós-guerra e os Pactos de 1966",
+   "tem_artigo": true
+  },
+  {
+   "n": 24,
+   "chave": "024-cap04-soft-law-e-hard-law-e-do-estado-ao-i",
+   "titulo": "Soft law e hard law e a posição da pessoa no direito internacional",
+   "tem_artigo": true
+  },
+  {
+   "n": 25,
+   "chave": "025-cap04-a-conferencia-de-viena-de-1993",
+   "titulo": "A Conferência de Viena de 1993",
+   "tem_artigo": true
+  },
+  {
+   "n": 26,
+   "chave": "026-cap05-como-ler-a-vida-de-um-tratado",
+   "titulo": "Como ler a vida de um tratado: adoção, assinatura e ratificação",
+   "tem_artigo": true
+  },
+  {
+   "n": 27,
+   "chave": "027-cap05-linha-do-tempo-geral",
+   "titulo": "Linha do tempo geral dos direitos humanos",
+   "tem_artigo": true
+  },
+  {
+   "n": 28,
+   "chave": "028-cap05-quem-assinou-o-que-roteiro-para-as-p",
+   "titulo": "Quem assinou o quê: sequência dos tratados de direitos humanos",
+   "tem_artigo": true
+  },
+  {
+   "n": 29,
+   "chave": "029-cap05-os-temas-por-onda-em-chave-de-estudo",
+   "titulo": "Os temas por onda: direitos, instrumentos e ideia-chave",
+   "tem_artigo": true
+  },
+  {
+   "n": 30,
+   "chave": "030-cap06-por-que-a-incorporacao-importa-e-as",
+   "titulo": "Incorporação de tratados de direitos humanos: fases e importância",
+   "tem_artigo": true
+  },
+  {
+   "n": 31,
+   "chave": "031-cap06-o-art-5o-2o-e-3o-da-constituicao",
+   "titulo": "O art. 5º, §§ 2º e 3º, da Constituição e os tratados",
+   "tem_artigo": true
+  },
+  {
+   "n": 32,
+   "chave": "032-cap06-a-hierarquia-tres-degraus-posicao-do",
+   "titulo": "A hierarquia dos tratados de direitos humanos: três degraus",
+   "tem_artigo": true
+  },
+  {
+   "n": 33,
+   "chave": "033-cap06-o-caso-guia-prisao-civil-do-deposita",
+   "titulo": "Caso-guia: prisão civil do depositário infiel",
+   "tem_artigo": true
+  },
+  {
+   "n": 34,
+   "chave": "034-cap06-federalizacao-o-incidente-de-desloca",
+   "titulo": "Federalização: incidente de deslocamento de competência (IDC)",
+   "tem_artigo": true
+  },
+  {
+   "n": 35,
+   "chave": "035-cap07-como-ler-o-quadro-e-o-que-aprender-d",
+   "titulo": "Como ler o quadro dos tratados de direitos humanos",
+   "tem_artigo": true
+  },
+  {
+   "n": 36,
+   "chave": "036-cap07-a-ec-45-2004-passo-a-passo",
+   "titulo": "A EC 45/2004 e os direitos humanos, passo a passo",
+   "tem_artigo": true
+  },
+  {
+   "n": 37,
+   "chave": "037-cap07-o-estatuto-de-roma-e-o-art-5o-4o-e-a",
+   "titulo": "Estatuto de Roma, art. 5º, § 4º, e a teoria do duplo controle",
+   "tem_artigo": true
+  },
+  {
+   "n": 38,
+   "chave": "038-cap08-o-que-e-o-sistema-global-e-o-comite",
+   "titulo": "O sistema global de proteção e o Comitê de Direitos Humanos",
+   "tem_artigo": true
+  },
+  {
+   "n": 39,
+   "chave": "039-cap08-a-forca-das-deliberacoes-e-o-conselh",
+   "titulo": "Força das deliberações dos comitês e o Conselho de Direitos Humanos",
+   "tem_artigo": true
+  },
+  {
+   "n": 40,
+   "chave": "040-cap08-a-revisao-periodica-universal-rpu-e",
+   "titulo": "Revisão Periódica Universal (RPU) e procedimentos especiais",
+   "tem_artigo": true
+  },
+  {
+   "n": 41,
+   "chave": "041-cap09-mapa-das-tres-camadas-e-os-comites-d",
+   "titulo": "Conselho, Alto Comissariado e comitês de tratado: as três camadas",
+   "tem_artigo": true
+  },
+  {
+   "n": 42,
+   "chave": "042-cap09-casos-contra-o-brasil-nos-comites",
+   "titulo": "Casos contra o Brasil nos comitês da ONU",
+   "tem_artigo": true
+  },
+  {
+   "n": 43,
+   "chave": "043-cap09-tortura-o-protocolo-facultativo-o-su",
+   "titulo": "Tortura: Protocolo Facultativo, Subcomitê e mecanismos nacionais",
+   "tem_artigo": true
+  },
+  {
+   "n": 44,
+   "chave": "044-cap10-natureza-e-posicao-no-sistema-e-o-br",
+   "titulo": "Tribunal Penal Internacional: natureza, posição e o Brasil",
+   "tem_artigo": true
+  },
+  {
+   "n": 45,
+   "chave": "045-cap10-competencia-e-regras-de-cobranca-fre",
+   "titulo": "Competência do TPI e regras de cobrança frequente",
+   "tem_artigo": true
+  },
+  {
+   "n": 46,
+   "chave": "046-cap10-complementaridade-e-admissibilidade",
+   "titulo": "Complementaridade e admissibilidade no TPI",
+   "tem_artigo": true
+  },
+  {
+   "n": 47,
+   "chave": "047-cap10-entrega-ao-tribunal-x-extradicao",
+   "titulo": "Entrega ao TPI e extradição: diferenças",
+   "tem_artigo": true
+  },
+  {
+   "n": 48,
+   "chave": "048-cap10-tensoes-do-estatuto-com-a-constituic",
+   "titulo": "Tensões do Estatuto de Roma com a Constituição",
+   "tem_artigo": true
+  },
+  {
+   "n": 49,
+   "chave": "049-cap11-por-que-este-tema-entra-num-livro-de",
+   "titulo": "Direito Internacional Humanitário e o sistema de proteção da pessoa",
+   "tem_artigo": true
+  },
+  {
+   "n": 50,
+   "chave": "050-cap11-direito-dos-refugiados",
+   "titulo": "Direito dos Refugiados: fontes e Estatuto de 1951",
+   "tem_artigo": true
+  },
+  {
+   "n": 51,
+   "chave": "051-cap11-asilo-acolhida-humanitaria-e-apatrid",
+   "titulo": "Refúgio, asilo, acolhida humanitária e apatridia",
+   "tem_artigo": true
+  },
+  {
+   "n": 52,
+   "chave": "052-cap12-o-sistema-interamericano-visao-geral",
+   "titulo": "Sistema interamericano e Convenção Americana (Pacto de São José)",
+   "tem_artigo": true
+  },
+  {
+   "n": 53,
+   "chave": "053-cap12-a-comissao-interamericana-de-direito",
+   "titulo": "Comissão e Corte Interamericanas de Direitos Humanos",
+   "tem_artigo": true
+  },
+  {
+   "n": 54,
+   "chave": "054-cap12-caminho-de-uma-peticao-individual",
+   "titulo": "O caminho de uma petição individual no sistema interamericano",
+   "tem_artigo": true
+  },
+  {
+   "n": 55,
+   "chave": "055-cap12-a-sentenca-e-seu-cumprimento",
+   "titulo": "A sentença da Corte Interamericana e seu cumprimento",
+   "tem_artigo": true
+  },
+  {
+   "n": 56,
+   "chave": "056-cap13-como-ler-um-caso-da-corte-o-roteiro",
+   "titulo": "Como ler um caso da Corte Interamericana: roteiro das fichas",
+   "tem_artigo": true
+  },
+  {
+   "n": 57,
+   "chave": "057-cap13-velasquez-rodriguez-vs-honduras-1988",
+   "titulo": "Velásquez Rodríguez vs. Honduras (1988): a base da Corte IDH",
+   "tem_artigo": true
+  },
+  {
+   "n": 58,
+   "chave": "058-cap13-gomes-lund-guerrilha-do-araguaia-vs",
+   "titulo": "Gomes Lund (Guerrilha do Araguaia) vs. Brasil (2010)",
+   "tem_artigo": true
+  },
+  {
+   "n": 59,
+   "chave": "059-cap13-favela-nova-brasilia-vs-brasil-sente",
+   "titulo": "Favela Nova Brasília vs. Brasil (2017)",
+   "tem_artigo": true
+  },
+  {
+   "n": 60,
+   "chave": "060-cap13-herzog-e-outros-vs-brasil-sentenca-d",
+   "titulo": "Herzog e outros vs. Brasil (2018)",
+   "tem_artigo": true
+  },
+  {
+   "n": 61,
+   "chave": "061-cap13-leite-de-souza-e-outros-acari-vs-bra",
+   "titulo": "Leite de Souza e outros (Acari) vs. Brasil (2024)",
+   "tem_artigo": true
+  },
+  {
+   "n": 62,
+   "chave": "062-cap13-valencia-campos-e-outros-vs-bolivia",
+   "titulo": "Valencia Campos vs. Bolívia (2022): padrão sobre busca domiciliar",
+   "tem_artigo": true
+  },
+  {
+   "n": 63,
+   "chave": "063-cap14-linha-do-tempo-dos-casos-contencioso",
+   "titulo": "Linha do tempo dos casos contenciosos contra o Brasil na Corte IDH",
+   "tem_artigo": true
+  },
+  {
+   "n": 64,
+   "chave": "064-cap14-familias-de-casos",
+   "titulo": "Famílias de casos do Brasil na Corte Interamericana",
+   "tem_artigo": true
+  },
+  {
+   "n": 65,
+   "chave": "065-cap14-opinioes-consultivas",
+   "titulo": "Opiniões consultivas da Corte Interamericana",
+   "tem_artigo": true
+  },
+  {
+   "n": 66,
+   "chave": "066-cap14-como-ler-uma-sentenca-da-corte-idh-p",
+   "titulo": "Como ler uma sentença da Corte IDH, passo a passo",
+   "tem_artigo": true
+  },
+  {
+   "n": 67,
+   "chave": "067-cap15-conceito",
+   "titulo": "Controle de convencionalidade: conceito e planos",
+   "tem_artigo": true
+  },
+  {
+   "n": 68,
+   "chave": "068-cap15-origem-e-evolucao-na-jurisprudencia",
+   "titulo": "Origem e evolução do controle de convencionalidade na Corte IDH",
+   "tem_artigo": true
+  },
+  {
+   "n": 69,
+   "chave": "069-cap15-hierarquia-dos-tratados-no-brasil-si",
+   "titulo": "Hierarquia dos tratados no Brasil e o controle de convencionalidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 70,
+   "chave": "070-cap15-base-normativa-interna-e-convenciona",
+   "titulo": "Base normativa do controle de convencionalidade: CADH e Constituição",
+   "tem_artigo": true
+  },
+  {
+   "n": 71,
+   "chave": "071-cap15-dialogo-e-tensao-com-o-stf",
+   "titulo": "Controle de convencionalidade: diálogo e tensão com o STF",
+   "tem_artigo": true
+  },
+  {
+   "n": 72,
+   "chave": "072-cap15-a-recomendacao-cnj-123-2022-e-a-alte",
+   "titulo": "Recomendação CNJ 123/2022 sobre direitos humanos e a alteração de 2026",
+   "tem_artigo": true
+  },
+  {
+   "n": 73,
+   "chave": "073-cap15-dever-de-fundamentar-cpc-art-489-1o",
+   "titulo": "Dever de fundamentar (CPC, art. 489) e roteiro prático do juiz",
+   "tem_artigo": true
+  },
+  {
+   "n": 74,
+   "chave": "074-cap16-por-que-sistemas-regionais",
+   "titulo": "Por que sistemas regionais de proteção dos direitos humanos",
+   "tem_artigo": true
+  },
+  {
+   "n": 75,
+   "chave": "075-cap16-o-sistema-europeu",
+   "titulo": "O sistema europeu: Conselho da Europa e a CEDH",
+   "tem_artigo": true
+  },
+  {
+   "n": 76,
+   "chave": "076-cap16-o-sistema-africano",
+   "titulo": "O sistema africano: Carta de Banjul e direitos dos povos",
+   "tem_artigo": true
+  },
+  {
+   "n": 77,
+   "chave": "077-cap16-o-sistema-arabe-e-jurisprudencia-e-f",
+   "titulo": "O sistema árabe e fichas de jurisprudência",
+   "tem_artigo": true
+  },
+  {
+   "n": 78,
+   "chave": "078-cap17-o-metodo-em-quatro-perguntas",
+   "titulo": "Jurisprudência dos tribunais superiores: o método das quatro perguntas",
+   "tem_artigo": true
+  },
+  {
+   "n": 79,
+   "chave": "079-cap17-pessoas-presas",
+   "titulo": "STF e pessoas presas: ADPF 347 e o plano Pena Justa",
+   "tem_artigo": true
+  },
+  {
+   "n": 80,
+   "chave": "080-cap17-mulheres",
+   "titulo": "STF e mulheres: ADPF 779 e a legítima defesa da honra",
+   "tem_artigo": true
+  },
+  {
+   "n": 81,
+   "chave": "081-cap17-identidade-de-genero-e-liberdade-rel",
+   "titulo": "STF: identidade de gênero e liberdade religiosa",
+   "tem_artigo": true
+  },
+  {
+   "n": 82,
+   "chave": "082-cap17-pessoa-com-deficiencia-educacao-e-me",
+   "titulo": "STF: pessoa com deficiência, educação e meio ambiente",
+   "tem_artigo": true
+  },
+  {
+   "n": 83,
+   "chave": "083-cap17-decisao-de-plantao-aplicacao",
+   "titulo": "Decisão de plantão: aplicando a jurisprudência em direitos humanos",
+   "tem_artigo": true
+  },
+  {
+   "n": 84,
+   "chave": "084-cap18-como-ler-a-jurisprudencia-dos-tribun",
+   "titulo": "Jurisprudência dos tribunais superiores e processos estruturais",
+   "tem_artigo": true
+  },
+  {
+   "n": 85,
+   "chave": "085-cap18-genero-orientacao-sexual-e-familia",
+   "titulo": "STF: gênero, orientação sexual e família (ADI 4277 e ADPF 132)",
+   "tem_artigo": true
+  },
+  {
+   "n": 86,
+   "chave": "086-cap18-igualdade-racial",
+   "titulo": "STF: igualdade racial e a ADC 41 sobre cotas em concursos",
+   "tem_artigo": true
+  },
+  {
+   "n": 87,
+   "chave": "087-cap18-terras-indigenas-tema-1031-lei-14-70",
+   "titulo": "Terras indígenas: Tema 1031, Lei 14.701/2023 e ADC 87",
+   "tem_artigo": false
+  },
+  {
+   "n": 88,
+   "chave": "088-cap18-superior-tribunal-de-justica",
+   "titulo": "STJ: Súmula 140 e a competência nos crimes envolvendo indígenas",
+   "tem_artigo": true
+  },
+  {
+   "n": 89,
+   "chave": "089-cap19-conceitos-genero-patriarcado-e-divis",
+   "titulo": "Gênero, patriarcado, divisão sexual do trabalho e interseccionalidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 90,
+   "chave": "090-cap19-cedaw-belem-do-para-e-lei-maria-da-p",
+   "titulo": "CEDAW, Belém do Pará e Lei Maria da Penha",
+   "tem_artigo": true
+  },
+  {
+   "n": 91,
+   "chave": "091-cap19-jurisprudencia-essencial",
+   "titulo": "Gênero e mulheres: jurisprudência essencial do STF",
+   "tem_artigo": true
+  },
+  {
+   "n": 92,
+   "chave": "092-cap19-protocolos-do-cnj-perspectiva-de-gen",
+   "titulo": "Protocolos do CNJ: perspectiva de gênero e perspectiva racial",
+   "tem_artigo": true
+  },
+  {
+   "n": 93,
+   "chave": "093-cap19-raca-e-orientacao-sexual-no-direito",
+   "titulo": "Racismo e injúria racial: raça e orientação sexual no direito penal",
+   "tem_artigo": true
+  },
+  {
+   "n": 94,
+   "chave": "094-cap20-da-integracao-ao-reconhecimento-e-co",
+   "titulo": "Povos indígenas: da integração ao reconhecimento e a Convenção 169",
+   "tem_artigo": true
+  },
+  {
+   "n": 95,
+   "chave": "095-cap20-declaracoes-internacionais-onu-2007",
+   "titulo": "Declarações da ONU (2007) e da OEA (2016) e o caso Xucuru",
+   "tem_artigo": true
+  },
+  {
+   "n": 96,
+   "chave": "096-cap20-o-indigena-no-processo-penal",
+   "titulo": "O indígena no processo penal: competência e Súmula 140 do STJ",
+   "tem_artigo": true
+  },
+  {
+   "n": 97,
+   "chave": "097-cap20-marco-temporal-o-que-vale-em-cada-da",
+   "titulo": "Marco temporal: o que vale em cada data",
+   "tem_artigo": false
+  },
+  {
+   "n": 98,
+   "chave": "098-cap20-comunidades-tradicionais",
+   "titulo": "Comunidades tradicionais e quilombolas",
+   "tem_artigo": true
+  },
+  {
+   "n": 99,
+   "chave": "099-cap21-o-ponto-de-partida-por-que-grupos-vu",
+   "titulo": "Grupos vulneráveis: por que a especificação do sujeito de direito",
+   "tem_artigo": true
+  },
+  {
+   "n": 100,
+   "chave": "100-cap21-pessoa-com-deficiencia",
+   "titulo": "Pessoa com deficiência: do modelo médico ao modelo social",
+   "tem_artigo": true
+  },
+  {
+   "n": 101,
+   "chave": "101-cap21-pessoa-idosa",
+   "titulo": "Pessoa idosa: Estatuto e prioridade na tramitação",
+   "tem_artigo": true
+  },
+  {
+   "n": 102,
+   "chave": "102-cap21-dois-pontos-de-sistema-cedaw-e-belem",
+   "titulo": "CEDAW (arts. 15 e 16) e Belém do Pará (art. 9)",
+   "tem_artigo": true
+  },
+  {
+   "n": 103,
+   "chave": "103-cap21-o-cnj-e-o-juiz-interamericano-recome",
+   "titulo": "CNJ e o juiz interamericano: Recomendações 123/2022 e 168/2026",
+   "tem_artigo": true
+  },
+  {
+   "n": 104,
+   "chave": "104-cap22-metodo-como-estudar-grupos-em-direit",
+   "titulo": "Método para estudar grupos em direitos humanos e pessoas LGBTI",
+   "tem_artigo": true
+  },
+  {
+   "n": 105,
+   "chave": "105-cap22-migrantes-e-refugiados",
+   "titulo": "Migrantes, refugiados e apátridas: conceitos que não se confundem",
+   "tem_artigo": true
+  },
+  {
+   "n": 106,
+   "chave": "106-cap22-pessoas-privadas-de-liberdade",
+   "titulo": "Pessoas privadas de liberdade: normas e posição de garante",
+   "tem_artigo": true
+  },
+  {
+   "n": 107,
+   "chave": "107-cap22-populacao-em-situacao-de-rua-e-quilo",
+   "titulo": "População em situação de rua e quilombolas",
+   "tem_artigo": true
+  },
+  {
+   "n": 108,
+   "chave": "108-cap22-trabalho-escravo-contemporaneo-e-def",
+   "titulo": "Trabalho escravo contemporâneo e defensores de direitos humanos",
+   "tem_artigo": true
+  },
+  {
+   "n": 109,
+   "chave": "109-cap22-pessoas-com-hiv-aids-e-direito-a-cid",
+   "titulo": "Pessoas com HIV/aids e direito à cidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 110,
+   "chave": "110-cap22-desenvolvimento-e-paz",
+   "titulo": "Direito ao desenvolvimento e direito à paz",
+   "tem_artigo": true
+  },
+  {
+   "n": 111,
+   "chave": "111-cap23-empresas-e-direitos-humanos",
+   "titulo": "Empresas e direitos humanos: os Princípios Orientadores de 2011",
+   "tem_artigo": true
+  },
+  {
+   "n": 112,
+   "chave": "112-cap23-meio-ambiente-o-direito-a-um-ambient",
+   "titulo": "Meio ambiente: o direito a um ambiente saudável",
+   "tem_artigo": true
+  },
+  {
+   "n": 113,
+   "chave": "113-cap23-direitos-digitais-protecao-de-dados",
+   "titulo": "Direitos digitais, proteção de dados e inteligência artificial",
+   "tem_artigo": true
+  }
+ ]
+}
