@@ -1,0 +1,701 @@
+{
+ "total": 116,
+ "aulas": [
+  {
+   "n": 1,
+   "chave": "001-cap01-por-que-existem-tabeliaes-e-registra",
+   "titulo": "Por que existem tabeliães e registradores",
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "chave": "002-cap01-uma-linha-do-tempo-em-tres-grandes-m",
+   "titulo": "História do notariado e do registro em três movimentos",
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "chave": "003-cap01-finalidades-e-valores-publicidade-au",
+   "titulo": "Finalidades da atividade: publicidade, autenticidade e segurança",
+   "tem_artigo": true
+  },
+  {
+   "n": 4,
+   "chave": "004-cap01-o-notariado-latino-e-o-modelo-brasil",
+   "titulo": "O notariado latino e o modelo brasileiro",
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "chave": "005-cap01-sistemas-registrais-comparados",
+   "titulo": "Sistemas registrais comparados: Torrens, alemão, francês e brasileiro",
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "chave": "006-cap01-principios-gerais-da-atividade",
+   "titulo": "Princípios gerais da atividade notarial e registral",
+   "tem_artigo": true
+  },
+  {
+   "n": 7,
+   "chave": "007-cap01-o-sistema-atual-delegacao-fiscalizac",
+   "titulo": "O sistema atual: delegação, fiscalização e meio eletrônico",
+   "tem_artigo": true
+  },
+  {
+   "n": 8,
+   "chave": "008-cap02-natureza-dos-servicos-e-o-art-236-da",
+   "titulo": "Natureza dos serviços e o art. 236 da Constituição",
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "chave": "009-cap02-conceito-fe-publica-e-finalidades-ar",
+   "titulo": "Lei 8.935/1994: conceito, fé pública e finalidades (arts. 1º a 4º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 10,
+   "chave": "010-cap02-as-sete-especies-de-titulares-art-5o",
+   "titulo": "Os sete tipos de titulares (art. 5º) e atribuições do notário",
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "chave": "011-cap02-atribuicoes-dos-demais-delegatarios",
+   "titulo": "Atribuições dos tabeliães de protesto e de contratos marítimos",
+   "tem_artigo": true
+  },
+  {
+   "n": 12,
+   "chave": "012-cap02-delegacao-ingresso-e-fiscalizacao-re",
+   "titulo": "Delegação, ingresso e fiscalização: requisitos e concurso",
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "chave": "013-cap02-mapa-do-capitulo",
+   "titulo": "Serviços notariais e de registro: mapa do capítulo",
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "chave": "014-cap03-prepostos-e-gestao-da-serventia-arts",
+   "titulo": "Prepostos e gestão da serventia (arts. 20 e 21)",
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "chave": "015-cap03-responsabilidade-civil-e-criminal-ar",
+   "titulo": "Responsabilidade civil e criminal dos notários (arts. 22 a 24)",
+   "tem_artigo": true
+  },
+  {
+   "n": 16,
+   "chave": "016-cap03-incompatibilidades-acumulacao-e-impe",
+   "titulo": "Incompatibilidades, acumulação e impedimentos (arts. 25 a 27)",
+   "tem_artigo": true
+  },
+  {
+   "n": 17,
+   "chave": "017-cap03-direitos-e-deveres-arts-28-a-30",
+   "titulo": "Direitos e deveres dos notários e registradores (arts. 28 a 30)",
+   "tem_artigo": true
+  },
+  {
+   "n": 18,
+   "chave": "018-cap03-infracoes-disciplinares-e-penas-arts",
+   "titulo": "Infrações disciplinares e penas (arts. 31 a 34)",
+   "tem_artigo": true
+  },
+  {
+   "n": 19,
+   "chave": "019-cap03-perda-da-delegacao-e-suspensao-preve",
+   "titulo": "Perda da delegação e suspensão preventiva (arts. 35 e 36)",
+   "tem_artigo": true
+  },
+  {
+   "n": 20,
+   "chave": "020-cap03-fiscalizacao-extincao-da-delegacao-e",
+   "titulo": "Fiscalização, extinção da delegação e previdência (arts. 37 a 41)",
+   "tem_artigo": true
+  },
+  {
+   "n": 21,
+   "chave": "021-cap04-o-concurso-publico-como-porta-de-ent",
+   "titulo": "Concurso público como porta de entrada na atividade notarial",
+   "tem_artigo": true
+  },
+  {
+   "n": 22,
+   "chave": "022-cap04-vacancia-e-interinidade",
+   "titulo": "Vacância e interinidade das serventias",
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "chave": "023-cap04-regime-economico-do-titular",
+   "titulo": "Regime econômico do titular da serventia",
+   "tem_artigo": true
+  },
+  {
+   "n": 24,
+   "chave": "024-cap04-controle-cnj-corregedorias-e-judicia",
+   "titulo": "Controle da atividade: CNJ, Corregedorias e Judiciário",
+   "tem_artigo": true
+  },
+  {
+   "n": 25,
+   "chave": "025-cap04-4-5-b-roteiro-do-candidato-do-edital",
+   "titulo": "Roteiro do candidato: do edital à posse e perguntas frequentes",
+   "tem_artigo": true
+  },
+  {
+   "n": 26,
+   "chave": "026-cap05-o-que-sao-emolumentos",
+   "titulo": "Emolumentos: o que são e como se distinguem",
+   "tem_artigo": true
+  },
+  {
+   "n": 27,
+   "chave": "027-cap05-natureza-juridica-taxa-e-suas-conseq",
+   "titulo": "Natureza jurídica dos emolumentos: taxa e suas consequências",
+   "tem_artigo": true
+  },
+  {
+   "n": 28,
+   "chave": "028-cap05-a-lei-10-169-2000-normas-gerais",
+   "titulo": "Lei 10.169/2000: normas gerais sobre emolumentos",
+   "tem_artigo": true
+  },
+  {
+   "n": 29,
+   "chave": "029-cap05-repasses-fundos-e-a-gestao-do-que-a",
+   "titulo": "Repasses, fundos e a gestão do que a serventia recebe",
+   "tem_artigo": true
+  },
+  {
+   "n": 30,
+   "chave": "030-cap05-gratuidade",
+   "titulo": "Gratuidade dos atos notariais e registrais",
+   "tem_artigo": true
+  },
+  {
+   "n": 31,
+   "chave": "031-cap05-exemplo-didatico-de-calculo-por-faix",
+   "titulo": "Cálculo de emolumentos por faixas: exemplo didático",
+   "tem_artigo": true
+  },
+  {
+   "n": 32,
+   "chave": "032-cap06-para-que-serve-o-tabelionato-de-nota",
+   "titulo": "Para que serve o tabelionato de notas",
+   "tem_artigo": true
+  },
+  {
+   "n": 33,
+   "chave": "033-cap06-os-atos-do-tabelionato-exclusivos-e",
+   "titulo": "Atos do tabelionato de notas: exclusivos e sem exclusividade",
+   "tem_artigo": true
+  },
+  {
+   "n": 34,
+   "chave": "034-cap06-escritura-publica",
+   "titulo": "Escritura pública: conceito e prova plena",
+   "tem_artigo": true
+  },
+  {
+   "n": 35,
+   "chave": "035-cap06-procuracao-e-mandato",
+   "titulo": "Procuração e mandato: conceitos e forma",
+   "tem_artigo": true
+  },
+  {
+   "n": 36,
+   "chave": "036-cap06-testamentos-publico-cerrado-e-partic",
+   "titulo": "Testamentos: público, cerrado e particular",
+   "tem_artigo": true
+  },
+  {
+   "n": 37,
+   "chave": "037-cap06-a-antinomia-do-substituto-o-art-20-4",
+   "titulo": "O substituto e o testamento: art. 20, § 4º, e a ata notarial",
+   "tem_artigo": true
+  },
+  {
+   "n": 38,
+   "chave": "038-cap06-reconhecimento-de-firma-e-autenticac",
+   "titulo": "Reconhecimento de firma e autenticação de cópia",
+   "tem_artigo": true
+  },
+  {
+   "n": 39,
+   "chave": "039-cap06-decisoes-essenciais",
+   "titulo": "Responsabilidade do Estado por atos notariais: Tema 777 do STF",
+   "tem_artigo": true
+  },
+  {
+   "n": 40,
+   "chave": "040-cap07-compra-e-venda-por-escritura-publica",
+   "titulo": "Compra e venda por escritura pública",
+   "tem_artigo": true
+  },
+  {
+   "n": 41,
+   "chave": "041-cap07-doacao-por-escritura-publica-e-pacto",
+   "titulo": "Doação por escritura pública e pacto antenupcial",
+   "tem_artigo": true
+  },
+  {
+   "n": 42,
+   "chave": "042-cap07-uniao-estavel-contrato-de-convivenci",
+   "titulo": "União estável: contrato de convivência e escritura",
+   "tem_artigo": true
+  },
+  {
+   "n": 43,
+   "chave": "043-cap07-diretivas-antecipadas-de-vontade-tes",
+   "titulo": "Diretivas antecipadas de vontade (testamento vital)",
+   "tem_artigo": true
+  },
+  {
+   "n": 44,
+   "chave": "044-cap07-apostila-da-convencao-de-haia-e-docu",
+   "titulo": "Apostila da Convenção de Haia e documentos estrangeiros",
+   "tem_artigo": true
+  },
+  {
+   "n": 45,
+   "chave": "045-cap07-modelo-de-escritura-de-compra-e-vend",
+   "titulo": "Modelo comentado de escritura de compra e venda",
+   "tem_artigo": true
+  },
+  {
+   "n": 46,
+   "chave": "046-cap07-decisoes-essenciais",
+   "titulo": "Escrituras em família e sucessões: decisões essenciais do STF",
+   "tem_artigo": true
+  },
+  {
+   "n": 47,
+   "chave": "047-cap08-a-desjudicializacao-em-familia-e-suc",
+   "titulo": "Desjudicialização em família e sucessões",
+   "tem_artigo": true
+  },
+  {
+   "n": 48,
+   "chave": "048-cap08-as-excecoes-administrativas-resoluca",
+   "titulo": "Exceções administrativas: Resoluções CNJ 35/2007 e 571/2024",
+   "tem_artigo": true
+  },
+  {
+   "n": 49,
+   "chave": "049-cap08-divorcio-e-extincao-de-uniao-estavel",
+   "titulo": "Divórcio e extinção de união estável por escritura",
+   "tem_artigo": true
+  },
+  {
+   "n": 50,
+   "chave": "050-cap08-pagamento-de-verbas-do-falecido-sem",
+   "titulo": "Pagamento de verbas do falecido sem inventário (Lei 6.858/1980)",
+   "tem_artigo": true
+  },
+  {
+   "n": 51,
+   "chave": "051-cap08-usucapiao-em-juizo-e-em-defesa-onde",
+   "titulo": "Usucapião em juízo e em defesa: onde termina a via extrajudicial",
+   "tem_artigo": true
+  },
+  {
+   "n": 52,
+   "chave": "052-cap09-conceito-natureza-e-finalidade",
+   "titulo": "Protesto de títulos: conceito, natureza e finalidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 53,
+   "chave": "053-cap09-competencia-e-organizacao-do-servico",
+   "titulo": "Competência e organização do serviço de protesto",
+   "tem_artigo": true
+  },
+  {
+   "n": 54,
+   "chave": "054-cap09-titulos-e-documentos-sujeitos-a-prot",
+   "titulo": "Títulos sujeitos a protesto e o limite do exame formal (art. 9º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 55,
+   "chave": "055-cap09-proposta-de-solucao-negocial-previa",
+   "titulo": "Proposta negocial prévia ao protesto (art. 11-A) e prazos",
+   "tem_artigo": true
+  },
+  {
+   "n": 56,
+   "chave": "056-cap09-lavratura-especies-e-conteudo-do-reg",
+   "titulo": "Lavratura do protesto, espécies e conteúdo do registro",
+   "tem_artigo": true
+  },
+  {
+   "n": 57,
+   "chave": "057-cap09-cancelamento-renegociacao-certidoes",
+   "titulo": "Cancelamento do protesto, renegociação, certidões e arquivo",
+   "tem_artigo": true
+  },
+  {
+   "n": 58,
+   "chave": "058-cap09-emolumentos-responsabilidade-e-juros",
+   "titulo": "Protesto: emolumentos, responsabilidade, juros e jurisprudência",
+   "tem_artigo": true
+  },
+  {
+   "n": 59,
+   "chave": "059-cap10-que-titulos-se-protestam",
+   "titulo": "Que títulos se protestam",
+   "tem_artigo": true
+  },
+  {
+   "n": 60,
+   "chave": "060-cap10-a-cda-e-a-fazenda-publica-e-protesto",
+   "titulo": "Protesto da CDA e protesto eletrônico: central nacional",
+   "tem_artigo": true
+  },
+  {
+   "n": 61,
+   "chave": "061-cap10-defesa-do-devedor-antes-e-depois-do",
+   "titulo": "Defesa do devedor: antes e depois do registro",
+   "tem_artigo": true
+  },
+  {
+   "n": 62,
+   "chave": "062-cap10-protesto-e-cadastros-de-inadimplente",
+   "titulo": "Protesto e cadastros de inadimplentes",
+   "tem_artigo": true
+  },
+  {
+   "n": 63,
+   "chave": "063-cap10-responsabilidade-por-protesto-indevi",
+   "titulo": "Responsabilidade por protesto indevido e outros meios de cobrança",
+   "tem_artigo": true
+  },
+  {
+   "n": 64,
+   "chave": "064-cap10-roteiro-pratico-o-que-fazer-em-cada",
+   "titulo": "Roteiro prático: o que fazer em cada papel",
+   "tem_artigo": true
+  },
+  {
+   "n": 65,
+   "chave": "065-cap10-decisoes-e-sumulas-essenciais-e-caso",
+   "titulo": "Protesto: decisões e súmulas essenciais e casos comentados",
+   "tem_artigo": true
+  },
+  {
+   "n": 66,
+   "chave": "066-cap11-para-que-serve-o-registro-civil",
+   "titulo": "Para que serve o registro civil das pessoas naturais",
+   "tem_artigo": true
+  },
+  {
+   "n": 67,
+   "chave": "067-cap11-nascimento",
+   "titulo": "Registro de nascimento: prazo, lugar e declarante",
+   "tem_artigo": true
+  },
+  {
+   "n": 68,
+   "chave": "068-cap11-casamento-e-uniao-estavel",
+   "titulo": "Casamento e união estável no registro civil: a habilitação",
+   "tem_artigo": true
+  },
+  {
+   "n": 69,
+   "chave": "069-cap11-obito-e-o-nome",
+   "titulo": "Óbito e nome no registro civil",
+   "tem_artigo": true
+  },
+  {
+   "n": 70,
+   "chave": "070-cap11-a-pessoa-trans-e-retificacao-averbac",
+   "titulo": "A pessoa trans: retificação, averbação e dúvida",
+   "tem_artigo": true
+  },
+  {
+   "n": 71,
+   "chave": "071-cap12-o-estado-da-pessoa-e-o-registro-e-re",
+   "titulo": "O estado da pessoa, o registro tardio e o suprimento de registro",
+   "tem_artigo": true
+  },
+  {
+   "n": 72,
+   "chave": "072-cap12-emancipacao",
+   "titulo": "Emancipação: art. 5º do Código Civil",
+   "tem_artigo": true
+  },
+  {
+   "n": 73,
+   "chave": "073-cap12-interdicao-e-curatela",
+   "titulo": "Interdição e curatela",
+   "tem_artigo": true
+  },
+  {
+   "n": 74,
+   "chave": "074-cap12-ausencia-e-morte-presumida",
+   "titulo": "Ausência e morte presumida",
+   "tem_artigo": true
+  },
+  {
+   "n": 75,
+   "chave": "075-cap12-filiacao",
+   "titulo": "Filiação",
+   "tem_artigo": false
+  },
+  {
+   "n": 76,
+   "chave": "076-cap12-nacionalidade-e-opcao",
+   "titulo": "Nacionalidade e opção no registro civil",
+   "tem_artigo": true
+  },
+  {
+   "n": 77,
+   "chave": "077-cap12-traslado-legalizacao-e-apostila",
+   "titulo": "Traslado, legalização e apostila de assentos do exterior",
+   "tem_artigo": true
+  },
+  {
+   "n": 78,
+   "chave": "078-cap13-direito-real-e-direito-pessoal",
+   "titulo": "Direito real e direito pessoal",
+   "tem_artigo": true
+  },
+  {
+   "n": 79,
+   "chave": "079-cap13-propriedade-conteudo-e-funcao-e-aqui",
+   "titulo": "Propriedade: conteúdo, função social e aquisição de imóvel",
+   "tem_artigo": true
+  },
+  {
+   "n": 80,
+   "chave": "080-cap13-perda-da-propriedade-e-aquisicao-e-p",
+   "titulo": "Perda da propriedade e aquisição da propriedade móvel",
+   "tem_artigo": true
+  },
+  {
+   "n": 81,
+   "chave": "081-cap13-propriedade-resoluvel-e-propriedade",
+   "titulo": "Propriedade resolúvel e propriedade fiduciária",
+   "tem_artigo": true
+  },
+  {
+   "n": 82,
+   "chave": "082-cap13-direitos-reais-de-garantia",
+   "titulo": "Direitos reais de garantia",
+   "tem_artigo": true
+  },
+  {
+   "n": 83,
+   "chave": "083-cap14-o-que-o-registro-de-imoveis-faz",
+   "titulo": "O que faz o Registro de Imóveis (art. 172)",
+   "tem_artigo": true
+  },
+  {
+   "n": 84,
+   "chave": "084-cap14-registro-e-averbacao",
+   "titulo": "Registro e averbação (art. 167)",
+   "tem_artigo": true
+  },
+  {
+   "n": 85,
+   "chave": "085-cap14-a-matricula-e-principios-do-registro",
+   "titulo": "A matrícula e os princípios do registro imobiliário",
+   "tem_artigo": true
+  },
+  {
+   "n": 86,
+   "chave": "086-cap14-o-registro-e-a-propriedade-imovel-co",
+   "titulo": "O registro e a propriedade imóvel; protocolo e prenotação (art. 188)",
+   "tem_artigo": true
+  },
+  {
+   "n": 87,
+   "chave": "087-cap14-outros-pontos-cobrados",
+   "titulo": "Outros pontos cobrados sobre o registro de imóveis",
+   "tem_artigo": true
+  },
+  {
+   "n": 88,
+   "chave": "088-cap15-qualificacao-registral",
+   "titulo": "Qualificação registral do título",
+   "tem_artigo": true
+  },
+  {
+   "n": 89,
+   "chave": "089-cap15-duvida-registral-arts-198-a-204",
+   "titulo": "Dúvida registral (arts. 198 a 204)",
+   "tem_artigo": true
+  },
+  {
+   "n": 90,
+   "chave": "090-cap15-retificacao-do-registro-arts-212-e-2",
+   "titulo": "Retificação do registro (arts. 212 e 213)",
+   "tem_artigo": true
+  },
+  {
+   "n": 91,
+   "chave": "091-cap15-nulidade-do-registro-e-bloqueio-da-m",
+   "titulo": "Nulidade do registro e bloqueio da matrícula (art. 214)",
+   "tem_artigo": true
+  },
+  {
+   "n": 92,
+   "chave": "092-cap15-adjudicacao-compulsoria-extrajudicia",
+   "titulo": "Adjudicação compulsória extrajudicial (art. 216-B)",
+   "tem_artigo": true
+  },
+  {
+   "n": 93,
+   "chave": "093-cap15-o-serp-lei-14-382-2022",
+   "titulo": "O Serp: Sistema Eletrônico dos Registros Públicos",
+   "tem_artigo": true
+  },
+  {
+   "n": 94,
+   "chave": "094-cap15-outros-titulos-que-chegam-ao-registr",
+   "titulo": "Loteamento e outros títulos que chegam ao registro",
+   "tem_artigo": true
+  },
+  {
+   "n": 95,
+   "chave": "095-cap16-registro-e-averbacao-a-regra-do-art",
+   "titulo": "Registro e averbação na matrícula: a regra do art. 167",
+   "tem_artigo": true
+  },
+  {
+   "n": 96,
+   "chave": "096-cap16-indisponibilidade-de-bens-e-a-cnib",
+   "titulo": "Indisponibilidade de bens e a CNIB",
+   "tem_artigo": true
+  },
+  {
+   "n": 97,
+   "chave": "097-cap16-penhora-arresto-e-sequestro-no-regis",
+   "titulo": "Penhora, arresto e sequestro no registro de imóveis",
+   "tem_artigo": true
+  },
+  {
+   "n": 98,
+   "chave": "098-cap16-incorporacao-imobiliaria-e-condomini",
+   "titulo": "Incorporação imobiliária e condomínio edilício",
+   "tem_artigo": true
+  },
+  {
+   "n": 99,
+   "chave": "099-cap16-bem-de-familia",
+   "titulo": "Bem de família voluntário e legal",
+   "tem_artigo": true
+  },
+  {
+   "n": 100,
+   "chave": "100-cap16-imovel-rural-georreferenciamento-cci",
+   "titulo": "Imóvel rural: georreferenciamento, CCIR, ITR e CAR",
+   "tem_artigo": true
+  },
+  {
+   "n": 101,
+   "chave": "101-cap17-o-mapa-dos-tres-registros-e-registro",
+   "titulo": "Mapa dos três registros e o RCPJ",
+   "tem_artigo": true
+  },
+  {
+   "n": 102,
+   "chave": "102-cap17-registro-de-titulos-e-documentos-rtd",
+   "titulo": "Registro de títulos e documentos (RTD)",
+   "tem_artigo": true
+  },
+  {
+   "n": 103,
+   "chave": "103-cap17-a-duvida-nos-registros-civis-e-de-ti",
+   "titulo": "A dúvida nos registros civis e de títulos",
+   "tem_artigo": true
+  },
+  {
+   "n": 104,
+   "chave": "104-cap17-nome-empresarial-e-jurisprudencia-e",
+   "titulo": "Nome empresarial: princípios e proteção",
+   "tem_artigo": true
+  },
+  {
+   "n": 105,
+   "chave": "105-cap18-documento-eletronico-conceitos",
+   "titulo": "Documento eletrônico: conceitos e assinaturas",
+   "tem_artigo": true
+  },
+  {
+   "n": 106,
+   "chave": "106-cap18-o-serp-e-o-registro-eletronico-lei-1",
+   "titulo": "O Serp e o registro eletrônico (Lei 14.382/2022)",
+   "tem_artigo": true
+  },
+  {
+   "n": 107,
+   "chave": "107-cap18-certidoes-e-publicidade-registral",
+   "titulo": "Certidões e publicidade registral",
+   "tem_artigo": true
+  },
+  {
+   "n": 108,
+   "chave": "108-cap18-registro-de-contratos-e-cessoes-de-c",
+   "titulo": "Registro de contratos e cessões de crédito",
+   "tem_artigo": true
+  },
+  {
+   "n": 109,
+   "chave": "109-cap18-registro-e-arquivamento-a-diferenca",
+   "titulo": "Registro e arquivamento: quem registra o quê",
+   "tem_artigo": true
+  },
+  {
+   "n": 110,
+   "chave": "110-cap18-18-7-a-que-assinatura-usar-em-cada-s",
+   "titulo": "Que assinatura usar em cada situação (Lei 14.063/2020, art. 5º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 111,
+   "chave": "111-cap19-fundamento-constitucional-e-legal-do",
+   "titulo": "Fundamento constitucional e legal do controle e responsabilidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 112,
+   "chave": "112-cap19-deveres-e-infracoes-disciplinares",
+   "titulo": "Deveres e infrações disciplinares dos delegatários",
+   "tem_artigo": true
+  },
+  {
+   "n": 113,
+   "chave": "113-cap19-quem-controla-orgaos-e-normas-e-o-co",
+   "titulo": "Quem controla a atividade: órgãos, normas e Provimento CNJ 149/2023",
+   "tem_artigo": true
+  },
+  {
+   "n": 114,
+   "chave": "114-cap19-filiacao-socioafetiva-e-reproducao-a",
+   "titulo": "Filiação socioafetiva e reprodução assistida no registro civil",
+   "tem_artigo": false
+  },
+  {
+   "n": 115,
+   "chave": "115-cap19-o-ministerio-publico-nas-serventias",
+   "titulo": "O Ministério Público nas serventias: Resolução CNMP 301/2024",
+   "tem_artigo": true
+  },
+  {
+   "n": 116,
+   "chave": "116-cap19-lgpd-e-serventias",
+   "titulo": "LGPD e serventias: o ângulo do controle",
+   "tem_artigo": true
+  }
+ ]
+}
