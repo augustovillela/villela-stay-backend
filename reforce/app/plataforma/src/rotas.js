@@ -10,7 +10,7 @@ import { jornada } from './trilha.js';
 import { postIt, todasHtml, ligarDicas } from './dicas.js';
 import { configR2 } from './r2.js';
 import { chaveSso, criarToken, lerToken, consumir, contaDaAcademy, criarResponsavelDaAcademy, botaoAcademia, paginaPasseInvalido, paginaVincular, paginaEntrando } from './sso.js';
-import { tratarEstudante, tratarProfessor, ehProfessor, convidarProfessor, removerProfessor, professoresHtml, jornadaHtml, servirVideo } from './rotas-trilha.js';
+import { tratarEstudante, tratarProfessor, ehProfessor, convidarProfessor, removerProfessor, professoresHtml, jornadaHtml, servirVideo, servirAudio } from './rotas-trilha.js';
 import { estudantesDoResponsavel, podeVer, painel, exportar } from './responsavel.js';
 import { ESTADOS } from './dominio.js';
 import { criarEstudante, trocarSenha, trocarSenhaPropria, apagarEstudante, definirDescricaoCompleta, TEXTO_CONSENTIMENTO } from './contas.js';
@@ -64,7 +64,7 @@ export async function tratarApp(db, req, res, url, { agora = () => new Date().to
   const api = partes[0] === 'api';
   const r = api ? partes.slice(1) : partes;
   const raiz = r[0];
-  const donos = ['entrar', 'sair', 'aluno', 'estudar', 'atividade', 'percurso', 'responsavel', 'revisao', 'conta', 'criar', 'trilha', 'prova', 'video', 'professor', 'dicas', 'sso'];
+  const donos = ['entrar', 'sair', 'aluno', 'estudar', 'atividade', 'percurso', 'responsavel', 'revisao', 'conta', 'criar', 'trilha', 'prova', 'video', 'audio', 'professor', 'dicas', 'sso'];
   if (!donos.includes(raiz)) return false;
 
   const sessao = sessaoDoPedido(db, req, agora());
@@ -312,6 +312,10 @@ export async function tratarApp(db, req, res, url, { agora = () => new Date().to
     if (!servirVideo(req, res, r[1] || '')) json(res, 404, { erro: 'não encontrado' });
     return true;
   }
+  if (raiz === 'audio' && sessao && sessao.conta.papel !== 'estudante') {
+    if (!servirAudio(req, res, r[1] || '')) json(res, 404, { erro: 'não encontrado' });
+    return true;
+  }
 
   // ---------------- aluno ----------------
   if (!exige('estudante')) return true;
@@ -321,7 +325,7 @@ export async function tratarApp(db, req, res, url, { agora = () => new Date().to
     html(res, 409, pagina({ titulo: 'Questão em revisão', trilha: [{ nome: 'Início', href: '/' }, { nome: 'Meu espaço', href: '/aluno' }], corpo: '<p>Esta questão foi retirada para revisão. Sua resposta não foi registrada. <a href="/aluno">Voltar ao meu espaço</a>.</p>' }));
   };
 
-  if (['trilha', 'prova', 'video'].includes(raiz)) {
+  if (['trilha', 'prova', 'video', 'audio'].includes(raiz)) {
     // vídeo é a única rota deste grupo que responde em fluxo; as demais são páginas
     try {
       return tratarEstudante({ db, req, res, r, corpo, url, sessao, agora, apresentacao: apresentacaoDe(db, eid), completa: descricaoCompletaDe(db, eid), html, redireciona });

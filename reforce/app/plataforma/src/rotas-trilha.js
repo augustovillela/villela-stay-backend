@@ -18,7 +18,7 @@ import * as t from './trilha.js';
 import { postIt } from './dicas.js';
 import { pistasDaTentativa, registrarPista } from './aprendizagem.js';
 import { percurso, marco, foraDaTela, FRASE } from './visual.js';
-import { configR2, enderecoDoVideo } from './r2.js';
+import { configR2, enderecoDoVideo, enderecoDoAudio } from './r2.js';
 
 const pc = (n) => `${Math.round(n * 100)}%`;
 const oculto = (s) => `<input type="hidden" name="csrf" value="${esc(s.csrf)}">`;
@@ -67,6 +67,37 @@ export function servirVideo(req, res, codigo) {
   }
   res.writeHead(status, { ...base, 'content-length': fim - ini + 1 });
   if (req.method === 'HEAD') res.end(); else createReadStream(arq, { start: ini, end: fim }).on('error', () => res.destroy()).pipe(res);
+  return true;
+}
+
+export const pastaAudios = () => process.env.PASTA_AUDIOS || join(RAIZ_PROJETO, 'videos', 'audio-ingles');
+let audiosR2;
+function codigosAudioR2() {
+  if (!audiosR2) {
+    try { audiosR2 = new Set(readFileSync(process.env.AUDIOS_R2_LISTA || join(RAIZ_PROJETO, 'plataforma', 'audios_no_r2.txt'), 'utf8').split(/\s+/).filter(Boolean)); } catch { audiosR2 = new Set(); }
+  }
+  return audiosR2;
+}
+export function arquivoDoAudio(codigo, pasta = pastaAudios()) {
+  if (!/^AMP-[A-Z]{3}-E[MF]\d-\d{3}$/.test(codigo)) return null;
+  const arq = join(pasta, `${codigo}.mp3`);
+  try { return statSync(arq).isFile() ? arq : null; } catch { return null; }
+}
+export const temAudio = (codigo) => (configR2() ? /^AMP-[A-Z]{3}-E[MF]\d-\d{3}$/.test(codigo) && codigosAudioR2().has(codigo) : !!arquivoDoAudio(codigo));
+/** Áudio de escuta (MP3) da aula. Com R2, redireciona ao endereço assinado; senão, entrega o arquivo local. Rota protegida como a do vídeo. */
+export function servirAudio(req, res, codigo) {
+  const r2 = configR2();
+  if (r2) {
+    if (!temAudio(codigo)) return false;
+    res.writeHead(302, { location: enderecoDoAudio(r2, codigo), 'cache-control': 'private, no-store', 'referrer-policy': 'no-referrer' });
+    res.end();
+    return true;
+  }
+  const arq = arquivoDoAudio(codigo);
+  if (!arq) return false;
+  const tam = statSync(arq).size;
+  res.writeHead(200, { 'content-type': 'audio/mpeg', 'accept-ranges': 'none', 'x-content-type-options': 'nosniff', 'cache-control': 'private, max-age=3600', 'content-length': tam });
+  if (req.method === 'HEAD') res.end(); else createReadStream(arq).on('error', () => res.destroy()).pipe(res);
   return true;
 }
 
@@ -163,8 +194,9 @@ function licaoHtml(db, h, s, apresentacao, completa) {
   const video = temVideo(h.codigo_oficial)
     ? `<video controls preload="metadata" src="/video/${esc(h.codigo_oficial)}">Seu navegador não toca este vídeo.</video>`
     : '<p class="aviso">Esta lição ainda não tem vídeo.</p>';
+  const audio = temAudio(h.codigo_oficial) ? `<p><strong>Ouça (listening):</strong></p><audio controls preload="none" src="/audio/${esc(h.codigo_oficial)}">Seu navegador não toca este áudio.</audio>` : '';
   const blocos = ap ? ap.blocos.map((b) => `<section><h3>${esc(b.titulo)}</h3><p>${esc(b.texto)}</p>${b.figura ? renderFigura(b.figura, { descricaoCompleta: completa }) : ''}</section>`).join('') : '';
-  return tela(aula?.titulo || 'Lição', `<p><em>${esc(h.texto_oficial)}</em></p>${video}${ap?.intro ? `<p>${esc(ap.intro)}</p>` : ''}${ap?.mediacao ? `<p class="aviso">${esc(ap.mediacao)}</p>` : ''}${blocos}
+  return tela(aula?.titulo || 'Lição', `<p><em>${esc(h.texto_oficial)}</em></p>${video}${audio}${ap?.intro ? `<p>${esc(ap.intro)}</p>` : ''}${ap?.mediacao ? `<p class="aviso">${esc(ap.mediacao)}</p>` : ''}${blocos}
 <p class="recado">${FRASE.ajuda}</p>
 <h2>Agora é sua vez</h2><p>São até 5 questões. Com ${pc(t.NOTA_MINIMA)} ou mais, esta habilidade é liberada.</p><div class="grande">${botao(s, `/trilha/licao/${h.codigo_oficial}`, 'Fazer o teste da lição')}</div>`,
   [{ nome: t.nomeComponente(db, h.componente_id), href: `/trilha/${h.componente_id}` }]);
@@ -250,6 +282,7 @@ export function jornadaHtml(j) {
 export function tratarEstudante({ db, req, res, r, corpo, url, sessao, agora, apresentacao, completa, html, redireciona }) {
   const eid = sessao.conta.id;
   const ehPost = req.method === 'POST';
+  if (r[0] === 'audio') return r[1] && !ehPost && servirAudio(req, res, r[1]) ? true : (html(res, 404, tela('Áudio não encontrado', '')), true);
   if (r[0] === 'video') return r[1] && !ehPost && servirVideo(req, res, r[1]) ? true : (html(res, 404, tela('Vídeo não encontrado', '')), true);
   if (r[0] === 'prova') {
     const prova = t.provaDoEstudante(db, eid, r[1]);

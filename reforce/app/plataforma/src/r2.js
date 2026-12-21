@@ -24,3 +24,4 @@ export function configR2(env = process.env) {
   return { endpoint: endpoint.replace(/\/+$/, ''), bucket, chave, segredo };
 }
 export const enderecoDoVideo = (cfg, codigo, metodo = 'GET') => assinar(metodo, `${cfg.endpoint}/${cfg.bucket}/aulas/${codigo}.mp4`, { chave: cfg.chave, segredo: cfg.segredo, validade: 4 * 3600 });
+export const enderecoDoAudio = (cfg, codigo, metodo = 'GET') => assinar(metodo, `${cfg.endpoint}/${cfg.bucket}/audios/${codigo}.mp3`, { chave: cfg.chave, segredo: cfg.segredo, validade: 4 * 3600 });
