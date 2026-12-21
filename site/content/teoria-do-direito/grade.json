@@ -1,0 +1,1103 @@
+{
+ "total": 183,
+ "aulas": [
+  {
+   "n": 1,
+   "chave": "001-cap02-como-ler-uma-linha-do-tempo-de-ideia",
+   "titulo": "Linha do tempo de ideias jurídicas e a Grécia antiga",
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "chave": "002-cap02-roma-jus-lex-e-aequitas-e-idade-medi",
+   "titulo": "Roma e Idade Média: jus, lex, aequitas e as três leis",
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "chave": "003-cap02-idade-moderna-razao-contrato-e-direi",
+   "titulo": "Idade Moderna: razão, contrato e direitos anteriores ao Estado",
+   "tem_artigo": true
+  },
+  {
+   "n": 4,
+   "chave": "004-cap02-seculo-xx-crise-do-formalismo-e-giro",
+   "titulo": "Século XX: crise do formalismo e giro para a realidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "chave": "005-cap02-pos-guerra-constituicoes-direitos-hu",
+   "titulo": "Pós-guerra: constituições, direitos humanos e neoconstitucionalismo",
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "chave": "006-cap03-o-direito-como-ordem-normativa-entre",
+   "titulo": "O Direito como ordem normativa entre outras",
+   "tem_artigo": true
+  },
+  {
+   "n": 7,
+   "chave": "007-cap03-moral-etica-e-deontologia-e-dever-vi",
+   "titulo": "Moral, ética e deontologia: dever, virtude e vício",
+   "tem_artigo": true
+  },
+  {
+   "n": 8,
+   "chave": "008-cap03-o-conteudo-etico-da-constituicao-de",
+   "titulo": "O conteúdo ético da Constituição de 1988",
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "chave": "009-cap03-moral-pessoal-e-moral-social-os-limi",
+   "titulo": "Moral pessoal, moral social e os limites do juiz",
+   "tem_artigo": true
+  },
+  {
+   "n": 10,
+   "chave": "010-cap03-decisoes-essenciais",
+   "titulo": "Direito e moral: decisões essenciais do STF e do STJ",
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "chave": "011-cap04-por-que-o-debate-importa-e-dois-pont",
+   "titulo": "Direito e moral: por que o debate importa e o que diz o positivismo",
+   "tem_artigo": true
+  },
+  {
+   "n": 12,
+   "chave": "012-cap04-o-debate-hartfuller-1958",
+   "titulo": "O debate Hart–Fuller (1958)",
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "chave": "013-cap04-a-formula-de-radbruch-e-alexy-a-pret",
+   "titulo": "A fórmula de Radbruch e a pretensão de correção de Alexy",
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "chave": "014-cap04-positivismo-exclusivo-e-inclusivo-e",
+   "titulo": "Positivismo exclusivo e inclusivo e a pureza metodológica de Kelsen",
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "chave": "015-cap04-hart-o-sistema-como-uniao-de-regras",
+   "titulo": "Hart: o sistema de regras e a crítica à teoria do comando",
+   "tem_artigo": true
+  },
+  {
+   "n": 16,
+   "chave": "016-cap04-coercao-sancao-e-obrigatoriedade-e-d",
+   "titulo": "Coerção, sanção e obrigatoriedade no debate Direito e moral",
+   "tem_artigo": true
+  },
+  {
+   "n": 17,
+   "chave": "017-cap05-jusnaturalismo",
+   "titulo": "Jusnaturalismo: as fases do direito natural",
+   "tem_artigo": true
+  },
+  {
+   "n": 18,
+   "chave": "018-cap05-positivismos",
+   "titulo": "Positivismos jurídicos: quadro das vertentes",
+   "tem_artigo": true
+  },
+  {
+   "n": 19,
+   "chave": "019-cap05-realismos-e-teorias-criticas-e-pos-p",
+   "titulo": "Realismos, teorias críticas, pós-positivismo e neoconstitucionalismo",
+   "tem_artigo": true
+  },
+  {
+   "n": 20,
+   "chave": "020-cap05-teoria-tridimensional-do-direito-mig",
+   "titulo": "Teoria Tridimensional do Direito, de Miguel Reale",
+   "tem_artigo": true
+  },
+  {
+   "n": 21,
+   "chave": "021-cap05-que-teoria-o-juiz-usa-e-jurisprudenc",
+   "titulo": "Que teoria o juiz usa? Orientações do ordenamento",
+   "tem_artigo": true
+  },
+  {
+   "n": 22,
+   "chave": "022-cap06-como-usar-as-fichas-e-hans-kelsen-18",
+   "titulo": "Como usar as fichas e Hans Kelsen: pureza metodológica",
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "chave": "023-cap06-h-l-a-hart-1907-1992-o-sistema-de-re",
+   "titulo": "H. L. A. Hart: o sistema de regras",
+   "tem_artigo": true
+  },
+  {
+   "n": 24,
+   "chave": "024-cap06-ronald-dworkin-1931-2013-principios",
+   "titulo": "Ronald Dworkin: princípios e integridade",
+   "tem_artigo": true
+  },
+  {
+   "n": 25,
+   "chave": "025-cap06-jurgen-habermas-n-1929-direito-democ",
+   "titulo": "Jürgen Habermas: Direito, democracia e discurso",
+   "tem_artigo": true
+  },
+  {
+   "n": 26,
+   "chave": "026-cap06-miguel-reale-1910-2006-o-tridimensio",
+   "titulo": "Miguel Reale: o tridimensionalismo",
+   "tem_artigo": true
+  },
+  {
+   "n": 27,
+   "chave": "027-cap06-luis-roberto-barroso-neoconstitucion",
+   "titulo": "Luís Roberto Barroso: neoconstitucionalismo no Brasil",
+   "tem_artigo": true
+  },
+  {
+   "n": 28,
+   "chave": "028-cap07-o-que-e-direito-comparado",
+   "titulo": "Direito comparado: conceito e finalidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 29,
+   "chave": "029-cap07-o-que-e-uma-familia-juridica",
+   "titulo": "Família jurídica: o que é e as classificações clássicas",
+   "tem_artigo": true
+  },
+  {
+   "n": 30,
+   "chave": "030-cap07-a-familia-romano-germanica-civil-law",
+   "titulo": "Família romano-germânica (civil law): origem e características",
+   "tem_artigo": true
+  },
+  {
+   "n": 31,
+   "chave": "031-cap07-a-familia-do-common-law",
+   "titulo": "Família do common law: origem e características",
+   "tem_artigo": true
+  },
+  {
+   "n": 32,
+   "chave": "032-cap07-sistemas-mistos-e-direitos-religioso",
+   "titulo": "Sistemas mistos e direitos religiosos",
+   "tem_artigo": true
+  },
+  {
+   "n": 33,
+   "chave": "033-cap07-o-brasil-e-as-familias-juridicas",
+   "titulo": "O Brasil e as famílias jurídicas",
+   "tem_artigo": true
+  },
+  {
+   "n": 34,
+   "chave": "034-cap07-decisoes-e-marcos-essenciais",
+   "titulo": "Direito comparado: decisões e marcos normativos essenciais",
+   "tem_artigo": true
+  },
+  {
+   "n": 35,
+   "chave": "035-cap08-por-que-dividir-o-direito-e-direito",
+   "titulo": "Por que dividir o Direito e direito objetivo e subjetivo",
+   "tem_artigo": true
+  },
+  {
+   "n": 36,
+   "chave": "036-cap08-direito-publico-e-direito-privado",
+   "titulo": "Direito público e direito privado: critérios da distinção",
+   "tem_artigo": true
+  },
+  {
+   "n": 37,
+   "chave": "037-cap08-as-demais-divisoes-do-direito",
+   "titulo": "As demais divisões do Direito",
+   "tem_artigo": true
+  },
+  {
+   "n": 38,
+   "chave": "038-cap09-a-pergunta-da-teoria-e-a-teoria-da-v",
+   "titulo": "Natureza do direito subjetivo: a teoria da vontade",
+   "tem_artigo": true
+  },
+  {
+   "n": 39,
+   "chave": "039-cap09-a-teoria-do-interesse-e-teorias-mist",
+   "titulo": "Teoria do interesse, teorias mistas e outras explicações",
+   "tem_artigo": true
+  },
+  {
+   "n": 40,
+   "chave": "040-cap09-a-analise-de-hohfeld",
+   "titulo": "A análise de Hohfeld: as quatro posições jurídicas",
+   "tem_artigo": true
+  },
+  {
+   "n": 41,
+   "chave": "041-cap09-direito-subjetivo-pretensao-acao-exc",
+   "titulo": "Direito subjetivo, pretensão, ação, exceção e faculdade",
+   "tem_artigo": true
+  },
+  {
+   "n": 42,
+   "chave": "042-cap09-um-mapa-de-situacoes-juridicas-subje",
+   "titulo": "Mapa das situações jurídicas subjetivas e marcos essenciais",
+   "tem_artigo": true
+  },
+  {
+   "n": 43,
+   "chave": "043-cap10-texto-norma-e-dispositivo",
+   "titulo": "Texto, norma e dispositivo",
+   "tem_artigo": true
+  },
+  {
+   "n": 44,
+   "chave": "044-cap10-especies-de-normas",
+   "titulo": "Espécies de normas: regras e princípios",
+   "tem_artigo": true
+  },
+  {
+   "n": 45,
+   "chave": "045-cap10-existencia-validade-vigencia-vigor-e",
+   "titulo": "Existência, validade, vigência, vigor e eficácia da norma",
+   "tem_artigo": true
+  },
+  {
+   "n": 46,
+   "chave": "046-cap10-vigencia-no-tempo-a-lindb-e-a-lc-95",
+   "titulo": "Vigência no tempo: vacatio legis, a LINDB e a LC 95/1998",
+   "tem_artigo": true
+  },
+  {
+   "n": 47,
+   "chave": "047-cap10-aplicacao-da-lei-no-tempo-efeito-ime",
+   "titulo": "Aplicação da lei no tempo: efeito imediato e seus limites",
+   "tem_artigo": true
+  },
+  {
+   "n": 48,
+   "chave": "048-cap10-integracao-e-aplicacao-lindb-arts-3o",
+   "titulo": "Integração e aplicação: LINDB, arts. 3º a 5º, e mapa do capítulo",
+   "tem_artigo": true
+  },
+  {
+   "n": 49,
+   "chave": "049-cap11-o-ponto-de-partida-regras-e-principi",
+   "titulo": "Regras e princípios: Dworkin e a crítica ao modelo de regras",
+   "tem_artigo": true
+  },
+  {
+   "n": 50,
+   "chave": "050-cap11-alexy-principios-como-mandamentos-de",
+   "titulo": "Alexy: princípios como mandamentos de otimização",
+   "tem_artigo": true
+  },
+  {
+   "n": 51,
+   "chave": "051-cap11-avila-regras-principios-e-postulados",
+   "titulo": "Ávila: regras, princípios e postulados",
+   "tem_artigo": true
+  },
+  {
+   "n": 52,
+   "chave": "052-cap11-colisao-conflito-e-antinomia-distinc",
+   "titulo": "Colisão, conflito e antinomia e a ponderação no direito brasileiro",
+   "tem_artigo": true
+  },
+  {
+   "n": 53,
+   "chave": "053-cap12-sancao-conceito-e-funcao",
+   "titulo": "Sanção jurídica: conceito, função e lugar na norma",
+   "tem_artigo": true
+  },
+  {
+   "n": 54,
+   "chave": "054-cap12-o-debate-teorico-sancao-coacao-e-con",
+   "titulo": "Sanção, coação e conceito de direito: Austin, Kelsen e Hart",
+   "tem_artigo": true
+  },
+  {
+   "n": 55,
+   "chave": "055-cap12-tipos-de-sancao",
+   "titulo": "Tipos de sanção: punitivas, reparatórias e premiais",
+   "tem_artigo": true
+  },
+  {
+   "n": 56,
+   "chave": "056-cap12-dever-juridico-obrigacao-onus-sujeic",
+   "titulo": "Dever jurídico, obrigação, ônus, sujeição e encargo",
+   "tem_artigo": true
+  },
+  {
+   "n": 57,
+   "chave": "057-cap12-responsabilidade",
+   "titulo": "Responsabilidade jurídica: do dever ao ilícito",
+   "tem_artigo": true
+  },
+  {
+   "n": 58,
+   "chave": "058-cap12-mapa-do-capitulo-e-decisoes-e-marcos",
+   "titulo": "Sanção, coação e responsabilidade: mapa do capítulo e marcos",
+   "tem_artigo": true
+  },
+  {
+   "n": 59,
+   "chave": "059-cap13-o-que-se-chama-de-fonte-do-direito",
+   "titulo": "Fontes do direito: fontes materiais e formais",
+   "tem_artigo": true
+  },
+  {
+   "n": 60,
+   "chave": "060-cap13-a-lei",
+   "titulo": "A lei como fonte formal principal do direito brasileiro",
+   "tem_artigo": true
+  },
+  {
+   "n": 61,
+   "chave": "061-cap13-o-costume",
+   "titulo": "O costume como fonte do direito",
+   "tem_artigo": true
+  },
+  {
+   "n": 62,
+   "chave": "062-cap13-jurisprudencia-e-sumulas",
+   "titulo": "Jurisprudência e súmulas como fontes do direito",
+   "tem_artigo": true
+  },
+  {
+   "n": 63,
+   "chave": "063-cap13-doutrina-e-principios-gerais-de-dire",
+   "titulo": "Doutrina, princípios gerais de direito e equidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 64,
+   "chave": "064-cap13-negocio-juridico-e-autonomia-privada",
+   "titulo": "Negócio jurídico, autonomia privada e integração (LINDB, art. 4º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 65,
+   "chave": "065-cap14-dogmatica-e-zetetica-dois-modos-de-e",
+   "titulo": "Dogmática e zetética: dois modos de estudar o direito",
+   "tem_artigo": true
+  },
+  {
+   "n": 66,
+   "chave": "066-cap14-revisao-de-norma-juridica-o-que-o-or",
+   "titulo": "Revisão de norma jurídica: texto, estrutura e normas primárias",
+   "tem_artigo": true
+  },
+  {
+   "n": 67,
+   "chave": "067-cap14-o-ordenamento-juridico-e-seus-atribu",
+   "titulo": "O ordenamento jurídico e seus atributos segundo Bobbio",
+   "tem_artigo": true
+  },
+  {
+   "n": 68,
+   "chave": "068-cap14-lacunas-e-integracao-completude",
+   "titulo": "Lacunas e integração: o dever de decidir",
+   "tem_artigo": true
+  },
+  {
+   "n": 69,
+   "chave": "069-cap14-antinomias-e-criterios-de-solucao-co",
+   "titulo": "Antinomias e critérios de solução da coerência",
+   "tem_artigo": true
+  },
+  {
+   "n": 70,
+   "chave": "070-cap14-competencia-nao-e-hierarquia-o-feder",
+   "titulo": "Competência não é hierarquia: federalismo e ordenamento",
+   "tem_artigo": true
+  },
+  {
+   "n": 71,
+   "chave": "071-cap14-o-ordenamento-brasileiro-visao-de-co",
+   "titulo": "O ordenamento brasileiro: unidade, coerência e completude",
+   "tem_artigo": true
+  },
+  {
+   "n": 72,
+   "chave": "072-cap15-hans-kelsen-e-a-teoria-pura-do-direi",
+   "titulo": "Hans Kelsen e a Teoria Pura do Direito",
+   "tem_artigo": true
+  },
+  {
+   "n": 73,
+   "chave": "073-cap15-hart-regra-de-reconhecimento",
+   "titulo": "Hart e a regra de reconhecimento",
+   "tem_artigo": true
+  },
+  {
+   "n": 74,
+   "chave": "074-cap15-a-piramide-brasileira",
+   "titulo": "A pirâmide jurídica brasileira e as espécies do art. 59",
+   "tem_artigo": true
+  },
+  {
+   "n": 75,
+   "chave": "075-cap15-a-constituicao-supremacia-rigidez-e",
+   "titulo": "Supremacia e rigidez da Constituição e tratados internacionais",
+   "tem_artigo": true
+  },
+  {
+   "n": 76,
+   "chave": "076-cap15-bloco-de-constitucionalidade",
+   "titulo": "Bloco de constitucionalidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 77,
+   "chave": "077-cap15-controle-de-constitucionalidade-visa",
+   "titulo": "Controle de constitucionalidade: visão geral",
+   "tem_artigo": true
+  },
+  {
+   "n": 78,
+   "chave": "078-cap15-mapa-do-capitulo",
+   "titulo": "Kelsen e Brasil: mapa do capítulo sobre a pirâmide normativa",
+   "tem_artigo": true
+  },
+  {
+   "n": 79,
+   "chave": "079-cap16-conceitos-hermeneutica-interpretacao",
+   "titulo": "Hermenêutica, interpretação, aplicação e integração",
+   "tem_artigo": true
+  },
+  {
+   "n": 80,
+   "chave": "080-cap16-breve-historia-dos-metodos-de-interp",
+   "titulo": "Breve história dos métodos de interpretação",
+   "tem_artigo": true
+  },
+  {
+   "n": 81,
+   "chave": "081-cap16-classificacao-da-interpretacao",
+   "titulo": "Classificação da interpretação: sujeito e força",
+   "tem_artigo": true
+  },
+  {
+   "n": 82,
+   "chave": "082-cap16-fim-social-e-bem-comum-lindb-art-5o",
+   "titulo": "Fim social e bem comum: LINDB, art. 5º, e CPC, art. 8º",
+   "tem_artigo": true
+  },
+  {
+   "n": 83,
+   "chave": "083-cap16-fundamentacao-e-argumentacao-cpc-art",
+   "titulo": "Fundamentação das decisões e argumentação (CPC, art. 489)",
+   "tem_artigo": true
+  },
+  {
+   "n": 84,
+   "chave": "084-cap16-ponderacao-e-proporcionalidade-cpc-a",
+   "titulo": "Ponderação e proporcionalidade: o dever do art. 489, § 2º, do CPC",
+   "tem_artigo": true
+  },
+  {
+   "n": 85,
+   "chave": "085-cap17-logica-e-direito-o-que-a-logica-pode",
+   "titulo": "Lógica e direito: o que a lógica pode e não pode fazer",
+   "tem_artigo": true
+  },
+  {
+   "n": 86,
+   "chave": "086-cap17-o-silogismo-juridico",
+   "titulo": "O silogismo jurídico: norma, fato e conclusão",
+   "tem_artigo": true
+  },
+  {
+   "n": 87,
+   "chave": "087-cap17-descoberta-e-justificacao-e-as-grand",
+   "titulo": "Contexto de descoberta e de justificação, e as grandes teorias",
+   "tem_artigo": true
+  },
+  {
+   "n": 88,
+   "chave": "088-cap17-argumento-juridico-completo-um-esque",
+   "titulo": "Argumento jurídico completo: esquema e falácias comuns",
+   "tem_artigo": true
+  },
+  {
+   "n": 89,
+   "chave": "089-cap17-contraditorio-onus-argumentativo-e-b",
+   "titulo": "Contraditório, ônus argumentativo e boa-fé",
+   "tem_artigo": true
+  },
+  {
+   "n": 90,
+   "chave": "090-cap18-casos-faceis-e-casos-dificeis-e-savi",
+   "titulo": "Casos fáceis e difíceis, e Savigny e os elementos da interpretação",
+   "tem_artigo": true
+  },
+  {
+   "n": 91,
+   "chave": "091-cap18-gadamer-e-a-hermeneutica-filosofica",
+   "titulo": "Gadamer e a hermenêutica filosófica",
+   "tem_artigo": true
+  },
+  {
+   "n": 92,
+   "chave": "092-cap18-a-virada-linguistica-e-hart-textura",
+   "titulo": "A virada linguística e a textura aberta em Hart",
+   "tem_artigo": true
+  },
+  {
+   "n": 93,
+   "chave": "093-cap18-dworkin-principios-integridade-e-res",
+   "titulo": "Dworkin: princípios, integridade e resposta correta",
+   "tem_artigo": true
+  },
+  {
+   "n": 94,
+   "chave": "094-cap18-roteiro-de-analise-de-caso-dificil-e",
+   "titulo": "Roteiro de análise de caso difícil e casos comentados do STF e STJ",
+   "tem_artigo": true
+  },
+  {
+   "n": 95,
+   "chave": "095-cap19-aplicar-o-direito-do-fato-a-conseque",
+   "titulo": "Aplicar o Direito: do fato à consequência",
+   "tem_artigo": true
+  },
+  {
+   "n": 96,
+   "chave": "096-cap19-a-lindb-natureza-estrutura-e-histori",
+   "titulo": "LINDB: natureza, estrutura e história",
+   "tem_artigo": true
+  },
+  {
+   "n": 97,
+   "chave": "097-cap19-vigencia-revogacao-e-aplicacao-da-le",
+   "titulo": "Vigência, revogação e aplicação da lei na LINDB",
+   "tem_artigo": true
+  },
+  {
+   "n": 98,
+   "chave": "098-cap19-direito-intertemporal-a-lei-no-tempo",
+   "titulo": "Direito intertemporal: a lei no tempo (art. 6º da LINDB)",
+   "tem_artigo": true
+  },
+  {
+   "n": 99,
+   "chave": "099-cap19-os-arts-20-a-30-da-lindb-seguranca-j",
+   "titulo": "Os arts. 20 a 30 da LINDB: segurança jurídica no direito público",
+   "tem_artigo": true
+  },
+  {
+   "n": 100,
+   "chave": "100-cap19-seguranca-juridica-e-protecao-da-con",
+   "titulo": "Segurança jurídica e proteção da confiança",
+   "tem_artigo": true
+  },
+  {
+   "n": 101,
+   "chave": "101-cap20-conceitos-fundamentais",
+   "titulo": "Precedente, jurisprudência, súmula e tese: conceitos",
+   "tem_artigo": true
+  },
+  {
+   "n": 102,
+   "chave": "102-cap20-da-tradicao-codificada-aos-precedent",
+   "titulo": "Da tradição codificada aos precedentes",
+   "tem_artigo": true
+  },
+  {
+   "n": 103,
+   "chave": "103-cap20-o-dever-dos-tribunais-estabilidade-i",
+   "titulo": "Estabilidade, integridade e coerência da jurisprudência (CPC, 926)",
+   "tem_artigo": true
+  },
+  {
+   "n": 104,
+   "chave": "104-cap20-o-rol-do-art-927-o-que-juizes-e-trib",
+   "titulo": "O rol do art. 927 do CPC: o que juízes e tribunais observarão",
+   "tem_artigo": true
+  },
+  {
+   "n": 105,
+   "chave": "105-cap20-precedentes-e-dever-de-fundamentacao",
+   "titulo": "Precedentes e dever de fundamentação (CPC, art. 489, § 1º, V e VI)",
+   "tem_artigo": true
+  },
+  {
+   "n": 106,
+   "chave": "106-cap20-precedente-sumula-vinculante-e-contr",
+   "titulo": "Precedente, súmula vinculante e controle concentrado: comparação",
+   "tem_artigo": true
+  },
+  {
+   "n": 107,
+   "chave": "107-cap21-da-leitura-ao-uso-metodo-para-trabal",
+   "titulo": "Método para trabalhar com precedentes: da leitura ao uso",
+   "tem_artigo": true
+  },
+  {
+   "n": 108,
+   "chave": "108-cap21-tecnicas-de-aplicacao-e-afastamento",
+   "titulo": "Técnicas de aplicação e afastamento de precedentes",
+   "tem_artigo": true
+  },
+  {
+   "n": 109,
+   "chave": "109-cap21-instrumentos-de-formacao-de-preceden",
+   "titulo": "Instrumentos de formação de precedentes obrigatórios",
+   "tem_artigo": true
+  },
+  {
+   "n": 110,
+   "chave": "110-cap21-sumula-tese-enunciado-efeitos-pratic",
+   "titulo": "Súmula, tese e enunciado: efeitos práticos e casos comentados",
+   "tem_artigo": true
+  },
+  {
+   "n": 111,
+   "chave": "111-cap22-relacao-juridica",
+   "titulo": "Relação jurídica: conceito e elementos",
+   "tem_artigo": true
+  },
+  {
+   "n": 112,
+   "chave": "112-cap22-fato-juridico-em-sentido-amplo",
+   "titulo": "Fato jurídico em sentido amplo e sua classificação",
+   "tem_artigo": true
+  },
+  {
+   "n": 113,
+   "chave": "113-cap22-a-escada-ponteana-existencia-validad",
+   "titulo": "A escada ponteana: existência, validade e eficácia",
+   "tem_artigo": true
+  },
+  {
+   "n": 114,
+   "chave": "114-cap22-requisitos-de-validade-do-negocio-ju",
+   "titulo": "Requisitos de validade do negócio jurídico (CC, art. 104)",
+   "tem_artigo": true
+  },
+  {
+   "n": 115,
+   "chave": "115-cap22-interpretacao-e-declaracao-de-vontad",
+   "titulo": "Interpretação da declaração de vontade e elementos acidentais",
+   "tem_artigo": true
+  },
+  {
+   "n": 116,
+   "chave": "116-cap22-defeitos-do-negocio-juridico",
+   "titulo": "Defeitos do negócio jurídico: vícios do consentimento e outros",
+   "tem_artigo": true
+  },
+  {
+   "n": 117,
+   "chave": "117-cap22-invalidade-nulidade-e-anulabilidade",
+   "titulo": "Invalidade do negócio jurídico: nulidade e anulabilidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 118,
+   "chave": "118-cap22-ato-ilicito-e-abuso-do-direito",
+   "titulo": "Ato ilícito e abuso do direito",
+   "tem_artigo": true
+  },
+  {
+   "n": 119,
+   "chave": "119-cap23-vocabulario-basico-sujeito-pessoa-pe",
+   "titulo": "Sujeito, pessoa, personalidade, capacidade e legitimidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 120,
+   "chave": "120-cap23-a-pessoa-natural",
+   "titulo": "A pessoa natural: começo da personalidade e o nascituro",
+   "tem_artigo": true
+  },
+  {
+   "n": 121,
+   "chave": "121-cap23-a-pessoa-juridica",
+   "titulo": "A pessoa jurídica: conceito e finalidades",
+   "tem_artigo": true
+  },
+  {
+   "n": 122,
+   "chave": "122-cap23-entes-despersonalizados",
+   "titulo": "Entes despersonalizados",
+   "tem_artigo": true
+  },
+  {
+   "n": 123,
+   "chave": "123-cap23-representacao-assistencia-e-legitimi",
+   "titulo": "Representação, assistência e legitimidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 124,
+   "chave": "124-cap24-o-tempo-como-fato-juridico-e-prescri",
+   "titulo": "O tempo como fato jurídico e a prescrição",
+   "tem_artigo": true
+  },
+  {
+   "n": 125,
+   "chave": "125-cap24-decadencia",
+   "titulo": "Decadência: conceito e exemplos",
+   "tem_artigo": true
+  },
+  {
+   "n": 126,
+   "chave": "126-cap24-prescricao-x-decadencia-criterios-de",
+   "titulo": "Prescrição e decadência: critérios de distinção",
+   "tem_artigo": true
+  },
+  {
+   "n": 127,
+   "chave": "127-cap24-preclusao",
+   "titulo": "Preclusão no processo",
+   "tem_artigo": true
+  },
+  {
+   "n": 128,
+   "chave": "128-cap24-coisa-julgada",
+   "titulo": "Coisa julgada: conceito constitucional e legal",
+   "tem_artigo": true
+  },
+  {
+   "n": 129,
+   "chave": "129-cap24-casos-praticos-comentados",
+   "titulo": "Prazos e extinção de direitos: casos práticos comentados",
+   "tem_artigo": true
+  },
+  {
+   "n": 130,
+   "chave": "130-cap25-por-que-o-direito-precisa-de-prova",
+   "titulo": "Por que o Direito precisa de prova",
+   "tem_artigo": true
+  },
+  {
+   "n": 131,
+   "chave": "131-cap25-verdade-e-prova-o-que-se-busca-prova",
+   "titulo": "Verdade e prova: o que se busca provar e sistemas de valoração",
+   "tem_artigo": true
+  },
+  {
+   "n": 132,
+   "chave": "132-cap25-onus-da-prova",
+   "titulo": "Ônus da prova: subjetivo e objetivo",
+   "tem_artigo": true
+  },
+  {
+   "n": 133,
+   "chave": "133-cap25-fatos-que-nao-dependem-de-prova-e-pr",
+   "titulo": "Fatos que não dependem de prova e presunções",
+   "tem_artigo": true
+  },
+  {
+   "n": 134,
+   "chave": "134-cap25-ficcao-juridica",
+   "titulo": "Ficção jurídica e sua diferença da presunção",
+   "tem_artigo": true
+  },
+  {
+   "n": 135,
+   "chave": "135-cap25-prova-presuncao-de-inocencia-e-prova",
+   "titulo": "Prova, presunção de inocência e provas ilícitas",
+   "tem_artigo": true
+  },
+  {
+   "n": 136,
+   "chave": "136-cap25-prova-e-teoria-do-direito-cinco-idei",
+   "titulo": "Prova e teoria do Direito: cinco ideias para fixar",
+   "tem_artigo": true
+  },
+  {
+   "n": 137,
+   "chave": "137-cap26-o-que-e-filosofia-e-o-que-e-filosofi",
+   "titulo": "O que é filosofia e o que é filosofia do Direito",
+   "tem_artigo": true
+  },
+  {
+   "n": 138,
+   "chave": "138-cap26-liberdade",
+   "titulo": "Liberdade: o sentido negativo e o positivo",
+   "tem_artigo": true
+  },
+  {
+   "n": 139,
+   "chave": "139-cap26-igualdade",
+   "titulo": "Igualdade: sentido formal e material",
+   "tem_artigo": true
+  },
+  {
+   "n": 140,
+   "chave": "140-cap26-justica-e-equidade",
+   "titulo": "Justiça e equidade: a fórmula clássica e a justiça em Aristóteles",
+   "tem_artigo": true
+  },
+  {
+   "n": 141,
+   "chave": "141-cap26-verdade-e-processo",
+   "titulo": "Verdade e processo: as quatro teorias da verdade",
+   "tem_artigo": true
+  },
+  {
+   "n": 142,
+   "chave": "142-cap26-teoria-dos-direitos-fundamentais-vis",
+   "titulo": "Teoria dos direitos fundamentais: dignidade e visão geral",
+   "tem_artigo": true
+  },
+  {
+   "n": 143,
+   "chave": "143-cap26-limites-e-colisao",
+   "titulo": "Limites e colisão de direitos fundamentais",
+   "tem_artigo": true
+  },
+  {
+   "n": 144,
+   "chave": "144-cap27-pontos-de-partida",
+   "titulo": "Teorias da justiça: pontos de partida",
+   "tem_artigo": true
+  },
+  {
+   "n": 145,
+   "chave": "145-cap27-aristoteles-a-justica-como-proporcao",
+   "titulo": "Aristóteles e Kant: justiça como proporção e como respeito à pessoa",
+   "tem_artigo": true
+  },
+  {
+   "n": 146,
+   "chave": "146-cap27-utilitarismo-a-justica-como-maximiza",
+   "titulo": "Utilitarismo e John Rawls: a justiça como equidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 147,
+   "chave": "147-cap27-amartya-sen-capacidades-e-justica-co",
+   "titulo": "Amartya Sen: capacidades e justiça comparativa",
+   "tem_artigo": true
+  },
+  {
+   "n": 148,
+   "chave": "148-cap27-robert-nozick-justica-como-titularid",
+   "titulo": "Nozick e Sandel: justiça como titularidade e comunitarismo",
+   "tem_artigo": true
+  },
+  {
+   "n": 149,
+   "chave": "149-cap27-nancy-fraser-redistribuicao-reconhec",
+   "titulo": "Nancy Fraser: redistribuição, reconhecimento e representação",
+   "tem_artigo": true
+  },
+  {
+   "n": 150,
+   "chave": "150-cap28-o-estado-conceito-e-elementos",
+   "titulo": "O Estado: conceito e elementos",
+   "tem_artigo": true
+  },
+  {
+   "n": 151,
+   "chave": "151-cap28-legitimidade-do-poder-e-estado-de-di",
+   "titulo": "Legitimidade do poder e o Estado Democrático de Direito",
+   "tem_artigo": true
+  },
+  {
+   "n": 152,
+   "chave": "152-cap28-separacao-dos-poderes",
+   "titulo": "Separação dos poderes: origem e freios e contrapesos",
+   "tem_artigo": true
+  },
+  {
+   "n": 153,
+   "chave": "153-cap28-democracia-e-o-judiciario-e-a-democr",
+   "titulo": "Democracia e Judiciário: modelos e legitimidade do juiz",
+   "tem_artigo": true
+  },
+  {
+   "n": 154,
+   "chave": "154-cap28-casos-de-referencia-no-stf",
+   "titulo": "Casos de referência do STF sobre direito e moral",
+   "tem_artigo": true
+  },
+  {
+   "n": 155,
+   "chave": "155-cap28-dialogos-institucionais-e-backlash",
+   "titulo": "Diálogos institucionais e backlash",
+   "tem_artigo": true
+  },
+  {
+   "n": 156,
+   "chave": "156-cap28-decisao-judicial-e-democracia-o-que",
+   "titulo": "Decisão judicial e democracia: exigências da Constituição e da lei",
+   "tem_artigo": true
+  },
+  {
+   "n": 157,
+   "chave": "157-cap29-dogmatica-sociologia-e-antropologia",
+   "titulo": "Dogmática, sociologia e antropologia: o que muda no olhar",
+   "tem_artigo": true
+  },
+  {
+   "n": 158,
+   "chave": "158-cap29-antropologia-juridica",
+   "titulo": "Antropologia jurídica: autores e ideias",
+   "tem_artigo": true
+  },
+  {
+   "n": 159,
+   "chave": "159-cap29-pluralismo-juridico",
+   "titulo": "Pluralismo jurídico e a crítica ao monismo",
+   "tem_artigo": true
+  },
+  {
+   "n": 160,
+   "chave": "160-cap29-analise-economica-do-direito-aed",
+   "titulo": "Análise econômica do Direito (AED)",
+   "tem_artigo": true
+  },
+  {
+   "n": 161,
+   "chave": "161-cap30-por-que-a-tecnologia-interessa-a-teo",
+   "titulo": "Por que a tecnologia interessa à teoria do Direito",
+   "tem_artigo": true
+  },
+  {
+   "n": 162,
+   "chave": "162-cap30-inteligencia-artificial-e-decisao",
+   "titulo": "Inteligência artificial e decisão",
+   "tem_artigo": true
+  },
+  {
+   "n": 163,
+   "chave": "163-cap30-marco-civil-da-internet",
+   "titulo": "Marco Civil da Internet (Lei 12.965/2014)",
+   "tem_artigo": true
+  },
+  {
+   "n": 164,
+   "chave": "164-cap30-protecao-de-dados-pessoais",
+   "titulo": "Proteção de dados pessoais: a LGPD",
+   "tem_artigo": true
+  },
+  {
+   "n": 165,
+   "chave": "165-cap30-eca-digital-e-protecao-de-criancas-e",
+   "titulo": "ECA Digital: proteção de crianças e adolescentes online",
+   "tem_artigo": true
+  },
+  {
+   "n": 166,
+   "chave": "166-cap30-justica-de-transicao",
+   "titulo": "Justiça de transição: conceito e eixos",
+   "tem_artigo": true
+  },
+  {
+   "n": 167,
+   "chave": "167-cap30-ponte-para-direito-digital-e-direito",
+   "titulo": "Direito Digital e Direitos Humanos: a ponte entre os livros",
+   "tem_artigo": true
+  },
+  {
+   "n": 168,
+   "chave": "168-cap31-por-que-metodologia-e-como-ler-uma-l",
+   "titulo": "Metodologia jurídica: por que importa e como ler uma lei",
+   "tem_artigo": true
+  },
+  {
+   "n": 169,
+   "chave": "169-cap31-como-ler-um-acordao",
+   "titulo": "Como ler um acórdão",
+   "tem_artigo": true
+  },
+  {
+   "n": 170,
+   "chave": "170-cap31-como-ler-doutrina-e-pesquisar-com-fo",
+   "titulo": "Como ler doutrina e pesquisar com fontes confiáveis",
+   "tem_artigo": true
+  },
+  {
+   "n": 171,
+   "chave": "171-cap31-como-citar",
+   "titulo": "Como citar lei, jurisprudência e súmulas",
+   "tem_artigo": true
+  },
+  {
+   "n": 172,
+   "chave": "172-cap31-raciocinio-juridico-escrito",
+   "titulo": "Raciocínio jurídico escrito: questão, regra, aplicação e conclusão",
+   "tem_artigo": true
+  },
+  {
+   "n": 173,
+   "chave": "173-cap32-a-linguagem-juridica-o-que-ela-e-e-o",
+   "titulo": "A linguagem jurídica: o que ela é e o que não precisa ser",
+   "tem_artigo": true
+  },
+  {
+   "n": 174,
+   "chave": "174-cap32-criterios-de-qualidade-clareza-preci",
+   "titulo": "Clareza, precisão e ordem lógica na redação jurídica",
+   "tem_artigo": true
+  },
+  {
+   "n": 175,
+   "chave": "175-cap32-vicios-de-linguagem-mais-comuns",
+   "titulo": "Vícios de linguagem mais comuns no texto jurídico",
+   "tem_artigo": true
+  },
+  {
+   "n": 176,
+   "chave": "176-cap32-linguagem-simples-no-judiciario",
+   "titulo": "Linguagem simples no Judiciário",
+   "tem_artigo": true
+  },
+  {
+   "n": 177,
+   "chave": "177-cap32-citacoes-e-referencias-em-textos-jur",
+   "titulo": "Citações e referências em textos jurídicos",
+   "tem_artigo": true
+  },
+  {
+   "n": 178,
+   "chave": "178-cap32-estrutura-dos-textos-juridicos",
+   "titulo": "Estrutura dos textos jurídicos: o parecer",
+   "tem_artigo": true
+  },
+  {
+   "n": 179,
+   "chave": "179-cap32-modelos-comentados",
+   "titulo": "Modelos comentados de redação jurídica",
+   "tem_artigo": true
+  },
+  {
+   "n": 180,
+   "chave": "180-cap32-checklist-de-revisao",
+   "titulo": "Checklist de revisão de textos jurídicos",
+   "tem_artigo": true
+  },
+  {
+   "n": 181,
+   "chave": "181-cap33-brocardos-e-expressoes-latinas-150",
+   "titulo": "Brocardos e expressões latinas: 150 expressões comentadas",
+   "tem_artigo": true
+  },
+  {
+   "n": 182,
+   "chave": "182-cap33-glossario-de-termos-da-teoria-do-dir",
+   "titulo": "Glossário de termos da Teoria do Direito",
+   "tem_artigo": true
+  },
+  {
+   "n": 183,
+   "chave": "183-cap33-indice-remissivo-por-assunto-e-erros",
+   "titulo": "Índice remissivo por assunto e erros comuns no uso do latim",
+   "tem_artigo": true
+  }
+ ]
+}
