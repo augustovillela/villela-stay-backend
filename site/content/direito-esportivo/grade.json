@@ -82,20 +82,20 @@
   {
    "n": 14,
    "chave": "014-cap03-o-esporte-na-constituicao-o-art-217",
-   "titulo": "O esporte na Constituição: o art. 217",
-   "tem_artigo": false
+   "titulo": "O esporte na Constituição: o dever de fomentar do art. 217",
+   "tem_artigo": true
   },
   {
    "n": 15,
    "chave": "015-cap03-o-marco-legal-lge-e-lei-pele",
-   "titulo": "O marco legal: LGE e Lei Pelé",
-   "tem_artigo": false
+   "titulo": "Lei Geral do Esporte: estrutura em quatro títulos e revogações",
+   "tem_artigo": true
   },
   {
    "n": 16,
    "chave": "016-cap03-a-convivencia-entre-a-lge-e-a-lei-pe",
-   "titulo": "A convivência entre a LGE e a Lei Pelé",
-   "tem_artigo": false
+   "titulo": "Como a LGE convive com a Lei Pelé",
+   "tem_artigo": true
   },
   {
    "n": 17,
@@ -106,26 +106,26 @@
   {
    "n": 18,
    "chave": "018-cap03-os-tres-niveis-da-pratica-esportiva",
-   "titulo": "Os três níveis da prática esportiva (arts. 4º a 7º)",
-   "tem_artigo": false
+   "titulo": "Os três níveis da prática esportiva na LGE (arts. 4º a 7º)",
+   "tem_artigo": true
   },
   {
    "n": 19,
    "chave": "019-cap03-o-sinesp-as-competencias-e-o-financi",
-   "titulo": "O Sinesp, as competências e o financiamento",
-   "tem_artigo": false
+   "titulo": "Sinesp, competências e financiamento do esporte",
+   "tem_artigo": true
   },
   {
    "n": 20,
    "chave": "020-cap03-autonomia-lex-sportiva-e-solucao-de",
-   "titulo": "Autonomia, Lex Sportiva e solução de conflitos",
-   "tem_artigo": false
+   "titulo": "Autonomia esportiva, Lex Sportiva e solução de conflitos",
+   "tem_artigo": true
   },
   {
    "n": 21,
    "chave": "021-cap03-esporte-animais-e-cultura-a-ec-96-20",
-   "titulo": "Esporte, animais e cultura: a EC 96/2017 e a vaquejada e esporte e ordem social",
-   "tem_artigo": false
+   "titulo": "Vaquejada, EC 96/2017 e esporte na ordem social",
+   "tem_artigo": true
   },
   {
    "n": 22,
@@ -178,32 +178,32 @@
   {
    "n": 30,
    "chave": "030-cap05-ponto-de-partida-o-esporte-como-ativ",
-   "titulo": "Ponto de partida: o esporte como atividade privada fomentada pelo Estado",
-   "tem_artigo": false
+   "titulo": "Esporte como atividade privada fomentada pelo Estado",
+   "tem_artigo": true
   },
   {
    "n": 31,
    "chave": "031-cap05-o-sistema-nacional-do-desporto-e-a-n",
-   "titulo": "O Sistema Nacional do Desporto e a natureza das entidades",
-   "tem_artigo": false
+   "titulo": "Sistema Nacional do Desporto e natureza das entidades",
+   "tem_artigo": true
   },
   {
    "n": 32,
    "chave": "032-cap05-filiacao-ligas-e-autonomia",
-   "titulo": "Filiação, ligas e autonomia",
-   "tem_artigo": false
+   "titulo": "Filiação, ligas e autonomia das entidades esportivas",
+   "tem_artigo": true
   },
   {
    "n": 33,
    "chave": "033-cap05-governanca-e-acesso-a-recursos-publi",
-   "titulo": "Governança e acesso a recursos públicos",
-   "tem_artigo": false
+   "titulo": "Governança como condição para receber recursos públicos",
+   "tem_artigo": true
   },
   {
    "n": 34,
    "chave": "034-cap05-ordem-economica-esportiva-e-deveres",
-   "titulo": "Ordem econômica esportiva e deveres de gestão (LGE, arts. 57 a 64)",
-   "tem_artigo": false
+   "titulo": "Ordem econômica esportiva e vedação à multipropriedade",
+   "tem_artigo": true
   },
   {
    "n": 35,
@@ -214,14 +214,14 @@
   {
    "n": 36,
    "chave": "036-cap05-a-sociedade-anonima-do-futebol-lei-1",
-   "titulo": "A Sociedade Anônima do Futebol (Lei 14.193/2021)",
-   "tem_artigo": false
+   "titulo": "Sociedade Anônima do Futebol (SAF): conceito e constituição",
+   "tem_artigo": true
   },
   {
    "n": 37,
    "chave": "037-cap05-o-passivo-do-clube-e-a-saf",
-   "titulo": "O passivo do clube e a SAF",
-   "tem_artigo": false
+   "titulo": "Passivo do clube e SAF: quem responde pelas dívidas",
+   "tem_artigo": true
   },
   {
    "n": 38,
@@ -256,8 +256,8 @@
   {
    "n": 43,
    "chave": "043-cap07-por-que-o-clube-brasileiro-precisou",
-   "titulo": "Por que o clube brasileiro precisou de uma legislação própria e o Profut (Lei 13.155/2015)",
-   "tem_artigo": false
+   "titulo": "Por que o clube precisou de lei própria e o Profut",
+   "tem_artigo": true
   },
   {
    "n": 44,
@@ -274,14 +274,14 @@
   {
    "n": 46,
    "chave": "046-cap07-o-pagamento-do-passivo-na-saf-as-tre",
-   "titulo": "O pagamento do passivo na SAF: as três vias",
-   "tem_artigo": false
+   "titulo": "Pagamento do passivo na SAF: as três vias",
+   "tem_artigo": true
   },
   {
    "n": 47,
    "chave": "047-cap07-o-clube-como-empresario-e-a-recupera",
-   "titulo": "O clube como empresário e a recuperação judicial e governança e *compliance* do clube",
-   "tem_artigo": false
+   "titulo": "Recuperação judicial do clube e compliance",
+   "tem_artigo": true
   },
   {
    "n": 48,
@@ -448,26 +448,26 @@
   {
    "n": 75,
    "chave": "075-cap11-caso-de-abertura-e-o-atleta-e-a-rela",
-   "titulo": "Caso de abertura e o atleta e a relação de trabalho",
-   "tem_artigo": false
+   "titulo": "O atleta profissional e a relação de trabalho",
+   "tem_artigo": true
   },
   {
    "n": 76,
    "chave": "076-cap11-o-contrato-especial-de-trabalho-espo",
-   "titulo": "O contrato especial de trabalho esportivo (art. 86)",
-   "tem_artigo": false
+   "titulo": "Contrato especial de trabalho esportivo (art. 86)",
+   "tem_artigo": true
   },
   {
    "n": 77,
    "chave": "077-cap11-suspensao-ferias-proporcionais-e-ter",
-   "titulo": "Suspensão, férias proporcionais e término (arts. 88 a 90)",
-   "tem_artigo": false
+   "titulo": "Suspensão, férias proporcionais e término do contrato do atleta",
+   "tem_artigo": true
   },
   {
    "n": 78,
    "chave": "078-cap11-cessao-transferencias-internacionais",
-   "titulo": "Cessão, transferências internacionais, direitos econômicos e agentes",
-   "tem_artigo": false
+   "titulo": "Cessão, transferências e agentes no contrato do atleta",
+   "tem_artigo": true
   },
   {
    "n": 79,
@@ -478,8 +478,8 @@
   {
    "n": 80,
    "chave": "080-cap11-atleta-em-formacao-arts-99-a-102",
-   "titulo": "Atleta em formação (arts. 99 a 102)",
-   "tem_artigo": false
+   "titulo": "Atleta em formação: primeiro contrato e entidade formadora",
+   "tem_artigo": true
   },
   {
    "n": 81,
@@ -490,8 +490,8 @@
   {
    "n": 82,
    "chave": "082-cap11-arbitros-e-treinadores",
-   "titulo": "Árbitros e treinadores",
-   "tem_artigo": false
+   "titulo": "Árbitros e treinadores na Lei Geral do Esporte",
+   "tem_artigo": true
   },
   {
    "n": 83,
@@ -526,8 +526,8 @@
   {
    "n": 88,
    "chave": "088-cap12-do-passe-ao-fim-do-passe",
-   "titulo": "Do passe ao fim do passe",
-   "tem_artigo": false
+   "titulo": "Do passe ao fim do passe: a evolução da lei",
+   "tem_artigo": true
   },
   {
    "n": 89,
@@ -544,8 +544,8 @@
   {
    "n": 91,
    "chave": "091-cap12-mapa-de-conflitos-e-como-resolve-los",
-   "titulo": "Mapa de conflitos e como resolvê-los",
-   "tem_artigo": false
+   "titulo": "Conflitos entre a LGE e a Lei Pelé: mapa de soluções",
+   "tem_artigo": true
   },
   {
    "n": 92,
