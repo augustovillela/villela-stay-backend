@@ -1,0 +1,965 @@
+{
+ "total": 160,
+ "aulas": [
+  {
+   "n": 1,
+   "chave": "001-cap01-por-que-estudar-a-historia-fundiaria",
+   "titulo": "Por que estudar a história fundiária e do regime de sesmarias à posse",
+   "tem_artigo": false
+  },
+  {
+   "n": 2,
+   "chave": "002-cap01-a-lei-de-terras-lei-601-de-18-de-set",
+   "titulo": "Lei de Terras de 1850 (Lei 601): o que ela dispôs",
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "chave": "003-cap01-a-republica-e-as-terras-devolutas",
+   "titulo": "A República e as terras devolutas: a Constituição de 1891",
+   "tem_artigo": true
+  },
+  {
+   "n": 4,
+   "chave": "004-cap01-a-constituicao-de-1988-e-a-legislaca",
+   "titulo": "A Constituição de 1988 e a política agrícola e fundiária",
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "chave": "005-cap01-linha-do-tempo",
+   "titulo": "Linha do tempo",
+   "tem_artigo": false
+  },
+  {
+   "n": 6,
+   "chave": "006-cap02-conceito-objeto-e-fins",
+   "titulo": "Conceito, objeto e fins do Direito Agrário",
+   "tem_artigo": true
+  },
+  {
+   "n": 7,
+   "chave": "007-cap02-a-autonomia-do-direito-agrario",
+   "titulo": "A autonomia do Direito Agrário em quatro dimensões",
+   "tem_artigo": true
+  },
+  {
+   "n": 8,
+   "chave": "008-cap02-fronteiras-com-outros-ramos",
+   "titulo": "Direito Agrário e seus vizinhos: Civil e Ambiental",
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "chave": "009-cap02-competencias-legislativa-e-material",
+   "titulo": "Competências e princípios do Direito Agrário",
+   "tem_artigo": true
+  },
+  {
+   "n": 10,
+   "chave": "010-cap02-hermeneutica-agraria",
+   "titulo": "Hermenêutica agrária: como interpretar a lei agrária",
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "chave": "011-cap02-sujeitos-e-institutos-de-base",
+   "titulo": "Sujeitos e institutos de base do Direito Agrário",
+   "tem_artigo": true
+  },
+  {
+   "n": 12,
+   "chave": "012-cap03-o-direito-agrario",
+   "titulo": "Estatuto da Terra: objeto, competência e fontes principais",
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "chave": "013-cap03-reforma-agraria-e-politica-agricola",
+   "titulo": "Reforma agrária e política agrícola: qual a diferença?",
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "chave": "014-cap03-os-conceitos-do-art-4o-do-estatuto-d",
+   "titulo": "Conceitos do art. 4º do Estatuto da Terra",
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "chave": "015-cap03-modulo-rural-e-modulo-fiscal",
+   "titulo": "Módulo rural e módulo fiscal: qual a diferença?",
+   "tem_artigo": true
+  },
+  {
+   "n": 16,
+   "chave": "016-cap03-cadastro-dos-imoveis-rurais",
+   "titulo": "Cadastro dos imóveis rurais: do Estatuto da Terra ao SNCR",
+   "tem_artigo": true
+  },
+  {
+   "n": 17,
+   "chave": "017-cap04-o-que-e-imovel-rural-destinacao-e-lo",
+   "titulo": "O que é imóvel rural: destinação ou localização?",
+   "tem_artigo": true
+  },
+  {
+   "n": 18,
+   "chave": "018-cap04-classificacoes-uteis-do-imovel-rural",
+   "titulo": "Classificações do imóvel rural e quem faz o quê nos cadastros",
+   "tem_artigo": true
+  },
+  {
+   "n": 19,
+   "chave": "019-cap04-o-itr-em-linhas-gerais",
+   "titulo": "ITR em linhas gerais: base constitucional e Lei 9.393/1996",
+   "tem_artigo": true
+  },
+  {
+   "n": 20,
+   "chave": "020-cap04-georreferenciamento-lei-10-267-2001",
+   "titulo": "Georreferenciamento de imóveis rurais (Lei 10.267/2001)",
+   "tem_artigo": true
+  },
+  {
+   "n": 21,
+   "chave": "021-cap04-incra-receita-federal-registro-de-im",
+   "titulo": "INCRA, Receita e Registro de Imóveis: quem faz o quê",
+   "tem_artigo": true
+  },
+  {
+   "n": 22,
+   "chave": "022-cap04-matricula-retificacao-e-conflitos-en",
+   "titulo": "Matrícula, retificação e conflitos entre cadastros do imóvel rural",
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "chave": "023-cap05-a-propriedade-rural",
+   "titulo": "A propriedade rural: conceito civil e função social",
+   "tem_artigo": true
+  },
+  {
+   "n": 24,
+   "chave": "024-cap05-a-posse-rural",
+   "titulo": "A posse rural e a posse-trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 25,
+   "chave": "025-cap05-modos-de-aquisicao-e-acesso-visao-ge",
+   "titulo": "Formas de acesso à terra rural e usucapião",
+   "tem_artigo": true
+  },
+  {
+   "n": 26,
+   "chave": "026-cap05-concessao-de-uso-titulo-de-dominio-e",
+   "titulo": "Título de domínio e concessão de uso na reforma agrária",
+   "tem_artigo": true
+  },
+  {
+   "n": 27,
+   "chave": "027-cap05-enfiteuse-aforamento-residual-e-dire",
+   "titulo": "Enfiteuse residual e direito de preferência do arrendatário",
+   "tem_artigo": true
+  },
+  {
+   "n": 28,
+   "chave": "028-cap05-direitos-reais-de-garantia-sobre-o-i",
+   "titulo": "Hipoteca e penhor rural: garantias sobre o imóvel rural",
+   "tem_artigo": true
+  },
+  {
+   "n": 29,
+   "chave": "029-cap05-servidoes-e-passagem-forcada",
+   "titulo": "Servidão e passagem forçada no imóvel rural",
+   "tem_artigo": true
+  },
+  {
+   "n": 30,
+   "chave": "030-cap06-do-direito-de-propriedade-a-funcao-s",
+   "titulo": "Da propriedade à função social da terra rural",
+   "tem_artigo": true
+  },
+  {
+   "n": 31,
+   "chave": "031-cap06-propriedade-produtiva",
+   "titulo": "Propriedade produtiva: GUT e GEE",
+   "tem_artigo": true
+  },
+  {
+   "n": 32,
+   "chave": "032-cap06-as-imunidades-expropriatorias-do-art",
+   "titulo": "Imunidades expropriatórias do art. 185 da Constituição",
+   "tem_artigo": true
+  },
+  {
+   "n": 33,
+   "chave": "033-cap06-vistoria-invasao-e-responsabilizacao",
+   "titulo": "Vistoria, invasão e responsabilização na reforma agrária",
+   "tem_artigo": true
+  },
+  {
+   "n": 34,
+   "chave": "034-cap06-expropriacao-sancao-cf-art-243",
+   "titulo": "Expropriação-sanção do art. 243: drogas e trabalho escravo",
+   "tem_artigo": true
+  },
+  {
+   "n": 35,
+   "chave": "035-cap07-reforma-agraria-conceito-base-e-inst",
+   "titulo": "Reforma agrária: conceito, base legal e instrumentos de acesso",
+   "tem_artigo": true
+  },
+  {
+   "n": 36,
+   "chave": "036-cap07-a-desapropriacao-sancao-cf-art-184",
+   "titulo": "Desapropriação-sanção do art. 184 da Constituição",
+   "tem_artigo": true
+  },
+  {
+   "n": 37,
+   "chave": "037-cap07-indenizacao-e-titulos-da-divida-agra",
+   "titulo": "Indenização e títulos da dívida agrária (TDA)",
+   "tem_artigo": true
+  },
+  {
+   "n": 38,
+   "chave": "038-cap07-o-rito-da-lei-complementar-76-1993",
+   "titulo": "Rito da desapropriação para reforma agrária (LC 76/1993)",
+   "tem_artigo": true
+  },
+  {
+   "n": 39,
+   "chave": "039-cap07-destinacao-selecao-e-titulacao-dos-b",
+   "titulo": "Destinação, seleção e titulação dos beneficiários da reforma agrária",
+   "tem_artigo": true
+  },
+  {
+   "n": 40,
+   "chave": "040-cap08-o-incra-e-o-programa-nacional-de-ref",
+   "titulo": "O Incra e o Programa Nacional de Reforma Agrária",
+   "tem_artigo": true
+  },
+  {
+   "n": 41,
+   "chave": "041-cap08-a-lei-8-629-em-profundidade-graus-de",
+   "titulo": "Cálculo do GUT e do GEE na Lei 8.629/1993",
+   "tem_artigo": true
+  },
+  {
+   "n": 42,
+   "chave": "042-cap08-os-projetos-de-assentamento",
+   "titulo": "Projetos de assentamento: o que são e modalidades",
+   "tem_artigo": true
+  },
+  {
+   "n": 43,
+   "chave": "043-cap08-ccu-titulo-de-dominio-e-cdru",
+   "titulo": "CCU, título de domínio e CDRU: a escada do assentado",
+   "tem_artigo": true
+  },
+  {
+   "n": 44,
+   "chave": "044-cap08-selecao-permanencia-e-fiscalizacao-d",
+   "titulo": "Seleção, permanência e fiscalização dos beneficiários",
+   "tem_artigo": true
+  },
+  {
+   "n": 45,
+   "chave": "045-cap08-terra-legal-titula-brasil-e-regulari",
+   "titulo": "Regularização fundiária rural: Terra Legal e Titula Brasil",
+   "tem_artigo": true
+  },
+  {
+   "n": 46,
+   "chave": "046-cap08-credito-fundiario-e-reforma-agraria",
+   "titulo": "Crédito fundiário e reforma agrária de mercado",
+   "tem_artigo": true
+  },
+  {
+   "n": 47,
+   "chave": "047-cap09-competencia-justica-federal-justica",
+   "titulo": "Competência: Justiça Federal, Justiça estadual e varas agrárias",
+   "tem_artigo": true
+  },
+  {
+   "n": 48,
+   "chave": "048-cap09-a-posse-agraria-e-a-protecao-possess",
+   "titulo": "Posse agrária e ações possessórias",
+   "tem_artigo": true
+  },
+  {
+   "n": 49,
+   "chave": "049-cap09-litigios-coletivos-pela-posse-e-medi",
+   "titulo": "Litígios coletivos pela posse e mediação fundiária (CPC, art. 565)",
+   "tem_artigo": true
+  },
+  {
+   "n": 50,
+   "chave": "050-cap09-a-acao-discriminatoria-lei-6-383-197",
+   "titulo": "Ação discriminatória de terras devolutas (Lei 6.383/1976)",
+   "tem_artigo": true
+  },
+  {
+   "n": 51,
+   "chave": "051-cap09-demarcacao-e-divisao",
+   "titulo": "Ações demarcatória e divisória entre particulares",
+   "tem_artigo": true
+  },
+  {
+   "n": 52,
+   "chave": "052-cap09-estudo-de-casos-de-ocupacoes",
+   "titulo": "Estudo de casos de ocupações de terra e ações possessórias",
+   "tem_artigo": true
+  },
+  {
+   "n": 53,
+   "chave": "053-cap10-politica-agricola",
+   "titulo": "Política agrícola: conceito e planejamento constitucional",
+   "tem_artigo": true
+  },
+  {
+   "n": 54,
+   "chave": "054-cap10-terras-publicas-devolutas-e-estrange",
+   "titulo": "Terras públicas e devolutas: o limite de 2.500 hectares",
+   "tem_artigo": true
+  },
+  {
+   "n": 55,
+   "chave": "055-cap10-tributacao-rural",
+   "titulo": "Tributação rural: ITR na Constituição e repartição",
+   "tem_artigo": true
+  },
+  {
+   "n": 56,
+   "chave": "056-cap10-colonizacao",
+   "titulo": "Colonização: conceito, colonização oficial e parceleiro",
+   "tem_artigo": true
+  },
+  {
+   "n": 57,
+   "chave": "057-cap10-indivisibilidade-do-imovel-rural-par",
+   "titulo": "Indivisibilidade do imóvel rural e fração mínima de parcelamento",
+   "tem_artigo": true
+  },
+  {
+   "n": 58,
+   "chave": "058-cap11-por-que-o-credito-rural-tem-regime-p",
+   "titulo": "Por que o crédito rural tem regime próprio",
+   "tem_artigo": true
+  },
+  {
+   "n": 59,
+   "chave": "059-cap11-credito-rural-na-politica-agricola-l",
+   "titulo": "Crédito rural na Lei da Política Agrícola (Lei 8.171/1991)",
+   "tem_artigo": true
+  },
+  {
+   "n": 60,
+   "chave": "060-cap11-protecao-da-atividade-proagro-e-segu",
+   "titulo": "Proagro: o programa de garantia da atividade agropecuária",
+   "tem_artigo": true
+  },
+  {
+   "n": 61,
+   "chave": "061-cap11-cedulas-de-credito-rural-decreto-lei",
+   "titulo": "Cédulas de crédito rural (Decreto-Lei 167/1967)",
+   "tem_artigo": true
+  },
+  {
+   "n": 62,
+   "chave": "062-cap11-cedula-de-produto-rural-cpr-lei-8-92",
+   "titulo": "Cédula de Produto Rural (CPR): conceito e quem pode emitir",
+   "tem_artigo": true
+  },
+  {
+   "n": 63,
+   "chave": "063-cap11-patrimonio-rural-em-afetacao-cir-e-f",
+   "titulo": "Patrimônio rural em afetação, CIR e Fundo Garantidor Solidário",
+   "tem_artigo": true
+  },
+  {
+   "n": 64,
+   "chave": "064-cap11-titulos-do-agronegocio-lei-11-076-20",
+   "titulo": "Títulos do agronegócio: CDA e WA (Lei 11.076/2004)",
+   "tem_artigo": true
+  },
+  {
+   "n": 65,
+   "chave": "065-cap11-fiagro-lei-14-130-2021",
+   "titulo": "Fiagro: fundo de investimento nas cadeias do agronegócio",
+   "tem_artigo": true
+  },
+  {
+   "n": 66,
+   "chave": "066-cap11-barter-divida-rural-e-renegociacao",
+   "titulo": "Barter, dívida rural e renegociação",
+   "tem_artigo": true
+  },
+  {
+   "n": 67,
+   "chave": "067-cap12-o-mapa-da-tributacao-rural-e-itr-nat",
+   "titulo": "Mapa da tributação rural e natureza do ITR",
+   "tem_artigo": true
+  },
+  {
+   "n": 68,
+   "chave": "068-cap12-itr-lei-9-393-1996",
+   "titulo": "ITR na Lei 9.393/1996: fato gerador, contribuinte e responsável",
+   "tem_artigo": true
+  },
+  {
+   "n": 69,
+   "chave": "069-cap12-itr-e-funcao-social-a-conexao-com-o",
+   "titulo": "ITR e função social: a conexão com o Estatuto da Terra",
+   "tem_artigo": true
+  },
+  {
+   "n": 70,
+   "chave": "070-cap12-irpf-da-atividade-rural-lei-8-023-19",
+   "titulo": "IRPF da atividade rural (Lei 8.023/1990)",
+   "tem_artigo": true
+  },
+  {
+   "n": 71,
+   "chave": "071-cap12-icms-no-agro-e-reforma-tributaria-ec",
+   "titulo": "ICMS no agro e a reforma tributária: EC 132/2023 e LC 214/2025",
+   "tem_artigo": true
+  },
+  {
+   "n": 72,
+   "chave": "072-cap13-por-que-restringir-e-base-constituci",
+   "titulo": "Por que restringir a compra de terra por estrangeiros",
+   "tem_artigo": true
+  },
+  {
+   "n": 73,
+   "chave": "073-cap13-lei-5-709-1971-o-regime-geral",
+   "titulo": "Lei 5.709/1971: o regime geral da compra de terra por estrangeiros",
+   "tem_artigo": true
+  },
+  {
+   "n": 74,
+   "chave": "074-cap13-decreto-74-965-1974-o-regulamento",
+   "titulo": "Decreto 74.965/1974: regulamento da compra de terra por estrangeiros",
+   "tem_artigo": true
+  },
+  {
+   "n": 75,
+   "chave": "075-cap13-faixa-de-fronteira-lei-6-634-1979",
+   "titulo": "Faixa de fronteira: Lei 6.634/1979",
+   "tem_artigo": true
+  },
+  {
+   "n": 76,
+   "chave": "076-cap13-pessoa-juridica-brasileira-controlad",
+   "titulo": "Empresa brasileira controlada por estrangeiros: a controvérsia",
+   "tem_artigo": true
+  },
+  {
+   "n": 77,
+   "chave": "077-cap13-arrendamento-por-estrangeiros",
+   "titulo": "Arrendamento por estrangeiros e os limites de terra",
+   "tem_artigo": true
+  },
+  {
+   "n": 78,
+   "chave": "078-cap14-natureza-e-fontes-dos-contratos-agra",
+   "titulo": "Contratos agrários: natureza e fontes",
+   "tem_artigo": true
+  },
+  {
+   "n": 79,
+   "chave": "079-cap14-disposicoes-comuns-ao-arrendamento-e",
+   "titulo": "Regras comuns ao arrendamento e à parceria",
+   "tem_artigo": true
+  },
+  {
+   "n": 80,
+   "chave": "080-cap14-arrendamento-rural-art-95",
+   "titulo": "Arrendamento rural: conceito, partes e regras do art. 95",
+   "tem_artigo": true
+  },
+  {
+   "n": 81,
+   "chave": "081-cap14-parceria-rural-art-96",
+   "titulo": "Parceria rural: conceito, modalidades e partes",
+   "tem_artigo": true
+  },
+  {
+   "n": 82,
+   "chave": "082-cap14-arrendamento-e-parceria-comparacao-e",
+   "titulo": "Arrendamento e parceria: comparação e fronteira com outros ramos",
+   "tem_artigo": true
+  },
+  {
+   "n": 83,
+   "chave": "083-cap15-o-mundo-real-dos-contratos-rurais-e",
+   "titulo": "Contratos rurais na prática e integração vertical (Lei 13.288/2016)",
+   "tem_artigo": true
+  },
+  {
+   "n": 84,
+   "chave": "084-cap15-parceria-pecuaria-e-agroindustrial-p",
+   "titulo": "Parceria pecuária e agroindustrial: pontos de atenção",
+   "tem_artigo": true
+  },
+  {
+   "n": 85,
+   "chave": "085-cap15-comodato-rural",
+   "titulo": "Comodato rural e o comodato que esconde arrendamento",
+   "tem_artigo": true
+  },
+  {
+   "n": 86,
+   "chave": "086-cap15-arrendamento-a-pessoa-que-nao-e-agri",
+   "titulo": "Arrendamento a pessoa jurídica, empresa e investidor",
+   "tem_artigo": true
+  },
+  {
+   "n": 87,
+   "chave": "087-cap15-venda-de-safra-futura-contrato-de-fo",
+   "titulo": "Venda de safra futura e contratos de comercialização",
+   "tem_artigo": true
+  },
+  {
+   "n": 88,
+   "chave": "088-cap15-contrato-de-trabalho-rural-e-a-inter",
+   "titulo": "Trabalho rural e a interface com o Direito do Trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 89,
+   "chave": "089-cap16-por-que-este-capitulo-existe-e-conce",
+   "titulo": "O produtor rural é empresário? Conceitos de base",
+   "tem_artigo": true
+  },
+  {
+   "n": 90,
+   "chave": "090-cap16-registro-e-efeitos-para-o-produtor-r",
+   "titulo": "Registro do produtor rural e seus efeitos",
+   "tem_artigo": true
+  },
+  {
+   "n": 91,
+   "chave": "091-cap16-sociedades-rurais-e-organizacao-do-p",
+   "titulo": "Sociedades rurais, organização do patrimônio e cooperativismo",
+   "tem_artigo": true
+  },
+  {
+   "n": 92,
+   "chave": "092-cap16-recuperacao-judicial-do-produtor-rur",
+   "titulo": "Recuperação judicial do produtor rural (Tema 1.145 do STJ)",
+   "tem_artigo": true
+  },
+  {
+   "n": 93,
+   "chave": "093-cap16-sucessao-rural",
+   "titulo": "Sucessão rural e indivisibilidade do imóvel",
+   "tem_artigo": true
+  },
+  {
+   "n": 94,
+   "chave": "094-cap17-a-lei-13-465-2017-panorama",
+   "titulo": "Lei 13.465/2017: regularização fundiária rural e urbana",
+   "tem_artigo": true
+  },
+  {
+   "n": 95,
+   "chave": "095-cap17-reurb-conceito-objetivos-e-conceitos",
+   "titulo": "Reurb: conceito, objetivos e conceitos legais",
+   "tem_artigo": true
+  },
+  {
+   "n": 96,
+   "chave": "096-cap17-modalidades-reurb-s-e-reurb-e",
+   "titulo": "Reurb-S e Reurb-E: modalidades e quem custeia",
+   "tem_artigo": true
+  },
+  {
+   "n": 97,
+   "chave": "097-cap17-legitimados-e-instrumentos",
+   "titulo": "Reurb: quem pode requerer e quais os instrumentos",
+   "tem_artigo": true
+  },
+  {
+   "n": 98,
+   "chave": "098-cap17-legitimacao-fundiaria-e-legitimacao",
+   "titulo": "Legitimação fundiária e legitimação de posse na Reurb",
+   "tem_artigo": true
+  },
+  {
+   "n": 99,
+   "chave": "099-cap17-procedimento-e-registro",
+   "titulo": "Procedimento e registro da Reurb",
+   "tem_artigo": true
+  },
+  {
+   "n": 100,
+   "chave": "100-cap17-terras-publicas-e-devolutas",
+   "titulo": "Terras públicas e devolutas: Lei de Terras e Constituição de 1988",
+   "tem_artigo": true
+  },
+  {
+   "n": 101,
+   "chave": "101-cap18-contexto-por-que-existe-uma-lei-so-p",
+   "titulo": "Regularização na Amazônia Legal: o contexto da Lei 11.952/2009",
+   "tem_artigo": true
+  },
+  {
+   "n": 102,
+   "chave": "102-cap18-ambito-de-aplicacao-arts-1o-a-4o",
+   "titulo": "Lei 11.952/2009: âmbito de aplicação e conceitos",
+   "tem_artigo": true
+  },
+  {
+   "n": 103,
+   "chave": "103-cap18-o-ocupante-requisitos-art-5o",
+   "titulo": "O ocupante na Lei 11.952/2009: requisitos do art. 5º",
+   "tem_artigo": true
+  },
+  {
+   "n": 104,
+   "chave": "104-cap18-regularizacao-por-alienacao-limites",
+   "titulo": "Alienação na Amazônia Legal: limite de área, gratuidade e preço",
+   "tem_artigo": true
+  },
+  {
+   "n": 105,
+   "chave": "105-cap18-clausulas-resolutivas-e-resolucao-do",
+   "titulo": "Cláusulas resolutivas e resolução do título da Lei 11.952/2009",
+   "tem_artigo": true
+  },
+  {
+   "n": 106,
+   "chave": "106-cap18-lei-14-757-2023-arts-15-a-16-a-e-19",
+   "titulo": "Lei 14.757/2023: arts. 15-A, 16-A e 19 da lei da Amazônia Legal",
+   "tem_artigo": true
+  },
+  {
+   "n": 107,
+   "chave": "107-cap18-programas-administrativos-e-grilagem",
+   "titulo": "Programas de titulação, grilagem e fiscalização na Amazônia Legal",
+   "tem_artigo": true
+  },
+  {
+   "n": 108,
+   "chave": "108-cap19-bens-publicos-nocoes-de-base",
+   "titulo": "Bens públicos: conceito e classificação",
+   "tem_artigo": true
+  },
+  {
+   "n": 109,
+   "chave": "109-cap19-bens-da-uniao-com-repercussao-rural",
+   "titulo": "Bens da União com repercussão rural (CF, art. 20)",
+   "tem_artigo": true
+  },
+  {
+   "n": 110,
+   "chave": "110-cap19-bens-dos-estados-cf-art-26-e-terreno",
+   "titulo": "Bens dos Estados, terrenos de marinha e terrenos marginais",
+   "tem_artigo": true
+  },
+  {
+   "n": 111,
+   "chave": "111-cap19-outros-dominios-e-situacoes-limitrof",
+   "titulo": "Ilhas, rios, várzeas e terras indígenas: outros domínios",
+   "tem_artigo": true
+  },
+  {
+   "n": 112,
+   "chave": "112-cap19-conflitos-e-acoes-e-terrenos-de-mari",
+   "titulo": "Conflitos sobre bens públicos: competência e imprescritibilidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 113,
+   "chave": "113-cap20-natureza-do-codigo-florestal",
+   "titulo": "Natureza jurídica do Código Florestal",
+   "tem_artigo": true
+  },
+  {
+   "n": 114,
+   "chave": "114-cap20-conceitos-centrais-art-3o",
+   "titulo": "Conceitos centrais do Código Florestal (art. 3º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 115,
+   "chave": "115-cap20-areas-de-preservacao-permanente-app",
+   "titulo": "APP: quem mantém e quando é possível suprimir",
+   "tem_artigo": true
+  },
+  {
+   "n": 116,
+   "chave": "116-cap20-areas-rurais-consolidadas-em-app",
+   "titulo": "Áreas rurais consolidadas em APP: o art. 61-A",
+   "tem_artigo": true
+  },
+  {
+   "n": 117,
+   "chave": "117-cap20-reserva-legal-rl",
+   "titulo": "Reserva Legal: percentuais e regras do art. 12",
+   "tem_artigo": true
+  },
+  {
+   "n": 118,
+   "chave": "118-cap20-car-cadastro-ambiental-rural",
+   "titulo": "CAR: o Cadastro Ambiental Rural",
+   "tem_artigo": true
+  },
+  {
+   "n": 119,
+   "chave": "119-cap20-pra-programa-de-regularizacao-ambien",
+   "titulo": "PRA: Programa de Regularização Ambiental",
+   "tem_artigo": true
+  },
+  {
+   "n": 120,
+   "chave": "120-cap20-controle-de-constitucionalidade-stf",
+   "titulo": "O Código Florestal no STF: ADC 42 e ADIs",
+   "tem_artigo": true
+  },
+  {
+   "n": 121,
+   "chave": "121-cap21-por-que-um-capitulo-agroambiental-e",
+   "titulo": "Capítulo agroambiental: licenciamento e outros recursos naturais",
+   "tem_artigo": true
+  },
+  {
+   "n": 122,
+   "chave": "122-cap21-agua-no-imovel-rural",
+   "titulo": "Água no imóvel rural: domínio público e outorga",
+   "tem_artigo": true
+  },
+  {
+   "n": 123,
+   "chave": "123-cap21-conservacao-do-solo",
+   "titulo": "Conservação do solo e combate à erosão",
+   "tem_artigo": true
+  },
+  {
+   "n": 124,
+   "chave": "124-cap21-agrotoxicos-a-lei-14-785-2023",
+   "titulo": "Agrotóxicos: a Lei 14.785/2023",
+   "tem_artigo": true
+  },
+  {
+   "n": 125,
+   "chave": "125-cap21-pagamento-por-servicos-ambientais-ps",
+   "titulo": "Pagamento por serviços ambientais (PSA)",
+   "tem_artigo": true
+  },
+  {
+   "n": 126,
+   "chave": "126-cap21-cota-de-reserva-ambiental-cra",
+   "titulo": "Cota de Reserva Ambiental (CRA)",
+   "tem_artigo": true
+  },
+  {
+   "n": 127,
+   "chave": "127-cap21-mercado-de-carbono-e-a-lei-15-042-20",
+   "titulo": "Mercado de carbono e a Lei 15.042/2024",
+   "tem_artigo": true
+  },
+  {
+   "n": 128,
+   "chave": "128-cap22-tres-esferas-tres-logicas-e-obrigaca",
+   "titulo": "Responsabilidade ambiental: três esferas e obrigação propter rem",
+   "tem_artigo": true
+  },
+  {
+   "n": 129,
+   "chave": "129-cap22-responsabilidade-civil-por-dano-ambi",
+   "titulo": "Responsabilidade civil por dano ambiental: objetiva e solidária",
+   "tem_artigo": true
+  },
+  {
+   "n": 130,
+   "chave": "130-cap22-responsabilidade-administrativa",
+   "titulo": "Responsabilidade administrativa ambiental: infrações e sanções",
+   "tem_artigo": true
+  },
+  {
+   "n": 131,
+   "chave": "131-cap22-responsabilidade-penal",
+   "titulo": "Responsabilidade penal ambiental no meio rural",
+   "tem_artigo": true
+  },
+  {
+   "n": 132,
+   "chave": "132-cap22-instrumentos-de-composicao",
+   "titulo": "Termo de compromisso ambiental e outros instrumentos de composição",
+   "tem_artigo": true
+  },
+  {
+   "n": 133,
+   "chave": "133-cap23-usucapiao-de-imovel-rural",
+   "titulo": "Usucapião de imóvel rural: conceito e modalidades",
+   "tem_artigo": true
+  },
+  {
+   "n": 134,
+   "chave": "134-cap23-parcelamento-rural-e-imovel-rural",
+   "titulo": "Parcelamento rural: conceitos e indivisibilidade do imóvel",
+   "tem_artigo": true
+  },
+  {
+   "n": 135,
+   "chave": "135-cap23-terras-indigenas",
+   "titulo": "Terras indígenas e o direito originário do art. 231",
+   "tem_artigo": true
+  },
+  {
+   "n": 136,
+   "chave": "136-cap23-terras-quilombolas",
+   "titulo": "Terras quilombolas: art. 68 do ADCT e Decreto 4.887/2003",
+   "tem_artigo": true
+  },
+  {
+   "n": 137,
+   "chave": "137-cap23-litigios-coletivos-pela-posse",
+   "titulo": "Litígios coletivos pela posse: mediação e polo numeroso",
+   "tem_artigo": true
+  },
+  {
+   "n": 138,
+   "chave": "138-cap23-consulta-previa-e-litigios-envolvend",
+   "titulo": "Consulta prévia e litígios com povos tradicionais",
+   "tem_artigo": true
+  },
+  {
+   "n": 139,
+   "chave": "139-cap24-ponto-de-partida-o-art-231-e-a-ideia",
+   "titulo": "Terras indígenas: o art. 231 e a ideia de direito originário",
+   "tem_artigo": true
+  },
+  {
+   "n": 140,
+   "chave": "140-cap24-linha-do-tempo",
+   "titulo": "Marco temporal: linha do tempo das decisões e leis",
+   "tem_artigo": true
+  },
+  {
+   "n": 141,
+   "chave": "141-cap24-raposa-serra-do-sol-pet-3-388-a-orig",
+   "titulo": "Raposa Serra do Sol (Pet 3.388): a origem da data de 1988",
+   "tem_artigo": true
+  },
+  {
+   "n": 142,
+   "chave": "142-cap24-tema-1-031-re-1-017-365",
+   "titulo": "Tema 1.031 do STF: o julgamento do RE 1.017.365",
+   "tem_artigo": true
+  },
+  {
+   "n": 143,
+   "chave": "143-cap24-lei-14-701-2023",
+   "titulo": "Lei 14.701/2023: o marco temporal na lei",
+   "tem_artigo": true
+  },
+  {
+   "n": 144,
+   "chave": "144-cap24-o-julgamento-de-dezembro-de-2025",
+   "titulo": "O julgamento de dezembro de 2025 sobre a Lei 14.701/2023",
+   "tem_artigo": true
+  },
+  {
+   "n": 145,
+   "chave": "145-cap24-embargos-de-declaracao-e-o-que-esta",
+   "titulo": "Embargos de declaração e o que está pendente (dezembro de 2026)",
+   "tem_artigo": false
+  },
+  {
+   "n": 146,
+   "chave": "146-cap24-questoes-conexas",
+   "titulo": "Questões conexas ao marco temporal: consulta, posse e competência",
+   "tem_artigo": true
+  },
+  {
+   "n": 147,
+   "chave": "147-cap25-por-que-este-capitulo-existe-e-povos",
+   "titulo": "Povos e comunidades tradicionais: o conceito jurídico",
+   "tem_artigo": true
+  },
+  {
+   "n": 148,
+   "chave": "148-cap25-o-direito-internacional-convencao-16",
+   "titulo": "Convenção 169 da OIT: dispositivos centrais",
+   "tem_artigo": true
+  },
+  {
+   "n": 149,
+   "chave": "149-cap25-quilombolas",
+   "titulo": "Quilombolas: direito e procedimento de titulação",
+   "tem_artigo": true
+  },
+  {
+   "n": 150,
+   "chave": "150-cap25-extrativistas-e-unidades-de-conserva",
+   "titulo": "Extrativistas e unidades de conservação de uso sustentável",
+   "tem_artigo": true
+  },
+  {
+   "n": 151,
+   "chave": "151-cap25-assentamentos-diferenciados-ribeirin",
+   "titulo": "Assentamentos diferenciados, ribeirinhos e várzeas",
+   "tem_artigo": true
+  },
+  {
+   "n": 152,
+   "chave": "152-cap25-agricultura-familiar-e-campesinato",
+   "titulo": "Agricultura familiar e campesinato: a Lei 11.326/2006",
+   "tem_artigo": true
+  },
+  {
+   "n": 153,
+   "chave": "153-cap25-conhecimento-tradicional-associado-l",
+   "titulo": "Conhecimento tradicional associado: Lei 13.123/2015",
+   "tem_artigo": true
+  },
+  {
+   "n": 154,
+   "chave": "154-cap27-como-citar-e-que-peso-cada-coisa-tem",
+   "titulo": "Como citar súmulas e precedentes e mapa de jurisprudência",
+   "tem_artigo": true
+  },
+  {
+   "n": 155,
+   "chave": "155-cap27-parte-a-decisoes-confirmadas-em-font",
+   "titulo": "Parte A — Decisões confirmadas em fonte oficial",
+   "tem_artigo": false
+  },
+  {
+   "n": 156,
+   "chave": "156-cap27-parte-b-decisoes-do-stf-tratadas-em",
+   "titulo": "Parte B — Decisões do STF tratadas em termos gerais",
+   "tem_artigo": false
+  },
+  {
+   "n": 157,
+   "chave": "157-cap27-parte-c-quadro-comparativo-sumula-re",
+   "titulo": "Súmula, tema repetitivo e repercussão geral: quadro comparativo",
+   "tem_artigo": true
+  },
+  {
+   "n": 158,
+   "chave": "158-cap29-parte-1-glossario",
+   "titulo": "Glossário de termos do Direito Agrário",
+   "tem_artigo": true
+  },
+  {
+   "n": 159,
+   "chave": "159-cap29-parte-2-linha-do-tempo-legislativa-e",
+   "titulo": "Parte 2 — Linha do tempo legislativa e jurisprudencial",
+   "tem_artigo": false
+  },
+  {
+   "n": 160,
+   "chave": "160-cap29-parte-3-indice-remissivo-por-tema",
+   "titulo": "Índice remissivo do Direito Agrário por tema e capítulo",
+   "tem_artigo": true
+  }
+ ]
+}
