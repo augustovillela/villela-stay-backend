@@ -1,0 +1,809 @@
+{
+ "total": 134,
+ "aulas": [
+  {
+   "n": 1,
+   "chave": "001-cap01-por-que-estudar-a-historia-para-ente",
+   "titulo": "Por que estudar a história para entender a lei esportiva",
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "chave": "002-cap01-antes-da-lei-o-esporte-como-pratica",
+   "titulo": "Direito esportivo antes de 1988: o Estado controla o esporte",
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "chave": "003-cap01-a-virada-constitucional-de-1988",
+   "titulo": "A virada constitucional de 1988 no esporte",
+   "tem_artigo": true
+  },
+  {
+   "n": 4,
+   "chave": "004-cap01-segunda-fase-as-leis-de-modernizacao",
+   "titulo": "Leis de modernização do esporte: Lei Zico e outras (1993 a 2003)",
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "chave": "005-cap01-terceira-fase-megaeventos-gestao-e-c",
+   "titulo": "Megaeventos, gestão e capital: a terceira fase da lei esportiva",
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "chave": "006-cap01-quarta-fase-a-lei-geral-do-esporte-2",
+   "titulo": "Lei Geral do Esporte (Lei 14.597/2023): o que é",
+   "tem_artigo": true
+  },
+  {
+   "n": 7,
+   "chave": "007-cap02-conceito-e-objeto",
+   "titulo": "Esporte e desporto: conceito e objeto do direito esportivo",
+   "tem_artigo": true
+  },
+  {
+   "n": 8,
+   "chave": "008-cap02-natureza-juridica-publico-privado-ou",
+   "titulo": "Direito esportivo é público, privado ou misto?",
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "chave": "009-cap02-autonomia-cientifica-o-direito-espor",
+   "titulo": "O direito esportivo é um ramo autônomo?",
+   "tem_artigo": true
+  },
+  {
+   "n": 10,
+   "chave": "010-cap02-o-ordenamento-juridico-desportivo-e",
+   "titulo": "Ordenamento esportivo e ordenamento estatal",
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "chave": "011-cap02-a-piramide-do-esporte",
+   "titulo": "A pirâmide do esporte: níveis internacional, nacional e regional",
+   "tem_artigo": true
+  },
+  {
+   "n": 12,
+   "chave": "012-cap02-glossario-inicial-termos-que-voce-pr",
+   "titulo": "Glossário do direito esportivo: termos que você precisa dominar",
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "chave": "013-cap02-divergencias-doutrinarias-principais",
+   "titulo": "Divergências doutrinárias do direito esportivo e mapa da matéria",
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "chave": "014-cap03-o-esporte-na-constituicao-o-art-217",
+   "titulo": "O esporte na Constituição: o art. 217",
+   "tem_artigo": false
+  },
+  {
+   "n": 15,
+   "chave": "015-cap03-o-marco-legal-lge-e-lei-pele",
+   "titulo": "O marco legal: LGE e Lei Pelé",
+   "tem_artigo": false
+  },
+  {
+   "n": 16,
+   "chave": "016-cap03-a-convivencia-entre-a-lge-e-a-lei-pe",
+   "titulo": "A convivência entre a LGE e a Lei Pelé",
+   "tem_artigo": false
+  },
+  {
+   "n": 17,
+   "chave": "017-cap03-principios-do-esporte",
+   "titulo": "Princípios do esporte",
+   "tem_artigo": false
+  },
+  {
+   "n": 18,
+   "chave": "018-cap03-os-tres-niveis-da-pratica-esportiva",
+   "titulo": "Os três níveis da prática esportiva (arts. 4º a 7º)",
+   "tem_artigo": false
+  },
+  {
+   "n": 19,
+   "chave": "019-cap03-o-sinesp-as-competencias-e-o-financi",
+   "titulo": "O Sinesp, as competências e o financiamento",
+   "tem_artigo": false
+  },
+  {
+   "n": 20,
+   "chave": "020-cap03-autonomia-lex-sportiva-e-solucao-de",
+   "titulo": "Autonomia, Lex Sportiva e solução de conflitos",
+   "tem_artigo": false
+  },
+  {
+   "n": 21,
+   "chave": "021-cap03-esporte-animais-e-cultura-a-ec-96-20",
+   "titulo": "Esporte, animais e cultura: a EC 96/2017 e a vaquejada e esporte e ordem social",
+   "tem_artigo": false
+  },
+  {
+   "n": 22,
+   "chave": "022-cap04-esporte-como-direito-fundamental-e-s",
+   "titulo": "Esporte como direito fundamental e social",
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "chave": "023-cap04-esporte-educacional-de-participacao",
+   "titulo": "Esporte educacional, de participação e de rendimento",
+   "tem_artigo": true
+  },
+  {
+   "n": 24,
+   "chave": "024-cap04-paradesporto-pessoa-com-deficiencia",
+   "titulo": "Paradesporto, pessoa com deficiência e acessibilidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 25,
+   "chave": "025-cap04-igualdade-de-genero-no-esporte",
+   "titulo": "Igualdade de gênero no esporte: da proibição à igualdade",
+   "tem_artigo": true
+  },
+  {
+   "n": 26,
+   "chave": "026-cap04-atletas-transgenero-e-intersexo-um-d",
+   "titulo": "Atletas transgênero e intersexo: um debate em aberto",
+   "tem_artigo": true
+  },
+  {
+   "n": 27,
+   "chave": "027-cap04-esporte-infancia-e-adolescencia",
+   "titulo": "Esporte, infância e adolescência: proteção integral",
+   "tem_artigo": true
+  },
+  {
+   "n": 28,
+   "chave": "028-cap04-direito-de-acesso-ao-esporte-e-ao-es",
+   "titulo": "Direito de acesso ao esporte e ao espetáculo",
+   "tem_artigo": true
+  },
+  {
+   "n": 29,
+   "chave": "029-cap04-protecao-de-dados-pessoais-do-atleta",
+   "titulo": "Proteção de dados pessoais do atleta (LGPD)",
+   "tem_artigo": true
+  },
+  {
+   "n": 30,
+   "chave": "030-cap05-ponto-de-partida-o-esporte-como-ativ",
+   "titulo": "Ponto de partida: o esporte como atividade privada fomentada pelo Estado",
+   "tem_artigo": false
+  },
+  {
+   "n": 31,
+   "chave": "031-cap05-o-sistema-nacional-do-desporto-e-a-n",
+   "titulo": "O Sistema Nacional do Desporto e a natureza das entidades",
+   "tem_artigo": false
+  },
+  {
+   "n": 32,
+   "chave": "032-cap05-filiacao-ligas-e-autonomia",
+   "titulo": "Filiação, ligas e autonomia",
+   "tem_artigo": false
+  },
+  {
+   "n": 33,
+   "chave": "033-cap05-governanca-e-acesso-a-recursos-publi",
+   "titulo": "Governança e acesso a recursos públicos",
+   "tem_artigo": false
+  },
+  {
+   "n": 34,
+   "chave": "034-cap05-ordem-economica-esportiva-e-deveres",
+   "titulo": "Ordem econômica esportiva e deveres de gestão (LGE, arts. 57 a 64)",
+   "tem_artigo": false
+  },
+  {
+   "n": 35,
+   "chave": "035-cap05-responsabilidade-dos-dirigentes",
+   "titulo": "Responsabilidade dos dirigentes",
+   "tem_artigo": false
+  },
+  {
+   "n": 36,
+   "chave": "036-cap05-a-sociedade-anonima-do-futebol-lei-1",
+   "titulo": "A Sociedade Anônima do Futebol (Lei 14.193/2021)",
+   "tem_artigo": false
+  },
+  {
+   "n": 37,
+   "chave": "037-cap05-o-passivo-do-clube-e-a-saf",
+   "titulo": "O passivo do clube e a SAF",
+   "tem_artigo": false
+  },
+  {
+   "n": 38,
+   "chave": "038-cap06-por-que-o-esporte-tem-um-direito-int",
+   "titulo": "Por que o esporte tem um direito internacional",
+   "tem_artigo": true
+  },
+  {
+   "n": 39,
+   "chave": "039-cap06-lex-sportiva",
+   "titulo": "Lex Sportiva: o que é e de onde vem",
+   "tem_artigo": true
+  },
+  {
+   "n": 40,
+   "chave": "040-cap06-a-corte-arbitral-do-esporte-cas-tas",
+   "titulo": "Corte Arbitral do Esporte (CAS/TAS): o que é e como atua",
+   "tem_artigo": true
+  },
+  {
+   "n": 41,
+   "chave": "041-cap06-o-regime-internacional-antidopagem",
+   "titulo": "O regime internacional antidopagem em três camadas",
+   "tem_artigo": true
+  },
+  {
+   "n": 42,
+   "chave": "042-cap06-regras-internacionais-sobre-transfer",
+   "titulo": "Regras internacionais sobre transferências e contratos de atletas",
+   "tem_artigo": true
+  },
+  {
+   "n": 43,
+   "chave": "043-cap07-por-que-o-clube-brasileiro-precisou",
+   "titulo": "Por que o clube brasileiro precisou de uma legislação própria e o Profut (Lei 13.155/2015)",
+   "tem_artigo": false
+  },
+  {
+   "n": 44,
+   "chave": "044-cap07-loterias-e-recursos-vinculados-a-clu",
+   "titulo": "Loterias e recursos vinculados a clubes e regime tributário do clube associação",
+   "tem_artigo": false
+  },
+  {
+   "n": 45,
+   "chave": "045-cap07-tributacao-da-saf-o-tef",
+   "titulo": "Tributação da SAF: o TEF",
+   "tem_artigo": false
+  },
+  {
+   "n": 46,
+   "chave": "046-cap07-o-pagamento-do-passivo-na-saf-as-tre",
+   "titulo": "O pagamento do passivo na SAF: as três vias",
+   "tem_artigo": false
+  },
+  {
+   "n": 47,
+   "chave": "047-cap07-o-clube-como-empresario-e-a-recupera",
+   "titulo": "O clube como empresário e a recuperação judicial e governança e *compliance* do clube",
+   "tem_artigo": false
+  },
+  {
+   "n": 48,
+   "chave": "048-cap08-mapa-dos-ativos-de-propriedade-intel",
+   "titulo": "Mapa dos ativos de propriedade intelectual no esporte",
+   "tem_artigo": true
+  },
+  {
+   "n": 49,
+   "chave": "049-cap08-direito-de-arena",
+   "titulo": "Direito de arena: o que é e a quem pertence",
+   "tem_artigo": true
+  },
+  {
+   "n": 50,
+   "chave": "050-cap08-direito-de-imagem-do-atleta",
+   "titulo": "Direito de imagem do atleta: natureza e contrato de licença",
+   "tem_artigo": true
+  },
+  {
+   "n": 51,
+   "chave": "051-cap08-marcas-simbolos-e-licenciamento",
+   "titulo": "Marcas, símbolos e licenciamento no esporte",
+   "tem_artigo": true
+  },
+  {
+   "n": 52,
+   "chave": "052-cap08-contratos-de-patrocinio-publicidade",
+   "titulo": "Contratos de patrocínio, publicidade e merchandising",
+   "tem_artigo": true
+  },
+  {
+   "n": 53,
+   "chave": "053-cap08-licenciamento-de-marcas-e-contrato-d",
+   "titulo": "Fornecimento de material esportivo e licenciamento de marcas",
+   "tem_artigo": true
+  },
+  {
+   "n": 54,
+   "chave": "054-cap08-contrato-de-gestao-de-atleta-e-inter",
+   "titulo": "Contrato de gestão de atleta e intermediação: limites",
+   "tem_artigo": true
+  },
+  {
+   "n": 55,
+   "chave": "055-cap08-modelos-de-clausulas-ilustrativos-e",
+   "titulo": "Modelos de cláusulas para contratos esportivos",
+   "tem_artigo": true
+  },
+  {
+   "n": 56,
+   "chave": "056-cap08-erros-comuns-na-pratica",
+   "titulo": "Erros comuns em contratos de imagem, arena e marcas",
+   "tem_artigo": true
+  },
+  {
+   "n": 57,
+   "chave": "057-cap09-caso-de-abertura-e-a-justica-desport",
+   "titulo": "Justiça desportiva na Constituição: art. 217, §§ 1º e 2º",
+   "tem_artigo": true
+  },
+  {
+   "n": 58,
+   "chave": "058-cap09-a-lei-de-regencia-lei-pele-cbjd-e-a",
+   "titulo": "A lei de regência: Lei Pelé, CBJD e a Lei Geral do Esporte",
+   "tem_artigo": false
+  },
+  {
+   "n": 59,
+   "chave": "059-cap09-orgaos-e-composicao",
+   "titulo": "Justiça Desportiva: órgãos e composição",
+   "tem_artigo": true
+  },
+  {
+   "n": 60,
+   "chave": "060-cap09-competencias-em-linhas-gerais-cbjd-a",
+   "titulo": "Competências dos órgãos da Justiça Desportiva (CBJD)",
+   "tem_artigo": true
+  },
+  {
+   "n": 61,
+   "chave": "061-cap09-o-processo-desportivo-em-uma-pagina",
+   "titulo": "Processo desportivo em uma página: recursos e efeito suspensivo",
+   "tem_artigo": true
+  },
+  {
+   "n": 62,
+   "chave": "062-cap09-relacao-com-o-judiciario-e-os-efeito",
+   "titulo": "Justiça Desportiva e Judiciário: o que acontece com os efeitos",
+   "tem_artigo": true
+  },
+  {
+   "n": 63,
+   "chave": "063-cap09-justica-desportiva-antidopagem-jad",
+   "titulo": "Justiça Desportiva Antidopagem (JAD): o que é",
+   "tem_artigo": true
+  },
+  {
+   "n": 64,
+   "chave": "064-cap09-arbitragem-tres-textos-e-uma-tensao",
+   "titulo": "Arbitragem no esporte: três textos e uma tensão",
+   "tem_artigo": true
+  },
+  {
+   "n": 65,
+   "chave": "065-cap09-competicoes-regulamento-acesso-e-arb",
+   "titulo": "Competições: regulamento, acesso e arbitragem de partida",
+   "tem_artigo": true
+  },
+  {
+   "n": 66,
+   "chave": "066-cap10-caso-de-abertura-e-principios-atores",
+   "titulo": "Princípios, atores e linguagem do processo desportivo",
+   "tem_artigo": true
+  },
+  {
+   "n": 67,
+   "chave": "067-cap10-atos-processuais-prazos-e-comunicaco",
+   "titulo": "Atos processuais, prazos e comunicações no CBJD",
+   "tem_artigo": true
+  },
+  {
+   "n": 68,
+   "chave": "068-cap10-provas",
+   "titulo": "Provas no processo desportivo",
+   "tem_artigo": true
+  },
+  {
+   "n": 69,
+   "chave": "069-cap10-o-procedimento-sumario-passo-a-passo",
+   "titulo": "O procedimento sumário na Justiça Desportiva, passo a passo",
+   "tem_artigo": true
+  },
+  {
+   "n": 70,
+   "chave": "070-cap10-transacao-disciplinar-desportiva-art",
+   "titulo": "Transação disciplinar desportiva e procedimentos especiais",
+   "tem_artigo": true
+  },
+  {
+   "n": 71,
+   "chave": "071-cap10-recursos",
+   "titulo": "Recursos no processo desportivo: quem recorre e requisitos",
+   "tem_artigo": true
+  },
+  {
+   "n": 72,
+   "chave": "072-cap10-infracoes-e-penas-o-essencial",
+   "titulo": "Infrações e penas: o essencial",
+   "tem_artigo": false
+  },
+  {
+   "n": 73,
+   "chave": "073-cap10-casos-tipicos-de-repercussao-autorai",
+   "titulo": "Casos típicos de repercussão no processo desportivo",
+   "tem_artigo": true
+  },
+  {
+   "n": 74,
+   "chave": "074-cap10-roteiro-de-pecas",
+   "titulo": "Roteiro de peças no processo desportivo",
+   "tem_artigo": true
+  },
+  {
+   "n": 75,
+   "chave": "075-cap11-caso-de-abertura-e-o-atleta-e-a-rela",
+   "titulo": "Caso de abertura e o atleta e a relação de trabalho",
+   "tem_artigo": false
+  },
+  {
+   "n": 76,
+   "chave": "076-cap11-o-contrato-especial-de-trabalho-espo",
+   "titulo": "O contrato especial de trabalho esportivo (art. 86)",
+   "tem_artigo": false
+  },
+  {
+   "n": 77,
+   "chave": "077-cap11-suspensao-ferias-proporcionais-e-ter",
+   "titulo": "Suspensão, férias proporcionais e término (arts. 88 a 90)",
+   "tem_artigo": false
+  },
+  {
+   "n": 78,
+   "chave": "078-cap11-cessao-transferencias-internacionais",
+   "titulo": "Cessão, transferências internacionais, direitos econômicos e agentes",
+   "tem_artigo": false
+  },
+  {
+   "n": 79,
+   "chave": "079-cap11-regras-especificas-do-futebol-art-97",
+   "titulo": "Regras específicas do futebol (art. 97)",
+   "tem_artigo": false
+  },
+  {
+   "n": 80,
+   "chave": "080-cap11-atleta-em-formacao-arts-99-a-102",
+   "titulo": "Atleta em formação (arts. 99 a 102)",
+   "tem_artigo": false
+  },
+  {
+   "n": 81,
+   "chave": "081-cap11-direito-de-arena-e-direito-de-imagem",
+   "titulo": "Direito de arena e direito de imagem (arts. 160 e 164)",
+   "tem_artigo": false
+  },
+  {
+   "n": 82,
+   "chave": "082-cap11-arbitros-e-treinadores",
+   "titulo": "Árbitros e treinadores",
+   "tem_artigo": false
+  },
+  {
+   "n": 83,
+   "chave": "083-cap11-trabalho-infantil-desportivo-e-apren",
+   "titulo": "Trabalho infantil desportivo e aprendizagem",
+   "tem_artigo": false
+  },
+  {
+   "n": 84,
+   "chave": "084-cap11-poder-disciplinar-e-outras-observaco",
+   "titulo": "Poder disciplinar e outras observações",
+   "tem_artigo": false
+  },
+  {
+   "n": 85,
+   "chave": "085-cap12-caso-de-abertura-e-contrato-de-traba",
+   "titulo": "Caso de abertura e contrato de trabalho comum x contrato esportivo: o quadro de base",
+   "tem_artigo": false
+  },
+  {
+   "n": 86,
+   "chave": "086-cap12-as-clausulas-indenizatoria-e-compens",
+   "titulo": "As cláusulas indenizatória e compensatória em profundidade",
+   "tem_artigo": false
+  },
+  {
+   "n": 87,
+   "chave": "087-cap12-mora-salarial-e-rescisao-indireta",
+   "titulo": "Mora salarial e rescisão indireta",
+   "tem_artigo": false
+  },
+  {
+   "n": 88,
+   "chave": "088-cap12-do-passe-ao-fim-do-passe",
+   "titulo": "Do passe ao fim do passe",
+   "tem_artigo": false
+  },
+  {
+   "n": 89,
+   "chave": "089-cap12-solidariedade-e-indenizacao-de-forma",
+   "titulo": "Solidariedade e indenização de formação",
+   "tem_artigo": false
+  },
+  {
+   "n": 90,
+   "chave": "090-cap12-jurisprudencia-trabalhista-luvas-bic",
+   "titulo": "Jurisprudência trabalhista: luvas, bichos, imagem e arena",
+   "tem_artigo": false
+  },
+  {
+   "n": 91,
+   "chave": "091-cap12-mapa-de-conflitos-e-como-resolve-los",
+   "titulo": "Mapa de conflitos e como resolvê-los",
+   "tem_artigo": false
+  },
+  {
+   "n": 92,
+   "chave": "092-cap13-caso-de-abertura-e-fundamentos-o-que",
+   "titulo": "Caso de abertura e fundamentos: o que é responder civilmente",
+   "tem_artigo": false
+  },
+  {
+   "n": 93,
+   "chave": "093-cap13-risco-inerente-ao-esporte-e-a-lesao",
+   "titulo": "Risco inerente ao esporte e lesão entre atletas",
+   "tem_artigo": true
+  },
+  {
+   "n": 94,
+   "chave": "094-cap13-lesao-e-doenca-do-atleta-empregado-a",
+   "titulo": "Lesão e doença do atleta empregado: acidente do trabalho",
+   "tem_artigo": false
+  },
+  {
+   "n": 95,
+   "chave": "095-cap13-responsabilidade-pelo-evento-esporti",
+   "titulo": "Responsabilidade pelo evento esportivo: o espectador consumidor",
+   "tem_artigo": true
+  },
+  {
+   "n": 96,
+   "chave": "096-cap13-seguro-no-esporte-e-saude-do-atleta",
+   "titulo": "Seguro no esporte e saúde do atleta: o dever de cuidado",
+   "tem_artigo": false
+  },
+  {
+   "n": 97,
+   "chave": "097-cap13-perda-de-uma-chance-e-outras-figuras",
+   "titulo": "Perda de uma chance e outras figuras de dano e casos de tragédia e de falhas na base",
+   "tem_artigo": false
+  },
+  {
+   "n": 98,
+   "chave": "098-cap14-caso-de-abertura-e-do-estatuto-do-to",
+   "titulo": "Do Estatuto do Torcedor à Lei Geral do Esporte",
+   "tem_artigo": true
+  },
+  {
+   "n": 99,
+   "chave": "099-cap14-relacao-de-consumo-no-evento-esporti",
+   "titulo": "Relação de consumo no evento esportivo (arts. 142 a 150)",
+   "tem_artigo": true
+  },
+  {
+   "n": 100,
+   "chave": "100-cap14-condicoes-de-acesso-e-permanencia-ar",
+   "titulo": "Condições de acesso e permanência no estádio (art. 158)",
+   "tem_artigo": true
+  },
+  {
+   "n": 101,
+   "chave": "101-cap14-torcida-organizada",
+   "titulo": "Torcida organizada: conceito e cadastro",
+   "tem_artigo": true
+  },
+  {
+   "n": 102,
+   "chave": "102-cap14-paz-no-esporte-e-prevencao-arts-179",
+   "titulo": "Paz no esporte, prevenção e crimes da Lei Geral do Esporte",
+   "tem_artigo": true
+  },
+  {
+   "n": 103,
+   "chave": "103-cap14-instancias-independentes",
+   "titulo": "Uma conduta, várias instâncias: responsabilidades independentes",
+   "tem_artigo": true
+  },
+  {
+   "n": 104,
+   "chave": "104-cap15-caso-de-abertura-e-responsabilidade",
+   "titulo": "Responsabilidade objetiva do organizador do evento esportivo",
+   "tem_artigo": true
+  },
+  {
+   "n": 105,
+   "chave": "105-cap15-ingressos-preco-e-meia-entrada",
+   "titulo": "Ingressos, preço e meia-entrada",
+   "tem_artigo": false
+  },
+  {
+   "n": 106,
+   "chave": "106-cap15-torcida-organizada-responsabilizacao",
+   "titulo": "Torcida organizada: responsabilidade civil",
+   "tem_artigo": true
+  },
+  {
+   "n": 107,
+   "chave": "107-cap15-discriminacao-no-espetaculo-esportiv",
+   "titulo": "Discriminação no espetáculo esportivo",
+   "tem_artigo": false
+  },
+  {
+   "n": 108,
+   "chave": "108-cap15-protecao-da-mulher-no-espetaculo",
+   "titulo": "Proteção da mulher no espetáculo",
+   "tem_artigo": false
+  },
+  {
+   "n": 109,
+   "chave": "109-cap15-violencia-tipos-conexoes-e-sancoes-e",
+   "titulo": "Violência no esporte: tipos, conexões e sanções",
+   "tem_artigo": true
+  },
+  {
+   "n": 110,
+   "chave": "110-cap16-caso-de-abertura-e-a-ideia-geral-de",
+   "titulo": "Integridade esportiva: a ideia geral e um caso de abertura",
+   "tem_artigo": true
+  },
+  {
+   "n": 111,
+   "chave": "111-cap16-manipulacao-de-resultados",
+   "titulo": "Manipulação de resultados",
+   "tem_artigo": false
+  },
+  {
+   "n": 112,
+   "chave": "112-cap16-apostas-esportivas",
+   "titulo": "Apostas esportivas",
+   "tem_artigo": false
+  },
+  {
+   "n": 113,
+   "chave": "113-cap16-controle-de-dopagem",
+   "titulo": "Controle de dopagem",
+   "tem_artigo": false
+  },
+  {
+   "n": 114,
+   "chave": "114-cap16-governanca-e-transparencia-da-compet",
+   "titulo": "Governança e transparência da competição esportiva",
+   "tem_artigo": true
+  },
+  {
+   "n": 115,
+   "chave": "115-cap16-fair-play-financeiro-e-financiamento",
+   "titulo": "Fair play financeiro e financiamento do esporte",
+   "tem_artigo": false
+  },
+  {
+   "n": 116,
+   "chave": "116-cap17-o-que-e-uma-aposta-de-quota-fixa",
+   "titulo": "O que é uma aposta de quota fixa",
+   "tem_artigo": true
+  },
+  {
+   "n": 117,
+   "chave": "117-cap17-a-sequencia-normativa-em-ordem-crono",
+   "titulo": "Apostas de quota fixa: a sequência das normas por data",
+   "tem_artigo": true
+  },
+  {
+   "n": 118,
+   "chave": "118-cap17-o-regime-da-lei-14-790-2023-hoje-rev",
+   "titulo": "Regime da Lei 14.790/2023 sobre apostas, hoje revogado em quase tudo",
+   "tem_artigo": true
+  },
+  {
+   "n": 119,
+   "chave": "119-cap17-a-medida-provisoria-1-394-2026",
+   "titulo": "Medida Provisória 1.394/2026: o que ela proíbe nas apostas",
+   "tem_artigo": true
+  },
+  {
+   "n": 120,
+   "chave": "120-cap17-controversia-proibicao-constituciona",
+   "titulo": "Proibição das apostas de quota fixa: constitucionalidade e STF",
+   "tem_artigo": true
+  },
+  {
+   "n": 121,
+   "chave": "121-cap17-apostas-e-integridade-esportiva",
+   "titulo": "Apostas e integridade esportiva: a manipulação de resultados",
+   "tem_artigo": true
+  },
+  {
+   "n": 122,
+   "chave": "122-cap17-publicidade-patrocinio-e-protecao-do",
+   "titulo": "Publicidade e patrocínio de apostas: efeitos para clubes e atletas",
+   "tem_artigo": true
+  },
+  {
+   "n": 123,
+   "chave": "123-cap18-a-arquitetura-antidopagem",
+   "titulo": "A arquitetura antidopagem: as camadas de normas",
+   "tem_artigo": true
+  },
+  {
+   "n": 124,
+   "chave": "124-cap18-a-lista-de-substancias-e-metodos-pro",
+   "titulo": "Lista de substâncias e métodos proibidos no esporte",
+   "tem_artigo": true
+  },
+  {
+   "n": 125,
+   "chave": "125-cap18-as-violacoes-de-regra-antidopagem",
+   "titulo": "Violações de regra antidopagem e sanções-base",
+   "tem_artigo": true
+  },
+  {
+   "n": 126,
+   "chave": "126-cap18-responsabilidade-objetiva-strict-lia",
+   "titulo": "Responsabilidade objetiva (strict liability) na antidopagem",
+   "tem_artigo": true
+  },
+  {
+   "n": 127,
+   "chave": "127-cap18-sancoes-do-calculo-a-execucao",
+   "titulo": "Sanções antidopagem: do cálculo à execução",
+   "tem_artigo": true
+  },
+  {
+   "n": 128,
+   "chave": "128-cap18-a-autorizacao-de-uso-terapeutico-aut",
+   "titulo": "Autorização de Uso Terapêutico (AUT): quando o uso é permitido",
+   "tem_artigo": true
+  },
+  {
+   "n": 129,
+   "chave": "129-cap18-o-processo-da-coleta-ao-julgamento",
+   "titulo": "Processo antidopagem: da coleta ao julgamento",
+   "tem_artigo": true
+  },
+  {
+   "n": 130,
+   "chave": "130-cap18-a-educacao-e-a-prevencao",
+   "titulo": "Educação e prevenção na antidopagem",
+   "tem_artigo": true
+  },
+  {
+   "n": 131,
+   "chave": "131-cap20-o-padrao-de-cobranca-em-termos-gerai",
+   "titulo": "Como o direito esportivo costuma ser cobrado em provas",
+   "tem_artigo": true
+  },
+  {
+   "n": 132,
+   "chave": "132-cap20-metodo-de-leitura-de-assertivas-em-t",
+   "titulo": "Como ler assertivas em três passos e evitar pegadinhas",
+   "tem_artigo": true
+  },
+  {
+   "n": 133,
+   "chave": "133-cap20-roteiro-de-revisao-em-sete-dias",
+   "titulo": "Roteiro de revisão em sete dias de direito esportivo",
+   "tem_artigo": true
+  },
+  {
+   "n": 134,
+   "chave": "134-cap20-os-dez-erros-de-leitura-mais-comuns",
+   "titulo": "Os dez erros de leitura mais comuns em direito esportivo",
+   "tem_artigo": true
+  }
+ ]
+}

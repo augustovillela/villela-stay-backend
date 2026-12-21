@@ -1,0 +1,851 @@
+{
+ "total": 141,
+ "aulas": [
+  {
+   "n": 1,
+   "chave": "001-cap01-o-que-e-direito-portuario-e-maritimo",
+   "titulo": "O que é Direito Portuário e Marítimo e como se diferenciam",
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "chave": "002-cap01-autonomia-e-relacoes-com-outros-ramo",
+   "titulo": "Direito Marítimo e Portuário são ramos autônomos?",
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "chave": "003-cap01-competencia-legislativa-privativa-da",
+   "titulo": "Quem pode legislar sobre portos e navegação no Brasil?",
+   "tem_artigo": true
+  },
+  {
+   "n": 4,
+   "chave": "004-cap02-reparticao-de-competencias-na-consti",
+   "titulo": "Competências na Constituição: quem faz o quê nos portos",
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "chave": "005-cap02-quem-atua-no-setor",
+   "titulo": "Quem são os atores do setor portuário e marítimo",
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "chave": "006-cap02-navegacao-e-bandeira-lei-9-432-1997",
+   "titulo": "Lei 9.432/1997: a quem se aplica e quais os tipos de navegação",
+   "tem_artigo": true
+  },
+  {
+   "n": 7,
+   "chave": "007-cap02-portos-e-bens-da-uniao",
+   "titulo": "Portos e bens da União: o que a Constituição diz",
+   "tem_artigo": true
+  },
+  {
+   "n": 8,
+   "chave": "008-cap02-diretrizes-do-art-3o-da-lei-12-815-2",
+   "titulo": "Diretrizes da Lei dos Portos e de quem são as águas e o mar",
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "chave": "009-cap03-poder-concedente-e-ministerio-de-por",
+   "titulo": "O que faz o poder concedente no setor portuário",
+   "tem_artigo": true
+  },
+  {
+   "n": 10,
+   "chave": "010-cap03-antaq-natureza-diretoria-e-atribuico",
+   "titulo": "ANTAQ: o que é a agência e o que ela faz",
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "chave": "011-cap03-autoridade-maritima-a-marinha-do-bra",
+   "titulo": "Autoridade Marítima: o papel da Marinha do Brasil",
+   "tem_artigo": true
+  },
+  {
+   "n": 12,
+   "chave": "012-cap03-tribunal-maritimo",
+   "titulo": "Tribunal Marítimo: o que é e quem o compõe",
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "chave": "013-cap03-autoridades-dentro-do-porto",
+   "titulo": "Autoridades dentro do porto: quem manda no quê",
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "chave": "014-cap03-coordenacao-entre-as-autoridades",
+   "titulo": "Coordenação entre as autoridades do porto e a Conaportos",
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "chave": "015-cap03-quem-fiscaliza-o-que-quadro-sintese",
+   "titulo": "Quem fiscaliza o quê no porto: quadro-resumo",
+   "tem_artigo": true
+  },
+  {
+   "n": 16,
+   "chave": "016-cap04-ambito-da-lei-e-conceitos-do-art-2o",
+   "titulo": "Lei 12.815/2013: objeto, formas de exploração e conceitos",
+   "tem_artigo": true
+  },
+  {
+   "n": 17,
+   "chave": "017-cap04-concessao",
+   "titulo": "Concessão de porto organizado: como funciona",
+   "tem_artigo": true
+  },
+  {
+   "n": 18,
+   "chave": "018-cap04-arrendamento",
+   "titulo": "Arrendamento portuário: conceito, contrato e dispensa de licitação",
+   "tem_artigo": true
+  },
+  {
+   "n": 19,
+   "chave": "019-cap04-autorizacao-de-instalacao-portuaria",
+   "titulo": "Autorização de instalação portuária fora do porto organizado",
+   "tem_artigo": true
+  },
+  {
+   "n": 20,
+   "chave": "020-cap04-administracao-do-porto-e-autoridade",
+   "titulo": "Administração do porto e autoridade portuária",
+   "tem_artigo": true
+  },
+  {
+   "n": 21,
+   "chave": "021-cap04-operador-portuario",
+   "titulo": "Operador portuário: pré-qualificação e atividades",
+   "tem_artigo": true
+  },
+  {
+   "n": 22,
+   "chave": "022-cap04-alfandegamento-e-autoridade-aduaneir",
+   "titulo": "Alfandegamento, autoridade aduaneira e penas na Lei dos Portos",
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "chave": "023-cap05-por-que-o-porto-precisa-de-planejame",
+   "titulo": "Por que o porto precisa de planejamento",
+   "tem_artigo": true
+  },
+  {
+   "n": 24,
+   "chave": "024-cap05-do-planejamento-ao-contrato-o-caminh",
+   "titulo": "Do planejamento ao contrato: o caminho de uma área portuária",
+   "tem_artigo": true
+  },
+  {
+   "n": 25,
+   "chave": "025-cap05-fora-do-porto-organizado-a-autorizac",
+   "titulo": "Instalação fora do porto organizado: a autorização",
+   "tem_artigo": true
+  },
+  {
+   "n": 26,
+   "chave": "026-cap05-tup-x-porto-publico-e-o-debate-sobre",
+   "titulo": "TUP e porto público: carga própria e carga de terceiros",
+   "tem_artigo": true
+  },
+  {
+   "n": 27,
+   "chave": "027-cap05-cabotagem-e-a-lei-14-301-2022-br-do",
+   "titulo": "Cabotagem e a Lei 14.301/2022 (BR do Mar)",
+   "tem_artigo": true
+  },
+  {
+   "n": 28,
+   "chave": "028-cap05-o-que-esta-em-movimento",
+   "titulo": "O que está em movimento no marco regulatório dos portos",
+   "tem_artigo": true
+  },
+  {
+   "n": 29,
+   "chave": "029-cap06-natureza-juridica-o-que-e-o-contrato",
+   "titulo": "Contrato de arrendamento portuário: natureza jurídica",
+   "tem_artigo": true
+  },
+  {
+   "n": 30,
+   "chave": "030-cap06-licitacao-e-escolha-do-contratado-e",
+   "titulo": "Arrendamento portuário: licitação e cláusulas essenciais",
+   "tem_artigo": true
+  },
+  {
+   "n": 31,
+   "chave": "031-cap06-bens-reversiveis-e-reajuste-revisao",
+   "titulo": "Bens reversíveis e reequilíbrio do contrato portuário",
+   "tem_artigo": true
+  },
+  {
+   "n": 32,
+   "chave": "032-cap06-prazo-prorrogacao-e-prorrogacao-ante",
+   "titulo": "Prazo e prorrogação do arrendamento portuário",
+   "tem_artigo": true
+  },
+  {
+   "n": 33,
+   "chave": "033-cap06-encerramento-do-contrato-e-a-relicit",
+   "titulo": "Encerramento do contrato e relicitação: instituto de outros setores",
+   "tem_artigo": true
+  },
+  {
+   "n": 34,
+   "chave": "034-cap06-arbitragem-no-setor-portuario",
+   "titulo": "Arbitragem no setor portuário",
+   "tem_artigo": true
+  },
+  {
+   "n": 35,
+   "chave": "035-cap06-controle-do-tcu-e-da-antaq",
+   "titulo": "Controle do TCU e da Antaq sobre contratos portuários",
+   "tem_artigo": true
+  },
+  {
+   "n": 36,
+   "chave": "036-cap07-a-cadeia-logistica-portuaria",
+   "titulo": "A cadeia logística portuária: do navio ao destinatário",
+   "tem_artigo": true
+  },
+  {
+   "n": 37,
+   "chave": "037-cap07-servicos-portuarios-e-operador-portu",
+   "titulo": "Serviços portuários: as seis atividades do trabalho portuário",
+   "tem_artigo": true
+  },
+  {
+   "n": 38,
+   "chave": "038-cap07-tarifas-e-precos-portuarios",
+   "titulo": "Tarifa portuária e preço de terminal: qual a diferença?",
+   "tem_artigo": true
+  },
+  {
+   "n": 39,
+   "chave": "039-cap07-praticagem-e-seu-preco",
+   "titulo": "Praticagem: o que é e como se forma o preço",
+   "tem_artigo": true
+  },
+  {
+   "n": 40,
+   "chave": "040-cap07-terminais-de-uso-privado-operacao-e",
+   "titulo": "Terminal de uso privado (TUP): operação e particularidades",
+   "tem_artigo": true
+  },
+  {
+   "n": 41,
+   "chave": "041-cap08-quem-e-o-trabalhador-portuario",
+   "titulo": "Quem é o trabalhador portuário e quais são suas atividades",
+   "tem_artigo": true
+  },
+  {
+   "n": 42,
+   "chave": "042-cap08-o-orgao-de-gestao-de-mao-de-obra-ogm",
+   "titulo": "OGMO: o que é e para que serve o órgão de gestão de mão de obra",
+   "tem_artigo": true
+  },
+  {
+   "n": 43,
+   "chave": "043-cap08-cadastro-registro-e-negociacao-colet",
+   "titulo": "Cadastro, registro e negociação coletiva do trabalho portuário",
+   "tem_artigo": true
+  },
+  {
+   "n": 44,
+   "chave": "044-cap08-lei-9-719-1998-e-a-remuneracao-do-av",
+   "titulo": "Lei 9.719/1998 e a remuneração do trabalhador avulso",
+   "tem_artigo": true
+  },
+  {
+   "n": 45,
+   "chave": "045-cap08-terminais-autorizados-e-mao-de-obra",
+   "titulo": "Terminais autorizados e a contratação de mão de obra",
+   "tem_artigo": true
+  },
+  {
+   "n": 46,
+   "chave": "046-cap08-trabalhadores-aquaviarios-maritimos",
+   "titulo": "Trabalhadores aquaviários (marítimos): quem são e a jornada",
+   "tem_artigo": true
+  },
+  {
+   "n": 47,
+   "chave": "047-cap08-pratico-e-praticagem-visao-do-trabal",
+   "titulo": "Prático e praticagem do ponto de vista do trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 48,
+   "chave": "048-cap08-mapa-mental",
+   "titulo": "Mapa mental do trabalho portuário e aquaviário",
+   "tem_artigo": true
+  },
+  {
+   "n": 49,
+   "chave": "049-cap09-por-que-o-trabalho-portuario-e-regul",
+   "titulo": "Por que o trabalho portuário tem regulação própria",
+   "tem_artigo": true
+  },
+  {
+   "n": 50,
+   "chave": "050-cap09-quem-responde-pelo-que-o-mapa-das-re",
+   "titulo": "Segurança no porto: quem responde pelo quê",
+   "tem_artigo": true
+  },
+  {
+   "n": 51,
+   "chave": "051-cap09-a-nr-29-por-dentro",
+   "titulo": "NR-29: segurança e saúde no trabalho portuário",
+   "tem_artigo": true
+  },
+  {
+   "n": 52,
+   "chave": "052-cap09-a-nr-30-seguranca-e-saude-no-trabalh",
+   "titulo": "NR-30: segurança e saúde no trabalho aquaviário",
+   "tem_artigo": true
+  },
+  {
+   "n": 53,
+   "chave": "053-cap09-responsabilidade-solidaria-ogmo-e-op",
+   "titulo": "Responsabilidade solidária: OGMO e operador",
+   "tem_artigo": false
+  },
+  {
+   "n": 54,
+   "chave": "054-cap09-competencia-da-justica-do-trabalho-e",
+   "titulo": "Competência da Justiça do Trabalho no trabalho portuário",
+   "tem_artigo": true
+  },
+  {
+   "n": 55,
+   "chave": "055-cap09-convencoes-internacionais",
+   "titulo": "Convenções internacionais sobre trabalho portuário e marítimo",
+   "tem_artigo": true
+  },
+  {
+   "n": 56,
+   "chave": "056-cap10-onde-esta-o-direito-maritimo",
+   "titulo": "Onde está o direito marítimo: base constitucional e leis",
+   "tem_artigo": true
+  },
+  {
+   "n": 57,
+   "chave": "057-cap10-ambito-da-lei-9-432-1997-e-definicoe",
+   "titulo": "Lei 9.432/1997: âmbito de aplicação e definições",
+   "tem_artigo": true
+  },
+  {
+   "n": 58,
+   "chave": "058-cap10-bandeira-registro-e-tripulacao-arts",
+   "titulo": "Bandeira brasileira, registro e tripulação na Lei 9.432",
+   "tem_artigo": true
+  },
+  {
+   "n": 59,
+   "chave": "059-cap10-abertura-de-mercado-e-reserva-de-cab",
+   "titulo": "Abertura de mercado e reserva de cabotagem na Lei 9.432",
+   "tem_artigo": true
+  },
+  {
+   "n": 60,
+   "chave": "060-cap10-afretamento-arts-2o-8o-9o-10-e-10-a",
+   "titulo": "Afretamento (arts. 2º, 8º, 9º, 10 e 10-A)",
+   "tem_artigo": false
+  },
+  {
+   "n": 61,
+   "chave": "061-cap10-registro-especial-brasileiro-benefic",
+   "titulo": "Registro Especial Brasileiro (REB): benefícios e sanções",
+   "tem_artigo": true
+  },
+  {
+   "n": 62,
+   "chave": "062-cap10-contrato-de-transporte-maritimo-e-re",
+   "titulo": "Contrato de transporte marítimo e responsabilidade na lei brasileira",
+   "tem_artigo": true
+  },
+  {
+   "n": 63,
+   "chave": "063-cap11-o-que-e-navio-o-que-e-embarcacao",
+   "titulo": "Navio e embarcação: qual a diferença?",
+   "tem_artigo": true
+  },
+  {
+   "n": 64,
+   "chave": "064-cap11-os-atributos-que-individualizam-o-na",
+   "titulo": "Atributos do navio e nacionalidade: o vínculo com o Estado",
+   "tem_artigo": true
+  },
+  {
+   "n": 65,
+   "chave": "065-cap11-propriedade-e-registro-na-lei-7-652",
+   "titulo": "Propriedade e registro de embarcações na Lei 7.652/1988",
+   "tem_artigo": true
+  },
+  {
+   "n": 66,
+   "chave": "066-cap11-hipoteca-naval",
+   "titulo": "Hipoteca naval: o que é e como funciona",
+   "tem_artigo": true
+  },
+  {
+   "n": 67,
+   "chave": "067-cap11-privilegios-maritimos",
+   "titulo": "Privilégios marítimos",
+   "tem_artigo": false
+  },
+  {
+   "n": 68,
+   "chave": "068-cap11-arresto-penhora-e-venda-judicial-do",
+   "titulo": "Arresto, penhora e venda judicial do navio",
+   "tem_artigo": false
+  },
+  {
+   "n": 69,
+   "chave": "069-cap11-copropriedade-do-navio-codigo-comerc",
+   "titulo": "Copropriedade do navio no Código Comercial",
+   "tem_artigo": true
+  },
+  {
+   "n": 70,
+   "chave": "070-cap12-quem-esta-por-tras-do-navio-propriet",
+   "titulo": "Proprietário, armador, afretador e operador: quem é quem",
+   "tem_artigo": true
+  },
+  {
+   "n": 71,
+   "chave": "071-cap12-comandante-autoridade-deveres-e-resp",
+   "titulo": "Comandante do navio: autoridade, deveres e responsabilidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 72,
+   "chave": "072-cap12-a-tripulacao-e-os-aquaviarios",
+   "titulo": "Tripulação e aquaviários: quem são e como se organizam",
+   "tem_artigo": true
+  },
+  {
+   "n": 73,
+   "chave": "073-cap12-agente-maritimo-consignatario-e-figu",
+   "titulo": "Agente marítimo, consignatário e figuras vizinhas",
+   "tem_artigo": false
+  },
+  {
+   "n": 74,
+   "chave": "074-cap12-praticagem",
+   "titulo": "Praticagem e a Lei 14.813/2024",
+   "tem_artigo": true
+  },
+  {
+   "n": 75,
+   "chave": "075-cap12-a-autoridade-maritima-e-a-lesta",
+   "titulo": "LESTA: a autoridade marítima e a segurança do tráfego aquaviário",
+   "tem_artigo": true
+  },
+  {
+   "n": 76,
+   "chave": "076-cap13-por-que-os-contratos-maritimos-tem-r",
+   "titulo": "Por que os contratos marítimos têm regras próprias",
+   "tem_artigo": true
+  },
+  {
+   "n": 77,
+   "chave": "077-cap13-o-contrato-de-transporte-maritimo-de",
+   "titulo": "Contrato de transporte marítimo de mercadorias",
+   "tem_artigo": true
+  },
+  {
+   "n": 78,
+   "chave": "078-cap13-o-conhecimento-de-embarque",
+   "titulo": "Conhecimento de embarque (bill of lading): o que é e para que serve",
+   "tem_artigo": true
+  },
+  {
+   "n": 79,
+   "chave": "079-cap13-regras-internacionais-sobre-transpor",
+   "titulo": "Regras internacionais do transporte marítimo de mercadorias",
+   "tem_artigo": true
+  },
+  {
+   "n": 80,
+   "chave": "080-cap13-afretamento-retomada-e-contraste",
+   "titulo": "Afretamento como contrato: as três modalidades",
+   "tem_artigo": true
+  },
+  {
+   "n": 81,
+   "chave": "081-cap13-seguro-maritimo",
+   "titulo": "Seguro marítimo: tipos e funções",
+   "tem_artigo": true
+  },
+  {
+   "n": 82,
+   "chave": "082-cap13-reboque",
+   "titulo": "Reboque marítimo: o que é e como é regulado",
+   "tem_artigo": true
+  },
+  {
+   "n": 83,
+   "chave": "083-cap13-contrato-de-agencia-maritima-e-contr",
+   "titulo": "Agência marítima, contratos acessórios e usos do comércio",
+   "tem_artigo": true
+  },
+  {
+   "n": 84,
+   "chave": "084-cap14-o-que-e-um-evento-de-navegacao-e-aba",
+   "titulo": "Evento de navegação e abalroamento: o que são",
+   "tem_artigo": true
+  },
+  {
+   "n": 85,
+   "chave": "085-cap14-avaria",
+   "titulo": "Avaria no Direito Marítimo: o que realmente significa",
+   "tem_artigo": true
+  },
+  {
+   "n": 86,
+   "chave": "086-cap14-assistencia-e-salvamento",
+   "titulo": "Assistência e salvamento no mar: o que diz a lei",
+   "tem_artigo": true
+  },
+  {
+   "n": 87,
+   "chave": "087-cap14-limitacao-de-responsabilidade-do-arm",
+   "titulo": "Limitação de responsabilidade do armador e do proprietário",
+   "tem_artigo": true
+  },
+  {
+   "n": 88,
+   "chave": "088-cap14-naufragio-coisas-afundadas-e-remocao",
+   "titulo": "Naufrágio, coisas afundadas e remoção de destroços",
+   "tem_artigo": true
+  },
+  {
+   "n": 89,
+   "chave": "089-cap14-prescricao-o-quadro-dos-prazos",
+   "titulo": "Prescrição no Direito Marítimo: quadro dos prazos",
+   "tem_artigo": true
+  },
+  {
+   "n": 90,
+   "chave": "090-cap15-a-necessidade-de-um-orgao-tecnico-e",
+   "titulo": "Por que existe um órgão técnico para acidentes no mar",
+   "tem_artigo": true
+  },
+  {
+   "n": 91,
+   "chave": "091-cap15-composicao-e-organizacao",
+   "titulo": "Composição e organização do Tribunal Marítimo",
+   "tem_artigo": true
+  },
+  {
+   "n": 92,
+   "chave": "092-cap15-competencia-e-jurisdicao",
+   "titulo": "Competência e jurisdição do Tribunal Marítimo",
+   "tem_artigo": true
+  },
+  {
+   "n": 93,
+   "chave": "093-cap15-acidente-da-navegacao-e-fato-da-nave",
+   "titulo": "Acidente da navegação e fato da navegação: a diferença",
+   "tem_artigo": true
+  },
+  {
+   "n": 94,
+   "chave": "094-cap15-o-processo-no-tribunal-maritimo",
+   "titulo": "O processo no Tribunal Marítimo, fase por fase",
+   "tem_artigo": true
+  },
+  {
+   "n": 95,
+   "chave": "095-cap15-valor-da-decisao-e-relacao-com-a-jus",
+   "titulo": "Valor da decisão do Tribunal Marítimo e a Justiça comum",
+   "tem_artigo": true
+  },
+  {
+   "n": 96,
+   "chave": "096-cap15-competencia-da-justica-federal-estad",
+   "titulo": "Acidentes marítimos: Justiça Federal, Estadual ou do Trabalho?",
+   "tem_artigo": true
+  },
+  {
+   "n": 97,
+   "chave": "097-cap15-como-o-tribunal-maritimo-se-encaixa",
+   "titulo": "Como o Tribunal Marítimo se encaixa no sistema",
+   "tem_artigo": true
+  },
+  {
+   "n": 98,
+   "chave": "098-cap16-mapa-dos-espacos-maritimos",
+   "titulo": "Mapa dos espaços marítimos e os direitos do Brasil",
+   "tem_artigo": true
+  },
+  {
+   "n": 99,
+   "chave": "099-cap16-linhas-de-base-e-aguas-interiores-e",
+   "titulo": "Linhas de base, águas interiores, mar territorial e passagem inocente",
+   "tem_artigo": true
+  },
+  {
+   "n": 100,
+   "chave": "100-cap16-zona-contigua-e-zona-economica-exclu",
+   "titulo": "Zona contígua e zona econômica exclusiva (ZEE)",
+   "tem_artigo": true
+  },
+  {
+   "n": 101,
+   "chave": "101-cap16-plataforma-continental",
+   "titulo": "Plataforma continental: conceito geológico e jurídico",
+   "tem_artigo": true
+  },
+  {
+   "n": 102,
+   "chave": "102-cap16-alto-mar-e-a-area",
+   "titulo": "Alto-mar e Área: liberdades e regras",
+   "tem_artigo": true
+  },
+  {
+   "n": 103,
+   "chave": "103-cap16-solucao-de-controversias-na-cnudm",
+   "titulo": "Solução de controvérsias na CNUDM: foros e escolha",
+   "tem_artigo": true
+  },
+  {
+   "n": 104,
+   "chave": "104-cap16-pesca-e-protecao-do-meio-marinho",
+   "titulo": "Pesca e proteção do meio marinho no Direito do Mar",
+   "tem_artigo": true
+  },
+  {
+   "n": 105,
+   "chave": "105-cap16-o-regime-maritimo-e-o-porto",
+   "titulo": "O regime marítimo e o porto: do alto-mar às águas interiores",
+   "tem_artigo": true
+  },
+  {
+   "n": 106,
+   "chave": "106-cap17-por-que-o-direito-do-mar-precisa-de",
+   "titulo": "Por que o Direito do Mar precisa de solução de controvérsias",
+   "tem_artigo": true
+  },
+  {
+   "n": 107,
+   "chave": "107-cap17-a-parte-xv-da-cnudm-o-desenho-do-sis",
+   "titulo": "Parte XV da CNUDM: como é o sistema de solução de controvérsias",
+   "tem_artigo": true
+  },
+  {
+   "n": 108,
+   "chave": "108-cap17-os-foros-quem-decide-e-como",
+   "titulo": "Foros da CNUDM: quem decide e como",
+   "tem_artigo": true
+  },
+  {
+   "n": 109,
+   "chave": "109-cap17-limites-e-excecoes-o-que-o-estado-co",
+   "titulo": "Solução de controvérsias na CNUDM: limites e exceções",
+   "tem_artigo": true
+  },
+  {
+   "n": 110,
+   "chave": "110-cap17-a-plataforma-continental-estendida-e",
+   "titulo": "A plataforma continental estendida e o art. 76",
+   "tem_artigo": false
+  },
+  {
+   "n": 111,
+   "chave": "111-cap17-o-acordo-bbnj-e-o-alto-mar",
+   "titulo": "O Acordo BBNJ e o alto-mar",
+   "tem_artigo": false
+  },
+  {
+   "n": 112,
+   "chave": "112-cap18-o-ponto-de-partida-jurisdicao-do-est",
+   "titulo": "O ponto de partida: jurisdição do Estado da bandeira e suas exceções e pirataria",
+   "tem_artigo": false
+  },
+  {
+   "n": 113,
+   "chave": "113-cap18-direito-de-visita-e-perseguicao-cont",
+   "titulo": "Direito de visita e perseguição contínua no alto-mar",
+   "tem_artigo": true
+  },
+  {
+   "n": 114,
+   "chave": "114-cap18-busca-e-salvamento-o-dever-de-socorr",
+   "titulo": "Busca e salvamento: o dever de socorro",
+   "tem_artigo": false
+  },
+  {
+   "n": 115,
+   "chave": "115-cap18-migrantes-e-refugiados-no-mar",
+   "titulo": "Migrantes e refugiados no mar",
+   "tem_artigo": false
+  },
+  {
+   "n": 116,
+   "chave": "116-cap18-a-imo-e-suas-convencoes-solas-marpol",
+   "titulo": "A IMO e suas convenções: SOLAS, MARPOL e STCW",
+   "tem_artigo": false
+  },
+  {
+   "n": 117,
+   "chave": "117-cap19-o-marco-normativo-e-lei-9-966-2000-c",
+   "titulo": "Direito Ambiental portuário: marco normativo e Lei 9.966/2000",
+   "tem_artigo": true
+  },
+  {
+   "n": 118,
+   "chave": "118-cap19-deveres-de-prevencao",
+   "titulo": "Lei 9.966/2000: deveres de prevenção da poluição no porto",
+   "tem_artigo": true
+  },
+  {
+   "n": 119,
+   "chave": "119-cap19-descargas-proibidas-e-excecoes",
+   "titulo": "Descargas proibidas em águas nacionais e suas exceções",
+   "tem_artigo": true
+  },
+  {
+   "n": 120,
+   "chave": "120-cap19-infracoes-sancoes-e-plano-de-conting",
+   "titulo": "Lei 9.966/2000: infrações, sanções e plano de contingência",
+   "tem_artigo": true
+  },
+  {
+   "n": 121,
+   "chave": "121-cap19-responsabilidade-ambiental-tres-esfe",
+   "titulo": "Responsabilidade ambiental: as três esferas",
+   "tem_artigo": true
+  },
+  {
+   "n": 122,
+   "chave": "122-cap19-seguranca-da-navegacao",
+   "titulo": "Segurança da navegação: o quadro legal da LESTA",
+   "tem_artigo": true
+  },
+  {
+   "n": 123,
+   "chave": "123-cap19-nocoes-aduaneiras-para-o-porto",
+   "titulo": "Noções aduaneiras para o porto: o fato gerador do imposto",
+   "tem_artigo": true
+  },
+  {
+   "n": 124,
+   "chave": "124-cap19-pesca-predatoria-poluicao-por-navio",
+   "titulo": "Pesca predatória, poluição por navio estrangeiro e resíduos",
+   "tem_artigo": true
+  },
+  {
+   "n": 125,
+   "chave": "125-cap20-quem-licencia-e-com-que-base",
+   "titulo": "Licenciamento ambiental: quem licencia e com que base",
+   "tem_artigo": true
+  },
+  {
+   "n": 126,
+   "chave": "126-cap20-a-lei-geral-do-licenciamento-ambient",
+   "titulo": "Lei Geral do Licenciamento Ambiental (Lei 15.190/2025)",
+   "tem_artigo": true
+  },
+  {
+   "n": 127,
+   "chave": "127-cap20-dragagem",
+   "titulo": "Dragagem de portos: o que é e por que importa",
+   "tem_artigo": true
+  },
+  {
+   "n": 128,
+   "chave": "128-cap20-agua-de-lastro",
+   "titulo": "Água de lastro: o problema e a Convenção BWM",
+   "tem_artigo": true
+  },
+  {
+   "n": 129,
+   "chave": "129-cap20-residuos-do-porto-e-a-convencao-de-b",
+   "titulo": "Resíduos do porto e a Convenção de Basileia",
+   "tem_artigo": true
+  },
+  {
+   "n": 130,
+   "chave": "130-cap20-responsabilidade-civil-por-oleo-clc",
+   "titulo": "Responsabilidade civil por óleo: CLC e Fundo",
+   "tem_artigo": true
+  },
+  {
+   "n": 131,
+   "chave": "131-cap20-planos-de-emergencia-e-contingencia",
+   "titulo": "Planos de emergência e contingência em portos",
+   "tem_artigo": true
+  },
+  {
+   "n": 132,
+   "chave": "132-cap21-o-que-e-aduana-e-por-que-ela-importa",
+   "titulo": "O que é aduana e por que importa ao Direito Portuário",
+   "tem_artigo": true
+  },
+  {
+   "n": 133,
+   "chave": "133-cap21-territorio-aduaneiro-zona-primaria-e",
+   "titulo": "Território aduaneiro: zona primária e zona secundária",
+   "tem_artigo": true
+  },
+  {
+   "n": 134,
+   "chave": "134-cap21-portos-e-recintos-alfandegados",
+   "titulo": "Portos e recintos alfandegados: a regra de ouro",
+   "tem_artigo": true
+  },
+  {
+   "n": 135,
+   "chave": "135-cap21-competencias-da-autoridade-aduaneira",
+   "titulo": "Competências da autoridade aduaneira no porto",
+   "tem_artigo": true
+  },
+  {
+   "n": 136,
+   "chave": "136-cap21-o-imposto-de-importacao-fato-gerador",
+   "titulo": "Imposto de importação: fato gerador, base e contribuinte",
+   "tem_artigo": true
+  },
+  {
+   "n": 137,
+   "chave": "137-cap21-despacho-aduaneiro-desembaraco-e-a-d",
+   "titulo": "Despacho aduaneiro, desembaraço e DUIMP",
+   "tem_artigo": true
+  },
+  {
+   "n": 138,
+   "chave": "138-cap21-infracoes-aduaneiras-responsabilidad",
+   "titulo": "Infrações aduaneiras: responsabilidade, denúncia espontânea e penas",
+   "tem_artigo": true
+  },
+  {
+   "n": 139,
+   "chave": "139-cap21-regimes-aduaneiros-especiais",
+   "titulo": "Regimes aduaneiros especiais: o que são e como funcionam",
+   "tem_artigo": true
+  },
+  {
+   "n": 140,
+   "chave": "140-cap21-seguranca-portuaria-e-o-codigo-isps",
+   "titulo": "Segurança portuária e o Código ISPS",
+   "tem_artigo": true
+  },
+  {
+   "n": 141,
+   "chave": "141-cap21-sem-exercicios-nem-questoes",
+   "titulo": "Sem exercícios nem questões",
+   "tem_artigo": false
+  }
+ ]
+}
