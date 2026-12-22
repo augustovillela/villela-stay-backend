@@ -1,0 +1,767 @@
+{
+ "total": 127,
+ "aulas": [
+  {
+   "n": 1,
+   "chave": "001-cap01-por-que-comecar-pela-historia-e-ante",
+   "titulo": "Por que começar pela história: as três saúdes separadas",
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "chave": "002-cap01-a-reforma-sanitaria-e-a-viii-confere",
+   "titulo": "A Reforma Sanitária e a VIII Conferência Nacional de Saúde (1986)",
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "chave": "003-cap01-a-constituicao-de-1988-e-as-leis-de",
+   "titulo": "A Constituição de 1988, as leis de 1990 e as ondas de normas",
+   "tem_artigo": true
+  },
+  {
+   "n": 4,
+   "chave": "004-cap01-conceitos-fundamentais",
+   "titulo": "Conceitos fundamentais de saúde: OMS e Alma-Ata",
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "chave": "005-cap01-o-que-e-direito-sanitario",
+   "titulo": "O que é direito sanitário",
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "chave": "006-cap01-bioetica-basica-e-principios-do-sus",
+   "titulo": "Bioética básica e princípios do SUS que nascem da história",
+   "tem_artigo": true
+  },
+  {
+   "n": 7,
+   "chave": "007-cap01-linha-do-tempo-normativa-dados-confi",
+   "titulo": "Linha do tempo normativa do direito à saúde",
+   "tem_artigo": true
+  },
+  {
+   "n": 8,
+   "chave": "008-cap02-a-saude-como-direito-social-e-a-segu",
+   "titulo": "A saúde como direito social e o art. 196: cinco elementos",
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "chave": "009-cap02-art-197-relevancia-publica",
+   "titulo": "Art. 197: relevância pública das ações de saúde",
+   "tem_artigo": true
+  },
+  {
+   "n": 10,
+   "chave": "010-cap02-natureza-dimensoes-e-eficacia",
+   "titulo": "Natureza, dimensões e eficácia do direito à saúde",
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "chave": "011-cap02-reserva-do-possivel-e-minimo-existen",
+   "titulo": "Reserva do possível, mínimo existencial e competências em saúde",
+   "tem_artigo": true
+  },
+  {
+   "n": 12,
+   "chave": "012-cap02-art-198-sistema-unico-diretrizes-e-a",
+   "titulo": "Art. 198: sistema único, diretrizes e agentes comunitários",
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "chave": "013-cap02-financiamento-pisos-do-art-198-e-a-l",
+   "titulo": "Financiamento do SUS: pisos do art. 198 e a LC 141/2012",
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "chave": "014-cap02-arts-199-e-200-em-resumo",
+   "titulo": "Arts. 199 e 200 da Constituição em resumo",
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "chave": "015-cap03-o-que-e-o-sus-lei-8-080-art-4o-e-cam",
+   "titulo": "O que é o SUS (Lei 8.080, art. 4º) e seu campo de atuação",
+   "tem_artigo": true
+  },
+  {
+   "n": 16,
+   "chave": "016-cap03-principios-e-diretrizes-art-7o",
+   "titulo": "Princípios e diretrizes do SUS (Lei 8.080, art. 7º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 17,
+   "chave": "017-cap03-organizacao-regionalizacao-hierarqui",
+   "titulo": "Organização do SUS: regionalização, hierarquização e direção única",
+   "tem_artigo": true
+  },
+  {
+   "n": 18,
+   "chave": "018-cap03-comissoes-intergestores-cit-cib-e-ci",
+   "titulo": "Comissões intergestores (CIT, CIB, CIR) e competências por esfera",
+   "tem_artigo": true
+  },
+  {
+   "n": 19,
+   "chave": "019-cap03-atencoes-especificas",
+   "titulo": "Atenções específicas do SUS: saúde indígena",
+   "tem_artigo": true
+  },
+  {
+   "n": 20,
+   "chave": "020-cap04-participacao-da-comunidade-a-lei-8-1",
+   "titulo": "Participação da comunidade: a Lei 8.142/1990",
+   "tem_artigo": true
+  },
+  {
+   "n": 21,
+   "chave": "021-cap04-assistencia-terapeutica-integral-lei",
+   "titulo": "Assistência terapêutica integral (Lei 8.080, arts. 19-M a 19-U)",
+   "tem_artigo": true
+  },
+  {
+   "n": 22,
+   "chave": "022-cap04-incorporacao-de-tecnologias-minister",
+   "titulo": "Incorporação de tecnologias: Ministério da Saúde e Conitec",
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "chave": "023-cap04-vedacoes-art-19-t-e-rename-renases-e",
+   "titulo": "Vedações do art. 19-T, RENAME, RENASES e assistência farmacêutica",
+   "tem_artigo": true
+  },
+  {
+   "n": 24,
+   "chave": "024-cap04-servicos-privados-e-participacao-com",
+   "titulo": "Serviços privados e participação complementar no SUS (art. 199)",
+   "tem_artigo": true
+  },
+  {
+   "n": 25,
+   "chave": "025-cap04-saude-suplementar-em-sintese-e-teles",
+   "titulo": "Saúde suplementar em síntese e telessaúde (arts. 26-A a 26-H)",
+   "tem_artigo": true
+  },
+  {
+   "n": 26,
+   "chave": "026-cap05-o-ciclo-do-dinheiro-do-orcamento-ao",
+   "titulo": "O ciclo do dinheiro do SUS: do orçamento ao serviço",
+   "tem_artigo": true
+  },
+  {
+   "n": 27,
+   "chave": "027-cap05-transferencias-fundo-a-fundo",
+   "titulo": "Transferências fundo a fundo",
+   "tem_artigo": true
+  },
+  {
+   "n": 28,
+   "chave": "028-cap05-planejamento-e-prestacao-de-contas",
+   "titulo": "Planejamento e prestação de contas no SUS",
+   "tem_artigo": true
+  },
+  {
+   "n": 29,
+   "chave": "029-cap05-emendas-parlamentares-e-saude",
+   "titulo": "Emendas parlamentares e saúde",
+   "tem_artigo": true
+  },
+  {
+   "n": 30,
+   "chave": "030-cap05-regras-fiscais-do-teto-de-gastos-ao",
+   "titulo": "Regras fiscais: do teto de gastos ao novo regime",
+   "tem_artigo": false
+  },
+  {
+   "n": 31,
+   "chave": "031-cap05-remuneracao-de-servicos-contratados",
+   "titulo": "Remuneração de serviços contratados, tabela e contratualização",
+   "tem_artigo": true
+  },
+  {
+   "n": 32,
+   "chave": "032-cap05-organizacoes-sociais-oscip-e-consorc",
+   "titulo": "Organizações sociais, OSCIP e consórcios públicos na saúde",
+   "tem_artigo": true
+  },
+  {
+   "n": 33,
+   "chave": "033-cap05-pessoal-piso-salarial-da-enfermagem",
+   "titulo": "Piso salarial da enfermagem",
+   "tem_artigo": true
+  },
+  {
+   "n": 34,
+   "chave": "034-cap05-mais-medicos",
+   "titulo": "Mais Médicos",
+   "tem_artigo": false
+  },
+  {
+   "n": 35,
+   "chave": "035-cap06-redes-de-atencao-a-saude",
+   "titulo": "Redes de atenção à saúde",
+   "tem_artigo": true
+  },
+  {
+   "n": 36,
+   "chave": "036-cap06-atencao-primaria-e-estrategia-saude",
+   "titulo": "Atenção primária e Estratégia Saúde da Família",
+   "tem_artigo": true
+  },
+  {
+   "n": 37,
+   "chave": "037-cap06-atencao-as-urgencias-e-samu-192-e-sa",
+   "titulo": "Atenção às urgências, SAMU 192 e saúde indígena",
+   "tem_artigo": true
+  },
+  {
+   "n": 38,
+   "chave": "038-cap06-saude-das-pessoas-privadas-de-liberd",
+   "titulo": "Saúde das pessoas privadas de liberdade e vigilância em saúde",
+   "tem_artigo": true
+  },
+  {
+   "n": 39,
+   "chave": "039-cap06-notificacao-compulsoria-e-sigilo-lei",
+   "titulo": "Notificação compulsória e sigilo (Lei 6.259/1975)",
+   "tem_artigo": true
+  },
+  {
+   "n": 40,
+   "chave": "040-cap06-programa-nacional-de-imunizacoes-e-c",
+   "titulo": "Programa Nacional de Imunizações e calendário vacinal",
+   "tem_artigo": true
+  },
+  {
+   "n": 41,
+   "chave": "041-cap07-tres-formas-de-controle-uma-so-polit",
+   "titulo": "Três formas de controle, uma só política de saúde",
+   "tem_artigo": true
+  },
+  {
+   "n": 42,
+   "chave": "042-cap07-o-fundamento-participacao-da-comunid",
+   "titulo": "Participação da comunidade e as Conferências de Saúde",
+   "tem_artigo": true
+  },
+  {
+   "n": 43,
+   "chave": "043-cap07-conselhos-de-saude",
+   "titulo": "Conselhos de Saúde",
+   "tem_artigo": true
+  },
+  {
+   "n": 44,
+   "chave": "044-cap07-prestacao-de-contas-na-lei-complemen",
+   "titulo": "Prestação de contas na Lei Complementar 141/2012",
+   "tem_artigo": true
+  },
+  {
+   "n": 45,
+   "chave": "045-cap07-sistema-nacional-de-auditoria-sna-e",
+   "titulo": "Sistema Nacional de Auditoria (SNA) e DENASUS",
+   "tem_artigo": true
+  },
+  {
+   "n": 46,
+   "chave": "046-cap07-controle-externo-legislativo-e-tribu",
+   "titulo": "Controle externo da saúde: Legislativo e Tribunais de Contas",
+   "tem_artigo": true
+  },
+  {
+   "n": 47,
+   "chave": "047-cap07-ministerio-publico-e-controle-de-pol",
+   "titulo": "Ministério Público e controle de políticas de saúde",
+   "tem_artigo": true
+  },
+  {
+   "n": 48,
+   "chave": "048-cap07-ouvidoria-e-direitos-do-usuario-e-tr",
+   "titulo": "Ouvidoria, direitos do usuário e transparência",
+   "tem_artigo": true
+  },
+  {
+   "n": 49,
+   "chave": "049-cap08-a-saude-em-juizo-tres-perguntas-e-le",
+   "titulo": "A saúde em juízo: três perguntas e legitimidade coletiva",
+   "tem_artigo": true
+  },
+  {
+   "n": 50,
+   "chave": "050-cap08-intervencao-judicial-em-politicas-de",
+   "titulo": "Intervenção judicial em políticas de saúde: Tema 698 do STF",
+   "tem_artigo": true
+  },
+  {
+   "n": 51,
+   "chave": "051-cap08-solidariedade-e-polo-passivo-o-tema",
+   "titulo": "Solidariedade dos entes e polo passivo: o Tema 793",
+   "tem_artigo": true
+  },
+  {
+   "n": 52,
+   "chave": "052-cap08-competencia-justica-federal-ou-justi",
+   "titulo": "Competência: Justiça Federal ou Justiça local?",
+   "tem_artigo": true
+  },
+  {
+   "n": 53,
+   "chave": "053-cap08-tutela-coletiva-sequencia-de-instrum",
+   "titulo": "Tutela coletiva da saúde: sequência de instrumentos",
+   "tem_artigo": true
+  },
+  {
+   "n": 54,
+   "chave": "054-cap08-instrumentos-do-cnj-e-do-cnmp",
+   "titulo": "Instrumentos do CNJ e do CNMP na judicialização da saúde",
+   "tem_artigo": true
+  },
+  {
+   "n": 55,
+   "chave": "055-cap09-onde-este-capitulo-se-encaixa",
+   "titulo": "O processo individual de medicamentos e tratamentos",
+   "tem_artigo": true
+  },
+  {
+   "n": 56,
+   "chave": "056-cap09-quem-pede-e-contra-quem-e-onde-se-pr",
+   "titulo": "Medicamentos: quem pede, contra quem e onde se processa",
+   "tem_artigo": true
+  },
+  {
+   "n": 57,
+   "chave": "057-cap09-o-regime-de-cada-categoria-de-medica",
+   "titulo": "O regime de cada categoria de medicamento",
+   "tem_artigo": true
+  },
+  {
+   "n": 58,
+   "chave": "058-cap09-prova-e-fundamentacao-o-juiz-nao-dec",
+   "titulo": "Prova e fundamentação: o juiz não decide só pelo laudo",
+   "tem_artigo": true
+  },
+  {
+   "n": 59,
+   "chave": "059-cap09-quem-paga-custeio-ressarcimento-e-te",
+   "titulo": "Quem paga: custeio, ressarcimento e teto de preço",
+   "tem_artigo": true
+  },
+  {
+   "n": 60,
+   "chave": "060-cap09-descumprimento-da-ordem",
+   "titulo": "Descumprimento da ordem judicial de saúde",
+   "tem_artigo": true
+  },
+  {
+   "n": 61,
+   "chave": "061-cap09-alem-do-medicamento-tratamentos-ciru",
+   "titulo": "Além do medicamento: cirurgias, leitos, filas e rede privada",
+   "tem_artigo": true
+  },
+  {
+   "n": 62,
+   "chave": "062-cap09-o-assistido-na-pratica-conta-do-valo",
+   "titulo": "O assistido na prática: conta do valor, ônus e urgência",
+   "tem_artigo": true
+  },
+  {
+   "n": 63,
+   "chave": "063-cap09-dano-consumado-a-acao-reparatoria",
+   "titulo": "Dano consumado: a ação reparatória",
+   "tem_artigo": true
+  },
+  {
+   "n": 64,
+   "chave": "064-cap10-como-ler-a-jurisprudencia-de-saude-e",
+   "titulo": "Como ler a jurisprudência de saúde: ADPF 45 e STA 175",
+   "tem_artigo": true
+  },
+  {
+   "n": 65,
+   "chave": "065-cap10-tema-500-medicamento-sem-registro-e",
+   "titulo": "Tema 500: medicamento sem registro e experimental e tema 793: solidariedade dos entes",
+   "tem_artigo": false
+  },
+  {
+   "n": 66,
+   "chave": "066-cap10-tema-698-intervencao-judicial-em-pol",
+   "titulo": "Tema 698: intervenção judicial em políticas públicas",
+   "tem_artigo": false
+  },
+  {
+   "n": 67,
+   "chave": "067-cap10-tema-1-234-competencia-custeio-e-flu",
+   "titulo": "Tema 1.234: competência, custeio e fluxos",
+   "tem_artigo": false
+  },
+  {
+   "n": 68,
+   "chave": "068-cap10-precedentes-do-stj",
+   "titulo": "Precedentes do STJ",
+   "tem_artigo": false
+  },
+  {
+   "n": 69,
+   "chave": "069-cap10-outros-precedentes-que-cercam-o-tema",
+   "titulo": "Outros precedentes que cercam o tema e linha do tempo",
+   "tem_artigo": false
+  },
+  {
+   "n": 70,
+   "chave": "070-cap10-e-se-o-juiz-mudar-de-entendimento-ca",
+   "titulo": "E se o juiz mudar de entendimento? Campo de atualização",
+   "tem_artigo": true
+  },
+  {
+   "n": 71,
+   "chave": "071-cap11-por-que-racionalizar-a-decisao-judic",
+   "titulo": "Por que racionalizar a decisão judicial em saúde",
+   "tem_artigo": true
+  },
+  {
+   "n": 72,
+   "chave": "072-cap11-natjus-nats-e-e-natjus-quem-e-quem",
+   "titulo": "NatJus, NATS e e-NatJus: quem é quem",
+   "tem_artigo": true
+  },
+  {
+   "n": 73,
+   "chave": "073-cap11-do-tema-6-ao-dever-de-consultar-o-na",
+   "titulo": "Do Tema 6 ao dever de consultar o NATJUS e medicina baseada em evidências para juristas",
+   "tem_artigo": false
+  },
+  {
+   "n": 74,
+   "chave": "074-cap11-como-ler-uma-nota-tecnica-do-natjus",
+   "titulo": "Como ler uma nota técnica do NatJus e pedir com base científica",
+   "tem_artigo": true
+  },
+  {
+   "n": 75,
+   "chave": "075-cap11-como-contestar-com-base-cientifica",
+   "titulo": "Como contestar com base científica",
+   "tem_artigo": true
+  },
+  {
+   "n": 76,
+   "chave": "076-cap11-notas-tecnicas-em-acoes-coletivas-e",
+   "titulo": "Notas técnicas em ações coletivas e na saúde suplementar",
+   "tem_artigo": true
+  },
+  {
+   "n": 77,
+   "chave": "077-cap12-onde-este-capitulo-se-encaixa-e-conc",
+   "titulo": "Saúde suplementar: conceito e abrangência (Lei 9.656, art. 1º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 78,
+   "chave": "078-cap12-a-ans-lei-9-961-2000",
+   "titulo": "A ANS e a regulação da saúde suplementar (Lei 9.961/2000)",
+   "tem_artigo": true
+  },
+  {
+   "n": 79,
+   "chave": "079-cap12-plano-referencia-e-segmentacoes-arts",
+   "titulo": "Plano-referência e segmentações dos planos (arts. 10 e 12)",
+   "tem_artigo": true
+  },
+  {
+   "n": 80,
+   "chave": "080-cap12-o-rol-da-ans-e-a-cobertura-fora-do-r",
+   "titulo": "O rol da ANS e a cobertura fora do rol",
+   "tem_artigo": false
+  },
+  {
+   "n": 81,
+   "chave": "081-cap12-carencias-urgencia-e-emergencia-pree",
+   "titulo": "Carências, urgência e emergência e doenças preexistentes",
+   "tem_artigo": true
+  },
+  {
+   "n": 82,
+   "chave": "082-cap12-o-contrato-renovacao-rescisao-reajus",
+   "titulo": "O contrato do plano: renovação, rescisão, reajuste, idade e rede",
+   "tem_artigo": true
+  },
+  {
+   "n": 83,
+   "chave": "083-cap12-ressarcimento-ao-sus-art-32-e-o-cdc",
+   "titulo": "Ressarcimento ao SUS (art. 32), o CDC e a leitura judicial do contrato",
+   "tem_artigo": true
+  },
+  {
+   "n": 84,
+   "chave": "084-cap13-as-sumulas-do-stj-sobre-planos-de-sa",
+   "titulo": "As súmulas do STJ sobre planos de saúde",
+   "tem_artigo": true
+  },
+  {
+   "n": 85,
+   "chave": "085-cap13-o-rol-da-ans-na-jurisprudencia-histo",
+   "titulo": "O rol da ANS na jurisprudência: história em quatro tempos",
+   "tem_artigo": false
+  },
+  {
+   "n": 86,
+   "chave": "086-cap13-temas-repetitivos-do-stj",
+   "titulo": "Temas repetitivos do STJ sobre planos de saúde",
+   "tem_artigo": true
+  },
+  {
+   "n": 87,
+   "chave": "087-cap13-medicamento-procedimento-e-negativa",
+   "titulo": "Medicamento, procedimento e negativa de cobertura",
+   "tem_artigo": false
+  },
+  {
+   "n": 88,
+   "chave": "088-cap13-idosos-reajustes-e-cancelamento",
+   "titulo": "Idosos, reajustes por faixa etária e cancelamento",
+   "tem_artigo": true
+  },
+  {
+   "n": 89,
+   "chave": "089-cap13-dano-moral-e-legitimidade-e-13-6-a-c",
+   "titulo": "Dano moral, legitimidade, contratos antigos e atuação no processo",
+   "tem_artigo": true
+  },
+  {
+   "n": 90,
+   "chave": "090-cap13-roteiro-de-resolucao-de-um-caso",
+   "titulo": "Roteiro de resolução de um caso de plano de saúde",
+   "tem_artigo": true
+  },
+  {
+   "n": 91,
+   "chave": "091-cap14-vigilancia-sanitaria-e-anvisa-lei-9",
+   "titulo": "Vigilância sanitária e a Anvisa (Lei 9.782/1999)",
+   "tem_artigo": true
+  },
+  {
+   "n": 92,
+   "chave": "092-cap14-biosseguranca-lei-11-105-2005",
+   "titulo": "Biossegurança e organismos geneticamente modificados (Lei 11.105/2005)",
+   "tem_artigo": true
+  },
+  {
+   "n": 93,
+   "chave": "093-cap14-transplantes-lei-9-434-1997",
+   "titulo": "Transplantes de órgãos e tecidos (Lei 9.434/1997)",
+   "tem_artigo": true
+  },
+  {
+   "n": 94,
+   "chave": "094-cap14-sangue-componentes-e-hemoderivados-l",
+   "titulo": "Sangue, componentes e hemoderivados (Lei 10.205/2001)",
+   "tem_artigo": true
+  },
+  {
+   "n": 95,
+   "chave": "095-cap14-crimes-contra-a-saude-publica-codigo",
+   "titulo": "Crimes contra a saúde pública (Código Penal, arts. 267 a 285)",
+   "tem_artigo": true
+  },
+  {
+   "n": 96,
+   "chave": "096-cap15-saude-mental-lei-10-216-2001",
+   "titulo": "Saúde mental e a Reforma Psiquiátrica (Lei 10.216/2001)",
+   "tem_artigo": true
+  },
+  {
+   "n": 97,
+   "chave": "097-cap15-pessoa-com-deficiencia-lei-13-146-20",
+   "titulo": "Pessoa com deficiência e saúde (Lei 13.146/2015)",
+   "tem_artigo": true
+  },
+  {
+   "n": 98,
+   "chave": "098-cap15-planejamento-familiar-e-esterilizaca",
+   "titulo": "Planejamento familiar e esterilização (Lei 9.263/1996)",
+   "tem_artigo": true
+  },
+  {
+   "n": 99,
+   "chave": "099-cap15-direitos-do-paciente-e-criancas-sint",
+   "titulo": "Direitos do paciente, gestantes e crianças em síntese",
+   "tem_artigo": true
+  },
+  {
+   "n": 100,
+   "chave": "100-cap16-bioetica-principios-e-fontes-e-conse",
+   "titulo": "Bioética, princípios e consentimento livre e esclarecido",
+   "tem_artigo": true
+  },
+  {
+   "n": 101,
+   "chave": "101-cap16-16-2-a-o-estatuto-dos-direitos-do-pa",
+   "titulo": "O Estatuto dos Direitos do Paciente em visão geral",
+   "tem_artigo": true
+  },
+  {
+   "n": 102,
+   "chave": "102-cap16-prontuario-sigilo-e-acesso-a-informa",
+   "titulo": "Prontuário, sigilo e acesso à informação do paciente",
+   "tem_artigo": true
+  },
+  {
+   "n": 103,
+   "chave": "103-cap16-diretivas-antecipadas-de-vontade-e-f",
+   "titulo": "Diretivas antecipadas de vontade e fim de vida",
+   "tem_artigo": true
+  },
+  {
+   "n": 104,
+   "chave": "104-cap16-reproducao-assistida-e-telemedicina",
+   "titulo": "Reprodução assistida, telemedicina e telessaúde",
+   "tem_artigo": true
+  },
+  {
+   "n": 105,
+   "chave": "105-cap16-pesquisa-com-seres-humanos",
+   "titulo": "Pesquisa com seres humanos e ética em pesquisa",
+   "tem_artigo": true
+  },
+  {
+   "n": 106,
+   "chave": "106-cap16-16-7-a-situacoes-praticas-e-conflito",
+   "titulo": "Situações práticas e conflitos de decisão do paciente",
+   "tem_artigo": true
+  },
+  {
+   "n": 107,
+   "chave": "107-cap16-mapa-do-capitulo",
+   "titulo": "Mapa do capítulo: bioética e direitos do paciente",
+   "tem_artigo": true
+  },
+  {
+   "n": 108,
+   "chave": "108-cap17-por-que-estudar-emergencias-sanitari",
+   "titulo": "Por que estudar emergências sanitárias e vocabulário essencial",
+   "tem_artigo": true
+  },
+  {
+   "n": 109,
+   "chave": "109-cap17-a-lei-13-979-2020-o-que-foi-o-que-pr",
+   "titulo": "A Lei 13.979/2020: o que previu e como acabou",
+   "tem_artigo": true
+  },
+  {
+   "n": 110,
+   "chave": "110-cap17-as-regras-permanentes-o-que-continua",
+   "titulo": "Regras permanentes de emergência sanitária que continuam valendo",
+   "tem_artigo": true
+  },
+  {
+   "n": 111,
+   "chave": "111-cap17-competencia-federativa-adi-6341-e-ad",
+   "titulo": "Competência federativa: ADI 6341 e ADPF 672",
+   "tem_artigo": false
+  },
+  {
+   "n": 112,
+   "chave": "112-cap17-vacinacao-obrigatoria-adis-6586-e-65",
+   "titulo": "Vacinação obrigatória: ADIs 6586 e 6587 e Tema 1.103",
+   "tem_artigo": true
+  },
+  {
+   "n": 113,
+   "chave": "113-cap17-os-limites-da-restricao-proporcional",
+   "titulo": "Limites da restrição sanitária: proporcionalidade e evidência",
+   "tem_artigo": true
+  },
+  {
+   "n": 114,
+   "chave": "114-cap17-o-plano-internacional",
+   "titulo": "O plano internacional das emergências: o RSI 2005",
+   "tem_artigo": true
+  },
+  {
+   "n": 115,
+   "chave": "115-cap17-jurisprudencia-essencial",
+   "titulo": "Jurisprudência essencial",
+   "tem_artigo": false
+  },
+  {
+   "n": 116,
+   "chave": "116-cap18-visao-geral-tres-esferas-um-fato",
+   "titulo": "Responsabilidade em saúde: três esferas, um mesmo fato",
+   "tem_artigo": true
+  },
+  {
+   "n": 117,
+   "chave": "117-cap18-responsabilidade-civil-do-estado-na",
+   "titulo": "Responsabilidade civil do Estado na saúde",
+   "tem_artigo": true
+  },
+  {
+   "n": 118,
+   "chave": "118-cap18-responsabilidade-civil-privada-na-sa",
+   "titulo": "Responsabilidade civil privada na saúde",
+   "tem_artigo": true
+  },
+  {
+   "n": 119,
+   "chave": "119-cap18-responsabilidade-administrativa",
+   "titulo": "Responsabilidade administrativa: infrações sanitárias (Lei 6.437/1977)",
+   "tem_artigo": true
+  },
+  {
+   "n": 120,
+   "chave": "120-cap18-responsabilidade-penal",
+   "titulo": "Responsabilidade penal na saúde",
+   "tem_artigo": true
+  },
+  {
+   "n": 121,
+   "chave": "121-cap18-improbidade-administrativa-em-contra",
+   "titulo": "Improbidade administrativa em contratações e gestão de saúde",
+   "tem_artigo": true
+  },
+  {
+   "n": 122,
+   "chave": "122-cap18-jurisprudencia-essencial",
+   "titulo": "Jurisprudência essencial sobre responsabilidade na saúde",
+   "tem_artigo": true
+  },
+  {
+   "n": 123,
+   "chave": "123-cap20-por-que-o-direito-internacional-impo",
+   "titulo": "Por que o direito internacional importa em saúde",
+   "tem_artigo": true
+  },
+  {
+   "n": 124,
+   "chave": "124-cap20-o-sistema-universal-da-onu",
+   "titulo": "O sistema universal da ONU e o direito à saúde",
+   "tem_artigo": true
+  },
+  {
+   "n": 125,
+   "chave": "125-cap20-o-sistema-interamericano",
+   "titulo": "O sistema interamericano e o Protocolo de San Salvador",
+   "tem_artigo": true
+  },
+  {
+   "n": 126,
+   "chave": "126-cap20-modelos-de-sistemas-de-saude-beverid",
+   "titulo": "Modelos de sistemas de saúde: Beveridge, Bismarck e o SUS",
+   "tem_artigo": true
+  },
+  {
+   "n": 127,
+   "chave": "127-cap20-como-usar-o-direito-internacional-em",
+   "titulo": "Como usar o direito internacional em peças, pareceres e decisões",
+   "tem_artigo": true
+  }
+ ]
+}
