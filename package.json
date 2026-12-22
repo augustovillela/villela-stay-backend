@@ -78,5 +78,12 @@
     "web-push": "^3.6.7",
     "yauzl": "^3.4.0",
     "zod": "^4.4.3"
+  },
+  "overrides": {
+    "cheerio": {
+      "parse5": "8.1.1",
+      "parse5-htmlparser2-tree-adapter": "8.0.2",
+      "parse5-parser-stream": "8.1.1"
+    }
   }
 }
