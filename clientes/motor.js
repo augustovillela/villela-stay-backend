@@ -45,6 +45,7 @@ const FORA = {
 // Produtos do grupo que a central de comunicados (ainda) não conhece.
 const EXTRAS = [
   { chave: 'uiclap', nome: 'Uiclap', emoji: '🖨️', ler: () => L.uiclap() },
+  { chave: 'scale', nome: 'Scale (parceria)', emoji: '🤝', ler: () => L.scale() },
   { chave: 'origena', nome: 'Origena', emoji: '🌳', ler: (dep) => L.origena(dep && dep.origena) },
   { chave: 'viver-de-chacara', nome: 'Viver de Chácara', emoji: '🌱', estado: 'nao_integrada',
     motivo: 'Aplicação à parte (Next.js + Supabase, outro repositório) e ainda não está no ar: não há clientes para ler.' },
@@ -133,7 +134,7 @@ async function coletar({ atualizar = false } = {}) {
   return valor;
 }
 
-const TIPOS = ['aluno', 'comprador', 'assinante'];
+const TIPOS = ['aluno', 'comprador', 'assinante', 'parceria'];
 const NATUREZAS = ['pago', 'cortesia', 'em_teste', 'compra_teste', 'gratuito', 'reembolsado', 'sem_pagamento'];
 const lista = (v) => String(v || '').split(',').map((x) => x.trim()).filter(Boolean);
 const DATA = /^\d{4}-\d{2}-\d{2}$/;

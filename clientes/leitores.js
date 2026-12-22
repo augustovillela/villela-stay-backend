@@ -88,6 +88,23 @@ function uiclap() {
   return out;
 }
 
+// ---------------- Scale: repasse da parceria (curso Claude AI na Prática) ----------------
+// Sem API: cada repasse é lançado à mão (ver scale.js). Não há aluno nem comprador aqui.
+function scale() {
+  const { repasses, atualizado_em } = require('./scale').ler();
+  const out = repasses.map((r) => linha({
+    tipo: 'parceria', nome: 'Scale Ltda', item: `${r.produto} (participação)${r.referencia ? ' · ' + r.referencia : ''}`,
+    quantidade: 1, data: r.data, status: 'paga', status_origem: 'Repasse', natureza: 'pago',
+    pagamentos: [{ em: r.data, centavos: r.centavos }], origem_id: r.id,
+    obs: 'repasse da parceria (participação do autor)',
+  }));
+  for (const l of out) l.anonimo = true;   // parceiro, não pessoa: fora da contagem de pessoas
+  out.aviso = atualizado_em
+    ? `Último repasse lançado em ${new Date(atualizado_em).toLocaleDateString('pt-BR', { timeZone: 'America/Sao_Paulo' })}.`
+    : 'Nenhum repasse lançado ainda.';
+  return out;
+}
+
 // ---------------- Livraria: um pedido = uma linha ----------------
 function livraria() {
   const db = dbDe('livraria');
@@ -413,6 +430,6 @@ async function origena(dep) {
 }
 
 module.exports = {
-  livraria, uiclap, academy, saasSimples, saasGlobal, finance, closet, music, altaVista, origena,
+  livraria, uiclap, scale, academy, saasSimples, saasGlobal, finance, closet, music, altaVista, origena,
   _int: { consultarOrigena, normalizarOrigena, statusDeConta, naturezaDeAssinatura, linha },
 };

@@ -6,6 +6,7 @@
 //   GET /staff/api/clientes       lista normalizada + totais + estado das fontes
 //   GET /staff/api/clientes.csv   a mesma seleção, em planilha
 //   POST /staff/api/clientes/uiclap   recebe o extrato da Uiclap (só grava)
+//   POST /staff/api/clientes/scale    recebe repasses da parceria com a Scale (só grava)
 //
 // Os produtos são SOMENTE LIDOS, e a lista SÓ SAI COM SESSÃO DE ADMIN. A
 // PUBLISH_KEY não lê nada aqui:
@@ -18,6 +19,7 @@
 'use strict';
 const motor = require('./motor');
 const uiclap = require('./uiclap');
+const scale = require('./scale');
 
 const R = '/staff/api/clientes';
 
@@ -65,6 +67,19 @@ function montar(app, deps = {}) {
         res.json(r);
       } catch (e) {
         res.status(e.invalido ? 400 : 500).json({ erro: e.invalido ? e.message : 'Falha ao gravar o extrato.' });
+      }
+    });
+  }
+  // Repasses da parceria com a Scale Ltda (lançados à mão). Mesma lógica: só grava.
+  if (requirePublishOrAdmin) {
+    app.post(`${R}/scale`, requirePublishOrAdmin, (req, res) => {
+      try {
+        const r = scale.importar(req.body && req.body.repasses);
+        motor._int.limparCache();
+        registrarAuditoria(req, 'clientes.scale', `${r.novos} repasse(s) novo(s) de ${r.recebidos}`);
+        res.json(r);
+      } catch (e) {
+        res.status(e.invalido ? 400 : 500).json({ erro: e.invalido ? e.message : 'Falha ao gravar o repasse.' });
       }
     });
   }

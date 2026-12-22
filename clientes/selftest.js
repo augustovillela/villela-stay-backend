@@ -539,6 +539,36 @@ async function t(nome, fn, { pularSe } = {}) {
     assert.deepEqual([g.length, g[0].vinculos, g[0].total_pago_centavos], [1, 2, 7000]);
   });
 
+  await t('Scale: repasse da parceria entra na receita, não conta pessoa nem livro; reenvio não duplica', async () => {
+    const enviar = async (repasses, h = { 'x-publish-key': process.env.PUBLISH_KEY }) => {
+      const r = await fetch(base + '/staff/api/clientes/scale', { method: 'POST', headers: { 'content-type': 'application/json', ...h }, body: JSON.stringify({ repasses }) });
+      return { status: r.status, json: await r.json() };
+    };
+    const rep = (data, valor_centavos, extra = {}) => ({ data, produto: 'Claude AI na Prática', valor_centavos, ...extra });
+    const lote = [rep('2026-12-22', 48240)];
+    const antes = await tudo();
+    assert.equal((await enviar(lote, {})).status, 401, 'sem chave nem sessão');
+    assert.equal((await enviar(lote, { cookie: 'staff_token=op' })).status, 403, 'membro');
+    assert.equal((await enviar([rep('22/12/2026', 48240)])).status, 400, 'data torta');
+    assert.equal((await enviar([rep('2026-12-22', 482.4)])).status, 400, 'valor torto');
+    assert.equal((await enviar([rep('2026-12-22', 0)])).status, 400, 'valor zero');
+    assert.equal((await enviar([rep('2026-12-22', 100), rep('2026-12-22', 100)])).status, 400, 'repetido no mesmo envio');
+    const um1 = await enviar(lote);
+    assert.deepEqual([um1.status, um1.json.novos, um1.json.total_guardado], [200, 1, 1]);
+    const dois = await enviar(lote);
+    assert.deepEqual([dois.json.novos, dois.json.total_guardado], [0, 1], 'reenvio não duplica');
+    const tres = await enviar([rep('2026-12-22', 48240, { referencia: 'segunda parcela' })]);
+    assert.deepEqual([tres.json.novos, tres.json.total_guardado], [1, 2], 'referência diferente é outro repasse');
+    const r = await tudo();
+    assert.equal(de(r, 'scale').length, 2);
+    assert.equal(r.totais.receita.pago_centavos - antes.totais.receita.pago_centavos, 2 * 48240);
+    assert.equal(r.totais.destaques.livros_vendidos, antes.totais.destaques.livros_vendidos, 'repasse não é livro vendido');
+    assert.equal(r.totais.pessoas, antes.totais.pessoas, 'parceiro não é pessoa');
+    assert.equal(de(r, 'scale')[0].tipo, 'parceria');
+    assert.equal(r.fontes.find((f) => f.chave === 'scale').estado, 'ok');
+    assert.ok((await tudo('&tipo=parceria')).clientes.every((l) => l.tipo === 'parceria'));
+  });
+
   await t('somente leitura: depois de tudo isso, nenhum banco de produto recebeu uma escrita', async () => {
     assert.equal(mudancas(), antes);
   });

@@ -12,7 +12,7 @@ const CLI = {
 };
 const cliBRL = (c) => c == null ? '—' : 'R$ ' + (Number(c) / 100).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 const cliDia = (iso) => { if (!iso) return '—'; const d = new Date(iso); return isNaN(d) ? esc(String(iso).slice(0, 10)) : d.toLocaleDateString('pt-BR'); };
-const CLI_TIPO = { aluno: 'Aluno', comprador: 'Comprador', assinante: 'Assinante' };
+const CLI_TIPO = { aluno: 'Aluno', comprador: 'Comprador', assinante: 'Assinante', parceria: 'Parceria' };
 const CLI_NAT = {
   pago: ['pago', 'st-feito'], cortesia: ['cortesia', 'st-pendente'], em_teste: ['em teste', 'st-pendente'],
   compra_teste: ['compra de teste', 'st-pendente'], gratuito: ['gratuito', ''], reembolsado: ['reembolsado', 'st-erro'],
@@ -40,7 +40,7 @@ async function renderClientes() {
        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 8px">
          <select id="cli-sistema" style="width:auto" aria-label="Sistema"><option value="">Todos os sistemas</option></select>
          <select id="cli-tipo" style="width:auto" aria-label="Tipo"><option value="">Alunos, compradores e assinantes</option>
-           <option value="aluno">Só alunos</option><option value="comprador">Só compradores</option><option value="assinante">Só assinantes</option></select>
+           <option value="aluno">Só alunos</option><option value="comprador">Só compradores</option><option value="assinante">Só assinantes</option><option value="parceria">Só parcerias</option></select>
          <select id="cli-natureza" style="width:auto" aria-label="Pagamento"><option value="">Pago ou não</option>
            ${Object.entries(CLI_NAT).map(([k, v]) => `<option value="${k}">${v[0]}</option>`).join('')}</select>
          <select id="cli-status" style="width:auto" aria-label="Status"><option value="">Qualquer status</option></select>
