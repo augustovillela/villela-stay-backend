@@ -1,0 +1,1019 @@
+{
+ "total": 169,
+ "aulas": [
+  {
+   "n": 1,
+   "chave": "001-cap01-o-que-e-o-direito-internacional-publ",
+   "titulo": "O que é o Direito Internacional Público",
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "chave": "002-cap01-natureza-do-dip-direito-de-coordenac",
+   "titulo": "Natureza do DIP: direito de coordenação",
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "chave": "003-cap01-evolucao-historica",
+   "titulo": "Evolução histórica",
+   "tem_artigo": false
+  },
+  {
+   "n": 4,
+   "chave": "004-cap01-dip-e-direito-interno-monismo-e-dual",
+   "titulo": "DIP e direito interno: monismo e dualismo",
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "chave": "005-cap01-os-grandes-debates-teoricos-e-visao",
+   "titulo": "Debates teóricos do DIP e a visão crítica terceiro-mundista (TWAIL)",
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "chave": "006-cap02-panorama-fontes-e-sujeitos-e-o-art-3",
+   "titulo": "Fontes e sujeitos do DIP e o art. 38 do Estatuto da CIJ",
+   "tem_artigo": true
+  },
+  {
+   "n": 7,
+   "chave": "007-cap02-o-costume-internacional",
+   "titulo": "O costume internacional",
+   "tem_artigo": true
+  },
+  {
+   "n": 8,
+   "chave": "008-cap02-principios-gerais-de-direito-decisoe",
+   "titulo": "Princípios gerais de direito, decisões e doutrina",
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "chave": "009-cap02-soft-law-e-deliberacoes-de-organizac",
+   "titulo": "Soft law, deliberações de organizações e o Estado como sujeito",
+   "tem_artigo": true
+  },
+  {
+   "n": 10,
+   "chave": "010-cap02-territorio-e-aquisicao-e-faixa-de-fr",
+   "titulo": "Território, aquisição, faixa de fronteira, rios e espaço aéreo",
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "chave": "011-cap02-o-art-4o-da-constituicao-e-a-jurispr",
+   "titulo": "O art. 4º da Constituição e a jurisprudência do STF",
+   "tem_artigo": true
+  },
+  {
+   "n": 12,
+   "chave": "012-cap03-personalidade-juridica-internacional",
+   "titulo": "Personalidade jurídica internacional e organizações como sujeitos",
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "chave": "013-cap03-o-individuo",
+   "titulo": "O indivíduo no direito internacional",
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "chave": "014-cap03-empresas-transnacionais",
+   "titulo": "Empresas transnacionais no direito internacional",
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "chave": "015-cap03-santa-se-estado-da-cidade-do-vatican",
+   "titulo": "Santa Sé, Estado da Cidade do Vaticano e Ordem de Malta",
+   "tem_artigo": true
+  },
+  {
+   "n": 16,
+   "chave": "016-cap03-beligerantes-insurgentes-e-movimento",
+   "titulo": "Beligerantes, insurgentes e movimentos de libertação nacional",
+   "tem_artigo": false
+  },
+  {
+   "n": 17,
+   "chave": "017-cap03-3-7-a-outros-atores-ongs-povos-human",
+   "titulo": "Outros atores: ONGs, povos, humanidade e entes subnacionais",
+   "tem_artigo": true
+  },
+  {
+   "n": 18,
+   "chave": "018-cap04-conceito-e-escopo-e-poder-de-celebra",
+   "titulo": "Conceito de tratado, poder de celebrar e plenos poderes",
+   "tem_artigo": true
+  },
+  {
+   "n": 19,
+   "chave": "019-cap04-efeitos-gerais-do-tratado-e-reservas",
+   "titulo": "Efeitos gerais do tratado e reservas",
+   "tem_artigo": true
+  },
+  {
+   "n": 20,
+   "chave": "020-cap04-vicios-do-consentimento-e-nulidade",
+   "titulo": "Vícios do consentimento e nulidade dos tratados",
+   "tem_artigo": true
+  },
+  {
+   "n": 21,
+   "chave": "021-cap04-conflito-entre-tratados-extincao-sus",
+   "titulo": "Conflito entre tratados, extinção, suspensão e denúncia",
+   "tem_artigo": false
+  },
+  {
+   "n": 22,
+   "chave": "022-cap04-incorporacao-do-poder-de-celebrar-a",
+   "titulo": "Incorporação: do poder de celebrar à vigência interna",
+   "tem_artigo": false
+  },
+  {
+   "n": 23,
+   "chave": "023-cap04-duplo-controle-e-dialogo-entre-corte",
+   "titulo": "Duplo controle, diálogo entre cortes e decisões da Corte IDH",
+   "tem_artigo": true
+  },
+  {
+   "n": 24,
+   "chave": "024-cap04-acordo-executivo-e-como-ler-e-aplica",
+   "titulo": "Acordo executivo e como aplicar tratado de direitos humanos",
+   "tem_artigo": true
+  },
+  {
+   "n": 25,
+   "chave": "025-cap05-o-roteiro-do-decreto-a-sentenca",
+   "titulo": "O roteiro: do decreto à sentença",
+   "tem_artigo": false
+  },
+  {
+   "n": 26,
+   "chave": "026-cap05-onde-encontrar-o-texto-e-interpretac",
+   "titulo": "Onde encontrar o texto e interpretação dos tratados",
+   "tem_artigo": false
+  },
+  {
+   "n": 27,
+   "chave": "027-cap05-instrumentos-que-nao-sao-tratado-e-t",
+   "titulo": "Instrumentos que não são tratado e tratados e o juiz brasileiro: os casos do STF",
+   "tem_artigo": false
+  },
+  {
+   "n": 28,
+   "chave": "028-cap05-erros-tipicos-de-aplicacao",
+   "titulo": "Erros típicos de aplicação",
+   "tem_artigo": false
+  },
+  {
+   "n": 29,
+   "chave": "029-cap06-o-que-o-capitulo-cobre-e-responsabil",
+   "titulo": "Responsabilidade internacional do Estado",
+   "tem_artigo": true
+  },
+  {
+   "n": 30,
+   "chave": "030-cap06-a-clausula-federal-e-o-papel-dos-ent",
+   "titulo": "A cláusula federal e o papel dos entes",
+   "tem_artigo": true
+  },
+  {
+   "n": 31,
+   "chave": "031-cap06-reparacao-e-suas-especies",
+   "titulo": "Reparação internacional e suas espécies",
+   "tem_artigo": true
+  },
+  {
+   "n": 32,
+   "chave": "032-cap06-cumprimento-das-decisoes-da-corte-in",
+   "titulo": "Cumprimento das decisões da Corte Interamericana",
+   "tem_artigo": true
+  },
+  {
+   "n": 33,
+   "chave": "033-cap06-sancoes-internacionais-e-responsabil",
+   "titulo": "Sanções internacionais e responsabilidade objetiva",
+   "tem_artigo": true
+  },
+  {
+   "n": 34,
+   "chave": "034-cap06-o-sistema-global-de-direitos-humanos",
+   "titulo": "O sistema global de direitos humanos",
+   "tem_artigo": true
+  },
+  {
+   "n": 35,
+   "chave": "035-cap06-a-convencao-americana-por-dentro-dir",
+   "titulo": "A Convenção Americana: direitos, artigo 26 e casos brasileiros",
+   "tem_artigo": true
+  },
+  {
+   "n": 36,
+   "chave": "036-cap06-jurisprudencia-e-decisoes-essenciais",
+   "titulo": "Jurisprudência essencial sobre tratados de direitos humanos",
+   "tem_artigo": true
+  },
+  {
+   "n": 37,
+   "chave": "037-cap07-o-que-o-capitulo-cobre-e-a-onu-orige",
+   "titulo": "A ONU: origem, finalidades e princípios",
+   "tem_artigo": true
+  },
+  {
+   "n": 38,
+   "chave": "038-cap07-os-seis-orgaos-principais-art-7",
+   "titulo": "Os seis órgãos principais da ONU (art. 7)",
+   "tem_artigo": true
+  },
+  {
+   "n": 39,
+   "chave": "039-cap07-tipos-de-deliberacao-e-sua-forca-e-a",
+   "titulo": "Tipos de deliberação da ONU e sua força",
+   "tem_artigo": true
+  },
+  {
+   "n": 40,
+   "chave": "040-cap07-poder-normativo-e-implementacao-no-b",
+   "titulo": "Poder normativo das organizações e implementação no Brasil",
+   "tem_artigo": true
+  },
+  {
+   "n": 41,
+   "chave": "041-cap07-acordo-de-sede-e-imunidade-das-organ",
+   "titulo": "Acordo de sede e imunidade das organizações",
+   "tem_artigo": true
+  },
+  {
+   "n": 42,
+   "chave": "042-cap07-a-oea-e-o-sistema-interamericano",
+   "titulo": "A OEA e o sistema interamericano",
+   "tem_artigo": true
+  },
+  {
+   "n": 43,
+   "chave": "043-cap07-a-defensoria-publica-no-sistema-inte",
+   "titulo": "A Defensoria Pública no sistema interamericano",
+   "tem_artigo": true
+  },
+  {
+   "n": 44,
+   "chave": "044-cap07-do-caso-a-prova-o-que-o-juiz-federal",
+   "titulo": "Do caso à prova: o que o juiz federal verifica",
+   "tem_artigo": true
+  },
+  {
+   "n": 45,
+   "chave": "045-cap08-por-que-este-capitulo-existe-e-class",
+   "titulo": "Classificação das organizações internacionais",
+   "tem_artigo": true
+  },
+  {
+   "n": 46,
+   "chave": "046-cap08-a-onu-e-seu-sistema-o-mapa-das-agenc",
+   "titulo": "A ONU e seu sistema: o mapa das agências",
+   "tem_artigo": true
+  },
+  {
+   "n": 47,
+   "chave": "047-cap08-foros-de-concertacao-g20-e-brics",
+   "titulo": "Foros de concertação: G20 e BRICS",
+   "tem_artigo": true
+  },
+  {
+   "n": 48,
+   "chave": "048-cap08-blocos-regionais-e-organizacoes-de-i",
+   "titulo": "Blocos regionais e organizações de integração",
+   "tem_artigo": false
+  },
+  {
+   "n": 49,
+   "chave": "049-cap08-como-a-presidencia-rotativa-e-o-acor",
+   "titulo": "Presidência rotativa e acordo de sede: como entram na prova",
+   "tem_artigo": true
+  },
+  {
+   "n": 50,
+   "chave": "050-cap08-jurisprudencia-e-decisoes-essenciais",
+   "titulo": "Jurisprudência essencial sobre organizações e Mercosul",
+   "tem_artigo": true
+  },
+  {
+   "n": 51,
+   "chave": "051-cap09-o-mapa-das-relacoes-onde-cada-coisa",
+   "titulo": "O mapa das relações: onde cada coisa é estudada",
+   "tem_artigo": false
+  },
+  {
+   "n": 52,
+   "chave": "052-cap09-sistemas-de-protecao-o-que-cada-um-d",
+   "titulo": "Sistemas de proteção: o que cada um decide",
+   "tem_artigo": true
+  },
+  {
+   "n": 53,
+   "chave": "053-cap09-direito-internacional-humanitario-co",
+   "titulo": "Direito Internacional Humanitário: conceito e fontes",
+   "tem_artigo": false
+  },
+  {
+   "n": 54,
+   "chave": "054-cap09-classificacao-dos-conflitos-armados",
+   "titulo": "Classificação dos conflitos armados e princípios do DIH",
+   "tem_artigo": true
+  },
+  {
+   "n": 55,
+   "chave": "055-cap09-dih-e-direito-internacional-dos-dire",
+   "titulo": "DIH e direitos humanos: complementaridade",
+   "tem_artigo": true
+  },
+  {
+   "n": 56,
+   "chave": "056-cap09-refugiados-deslocados-e-a-ponte-com",
+   "titulo": "Refugiados, deslocados e a ponte com a migração",
+   "tem_artigo": true
+  },
+  {
+   "n": 57,
+   "chave": "057-cap10-o-que-o-capitulo-cobre-e-solucao-pac",
+   "titulo": "Solução pacífica de controvérsias e os blocos do capítulo",
+   "tem_artigo": true
+  },
+  {
+   "n": 58,
+   "chave": "058-cap10-a-corte-internacional-de-justica",
+   "titulo": "A Corte Internacional de Justiça",
+   "tem_artigo": true
+  },
+  {
+   "n": 59,
+   "chave": "059-cap10-uso-da-forca-e-acao-coercitiva",
+   "titulo": "Uso da força e ação coercitiva",
+   "tem_artigo": true
+  },
+  {
+   "n": 60,
+   "chave": "060-cap10-imunidade-de-jurisdicao-do-estado",
+   "titulo": "Imunidade de jurisdição do Estado",
+   "tem_artigo": true
+  },
+  {
+   "n": 61,
+   "chave": "061-cap10-imunidade-de-execucao-e-relacoes-dip",
+   "titulo": "Imunidade de execução e Convenção de Viena de 1961",
+   "tem_artigo": true
+  },
+  {
+   "n": 62,
+   "chave": "062-cap10-relacoes-consulares-convencao-de-vie",
+   "titulo": "Relações consulares: Convenção de Viena de 1963",
+   "tem_artigo": true
+  },
+  {
+   "n": 63,
+   "chave": "063-cap10-resolvendo-a-prova-roteiro-e-jurispr",
+   "titulo": "Resolvendo a prova sobre imunidades: roteiro e jurisprudência",
+   "tem_artigo": true
+  },
+  {
+   "n": 64,
+   "chave": "064-cap11-por-que-ha-tantos-tribunais",
+   "titulo": "Por que há tantos tribunais internacionais",
+   "tem_artigo": true
+  },
+  {
+   "n": 65,
+   "chave": "065-cap11-corte-internacional-de-justica-cij",
+   "titulo": "Corte Internacional de Justiça (CIJ): natureza e composição",
+   "tem_artigo": true
+  },
+  {
+   "n": 66,
+   "chave": "066-cap11-tribunal-internacional-do-direito-do",
+   "titulo": "Tribunal do Direito do Mar (TIDM) e a OMC: painéis e Apelação",
+   "tem_artigo": true
+  },
+  {
+   "n": 67,
+   "chave": "067-cap11-corte-interamericana-de-direitos-hum",
+   "titulo": "Corte Interamericana de Direitos Humanos (Corte IDH)",
+   "tem_artigo": false
+  },
+  {
+   "n": 68,
+   "chave": "068-cap11-tribunal-europeu-de-direitos-humanos",
+   "titulo": "Tribunal Europeu de Direitos Humanos e Tribunal Penal Internacional",
+   "tem_artigo": true
+  },
+  {
+   "n": 69,
+   "chave": "069-cap11-arbitragem-e-a-corte-permanente-de-a",
+   "titulo": "Arbitragem e a Corte Permanente de Arbitragem (CPA) e jurisprudência essencial em ficha",
+   "tem_artigo": false
+  },
+  {
+   "n": 70,
+   "chave": "070-cap11-o-brasil-perante-as-cortes",
+   "titulo": "O Brasil perante as cortes internacionais",
+   "tem_artigo": true
+  },
+  {
+   "n": 71,
+   "chave": "071-cap12-onde-este-capitulo-se-encaixa-e-a-co",
+   "titulo": "Espaços internacionais: a Convenção de Montego Bay e a lei brasileira",
+   "tem_artigo": true
+  },
+  {
+   "n": 72,
+   "chave": "072-cap12-os-espacos-maritimos-brasileiros-lei",
+   "titulo": "Os espaços marítimos brasileiros (Lei 8.617/1993)",
+   "tem_artigo": true
+  },
+  {
+   "n": 73,
+   "chave": "073-cap12-passagem-inocente",
+   "titulo": "Passagem inocente",
+   "tem_artigo": false
+  },
+  {
+   "n": 74,
+   "chave": "074-cap12-alto-mar-liberdade-bandeira-e-pirata",
+   "titulo": "Alto-mar: liberdade, bandeira e pirataria",
+   "tem_artigo": true
+  },
+  {
+   "n": 75,
+   "chave": "075-cap12-jurisdicao-e-competencia-no-mar-e-no",
+   "titulo": "Jurisdição e competência no mar e no ar (lado brasileiro)",
+   "tem_artigo": false
+  },
+  {
+   "n": 76,
+   "chave": "076-cap12-rios-internacionais-e-responsabilida",
+   "titulo": "Rios internacionais e responsabilidade por risco: espaço e átomo",
+   "tem_artigo": true
+  },
+  {
+   "n": 77,
+   "chave": "077-cap13-por-que-o-meio-ambiente-e-tema-de-di",
+   "titulo": "Por que o meio ambiente é tema de direito internacional",
+   "tem_artigo": true
+  },
+  {
+   "n": 78,
+   "chave": "078-cap13-principios-do-direito-ambiental-inte",
+   "titulo": "Princípios do direito ambiental internacional",
+   "tem_artigo": false
+  },
+  {
+   "n": 79,
+   "chave": "079-cap13-o-regime-do-clima",
+   "titulo": "O regime internacional do clima",
+   "tem_artigo": true
+  },
+  {
+   "n": 80,
+   "chave": "080-cap13-as-conferencias-das-partes-belem-cop",
+   "titulo": "As Conferências das Partes: Belém (COP30) e Antalya (COP31)",
+   "tem_artigo": true
+  },
+  {
+   "n": 81,
+   "chave": "081-cap13-biodiversidade-ozonio-e-outros-regim",
+   "titulo": "Biodiversidade, ozônio e outros regimes e os pareceres consultivos de 2024 e 2025",
+   "tem_artigo": false
+  },
+  {
+   "n": 82,
+   "chave": "082-cap13-regimes-de-espacos-polares",
+   "titulo": "Regimes de espaços polares",
+   "tem_artigo": true
+  },
+  {
+   "n": 83,
+   "chave": "083-cap13-democracia-ambiental-o-acordo-de-esc",
+   "titulo": "Acordo de Escazú e dano transfronteiriço",
+   "tem_artigo": true
+  },
+  {
+   "n": 84,
+   "chave": "084-cap13-jurisprudencia-e-pareceres-em-ficha",
+   "titulo": "Jurisprudência e pareceres em ficha",
+   "tem_artigo": false
+  },
+  {
+   "n": 85,
+   "chave": "085-cap14-o-que-o-direito-internacional-econom",
+   "titulo": "O que estuda o Direito Internacional Econômico e Bretton Woods",
+   "tem_artigo": true
+  },
+  {
+   "n": 86,
+   "chave": "086-cap14-o-gatt-e-a-omc",
+   "titulo": "O GATT e a OMC",
+   "tem_artigo": false
+  },
+  {
+   "n": 87,
+   "chave": "087-cap14-o-sistema-de-solucao-de-controversia",
+   "titulo": "O sistema de solução de controvérsias da OMC",
+   "tem_artigo": false
+  },
+  {
+   "n": 88,
+   "chave": "088-cap14-defesa-comercial-no-brasil",
+   "titulo": "Defesa comercial no Brasil",
+   "tem_artigo": false
+  },
+  {
+   "n": 89,
+   "chave": "089-cap14-integracao-regional-especies-e-merco",
+   "titulo": "Integração regional: espécies e Mercosul",
+   "tem_artigo": true
+  },
+  {
+   "n": 90,
+   "chave": "090-cap14-direito-comunitario-x-integracao-int",
+   "titulo": "Direito comunitário e integração intergovernamental",
+   "tem_artigo": true
+  },
+  {
+   "n": 91,
+   "chave": "091-cap14-angulo-tributario-ctn-art-98",
+   "titulo": "Ângulo tributário: CTN, art. 98",
+   "tem_artigo": false
+  },
+  {
+   "n": 92,
+   "chave": "092-cap14-jurisprudencia-essencial",
+   "titulo": "Jurisprudência essencial",
+   "tem_artigo": false
+  },
+  {
+   "n": 93,
+   "chave": "093-cap15-duas-ideias-de-regionalismo-e-protec",
+   "titulo": "Duas ideias de regionalismo e proteção internacional de investimentos",
+   "tem_artigo": true
+  },
+  {
+   "n": 94,
+   "chave": "094-cap15-arbitragem-investidor-estado-e-o-cia",
+   "titulo": "Arbitragem investidor-Estado e o CIADI",
+   "tem_artigo": true
+  },
+  {
+   "n": 95,
+   "chave": "095-cap15-o-modelo-brasileiro-o-acfi",
+   "titulo": "O modelo brasileiro de investimentos: o ACFI",
+   "tem_artigo": true
+  },
+  {
+   "n": 96,
+   "chave": "096-cap15-o-mercosul-no-regionalismo-o-que-ha",
+   "titulo": "O Mercosul no regionalismo: o que há de investimentos",
+   "tem_artigo": false
+  },
+  {
+   "n": 97,
+   "chave": "097-cap15-direito-da-integracao-e-o-tribunal-p",
+   "titulo": "Direito da integração e o Tribunal Permanente de Revisão",
+   "tem_artigo": true
+  },
+  {
+   "n": 98,
+   "chave": "098-cap15-15-7-a-vias-de-protecao-do-investido",
+   "titulo": "Vias de proteção do investidor: um mapa comparativo",
+   "tem_artigo": true
+  },
+  {
+   "n": 99,
+   "chave": "099-cap15-jurisprudencia-em-ficha",
+   "titulo": "Jurisprudência em ficha",
+   "tem_artigo": false
+  },
+  {
+   "n": 100,
+   "chave": "100-cap16-o-que-e-o-direito-internacional-pena",
+   "titulo": "O que é o direito internacional penal",
+   "tem_artigo": true
+  },
+  {
+   "n": 101,
+   "chave": "101-cap16-o-tpi-e-a-constituicao-brasileira",
+   "titulo": "O Tribunal Penal Internacional e a Constituição brasileira",
+   "tem_artigo": true
+  },
+  {
+   "n": 102,
+   "chave": "102-cap16-complementaridade-art-17-e-ne-bis-in",
+   "titulo": "Complementaridade (art. 17) e ne bis in idem (art. 20)",
+   "tem_artigo": true
+  },
+  {
+   "n": 103,
+   "chave": "103-cap16-principios-do-estatuto-de-roma",
+   "titulo": "Princípios do Estatuto de Roma",
+   "tem_artigo": true
+  },
+  {
+   "n": 104,
+   "chave": "104-cap16-jus-cogens-e-direito-penal-e-os-crim",
+   "titulo": "*Jus cogens* e direito penal e os crimes da competência do TPI",
+   "tem_artigo": false
+  },
+  {
+   "n": 105,
+   "chave": "105-cap16-procedimento-penas-e-execucao-e-coop",
+   "titulo": "Procedimento e penas no TPI e a entrega que não é extradição",
+   "tem_artigo": true
+  },
+  {
+   "n": 106,
+   "chave": "106-cap16-protecao-penal-dos-direitos-humanos",
+   "titulo": "Proteção penal dos direitos humanos: mandados de criminalização",
+   "tem_artigo": true
+  },
+  {
+   "n": 107,
+   "chave": "107-cap16-competencia-interna-justica-federal",
+   "titulo": "Competência interna: Justiça Federal e deslocamento",
+   "tem_artigo": true
+  },
+  {
+   "n": 108,
+   "chave": "108-cap17-linha-do-tempo-dos-tribunais-penais",
+   "titulo": "Linha do tempo dos tribunais penais internacionais",
+   "tem_artigo": true
+  },
+  {
+   "n": 109,
+   "chave": "109-cap17-o-crime-de-agressao-e-as-emendas-de",
+   "titulo": "O crime de agressão e as emendas de Campala",
+   "tem_artigo": true
+  },
+  {
+   "n": 110,
+   "chave": "110-cap17-extradicao-passiva",
+   "titulo": "Extradição passiva",
+   "tem_artigo": true
+  },
+  {
+   "n": 111,
+   "chave": "111-cap17-transferencia-de-execucao-da-pena-e",
+   "titulo": "Transferência de execução da pena e de pessoa condenada",
+   "tem_artigo": true
+  },
+  {
+   "n": 112,
+   "chave": "112-cap17-entrega-ao-tpi-e-extradicao-pontos-d",
+   "titulo": "Entrega ao TPI e extradição: pontos de contato",
+   "tem_artigo": true
+  },
+  {
+   "n": 113,
+   "chave": "113-cap18-o-que-e-o-direito-internacional-priv",
+   "titulo": "O que é o Direito Internacional Privado",
+   "tem_artigo": true
+  },
+  {
+   "n": 114,
+   "chave": "114-cap18-metodos-do-dipr-e-as-conexoes-da-lin",
+   "titulo": "Métodos do DIPr e as conexões da LINDB",
+   "tem_artigo": true
+  },
+  {
+   "n": 115,
+   "chave": "115-cap18-qualificacao-e-reenvio-art-16",
+   "titulo": "Qualificação e reenvio (art. 16)",
+   "tem_artigo": true
+  },
+  {
+   "n": 116,
+   "chave": "116-cap18-prova-e-aplicacao-do-direito-estrang",
+   "titulo": "Prova e aplicação do direito estrangeiro",
+   "tem_artigo": true
+  },
+  {
+   "n": 117,
+   "chave": "117-cap18-principio-do-favorecimento-e-direito",
+   "titulo": "Favorecimento, direitos humanos e a LINDB como norma sobre normas",
+   "tem_artigo": true
+  },
+  {
+   "n": 118,
+   "chave": "118-cap19-por-que-estudar-os-metodos-e-da-anti",
+   "titulo": "Por que estudar os métodos do DIPr: da Antiguidade ao estatutarismo",
+   "tem_artigo": true
+  },
+  {
+   "n": 119,
+   "chave": "119-cap19-savigny-a-relacao-juridica-e-sua-sed",
+   "titulo": "Savigny e a sede da relação jurídica; Mancini e a nacionalidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 120,
+   "chave": "120-cap19-story-a-escola-anglo-americana-e-a-c",
+   "titulo": "Story, a escola anglo-americana e a crítica ao método tradicional",
+   "tem_artigo": true
+  },
+  {
+   "n": 121,
+   "chave": "121-cap19-a-escola-moderna-e-a-pluralidade-de",
+   "titulo": "A Escola Moderna e a pluralidade de métodos do DIPr",
+   "tem_artigo": true
+  },
+  {
+   "n": 122,
+   "chave": "122-cap19-autonomia-da-vontade-lex-mercatoria",
+   "titulo": "Autonomia da vontade, lex mercatoria e arbitragem",
+   "tem_artigo": true
+  },
+  {
+   "n": 123,
+   "chave": "123-cap19-a-conferencia-da-haia-de-direito-int",
+   "titulo": "A Conferência da Haia de Direito Internacional Privado (HCCH)",
+   "tem_artigo": true
+  },
+  {
+   "n": 124,
+   "chave": "124-cap19-as-cidip-e-a-oea-e-o-codigo-de-busta",
+   "titulo": "As CIDIP e a OEA e o Código de Bustamante",
+   "tem_artigo": false
+  },
+  {
+   "n": 125,
+   "chave": "125-cap19-a-lindb-e-as-propostas-de-reforma",
+   "titulo": "A LINDB e as propostas de reforma",
+   "tem_artigo": true
+  },
+  {
+   "n": 126,
+   "chave": "126-cap20-onde-este-capitulo-se-encaixa",
+   "titulo": "DIPr de direito público: a pessoa e o Estado",
+   "tem_artigo": true
+  },
+  {
+   "n": 127,
+   "chave": "127-cap20-conceitos-basicos-e-brasileiros-nato",
+   "titulo": "Nacionalidade e brasileiros natos (CF, art. 12, I)",
+   "tem_artigo": true
+  },
+  {
+   "n": 128,
+   "chave": "128-cap20-brasileiros-naturalizados-cf-art-12",
+   "titulo": "Brasileiros naturalizados (CF, art. 12, II) e a Lei de Migração",
+   "tem_artigo": true
+  },
+  {
+   "n": 129,
+   "chave": "129-cap20-perda-da-nacionalidade-cf-art-12-4o",
+   "titulo": "Perda da nacionalidade (CF, art. 12, § 4º, com a EC 131/2023)",
+   "tem_artigo": true
+  },
+  {
+   "n": 130,
+   "chave": "130-cap20-apatridia-e-protecao-do-apatrida",
+   "titulo": "Apatridia e proteção do apátrida",
+   "tem_artigo": true
+  },
+  {
+   "n": 131,
+   "chave": "131-cap20-entrada-vistos-e-permanencia",
+   "titulo": "Entrada, vistos e permanência de estrangeiros",
+   "tem_artigo": true
+  },
+  {
+   "n": 132,
+   "chave": "132-cap20-saida-compulsoria-repatriacao-deport",
+   "titulo": "Saída compulsória: repatriação, deportação e expulsão",
+   "tem_artigo": true
+  },
+  {
+   "n": 133,
+   "chave": "133-cap20-asilo-politico-e-refugio-lei-9-474-1",
+   "titulo": "Asilo político e refúgio (Lei 9.474/1997)",
+   "tem_artigo": true
+  },
+  {
+   "n": 134,
+   "chave": "134-cap20-o-principio-da-nao-devolucao-non-ref",
+   "titulo": "O princípio da não devolução (non-refoulement)",
+   "tem_artigo": true
+  },
+  {
+   "n": 135,
+   "chave": "135-cap20-jurisprudencia-essencial-em-ficha",
+   "titulo": "Jurisprudência essencial sobre nacionalidade e migração",
+   "tem_artigo": true
+  },
+  {
+   "n": 136,
+   "chave": "136-cap21-onde-este-capitulo-se-encaixa-e-auxi",
+   "titulo": "Cooperação jurídica e auxílio direto (CPC, arts. 28 a 34)",
+   "tem_artigo": true
+  },
+  {
+   "n": 137,
+   "chave": "137-cap21-carta-rogatoria",
+   "titulo": "Carta rogatória",
+   "tem_artigo": true
+  },
+  {
+   "n": 138,
+   "chave": "138-cap21-homologacao-de-decisao-estrangeira-c",
+   "titulo": "Homologação de decisão estrangeira (CPC, arts. 960 a 965)",
+   "tem_artigo": true
+  },
+  {
+   "n": 139,
+   "chave": "139-cap21-sentenca-arbitral-estrangeira-lei-9",
+   "titulo": "Sentença arbitral estrangeira (Lei 9.307/1996, arts. 34 a 40)",
+   "tem_artigo": true
+  },
+  {
+   "n": 140,
+   "chave": "140-cap21-prova-no-exterior-e-comunicacao-dos",
+   "titulo": "Prova no exterior e comunicação dos atos",
+   "tem_artigo": true
+  },
+  {
+   "n": 141,
+   "chave": "141-cap21-cooperacao-penal-pela-otica-da-defes",
+   "titulo": "Cooperação penal pela ótica da defesa: extradição e transferência",
+   "tem_artigo": true
+  },
+  {
+   "n": 142,
+   "chave": "142-cap21-jurisprudencia-essencial-em-ficha-e",
+   "titulo": "Homologação de sentença estrangeira: jurisprudência e roteiro",
+   "tem_artigo": true
+  },
+  {
+   "n": 143,
+   "chave": "143-cap22-onde-este-capitulo-se-encaixa-e-tres",
+   "titulo": "Competência internacional: três jurisdições e um limite",
+   "tem_artigo": true
+  },
+  {
+   "n": 144,
+   "chave": "144-cap22-competencia-concorrente-cpc-arts-21",
+   "titulo": "Competência internacional concorrente (CPC, arts. 21 e 22)",
+   "tem_artigo": true
+  },
+  {
+   "n": 145,
+   "chave": "145-cap22-competencia-exclusiva-art-23-e-acao",
+   "titulo": "Competência exclusiva (art. 23), ação no exterior e cláusula de foro",
+   "tem_artigo": true
+  },
+  {
+   "n": 146,
+   "chave": "146-cap22-da-jurisdicao-a-lei-aplicavel-intern",
+   "titulo": "Da jurisdição à lei aplicável: internet, dados e concorrência",
+   "tem_artigo": true
+  },
+  {
+   "n": 147,
+   "chave": "147-cap22-jurisdicao-penal-em-resumo-codigo-pe",
+   "titulo": "Jurisdição penal em resumo (Código Penal, arts. 5º a 8º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 148,
+   "chave": "148-cap22-jurisdicao-acao-e-pressupostos-o-qua",
+   "titulo": "Jurisdição, ação e pressupostos: o quadro do processo civil",
+   "tem_artigo": true
+  },
+  {
+   "n": 149,
+   "chave": "149-cap22-jurisprudencia-essencial-em-ficha-e",
+   "titulo": "Competência internacional: jurisprudência essencial e roteiro",
+   "tem_artigo": true
+  },
+  {
+   "n": 150,
+   "chave": "150-cap23-onde-este-capitulo-se-encaixa-e-a-co",
+   "titulo": "Contratos internacionais e a conexão do art. 9º da LINDB",
+   "tem_artigo": true
+  },
+  {
+   "n": 151,
+   "chave": "151-cap23-tratados-codigo-de-bustamante-e-dire",
+   "titulo": "Código de Bustamante e direito uniforme",
+   "tem_artigo": true
+  },
+  {
+   "n": 152,
+   "chave": "152-cap23-limites-a-autonomia-e-a-lei-estrange",
+   "titulo": "Limites à autonomia da vontade e à lei estrangeira",
+   "tem_artigo": true
+  },
+  {
+   "n": 153,
+   "chave": "153-cap23-clausula-de-foro-convencao-de-arbitr",
+   "titulo": "Cláusula de foro, convenção de arbitragem e como alegá-las",
+   "tem_artigo": true
+  },
+  {
+   "n": 154,
+   "chave": "154-cap23-arbitragem-com-a-administracao-publi",
+   "titulo": "Arbitragem com a Administração Pública e casos clássicos",
+   "tem_artigo": true
+  },
+  {
+   "n": 155,
+   "chave": "155-cap23-como-resolver-e-jurisprudencia-e-ori",
+   "titulo": "Contratos internacionais: como resolver, jurisprudência e orientações",
+   "tem_artigo": true
+  },
+  {
+   "n": 156,
+   "chave": "156-cap24-onde-este-capitulo-se-encaixa-e-fami",
+   "titulo": "Família no DIPr: a regra do domicílio (LINDB, art. 7º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 157,
+   "chave": "157-cap24-sucessoes-lindb-art-10-cpc-art-23-ii",
+   "titulo": "Sucessões no DIPr (LINDB, art. 10; CPC, art. 23, II)",
+   "tem_artigo": true
+  },
+  {
+   "n": 158,
+   "chave": "158-cap24-alimentos-com-estraneidade",
+   "titulo": "Alimentos com estraneidade",
+   "tem_artigo": false
+  },
+  {
+   "n": 159,
+   "chave": "159-cap24-sequestro-internacional-de-criancas",
+   "titulo": "Sequestro internacional de crianças (Convenção da Haia de 1980)",
+   "tem_artigo": true
+  },
+  {
+   "n": 160,
+   "chave": "160-cap24-adocao-internacional-convencao-da-ha",
+   "titulo": "Adoção internacional (Convenção da Haia de 1993 e ECA)",
+   "tem_artigo": true
+  },
+  {
+   "n": 161,
+   "chave": "161-cap24-consumo-com-estraneidade-e-jurisprud",
+   "titulo": "Consumo com estraneidade e jurisprudência",
+   "tem_artigo": true
+  },
+  {
+   "n": 162,
+   "chave": "162-cap24-como-resolver",
+   "titulo": "Família e sucessões no DIPr: como resolver",
+   "tem_artigo": true
+  },
+  {
+   "n": 163,
+   "chave": "163-cap25-como-pensar-um-problema-de-dipr-fora",
+   "titulo": "Como pensar um problema de DIPr fora do comum; multinacionais",
+   "tem_artigo": true
+  },
+  {
+   "n": 164,
+   "chave": "164-cap25-falencia-e-insolvencia-transnacional",
+   "titulo": "Falência e insolvência transnacional",
+   "tem_artigo": true
+  },
+  {
+   "n": 165,
+   "chave": "165-cap25-propriedade-intelectual-internaciona",
+   "titulo": "Propriedade intelectual internacional",
+   "tem_artigo": true
+  },
+  {
+   "n": 166,
+   "chave": "166-cap25-direito-do-trabalho-internacional",
+   "titulo": "Direito do trabalho internacional",
+   "tem_artigo": true
+  },
+  {
+   "n": 167,
+   "chave": "167-cap25-bens-e-conexao-real-e-internet-e-pro",
+   "titulo": "Bens e conexão real; internet e proteção de dados pessoais",
+   "tem_artigo": true
+  },
+  {
+   "n": 168,
+   "chave": "168-cap25-trusts",
+   "titulo": "Trusts no direito internacional privado",
+   "tem_artigo": true
+  },
+  {
+   "n": 169,
+   "chave": "169-cap25-jurisprudencia-e-orientacoes-em-fich",
+   "titulo": "Jurisprudência e orientações sobre DIPr",
+   "tem_artigo": true
+  }
+ ]
+}
