@@ -1,0 +1,1091 @@
+{
+ "total": 181,
+ "aulas": [
+  {
+   "n": 1,
+   "chave": "001-cap01-caso-de-abertura-autoral",
+   "titulo": "Marta e a tecelã inglesa: por que existe o Direito do Trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "chave": "002-cap01-a-revolucao-industrial-e-a-questao-s",
+   "titulo": "A Revolução Industrial e a questão social",
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "chave": "003-cap01-as-quatro-forcas-que-construiram-o-r",
+   "titulo": "As quatro forças que construíram o Direito do Trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 4,
+   "chave": "004-cap01-o-constitucionalismo-social-e-a-inte",
+   "titulo": "O constitucionalismo social e a internacionalização",
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "chave": "005-cap01-a-formacao-do-direito-do-trabalho-no",
+   "titulo": "A formação do Direito do Trabalho no Brasil",
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "chave": "006-cap01-do-final-do-seculo-xx-a-reforma-de-2",
+   "titulo": "Do final do século XX à Reforma de 2017",
+   "tem_artigo": false
+  },
+  {
+   "n": 7,
+   "chave": "007-cap01-o-ramo-hoje-plataformas-pejotizacao",
+   "titulo": "O ramo hoje: plataformas, pejotização e jornada",
+   "tem_artigo": true
+  },
+  {
+   "n": 8,
+   "chave": "008-cap01-linha-do-tempo",
+   "titulo": "Linha do tempo",
+   "tem_artigo": false
+  },
+  {
+   "n": 9,
+   "chave": "009-cap02-caso-de-abertura-autoral-e-conceito",
+   "titulo": "Conceito, função e características: o engenheiro Henrique no exterior",
+   "tem_artigo": true
+  },
+  {
+   "n": 10,
+   "chave": "010-cap02-divisao-natureza-juridica-e-autonomi",
+   "titulo": "Divisão, natureza jurídica e autonomia do Direito do Trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "chave": "011-cap02-a-constitucionalizacao-do-ramo-e-hie",
+   "titulo": "A constitucionalização do ramo e hierarquia e conflito de normas",
+   "tem_artigo": false
+  },
+  {
+   "n": 12,
+   "chave": "012-cap02-interpretacao-integracao-e-equidade",
+   "titulo": "Interpretação, integração e equidade no Direito do Trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "chave": "013-cap02-eficacia-das-normas-trabalhistas-no",
+   "titulo": "Eficácia das normas trabalhistas no tempo",
+   "tem_artigo": false
+  },
+  {
+   "n": 14,
+   "chave": "014-cap02-eficacia-no-espaco",
+   "titulo": "Eficácia da lei trabalhista no espaço",
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "chave": "015-cap03-caso-de-abertura-autoral-e-principio",
+   "titulo": "Princípio e regra: o caso da quitação geral de Bruna",
+   "tem_artigo": true
+  },
+  {
+   "n": 16,
+   "chave": "016-cap03-os-principios-do-direito-do-trabalho",
+   "titulo": "Os princípios do Direito do Trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 17,
+   "chave": "017-cap03-a-constituicao-de-1988-e-o-direito-d",
+   "titulo": "A Constituição de 1988 e o Direito do Trabalho",
+   "tem_artigo": false
+  },
+  {
+   "n": 18,
+   "chave": "018-cap03-flexibilizacao-desregulamentacao-e-p",
+   "titulo": "Flexibilização, desregulamentação e precarização",
+   "tem_artigo": true
+  },
+  {
+   "n": 19,
+   "chave": "019-cap03-liberdade-de-trabalho-direito-ao-tra",
+   "titulo": "Liberdade de trabalho, direito ao trabalho e direito de trabalhar",
+   "tem_artigo": true
+  },
+  {
+   "n": 20,
+   "chave": "020-cap03-os-instrumentos-de-quitacao-criados",
+   "titulo": "Os instrumentos de quitação criados ou reforçados pela Reforma",
+   "tem_artigo": false
+  },
+  {
+   "n": 21,
+   "chave": "021-cap03-comissoes-de-conciliacao-previa-clt",
+   "titulo": "Comissões de Conciliação Prévia (CLT, arts. 625-A a 625-H)",
+   "tem_artigo": true
+  },
+  {
+   "n": 22,
+   "chave": "022-cap04-caso-de-abertura-autoral-e-relacao-d",
+   "titulo": "Relação de trabalho e relação de emprego: o caso de Vitória",
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "chave": "023-cap04-elementos-da-relacao-de-emprego",
+   "titulo": "Elementos da relação de emprego (CLT, art. 3º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 24,
+   "chave": "024-cap04-o-empregado-e-suas-figuras-especiais",
+   "titulo": "O empregado e suas figuras especiais",
+   "tem_artigo": false
+  },
+  {
+   "n": 25,
+   "chave": "025-cap04-outras-relacoes-de-trabalho",
+   "titulo": "Outras relações de trabalho",
+   "tem_artigo": false
+  },
+  {
+   "n": 26,
+   "chave": "026-cap04-trabalho-em-plataformas-digitais",
+   "titulo": "Trabalho em plataformas digitais",
+   "tem_artigo": false
+  },
+  {
+   "n": 27,
+   "chave": "027-cap04-fraudes-a-relacao-de-emprego-e-natur",
+   "titulo": "Fraudes à relação de emprego e modalidades do contrato",
+   "tem_artigo": true
+  },
+  {
+   "n": 28,
+   "chave": "028-cap05-caso-de-abertura-e-o-empregador",
+   "titulo": "Caso de abertura e o empregador",
+   "tem_artigo": false
+  },
+  {
+   "n": 29,
+   "chave": "029-cap05-grupo-economico",
+   "titulo": "Grupo econômico",
+   "tem_artigo": false
+  },
+  {
+   "n": 30,
+   "chave": "030-cap05-sucessao-de-empregadores",
+   "titulo": "Sucessão de empregadores",
+   "tem_artigo": true
+  },
+  {
+   "n": 31,
+   "chave": "031-cap05-subempreitada-e-dono-da-obra-e-terce",
+   "titulo": "Subempreitada e dono da obra e terceirização",
+   "tem_artigo": false
+  },
+  {
+   "n": 32,
+   "chave": "032-cap05-trabalho-temporario",
+   "titulo": "Trabalho temporário",
+   "tem_artigo": true
+  },
+  {
+   "n": 33,
+   "chave": "033-cap05-cadeias-produtivas-e-devida-diligenc",
+   "titulo": "Cadeias produtivas, devida diligência e cooperativas de trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 34,
+   "chave": "034-cap06-caso-de-abertura-e-panorama-por-que",
+   "titulo": "Novas formas de contratação: o caso de Beatriz",
+   "tem_artigo": true
+  },
+  {
+   "n": 35,
+   "chave": "035-cap06-o-autonomo-clt-art-442-b",
+   "titulo": "O autônomo (CLT, art. 442-B)",
+   "tem_artigo": true
+  },
+  {
+   "n": 36,
+   "chave": "036-cap06-contrato-de-trabalho-intermitente-ar",
+   "titulo": "Contrato de trabalho intermitente (art. 452-A)",
+   "tem_artigo": true
+  },
+  {
+   "n": 37,
+   "chave": "037-cap06-tempo-parcial-e-empregado-hipersufic",
+   "titulo": "Tempo parcial e empregado hipersuficiente",
+   "tem_artigo": true
+  },
+  {
+   "n": 38,
+   "chave": "038-cap06-terceirizacao-e-outras-divisoes-do-t",
+   "titulo": "Terceirização e outras divisões do trabalho: o que o STF validou",
+   "tem_artigo": false
+  },
+  {
+   "n": 39,
+   "chave": "039-cap06-pejotizacao",
+   "titulo": "Pejotização",
+   "tem_artigo": false
+  },
+  {
+   "n": 40,
+   "chave": "040-cap06-trabalhadores-de-plataformas-digitai",
+   "titulo": "Trabalhadores de plataformas digitais",
+   "tem_artigo": false
+  },
+  {
+   "n": 41,
+   "chave": "041-cap07-caso-de-abertura-e-regimes-de-pessoa",
+   "titulo": "Regimes de pessoal no setor público: o caso de Vale Alto",
+   "tem_artigo": true
+  },
+  {
+   "n": 42,
+   "chave": "042-cap07-empregado-publico-regime-da-clt-com",
+   "titulo": "Empregado público: a CLT com os limites do direito público",
+   "tem_artigo": true
+  },
+  {
+   "n": 43,
+   "chave": "043-cap07-concurso-publico-contrato-nulo-e-sum",
+   "titulo": "Concurso público, contrato nulo e a Súmula 363",
+   "tem_artigo": true
+  },
+  {
+   "n": 44,
+   "chave": "044-cap07-estabilidade-servidor-empregado-publ",
+   "titulo": "Estabilidade: servidor, empregado público e empregado de estatal",
+   "tem_artigo": true
+  },
+  {
+   "n": 45,
+   "chave": "045-cap07-regime-juridico-unico-e-a-adi-2135-e",
+   "titulo": "Regime jurídico único, a ADI 2135 e a contratação temporária",
+   "tem_artigo": true
+  },
+  {
+   "n": 46,
+   "chave": "046-cap07-competencia-da-justica-do-trabalho-e",
+   "titulo": "Competência da Justiça do Trabalho e a Administração",
+   "tem_artigo": true
+  },
+  {
+   "n": 47,
+   "chave": "047-cap08-caso-de-abertura-e-conceito-caracter",
+   "titulo": "Contrato de experiência e prorrogação: o caso de Marina",
+   "tem_artigo": true
+  },
+  {
+   "n": 48,
+   "chave": "048-cap08-prova-do-contrato-e-modalidades-do-c",
+   "titulo": "Prova do contrato e modalidades do contrato de trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 49,
+   "chave": "049-cap08-contratos-afins-e-pre-contratacao-e",
+   "titulo": "Contratos afins, pré-contratação e invalidade do contrato",
+   "tem_artigo": true
+  },
+  {
+   "n": 50,
+   "chave": "050-cap08-poderes-do-empregador-e-seus-limites",
+   "titulo": "Poderes do empregador e seus limites",
+   "tem_artigo": true
+  },
+  {
+   "n": 51,
+   "chave": "051-cap08-teletrabalho-clt-arts-62-iii-e-75-a",
+   "titulo": "Teletrabalho (CLT, arts. 62, III, e 75-A a 75-F)",
+   "tem_artigo": true
+  },
+  {
+   "n": 52,
+   "chave": "052-cap08-poder-digital-protecao-de-dados-e-de",
+   "titulo": "Poder digital, proteção de dados e desconexão",
+   "tem_artigo": true
+  },
+  {
+   "n": 53,
+   "chave": "053-cap09-caso-de-abertura-e-mapa-do-capitulo",
+   "titulo": "Caso de abertura e mapa do capítulo e regra de leitura e empregado doméstico (LC 150/2015)",
+   "tem_artigo": false
+  },
+  {
+   "n": 54,
+   "chave": "054-cap09-empregado-rural-lei-5-889-1973",
+   "titulo": "Empregado rural (Lei 5.889/1973)",
+   "tem_artigo": true
+  },
+  {
+   "n": 55,
+   "chave": "055-cap09-trabalhador-avulso",
+   "titulo": "Trabalhador avulso",
+   "tem_artigo": true
+  },
+  {
+   "n": 56,
+   "chave": "056-cap09-trabalho-aquaviario",
+   "titulo": "Trabalho aquaviário",
+   "tem_artigo": true
+  },
+  {
+   "n": 57,
+   "chave": "057-cap09-motorista-profissional-clt-arts-235",
+   "titulo": "Motorista profissional (CLT, arts. 235-A a 235-H; Lei 13.103/2015)",
+   "tem_artigo": false
+  },
+  {
+   "n": 58,
+   "chave": "058-cap09-bancario-bombeiro-civil-atleta-jorna",
+   "titulo": "Bancário, bombeiro civil, atleta, jornalista e outras categorias",
+   "tem_artigo": false
+  },
+  {
+   "n": 59,
+   "chave": "059-cap09-trabalho-do-preso",
+   "titulo": "Trabalho do preso",
+   "tem_artigo": true
+  },
+  {
+   "n": 60,
+   "chave": "060-cap09-o-sistema-interamericano-e-os-direit",
+   "titulo": "O Sistema Interamericano e os direitos do trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 61,
+   "chave": "061-cap10-caso-de-abertura-e-conceitos-fundame",
+   "titulo": "Caso de abertura e conceitos fundamentais",
+   "tem_artigo": false
+  },
+  {
+   "n": 62,
+   "chave": "062-cap10-limites-constitucionais-e-a-ec-141-2",
+   "titulo": "Limites constitucionais e a EC 141/2026",
+   "tem_artigo": false
+  },
+  {
+   "n": 63,
+   "chave": "063-cap10-horas-extras-compensacao-e-banco-de",
+   "titulo": "Horas extras, compensação e banco de horas",
+   "tem_artigo": false
+  },
+  {
+   "n": 64,
+   "chave": "064-cap10-trabalho-noturno-art-73",
+   "titulo": "Trabalho noturno (art. 73)",
+   "tem_artigo": true
+  },
+  {
+   "n": 65,
+   "chave": "065-cap10-controle-de-jornada-art-74-e-emprega",
+   "titulo": "Controle de jornada (art. 74) e empregados excluídos (art. 62)",
+   "tem_artigo": true
+  },
+  {
+   "n": 66,
+   "chave": "066-cap10-salario-hora-e-divisores-arts-64-e-6",
+   "titulo": "Salário-hora e divisores (arts. 64 e 65) e jornadas especiais e tempo parcial",
+   "tem_artigo": false
+  },
+  {
+   "n": 67,
+   "chave": "067-cap10-negociacao-coletiva-sobre-jornada-o",
+   "titulo": "Negociação coletiva sobre jornada: o que pode e o que não pode",
+   "tem_artigo": false
+  },
+  {
+   "n": 68,
+   "chave": "068-cap11-caso-de-abertura-e-fundamento-e-tipo",
+   "titulo": "Caso de abertura e fundamento e tipos de descanso",
+   "tem_artigo": false
+  },
+  {
+   "n": 69,
+   "chave": "069-cap11-intervalo-intrajornada-art-71",
+   "titulo": "Intervalo intrajornada (art. 71)",
+   "tem_artigo": false
+  },
+  {
+   "n": 70,
+   "chave": "070-cap11-intervalo-interjornada-art-66-e-repo",
+   "titulo": "Intervalo interjornada (art. 66) e repouso semanal remunerado e a EC 141/2026",
+   "tem_artigo": false
+  },
+  {
+   "n": 71,
+   "chave": "071-cap11-feriados-e-ferias-anuais-clt-arts-12",
+   "titulo": "Feriados e férias anuais (CLT, arts. 129 a 153)",
+   "tem_artigo": true
+  },
+  {
+   "n": 72,
+   "chave": "072-cap12-caso-de-abertura-e-conceitos-salario",
+   "titulo": "Salário, remuneração e gorjeta: o caso de Beatriz e Carlos",
+   "tem_artigo": true
+  },
+  {
+   "n": 73,
+   "chave": "073-cap12-integracao-art-457-e-a-reforma-traba",
+   "titulo": "Integração do salário: o art. 457 e a Reforma Trabalhista",
+   "tem_artigo": true
+  },
+  {
+   "n": 74,
+   "chave": "074-cap12-salario-minimo-piso-e-proporcionalid",
+   "titulo": "Salário mínimo, piso, proporcionalidade e adicionais",
+   "tem_artigo": true
+  },
+  {
+   "n": 75,
+   "chave": "075-cap12-utilidades-salario-in-natura-art-458",
+   "titulo": "Utilidades: o salário in natura (art. 458)",
+   "tem_artigo": true
+  },
+  {
+   "n": 76,
+   "chave": "076-cap12-comissoes-percentagens-gratificacoes",
+   "titulo": "Comissões, percentagens, gratificações e prêmios",
+   "tem_artigo": false
+  },
+  {
+   "n": 77,
+   "chave": "077-cap12-equiparacao-e-isonomia-salarial",
+   "titulo": "Equiparação e isonomia salarial",
+   "tem_artigo": false
+  },
+  {
+   "n": 78,
+   "chave": "078-cap12-decimo-terceiro-salario-leis-4-090-1",
+   "titulo": "Décimo terceiro salário (Leis 4.090/1962 e 4.749/1965)",
+   "tem_artigo": true
+  },
+  {
+   "n": 79,
+   "chave": "079-cap12-participacao-nos-lucros-ou-resultado",
+   "titulo": "Participação nos lucros ou resultados (Lei 10.101/2000)",
+   "tem_artigo": false
+  },
+  {
+   "n": 80,
+   "chave": "080-cap12-repouso-e-comissionista-a-polemica-d",
+   "titulo": "Repouso e comissionista: a polêmica da OJ 394",
+   "tem_artigo": true
+  },
+  {
+   "n": 81,
+   "chave": "081-cap14-o-contrato-muda-mas-com-limites-e-ju",
+   "titulo": "Inalterabilidade do contrato, jus variandi e jus resistentiae",
+   "tem_artigo": true
+  },
+  {
+   "n": 82,
+   "chave": "082-cap14-transferencia-arts-469-e-470",
+   "titulo": "Transferência do empregado (arts. 469 e 470)",
+   "tem_artigo": true
+  },
+  {
+   "n": 83,
+   "chave": "083-cap14-reversao-promocao-rebaixamento-e-gra",
+   "titulo": "Reversão, promoção, rebaixamento e gratificação de função",
+   "tem_artigo": false
+  },
+  {
+   "n": 84,
+   "chave": "084-cap14-interrupcao-e-suspensao-o-criterio-p",
+   "titulo": "Interrupção e suspensão: o critério prático",
+   "tem_artigo": false
+  },
+  {
+   "n": 85,
+   "chave": "085-cap14-situacoes-controvertidas",
+   "titulo": "Situações controvertidas na suspensão do contrato",
+   "tem_artigo": true
+  },
+  {
+   "n": 86,
+   "chave": "086-cap14-readaptacao-e-suspensao-para-qualifi",
+   "titulo": "Readaptação e suspensão para qualificação (art. 476-A)",
+   "tem_artigo": false
+  },
+  {
+   "n": 87,
+   "chave": "087-cap14-efeitos-do-afastamento-sobre-as-feri",
+   "titulo": "Efeitos do afastamento sobre as férias",
+   "tem_artigo": false
+  },
+  {
+   "n": 88,
+   "chave": "088-cap15-como-o-contrato-termina-classificaca",
+   "titulo": "Como o contrato termina: classificação e dispensa sem justa causa",
+   "tem_artigo": true
+  },
+  {
+   "n": 89,
+   "chave": "089-cap15-justa-causa-art-482",
+   "titulo": "Justa causa (art. 482)",
+   "tem_artigo": true
+  },
+  {
+   "n": 90,
+   "chave": "090-cap15-pedido-de-demissao-rescisao-indireta",
+   "titulo": "Pedido de demissão, rescisão indireta e culpa recíproca",
+   "tem_artigo": true
+  },
+  {
+   "n": 91,
+   "chave": "091-cap15-forca-maior-factum-principis-morte-e",
+   "titulo": "Força maior, factum principis, morte e aposentadoria",
+   "tem_artigo": true
+  },
+  {
+   "n": 92,
+   "chave": "092-cap15-dispensa-coletiva-e-plurima-art-477",
+   "titulo": "Dispensa coletiva e plúrima (art. 477-A e Tema 638)",
+   "tem_artigo": true
+  },
+  {
+   "n": 93,
+   "chave": "093-cap15-distrato-art-484-a-pdv-e-outras-moda",
+   "titulo": "Distrato (art. 484-A), PDV e outras modalidades",
+   "tem_artigo": false
+  },
+  {
+   "n": 94,
+   "chave": "094-cap15-contratos-a-termo-indenizacoes-arts",
+   "titulo": "Contratos a termo: indenizações (arts. 479 a 481) e aviso prévio",
+   "tem_artigo": false
+  },
+  {
+   "n": 95,
+   "chave": "095-cap15-prazo-de-pagamento-multas-e-formalid",
+   "titulo": "Prazo de pagamento, multas e formalidades da rescisão",
+   "tem_artigo": true
+  },
+  {
+   "n": 96,
+   "chave": "096-cap15-quitacao-e-eficacia-liberatoria-e-de",
+   "titulo": "Quitação e eficácia liberatória e depois do contrato",
+   "tem_artigo": false
+  },
+  {
+   "n": 97,
+   "chave": "097-cap16-estabilidade-e-garantia-provisoria-e",
+   "titulo": "Estabilidade e garantia provisória no emprego",
+   "tem_artigo": true
+  },
+  {
+   "n": 98,
+   "chave": "098-cap16-as-garantias-provisorias",
+   "titulo": "As garantias provisórias",
+   "tem_artigo": false
+  },
+  {
+   "n": 99,
+   "chave": "099-cap16-a-despedida-do-estavel-ou-do-garanti",
+   "titulo": "A despedida do estável ou do garantido é nula",
+   "tem_artigo": true
+  },
+  {
+   "n": 100,
+   "chave": "100-cap16-o-inquerito-para-apuracao-de-falta-g",
+   "titulo": "Inquérito para apuração de falta grave, renúncia e despedida obstativa",
+   "tem_artigo": true
+  },
+  {
+   "n": 101,
+   "chave": "101-cap16-despedida-discriminatoria-lei-9-029",
+   "titulo": "Despedida discriminatória (Lei 9.029/1995)",
+   "tem_artigo": true
+  },
+  {
+   "n": 102,
+   "chave": "102-cap17-caso-de-abertura-e-o-fgts-origem-nat",
+   "titulo": "O FGTS: origem, natureza e estrutura, o caso de Marta",
+   "tem_artigo": true
+  },
+  {
+   "n": 103,
+   "chave": "103-cap17-beneficiarios-aliquota-e-base-de-cal",
+   "titulo": "FGTS: beneficiários, alíquota e base de cálculo",
+   "tem_artigo": true
+  },
+  {
+   "n": 104,
+   "chave": "104-cap17-mora-fiscalizacao-prova-e-competenci",
+   "titulo": "FGTS: mora, fiscalização, prova e competência",
+   "tem_artigo": true
+  },
+  {
+   "n": 105,
+   "chave": "105-cap17-indenizacao-compensatoria-e-contribu",
+   "titulo": "Indenização compensatória e contribuições da LC 110/2001",
+   "tem_artigo": true
+  },
+  {
+   "n": 106,
+   "chave": "106-cap17-saque-e-movimentacao-art-20",
+   "titulo": "Saque e movimentação do FGTS (art. 20)",
+   "tem_artigo": true
+  },
+  {
+   "n": 107,
+   "chave": "107-cap17-correcao-juros-e-prescricao",
+   "titulo": "FGTS: correção, juros e prescrição",
+   "tem_artigo": true
+  },
+  {
+   "n": 108,
+   "chave": "108-cap17-seguro-desemprego",
+   "titulo": "Seguro-desemprego",
+   "tem_artigo": false
+  },
+  {
+   "n": 109,
+   "chave": "109-cap17-pis-pasep-e-abono-salarial",
+   "titulo": "PIS/PASEP e abono salarial",
+   "tem_artigo": true
+  },
+  {
+   "n": 110,
+   "chave": "110-cap17-salario-familia-e-salario-educacao",
+   "titulo": "Salário-família e salário-educação",
+   "tem_artigo": true
+  },
+  {
+   "n": 111,
+   "chave": "111-cap18-caso-de-abertura-e-o-que-prescreve-e",
+   "titulo": "O que prescreve e o que decai: o caso de Ana",
+   "tem_artigo": true
+  },
+  {
+   "n": 112,
+   "chave": "112-cap18-a-prescricao-trabalhista-cinco-e-doi",
+   "titulo": "A prescrição trabalhista: cinco e dois anos",
+   "tem_artigo": false
+  },
+  {
+   "n": 113,
+   "chave": "113-cap18-prescricao-total-e-parcial",
+   "titulo": "Prescrição total e parcial",
+   "tem_artigo": false
+  },
+  {
+   "n": 114,
+   "chave": "114-cap18-interrupcao-impedimento-e-suspensao",
+   "titulo": "Interrupção, impedimento e suspensão do prazo",
+   "tem_artigo": true
+  },
+  {
+   "n": 115,
+   "chave": "115-cap18-prescricao-intercorrente-e-relacoes",
+   "titulo": "Prescrição intercorrente e relações sem emprego",
+   "tem_artigo": true
+  },
+  {
+   "n": 116,
+   "chave": "116-cap18-decadencia-e-prazos-decadenciais-com",
+   "titulo": "Decadência e prazos decadenciais com reflexo trabalhista",
+   "tem_artigo": true
+  },
+  {
+   "n": 117,
+   "chave": "117-cap19-caso-de-abertura-e-conceitos-e-a-dou",
+   "titulo": "Proteção integral do menor: o caso de Davi",
+   "tem_artigo": true
+  },
+  {
+   "n": 118,
+   "chave": "118-cap19-idade-minima-e-regime-constitucional",
+   "titulo": "Idade mínima para o trabalho e regime constitucional",
+   "tem_artigo": true
+  },
+  {
+   "n": 119,
+   "chave": "119-cap19-a-clt-protecao-do-trabalho-do-menor",
+   "titulo": "A CLT: proteção do trabalho do menor (arts. 402 a 441)",
+   "tem_artigo": false
+  },
+  {
+   "n": 120,
+   "chave": "120-cap19-efeitos-do-trabalho-proibido-e-apren",
+   "titulo": "Efeitos do trabalho proibido e aprendizagem (CLT, arts. 428 a 433)",
+   "tem_artigo": true
+  },
+  {
+   "n": 121,
+   "chave": "121-cap19-estagio-lei-11-788-2008",
+   "titulo": "Estágio (Lei 11.788/2008)",
+   "tem_artigo": true
+  },
+  {
+   "n": 122,
+   "chave": "122-cap20-caso-de-abertura-e-igualdade-discrim",
+   "titulo": "Caso de abertura e igualdade, discriminação e diferenciação positiva",
+   "tem_artigo": false
+  },
+  {
+   "n": 123,
+   "chave": "123-cap20-trabalho-da-mulher-clt-arts-372-a-40",
+   "titulo": "Trabalho da mulher (CLT, arts. 372 a 401)",
+   "tem_artigo": false
+  },
+  {
+   "n": 124,
+   "chave": "124-cap20-racismo-e-trabalho",
+   "titulo": "Racismo e trabalho",
+   "tem_artigo": false
+  },
+  {
+   "n": 125,
+   "chave": "125-cap20-pessoa-com-deficiencia",
+   "titulo": "Pessoa com deficiência",
+   "tem_artigo": false
+  },
+  {
+   "n": 126,
+   "chave": "126-cap20-trabalhador-imigrante",
+   "titulo": "Trabalhador imigrante",
+   "tem_artigo": true
+  },
+  {
+   "n": 127,
+   "chave": "127-cap21-caso-de-abertura-e-base-constitucion",
+   "titulo": "Segurança e saúde no trabalho: o caso de Carolina no frigorífico",
+   "tem_artigo": true
+  },
+  {
+   "n": 128,
+   "chave": "128-cap21-obrigacoes-do-empregador-e-do-empreg",
+   "titulo": "Obrigações do empregador e do empregado em segurança e saúde",
+   "tem_artigo": true
+  },
+  {
+   "n": 129,
+   "chave": "129-cap21-insalubridade-clt-arts-189-a-192",
+   "titulo": "Insalubridade (CLT, arts. 189 a 192)",
+   "tem_artigo": false
+  },
+  {
+   "n": 130,
+   "chave": "130-cap21-periculosidade-clt-art-193",
+   "titulo": "Periculosidade (CLT, art. 193)",
+   "tem_artigo": true
+  },
+  {
+   "n": 131,
+   "chave": "131-cap21-trabalho-noturno-clt-art-73",
+   "titulo": "Trabalho noturno: regimes e adicional (CLT, art. 73)",
+   "tem_artigo": true
+  },
+  {
+   "n": 132,
+   "chave": "132-cap21-saude-do-trabalhador-e-riscos-psicos",
+   "titulo": "Saúde do trabalhador e riscos psicossociais",
+   "tem_artigo": true
+  },
+  {
+   "n": 133,
+   "chave": "133-cap21-barragens-e-agrotoxicos-e-custeio-do",
+   "titulo": "Barragens, agrotóxicos e custeio do risco acidentário: RAT, FAP e NTEP",
+   "tem_artigo": true
+  },
+  {
+   "n": 134,
+   "chave": "134-cap21-poluicao-ambiental-trabalhista-greve",
+   "titulo": "Poluição ambiental trabalhista, greve ambiental e trabalho penoso",
+   "tem_artigo": true
+  },
+  {
+   "n": 135,
+   "chave": "135-cap22-caso-de-abertura-e-acidente-do-traba",
+   "titulo": "Acidente do trabalho: conceito e espécies, o caso de Rogério",
+   "tem_artigo": true
+  },
+  {
+   "n": 136,
+   "chave": "136-cap22-efeitos-no-contrato-e-beneficios",
+   "titulo": "Efeitos do acidente no contrato e benefícios",
+   "tem_artigo": true
+  },
+  {
+   "n": 137,
+   "chave": "137-cap22-responsabilidade-civil-do-empregador",
+   "titulo": "Responsabilidade civil do empregador no acidente",
+   "tem_artigo": true
+  },
+  {
+   "n": 138,
+   "chave": "138-cap22-danos-extrapatrimoniais-na-clt-arts",
+   "titulo": "Danos extrapatrimoniais na CLT (arts. 223-A a 223-G)",
+   "tem_artigo": true
+  },
+  {
+   "n": 139,
+   "chave": "139-cap22-assedio-e-discriminacao",
+   "titulo": "Assédio e discriminação",
+   "tem_artigo": false
+  },
+  {
+   "n": 140,
+   "chave": "140-cap22-dano-coletivo-tutela-inibitoria-e-de",
+   "titulo": "Dano coletivo, tutela inibitória e destinação dos valores",
+   "tem_artigo": false
+  },
+  {
+   "n": 141,
+   "chave": "141-cap22-protecao-previdenciaria-das-pessoas",
+   "titulo": "Proteção previdenciária das pessoas com deficiência",
+   "tem_artigo": true
+  },
+  {
+   "n": 142,
+   "chave": "142-cap23-caso-de-abertura-e-meio-ambiente-do",
+   "titulo": "Meio ambiente do trabalho: o caso da fazenda isolada",
+   "tem_artigo": true
+  },
+  {
+   "n": 143,
+   "chave": "143-cap23-trabalho-escravo-contemporaneo",
+   "titulo": "Trabalho escravo contemporâneo",
+   "tem_artigo": false
+  },
+  {
+   "n": 144,
+   "chave": "144-cap23-trafico-de-pessoas",
+   "titulo": "Tráfico de pessoas (CP, art. 149-A)",
+   "tem_artigo": true
+  },
+  {
+   "n": 145,
+   "chave": "145-cap23-direito-penal-do-trabalho",
+   "titulo": "Direito Penal do Trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 146,
+   "chave": "146-cap24-caso-de-abertura-e-a-inspecao-do-tra",
+   "titulo": "Caso de abertura e a inspeção do trabalho",
+   "tem_artigo": false
+  },
+  {
+   "n": 147,
+   "chave": "147-cap24-dupla-visita-auto-de-infracao-e-proc",
+   "titulo": "Dupla visita, auto de infração e processo",
+   "tem_artigo": true
+  },
+  {
+   "n": 148,
+   "chave": "148-cap24-embargo-e-interdicao",
+   "titulo": "Embargo e interdição",
+   "tem_artigo": true
+  },
+  {
+   "n": 149,
+   "chave": "149-cap24-cadastro-de-empregadores-lista-suja",
+   "titulo": "Cadastro de Empregadores: a lista suja",
+   "tem_artigo": true
+  },
+  {
+   "n": 150,
+   "chave": "150-cap24-esocial",
+   "titulo": "eSocial",
+   "tem_artigo": true
+  },
+  {
+   "n": 151,
+   "chave": "151-cap24-compliance-trabalhista",
+   "titulo": "Compliance trabalhista",
+   "tem_artigo": true
+  },
+  {
+   "n": 152,
+   "chave": "152-cap24-decisoes-e-normas-essenciais",
+   "titulo": "Decisões e normas essenciais sobre fiscalização do trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 153,
+   "chave": "153-cap25-caso-de-abertura-e-conceito-posicao",
+   "titulo": "Conceito e fontes do Direito Coletivo: o caso do segundo sindicato",
+   "tem_artigo": true
+  },
+  {
+   "n": 154,
+   "chave": "154-cap25-liberdade-sindical-e-normas-da-oit",
+   "titulo": "Liberdade sindical e normas da OIT",
+   "tem_artigo": true
+  },
+  {
+   "n": 155,
+   "chave": "155-cap25-o-modelo-constitucional-art-8o-da-cf",
+   "titulo": "O modelo constitucional: art. 8º da CF",
+   "tem_artigo": false
+  },
+  {
+   "n": 156,
+   "chave": "156-cap25-categorias-e-enquadramento-sindical",
+   "titulo": "Categorias e enquadramento sindical",
+   "tem_artigo": true
+  },
+  {
+   "n": 157,
+   "chave": "157-cap25-estrutura-do-sistema-sindical",
+   "titulo": "Estrutura do sistema sindical",
+   "tem_artigo": true
+  },
+  {
+   "n": 158,
+   "chave": "158-cap25-administracao-eleicoes-e-garantia-do",
+   "titulo": "Administração, eleições e garantia do dirigente sindical",
+   "tem_artigo": true
+  },
+  {
+   "n": 159,
+   "chave": "159-cap25-custeio-das-entidades-sindicais",
+   "titulo": "Custeio das entidades sindicais",
+   "tem_artigo": false
+  },
+  {
+   "n": 160,
+   "chave": "160-cap25-condutas-antissindicais-e-representa",
+   "titulo": "Condutas antissindicais e representação dos trabalhadores na empresa",
+   "tem_artigo": false
+  },
+  {
+   "n": 161,
+   "chave": "161-cap25-servidores-publicos-e-liberdade-sind",
+   "titulo": "Servidores públicos e liberdade sindical",
+   "tem_artigo": true
+  },
+  {
+   "n": 162,
+   "chave": "162-cap26-caso-de-abertura-e-negociacao-coleti",
+   "titulo": "Negociação coletiva: conceito, base e legitimados, o caso do laticínio",
+   "tem_artigo": true
+  },
+  {
+   "n": 163,
+   "chave": "163-cap26-instrumentos-normativos-e-afins-e-re",
+   "titulo": "Instrumentos normativos e afins e requisitos formais e vigência (CLT, arts. 612 a 617)",
+   "tem_artigo": false
+  },
+  {
+   "n": 164,
+   "chave": "164-cap26-efeitos-sobre-o-contrato-individual",
+   "titulo": "Efeitos da norma coletiva sobre o contrato individual e hierarquia",
+   "tem_artigo": true
+  },
+  {
+   "n": 165,
+   "chave": "165-cap26-prevalencia-do-negociado-arts-611-a",
+   "titulo": "Prevalência do negociado: arts. 611-A e 611-B",
+   "tem_artigo": false
+  },
+  {
+   "n": 166,
+   "chave": "166-cap26-o-tema-1-046-do-stf",
+   "titulo": "O Tema 1.046 do STF",
+   "tem_artigo": false
+  },
+  {
+   "n": 167,
+   "chave": "167-cap26-limites-do-negociado-e-controle-de-c",
+   "titulo": "Limites do negociado e controle de cláusulas",
+   "tem_artigo": false
+  },
+  {
+   "n": 168,
+   "chave": "168-cap26-a-ec-141-2026-e-as-normas-coletivas",
+   "titulo": "A EC 141/2026 e as normas coletivas",
+   "tem_artigo": true
+  },
+  {
+   "n": 169,
+   "chave": "169-cap26-mapa-do-capitulo",
+   "titulo": "Mapa do capítulo",
+   "tem_artigo": false
+  },
+  {
+   "n": 170,
+   "chave": "170-cap27-caso-de-abertura-e-a-greve",
+   "titulo": "A greve: o caso do vale-alimentação não pago",
+   "tem_artigo": true
+  },
+  {
+   "n": 171,
+   "chave": "171-cap27-conflitos-coletivos-e-sua-solucao",
+   "titulo": "Conflitos coletivos e sua solução",
+   "tem_artigo": false
+  },
+  {
+   "n": 172,
+   "chave": "172-cap27-tutela-coletiva-trabalhista",
+   "titulo": "Tutela coletiva trabalhista",
+   "tem_artigo": false
+  },
+  {
+   "n": 173,
+   "chave": "173-cap27-normas-internacionais-do-trabalho-a",
+   "titulo": "Normas internacionais do trabalho: a OIT",
+   "tem_artigo": false
+  },
+  {
+   "n": 174,
+   "chave": "174-cap27-mercosul-e-direitos-humanos-sociais",
+   "titulo": "Mercosul e direitos humanos sociais (noções)",
+   "tem_artigo": false
+  },
+  {
+   "n": 175,
+   "chave": "175-cap29-como-estudar-a-atualidade-sem-errar",
+   "titulo": "Como estudar a atualidade e a Reforma Trabalhista (Lei 13.467/2017)",
+   "tem_artigo": true
+  },
+  {
+   "n": 176,
+   "chave": "176-cap29-o-stf-reinterpreta-a-reforma",
+   "titulo": "O STF reinterpreta a reforma trabalhista",
+   "tem_artigo": true
+  },
+  {
+   "n": 177,
+   "chave": "177-cap29-leis-posteriores-a-reforma-2019-a-20",
+   "titulo": "Leis posteriores à reforma (2019 a 2026)",
+   "tem_artigo": false
+  },
+  {
+   "n": 178,
+   "chave": "178-cap29-a-ec-141-2026-fim-da-escala-6x1-e-re",
+   "titulo": "A EC 141/2026: fim da escala 6x1 e redução da jornada",
+   "tem_artigo": false
+  },
+  {
+   "n": 179,
+   "chave": "179-cap29-plataformas-digitais-o-que-esta-deci",
+   "titulo": "Plataformas digitais: o que está decidido, o que está pendente",
+   "tem_artigo": false
+  },
+  {
+   "n": 180,
+   "chave": "180-cap29-pejotizacao-e-contratos-civis",
+   "titulo": "Pejotização e contratos civis",
+   "tem_artigo": false
+  },
+  {
+   "n": 181,
+   "chave": "181-cap29-terceirizacao-o-que-mudou-desde-2017",
+   "titulo": "Terceirização: o que mudou desde 2017",
+   "tem_artigo": false
+  }
+ ]
+}
