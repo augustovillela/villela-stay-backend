@@ -12,6 +12,82 @@
 (function () {
   'use strict';
 
+  // BUSCA E ATALHOS DE CURSOS — usada pela biblioteca do aluno e pelo catálogo do produtor.
+  // Um campo que filtra enquanto digita (sem diferenciar maiúscula, minúscula nem acento) e uma faixa de
+  // botões só com o nome do curso, que rolam até o cartão. Só mexe na tela: não lê nem grava dado de curso.
+  function semAcento(t) {
+    t = String(t == null ? '' : t).toLowerCase();
+    try { t = t.normalize('NFD').replace(/[\u0300-\u036f]/g, ''); } catch (e) { /* navegador antigo: segue sem tirar acento */ }
+    return t.replace(/\s+/g, ' ').trim();
+  }
+  function esc2(t) {
+    return String(t == null ? '' : t).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; });
+  }
+  window.AcademyBusca = {
+    semAcento: semAcento,
+    // itens: [{id, titulo}] na mesma ordem dos cartões. Só aparece com 2+ cursos.
+    html: function (itens) {
+      if (!itens || itens.length < 2) return '';
+      return '<div class="bc" id="bc-caixa">' +
+        '<div class="bc-campo"><input type="search" id="bc-q" class="bc-q" placeholder="Pesquisar curso pelo nome…" autocomplete="off" aria-label="Pesquisar curso pelo nome">' +
+        '<span class="bc-cont al-fino" id="bc-cont" aria-live="polite"></span></div>' +
+        '<div class="bc-botoes" id="bc-botoes">' + itens.map(function (it) {
+          return '<button type="button" class="bc-bt" data-bc-id="' + esc2(it.id) + '" data-bc-nome="' + esc2(semAcento(it.titulo)) + '">' + esc2(it.titulo) + '</button>';
+        }).join('') + '</div>' +
+        '<p class="bc-vazio" id="bc-vazio" style="display:none">Nenhum curso com esse nome. Apague uma letra ou tente outra parte do nome.</p></div>';
+    },
+    // liga o campo e os botões aos cartões da grade (cada um com data-bc-id e data-bc-nome já sem acento)
+    ligar: function (raiz) {
+      raiz = raiz || document;
+      var q = raiz.querySelector('#bc-q'); if (!q) return;
+      var cont = raiz.querySelector('#bc-cont'), vazio = raiz.querySelector('#bc-vazio');
+      var cartoes = Array.prototype.slice.call(raiz.querySelectorAll('.al-grade [data-bc-id]'));
+      var botoes = Array.prototype.slice.call(raiz.querySelectorAll('.bc-bt'));
+      function filtrar() {
+        var t = semAcento(q.value), vistos = 0, partes = t ? t.split(' ') : [];
+        function bate(nome) { return partes.every(function (p) { return nome.indexOf(p) >= 0; }); }
+        cartoes.forEach(function (c) {
+          var ok = bate(c.getAttribute('data-bc-nome') || ''); c.style.display = ok ? '' : 'none'; if (ok) vistos++;
+        });
+        botoes.forEach(function (b) { b.style.display = bate(b.getAttribute('data-bc-nome') || '') ? '' : 'none'; });
+        cont.textContent = t ? vistos + ' de ' + cartoes.length : '';
+        vazio.style.display = t && !vistos ? '' : 'none';
+      }
+      q.addEventListener('input', filtrar);
+      q.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') { q.value = ''; filtrar(); }
+        if (e.key === 'Enter') { var p = botoes.filter(function (b) { return b.style.display !== 'none'; }); if (p.length === 1) p[0].click(); }
+      });
+      // botão flutuante "voltar à pesquisa": aparece quando a caixa de busca saiu da tela
+      var caixa = raiz.querySelector('#bc-caixa'), topo = document.getElementById('bc-topo');
+      if (topo && topo.parentNode) topo.parentNode.removeChild(topo);
+      if (caixa && window.IntersectionObserver) {
+        topo = document.createElement('button'); topo.type = 'button'; topo.id = 'bc-topo'; topo.className = 'bc-topo'; topo.textContent = '↑ Pesquisar curso';
+        topo.onclick = function () { try { caixa.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) { caixa.scrollIntoView(); } q.focus({ preventScroll: true }); };
+        document.body.appendChild(topo);
+        var ob = new IntersectionObserver(function (es) {
+          if (!document.body.contains(caixa)) { ob.disconnect(); if (topo.parentNode) topo.parentNode.removeChild(topo); return; } // a tela mudou
+          topo.classList.toggle('on', !es[0].isIntersecting);
+        });
+        ob.observe(caixa);
+      }
+      botoes.forEach(function (b) {
+        b.onclick = function () {
+          var id = b.getAttribute('data-bc-id');
+          var alvo = cartoes.filter(function (c) { return c.getAttribute('data-bc-id') === id; })[0];
+          if (!alvo) return;
+          alvo.style.display = '';
+          try { alvo.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e) { alvo.scrollIntoView(); }
+          alvo.classList.remove('bc-achei'); void alvo.offsetWidth; alvo.classList.add('bc-achei');
+        };
+      });
+    }
+  };
+})();
+
+(function () {
+  'use strict';
+
   window.AcademyAluno = function (D) {
     var api = D.api, esc = D.esc, el = D.el, brl = D.brl, setView = D.setView, erroBox = D.erroBox;
     var C = null; // estado do curso aberto: {pid, d, aulas[], pa, i}
@@ -179,10 +255,11 @@
             (D.me() && (D.me().papeis_ativos || []).indexOf('produtor') >= 0
               ? '<p class="al-fino" style="margin-top:12px">Curso que <b>você criou</b> não aparece aqui — ele fica em 🎬 Produtor → Meus produtos.</p>' : '') + '</div>';
         } else {
+          h += AcademyBusca.html(cursos.map(function (c) { return { id: c.product_id, titulo: c.titulo }; }));
           h += '<div class="al-grade">' + cursos.map(function (c) {
             var p = c.progresso || { pct: 0, concluidas: 0, total_aulas: 0 };
             // curso que hospeda o Estude: o progresso é o do percurso, e o Continuar leva à última aula aberta lá
-            return '<div class="al-curso" data-curso="' + esc(c.product_id) + '"' + dadosDoEstude(c.estude && c.estude.continuar) + '>' +
+            return '<div class="al-curso" data-curso="' + esc(c.product_id) + '" data-bc-id="' + esc(c.product_id) + '" data-bc-nome="' + esc(AcademyBusca.semAcento(c.titulo)) + '"' + dadosDoEstude(c.estude && c.estude.continuar) + '>' +
               '<div class="capa" style="' + capaCss(c) + '">' + (c.capa_media_id ? '' : '<span class="vazia">' + ico('chapeu', 40) + '</span>') +
               (c.origem === 'cortesia' ? '<span class="selo">🎁 cortesia</span>' : (p.pct === 100 ? '<span class="selo">✓ concluído</span>' : '')) + '</div>' +
               '<div class="corpo"><h4>' + esc(c.titulo) + '</h4>' +
@@ -208,6 +285,7 @@
         h += '<div id="al-recs"></div></div>';
         setView(h);
         ligarCartoes();
+        AcademyBusca.ligar();
         Array.prototype.forEach.call(document.querySelectorAll('[data-cancsub]'), function (b) {
           b.onclick = function () {
             if (!confirm('Cancelar a assinatura? O acesso ao clube termina agora.')) return;

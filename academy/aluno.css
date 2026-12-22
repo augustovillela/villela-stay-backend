@@ -735,3 +735,19 @@ body.tv-aberto .tv-gaveta{transform:none}
 .ec-mini.on{background:#fde8ec;border-color:#f3b4c0;color:#b4234a}
 .ec-den{padding:14px;margin-bottom:10px}
 @media (max-width:760px){.ec-com{grid-template-columns:minmax(0,1fr)}.ec-areas{position:static;flex-direction:row;flex-wrap:wrap}.ec-areas>button{padding:6px 10px}}
+
+/* Busca e atalhos de curso (biblioteca do aluno e catálogo do produtor) */
+.bc{padding:4px 0 14px;margin:0 0 16px;border-bottom:1px solid var(--al-borda)}
+[data-bc-id]{scroll-margin-top:24px}
+.bc-topo{position:fixed;right:18px;bottom:18px;z-index:20;font:inherit;font-size:.88rem;font-weight:600;padding:10px 16px;border:0;border-radius:999px;background:var(--al-navy,#1B2A4A);color:#fff;box-shadow:0 6px 18px rgba(11,17,32,.3);cursor:pointer;display:none}
+.bc-topo.on{display:block}
+.bc-campo{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.bc-q{flex:1;max-width:460px;font:inherit;font-size:1rem;padding:11px 14px;border:1px solid var(--al-borda);border-radius:12px;background:var(--al-papel);color:inherit}
+.bc-q:focus{outline:2px solid var(--al-ouro);outline-offset:1px}
+.bc-botoes{display:flex;flex-wrap:wrap;gap:6px;max-height:132px;overflow-y:auto;padding:2px}
+.bc-bt{font:inherit;font-size:.82rem;line-height:1.2;padding:6px 11px;border:1px solid var(--al-borda);border-radius:999px;background:var(--al-papel);color:inherit;cursor:pointer;text-align:left}
+.bc-bt:hover,.bc-bt:focus-visible{border-color:var(--al-ouro);background:var(--al-ambar-luz)}
+.bc-vazio{margin:10px 0 0;color:var(--al-tinta3)}
+.bc-achei{animation:bcAchei 1.8s ease}
+@keyframes bcAchei{0%,60%{box-shadow:0 0 0 3px var(--al-ouro)}100%{box-shadow:var(--al-sombra)}}
+@media(max-width:700px){.bc-q{max-width:none}.bc-botoes{max-height:110px}}

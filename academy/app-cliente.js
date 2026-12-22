@@ -664,8 +664,9 @@
           '<button class="al-bt fan" id="b-np-cancela">Cancelar</button><span id="np-msg" class="erro"></span></div></div>';
 
       h += lp.produtos.length
-        ? '<div class="al-grade">' + lp.produtos.map(function (p) {
-            return '<div class="pr-prod"><div class="capa" style="' + prCapa(p) + '">' +
+        ? AcademyBusca.html(lp.produtos.map(function (p) { return { id: p.id, titulo: p.titulo }; })) +
+          '<div class="al-grade">' + lp.produtos.map(function (p) {
+            return '<div class="pr-prod" data-bc-id="' + esc(p.id) + '" data-bc-nome="' + esc(AcademyBusca.semAcento(p.titulo)) + '"><div class="capa" style="' + prCapa(p) + '">' +
               (p.capa_media_id ? '' : prIco('imagem', 34)) + '</div>' +
               '<div class="corpo"><div class="linha">' + prStatus(p) + '<span>' + esc(TIPOS_PROD[p.tipo] || p.tipo) + '</span></div>' +
               '<h4>' + esc(p.titulo) + '</h4>' +
@@ -683,6 +684,7 @@
       h += '<div class="al-secao"><h3>Vendas recentes</h3><span class="al-fino">valor cheio e o seu líquido, já sem a comissão</span></div>' +
         '<div class="al-caixa" style="padding:6px 8px"><div id="pd-vendas"><p class="al-sub" style="padding:14px">Carregando…</p></div></div></div>';
       setView(h);
+      AcademyBusca.ligar();
 
       var abrirNovo = function () {
         el('pr-novo-box').style.display = '';
