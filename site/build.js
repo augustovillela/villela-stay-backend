@@ -16404,6 +16404,9 @@ self.addEventListener('fetch', (event) => {
 `;
 fs.writeFileSync(path.join(DIST, 'sw.js'), sw);
 
+// RETIRADO DO SITE a pedido do Augusto (21/12/2026): série feita com aulas incompletas. Para voltar: trocar false por true.
+const GASTRO_PATHS = [];
+if (false) {
 // ------------------------- série Gastronomia Villela Table -------------------------
 // Os cinco PDFs do curso têm páginas HTML próprias, no mesmo padrão das séries
 // editoriais do site. O conteúdo detalhado dos capítulos entra progressivamente;
@@ -16451,6 +16454,7 @@ if (fs.existsSync(GASTRO_ILLUSTRATIONS_DIR)) {
   fs.cpSync(GASTRO_ILLUSTRATIONS_DIR, path.join(DIST, 'gastronomia-villela-table', 'ilustracoes'), { recursive: true });
 }
 GASTRO_PATHS.unshift('/gastronomia-villela-table/');
+}
 
 // ------------------------- sitemap.xml e robots.txt -------------------------
 const hoje = new Date().toISOString().slice(0, 10);
