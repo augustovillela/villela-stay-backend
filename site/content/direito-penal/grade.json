@@ -1,0 +1,1361 @@
+{
+ "total": 226,
+ "aulas": [
+  {
+   "n": 1,
+   "chave": "001-cap01-caso-de-abertura-e-o-que-e-direito-p",
+   "titulo": "O que é Direito Penal: o caso do furto de meias",
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "chave": "002-cap01-as-ciencias-penais-e-escolas-penais",
+   "titulo": "As ciências penais e as escolas e movimentos penais",
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "chave": "003-cap01-as-fases-da-dogmatica-onde-moram-o-d",
+   "titulo": "As fases da dogmática: onde moram o dolo e a culpa",
+   "tem_artigo": true
+  },
+  {
+   "n": 4,
+   "chave": "004-cap01-bem-juridico-penal",
+   "titulo": "Bem jurídico-penal",
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "chave": "005-cap01-criminologia-e-politica-criminal",
+   "titulo": "Criminologia e política criminal",
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "chave": "006-cap01-a-constituicao-penal",
+   "titulo": "A Constituição penal",
+   "tem_artigo": false
+  },
+  {
+   "n": 7,
+   "chave": "007-cap01-principios-penais",
+   "titulo": "Princípios penais",
+   "tem_artigo": true
+  },
+  {
+   "n": 8,
+   "chave": "008-cap01-coculpabilidade-e-como-o-ministerio",
+   "titulo": "Coculpabilidade e o uso dos princípios pelo MP e pela defesa",
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "chave": "009-cap01-evolucao-historica-da-legislacao-pen",
+   "titulo": "Evolução histórica da legislação penal brasileira e como ler a jurisprudência penal",
+   "tem_artigo": false
+  },
+  {
+   "n": 10,
+   "chave": "010-cap02-caso-de-abertura-e-politica-criminal",
+   "titulo": "Política criminal: o caso do crime que comoveu o país",
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "chave": "011-cap02-o-garantismo-penal-luigi-ferrajoli",
+   "titulo": "O garantismo penal (Luigi Ferrajoli)",
+   "tem_artigo": true
+  },
+  {
+   "n": 12,
+   "chave": "012-cap02-direito-penal-minimo-e-minimalismo-e",
+   "titulo": "Direito penal mínimo, minimalismo e abolicionismo",
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "chave": "013-cap02-criminologia-critica-e-realismo-marg",
+   "titulo": "Criminologia crítica e realismo marginal",
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "chave": "014-cap02-direito-penal-do-inimigo-gunther-jak",
+   "titulo": "Direito penal do inimigo (Günther Jakobs)",
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "chave": "015-cap02-expansao-do-direito-penal-e-as-veloc",
+   "titulo": "Expansão do Direito Penal e as velocidades (Silva Sánchez)",
+   "tem_artigo": false
+  },
+  {
+   "n": 16,
+   "chave": "016-cap02-populismo-penal-e-funcao-simbolica-e",
+   "titulo": "Populismo penal e função simbólica e outras vozes e o debate contemporâneo",
+   "tem_artigo": false
+  },
+  {
+   "n": 17,
+   "chave": "017-cap02-posicao-prevalente",
+   "titulo": "Posição prevalente sobre os modelos penais",
+   "tem_artigo": true
+  },
+  {
+   "n": 18,
+   "chave": "018-cap03-caso-de-abertura-e-estrutura-e-class",
+   "titulo": "Estrutura e classificação da norma penal: o caso de Rodrigo",
+   "tem_artigo": true
+  },
+  {
+   "n": 19,
+   "chave": "019-cap03-interpretacao-da-lei-penal",
+   "titulo": "Interpretação da lei penal",
+   "tem_artigo": true
+  },
+  {
+   "n": 20,
+   "chave": "020-cap03-norma-penal-em-branco-e-conflito-apa",
+   "titulo": "Norma penal em branco e conflito aparente de normas",
+   "tem_artigo": true
+  },
+  {
+   "n": 21,
+   "chave": "021-cap03-lei-penal-no-tempo",
+   "titulo": "Lei penal no tempo",
+   "tem_artigo": false
+  },
+  {
+   "n": 22,
+   "chave": "022-cap03-lei-penal-no-espaco",
+   "titulo": "Lei penal no espaço",
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "chave": "023-cap03-lei-penal-quanto-as-pessoas-imunidad",
+   "titulo": "Lei penal quanto às pessoas: imunidades",
+   "tem_artigo": false
+  },
+  {
+   "n": 24,
+   "chave": "024-cap03-contagem-de-prazos-e-fracoes-da-pena",
+   "titulo": "Contagem de prazos e frações da pena e legislação especial e contravenções",
+   "tem_artigo": false
+  },
+  {
+   "n": 25,
+   "chave": "025-cap04-caso-de-abertura-e-tipo-penal-concei",
+   "titulo": "Tipo penal: conceito e funções, o caso de Beatriz",
+   "tem_artigo": true
+  },
+  {
+   "n": 26,
+   "chave": "026-cap04-elementos-do-tipo",
+   "titulo": "Elementos do tipo penal",
+   "tem_artigo": true
+  },
+  {
+   "n": 27,
+   "chave": "027-cap04-classificacao-dos-tipos-penais-e-tip",
+   "titulo": "Classificação dos tipos penais e tipicidade formal e material",
+   "tem_artigo": true
+  },
+  {
+   "n": 28,
+   "chave": "028-cap04-adequacao-social-e-principio-da-insi",
+   "titulo": "Adequação social e princípio da insignificância",
+   "tem_artigo": true
+  },
+  {
+   "n": 29,
+   "chave": "029-cap04-bagatela-impropria-irrelevancia-pena",
+   "titulo": "Bagatela imprópria, crimes de dano e crimes de perigo",
+   "tem_artigo": true
+  },
+  {
+   "n": 30,
+   "chave": "030-cap04-bens-juridicos-coletivos-ou-transind",
+   "titulo": "Bens jurídicos coletivos (ou transindividuais)",
+   "tem_artigo": false
+  },
+  {
+   "n": 31,
+   "chave": "031-cap05-caso-de-abertura-e-onde-estamos-na-t",
+   "titulo": "A teoria do crime: o caso da engenheira de segurança",
+   "tem_artigo": true
+  },
+  {
+   "n": 32,
+   "chave": "032-cap05-conceitos-de-crime",
+   "titulo": "Conceitos de crime: formal, material e analítico",
+   "tem_artigo": true
+  },
+  {
+   "n": 33,
+   "chave": "033-cap05-sujeitos-e-objetos-do-crime",
+   "titulo": "Sujeitos e objetos do crime",
+   "tem_artigo": true
+  },
+  {
+   "n": 34,
+   "chave": "034-cap05-classificacao-dos-crimes",
+   "titulo": "Classificação dos crimes",
+   "tem_artigo": true
+  },
+  {
+   "n": 35,
+   "chave": "035-cap05-conduta-e-as-teorias-da-acao",
+   "titulo": "Conduta e as teorias da ação",
+   "tem_artigo": true
+  },
+  {
+   "n": 36,
+   "chave": "036-cap05-resultado-e-nexo-de-causalidade-art",
+   "titulo": "Resultado e nexo de causalidade (art. 13, caput)",
+   "tem_artigo": true
+  },
+  {
+   "n": 37,
+   "chave": "037-cap05-imputacao-objetiva",
+   "titulo": "Imputação objetiva",
+   "tem_artigo": true
+  },
+  {
+   "n": 38,
+   "chave": "038-cap05-crimes-omissivos",
+   "titulo": "Crimes omissivos",
+   "tem_artigo": true
+  },
+  {
+   "n": 39,
+   "chave": "039-cap05-dirigente-de-pessoa-juridica-omissao",
+   "titulo": "Dirigente de pessoa jurídica: omissão, concurso e panorama",
+   "tem_artigo": true
+  },
+  {
+   "n": 40,
+   "chave": "040-cap06-caso-de-abertura-e-tipo-objetivo-tip",
+   "titulo": "Caso de abertura e tipo objetivo, tipo subjetivo e dupla dimensão do injusto",
+   "tem_artigo": false
+  },
+  {
+   "n": 41,
+   "chave": "041-cap06-o-dolo-art-18-i",
+   "titulo": "O dolo (art. 18, I)",
+   "tem_artigo": true
+  },
+  {
+   "n": 42,
+   "chave": "042-cap06-a-culpa-art-18-ii-e-paragrafo-unico",
+   "titulo": "A culpa (art. 18, II e parágrafo único)",
+   "tem_artigo": true
+  },
+  {
+   "n": 43,
+   "chave": "043-cap06-dolo-eventual-culpa-consciente",
+   "titulo": "Dolo eventual e culpa consciente",
+   "tem_artigo": true
+  },
+  {
+   "n": 44,
+   "chave": "044-cap06-crime-qualificado-pelo-resultado-e-p",
+   "titulo": "Crime qualificado pelo resultado e preterdolo (art. 19)",
+   "tem_artigo": true
+  },
+  {
+   "n": 45,
+   "chave": "045-cap06-descriminantes-putativas-art-20-1o",
+   "titulo": "Descriminantes putativas (art. 20, § 1º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 46,
+   "chave": "046-cap06-erro-determinado-por-terceiro-erro-s",
+   "titulo": "Erro determinado por terceiro, sobre a pessoa e sobre o objeto",
+   "tem_artigo": true
+  },
+  {
+   "n": 47,
+   "chave": "047-cap06-erro-de-proibicao-art-21",
+   "titulo": "Erro de proibição (art. 21)",
+   "tem_artigo": true
+  },
+  {
+   "n": 48,
+   "chave": "048-cap07-caso-de-abertura-e-tipicidade-e-ilic",
+   "titulo": "Tipicidade e ilicitude: o caso do vigilante assaltado",
+   "tem_artigo": true
+  },
+  {
+   "n": 49,
+   "chave": "049-cap07-causas-de-exclusao-da-ilicitude-art",
+   "titulo": "Causas de exclusão da ilicitude (art. 23)",
+   "tem_artigo": true
+  },
+  {
+   "n": 50,
+   "chave": "050-cap07-excesso-art-23-paragrafo-unico-e-col",
+   "titulo": "Excesso, colisão de deveres e consentimento do ofendido",
+   "tem_artigo": true
+  },
+  {
+   "n": 51,
+   "chave": "051-cap07-culpabilidade-teorias-e-principio-e",
+   "titulo": "Culpabilidade: teorias e imputabilidade biopsicológica (arts. 26 e 27)",
+   "tem_artigo": true
+  },
+  {
+   "n": 52,
+   "chave": "052-cap07-emocao-paixao-e-embriaguez-art-28",
+   "titulo": "Emoção, paixão e embriaguez (art. 28)",
+   "tem_artigo": true
+  },
+  {
+   "n": 53,
+   "chave": "053-cap07-dependencia-quimica-e-efeito-de-drog",
+   "titulo": "Dependência química e efeito de droga (Lei 11.343/2006)",
+   "tem_artigo": true
+  },
+  {
+   "n": 54,
+   "chave": "054-cap08-caso-de-abertura-e-o-que-este-capitu",
+   "titulo": "As fases do iter criminis: o caso da joalheria",
+   "tem_artigo": true
+  },
+  {
+   "n": 55,
+   "chave": "055-cap08-tentativa-art-14-ii-e-paragrafo-unic",
+   "titulo": "Tentativa (art. 14, II e parágrafo único)",
+   "tem_artigo": true
+  },
+  {
+   "n": 56,
+   "chave": "056-cap08-desistencia-voluntaria-e-arrependime",
+   "titulo": "Desistência voluntária e arrependimento eficaz (art. 15)",
+   "tem_artigo": true
+  },
+  {
+   "n": 57,
+   "chave": "057-cap08-arrependimento-posterior-art-16",
+   "titulo": "Arrependimento posterior (art. 16)",
+   "tem_artigo": true
+  },
+  {
+   "n": 58,
+   "chave": "058-cap08-crime-impossivel-delito-putativo-e-f",
+   "titulo": "Crime impossível, delito putativo e flagrante preparado",
+   "tem_artigo": true
+  },
+  {
+   "n": 59,
+   "chave": "059-cap08-concurso-de-pessoas-teorias-e-sistem",
+   "titulo": "Concurso de pessoas: teorias e sistema do Código",
+   "tem_artigo": true
+  },
+  {
+   "n": 60,
+   "chave": "060-cap08-autoria-e-coautoria",
+   "titulo": "Autoria e coautoria",
+   "tem_artigo": true
+  },
+  {
+   "n": 61,
+   "chave": "061-cap08-participacao",
+   "titulo": "Participação",
+   "tem_artigo": true
+  },
+  {
+   "n": 62,
+   "chave": "062-cap08-comunicabilidade-das-circunstancias",
+   "titulo": "Comunicabilidade das circunstâncias (art. 30) e organização criminosa (Lei 12.850/2013)",
+   "tem_artigo": false
+  },
+  {
+   "n": 63,
+   "chave": "063-cap09-caso-de-abertura-e-unidade-e-plurali",
+   "titulo": "Unidade e pluralidade de crimes: o caso do motorista de aplicativo",
+   "tem_artigo": true
+  },
+  {
+   "n": 64,
+   "chave": "064-cap09-concurso-material-art-69-e-concurso",
+   "titulo": "Concurso material (art. 69) e concurso formal (art. 70)",
+   "tem_artigo": true
+  },
+  {
+   "n": 65,
+   "chave": "065-cap09-crime-continuado-art-71",
+   "titulo": "Crime continuado (art. 71)",
+   "tem_artigo": false
+  },
+  {
+   "n": 66,
+   "chave": "066-cap09-multa-prescricao-juizado-e-suspensao",
+   "titulo": "Multa, prescrição, Juizado e suspensão do processo",
+   "tem_artigo": false
+  },
+  {
+   "n": 67,
+   "chave": "067-cap09-limite-de-cumprimento-unificacao-e-o",
+   "titulo": "Limite de cumprimento, unificação e ordem de execução (arts. 75 e 76)",
+   "tem_artigo": false
+  },
+  {
+   "n": 68,
+   "chave": "068-cap09-responsabilidade-penal-da-pessoa-jur",
+   "titulo": "Responsabilidade penal da pessoa jurídica: fundamento",
+   "tem_artigo": true
+  },
+  {
+   "n": 69,
+   "chave": "069-cap09-requisitos-e-dupla-imputacao-lei-9-6",
+   "titulo": "Requisitos e dupla imputação (Lei 9.605/1998, arts. 2º a 4º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 70,
+   "chave": "070-cap09-o-dirigente-decisao-omissao-e-cargo",
+   "titulo": "O dirigente, a decisão, a omissão e o compliance como dever de garante",
+   "tem_artigo": true
+  },
+  {
+   "n": 71,
+   "chave": "071-cap09-penas-da-pessoa-juridica-arts-21-a-2",
+   "titulo": "Penas da pessoa jurídica (arts. 21 a 24) e processo",
+   "tem_artigo": true
+  },
+  {
+   "n": 72,
+   "chave": "072-cap09-crime-e-contravencao-nocoes-compleme",
+   "titulo": "Crime e contravenção: noções complementares",
+   "tem_artigo": true
+  },
+  {
+   "n": 73,
+   "chave": "073-cap10-caso-de-abertura-e-por-que-estudar-a",
+   "titulo": "Teoria do crime em quadro: o caso da enfermeira e do prontuário",
+   "tem_artigo": true
+  },
+  {
+   "n": 74,
+   "chave": "074-cap10-causalismo-naturalista-liszt-e-belin",
+   "titulo": "Causalismo naturalista (Liszt e Beling) e neokantismo",
+   "tem_artigo": true
+  },
+  {
+   "n": 75,
+   "chave": "075-cap10-finalismo-welzel",
+   "titulo": "Finalismo (Welzel)",
+   "tem_artigo": true
+  },
+  {
+   "n": 76,
+   "chave": "076-cap10-funcionalismo-roxin-e-jakobs",
+   "titulo": "Funcionalismo: Roxin e Jakobs",
+   "tem_artigo": true
+  },
+  {
+   "n": 77,
+   "chave": "077-cap10-o-que-o-brasil-adota",
+   "titulo": "A teoria do crime que o Brasil adota",
+   "tem_artigo": true
+  },
+  {
+   "n": 78,
+   "chave": "078-cap10-concepcoes-de-crime-tripartida-bipar",
+   "titulo": "Concepções de crime: tripartida, bipartida e quadripartida",
+   "tem_artigo": true
+  },
+  {
+   "n": 79,
+   "chave": "079-cap10-roteiro-de-resolucao-de-questao",
+   "titulo": "Roteiro de resolução de questão de teoria do crime",
+   "tem_artigo": true
+  },
+  {
+   "n": 80,
+   "chave": "080-cap10-casos-integrados-comentados",
+   "titulo": "Casos integrados comentados",
+   "tem_artigo": true
+  },
+  {
+   "n": 81,
+   "chave": "081-cap11-caso-de-abertura-e-conceito-principi",
+   "titulo": "Conceito, princípios e fins da pena: o caso de Lúcia",
+   "tem_artigo": true
+  },
+  {
+   "n": 82,
+   "chave": "082-cap11-especies-de-pena-art-32",
+   "titulo": "Espécies de pena (art. 32)",
+   "tem_artigo": true
+  },
+  {
+   "n": 83,
+   "chave": "083-cap11-sistemas-penitenciarios-e-regimes-de",
+   "titulo": "Sistemas penitenciários e regimes de cumprimento e regime inicial",
+   "tem_artigo": false
+  },
+  {
+   "n": 84,
+   "chave": "084-cap11-direitos-e-trabalho-do-preso",
+   "titulo": "Direitos e trabalho do preso",
+   "tem_artigo": true
+  },
+  {
+   "n": 85,
+   "chave": "085-cap11-penas-restritivas-de-direitos-arts-4",
+   "titulo": "Penas restritivas de direitos (arts. 43 a 48 e 54 a 57)",
+   "tem_artigo": true
+  },
+  {
+   "n": 86,
+   "chave": "086-cap11-pena-de-multa-arts-49-a-52-e-58",
+   "titulo": "Pena de multa (arts. 49 a 52 e 58)",
+   "tem_artigo": true
+  },
+  {
+   "n": 87,
+   "chave": "087-cap11-sistema-federal-rdd-e-regras-interna",
+   "titulo": "Sistema federal, RDD e regras internacionais",
+   "tem_artigo": true
+  },
+  {
+   "n": 88,
+   "chave": "088-cap11-saidas-temporarias-nocao",
+   "titulo": "Saídas temporárias: noção",
+   "tem_artigo": true
+  },
+  {
+   "n": 89,
+   "chave": "089-cap12-caso-de-abertura-e-individualizacao",
+   "titulo": "Individualização da pena e seus momentos: o caso de Diego",
+   "tem_artigo": true
+  },
+  {
+   "n": 90,
+   "chave": "090-cap12-primeira-fase-a-pena-base-e-as-oito",
+   "titulo": "Primeira fase: a pena-base e as oito circunstâncias judiciais",
+   "tem_artigo": true
+  },
+  {
+   "n": 91,
+   "chave": "091-cap12-segunda-fase-agravantes-atenuantes-e",
+   "titulo": "Segunda fase: agravantes, atenuantes e reincidência",
+   "tem_artigo": false
+  },
+  {
+   "n": 92,
+   "chave": "092-cap12-terceira-fase-causas-de-diminuicao-e",
+   "titulo": "Terceira fase da dosimetria: causas de diminuição e de aumento",
+   "tem_artigo": true
+  },
+  {
+   "n": 93,
+   "chave": "093-cap12-a-pena-de-multa-na-dosimetria-e-fech",
+   "titulo": "A multa na dosimetria e o fechamento: regime, sursis, detração",
+   "tem_artigo": true
+  },
+  {
+   "n": 94,
+   "chave": "094-cap12-a-sentenca-criminal",
+   "titulo": "A sentença criminal",
+   "tem_artigo": false
+  },
+  {
+   "n": 95,
+   "chave": "095-cap12-a-pena-na-otica-do-ministerio-public",
+   "titulo": "A pena na ótica do Ministério Público e da defesa",
+   "tem_artigo": true
+  },
+  {
+   "n": 96,
+   "chave": "096-cap13-caso-de-abertura-e-o-mapa-do-capitul",
+   "titulo": "Caso de abertura e o mapa do capítulo",
+   "tem_artigo": false
+  },
+  {
+   "n": 97,
+   "chave": "097-cap13-suspensao-condicional-da-pena-sursis",
+   "titulo": "Suspensão condicional da pena (sursis)",
+   "tem_artigo": true
+  },
+  {
+   "n": 98,
+   "chave": "098-cap13-livramento-condicional",
+   "titulo": "Livramento condicional",
+   "tem_artigo": false
+  },
+  {
+   "n": 99,
+   "chave": "099-cap13-efeitos-da-condenacao",
+   "titulo": "Efeitos da condenação",
+   "tem_artigo": false
+  },
+  {
+   "n": 100,
+   "chave": "100-cap13-reabilitacao-criminal",
+   "titulo": "Reabilitação criminal",
+   "tem_artigo": true
+  },
+  {
+   "n": 101,
+   "chave": "101-cap13-medidas-de-seguranca",
+   "titulo": "Medidas de segurança",
+   "tem_artigo": false
+  },
+  {
+   "n": 102,
+   "chave": "102-cap14-caso-de-abertura-e-o-mapa-do-capitul",
+   "titulo": "Punibilidade e figuras vizinhas: o caso da ofensa no grupo",
+   "tem_artigo": true
+  },
+  {
+   "n": 103,
+   "chave": "103-cap14-a-acao-penal-no-codigo-penal",
+   "titulo": "A ação penal no Código Penal",
+   "tem_artigo": false
+  },
+  {
+   "n": 104,
+   "chave": "104-cap14-extincao-da-punibilidade",
+   "titulo": "Extinção da punibilidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 105,
+   "chave": "105-cap14-prescricao",
+   "titulo": "Prescrição penal",
+   "tem_artigo": true
+  },
+  {
+   "n": 106,
+   "chave": "106-cap14-institutos-despenalizadores-da-lei-9",
+   "titulo": "Institutos despenalizadores da Lei 9.099/1995",
+   "tem_artigo": true
+  },
+  {
+   "n": 107,
+   "chave": "107-cap14-extincao-da-punibilidade-pelo-pagame",
+   "titulo": "Extinção da punibilidade pelo pagamento do tributo",
+   "tem_artigo": true
+  },
+  {
+   "n": 108,
+   "chave": "108-cap15-caso-de-abertura-e-natureza-juridica",
+   "titulo": "Caso de abertura e natureza jurídica e princípios da execução",
+   "tem_artigo": false
+  },
+  {
+   "n": 109,
+   "chave": "109-cap15-trabalho-estabelecimentos-e-identifi",
+   "titulo": "Trabalho, estabelecimentos e identificação genética",
+   "tem_artigo": true
+  },
+  {
+   "n": 110,
+   "chave": "110-cap15-regimes-e-progressao",
+   "titulo": "Regimes e progressão",
+   "tem_artigo": false
+  },
+  {
+   "n": 111,
+   "chave": "111-cap15-faltas-disciplinares-sancoes-e-rdd",
+   "titulo": "Faltas disciplinares, sanções e RDD",
+   "tem_artigo": false
+  },
+  {
+   "n": 112,
+   "chave": "112-cap15-remicao",
+   "titulo": "Remição",
+   "tem_artigo": false
+  },
+  {
+   "n": 113,
+   "chave": "113-cap15-permissao-de-saida-e-saida-temporari",
+   "titulo": "Permissão de saída e saída temporária",
+   "tem_artigo": true
+  },
+  {
+   "n": 114,
+   "chave": "114-cap15-livramento-condicional-na-lep",
+   "titulo": "Livramento condicional na LEP",
+   "tem_artigo": true
+  },
+  {
+   "n": 115,
+   "chave": "115-cap16-caso-de-abertura-e-a-justica-penal-c",
+   "titulo": "Justiça penal consensual no sistema: o caso do documento falso",
+   "tem_artigo": true
+  },
+  {
+   "n": 116,
+   "chave": "116-cap16-transacao-penal",
+   "titulo": "Transação penal",
+   "tem_artigo": true
+  },
+  {
+   "n": 117,
+   "chave": "117-cap16-suspensao-condicional-do-processo-su",
+   "titulo": "Suspensão condicional do processo (sursis processual)",
+   "tem_artigo": true
+  },
+  {
+   "n": 118,
+   "chave": "118-cap16-acordo-de-nao-persecucao-penal-anpp",
+   "titulo": "Acordo de não persecução penal (ANPP)",
+   "tem_artigo": false
+  },
+  {
+   "n": 119,
+   "chave": "119-cap16-colaboracao-premiada",
+   "titulo": "Colaboração premiada",
+   "tem_artigo": false
+  },
+  {
+   "n": 120,
+   "chave": "120-cap16-fronteira-com-o-processo-penal-e-com",
+   "titulo": "Fronteira com o Processo Penal e com o livro de Formas Consensuais",
+   "tem_artigo": true
+  },
+  {
+   "n": 121,
+   "chave": "121-cap17-caso-de-abertura-e-visao-geral-e-met",
+   "titulo": "Caso de abertura e visão geral e método de estudo",
+   "tem_artigo": false
+  },
+  {
+   "n": 122,
+   "chave": "122-cap17-homicidio-art-121",
+   "titulo": "Homicídio (art. 121)",
+   "tem_artigo": false
+  },
+  {
+   "n": 123,
+   "chave": "123-cap17-feminicidio-art-121-a-e-vicaricidio",
+   "titulo": "Feminicídio (art. 121-A) e vicaricídio (art. 121-B)",
+   "tem_artigo": false
+  },
+  {
+   "n": 124,
+   "chave": "124-cap17-induzimento-instigacao-ou-auxilio-a",
+   "titulo": "Induzimento, instigação ou auxílio a suicídio ou automutilação",
+   "tem_artigo": true
+  },
+  {
+   "n": 125,
+   "chave": "125-cap17-infanticidio-e-aborto-arts-123-a-128",
+   "titulo": "Infanticídio e aborto (arts. 123 a 128)",
+   "tem_artigo": true
+  },
+  {
+   "n": 126,
+   "chave": "126-cap17-lesao-corporal-art-129",
+   "titulo": "Lesão corporal (art. 129)",
+   "tem_artigo": false
+  },
+  {
+   "n": 127,
+   "chave": "127-cap17-periclitacao-da-vida-e-da-saude-arts",
+   "titulo": "Periclitação da vida e da saúde (arts. 130 a 137)",
+   "tem_artigo": true
+  },
+  {
+   "n": 128,
+   "chave": "128-cap17-crimes-da-lei-de-transplantes-lei-9",
+   "titulo": "Crimes da Lei de Transplantes (Lei 9.434/1997, arts. 14 a 20)",
+   "tem_artigo": true
+  },
+  {
+   "n": 129,
+   "chave": "129-cap18-caso-de-abertura-e-crimes-contra-a-h",
+   "titulo": "Caso de abertura e crimes contra a honra (arts. 138 a 145)",
+   "tem_artigo": false
+  },
+  {
+   "n": 130,
+   "chave": "130-cap18-crimes-contra-a-liberdade-pessoal-ar",
+   "titulo": "Crimes contra a liberdade pessoal (arts. 146 a 149-A)",
+   "tem_artigo": false
+  },
+  {
+   "n": 131,
+   "chave": "131-cap18-crimes-contra-a-inviolabilidade-do-d",
+   "titulo": "Crimes contra o domicílio, a correspondência e os segredos",
+   "tem_artigo": true
+  },
+  {
+   "n": 132,
+   "chave": "132-cap18-crimes-de-preconceito-de-raca-ou-de",
+   "titulo": "Crimes de preconceito de raça ou de cor (Lei 7.716/1989)",
+   "tem_artigo": false
+  },
+  {
+   "n": 133,
+   "chave": "133-cap19-caso-de-abertura-e-visao-geral-e-met",
+   "titulo": "Visão geral e método: o caso de Rafael na loja de eletrônicos",
+   "tem_artigo": true
+  },
+  {
+   "n": 134,
+   "chave": "134-cap19-furto-art-155",
+   "titulo": "Furto (art. 155)",
+   "tem_artigo": false
+  },
+  {
+   "n": 135,
+   "chave": "135-cap19-roubo-art-157",
+   "titulo": "Roubo (art. 157)",
+   "tem_artigo": false
+  },
+  {
+   "n": 136,
+   "chave": "136-cap19-extorsao-e-extorsao-mediante-sequest",
+   "titulo": "Extorsão e extorsão mediante sequestro (arts. 158 a 160)",
+   "tem_artigo": false
+  },
+  {
+   "n": 137,
+   "chave": "137-cap19-usurpacao-e-dano-arts-161-a-167",
+   "titulo": "Usurpação e dano (arts. 161 a 167)",
+   "tem_artigo": true
+  },
+  {
+   "n": 138,
+   "chave": "138-cap19-apropriacao-indebita-e-crimes-afins",
+   "titulo": "Apropriação indébita e crimes afins (arts. 168 a 170)",
+   "tem_artigo": true
+  },
+  {
+   "n": 139,
+   "chave": "139-cap19-estelionato-e-outras-fraudes-arts-17",
+   "titulo": "Estelionato e outras fraudes (arts. 171 a 179)",
+   "tem_artigo": false
+  },
+  {
+   "n": 140,
+   "chave": "140-cap19-receptacao-arts-180-a-180-a",
+   "titulo": "Receptação (arts. 180 a 180-A)",
+   "tem_artigo": false
+  },
+  {
+   "n": 141,
+   "chave": "141-cap19-disposicoes-gerais-imunidades-e-escu",
+   "titulo": "Disposições gerais: imunidades e escusas (arts. 181 a 183-A)",
+   "tem_artigo": false
+  },
+  {
+   "n": 142,
+   "chave": "142-cap20-caso-de-abertura-e-visao-geral-e-met",
+   "titulo": "Caso de abertura e visão geral e método",
+   "tem_artigo": false
+  },
+  {
+   "n": 143,
+   "chave": "143-cap20-crimes-contra-a-liberdade-sexual-art",
+   "titulo": "Crimes contra a liberdade sexual (arts. 213 a 216-B)",
+   "tem_artigo": true
+  },
+  {
+   "n": 144,
+   "chave": "144-cap20-crimes-sexuais-contra-vulneravel-art",
+   "titulo": "Crimes sexuais contra vulnerável (arts. 217-A a 218-C)",
+   "tem_artigo": false
+  },
+  {
+   "n": 145,
+   "chave": "145-cap20-disposicoes-gerais-do-titulo-vi-arts",
+   "titulo": "Disposições gerais do Título VI (arts. 225 a 234-C)",
+   "tem_artigo": true
+  },
+  {
+   "n": 146,
+   "chave": "146-cap20-lenocinio-e-trafico-arts-227-a-230",
+   "titulo": "Lenocínio e tráfico: arts. 227 a 230",
+   "tem_artigo": true
+  },
+  {
+   "n": 147,
+   "chave": "147-cap20-crimes-contra-o-sentimento-religioso",
+   "titulo": "Crimes contra o sentimento religioso e o respeito aos mortos",
+   "tem_artigo": true
+  },
+  {
+   "n": 148,
+   "chave": "148-cap20-crimes-contra-a-familia-arts-235-a-2",
+   "titulo": "Crimes contra a família (arts. 235 a 249)",
+   "tem_artigo": true
+  },
+  {
+   "n": 149,
+   "chave": "149-cap21-caso-de-abertura-e-o-mapa-do-capitul",
+   "titulo": "Incolumidade pública: o caso do incêndio do depósito de combustível",
+   "tem_artigo": true
+  },
+  {
+   "n": 150,
+   "chave": "150-cap21-crimes-de-perigo-comum-arts-250-a-25",
+   "titulo": "Crimes de perigo comum (arts. 250 a 259)",
+   "tem_artigo": true
+  },
+  {
+   "n": 151,
+   "chave": "151-cap21-seguranca-dos-meios-de-transporte-e",
+   "titulo": "Segurança dos meios de transporte e de comunicação (arts. 260 a 266)",
+   "tem_artigo": false
+  },
+  {
+   "n": 152,
+   "chave": "152-cap21-crimes-contra-a-saude-publica-arts-2",
+   "titulo": "Crimes contra a saúde pública (arts. 267 a 285)",
+   "tem_artigo": true
+  },
+  {
+   "n": 153,
+   "chave": "153-cap21-crimes-contra-a-paz-publica-arts-286",
+   "titulo": "Crimes contra a paz pública (arts. 286 a 288-A)",
+   "tem_artigo": true
+  },
+  {
+   "n": 154,
+   "chave": "154-cap22-caso-de-abertura-e-o-mapa-do-capitul",
+   "titulo": "Falsidades: o caso da transportadora e da carteira vencida",
+   "tem_artigo": true
+  },
+  {
+   "n": 155,
+   "chave": "155-cap22-moeda-falsa-e-crimes-assimilados-art",
+   "titulo": "Moeda falsa e crimes assimilados (arts. 289 a 292)",
+   "tem_artigo": true
+  },
+  {
+   "n": 156,
+   "chave": "156-cap22-papeis-publicos-selos-e-sinais-arts",
+   "titulo": "Papéis públicos, selos e sinais (arts. 293 a 296, 303 e 306)",
+   "tem_artigo": true
+  },
+  {
+   "n": 157,
+   "chave": "157-cap22-falsidade-documental-arts-297-a-305",
+   "titulo": "Falsidade documental (arts. 297 a 305)",
+   "tem_artigo": true
+  },
+  {
+   "n": 158,
+   "chave": "158-cap22-absorcao-e-competencia-as-sumulas",
+   "titulo": "Absorção e competência: as súmulas sobre falsidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 159,
+   "chave": "159-cap22-falsa-identidade-e-outras-fraudes-ar",
+   "titulo": "Falsa identidade e outras fraudes (arts. 307 a 311-A)",
+   "tem_artigo": true
+  },
+  {
+   "n": 160,
+   "chave": "160-cap22-crimes-contra-a-propriedade-intelect",
+   "titulo": "Crimes contra a propriedade intelectual (CP, arts. 184 e 186)",
+   "tem_artigo": true
+  },
+  {
+   "n": 161,
+   "chave": "161-cap22-crimes-contra-a-propriedade-industri",
+   "titulo": "Crimes contra a propriedade industrial (Lei 9.279/1996)",
+   "tem_artigo": true
+  },
+  {
+   "n": 162,
+   "chave": "162-cap22-crimes-contra-a-organizacao-do-traba",
+   "titulo": "Crimes contra a organização do trabalho (arts. 197 a 207)",
+   "tem_artigo": true
+  },
+  {
+   "n": 163,
+   "chave": "163-cap23-caso-de-abertura-e-o-mapa-do-capitul",
+   "titulo": "Crimes contra a Administração: o contrato emergencial sem licitação",
+   "tem_artigo": true
+  },
+  {
+   "n": 164,
+   "chave": "164-cap23-funcionario-publico-para-efeitos-pen",
+   "titulo": "Funcionário público para efeitos penais (art. 327)",
+   "tem_artigo": true
+  },
+  {
+   "n": 165,
+   "chave": "165-cap23-peculato-e-crimes-sobre-sistemas-e-d",
+   "titulo": "Peculato e crimes sobre sistemas e documentos (arts. 312 a 315)",
+   "tem_artigo": true
+  },
+  {
+   "n": 166,
+   "chave": "166-cap23-concussao-excesso-de-exacao-e-corrup",
+   "titulo": "Concussão, excesso de exação e corrupção (arts. 316, 317 e 333)",
+   "tem_artigo": true
+  },
+  {
+   "n": 167,
+   "chave": "167-cap23-infracoes-de-dever-e-outros-crimes-f",
+   "titulo": "Infrações de dever e outros crimes funcionais (arts. 318 a 326)",
+   "tem_artigo": true
+  },
+  {
+   "n": 168,
+   "chave": "168-cap23-crimes-de-particular-contra-a-admini",
+   "titulo": "Crimes de particular contra a administração em geral",
+   "tem_artigo": true
+  },
+  {
+   "n": 169,
+   "chave": "169-cap23-corrupcao-em-transacao-comercial-int",
+   "titulo": "Corrupção em transação comercial internacional (arts. 337-B a 337-D)",
+   "tem_artigo": true
+  },
+  {
+   "n": 170,
+   "chave": "170-cap23-crimes-contra-a-administracao-da-jus",
+   "titulo": "Crimes contra a administração da justiça (arts. 338 a 359)",
+   "tem_artigo": true
+  },
+  {
+   "n": 171,
+   "chave": "171-cap23-crimes-contra-as-financas-publicas-a",
+   "titulo": "Crimes contra as finanças públicas (arts. 359-A a 359-H)",
+   "tem_artigo": true
+  },
+  {
+   "n": 172,
+   "chave": "172-cap23-improbidade-e-crime-relacao-entre-as",
+   "titulo": "Improbidade e crime: relação entre as esferas",
+   "tem_artigo": true
+  },
+  {
+   "n": 173,
+   "chave": "173-cap23-competencia-e-prerrogativa-de-foro",
+   "titulo": "Competência e prerrogativa de foro",
+   "tem_artigo": false
+  },
+  {
+   "n": 174,
+   "chave": "174-cap24-caso-de-abertura-e-o-mapa-do-capitul",
+   "titulo": "Crimes contra o Estado Democrático: o caso da invasão dos Poderes",
+   "tem_artigo": true
+  },
+  {
+   "n": 175,
+   "chave": "175-cap24-crimes-contra-o-estado-democratico-d",
+   "titulo": "Crimes contra o Estado Democrático de Direito (CP, arts. 359-I a 359-U)",
+   "tem_artigo": false
+  },
+  {
+   "n": 176,
+   "chave": "176-cap24-abuso-de-autoridade-parte-geral-lei",
+   "titulo": "Abuso de autoridade: parte geral (Lei 13.869/2019)",
+   "tem_artigo": true
+  },
+  {
+   "n": 177,
+   "chave": "177-cap24-abuso-de-autoridade-prisao-interroga",
+   "titulo": "Abuso de autoridade: prisão, interrogatório, domicílio e prova",
+   "tem_artigo": true
+  },
+  {
+   "n": 178,
+   "chave": "178-cap24-abuso-de-autoridade-persecucao-acess",
+   "titulo": "Abuso de autoridade: persecução, acesso e comunicação",
+   "tem_artigo": true
+  },
+  {
+   "n": 179,
+   "chave": "179-cap24-crimes-de-responsabilidade-lei-1-079",
+   "titulo": "Crimes de responsabilidade: Lei 1.079/1950",
+   "tem_artigo": true
+  },
+  {
+   "n": 180,
+   "chave": "180-cap24-crimes-de-prefeitos-e-vereadores-dec",
+   "titulo": "Crimes de prefeitos e vereadores (Decreto-Lei 201/1967)",
+   "tem_artigo": true
+  },
+  {
+   "n": 181,
+   "chave": "181-cap24-uso-da-forca-e-armas-de-fogo",
+   "titulo": "Uso da força e armas de fogo",
+   "tem_artigo": true
+  },
+  {
+   "n": 182,
+   "chave": "182-cap25-caso-de-abertura-e-conceitos-e-panor",
+   "titulo": "Crimes cibernéticos: o caso do falso pedido de Pix de um filho",
+   "tem_artigo": true
+  },
+  {
+   "n": 183,
+   "chave": "183-cap25-invasao-de-dispositivo-informatico-c",
+   "titulo": "Invasão de dispositivo informático (CP, art. 154-A)",
+   "tem_artigo": true
+  },
+  {
+   "n": 184,
+   "chave": "184-cap25-fraude-eletronica-furto-eletronico-e",
+   "titulo": "Fraude eletrônica, furto eletrônico e golpes bancários",
+   "tem_artigo": false
+  },
+  {
+   "n": 185,
+   "chave": "185-cap25-perseguicao-intimidacao-sistematica",
+   "titulo": "Perseguição, intimidação sistemática e violência psicológica",
+   "tem_artigo": false
+  },
+  {
+   "n": 186,
+   "chave": "186-cap25-registro-e-divulgacao-de-cena-intima",
+   "titulo": "Registro e divulgação de cena íntima",
+   "tem_artigo": false
+  },
+  {
+   "n": 187,
+   "chave": "187-cap25-deepfake-e-crimes-por-inteligencia-a",
+   "titulo": "Deepfake e crimes por inteligência artificial",
+   "tem_artigo": false
+  },
+  {
+   "n": 188,
+   "chave": "188-cap25-competencia-e-lugar-do-crime-e-prova",
+   "titulo": "Competência e lugar do crime e prova digital",
+   "tem_artigo": false
+  },
+  {
+   "n": 189,
+   "chave": "189-cap26-caso-de-abertura-e-o-eixo-constituci",
+   "titulo": "Crime organizado: o caso da facção Pé de Serra e os hediondos",
+   "tem_artigo": true
+  },
+  {
+   "n": 190,
+   "chave": "190-cap26-crimes-hediondos-lei-8-072-1990",
+   "titulo": "Crimes hediondos (Lei 8.072/1990)",
+   "tem_artigo": false
+  },
+  {
+   "n": 191,
+   "chave": "191-cap26-tortura-lei-9-455-1997",
+   "titulo": "Tortura (Lei 9.455/1997)",
+   "tem_artigo": false
+  },
+  {
+   "n": 192,
+   "chave": "192-cap26-genocidio-lei-2-889-1956",
+   "titulo": "Genocídio (Lei 2.889/1956)",
+   "tem_artigo": true
+  },
+  {
+   "n": 193,
+   "chave": "193-cap26-terrorismo-lei-13-260-2016",
+   "titulo": "Terrorismo (Lei 13.260/2016)",
+   "tem_artigo": true
+  },
+  {
+   "n": 194,
+   "chave": "194-cap26-organizacao-criminosa-lei-12-850-201",
+   "titulo": "Organização criminosa (Lei 12.850/2013)",
+   "tem_artigo": false
+  },
+  {
+   "n": 195,
+   "chave": "195-cap26-convencoes-internacionais-e-crime-tr",
+   "titulo": "Convenções internacionais e crime transnacional",
+   "tem_artigo": true
+  },
+  {
+   "n": 196,
+   "chave": "196-cap27-caso-de-abertura-e-estrutura-da-lei",
+   "titulo": "Caso de abertura e estrutura da lei e norma penal em branco",
+   "tem_artigo": false
+  },
+  {
+   "n": 197,
+   "chave": "197-cap27-uso-porte-para-consumo-pessoal-arts",
+   "titulo": "Uso: porte para consumo pessoal (arts. 28 a 30)",
+   "tem_artigo": false
+  },
+  {
+   "n": 198,
+   "chave": "198-cap27-trafico-e-figuras-equiparadas-arts-3",
+   "titulo": "Tráfico e figuras equiparadas (arts. 33 a 37)",
+   "tem_artigo": true
+  },
+  {
+   "n": 199,
+   "chave": "199-cap27-majorantes-dosimetria-e-vedacoes-art",
+   "titulo": "Majorantes, dosimetria e vedações (arts. 40 a 47)",
+   "tem_artigo": false
+  },
+  {
+   "n": 200,
+   "chave": "200-cap27-procedimento-arts-48-a-64",
+   "titulo": "Procedimento da Lei de Drogas (arts. 48 a 64)",
+   "tem_artigo": true
+  },
+  {
+   "n": 201,
+   "chave": "201-cap27-competencia-e-trafico-transnacional",
+   "titulo": "Competência e tráfico transnacional",
+   "tem_artigo": true
+  },
+  {
+   "n": 202,
+   "chave": "202-cap28-caso-de-abertura-e-lei-maria-da-penh",
+   "titulo": "Caso de abertura e lei Maria da Penha: âmbito, sujeitos e formas de violência",
+   "tem_artigo": false
+  },
+  {
+   "n": 203,
+   "chave": "203-cap28-atendimento-afastamento-do-agressor",
+   "titulo": "Atendimento, afastamento do agressor e medidas protetivas",
+   "tem_artigo": true
+  },
+  {
+   "n": 204,
+   "chave": "204-cap28-o-crime-de-descumprimento-art-24-a",
+   "titulo": "O crime de descumprimento (art. 24-A)",
+   "tem_artigo": false
+  },
+  {
+   "n": 205,
+   "chave": "205-cap28-processo-acao-penal-retratacao-e-dec",
+   "titulo": "Processo, ação penal, retratação e decadência na Lei Maria da Penha",
+   "tem_artigo": true
+  },
+  {
+   "n": 206,
+   "chave": "206-cap28-feminicidio-vicaricidio-e-lesao-corp",
+   "titulo": "Feminicídio, vicaricídio e lesão corporal contra a mulher",
+   "tem_artigo": false
+  },
+  {
+   "n": 207,
+   "chave": "207-cap28-lei-henry-borel-lei-14-344-2022-e-le",
+   "titulo": "Lei Henry Borel (Lei 14.344/2022) e Lei 13.431/2017",
+   "tem_artigo": true
+  },
+  {
+   "n": 208,
+   "chave": "208-cap28-crimes-do-eca-arts-225-a-244-c",
+   "titulo": "Crimes do ECA (arts. 225 a 244-C)",
+   "tem_artigo": false
+  },
+  {
+   "n": 209,
+   "chave": "209-cap28-estatuto-da-pessoa-idosa-lei-10-741",
+   "titulo": "Estatuto da Pessoa Idosa (Lei 10.741/2003)",
+   "tem_artigo": true
+  },
+  {
+   "n": 210,
+   "chave": "210-cap28-estatuto-da-pessoa-com-deficiencia-l",
+   "titulo": "Estatuto da Pessoa com Deficiência (Lei 13.146/2015)",
+   "tem_artigo": true
+  },
+  {
+   "n": 211,
+   "chave": "211-cap28-atuacao-da-autoridade-policial-e-do",
+   "titulo": "Atuação da autoridade policial e do Ministério Público",
+   "tem_artigo": true
+  },
+  {
+   "n": 212,
+   "chave": "212-cap29-caso-de-abertura-e-o-mapa-do-capitul",
+   "titulo": "Crimes de trânsito: o caso de Marcelo e a ideia central",
+   "tem_artigo": true
+  },
+  {
+   "n": 213,
+   "chave": "213-cap29-estatuto-do-desarmamento-lei-10-826",
+   "titulo": "Estatuto do Desarmamento (Lei 10.826/2003)",
+   "tem_artigo": false
+  },
+  {
+   "n": 214,
+   "chave": "214-cap29-crimes-de-transito-ctb-arts-291-a-31",
+   "titulo": "Crimes de trânsito (CTB, arts. 291 a 312-B)",
+   "tem_artigo": true
+  },
+  {
+   "n": 215,
+   "chave": "215-cap29-lei-das-contravencoes-penais-decreto",
+   "titulo": "Lei das Contravenções Penais (Decreto-Lei 3.688/1941)",
+   "tem_artigo": false
+  },
+  {
+   "n": 216,
+   "chave": "216-cap29-leis-esparsas",
+   "titulo": "Leis esparsas: economia popular e outras",
+   "tem_artigo": true
+  },
+  {
+   "n": 217,
+   "chave": "217-cap30-caso-de-abertura-e-o-mapa-do-capitul",
+   "titulo": "Crimes econômicos: o caso do ICMS cobrado e não repassado",
+   "tem_artigo": true
+  },
+  {
+   "n": 218,
+   "chave": "218-cap30-crimes-contra-a-ordem-tributaria-lei",
+   "titulo": "Crimes contra a ordem tributária (Lei 8.137/1990)",
+   "tem_artigo": true
+  },
+  {
+   "n": 219,
+   "chave": "219-cap30-crimes-contra-o-sistema-financeiro-n",
+   "titulo": "Crimes contra o Sistema Financeiro Nacional (Lei 7.492/1986)",
+   "tem_artigo": true
+  },
+  {
+   "n": 220,
+   "chave": "220-cap30-mercado-de-capitais-lei-6-385-1976-e",
+   "titulo": "Mercado de capitais (Lei 6.385/1976) e lavagem de capitais (Lei 9.613/1998)",
+   "tem_artigo": false
+  },
+  {
+   "n": 221,
+   "chave": "221-cap30-crimes-falimentares-lei-11-101-2005",
+   "titulo": "Crimes falimentares (Lei 11.101/2005)",
+   "tem_artigo": true
+  },
+  {
+   "n": 222,
+   "chave": "222-cap30-crimes-ambientais-lei-9-605-1998",
+   "titulo": "Crimes ambientais (Lei 9.605/1998)",
+   "tem_artigo": false
+  },
+  {
+   "n": 223,
+   "chave": "223-cap30-crimes-contra-as-relacoes-de-consumo",
+   "titulo": "Crimes contra as relações de consumo (CDC, arts. 61 a 80)",
+   "tem_artigo": true
+  },
+  {
+   "n": 224,
+   "chave": "224-cap31-caso-de-abertura-e-crimes-militares",
+   "titulo": "Crimes militares: o caso do cabo de folga no bar",
+   "tem_artigo": true
+  },
+  {
+   "n": 225,
+   "chave": "225-cap31-crimes-eleitorais",
+   "titulo": "Crimes eleitorais",
+   "tem_artigo": true
+  },
+  {
+   "n": 226,
+   "chave": "226-cap31-crimes-contra-a-ordem-economica",
+   "titulo": "Crimes contra a ordem econômica",
+   "tem_artigo": true
+  }
+ ]
+}
