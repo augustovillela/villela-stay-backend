@@ -1,0 +1,833 @@
+{
+ "total": 138,
+ "aulas": [
+  {
+   "n": 1,
+   "chave": "001-cap01-o-que-e-o-direito-processual-do-trab",
+   "titulo": "O que é o direito processual do trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "chave": "002-cap01-principios",
+   "titulo": "Princípios do processo do trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "chave": "003-cap01-interpretacao-e-integracao-subsidiar",
+   "titulo": "Interpretação e integração: subsidiariedade e supletividade",
+   "tem_artigo": true
+  },
+  {
+   "n": 4,
+   "chave": "004-cap01-eficacia-da-lei-processual-no-tempo",
+   "titulo": "Eficácia da lei processual no tempo e no espaço",
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "chave": "005-cap02-por-que-estudar-a-historia-do-proces",
+   "titulo": "Por que estudar a história do processo do trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "chave": "006-cap02-a-constituicao-de-1988-e-as-emendas",
+   "titulo": "A Constituição de 1988 e as emendas na Justiça do Trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 7,
+   "chave": "007-cap02-a-onda-legislativa-infraconstitucion",
+   "titulo": "A onda legislativa infraconstitucional (2001 a 2018)",
+   "tem_artigo": false
+  },
+  {
+   "n": 8,
+   "chave": "008-cap02-desdobramentos-recentes-2023-a-2026",
+   "titulo": "Desdobramentos recentes (2023 a 2026)",
+   "tem_artigo": false
+  },
+  {
+   "n": 9,
+   "chave": "009-cap02-linha-do-tempo",
+   "titulo": "Linha do tempo",
+   "tem_artigo": false
+  },
+  {
+   "n": 10,
+   "chave": "010-cap02-decisoes-e-atos-essenciais",
+   "titulo": "Decisões e atos essenciais",
+   "tem_artigo": false
+  },
+  {
+   "n": 11,
+   "chave": "011-cap03-o-desenho-constitucional",
+   "titulo": "O desenho constitucional da Justiça do Trabalho: órgãos e graus",
+   "tem_artigo": true
+  },
+  {
+   "n": 12,
+   "chave": "012-cap03-o-tribunal-superior-do-trabalho",
+   "titulo": "O Tribunal Superior do Trabalho: composição e requisitos",
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "chave": "013-cap03-os-tribunais-regionais-do-trabalho",
+   "titulo": "Os Tribunais Regionais do Trabalho: composição",
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "chave": "014-cap03-as-varas-do-trabalho-e-os-juizes",
+   "titulo": "As Varas do Trabalho e os juízes: ingresso e garantias",
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "chave": "015-cap03-juizes-de-direito-com-jurisdicao-tra",
+   "titulo": "Juízes de direito com jurisdição trabalhista",
+   "tem_artigo": true
+  },
+  {
+   "n": 16,
+   "chave": "016-cap03-corregedorias",
+   "titulo": "Corregedorias da Justiça do Trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 17,
+   "chave": "017-cap04-nocoes-gerais-e-competencia-em-razao",
+   "titulo": "Noções gerais e competência em razão da matéria (CF, art. 114)",
+   "tem_artigo": false
+  },
+  {
+   "n": 18,
+   "chave": "018-cap04-competencia-em-razao-da-pessoa-e-fun",
+   "titulo": "Competência em razão da pessoa e funcional",
+   "tem_artigo": true
+  },
+  {
+   "n": 19,
+   "chave": "019-cap04-competencia-em-razao-do-lugar-clt-ar",
+   "titulo": "Competência em razão do lugar (CLT, art. 651)",
+   "tem_artigo": true
+  },
+  {
+   "n": 20,
+   "chave": "020-cap04-conflitos-de-competencia",
+   "titulo": "Conflitos de competência na Justiça do Trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 21,
+   "chave": "021-cap05-ponto-de-partida-como-se-fixa-a-comp",
+   "titulo": "Como se fixa a competência material da Justiça do Trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 22,
+   "chave": "022-cap05-relacao-de-trabalho-relacao-de-consu",
+   "titulo": "Relação de trabalho e relação de consumo: Súmula 363 do STJ",
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "chave": "023-cap05-servidores-publicos",
+   "titulo": "Servidores públicos e a Justiça do Trabalho: ADI 3395",
+   "tem_artigo": true
+  },
+  {
+   "n": 24,
+   "chave": "024-cap05-acidente-de-trabalho-sumula-vinculan",
+   "titulo": "Acidente de trabalho e a Súmula Vinculante 22",
+   "tem_artigo": true
+  },
+  {
+   "n": 25,
+   "chave": "025-cap05-contribuicoes-previdenciarias-sumula",
+   "titulo": "Contribuições previdenciárias: Súmula Vinculante 53",
+   "tem_artigo": true
+  },
+  {
+   "n": 26,
+   "chave": "026-cap05-a-pessoa-juridica-prestadora-de-serv",
+   "titulo": "A pessoa jurídica prestadora de serviços: \"pejotização\" e terceirização",
+   "tem_artigo": false
+  },
+  {
+   "n": 27,
+   "chave": "027-cap05-outras-fronteiras-que-a-prova-explor",
+   "titulo": "Outras fronteiras da competência que a prova explora",
+   "tem_artigo": true
+  },
+  {
+   "n": 28,
+   "chave": "028-cap06-as-partes-e-suas-capacidades",
+   "titulo": "As partes e suas capacidades no processo do trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 29,
+   "chave": "029-cap06-comparecimento-em-audiencia-preposto",
+   "titulo": "Comparecimento em audiência: preposto e representantes",
+   "tem_artigo": false
+  },
+  {
+   "n": 30,
+   "chave": "030-cap06-jus-postulandi",
+   "titulo": "Jus postulandi no processo do trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 31,
+   "chave": "031-cap06-o-mandato",
+   "titulo": "O mandato no processo do trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 32,
+   "chave": "032-cap06-substituicao-processual-pelo-sindica",
+   "titulo": "Substituição processual pelo sindicato e representação por associações",
+   "tem_artigo": true
+  },
+  {
+   "n": 33,
+   "chave": "033-cap06-litisconsorcio",
+   "titulo": "Litisconsórcio no processo do trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 34,
+   "chave": "034-cap06-assistencia-judiciaria-e-justica-gra",
+   "titulo": "Assistência judiciária e justiça gratuita",
+   "tem_artigo": false
+  },
+  {
+   "n": 35,
+   "chave": "035-cap07-o-ministerio-publico-do-trabalho",
+   "titulo": "O Ministério Público do Trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 36,
+   "chave": "036-cap07-os-sindicatos-no-processo",
+   "titulo": "Os cinco papéis do sindicato no processo",
+   "tem_artigo": true
+  },
+  {
+   "n": 37,
+   "chave": "037-cap07-honorarios-advocaticios-e-o-sindicat",
+   "titulo": "Honorários advocatícios e o sindicato",
+   "tem_artigo": false
+  },
+  {
+   "n": 38,
+   "chave": "038-cap07-a-defensoria-publica",
+   "titulo": "A Defensoria Pública",
+   "tem_artigo": false
+  },
+  {
+   "n": 39,
+   "chave": "039-cap08-atos-e-termos-processuais",
+   "titulo": "Atos e termos processuais: publicidade e horário",
+   "tem_artigo": true
+  },
+  {
+   "n": 40,
+   "chave": "040-cap08-prazos",
+   "titulo": "Prazos processuais no processo do trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 41,
+   "chave": "041-cap08-comunicacao-dos-atos",
+   "titulo": "Comunicação dos atos processuais: notificação e intimação",
+   "tem_artigo": true
+  },
+  {
+   "n": 42,
+   "chave": "042-cap08-custas-e-despesas-processuais",
+   "titulo": "Custas e despesas processuais (CLT, art. 789)",
+   "tem_artigo": true
+  },
+  {
+   "n": 43,
+   "chave": "043-cap08-responsabilidade-por-dano-processual",
+   "titulo": "Litigância de má-fé e responsabilidade por dano processual",
+   "tem_artigo": true
+  },
+  {
+   "n": 44,
+   "chave": "044-cap08-nulidades",
+   "titulo": "Nulidades no processo do trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 45,
+   "chave": "045-cap08-preclusao",
+   "titulo": "Preclusão no processo do trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 46,
+   "chave": "046-cap09-o-processo-judicial-eletronico-na-ju",
+   "titulo": "O processo judicial eletrônico na Justiça do Trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 47,
+   "chave": "047-cap09-comunicacao-eletronica-dos-atos-quat",
+   "titulo": "Comunicação eletrônica dos atos: quatro caminhos",
+   "tem_artigo": true
+  },
+  {
+   "n": 48,
+   "chave": "048-cap09-prazos-em-dias-uteis-metodo-de-conta",
+   "titulo": "Prazos em dias úteis: método de contagem",
+   "tem_artigo": true
+  },
+  {
+   "n": 49,
+   "chave": "049-cap09-deposito-recursal",
+   "titulo": "Depósito recursal: natureza e exigência",
+   "tem_artigo": true
+  },
+  {
+   "n": 50,
+   "chave": "050-cap10-dissidio-individual-e-dissidio-colet",
+   "titulo": "Dissídio individual e dissídio coletivo",
+   "tem_artigo": true
+  },
+  {
+   "n": 51,
+   "chave": "051-cap10-os-procedimentos-do-dissidio-individ",
+   "titulo": "Procedimentos do dissídio individual: ordinário, sumário e outros",
+   "tem_artigo": true
+  },
+  {
+   "n": 52,
+   "chave": "052-cap10-a-peticao-inicial-clt-art-840",
+   "titulo": "A petição inicial trabalhista (CLT, art. 840)",
+   "tem_artigo": true
+  },
+  {
+   "n": 53,
+   "chave": "053-cap10-emenda-indeferimento-e-aditamento",
+   "titulo": "Emenda, indeferimento e aditamento da petição inicial",
+   "tem_artigo": true
+  },
+  {
+   "n": 54,
+   "chave": "054-cap10-o-pedido",
+   "titulo": "O pedido na reclamação trabalhista",
+   "tem_artigo": true
+  },
+  {
+   "n": 55,
+   "chave": "055-cap10-o-procedimento-sumarissimo-da-inicia",
+   "titulo": "O procedimento sumaríssimo: da inicial ao recurso de revista",
+   "tem_artigo": true
+  },
+  {
+   "n": 56,
+   "chave": "056-cap11-a-audiencia-trabalhista-estrutura-e",
+   "titulo": "A audiência trabalhista: estrutura e tempo",
+   "tem_artigo": true
+  },
+  {
+   "n": 57,
+   "chave": "057-cap11-comparecimento-das-partes-e-nao-comp",
+   "titulo": "Comparecimento das partes, arquivamento e revelia",
+   "tem_artigo": true
+  },
+  {
+   "n": 58,
+   "chave": "058-cap11-conciliacao",
+   "titulo": "A conciliação como marca do processo do trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 59,
+   "chave": "059-cap11-a-resposta-do-reclamado",
+   "titulo": "A resposta do reclamado: prazo e forma",
+   "tem_artigo": true
+  },
+  {
+   "n": 60,
+   "chave": "060-cap11-excecoes-clt-arts-799-a-802",
+   "titulo": "Exceções de suspeição, impedimento e incompetência (arts. 799 a 802)",
+   "tem_artigo": true
+  },
+  {
+   "n": 61,
+   "chave": "061-cap11-compensacao-deducao-e-retencao-e-rec",
+   "titulo": "Compensação, dedução, retenção e reconvenção",
+   "tem_artigo": true
+  },
+  {
+   "n": 62,
+   "chave": "062-cap11-intervencao-de-terceiros",
+   "titulo": "Intervenção de terceiros no processo do trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 63,
+   "chave": "063-cap11-mapa-do-capitulo",
+   "titulo": "Mapa do capítulo: audiência e defesa",
+   "tem_artigo": true
+  },
+  {
+   "n": 64,
+   "chave": "064-cap12-principios-e-peculiaridades",
+   "titulo": "Objeto da prova: princípios e peculiaridades",
+   "tem_artigo": true
+  },
+  {
+   "n": 65,
+   "chave": "065-cap12-onus-da-prova-clt-art-818",
+   "titulo": "Ônus da prova no processo do trabalho (CLT, art. 818)",
+   "tem_artigo": true
+  },
+  {
+   "n": 66,
+   "chave": "066-cap12-oportunidade-da-prova-e-interrogator",
+   "titulo": "Oportunidade da prova, depoimento pessoal e confissão",
+   "tem_artigo": true
+  },
+  {
+   "n": 67,
+   "chave": "067-cap12-documentos-e-incidente-de-falsidade",
+   "titulo": "Documentos, incidente de falsidade e perícia",
+   "tem_artigo": true
+  },
+  {
+   "n": 68,
+   "chave": "068-cap12-testemunhas",
+   "titulo": "Testemunhas no processo do trabalho: regras centrais",
+   "tem_artigo": true
+  },
+  {
+   "n": 69,
+   "chave": "069-cap12-mapa-do-capitulo",
+   "titulo": "Mapa do capítulo: provas",
+   "tem_artigo": true
+  },
+  {
+   "n": 70,
+   "chave": "070-cap13-jornada-de-trabalho-e-horas-extras",
+   "titulo": "Prova da jornada de trabalho e das horas extras",
+   "tem_artigo": true
+  },
+  {
+   "n": 71,
+   "chave": "071-cap13-insalubridade",
+   "titulo": "Prova da insalubridade",
+   "tem_artigo": true
+  },
+  {
+   "n": 72,
+   "chave": "072-cap13-periculosidade",
+   "titulo": "Prova da periculosidade (CLT, art. 193)",
+   "tem_artigo": true
+  },
+  {
+   "n": 73,
+   "chave": "073-cap13-vinculo-de-emprego",
+   "titulo": "Prova do vínculo de emprego",
+   "tem_artigo": true
+  },
+  {
+   "n": 74,
+   "chave": "074-cap13-prova-emprestada-e-prova-digital-e-t",
+   "titulo": "Prova emprestada e prova digital e telemática",
+   "tem_artigo": true
+  },
+  {
+   "n": 75,
+   "chave": "075-cap13-mapa-do-capitulo",
+   "titulo": "Mapa do capítulo: prova em temas clássicos",
+   "tem_artigo": true
+  },
+  {
+   "n": 76,
+   "chave": "076-cap14-a-sentenca-nos-dissidios-individuais",
+   "titulo": "A sentença nos dissídios individuais",
+   "tem_artigo": true
+  },
+  {
+   "n": 77,
+   "chave": "077-cap14-honorarios-periciais-clt-art-790-b",
+   "titulo": "Honorários periciais (CLT, art. 790-B)",
+   "tem_artigo": true
+  },
+  {
+   "n": 78,
+   "chave": "078-cap14-honorarios-advocaticios-de-sucumbenc",
+   "titulo": "Honorários advocatícios de sucumbência (CLT, art. 791-A)",
+   "tem_artigo": true
+  },
+  {
+   "n": 79,
+   "chave": "079-cap14-termo-de-conciliacao-e-seus-efeitos",
+   "titulo": "Termo de conciliação e seus efeitos",
+   "tem_artigo": true
+  },
+  {
+   "n": 80,
+   "chave": "080-cap14-tutela-provisoria",
+   "titulo": "Tutela provisória no processo do trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 81,
+   "chave": "081-cap14-tutela-especifica-das-obrigacoes-de",
+   "titulo": "Tutela específica das obrigações de fazer e não fazer",
+   "tem_artigo": true
+  },
+  {
+   "n": 82,
+   "chave": "082-cap14-mapa-do-capitulo",
+   "titulo": "Mapa do capítulo: sentença e tutelas",
+   "tem_artigo": true
+  },
+  {
+   "n": 83,
+   "chave": "083-cap15-principios-do-sistema-recursal",
+   "titulo": "Princípios do sistema recursal trabalhista",
+   "tem_artigo": true
+  },
+  {
+   "n": 84,
+   "chave": "084-cap15-pressupostos-de-admissibilidade",
+   "titulo": "Pressupostos de admissibilidade dos recursos",
+   "tem_artigo": true
+  },
+  {
+   "n": 85,
+   "chave": "085-cap15-efeitos-e-procedimento-e-especies-re",
+   "titulo": "Efeitos dos recursos e espécies recursais",
+   "tem_artigo": true
+  },
+  {
+   "n": 86,
+   "chave": "086-cap15-recurso-de-revista",
+   "titulo": "Recurso de revista: natureza e cabimento",
+   "tem_artigo": true
+  },
+  {
+   "n": 87,
+   "chave": "087-cap15-recursos-nos-dissidios-coletivos",
+   "titulo": "Recursos nos dissídios coletivos",
+   "tem_artigo": true
+  },
+  {
+   "n": 88,
+   "chave": "088-cap15-sistema-de-precedentes",
+   "titulo": "Sistema de precedentes",
+   "tem_artigo": false
+  },
+  {
+   "n": 89,
+   "chave": "089-cap15-incidente-de-recursos-de-revista-rep",
+   "titulo": "Recursos de revista repetitivos (CLT, arts. 896-B e 896-C)",
+   "tem_artigo": true
+  },
+  {
+   "n": 90,
+   "chave": "090-cap15-como-ler-e-aplicar-a-jurisprudencia",
+   "titulo": "Como ler e aplicar a jurisprudência do TST",
+   "tem_artigo": true
+  },
+  {
+   "n": 91,
+   "chave": "091-cap15-mapa-do-capitulo",
+   "titulo": "Mapa do capítulo: recursos",
+   "tem_artigo": true
+  },
+  {
+   "n": 92,
+   "chave": "092-cap16-teoria-geral-dos-recursos-no-process",
+   "titulo": "Teoria geral dos recursos no processo do trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 93,
+   "chave": "093-cap16-recurso-ordinario",
+   "titulo": "Recurso ordinário: cabimento e devolutividade",
+   "tem_artigo": true
+  },
+  {
+   "n": 94,
+   "chave": "094-cap16-recurso-de-revista-e-transcendencia",
+   "titulo": "Recurso de revista e transcendência",
+   "tem_artigo": true
+  },
+  {
+   "n": 95,
+   "chave": "095-cap16-embargos-a-sdi-e-embargos-infringent",
+   "titulo": "Embargos à SDI e embargos infringentes (CLT, art. 894)",
+   "tem_artigo": true
+  },
+  {
+   "n": 96,
+   "chave": "096-cap16-agravo-de-instrumento-agravo-de-peti",
+   "titulo": "Agravo de instrumento, agravo de petição e agravo interno",
+   "tem_artigo": true
+  },
+  {
+   "n": 97,
+   "chave": "097-cap16-embargos-de-declaracao-clt-art-897-a",
+   "titulo": "Embargos de declaração (CLT, art. 897-A)",
+   "tem_artigo": true
+  },
+  {
+   "n": 98,
+   "chave": "098-cap17-titulos-competencia-e-impulso",
+   "titulo": "Títulos executivos, competência e impulso na execução",
+   "tem_artigo": true
+  },
+  {
+   "n": 99,
+   "chave": "099-cap17-execucao-provisoria-e-definitiva-e-l",
+   "titulo": "Execução provisória e definitiva e liquidação (CLT, art. 879)",
+   "tem_artigo": true
+  },
+  {
+   "n": 100,
+   "chave": "100-cap17-execucao-por-quantia-certa-contra-de",
+   "titulo": "Execução por quantia certa contra devedor solvente",
+   "tem_artigo": true
+  },
+  {
+   "n": 101,
+   "chave": "101-cap17-defesas-na-execucao",
+   "titulo": "Defesas na execução: embargos à execução (art. 884)",
+   "tem_artigo": true
+  },
+  {
+   "n": 102,
+   "chave": "102-cap17-expropriacao-arrematacao-adjudicacao",
+   "titulo": "Expropriação: arrematação, adjudicação e remição",
+   "tem_artigo": true
+  },
+  {
+   "n": 103,
+   "chave": "103-cap17-execucao-contra-a-fazenda-publica",
+   "titulo": "Execução contra a Fazenda Pública",
+   "tem_artigo": true
+  },
+  {
+   "n": 104,
+   "chave": "104-cap18-ampliando-o-polo-passivo-panorama",
+   "titulo": "Ampliando o polo passivo na execução: panorama",
+   "tem_artigo": true
+  },
+  {
+   "n": 105,
+   "chave": "105-cap18-grupo-economico-clt-art-2o-2o-e-3o",
+   "titulo": "Grupo econômico (CLT, art. 2º, §§ 2º e 3º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 106,
+   "chave": "106-cap18-sucessao-de-empregadores-clt-arts-10",
+   "titulo": "Sucessão de empregadores (CLT, arts. 10, 448 e 448-A)",
+   "tem_artigo": true
+  },
+  {
+   "n": 107,
+   "chave": "107-cap18-execucao-de-oficio-impulso-e-prescri",
+   "titulo": "Execução de ofício, impulso e prescrição intercorrente",
+   "tem_artigo": true
+  },
+  {
+   "n": 108,
+   "chave": "108-cap18-atualizacao-do-credito-adc-58-juros",
+   "titulo": "Atualização do crédito trabalhista: ADC 58, juros e Lei 14.905/2024",
+   "tem_artigo": true
+  },
+  {
+   "n": 109,
+   "chave": "109-cap18-roteiro-pratico-da-execucao-do-exequ",
+   "titulo": "Roteiro prático da execução do ponto de vista do exequente",
+   "tem_artigo": true
+  },
+  {
+   "n": 110,
+   "chave": "110-cap19-parte-a-execucao-das-contribuicoes-p",
+   "titulo": "Execução das contribuições previdenciárias (CF, art. 114, VIII)",
+   "tem_artigo": true
+  },
+  {
+   "n": 111,
+   "chave": "111-cap19-base-de-incidencia-e-acordos",
+   "titulo": "Base de incidência das contribuições e acordos",
+   "tem_artigo": true
+  },
+  {
+   "n": 112,
+   "chave": "112-cap19-fato-gerador-responsabilidade-e-impo",
+   "titulo": "Fato gerador, responsabilidade e imposto de renda",
+   "tem_artigo": true
+  },
+  {
+   "n": 113,
+   "chave": "113-cap19-procedimento-da-execucao-previdencia",
+   "titulo": "Procedimento da execução previdenciária",
+   "tem_artigo": true
+  },
+  {
+   "n": 114,
+   "chave": "114-cap19-parte-b-acao-rescisoria-e-natureza-e",
+   "titulo": "Ação rescisória: natureza e cabimento",
+   "tem_artigo": true
+  },
+  {
+   "n": 115,
+   "chave": "115-cap19-competencia-e-hipoteses-de-rescisao",
+   "titulo": "Ação rescisória: competência e hipóteses (CPC, art. 966)",
+   "tem_artigo": true
+  },
+  {
+   "n": 116,
+   "chave": "116-cap19-prazo",
+   "titulo": "Prazo da ação rescisória",
+   "tem_artigo": true
+  },
+  {
+   "n": 117,
+   "chave": "117-cap19-juizos-rescindente-e-rescisorio-legi",
+   "titulo": "Juízos rescindente e rescisório, legitimidade e procedimento",
+   "tem_artigo": true
+  },
+  {
+   "n": 118,
+   "chave": "118-cap20-criterio-geral-de-admissibilidade-da",
+   "titulo": "Critério geral de admissibilidade das ações especiais",
+   "tem_artigo": true
+  },
+  {
+   "n": 119,
+   "chave": "119-cap20-mandado-de-seguranca",
+   "titulo": "Mandado de segurança no processo do trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 120,
+   "chave": "120-cap20-consignacao-em-pagamento-cpc-arts-53",
+   "titulo": "Consignação em pagamento (CPC, arts. 539 a 549)",
+   "tem_artigo": true
+  },
+  {
+   "n": 121,
+   "chave": "121-cap20-acao-de-exigir-contas-cpc-arts-550-a",
+   "titulo": "Ação de exigir contas e ação monitória no processo do trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 122,
+   "chave": "122-cap20-acao-anulatoria",
+   "titulo": "Ação anulatória de cláusula coletiva",
+   "tem_artigo": true
+  },
+  {
+   "n": 123,
+   "chave": "123-cap21-o-ministerio-publico-do-trabalho",
+   "titulo": "O Ministério Público do Trabalho: posição e organização",
+   "tem_artigo": true
+  },
+  {
+   "n": 124,
+   "chave": "124-cap21-o-microssistema-da-tutela-coletiva",
+   "titulo": "O microssistema da tutela coletiva no processo do trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 125,
+   "chave": "125-cap21-legitimados-substituicao-processual",
+   "titulo": "Legitimados, substituição processual e despesas na tutela coletiva",
+   "tem_artigo": true
+  },
+  {
+   "n": 126,
+   "chave": "126-cap21-competencia-sentenca-coisa-julgada-e",
+   "titulo": "Tutela coletiva: competência, sentença, coisa julgada e litispendência",
+   "tem_artigo": true
+  },
+  {
+   "n": 127,
+   "chave": "127-cap21-dissidio-coletivo",
+   "titulo": "Dissídio coletivo: conceito e base normativa",
+   "tem_artigo": true
+  },
+  {
+   "n": 128,
+   "chave": "128-cap21-sentenca-normativa-extensao-revisao",
+   "titulo": "Sentença normativa, extensão, revisão e ação de cumprimento",
+   "tem_artigo": true
+  },
+  {
+   "n": 129,
+   "chave": "129-cap22-panorama-e-vigencia-da-reforma-e-hom",
+   "titulo": "A Reforma Trabalhista: vigência e homologação de acordo extrajudicial",
+   "tem_artigo": true
+  },
+  {
+   "n": 130,
+   "chave": "130-cap22-incidente-de-desconsideracao-da-pers",
+   "titulo": "Incidente de desconsideração da personalidade jurídica (IDPJ)",
+   "tem_artigo": true
+  },
+  {
+   "n": 131,
+   "chave": "131-cap22-quitacao-anual-de-obrigacoes-trabalh",
+   "titulo": "Quitação anual de obrigações trabalhistas (art. 507-B)",
+   "tem_artigo": true
+  },
+  {
+   "n": 132,
+   "chave": "132-cap22-negociado-sobre-o-legislado",
+   "titulo": "Negociado sobre o legislado: art. 611-A da CLT",
+   "tem_artigo": true
+  },
+  {
+   "n": 133,
+   "chave": "133-cap23-nocoes-de-direito-intertemporal-proc",
+   "titulo": "Noções de direito intertemporal processual",
+   "tem_artigo": true
+  },
+  {
+   "n": 134,
+   "chave": "134-cap23-direito-material-e-direito-processua",
+   "titulo": "Direito material e direito processual na Lei 13.467/2017",
+   "tem_artigo": true
+  },
+  {
+   "n": 135,
+   "chave": "135-cap23-a-instrucao-normativa-41-2018-do-tst",
+   "titulo": "A Instrução Normativa 41/2018 do TST",
+   "tem_artigo": false
+  },
+  {
+   "n": 136,
+   "chave": "136-cap23-honorarios-pericia-e-gratuidade-apos",
+   "titulo": "Honorários, perícia e gratuidade após a ADI 5766",
+   "tem_artigo": false
+  },
+  {
+   "n": 137,
+   "chave": "137-cap23-aplicacao-do-cpc-ao-processo-do-trab",
+   "titulo": "Aplicação do CPC ao processo do trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 138,
+   "chave": "138-cap23-linha-do-tempo-para-o-cap-23",
+   "titulo": "Linha do tempo para o cap. 23",
+   "tem_artigo": false
+  }
+ ]
+}
