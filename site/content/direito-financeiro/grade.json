@@ -1,0 +1,929 @@
+{
+ "total": 154,
+ "aulas": [
+  {
+   "n": 1,
+   "chave": "001-cap01-caso-de-abertura-o-superavit-que-nao",
+   "titulo": "Superávit primário e dívida crescente: o caso de Rio Claro do Norte",
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "chave": "002-cap01-as-tres-funcoes-do-estado-musgrave",
+   "titulo": "As três funções do Estado segundo Musgrave",
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "chave": "003-cap01-a-evolucao-do-orcamento-da-magna-car",
+   "titulo": "A evolução do orçamento: da Magna Carta ao constitucionalismo",
+   "tem_artigo": false
+  },
+  {
+   "n": 4,
+   "chave": "004-cap01-o-orcamento-no-brasil-linha-do-tempo",
+   "titulo": "O orçamento no Brasil: linha do tempo",
+   "tem_artigo": false
+  },
+  {
+   "n": 5,
+   "chave": "005-cap01-duas-visoes-de-financas-classica-e-m",
+   "titulo": "Duas visões de finanças: clássica e moderna",
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "chave": "006-cap01-o-estado-fiscal-e-glossario-essencia",
+   "titulo": "O Estado fiscal e o glossário essencial",
+   "tem_artigo": true
+  },
+  {
+   "n": 7,
+   "chave": "007-cap01-mapa-do-capitulo-e-decisoes-e-temas",
+   "titulo": "Mapa do capítulo e decisões e temas essenciais",
+   "tem_artigo": false
+  },
+  {
+   "n": 8,
+   "chave": "008-cap02-caso-de-abertura-a-lei-estadual-que",
+   "titulo": "Normas gerais de contabilidade: o caso da lei de Serra Azul",
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "chave": "009-cap02-o-direito-financeiro-e-as-disciplina",
+   "titulo": "O Direito Financeiro e as disciplinas vizinhas",
+   "tem_artigo": true
+  },
+  {
+   "n": 10,
+   "chave": "010-cap02-conceito-objeto-e-autonomia",
+   "titulo": "Conceito, objeto e autonomia do Direito Financeiro",
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "chave": "011-cap02-competencia-legislativa-em-materia-f",
+   "titulo": "Competência legislativa em matéria financeira",
+   "tem_artigo": false
+  },
+  {
+   "n": 12,
+   "chave": "012-cap02-principios-que-atravessam-o-direito",
+   "titulo": "Princípios que atravessam o direito financeiro e mapa da Constituição para o livro",
+   "tem_artigo": false
+  },
+  {
+   "n": 13,
+   "chave": "013-cap03-caso-de-abertura-a-taxa-do-municipio",
+   "titulo": "Taxa ou não? O caso do Município de Campos Verdes",
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "chave": "014-cap03-o-que-e-tributo",
+   "titulo": "O que é tributo",
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "chave": "015-cap03-as-especies-tributarias-e-o-que-o-fi",
+   "titulo": "As espécies tributárias e o que o Financeiro faz com cada uma",
+   "tem_artigo": false
+  },
+  {
+   "n": 16,
+   "chave": "016-cap03-vinculacao-de-receitas-do-tributo-ao",
+   "titulo": "Vinculação de receitas: do tributo ao gasto",
+   "tem_artigo": false
+  },
+  {
+   "n": 17,
+   "chave": "017-cap03-taxa-preco-publico-tarifa",
+   "titulo": "Taxa e preço público (tarifa)",
+   "tem_artigo": true
+  },
+  {
+   "n": 18,
+   "chave": "018-cap03-contribuicoes-parafiscalidade-e-a-se",
+   "titulo": "Contribuições, parafiscalidade e a seguridade",
+   "tem_artigo": false
+  },
+  {
+   "n": 19,
+   "chave": "019-cap03-a-fronteira-com-o-nao-tributario",
+   "titulo": "A fronteira com o não tributário",
+   "tem_artigo": false
+  },
+  {
+   "n": 20,
+   "chave": "020-cap03-casos-de-fronteira-resolvidos",
+   "titulo": "Casos de fronteira resolvidos entre tributo e outras receitas",
+   "tem_artigo": true
+  },
+  {
+   "n": 21,
+   "chave": "021-cap03-a-relacao-normativa-competencia-e-le",
+   "titulo": "A relação normativa: competência e lei complementar",
+   "tem_artigo": false
+  },
+  {
+   "n": 22,
+   "chave": "022-cap04-caso-de-abertura-as-tres-decisoes-do",
+   "titulo": "Previsão de receita e resultado: o caso de Pedra Alta",
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "chave": "023-cap04-classificacoes-doutrinarias",
+   "titulo": "Classificações doutrinárias das receitas públicas",
+   "tem_artigo": true
+  },
+  {
+   "n": 24,
+   "chave": "024-cap04-classificacao-legal-categorias-econo",
+   "titulo": "Classificação legal das receitas: categorias e fontes",
+   "tem_artigo": true
+  },
+  {
+   "n": 25,
+   "chave": "025-cap04-estagios-da-receita-regimes-e-unidad",
+   "titulo": "Estágios da receita, regimes e unidade de tesouraria",
+   "tem_artigo": true
+  },
+  {
+   "n": 26,
+   "chave": "026-cap04-previsao-e-arrecadacao-na-lrf-arts-1",
+   "titulo": "Previsão e arrecadação na LRF (arts. 11 a 13)",
+   "tem_artigo": false
+  },
+  {
+   "n": 27,
+   "chave": "027-cap04-regras-constitucionais-e-legais-de-a",
+   "titulo": "Regras de arrecadação e dívida ativa",
+   "tem_artigo": true
+  },
+  {
+   "n": 28,
+   "chave": "028-cap05-caso-de-abertura-e-o-que-e-renuncia",
+   "titulo": "Caso de abertura e o que é renúncia de receita",
+   "tem_artigo": false
+  },
+  {
+   "n": 29,
+   "chave": "029-cap05-controles-constitucionais-da-renunci",
+   "titulo": "Controles constitucionais da renúncia",
+   "tem_artigo": false
+  },
+  {
+   "n": 30,
+   "chave": "030-cap05-as-condicoes-do-art-14-da-lrf",
+   "titulo": "As condições do art. 14 da LRF",
+   "tem_artigo": false
+  },
+  {
+   "n": 31,
+   "chave": "031-cap05-o-art-14-a-da-lrf-beneficios-a-pesso",
+   "titulo": "O art. 14-A da LRF: benefícios a pessoas jurídicas (LC 224/2025)",
+   "tem_artigo": false
+  },
+  {
+   "n": 32,
+   "chave": "032-cap05-receitas-patrimoniais",
+   "titulo": "Receitas patrimoniais",
+   "tem_artigo": true
+  },
+  {
+   "n": 33,
+   "chave": "033-cap06-caso-de-abertura-e-federalismo-fisca",
+   "titulo": "Federalismo fiscal: o caso do Município de Serra Alta",
+   "tem_artigo": true
+  },
+  {
+   "n": 34,
+   "chave": "034-cap06-reparticao-direta-da-receita-cf-arts",
+   "titulo": "Repartição direta da receita (CF, arts. 157 e 158)",
+   "tem_artigo": true
+  },
+  {
+   "n": 35,
+   "chave": "035-cap06-reparticao-indireta-os-fundos-art-15",
+   "titulo": "Repartição indireta: os fundos (art. 159)",
+   "tem_artigo": true
+  },
+  {
+   "n": 36,
+   "chave": "036-cap06-garantias-e-controle-da-entrega-arts",
+   "titulo": "Garantias e controle da entrega das receitas (arts. 160 a 162)",
+   "tem_artigo": true
+  },
+  {
+   "n": 37,
+   "chave": "037-cap06-recursos-naturais-e-ouro",
+   "titulo": "Recursos naturais e ouro",
+   "tem_artigo": false
+  },
+  {
+   "n": 38,
+   "chave": "038-cap06-recursos-para-o-setor-privado-e-soco",
+   "titulo": "Recursos para o setor privado e socorro ao sistema financeiro (LRF, arts. 26 a 28)",
+   "tem_artigo": false
+  },
+  {
+   "n": 39,
+   "chave": "039-cap07-caso-de-abertura-e-conceito-e-regras",
+   "titulo": "Despesa pública: conceito e regras constitucionais básicas",
+   "tem_artigo": true
+  },
+  {
+   "n": 40,
+   "chave": "040-cap07-classificacoes-da-despesa",
+   "titulo": "Classificações da despesa",
+   "tem_artigo": false
+  },
+  {
+   "n": 41,
+   "chave": "041-cap07-estagios-da-despesa",
+   "titulo": "Estágios da despesa",
+   "tem_artigo": false
+  },
+  {
+   "n": 42,
+   "chave": "042-cap07-regras-da-lrf-sobre-geracao-de-despe",
+   "titulo": "Regras da LRF sobre geração de despesa (arts. 15 a 17)",
+   "tem_artigo": false
+  },
+  {
+   "n": 43,
+   "chave": "043-cap08-caso-de-abertura-e-por-que-existe-o",
+   "titulo": "Por que existe o precatório: o caso de Dona Marta",
+   "tem_artigo": true
+  },
+  {
+   "n": 44,
+   "chave": "044-cap08-procedimento",
+   "titulo": "Procedimento",
+   "tem_artigo": false
+  },
+  {
+   "n": 45,
+   "chave": "045-cap08-preferencias-e-ordem-de-pagamento",
+   "titulo": "Precatórios: preferências e ordem de pagamento",
+   "tem_artigo": true
+  },
+  {
+   "n": 46,
+   "chave": "046-cap08-requisicao-de-pequeno-valor-rpv",
+   "titulo": "Requisição de pequeno valor (RPV)",
+   "tem_artigo": true
+  },
+  {
+   "n": 47,
+   "chave": "047-cap08-sequestro-e-atualizacao-e-juros",
+   "titulo": "Sequestro e atualização e juros",
+   "tem_artigo": false
+  },
+  {
+   "n": 48,
+   "chave": "048-cap08-compensacao-transacao-e-utilizacao-d",
+   "titulo": "Compensação, transação e utilização de créditos",
+   "tem_artigo": false
+  },
+  {
+   "n": 49,
+   "chave": "049-cap08-regime-de-pagamentos-limitados-de-es",
+   "titulo": "Regime de pagamentos limitados de Estados, DF e Municípios",
+   "tem_artigo": true
+  },
+  {
+   "n": 50,
+   "chave": "050-cap08-regime-especial-do-adct-arts-101-e-s",
+   "titulo": "Regime especial do ADCT (arts. 101 e seguintes) e regime da União",
+   "tem_artigo": false
+  },
+  {
+   "n": 51,
+   "chave": "051-cap09-caso-de-abertura-e-despesas-travadas",
+   "titulo": "Caso de abertura e despesas \"travadas\": vinculação, piso e despesa obrigatória",
+   "tem_artigo": false
+  },
+  {
+   "n": 52,
+   "chave": "052-cap09-saude-o-piso-das-acoes-e-servicos-pu",
+   "titulo": "Saúde: o piso das ações e serviços públicos de saúde (ASPS)",
+   "tem_artigo": false
+  },
+  {
+   "n": 53,
+   "chave": "053-cap09-educacao-o-art-212-e-o-fundeb",
+   "titulo": "Educação: o art. 212 e o Fundeb",
+   "tem_artigo": false
+  },
+  {
+   "n": 54,
+   "chave": "054-cap09-despesa-com-pessoal-o-limite-da-lrf",
+   "titulo": "Despesa com pessoal: o limite da LRF",
+   "tem_artigo": false
+  },
+  {
+   "n": 55,
+   "chave": "055-cap09-decisoes-essenciais",
+   "titulo": "Decisões essenciais",
+   "tem_artigo": false
+  },
+  {
+   "n": 56,
+   "chave": "056-cap10-caso-de-abertura-e-conceitos",
+   "titulo": "Crédito público e dívida: o caso do Estado de Serra Alta",
+   "tem_artigo": true
+  },
+  {
+   "n": 57,
+   "chave": "057-cap10-competencias-constitucionais",
+   "titulo": "Competências constitucionais",
+   "tem_artigo": false
+  },
+  {
+   "n": 58,
+   "chave": "058-cap10-a-regra-de-ouro-cf-art-167-iii",
+   "titulo": "A regra de ouro (CF, art. 167, III)",
+   "tem_artigo": true
+  },
+  {
+   "n": 59,
+   "chave": "059-cap10-limites-e-reconducao-da-divida-lrf-a",
+   "titulo": "Limites e recondução da dívida (LRF, arts. 30 e 31)",
+   "tem_artigo": true
+  },
+  {
+   "n": 60,
+   "chave": "060-cap10-contratacao-de-operacoes-de-credito",
+   "titulo": "Contratação de operações de crédito (LRF, art. 32)",
+   "tem_artigo": false
+  },
+  {
+   "n": 61,
+   "chave": "061-cap10-operacoes-vedadas",
+   "titulo": "Operações de crédito vedadas",
+   "tem_artigo": true
+  },
+  {
+   "n": 62,
+   "chave": "062-cap10-operacao-por-antecipacao-de-receita",
+   "titulo": "Operação por antecipação de receita orçamentária (ARO)",
+   "tem_artigo": true
+  },
+  {
+   "n": 63,
+   "chave": "063-cap10-precatorios-e-divida-ponte-com-o-cap",
+   "titulo": "Precatórios e dívida: ponte com o capítulo 8",
+   "tem_artigo": false
+  },
+  {
+   "n": 64,
+   "chave": "064-cap11-caso-de-abertura-e-tres-medidas-de-d",
+   "titulo": "Caso de abertura e três medidas de dívida, três instituições",
+   "tem_artigo": false
+  },
+  {
+   "n": 65,
+   "chave": "065-cap11-os-titulos-publicos-federais",
+   "titulo": "Os títulos públicos federais",
+   "tem_artigo": true
+  },
+  {
+   "n": 66,
+   "chave": "066-cap11-tesouro-e-banco-central-divisao-de-f",
+   "titulo": "Tesouro e Banco Central: divisão de funções",
+   "tem_artigo": true
+  },
+  {
+   "n": 67,
+   "chave": "067-cap11-resultado-do-banco-central-e-relacao",
+   "titulo": "Resultado do Banco Central e relação financeira com a União",
+   "tem_artigo": true
+  },
+  {
+   "n": 68,
+   "chave": "068-cap11-autonomia-do-banco-central-lc-179-20",
+   "titulo": "Autonomia do Banco Central (LC 179/2021)",
+   "tem_artigo": true
+  },
+  {
+   "n": 69,
+   "chave": "069-cap11-a-divida-no-orcamento-e-nas-regras-f",
+   "titulo": "A dívida no orçamento e nas regras fiscais",
+   "tem_artigo": false
+  },
+  {
+   "n": 70,
+   "chave": "070-cap11-operacoes-do-tesouro-e-do-banco-cent",
+   "titulo": "Operações do Tesouro e do Banco Central: permitidas e proibidas",
+   "tem_artigo": true
+  },
+  {
+   "n": 71,
+   "chave": "071-cap11-decisoes-e-atos-de-referencia",
+   "titulo": "Decisões e atos de referência sobre o Banco Central e o Tesouro",
+   "tem_artigo": true
+  },
+  {
+   "n": 72,
+   "chave": "072-cap12-caso-de-abertura-e-conceito-funcoes",
+   "titulo": "Orçamento público: o caso da emenda ao projeto de LOA",
+   "tem_artigo": true
+  },
+  {
+   "n": 73,
+   "chave": "073-cap12-o-sistema-constitucional-ppa-ldo-e-l",
+   "titulo": "O sistema constitucional: PPA, LDO e LOA",
+   "tem_artigo": false
+  },
+  {
+   "n": 74,
+   "chave": "074-cap12-plano-plurianual-ppa",
+   "titulo": "Plano plurianual (PPA)",
+   "tem_artigo": true
+  },
+  {
+   "n": 75,
+   "chave": "075-cap12-lei-de-diretrizes-orcamentarias-ldo",
+   "titulo": "Lei de diretrizes orçamentárias (LDO)",
+   "tem_artigo": false
+  },
+  {
+   "n": 76,
+   "chave": "076-cap12-lei-orcamentaria-anual-loa",
+   "titulo": "Lei orçamentária anual (LOA)",
+   "tem_artigo": false
+  },
+  {
+   "n": 77,
+   "chave": "077-cap12-principios-orcamentarios",
+   "titulo": "Princípios orçamentários",
+   "tem_artigo": true
+  },
+  {
+   "n": 78,
+   "chave": "078-cap12-vedacoes-constitucionais-art-167",
+   "titulo": "Vedações constitucionais do orçamento (art. 167)",
+   "tem_artigo": true
+  },
+  {
+   "n": 79,
+   "chave": "079-cap12-a-ec-143-2026-e-as-leis-orcamentaria",
+   "titulo": "A EC 143/2026 e as leis orçamentárias",
+   "tem_artigo": false
+  },
+  {
+   "n": 80,
+   "chave": "080-cap12-decisoes-e-atos-de-referencia",
+   "titulo": "Decisões e atos de referência",
+   "tem_artigo": false
+  },
+  {
+   "n": 81,
+   "chave": "081-cap13-caso-de-abertura-e-o-processo-legisl",
+   "titulo": "O processo legislativo orçamentário (CF, art. 166)",
+   "tem_artigo": true
+  },
+  {
+   "n": 82,
+   "chave": "082-cap13-limites-as-emendas",
+   "titulo": "Limites às emendas orçamentárias",
+   "tem_artigo": true
+  },
+  {
+   "n": 83,
+   "chave": "083-cap13-especies-de-emendas-parlamentares",
+   "titulo": "Espécies de emendas parlamentares",
+   "tem_artigo": false
+  },
+  {
+   "n": 84,
+   "chave": "084-cap13-execucao-obrigatoria-regra-excecoes",
+   "titulo": "Execução obrigatória das emendas: regra, exceções e válvulas",
+   "tem_artigo": true
+  },
+  {
+   "n": 85,
+   "chave": "085-cap13-transferencias-especiais-e-com-final",
+   "titulo": "Transferências especiais e com finalidade definida (art. 166-A)",
+   "tem_artigo": true
+  },
+  {
+   "n": 86,
+   "chave": "086-cap13-o-que-o-stf-decidiu-sobre-as-emendas",
+   "titulo": "O que o STF decidiu sobre as emendas orçamentárias",
+   "tem_artigo": true
+  },
+  {
+   "n": 87,
+   "chave": "087-cap13-duodecimos-e-autonomia-financeira-cf",
+   "titulo": "Duodécimos e autonomia financeira (CF, art. 168)",
+   "tem_artigo": true
+  },
+  {
+   "n": 88,
+   "chave": "088-cap14-caso-de-abertura-e-a-lei-4-320-1964",
+   "titulo": "Crédito adicional após a enchente: o caso de Vale Verde e a Lei 4.320",
+   "tem_artigo": true
+  },
+  {
+   "n": 89,
+   "chave": "089-cap14-creditos-adicionais",
+   "titulo": "Créditos adicionais",
+   "tem_artigo": true
+  },
+  {
+   "n": 90,
+   "chave": "090-cap14-execucao-do-orcamento",
+   "titulo": "Execução do orçamento: cotas trimestrais e programação da despesa",
+   "tem_artigo": true
+  },
+  {
+   "n": 91,
+   "chave": "091-cap14-fundos-especiais-arts-71-a-74-e-cont",
+   "titulo": "Fundos especiais e controle da execução orçamentária (Lei 4.320)",
+   "tem_artigo": true
+  },
+  {
+   "n": 92,
+   "chave": "092-cap14-contabilidade-publica-arts-83-a-100",
+   "titulo": "Contabilidade pública (Lei 4.320, arts. 83 a 100)",
+   "tem_artigo": true
+  },
+  {
+   "n": 93,
+   "chave": "093-cap14-balancos-e-demonstracoes-arts-101-a",
+   "titulo": "Balanços e demonstrações (Lei 4.320, arts. 101 a 106)",
+   "tem_artigo": true
+  },
+  {
+   "n": 94,
+   "chave": "094-cap14-restos-a-pagar-sintese",
+   "titulo": "Restos a pagar: síntese",
+   "tem_artigo": true
+  },
+  {
+   "n": 95,
+   "chave": "095-cap14-decisoes-essenciais",
+   "titulo": "Créditos extraordinários e decisões essenciais",
+   "tem_artigo": true
+  },
+  {
+   "n": 96,
+   "chave": "096-cap15-caso-de-abertura-e-visao-geral-do-ci",
+   "titulo": "O ciclo orçamentário: PPA, LDO e LOA em ordem",
+   "tem_artigo": true
+  },
+  {
+   "n": 97,
+   "chave": "097-cap15-fase-1-elaboracao-da-proposta",
+   "titulo": "Fase 1 do ciclo orçamentário: elaboração da proposta",
+   "tem_artigo": true
+  },
+  {
+   "n": 98,
+   "chave": "098-cap15-fase-2-aprovacao-e-sancao",
+   "titulo": "Fase 2 do ciclo orçamentário: aprovação e sanção",
+   "tem_artigo": true
+  },
+  {
+   "n": 99,
+   "chave": "099-cap15-fase-3-execucao",
+   "titulo": "Fase 3: execução",
+   "tem_artigo": false
+  },
+  {
+   "n": 100,
+   "chave": "100-cap15-relatorios-da-execucao",
+   "titulo": "Relatórios da execução: RREO",
+   "tem_artigo": true
+  },
+  {
+   "n": 101,
+   "chave": "101-cap15-transparencia-escrituracao-e-consoli",
+   "titulo": "Transparência, escrituração e consolidação",
+   "tem_artigo": false
+  },
+  {
+   "n": 102,
+   "chave": "102-cap15-fase-4-controle-e-avaliacao-e-deciso",
+   "titulo": "Fase 4: controle e avaliação e decisões essenciais",
+   "tem_artigo": false
+  },
+  {
+   "n": 103,
+   "chave": "103-cap16-caso-de-abertura-e-fundo-especial-co",
+   "titulo": "Fundo especial: conceito, regime e o caso da TransRio",
+   "tem_artigo": true
+  },
+  {
+   "n": 104,
+   "chave": "104-cap16-vinculacao-de-impostos-e-fundos-art",
+   "titulo": "Vinculação de impostos e fundos (art. 167, IV)",
+   "tem_artigo": false
+  },
+  {
+   "n": 105,
+   "chave": "105-cap16-fundos-de-previdencia-e-seguridade-r",
+   "titulo": "Fundos de previdência e seguridade: regras especiais",
+   "tem_artigo": true
+  },
+  {
+   "n": 106,
+   "chave": "106-cap16-os-tres-orcamentos-da-loa-art-165-5o",
+   "titulo": "Os três orçamentos da LOA (art. 165, § 5º) e as empresas estatais",
+   "tem_artigo": true
+  },
+  {
+   "n": 107,
+   "chave": "107-cap16-desvinculacao-de-receitas-adct-arts",
+   "titulo": "Desvinculação de receitas (ADCT, arts. 76, 76-A e 76-B)",
+   "tem_artigo": false
+  },
+  {
+   "n": 108,
+   "chave": "108-cap16-superavit-de-fundos-excecoes-tempora",
+   "titulo": "Superávit de fundos: exceções temporárias",
+   "tem_artigo": false
+  },
+  {
+   "n": 109,
+   "chave": "109-cap16-decisoes-essenciais",
+   "titulo": "Decisões essenciais sobre empresas estatais e venda de controle",
+   "tem_artigo": true
+  },
+  {
+   "n": 110,
+   "chave": "110-cap17-caso-de-abertura-e-para-que-serve-a",
+   "titulo": "Para que serve a contabilidade pública: o caso de Vale Alto",
+   "tem_artigo": true
+  },
+  {
+   "n": 111,
+   "chave": "111-cap17-o-arcabouco-normativo-quem-edita-o-q",
+   "titulo": "O arcabouço normativo: quem edita o quê",
+   "tem_artigo": true
+  },
+  {
+   "n": 112,
+   "chave": "112-cap17-siafi-conta-unica-e-siafic",
+   "titulo": "Siafi, Conta Única e Siafic",
+   "tem_artigo": true
+  },
+  {
+   "n": 113,
+   "chave": "113-cap17-os-estagios-da-despesa-orcamentaria",
+   "titulo": "Os estágios da despesa orçamentária",
+   "tem_artigo": true
+  },
+  {
+   "n": 114,
+   "chave": "114-cap17-restos-a-pagar",
+   "titulo": "Restos a pagar",
+   "tem_artigo": false
+  },
+  {
+   "n": 115,
+   "chave": "115-cap17-demonstracoes-contabeis-e-relatorios",
+   "titulo": "Demonstrações contábeis e relatórios fiscais",
+   "tem_artigo": true
+  },
+  {
+   "n": 116,
+   "chave": "116-cap17-execucao-e-licitacoes-e-contratos-le",
+   "titulo": "Execução orçamentária e licitações e contratos (Lei 14.133/2021)",
+   "tem_artigo": true
+  },
+  {
+   "n": 117,
+   "chave": "117-cap17-execucao-e-responsabilidade-onde-os",
+   "titulo": "Execução e responsabilidade: onde os erros custam caro",
+   "tem_artigo": true
+  },
+  {
+   "n": 118,
+   "chave": "118-cap18-caso-de-abertura-e-a-logica-da-lrf",
+   "titulo": "A lógica da LRF: o caso do Município de Pedra Grande",
+   "tem_artigo": true
+  },
+  {
+   "n": 119,
+   "chave": "119-cap18-planejamento-metas-fiscais-limitacao",
+   "titulo": "Planejamento: metas fiscais, limitação de empenho e geração de despesa",
+   "tem_artigo": false
+  },
+  {
+   "n": 120,
+   "chave": "120-cap18-despesa-total-com-pessoal",
+   "titulo": "Despesa total com pessoal",
+   "tem_artigo": false
+  },
+  {
+   "n": 121,
+   "chave": "121-cap18-o-regime-fiscal-sustentavel-da-uniao",
+   "titulo": "O regime fiscal sustentável da União (LC 200/2023)",
+   "tem_artigo": false
+  },
+  {
+   "n": 122,
+   "chave": "122-cap18-constituicao-art-163-viii-e-art-167",
+   "titulo": "Constituição: art. 163, VIII, e art. 167-A",
+   "tem_artigo": false
+  },
+  {
+   "n": 123,
+   "chave": "123-cap18-valvulas-de-escape-calamidade-e-baix",
+   "titulo": "Válvulas de escape: calamidade e baixo crescimento",
+   "tem_artigo": false
+  },
+  {
+   "n": 124,
+   "chave": "124-cap18-transparencia-fiscalizacao-e-respons",
+   "titulo": "Transparência, fiscalização e responsabilização",
+   "tem_artigo": false
+  },
+  {
+   "n": 125,
+   "chave": "125-cap19-caso-de-abertura-e-para-que-servem-a",
+   "titulo": "Caso de abertura e para que servem as regras fiscais",
+   "tem_artigo": false
+  },
+  {
+   "n": 126,
+   "chave": "126-cap19-linha-do-tempo-das-regras-fiscais-fe",
+   "titulo": "Linha do tempo das regras fiscais federais",
+   "tem_artigo": false
+  },
+  {
+   "n": 127,
+   "chave": "127-cap19-o-novo-regime-fiscal-ec-95-2016-cont",
+   "titulo": "O Novo Regime Fiscal (EC 95/2016): conteúdo",
+   "tem_artigo": false
+  },
+  {
+   "n": 128,
+   "chave": "128-cap19-as-reformas-ec-109-ec-113-e-ec-126",
+   "titulo": "As reformas: EC 109, EC 113 e EC 126",
+   "tem_artigo": false
+  },
+  {
+   "n": 129,
+   "chave": "129-cap19-a-transicao-o-que-a-lc-200-revogou-e",
+   "titulo": "A transição: o que a LC 200 revogou e o que sobreviveu",
+   "tem_artigo": false
+  },
+  {
+   "n": 130,
+   "chave": "130-cap19-comparacao-ec-95-2016-lc-200-2023",
+   "titulo": "Comparação: EC 95/2016 × LC 200/2023",
+   "tem_artigo": false
+  },
+  {
+   "n": 131,
+   "chave": "131-cap19-o-art-167-a-e-o-regime-extraordinari",
+   "titulo": "O art. 167-A e o regime extraordinário de calamidade (EC 109/2021)",
+   "tem_artigo": true
+  },
+  {
+   "n": 132,
+   "chave": "132-cap19-regras-fiscais-para-estados-df-e-mun",
+   "titulo": "Regras fiscais para Estados, DF e Municípios",
+   "tem_artigo": false
+  },
+  {
+   "n": 133,
+   "chave": "133-cap19-correcoes-feitas-na-conferencia-fina",
+   "titulo": "Correções feitas na conferência final",
+   "tem_artigo": false
+  },
+  {
+   "n": 134,
+   "chave": "134-cap20-caso-de-abertura-e-a-arquitetura-da",
+   "titulo": "Caso de abertura e a arquitetura da responsabilização fiscal",
+   "tem_artigo": false
+  },
+  {
+   "n": 135,
+   "chave": "135-cap20-infracoes-administrativas-contra-as",
+   "titulo": "Infrações administrativas contra as leis de finanças públicas (Lei 10.028/2000, art. 5º)",
+   "tem_artigo": false
+  },
+  {
+   "n": 136,
+   "chave": "136-cap20-crimes-contra-as-financas-publicas-c",
+   "titulo": "Crimes contra as finanças públicas (Código Penal, arts. 359-A a 359-H)",
+   "tem_artigo": true
+  },
+  {
+   "n": 137,
+   "chave": "137-cap20-crimes-de-responsabilidade",
+   "titulo": "Crimes de responsabilidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 138,
+   "chave": "138-cap20-improbidade-administrativa-e-gestao",
+   "titulo": "Improbidade administrativa e gestão fiscal",
+   "tem_artigo": true
+  },
+  {
+   "n": 139,
+   "chave": "139-cap20-o-papel-do-tribunal-de-contas-e-a-de",
+   "titulo": "O papel do Tribunal de Contas e a denúncia",
+   "tem_artigo": false
+  },
+  {
+   "n": 140,
+   "chave": "140-cap21-caso-de-abertura",
+   "titulo": "Ordenador de despesas e as contas do Prefeito",
+   "tem_artigo": true
+  },
+  {
+   "n": 141,
+   "chave": "141-cap21-controle-da-gestao-financeira-especi",
+   "titulo": "Controle da gestão financeira: espécies e lógica do sistema",
+   "tem_artigo": true
+  },
+  {
+   "n": 142,
+   "chave": "142-cap21-o-controle-interno",
+   "titulo": "O controle interno (CF, art. 74)",
+   "tem_artigo": true
+  },
+  {
+   "n": 143,
+   "chave": "143-cap21-o-controle-externo-e-o-tribunal-de-c",
+   "titulo": "O controle externo e o Tribunal de Contas da União",
+   "tem_artigo": false
+  },
+  {
+   "n": 144,
+   "chave": "144-cap21-o-controle-social-e-fiscalizacao-da",
+   "titulo": "O controle social e fiscalização da LRF (arts. 59 e 73)",
+   "tem_artigo": false
+  },
+  {
+   "n": 145,
+   "chave": "145-cap21-responsabilizacao-panorama-das-esfer",
+   "titulo": "Responsabilização: panorama das esferas",
+   "tem_artigo": true
+  },
+  {
+   "n": 146,
+   "chave": "146-cap21-a-lei-organica-do-tcu-lei-8-443-1992",
+   "titulo": "A Lei Orgânica do TCU (Lei 8.443/1992): julgamento e sanções",
+   "tem_artigo": true
+  },
+  {
+   "n": 147,
+   "chave": "147-cap22-caso-de-abertura-e-como-ler-jurispru",
+   "titulo": "Caso de abertura e como ler jurisprudência de Direito Financeiro",
+   "tem_artigo": false
+  },
+  {
+   "n": 148,
+   "chave": "148-cap22-lei-de-responsabilidade-fiscal-a-adi",
+   "titulo": "Lei de Responsabilidade Fiscal: a ADI 2238",
+   "tem_artigo": false
+  },
+  {
+   "n": 149,
+   "chave": "149-cap22-tribunais-de-contas-os-julgados-do-s",
+   "titulo": "Tribunais de Contas: os julgados do STF",
+   "tem_artigo": true
+  },
+  {
+   "n": 150,
+   "chave": "150-cap22-emendas-parlamentares-e-orcamento-a",
+   "titulo": "Emendas parlamentares e orçamento: a trilha do STF",
+   "tem_artigo": true
+  },
+  {
+   "n": 151,
+   "chave": "151-cap22-renuncia-de-receita-e-desoneracao-a",
+   "titulo": "Renúncia de receita e desoneração: a ADI 7633",
+   "tem_artigo": true
+  },
+  {
+   "n": 152,
+   "chave": "152-cap22-precatorios-do-teto-de-2021-a-ec-136",
+   "titulo": "Precatórios: do teto de 2021 à EC 136/2025",
+   "tem_artigo": false
+  },
+  {
+   "n": 153,
+   "chave": "153-cap22-o-tcu-como-fonte-de-interpretacao",
+   "titulo": "O TCU como fonte de interpretação",
+   "tem_artigo": true
+  },
+  {
+   "n": 154,
+   "chave": "154-cap22-mapa-de-jurisprudencia-esquema",
+   "titulo": "Mapa de jurisprudência (esquema)",
+   "tem_artigo": false
+  }
+ ]
+}
