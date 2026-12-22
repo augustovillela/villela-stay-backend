@@ -1,0 +1,1421 @@
+{
+ "total": 236,
+ "aulas": [
+  {
+   "n": 1,
+   "chave": "001-cap01-caso-de-abertura-e-o-que-e-direito-e",
+   "titulo": "O que é Direito Empresarial: o caso da fábrica de esquadrias",
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "chave": "002-cap01-evolucao-historica-as-tres-fases",
+   "titulo": "Evolução histórica do Direito Empresarial: as três fases",
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "chave": "003-cap01-a-trajetoria-brasileira",
+   "titulo": "A trajetória do direito comercial no Brasil",
+   "tem_artigo": true
+  },
+  {
+   "n": 4,
+   "chave": "004-cap01-autonomia-do-direito-empresarial-e-c",
+   "titulo": "Autonomia e características do Direito Empresarial",
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "chave": "005-cap01-principios-que-dao-unidade-ao-ramo-e",
+   "titulo": "Princípios do Direito Empresarial e a interpretação do negócio",
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "chave": "006-cap01-presuncao-de-paridade-e-simetria-cc",
+   "titulo": "Presunção de paridade e simetria (CC, arts. 421 e 421-A)",
+   "tem_artigo": true
+  },
+  {
+   "n": 7,
+   "chave": "007-cap01-funcao-social-da-empresa-e-esg-o-que",
+   "titulo": "Função social da empresa e ESG: direito e prática de mercado",
+   "tem_artigo": true
+  },
+  {
+   "n": 8,
+   "chave": "008-cap01-o-mercado-como-instituicao-juridica",
+   "titulo": "O mercado como instituição jurídica e as pontes com outros ramos",
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "chave": "009-cap01-mapa-do-capitulo",
+   "titulo": "Mapa da teoria geral do Direito Empresarial",
+   "tem_artigo": true
+  },
+  {
+   "n": 10,
+   "chave": "010-cap03-caso-de-abertura-e-empresa-empresari",
+   "titulo": "Empresa, empresário e estabelecimento: o caso da clínica",
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "chave": "011-cap03-o-art-966-do-codigo-civil",
+   "titulo": "O art. 966 do Código Civil",
+   "tem_artigo": true
+  },
+  {
+   "n": 12,
+   "chave": "012-cap03-empresario-individual-sociedade-empr",
+   "titulo": "Empresário individual, sociedade empresária e o fim da EIRELI",
+   "tem_artigo": false
+  },
+  {
+   "n": 13,
+   "chave": "013-cap03-inscricao-e-empresario-irregular",
+   "titulo": "Inscrição e empresário irregular",
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "chave": "014-cap03-capacidade-e-impedimentos",
+   "titulo": "Capacidade e impedimentos para ser empresário",
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "chave": "015-cap03-conjuges-regime-de-bens-e-empresa",
+   "titulo": "Cônjuges, regime de bens e empresa",
+   "tem_artigo": false
+  },
+  {
+   "n": 16,
+   "chave": "016-cap04-caso-de-abertura-e-o-sistema-de-regi",
+   "titulo": "O sistema de registro de empresas: o caso da Pão Quente",
+   "tem_artigo": true
+  },
+  {
+   "n": 17,
+   "chave": "017-cap04-efeitos-do-registro-e-prazo-de-30-di",
+   "titulo": "Efeitos do registro e o prazo de 30 dias",
+   "tem_artigo": true
+  },
+  {
+   "n": 18,
+   "chave": "018-cap04-nome-empresarial",
+   "titulo": "Nome empresarial: firma e denominação",
+   "tem_artigo": true
+  },
+  {
+   "n": 19,
+   "chave": "019-cap04-inatividade-baixa-e-dissolucao-irreg",
+   "titulo": "Inatividade, baixa e dissolução irregular",
+   "tem_artigo": false
+  },
+  {
+   "n": 20,
+   "chave": "020-cap04-prepostos-gerentes-e-contabilistas",
+   "titulo": "Prepostos, gerentes e contabilistas",
+   "tem_artigo": false
+  },
+  {
+   "n": 21,
+   "chave": "021-cap04-escrituracao-e-contabilidade",
+   "titulo": "Escrituração e contabilidade do empresário",
+   "tem_artigo": true
+  },
+  {
+   "n": 22,
+   "chave": "022-cap05-caso-de-abertura-e-estabelecimento-c",
+   "titulo": "Estabelecimento: conceito e natureza jurídica, o caso das lavanderias",
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "chave": "023-cap05-trespasse-a-alienacao-do-estabelecim",
+   "titulo": "Trespasse: a alienação do estabelecimento",
+   "tem_artigo": true
+  },
+  {
+   "n": 24,
+   "chave": "024-cap05-sucessao-nas-obrigacoes-regimes-dist",
+   "titulo": "Sucessão nas obrigações do estabelecimento: regimes distintos",
+   "tem_artigo": true
+  },
+  {
+   "n": 25,
+   "chave": "025-cap05-penhora-do-estabelecimento-e-a-locac",
+   "titulo": "Penhora do estabelecimento, locação empresarial e ponto",
+   "tem_artigo": true
+  },
+  {
+   "n": 26,
+   "chave": "026-cap05-segredo-de-empresa-e-concorrencia-de",
+   "titulo": "Segredo de empresa e concorrência desleal",
+   "tem_artigo": true
+  },
+  {
+   "n": 27,
+   "chave": "027-cap06-caso-de-abertura-e-o-que-sao-atos-de",
+   "titulo": "O que são atos de empresa: o caso do estúdio de identidade visual",
+   "tem_artigo": true
+  },
+  {
+   "n": 28,
+   "chave": "028-cap06-mapa-do-processo-e-etapa-1-escolher",
+   "titulo": "Mapa do processo e etapa 1: escolher o modelo",
+   "tem_artigo": false
+  },
+  {
+   "n": 29,
+   "chave": "029-cap06-etapa-2-consulta-de-viabilidade-nome",
+   "titulo": "Abertura de empresa, etapa 2: consulta de viabilidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 30,
+   "chave": "030-cap06-etapa-3-o-ato-constitutivo",
+   "titulo": "Abertura de empresa, etapa 3: o ato constitutivo",
+   "tem_artigo": true
+  },
+  {
+   "n": 31,
+   "chave": "031-cap06-etapa-4-o-registro",
+   "titulo": "Abertura de empresa, etapa 4: o registro",
+   "tem_artigo": true
+  },
+  {
+   "n": 32,
+   "chave": "032-cap06-etapa-5-cnpj-e-inscricoes",
+   "titulo": "Etapa 5: CNPJ e inscrições",
+   "tem_artigo": false
+  },
+  {
+   "n": 33,
+   "chave": "033-cap06-etapa-6-licenciamento-e-classificaca",
+   "titulo": "Abertura de empresa, etapa 6: licenciamento e classificação de risco",
+   "tem_artigo": true
+  },
+  {
+   "n": 34,
+   "chave": "034-cap06-agir-antes-do-registro-a-sociedade-e",
+   "titulo": "Agir antes do registro: a sociedade em comum",
+   "tem_artigo": true
+  },
+  {
+   "n": 35,
+   "chave": "035-cap07-caso-de-abertura-e-teoria-geral-cont",
+   "titulo": "Caso de abertura e teoria geral: contrato de sociedade",
+   "tem_artigo": false
+  },
+  {
+   "n": 36,
+   "chave": "036-cap07-personalizacao-e-registro-e-sociedad",
+   "titulo": "Personalização e registro; sociedades não personificadas",
+   "tem_artigo": true
+  },
+  {
+   "n": 37,
+   "chave": "037-cap07-sociedade-simples-arts-997-a-1-038",
+   "titulo": "Sociedade simples (arts. 997 a 1.038)",
+   "tem_artigo": true
+  },
+  {
+   "n": 38,
+   "chave": "038-cap07-sociedade-em-nome-coletivo-arts-1-03",
+   "titulo": "Sociedade em nome coletivo (arts. 1.039 a 1.044)",
+   "tem_artigo": true
+  },
+  {
+   "n": 39,
+   "chave": "039-cap07-sociedade-em-comandita-por-acoes-art",
+   "titulo": "Sociedade em comandita por ações (arts. 1.090 a 1.092)",
+   "tem_artigo": true
+  },
+  {
+   "n": 40,
+   "chave": "040-cap08-caso-de-abertura-e-capital-quotas-e",
+   "titulo": "Capital, quotas e responsabilidade: o caso da Alfa Tecnologia",
+   "tem_artigo": true
+  },
+  {
+   "n": 41,
+   "chave": "041-cap08-administracao",
+   "titulo": "Administração da sociedade limitada",
+   "tem_artigo": true
+  },
+  {
+   "n": 42,
+   "chave": "042-cap08-deliberacoes-dos-socios",
+   "titulo": "Deliberações dos sócios na limitada (art. 1.071)",
+   "tem_artigo": true
+  },
+  {
+   "n": 43,
+   "chave": "043-cap08-conselho-fiscal",
+   "titulo": "Conselho fiscal da sociedade limitada",
+   "tem_artigo": true
+  },
+  {
+   "n": 44,
+   "chave": "044-cap08-aumento-e-reducao-do-capital-e-exclu",
+   "titulo": "Aumento e redução do capital, exclusão de sócio e dissolução",
+   "tem_artigo": true
+  },
+  {
+   "n": 45,
+   "chave": "045-cap08-sociedade-limitada-unipessoal-slu-e",
+   "titulo": "Sociedade limitada unipessoal (SLU) e fim da EIRELI",
+   "tem_artigo": false
+  },
+  {
+   "n": 46,
+   "chave": "046-cap09-caso-de-abertura-e-o-mapa-do-capitul",
+   "titulo": "Resolução e apuração de haveres: o caso da Estúdio Três",
+   "tem_artigo": true
+  },
+  {
+   "n": 47,
+   "chave": "047-cap09-resolucao-da-sociedade-em-relacao-a",
+   "titulo": "Resolução da sociedade em relação a um sócio",
+   "tem_artigo": true
+  },
+  {
+   "n": 48,
+   "chave": "048-cap09-a-acao-de-dissolucao-parcial-e-a-apu",
+   "titulo": "A ação de dissolução parcial e a apuração de haveres (CPC, arts. 599 a 609)",
+   "tem_artigo": false
+  },
+  {
+   "n": 49,
+   "chave": "049-cap09-dissolucao-total-e-liquidacao",
+   "titulo": "Dissolução total e liquidação",
+   "tem_artigo": false
+  },
+  {
+   "n": 50,
+   "chave": "050-cap09-transformacao-incorporacao-fusao-e-c",
+   "titulo": "Transformação, incorporação, fusão e cisão",
+   "tem_artigo": true
+  },
+  {
+   "n": 51,
+   "chave": "051-cap09-sociedades-coligadas",
+   "titulo": "Sociedades coligadas",
+   "tem_artigo": false
+  },
+  {
+   "n": 52,
+   "chave": "052-cap09-sociedade-cooperativa",
+   "titulo": "Sociedade cooperativa",
+   "tem_artigo": true
+  },
+  {
+   "n": 53,
+   "chave": "053-cap09-sociedades-nacionais-e-estrangeiras",
+   "titulo": "Sociedades nacionais e estrangeiras",
+   "tem_artigo": true
+  },
+  {
+   "n": 54,
+   "chave": "054-cap09-desconsideracao-da-personalidade-jur",
+   "titulo": "Desconsideração da personalidade jurídica",
+   "tem_artigo": false
+  },
+  {
+   "n": 55,
+   "chave": "055-cap10-caso-de-abertura-e-o-mapa-do-capitul",
+   "titulo": "Sociedade anônima: o caso da Verde Vivo S.A.",
+   "tem_artigo": true
+  },
+  {
+   "n": 56,
+   "chave": "056-cap10-natureza-e-caracteristicas-arts-1o-a",
+   "titulo": "Natureza e características da companhia (arts. 1º a 4º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 57,
+   "chave": "057-cap10-capital-social",
+   "titulo": "Capital social da companhia",
+   "tem_artigo": true
+  },
+  {
+   "n": 58,
+   "chave": "058-cap10-acoes",
+   "titulo": "Ações: ordinárias, preferenciais e de fruição",
+   "tem_artigo": true
+  },
+  {
+   "n": 59,
+   "chave": "059-cap10-valores-mobiliarios-e-o-papel-da-cvm",
+   "titulo": "Valores mobiliários e o papel da CVM",
+   "tem_artigo": false
+  },
+  {
+   "n": 60,
+   "chave": "060-cap10-constituicao-da-companhia-arts-80-a",
+   "titulo": "Constituição da companhia (arts. 80 a 99)",
+   "tem_artigo": true
+  },
+  {
+   "n": 61,
+   "chave": "061-cap10-capital-patrimonio-e-registro-uma-co",
+   "titulo": "Capital, patrimônio e registro: comparação com a limitada",
+   "tem_artigo": true
+  },
+  {
+   "n": 62,
+   "chave": "062-cap11-caso-de-abertura-e-o-mapa-do-capitul",
+   "titulo": "Conflito de interesses na S.A.: o caso da Alfa Energia e da Beta",
+   "tem_artigo": true
+  },
+  {
+   "n": 63,
+   "chave": "063-cap11-direitos-essenciais-do-acionista-art",
+   "titulo": "Direitos essenciais do acionista (art. 109)",
+   "tem_artigo": true
+  },
+  {
+   "n": 64,
+   "chave": "064-cap11-voto-no-interesse-da-companhia-e-con",
+   "titulo": "Voto no interesse da companhia e conflito de interesses (art. 115)",
+   "tem_artigo": true
+  },
+  {
+   "n": 65,
+   "chave": "065-cap11-acordo-de-acionistas-art-118-e-assem",
+   "titulo": "Acordo de acionistas (art. 118) e assembleia geral",
+   "tem_artigo": false
+  },
+  {
+   "n": 66,
+   "chave": "066-cap11-administracao-conselho-de-administra",
+   "titulo": "Administração: conselho de administração e diretoria",
+   "tem_artigo": false
+  },
+  {
+   "n": 67,
+   "chave": "067-cap11-deveres-e-responsabilidade-dos-admin",
+   "titulo": "Deveres e responsabilidade dos administradores (arts. 153 a 159)",
+   "tem_artigo": false
+  },
+  {
+   "n": 68,
+   "chave": "068-cap11-conselho-fiscal-arts-161-a-165-e-dem",
+   "titulo": "Conselho fiscal (arts. 161 a 165) e demonstrações financeiras, reservas e dividendos",
+   "tem_artigo": false
+  },
+  {
+   "n": 69,
+   "chave": "069-cap11-coligadas-controladas-grupos-e-conso",
+   "titulo": "Coligadas, controladas, grupos e consórcio",
+   "tem_artigo": true
+  },
+  {
+   "n": 70,
+   "chave": "070-cap11-alienacao-de-controle-e-opa-art-254",
+   "titulo": "Alienação de controle e OPA (art. 254-A)",
+   "tem_artigo": false
+  },
+  {
+   "n": 71,
+   "chave": "071-cap11-dissolucao-e-liquidacao-da-companhia",
+   "titulo": "Dissolução e liquidação da companhia",
+   "tem_artigo": false
+  },
+  {
+   "n": 72,
+   "chave": "072-cap11-sociedade-de-economia-mista-e-compet",
+   "titulo": "Sociedade de economia mista e competência",
+   "tem_artigo": true
+  },
+  {
+   "n": 73,
+   "chave": "073-cap12-caso-de-abertura-e-o-que-e-governanc",
+   "titulo": "Caso de abertura e o que é governança e por que ela é matéria jurídica",
+   "tem_artigo": false
+  },
+  {
+   "n": 74,
+   "chave": "074-cap12-contrato-social-da-limitada-clausula",
+   "titulo": "Contrato social da limitada: cláusulas essenciais e o que a lei supre",
+   "tem_artigo": false
+  },
+  {
+   "n": 75,
+   "chave": "075-cap12-acordo-de-socios-o-contrato-que-a-le",
+   "titulo": "Acordo de sócios: o contrato que a lei não escreve",
+   "tem_artigo": false
+  },
+  {
+   "n": 76,
+   "chave": "076-cap12-holding-tipos-usos-e-limites",
+   "titulo": "Holding: tipos, usos e limites",
+   "tem_artigo": true
+  },
+  {
+   "n": 77,
+   "chave": "077-cap12-empresa-familiar-e-sucessao",
+   "titulo": "Empresa familiar e sucessão",
+   "tem_artigo": false
+  },
+  {
+   "n": 78,
+   "chave": "078-cap12-administracao-remuneracao-e-conflito",
+   "titulo": "Administração, remuneração e conflito de interesses",
+   "tem_artigo": true
+  },
+  {
+   "n": 79,
+   "chave": "079-cap12-resolvendo-impasses-um-roteiro-prati",
+   "titulo": "Resolvendo impasses entre sócios: roteiro e modelos de cláusulas",
+   "tem_artigo": true
+  },
+  {
+   "n": 80,
+   "chave": "080-cap13-caso-de-abertura-a-metalurgica-que-q",
+   "titulo": "Companhia aberta e fechada: o caso da Metalúrgica Serra Azul",
+   "tem_artigo": true
+  },
+  {
+   "n": 81,
+   "chave": "081-cap13-o-mercado-em-duas-camadas-primario-e",
+   "titulo": "O mercado primário e secundário e o IPO passo a passo",
+   "tem_artigo": true
+  },
+  {
+   "n": 82,
+   "chave": "082-cap13-acoes-e-capital-na-companhia-aberta",
+   "titulo": "Ações e capital na companhia aberta",
+   "tem_artigo": true
+  },
+  {
+   "n": 83,
+   "chave": "083-cap13-governanca-corporativa-e-segmentos-d",
+   "titulo": "Governança corporativa e segmentos de listagem",
+   "tem_artigo": true
+  },
+  {
+   "n": 84,
+   "chave": "084-cap13-informacao-ao-mercado-fato-relevante",
+   "titulo": "Informação ao mercado, fato relevante e informação privilegiada",
+   "tem_artigo": true
+  },
+  {
+   "n": 85,
+   "chave": "085-cap13-fusoes-e-aquisicoes-m-a-com-companhi",
+   "titulo": "Fusões e aquisições (M&A) com companhia aberta",
+   "tem_artigo": true
+  },
+  {
+   "n": 86,
+   "chave": "086-cap13-sancoes-administrativas-e-penais",
+   "titulo": "Sanções administrativas e penais no mercado de capitais",
+   "tem_artigo": true
+  },
+  {
+   "n": 87,
+   "chave": "087-cap13-ponte-para-o-capitulo-14",
+   "titulo": "Ponte para o sistema financeiro regulado",
+   "tem_artigo": true
+  },
+  {
+   "n": 88,
+   "chave": "088-cap14-caso-de-abertura-o-banco-que-prometi",
+   "titulo": "Moldura constitucional do sistema financeiro: o caso Horizonte",
+   "tem_artigo": true
+  },
+  {
+   "n": 89,
+   "chave": "089-cap14-o-conselho-monetario-nacional-e-o-ba",
+   "titulo": "O Conselho Monetário Nacional e o Banco Central e a autonomia (LC 179/2021)",
+   "tem_artigo": false
+  },
+  {
+   "n": 90,
+   "chave": "090-cap14-instituicoes-financeiras-e-a-cvm-e-o",
+   "titulo": "Instituições financeiras, CVM e valores mobiliários (Lei 6.385/1976)",
+   "tem_artigo": true
+  },
+  {
+   "n": 91,
+   "chave": "091-cap14-crise-bancaria-intervencao-liquidaca",
+   "titulo": "Crise bancária: intervenção, liquidação extrajudicial e RAET",
+   "tem_artigo": true
+  },
+  {
+   "n": 92,
+   "chave": "092-cap14-securitizacao-lei-14-430-2022",
+   "titulo": "Securitização (Lei 14.430/2022)",
+   "tem_artigo": true
+  },
+  {
+   "n": 93,
+   "chave": "093-cap14-crimes-contra-o-sistema-financeiro-e",
+   "titulo": "Crimes contra o sistema financeiro e o mercado de capitais",
+   "tem_artigo": true
+  },
+  {
+   "n": 94,
+   "chave": "094-cap14-bancos-publicos-federais-em-juizo",
+   "titulo": "Bancos públicos federais em juízo",
+   "tem_artigo": true
+  },
+  {
+   "n": 95,
+   "chave": "095-cap15-caso-de-abertura-o-papel-que-mudou-d",
+   "titulo": "Caso de abertura: o papel que mudou de mãos",
+   "tem_artigo": false
+  },
+  {
+   "n": 96,
+   "chave": "096-cap15-principios-cambiarios",
+   "titulo": "Princípios cambiários: cartularidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 97,
+   "chave": "097-cap15-classificacao-e-letra-de-cambio",
+   "titulo": "Classificação e letra de câmbio",
+   "tem_artigo": false
+  },
+  {
+   "n": 98,
+   "chave": "098-cap15-nota-promissoria-e-endosso",
+   "titulo": "Nota promissória e endosso",
+   "tem_artigo": false
+  },
+  {
+   "n": 99,
+   "chave": "099-cap15-aval",
+   "titulo": "Aval",
+   "tem_artigo": false
+  },
+  {
+   "n": 100,
+   "chave": "100-cap15-letra-e-nota-na-pratica-e-um-olhar-p",
+   "titulo": "Letra de câmbio e nota promissória na prática",
+   "tem_artigo": true
+  },
+  {
+   "n": 101,
+   "chave": "101-cap16-caso-de-abertura-o-cheque-que-demoro",
+   "titulo": "Caso de abertura: o cheque que \"demorou\" a passar e cheque",
+   "tem_artigo": false
+  },
+  {
+   "n": 102,
+   "chave": "102-cap16-duplicata-mercantil-e-de-servicos-le",
+   "titulo": "Duplicata mercantil e de serviços (Lei 5.474/1968)",
+   "tem_artigo": true
+  },
+  {
+   "n": 103,
+   "chave": "103-cap16-duplicata-escritural-lei-13-775-2018",
+   "titulo": "Duplicata escritural (Lei 13.775/2018)",
+   "tem_artigo": true
+  },
+  {
+   "n": 104,
+   "chave": "104-cap16-protesto-lei-9-492-1997",
+   "titulo": "Protesto (Lei 9.492/1997)",
+   "tem_artigo": true
+  },
+  {
+   "n": 105,
+   "chave": "105-cap16-acoes-cambiarias-e-prazos-prescricio",
+   "titulo": "Ações cambiárias e prazos prescricionais",
+   "tem_artigo": false
+  },
+  {
+   "n": 106,
+   "chave": "106-cap17-caso-de-abertura-e-titulo-proprio-ou",
+   "titulo": "Caso de abertura e título próprio ou valor mobiliário?",
+   "tem_artigo": false
+  },
+  {
+   "n": 107,
+   "chave": "107-cap17-cedulas-de-credito-rural-decreto-lei",
+   "titulo": "Cédulas de crédito rural (Decreto-Lei 167/1967)",
+   "tem_artigo": true
+  },
+  {
+   "n": 108,
+   "chave": "108-cap17-cedulas-de-credito-industrial-comerc",
+   "titulo": "Cédulas de crédito industrial, comercial e à exportação",
+   "tem_artigo": false
+  },
+  {
+   "n": 109,
+   "chave": "109-cap17-cda-e-warrant-agropecuario-lei-11-07",
+   "titulo": "CDA e warrant agropecuário (Lei 11.076/2004) e cDCA, LCA e CRA",
+   "tem_artigo": false
+  },
+  {
+   "n": 110,
+   "chave": "110-cap17-cedula-de-credito-bancario-lei-10-93",
+   "titulo": "Cédula de Crédito Bancário (Lei 10.931/2004)",
+   "tem_artigo": true
+  },
+  {
+   "n": 111,
+   "chave": "111-cap17-cci-lci-e-cri-o-credito-imobiliario",
+   "titulo": "CCI, LCI e CRI: o crédito imobiliário",
+   "tem_artigo": false
+  },
+  {
+   "n": 112,
+   "chave": "112-cap17-debentures-lei-6-404-1976",
+   "titulo": "Debêntures (Lei 6.404/1976)",
+   "tem_artigo": false
+  },
+  {
+   "n": 113,
+   "chave": "113-cap17-cdb-letra-de-cambio-financeira-e-arm",
+   "titulo": "CDB, letra de câmbio financeira e armazéns gerais",
+   "tem_artigo": true
+  },
+  {
+   "n": 114,
+   "chave": "114-cap18-caso-de-abertura-e-mapa-de-decisao-p",
+   "titulo": "Por onde cobrar? O caso do cheque sem fundos de Seu Anselmo",
+   "tem_artigo": true
+  },
+  {
+   "n": 115,
+   "chave": "115-cap18-acao-cambial-ou-de-execucao",
+   "titulo": "Ação cambial ou de execução",
+   "tem_artigo": false
+  },
+  {
+   "n": 116,
+   "chave": "116-cap18-acao-monitoria",
+   "titulo": "Ação monitória",
+   "tem_artigo": true
+  },
+  {
+   "n": 117,
+   "chave": "117-cap18-acao-causal-e-acao-de-enriquecimento",
+   "titulo": "Ação causal e ação de enriquecimento",
+   "tem_artigo": true
+  },
+  {
+   "n": 118,
+   "chave": "118-cap18-protesto-endosso-e-responsabilidade",
+   "titulo": "Protesto, endosso, responsabilidade e nota promissória vinculada",
+   "tem_artigo": true
+  },
+  {
+   "n": 119,
+   "chave": "119-cap19-caso-de-abertura-e-propriedade-intel",
+   "titulo": "Propriedade intelectual e industrial: o caso da engenheira Marta",
+   "tem_artigo": true
+  },
+  {
+   "n": 120,
+   "chave": "120-cap19-invencao",
+   "titulo": "Invenção: requisitos de patenteabilidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 121,
+   "chave": "121-cap19-modelo-de-utilidade-e-patente-proced",
+   "titulo": "Modelo de utilidade e patente: procedimento, vigência e direitos",
+   "tem_artigo": false
+  },
+  {
+   "n": 122,
+   "chave": "122-cap19-cessao-licenca-e-licenca-compulsoria",
+   "titulo": "Cessão, licença e licença compulsória",
+   "tem_artigo": false
+  },
+  {
+   "n": 123,
+   "chave": "123-cap19-extincao-e-nulidade-da-patente-e-des",
+   "titulo": "Extinção e nulidade da patente e desenho industrial",
+   "tem_artigo": true
+  },
+  {
+   "n": 124,
+   "chave": "124-cap19-invencao-do-empregado-arts-88-a-93",
+   "titulo": "Invenção do empregado (arts. 88 a 93)",
+   "tem_artigo": true
+  },
+  {
+   "n": 125,
+   "chave": "125-cap20-caso-de-abertura-e-marca-conceito-e",
+   "titulo": "Caso de abertura e marca: conceito e espécies",
+   "tem_artigo": false
+  },
+  {
+   "n": 126,
+   "chave": "126-cap20-principios-atributivo-territorialida",
+   "titulo": "Marcas: princípios atributivo, da territorialidade e da especialidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 127,
+   "chave": "127-cap20-vigencia-cessao-licenca-e-extincao",
+   "titulo": "Vigência, cessão, licença e extinção",
+   "tem_artigo": false
+  },
+  {
+   "n": 128,
+   "chave": "128-cap20-marca-nome-empresarial-e-titulo-de-e",
+   "titulo": "Marca, nome empresarial e título de estabelecimento e indicações geográficas",
+   "tem_artigo": false
+  },
+  {
+   "n": 129,
+   "chave": "129-cap20-concorrencia-desleal-e-segredo-de-em",
+   "titulo": "Concorrência desleal e segredo de empresa",
+   "tem_artigo": true
+  },
+  {
+   "n": 130,
+   "chave": "130-cap20-crimes-contra-a-propriedade-industri",
+   "titulo": "Crimes contra a propriedade industrial e tutela judicial da marca",
+   "tem_artigo": true
+  },
+  {
+   "n": 131,
+   "chave": "131-cap20-programa-de-computador-lei-9-609-199",
+   "titulo": "Programa de computador (Lei 9.609/1998)",
+   "tem_artigo": true
+  },
+  {
+   "n": 132,
+   "chave": "132-cap20-direito-autoral-lei-9-610-1998",
+   "titulo": "Direito autoral (Lei 9.610/1998)",
+   "tem_artigo": true
+  },
+  {
+   "n": 133,
+   "chave": "133-cap21-caso-de-abertura-e-quatro-sinais-que",
+   "titulo": "Quatro sinais que não se confundem: o caso da cervejaria Rio Âmbar",
+   "tem_artigo": true
+  },
+  {
+   "n": 134,
+   "chave": "134-cap21-o-que-e-marca-e-como-se-adquire",
+   "titulo": "O que é marca e como se adquire",
+   "tem_artigo": false
+  },
+  {
+   "n": 135,
+   "chave": "135-cap21-o-que-nao-se-registra-e-a-regra-da-e",
+   "titulo": "O que não se registra e a regra da especialidade",
+   "tem_artigo": false
+  },
+  {
+   "n": 136,
+   "chave": "136-cap21-o-roteiro-pratico-da-ideia-ao-regist",
+   "titulo": "O roteiro prático da marca: da ideia ao registro",
+   "tem_artigo": true
+  },
+  {
+   "n": 137,
+   "chave": "137-cap21-nulidade-e-caducidade-duas-formas-de",
+   "titulo": "Nulidade e caducidade: duas formas de derrubar um registro",
+   "tem_artigo": false
+  },
+  {
+   "n": 138,
+   "chave": "138-cap21-conjunto-imagem-trade-dress",
+   "titulo": "Conjunto-imagem (trade dress)",
+   "tem_artigo": true
+  },
+  {
+   "n": 139,
+   "chave": "139-cap21-nome-de-dominio",
+   "titulo": "Nome de domínio",
+   "tem_artigo": true
+  },
+  {
+   "n": 140,
+   "chave": "140-cap21-franquia-licenciamento-e-marcas",
+   "titulo": "Franquia, licenciamento e marcas",
+   "tem_artigo": true
+  },
+  {
+   "n": 141,
+   "chave": "141-cap21-patentes-na-pratica-um-roteiro-de-de",
+   "titulo": "Patentes na prática: um roteiro de decisão",
+   "tem_artigo": true
+  },
+  {
+   "n": 142,
+   "chave": "142-cap21-marcas-de-alto-renome-um-estudo-de-c",
+   "titulo": "Marcas de alto renome: o estudo de caso Aurora",
+   "tem_artigo": true
+  },
+  {
+   "n": 143,
+   "chave": "143-cap22-caso-de-abertura-e-o-mapa-do-capitul",
+   "titulo": "O mapa dos contratos: o caso da Metalúrgica Tupã e da Rede Orion",
+   "tem_artigo": true
+  },
+  {
+   "n": 144,
+   "chave": "144-cap22-teoria-geral-do-contrato-empresarial",
+   "titulo": "Teoria geral do contrato empresarial",
+   "tem_artigo": true
+  },
+  {
+   "n": 145,
+   "chave": "145-cap22-adesao-contrato-tipo-e-dependencia-e",
+   "titulo": "Adesão, contrato-tipo e dependência econômica",
+   "tem_artigo": true
+  },
+  {
+   "n": 146,
+   "chave": "146-cap22-compra-e-venda-mercantil",
+   "titulo": "Compra e venda mercantil",
+   "tem_artigo": true
+  },
+  {
+   "n": 147,
+   "chave": "147-cap22-comercio-exterior-incoterms-e-conven",
+   "titulo": "Comércio exterior: Incoterms, Convenção de Viena e fornecimento",
+   "tem_artigo": true
+  },
+  {
+   "n": 148,
+   "chave": "148-cap22-deposito-mercantil-e-armazens-gerais",
+   "titulo": "Depósito mercantil e armazéns-gerais",
+   "tem_artigo": true
+  },
+  {
+   "n": 149,
+   "chave": "149-cap22-transporte",
+   "titulo": "Transporte",
+   "tem_artigo": false
+  },
+  {
+   "n": 150,
+   "chave": "150-cap22-contratos-eletronicos",
+   "titulo": "Contratos eletrônicos",
+   "tem_artigo": true
+  },
+  {
+   "n": 151,
+   "chave": "151-cap23-caso-de-abertura-e-o-mapa-o-que-esta",
+   "titulo": "Contratos de colaboração: o caso da representante de tintas",
+   "tem_artigo": true
+  },
+  {
+   "n": 152,
+   "chave": "152-cap23-comissao-cc-arts-693-a-709",
+   "titulo": "Comissão (CC, arts. 693 a 709)",
+   "tem_artigo": true
+  },
+  {
+   "n": 153,
+   "chave": "153-cap23-agencia-e-distribuicao-cc-arts-710-a",
+   "titulo": "Agência e distribuição (CC, arts. 710 a 721)",
+   "tem_artigo": true
+  },
+  {
+   "n": 154,
+   "chave": "154-cap23-corretagem-cc-arts-722-a-729",
+   "titulo": "Corretagem (CC, arts. 722 a 729)",
+   "tem_artigo": true
+  },
+  {
+   "n": 155,
+   "chave": "155-cap23-representacao-comercial-autonoma-lei",
+   "titulo": "Representação comercial autônoma (Lei 4.886/1965)",
+   "tem_artigo": true
+  },
+  {
+   "n": 156,
+   "chave": "156-cap23-concessao-comercial-de-veiculos-lei",
+   "titulo": "Concessão comercial de veículos: a Lei Ferrari (Lei 6.729/1979)",
+   "tem_artigo": true
+  },
+  {
+   "n": 157,
+   "chave": "157-cap23-franquia-lei-13-966-2019",
+   "titulo": "Franquia (Lei 13.966/2019)",
+   "tem_artigo": true
+  },
+  {
+   "n": 158,
+   "chave": "158-cap23-comparacao-e-regime-protetivo",
+   "titulo": "Contratos de colaboração: comparação e regime protetivo",
+   "tem_artigo": true
+  },
+  {
+   "n": 159,
+   "chave": "159-cap24-caso-de-abertura-e-o-mapa-do-capitul",
+   "titulo": "Atividade bancária: o caso da Metalúrgica Delta",
+   "tem_artigo": true
+  },
+  {
+   "n": 160,
+   "chave": "160-cap24-contratos-bancarios",
+   "titulo": "Contratos bancários",
+   "tem_artigo": true
+  },
+  {
+   "n": 161,
+   "chave": "161-cap24-alienacao-fiduciaria-de-bem-movel",
+   "titulo": "Alienação fiduciária de bem móvel",
+   "tem_artigo": true
+  },
+  {
+   "n": 162,
+   "chave": "162-cap24-alienacao-fiduciaria-de-imovel-lei-9",
+   "titulo": "Alienação fiduciária de imóvel (Lei 9.514/1997)",
+   "tem_artigo": true
+  },
+  {
+   "n": 163,
+   "chave": "163-cap24-cessao-fiduciaria-penhor-mercantil-h",
+   "titulo": "Cessão fiduciária, penhor mercantil, hipoteca extrajudicial e agente de garantia",
+   "tem_artigo": false
+  },
+  {
+   "n": 164,
+   "chave": "164-cap24-arrendamento-mercantil-leasing-e-fom",
+   "titulo": "Arrendamento mercantil (leasing) e fomento mercantil (factoring)",
+   "tem_artigo": true
+  },
+  {
+   "n": 165,
+   "chave": "165-cap24-consorcio-lei-11-795-2008",
+   "titulo": "Consórcio (Lei 11.795/2008)",
+   "tem_artigo": true
+  },
+  {
+   "n": 166,
+   "chave": "166-cap24-seguro-lei-15-040-2024-e-resseguro",
+   "titulo": "Seguro (Lei 15.040/2024) e resseguro",
+   "tem_artigo": false
+  },
+  {
+   "n": 167,
+   "chave": "167-cap25-caso-de-abertura-e-o-fenomeno-contra",
+   "titulo": "Contratos atípicos: o caso da startup Rota Fina",
+   "tem_artigo": true
+  },
+  {
+   "n": 168,
+   "chave": "168-cap25-joint-venture",
+   "titulo": "Joint venture",
+   "tem_artigo": false
+  },
+  {
+   "n": 169,
+   "chave": "169-cap25-know-how-transferencia-de-tecnologia",
+   "titulo": "Know-how, transferência de tecnologia e licenciamento",
+   "tem_artigo": true
+  },
+  {
+   "n": 170,
+   "chave": "170-cap25-cartao-de-credito-e-arranjos-de-paga",
+   "titulo": "Cartão de crédito e arranjos de pagamento",
+   "tem_artigo": true
+  },
+  {
+   "n": 171,
+   "chave": "171-cap25-contrato-de-shopping-center",
+   "titulo": "Contrato de shopping center",
+   "tem_artigo": true
+  },
+  {
+   "n": 172,
+   "chave": "172-cap25-cessao-de-credito-e-fomento-mercanti",
+   "titulo": "Cessão de crédito e fomento mercantil (factoring)",
+   "tem_artigo": true
+  },
+  {
+   "n": 173,
+   "chave": "173-cap25-contratos-de-tecnologia-ti-saas-e-co",
+   "titulo": "Contratos de tecnologia: TI, SaaS e contratos eletrônicos",
+   "tem_artigo": true
+  },
+  {
+   "n": 174,
+   "chave": "174-cap25-modelos-de-clausulas-ilustrativos",
+   "titulo": "Modelos de cláusulas contratuais (ilustrativos)",
+   "tem_artigo": true
+  },
+  {
+   "n": 175,
+   "chave": "175-cap26-caso-de-abertura-e-fundamento-consti",
+   "titulo": "Caso de abertura e fundamento constitucional",
+   "tem_artigo": false
+  },
+  {
+   "n": 176,
+   "chave": "176-cap26-o-sbdc-e-o-cade",
+   "titulo": "O SBDC e o CADE: âmbito da lei de defesa da concorrência",
+   "tem_artigo": true
+  },
+  {
+   "n": 177,
+   "chave": "177-cap26-infracao-da-ordem-economica",
+   "titulo": "Infração da ordem econômica (art. 36)",
+   "tem_artigo": true
+  },
+  {
+   "n": 178,
+   "chave": "178-cap26-penas-e-dosimetria",
+   "titulo": "Penas e dosimetria na defesa da concorrência",
+   "tem_artigo": true
+  },
+  {
+   "n": 179,
+   "chave": "179-cap26-responsabilidade-civil-por-danos-con",
+   "titulo": "Responsabilidade civil por danos concorrenciais",
+   "tem_artigo": true
+  },
+  {
+   "n": 180,
+   "chave": "180-cap26-controle-de-estruturas-atos-de-conce",
+   "titulo": "Controle de estruturas: atos de concentração (art. 90)",
+   "tem_artigo": true
+  },
+  {
+   "n": 181,
+   "chave": "181-cap26-compromisso-de-cessacao-tcc-e-lenien",
+   "titulo": "Compromisso de cessação (TCC) e leniência concorrencial",
+   "tem_artigo": false
+  },
+  {
+   "n": 182,
+   "chave": "182-cap26-lei-anticorrupcao-lei-12-846-2013",
+   "titulo": "Lei Anticorrupção (Lei 12.846/2013)",
+   "tem_artigo": true
+  },
+  {
+   "n": 183,
+   "chave": "183-cap26-compliance-e-programa-de-integridade",
+   "titulo": "Compliance e programa de integridade",
+   "tem_artigo": true
+  },
+  {
+   "n": 184,
+   "chave": "184-cap26-empresas-e-direitos-humanos",
+   "titulo": "Empresas e direitos humanos",
+   "tem_artigo": true
+  },
+  {
+   "n": 185,
+   "chave": "185-cap27-caso-de-abertura-e-o-ponto-de-partid",
+   "titulo": "Autonomia patrimonial: o caso da Doces da Vila",
+   "tem_artigo": true
+  },
+  {
+   "n": 186,
+   "chave": "186-cap27-desconsideracao-da-personalidade-jur",
+   "titulo": "Desconsideração da personalidade jurídica: as duas teorias",
+   "tem_artigo": false
+  },
+  {
+   "n": 187,
+   "chave": "187-cap27-o-procedimento-incidente-de-desconsi",
+   "titulo": "O procedimento: incidente de desconsideração (CPC)",
+   "tem_artigo": false
+  },
+  {
+   "n": 188,
+   "chave": "188-cap27-consumidor",
+   "titulo": "Consumidor",
+   "tem_artigo": false
+  },
+  {
+   "n": 189,
+   "chave": "189-cap27-trabalho",
+   "titulo": "Trabalho",
+   "tem_artigo": false
+  },
+  {
+   "n": 190,
+   "chave": "190-cap27-meio-ambiente",
+   "titulo": "Responsabilidade ambiental da empresa",
+   "tem_artigo": true
+  },
+  {
+   "n": 191,
+   "chave": "191-cap27-tributario",
+   "titulo": "Tributário",
+   "tem_artigo": false
+  },
+  {
+   "n": 192,
+   "chave": "192-cap27-concorrencia-e-lei-anticorrupcao-e-s",
+   "titulo": "Concorrência e Lei Anticorrupção e sociedade anônima: abuso do controlador",
+   "tem_artigo": false
+  },
+  {
+   "n": 193,
+   "chave": "193-cap27-grupos-economicos-quadro-unico",
+   "titulo": "Grupos econômicos: quadro único",
+   "tem_artigo": false
+  },
+  {
+   "n": 194,
+   "chave": "194-cap28-caso-de-abertura-e-mapa-e-ambito-da",
+   "titulo": "Recuperação e falência: o caso da Panificadora Estrela",
+   "tem_artigo": true
+  },
+  {
+   "n": 195,
+   "chave": "195-cap28-finalidade-e-requisitos",
+   "titulo": "Recuperação judicial: finalidade e requisitos",
+   "tem_artigo": true
+  },
+  {
+   "n": 196,
+   "chave": "196-cap28-creditos-sujeitos-e-nao-sujeitos",
+   "titulo": "Créditos sujeitos e não sujeitos à recuperação",
+   "tem_artigo": true
+  },
+  {
+   "n": 197,
+   "chave": "197-cap28-do-pedido-ao-deferimento-do-processa",
+   "titulo": "Do pedido ao deferimento do processamento",
+   "tem_artigo": false
+  },
+  {
+   "n": 198,
+   "chave": "198-cap28-verificacao-de-creditos-administrado",
+   "titulo": "Verificação de créditos, administrador judicial e credores",
+   "tem_artigo": true
+  },
+  {
+   "n": 199,
+   "chave": "199-cap28-o-plano-de-recuperacao-judicial",
+   "titulo": "O plano de recuperação judicial",
+   "tem_artigo": false
+  },
+  {
+   "n": 200,
+   "chave": "200-cap28-concessao-cram-down-e-novacao",
+   "titulo": "Concessão, *cram down* e novação",
+   "tem_artigo": false
+  },
+  {
+   "n": 201,
+   "chave": "201-cap28-fase-de-cumprimento-e-encerramento-a",
+   "titulo": "Fase de cumprimento e encerramento da recuperação (arts. 61 a 63)",
+   "tem_artigo": true
+  },
+  {
+   "n": 202,
+   "chave": "202-cap28-inovacoes-da-lei-14-112-2020",
+   "titulo": "Inovações da Lei 14.112/2020",
+   "tem_artigo": true
+  },
+  {
+   "n": 203,
+   "chave": "203-cap28-plano-especial-de-me-e-epp-arts-70-a",
+   "titulo": "Plano especial de ME e EPP e recuperação extrajudicial",
+   "tem_artigo": true
+  },
+  {
+   "n": 204,
+   "chave": "204-cap28-fluxograma-da-recuperacao-judicial",
+   "titulo": "Fluxograma da recuperação judicial",
+   "tem_artigo": false
+  },
+  {
+   "n": 205,
+   "chave": "205-cap29-caso-de-abertura-e-finalidade-nature",
+   "titulo": "Falência: finalidade, natureza e competência, o caso da Serra Azul",
+   "tem_artigo": true
+  },
+  {
+   "n": 206,
+   "chave": "206-cap29-pedido-de-falencia-hipoteses-art-94",
+   "titulo": "Pedido de falência: hipóteses (art. 94)",
+   "tem_artigo": true
+  },
+  {
+   "n": 207,
+   "chave": "207-cap29-defesas-do-devedor-arts-95-a-98",
+   "titulo": "Defesas do devedor no pedido de falência (arts. 95 a 98)",
+   "tem_artigo": true
+  },
+  {
+   "n": 208,
+   "chave": "208-cap29-a-sentenca-de-falencia-art-99",
+   "titulo": "A sentença de falência (art. 99)",
+   "tem_artigo": true
+  },
+  {
+   "n": 209,
+   "chave": "209-cap29-efeitos-da-decretacao",
+   "titulo": "Efeitos da decretação",
+   "tem_artigo": false
+  },
+  {
+   "n": 210,
+   "chave": "210-cap29-habilitacao-e-quadro-geral-de-credor",
+   "titulo": "Habilitação, quadro-geral e classificação dos créditos (art. 83)",
+   "tem_artigo": true
+  },
+  {
+   "n": 211,
+   "chave": "211-cap29-creditos-extraconcursais-art-84-e-pe",
+   "titulo": "Créditos extraconcursais (art. 84) e pedido de restituição",
+   "tem_artigo": true
+  },
+  {
+   "n": 212,
+   "chave": "212-cap29-ineficacia-objetiva-e-acao-revocator",
+   "titulo": "Ineficácia objetiva e ação revocatória",
+   "tem_artigo": false
+  },
+  {
+   "n": 213,
+   "chave": "213-cap29-realizacao-do-ativo-arts-139-a-148",
+   "titulo": "Realização do ativo na falência (arts. 139 a 148)",
+   "tem_artigo": true
+  },
+  {
+   "n": 214,
+   "chave": "214-cap29-pagamento-encerramento-e-extincao-da",
+   "titulo": "Pagamento, encerramento e extinção das obrigações",
+   "tem_artigo": true
+  },
+  {
+   "n": 215,
+   "chave": "215-cap29-crimes-falimentares",
+   "titulo": "Crimes falimentares",
+   "tem_artigo": true
+  },
+  {
+   "n": 216,
+   "chave": "216-cap30-caso-de-abertura-e-o-mapa-da-insolve",
+   "titulo": "O mapa da insolvência: o caso da Casa Verde Hortifruti",
+   "tem_artigo": true
+  },
+  {
+   "n": 217,
+   "chave": "217-cap30-prevencao-da-crise",
+   "titulo": "Prevenção da crise empresarial",
+   "tem_artigo": true
+  },
+  {
+   "n": 218,
+   "chave": "218-cap30-mediacao-e-conciliacao-arts-20-a-a-2",
+   "titulo": "Mediação e conciliação na insolvência (arts. 20-A a 20-D)",
+   "tem_artigo": true
+  },
+  {
+   "n": 219,
+   "chave": "219-cap30-recuperacao-judicial-o-fluxo-passo-a",
+   "titulo": "Recuperação judicial: o fluxo passo a passo",
+   "tem_artigo": false
+  },
+  {
+   "n": 220,
+   "chave": "220-cap30-o-que-entra-e-o-que-nao-entra-na-rec",
+   "titulo": "O que entra e o que não entra na recuperação; DIP financing",
+   "tem_artigo": true
+  },
+  {
+   "n": 221,
+   "chave": "221-cap30-plano-especial-para-me-e-epp-e-recup",
+   "titulo": "Plano especial de ME e EPP e recuperação do produtor rural",
+   "tem_artigo": true
+  },
+  {
+   "n": 222,
+   "chave": "222-cap30-insolvencia-transnacional-capitulo-v",
+   "titulo": "Insolvência transnacional (Capítulo VI-A) e recuperação extrajudicial",
+   "tem_artigo": true
+  },
+  {
+   "n": 223,
+   "chave": "223-cap30-quando-a-recuperacao-nao-e-o-caminho",
+   "titulo": "Quando a recuperação não é o caminho: falência e autofalência",
+   "tem_artigo": false
+  },
+  {
+   "n": 224,
+   "chave": "224-cap31-caso-de-abertura-e-arbitragem-concei",
+   "titulo": "Arbitragem: conceito e natureza, o caso da Beta Soluções Digitais",
+   "tem_artigo": true
+  },
+  {
+   "n": 225,
+   "chave": "225-cap31-convencao-de-arbitragem",
+   "titulo": "Convenção de arbitragem",
+   "tem_artigo": true
+  },
+  {
+   "n": 226,
+   "chave": "226-cap31-arbitros-e-procedimento",
+   "titulo": "Árbitros e procedimento arbitral",
+   "tem_artigo": true
+  },
+  {
+   "n": 227,
+   "chave": "227-cap31-sentenca-arbitral",
+   "titulo": "Sentença arbitral",
+   "tem_artigo": true
+  },
+  {
+   "n": 228,
+   "chave": "228-cap31-startups-o-marco-legal-lc-182-2021",
+   "titulo": "Startups: o marco legal (LC 182/2021)",
+   "tem_artigo": false
+  },
+  {
+   "n": 229,
+   "chave": "229-cap31-consumo-empresarial-e-comercio-eletr",
+   "titulo": "Consumo empresarial e comércio eletrônico",
+   "tem_artigo": true
+  },
+  {
+   "n": 230,
+   "chave": "230-cap31-pecas-e-pratica-profissional-introdu",
+   "titulo": "Peças e prática profissional em Direito Empresarial",
+   "tem_artigo": true
+  },
+  {
+   "n": 231,
+   "chave": "231-cap32-caso-de-abertura-e-o-produtor-rural",
+   "titulo": "Caso de abertura e o produtor rural e o conceito de empresário",
+   "tem_artigo": false
+  },
+  {
+   "n": 232,
+   "chave": "232-cap32-a-cedula-de-produto-rural-cpr",
+   "titulo": "A Cédula de Produto Rural (CPR)",
+   "tem_artigo": false
+  },
+  {
+   "n": 233,
+   "chave": "233-cap32-lei-13-986-2020-patrimonio-rural-em",
+   "titulo": "Lei 13.986/2020: patrimônio rural em afetação, CIR e Fundo Garantidor",
+   "tem_artigo": false
+  },
+  {
+   "n": 234,
+   "chave": "234-cap32-recuperacao-judicial-do-produtor-rur",
+   "titulo": "Recuperação judicial do produtor rural",
+   "tem_artigo": false
+  },
+  {
+   "n": 235,
+   "chave": "235-cap32-credito-rural-e-a-dupla-face-do-agro",
+   "titulo": "Crédito rural e a \"dupla face\" do agronegócio e cooperativas e agronegócio",
+   "tem_artigo": false
+  },
+  {
+   "n": 236,
+   "chave": "236-cap32-esg-funcao-social-e-empresas-de-impa",
+   "titulo": "ESG, função social e empresas de impacto",
+   "tem_artigo": true
+  }
+ ]
+}
