@@ -1,0 +1,779 @@
+{
+ "total": 129,
+ "aulas": [
+  {
+   "n": 1,
+   "chave": "001-cap01-por-que-existe-um-direito-penal-mili",
+   "titulo": "Por que existe um direito penal militar",
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "chave": "002-cap01-o-quadro-constitucional",
+   "titulo": "O quadro constitucional das instituições militares",
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "chave": "003-cap01-as-fontes-normativas-do-sistema-e-li",
+   "titulo": "As fontes normativas do sistema e linha do tempo: do CPM de 1969 às reformas recentes",
+   "tem_artigo": false
+  },
+  {
+   "n": 4,
+   "chave": "004-cap01-os-grandes-modelos-de-justica-milita",
+   "titulo": "Modelos de justiça militar: visão comparada",
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "chave": "005-cap01-jurisprudencia-e-verbetes-essenciais",
+   "titulo": "Jurisprudência e verbetes essenciais da Justiça Militar",
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "chave": "006-cap02-o-ponto-de-partida-hierarquia-discip",
+   "titulo": "Hierarquia, disciplina e círculos hierárquicos",
+   "tem_artigo": true
+  },
+  {
+   "n": 7,
+   "chave": "007-cap02-transgressao-disciplinar-x-crime-mil",
+   "titulo": "Transgressão disciplinar e crime militar: como diferenciar",
+   "tem_artigo": true
+  },
+  {
+   "n": 8,
+   "chave": "008-cap02-prisao-disciplinar-e-o-habeas-corpus",
+   "titulo": "Prisão disciplinar e habeas corpus (CF, art. 142, § 2º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "chave": "009-cap02-independencia-e-comunicacao-das-esfe",
+   "titulo": "Independência e comunicação das esferas do militar",
+   "tem_artigo": true
+  },
+  {
+   "n": 10,
+   "chave": "010-cap02-conselhos-de-justificacao-e-de-disci",
+   "titulo": "Conselhos de justificação e de disciplina",
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "chave": "011-cap02-perda-de-posto-e-patente-do-oficial",
+   "titulo": "Perda de posto e patente do oficial e de graduação da praça",
+   "tem_artigo": true
+  },
+  {
+   "n": 12,
+   "chave": "012-cap02-mapa-do-capitulo-e-jurisprudencia-e",
+   "titulo": "Mapa do capítulo: responsabilidades do militar e decisões essenciais",
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "chave": "013-cap03-o-que-e-o-direito-penal-militar-e-cr",
+   "titulo": "O que é o Direito Penal Militar e o crime militar próprio e impróprio",
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "chave": "014-cap03-lei-penal-militar-no-tempo",
+   "titulo": "Lei penal militar no tempo",
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "chave": "015-cap03-o-confronto-em-bloco-diante-das-leis",
+   "titulo": "O confronto em bloco diante das Leis 13.491/2017 e 14.688/2023",
+   "tem_artigo": false
+  },
+  {
+   "n": 16,
+   "chave": "016-cap03-lei-penal-militar-no-espaco",
+   "titulo": "Lei penal militar no espaço e lugar do crime",
+   "tem_artigo": true
+  },
+  {
+   "n": 17,
+   "chave": "017-cap03-tempo-de-guerra-prazos-e-leis-especi",
+   "titulo": "Tempo de guerra, prazos e leis especiais no CPM",
+   "tem_artigo": true
+  },
+  {
+   "n": 18,
+   "chave": "018-cap03-infracao-disciplinar-nao-e-crime-mil",
+   "titulo": "Infração disciplinar não é crime militar (CPM, art. 19)",
+   "tem_artigo": true
+  },
+  {
+   "n": 19,
+   "chave": "019-cap03-mapa-do-capitulo",
+   "titulo": "Mapa do capítulo: aplicação da lei penal militar",
+   "tem_artigo": true
+  },
+  {
+   "n": 20,
+   "chave": "020-cap04-o-criterio-do-crime-militar-e-inciso",
+   "titulo": "O critério do crime militar e o inciso I do art. 9º",
+   "tem_artigo": true
+  },
+  {
+   "n": 21,
+   "chave": "021-cap04-inciso-ii-crimes-do-codigo-e-da-legi",
+   "titulo": "Art. 9º, inciso II: crimes do Código e da legislação penal",
+   "tem_artigo": true
+  },
+  {
+   "n": 22,
+   "chave": "022-cap04-inciso-iii-reserva-reformado-e-civil",
+   "titulo": "Art. 9º, inciso III: reserva, reformado e civil contra as instituições",
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "chave": "023-cap04-crimes-dolosos-contra-a-vida-os-1o-e",
+   "titulo": "Crimes dolosos contra a vida: os §§ 1º e 2º do art. 9º",
+   "tem_artigo": true
+  },
+  {
+   "n": 24,
+   "chave": "024-cap04-tempo-de-guerra-o-art-10-e-quem-e-o",
+   "titulo": "Tempo de guerra (art. 10) e quem é o agente (arts. 11 a 14 e 22 a 27)",
+   "tem_artigo": true
+  },
+  {
+   "n": 25,
+   "chave": "025-cap04-quem-julga-o-que-o-art-9o-nao-resolv",
+   "titulo": "Quem julga o crime militar e a Defensoria diante do art. 9º",
+   "tem_artigo": true
+  },
+  {
+   "n": 26,
+   "chave": "026-cap05-o-problema-por-que-o-civil-e-um-caso",
+   "titulo": "Por que o civil é um caso especial na Justiça Militar",
+   "tem_artigo": true
+  },
+  {
+   "n": 27,
+   "chave": "027-cap05-limites-sumula-298-do-stf-sumula-53",
+   "titulo": "Limites: Súmula 298 do STF, Súmula 53 do STJ e a Justiça Militar estadual",
+   "tem_artigo": false
+  },
+  {
+   "n": 28,
+   "chave": "028-cap05-a-adpf-289-e-o-julgamento-do-rhc-142",
+   "titulo": "A ADPF 289 e o julgamento do RHC 142.608",
+   "tem_artigo": false
+  },
+  {
+   "n": 29,
+   "chave": "029-cap05-tratados-e-controle-de-convencionali",
+   "titulo": "Tratados e controle de convencionalidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 30,
+   "chave": "030-cap05-lei-13-491-2017-abuso-de-autoridade",
+   "titulo": "Lei 13.491/2017: abuso de autoridade, tortura e outros crimes por extensão",
+   "tem_artigo": false
+  },
+  {
+   "n": 31,
+   "chave": "031-cap06-como-ler-a-parte-geral-do-cpm-e-caus",
+   "titulo": "Como ler a Parte Geral do CPM: causalidade e omissão (art. 29)",
+   "tem_artigo": true
+  },
+  {
+   "n": 32,
+   "chave": "032-cap06-consumacao-tentativa-desistencia-e-c",
+   "titulo": "Consumação, tentativa, desistência e crime impossível (arts. 30 a 32)",
+   "tem_artigo": true
+  },
+  {
+   "n": 33,
+   "chave": "033-cap06-erros-arts-35-a-37",
+   "titulo": "Erros no CPM (arts. 35 a 37)",
+   "tem_artigo": true
+  },
+  {
+   "n": 34,
+   "chave": "034-cap06-culpabilidade-coacao-obediencia-inex",
+   "titulo": "Culpabilidade: coação, obediência e inexigibilidade (arts. 38 a 41)",
+   "tem_artigo": true
+  },
+  {
+   "n": 35,
+   "chave": "035-cap06-excludentes-de-ilicitude-arts-42-a-4",
+   "titulo": "Excludentes de ilicitude no CPM (arts. 42 a 47)",
+   "tem_artigo": true
+  },
+  {
+   "n": 36,
+   "chave": "036-cap06-imputabilidade-arts-48-a-50-e-concur",
+   "titulo": "Imputabilidade (arts. 48 a 50) e concurso de pessoas (arts. 53 e 54)",
+   "tem_artigo": true
+  },
+  {
+   "n": 37,
+   "chave": "037-cap06-mapa-da-parte-geral",
+   "titulo": "Mapa da Parte Geral do CPM",
+   "tem_artigo": true
+  },
+  {
+   "n": 38,
+   "chave": "038-cap07-as-penas-principais-arts-55-a-58-e-6",
+   "titulo": "Penas principais e cumprimento da pena no CPM",
+   "tem_artigo": true
+  },
+  {
+   "n": 39,
+   "chave": "039-cap07-aplicacao-da-pena-arts-69-a-77",
+   "titulo": "Aplicação da pena no CPM (arts. 69 a 77)",
+   "tem_artigo": true
+  },
+  {
+   "n": 40,
+   "chave": "040-cap07-concurso-de-crimes-e-unificacao-arts",
+   "titulo": "Concurso de crimes e unificação (arts. 79, 79-A, 80 e 81)",
+   "tem_artigo": true
+  },
+  {
+   "n": 41,
+   "chave": "041-cap07-suspensao-condicional-e-livramento-c",
+   "titulo": "Suspensão condicional e livramento condicional (arts. 84 a 97)",
+   "tem_artigo": true
+  },
+  {
+   "n": 42,
+   "chave": "042-cap07-penas-acessorias-e-efeitos-da-conden",
+   "titulo": "Penas acessórias e efeitos da condenação (arts. 98 a 109)",
+   "tem_artigo": true
+  },
+  {
+   "n": 43,
+   "chave": "043-cap07-medidas-de-seguranca-arts-110-a-122",
+   "titulo": "Medidas de segurança no CPM (arts. 110 a 122)",
+   "tem_artigo": true
+  },
+  {
+   "n": 44,
+   "chave": "044-cap07-extincao-da-punibilidade-e-prescrica",
+   "titulo": "Extinção da punibilidade e prescrição (arts. 123 a 135)",
+   "tem_artigo": false
+  },
+  {
+   "n": 45,
+   "chave": "045-cap08-o-bem-juridico-autoridade-e-discipli",
+   "titulo": "O bem jurídico dos crimes militares: autoridade e disciplina",
+   "tem_artigo": true
+  },
+  {
+   "n": 46,
+   "chave": "046-cap08-motim-e-revolta-arts-149-150-e-153",
+   "titulo": "Motim e revolta (CPM, arts. 149, 150 e 153)",
+   "tem_artigo": true
+  },
+  {
+   "n": 47,
+   "chave": "047-cap08-preparacao-e-apoio-arts-151-a-156",
+   "titulo": "Preparação e apoio ao motim (CPM, arts. 151 a 156)",
+   "tem_artigo": true
+  },
+  {
+   "n": 48,
+   "chave": "048-cap08-violencia-contra-superior-e-contra-m",
+   "titulo": "Violência contra superior e contra militar de serviço",
+   "tem_artigo": true
+  },
+  {
+   "n": 49,
+   "chave": "049-cap08-desrespeito-e-insubordinacao-arts-16",
+   "titulo": "Desrespeito e insubordinação (arts. 160 a 166)",
+   "tem_artigo": true
+  },
+  {
+   "n": 50,
+   "chave": "050-cap08-usurpacao-e-abuso-de-autoridade-cont",
+   "titulo": "Usurpação e abuso de autoridade contra o inferior (arts. 167 a 176)",
+   "tem_artigo": true
+  },
+  {
+   "n": 51,
+   "chave": "051-cap08-resistencia-art-177",
+   "titulo": "Resistência (CPM, art. 177)",
+   "tem_artigo": true
+  },
+  {
+   "n": 52,
+   "chave": "052-cap09-o-que-a-defesa-confere-em-todo-crime",
+   "titulo": "Crime propriamente militar: o que a defesa confere",
+   "tem_artigo": true
+  },
+  {
+   "n": 53,
+   "chave": "053-cap09-fuga-evasao-arrebatamento-e-amotinam",
+   "titulo": "Fuga, evasão, arrebatamento e amotinamento de presos (arts. 178 a 182)",
+   "tem_artigo": true
+  },
+  {
+   "n": 54,
+   "chave": "054-cap09-insubmissao-arts-183-a-186",
+   "titulo": "Insubmissão (CPM, arts. 183 a 186)",
+   "tem_artigo": true
+  },
+  {
+   "n": 55,
+   "chave": "055-cap09-desercao-arts-187-a-194",
+   "titulo": "Deserção (arts. 187 a 194)",
+   "tem_artigo": false
+  },
+  {
+   "n": 56,
+   "chave": "056-cap09-abandono-de-posto-e-outros-crimes-em",
+   "titulo": "Abandono de posto e outros crimes em serviço (arts. 195 a 204)",
+   "tem_artigo": true
+  },
+  {
+   "n": 57,
+   "chave": "057-cap09-procedibilidade-pena-e-execucao",
+   "titulo": "Deserção: procedibilidade, pena e execução",
+   "tem_artigo": true
+  },
+  {
+   "n": 58,
+   "chave": "058-cap09-prescricao-e-o-angulo-da-defensoria",
+   "titulo": "Prescrição e o ângulo da Defensoria e da DPU",
+   "tem_artigo": true
+  },
+  {
+   "n": 59,
+   "chave": "059-cap10-o-mapa-da-parte-especial",
+   "titulo": "O mapa da Parte Especial do CPM",
+   "tem_artigo": true
+  },
+  {
+   "n": 60,
+   "chave": "060-cap10-proprios-e-improprios-como-classific",
+   "titulo": "Crimes próprios e impróprios: como classificar os títulos",
+   "tem_artigo": true
+  },
+  {
+   "n": 61,
+   "chave": "061-cap10-titulo-i-crimes-contra-a-seguranca-e",
+   "titulo": "Título I: crimes contra a segurança externa do País (arts. 136 a 148)",
+   "tem_artigo": true
+  },
+  {
+   "n": 62,
+   "chave": "062-cap10-titulo-vi-crimes-contra-a-incolumida",
+   "titulo": "Título VI: crimes contra a incolumidade pública (arts. 268 a 297)",
+   "tem_artigo": true
+  },
+  {
+   "n": 63,
+   "chave": "063-cap10-o-art-290-e-as-drogas-no-quartel",
+   "titulo": "O art. 290 e as drogas no quartel",
+   "tem_artigo": true
+  },
+  {
+   "n": 64,
+   "chave": "064-cap10-os-demais-titulos-em-um-relance",
+   "titulo": "Os demais títulos do CPM em um relance",
+   "tem_artigo": true
+  },
+  {
+   "n": 65,
+   "chave": "065-cap11-o-art-9o-como-filtro-tipo-e-circunst",
+   "titulo": "O art. 9º como filtro: tipo e circunstância",
+   "tem_artigo": true
+  },
+  {
+   "n": 66,
+   "chave": "066-cap11-crimes-contra-a-vida-e-a-integridade",
+   "titulo": "Crimes contra a vida e a integridade (arts. 205 a 212)",
+   "tem_artigo": true
+  },
+  {
+   "n": 67,
+   "chave": "067-cap11-crimes-sexuais-pudor-e-liberdade-art",
+   "titulo": "Crimes sexuais: pudor e liberdade (arts. 232 a 238)",
+   "tem_artigo": false
+  },
+  {
+   "n": 68,
+   "chave": "068-cap11-crimes-contra-o-patrimonio-arts-240",
+   "titulo": "Crimes contra o patrimônio (arts. 240 a 260)",
+   "tem_artigo": true
+  },
+  {
+   "n": 69,
+   "chave": "069-cap11-entorpecentes-o-art-290-do-cpm",
+   "titulo": "Entorpecentes: o art. 290 do CPM",
+   "tem_artigo": true
+  },
+  {
+   "n": 70,
+   "chave": "070-cap11-interface-com-a-lei-comum",
+   "titulo": "Interface do CPM com a lei penal comum",
+   "tem_artigo": true
+  },
+  {
+   "n": 71,
+   "chave": "071-cap11-o-angulo-da-defensoria-e-angulo-do-m",
+   "titulo": "O ângulo da Defensoria e do Ministério Público Militar",
+   "tem_artigo": true
+  },
+  {
+   "n": 72,
+   "chave": "072-cap12-desacato-desobediencia-e-ingresso-cl",
+   "titulo": "Desacato, desobediência e ingresso clandestino (arts. 298 a 302)",
+   "tem_artigo": true
+  },
+  {
+   "n": 73,
+   "chave": "073-cap12-peculato-concussao-e-corrupcao-arts",
+   "titulo": "Peculato, concussão e corrupção (arts. 303 a 309)",
+   "tem_artigo": true
+  },
+  {
+   "n": 74,
+   "chave": "074-cap12-falsidade-prevaricacao-e-violacao-de",
+   "titulo": "Falsidade, prevaricação e violação de dever funcional",
+   "tem_artigo": true
+  },
+  {
+   "n": 75,
+   "chave": "075-cap12-crimes-de-particular-contra-a-admini",
+   "titulo": "Crimes de particular contra a administração e tráfico de influência",
+   "tem_artigo": true
+  },
+  {
+   "n": 76,
+   "chave": "076-cap12-o-tempo-de-guerra-livro-ii",
+   "titulo": "O tempo de guerra e o Livro II do CPM",
+   "tem_artigo": true
+  },
+  {
+   "n": 77,
+   "chave": "077-cap12-o-angulo-da-defensoria-e-do-minister",
+   "titulo": "A Defensoria e o Ministério Público Militar nos crimes de servidor",
+   "tem_artigo": true
+  },
+  {
+   "n": 78,
+   "chave": "078-cap13-o-desenho-constitucional",
+   "titulo": "O desenho constitucional da Justiça Militar",
+   "tem_artigo": true
+  },
+  {
+   "n": 79,
+   "chave": "079-cap13-a-jmu-orgaos-e-composicao",
+   "titulo": "A Justiça Militar da União: órgãos e composição",
+   "tem_artigo": true
+  },
+  {
+   "n": 80,
+   "chave": "080-cap13-a-lei-13-774-2018-o-que-mudou-na-jmu",
+   "titulo": "Lei 13.774/2018: o que mudou na JMU e a competência",
+   "tem_artigo": true
+  },
+  {
+   "n": 81,
+   "chave": "081-cap13-justica-militar-estadual-e-do-distri",
+   "titulo": "Justiça Militar estadual e do Distrito Federal",
+   "tem_artigo": true
+  },
+  {
+   "n": 82,
+   "chave": "082-cap13-a-defensoria-publica-na-justica-mili",
+   "titulo": "A Defensoria na Justiça Militar e quem é julgado onde",
+   "tem_artigo": true
+  },
+  {
+   "n": 83,
+   "chave": "083-cap13-aprofundamento-como-raciocinar-sobre",
+   "titulo": "Como raciocinar sobre qual Justiça Militar julga o caso",
+   "tem_artigo": true
+  },
+  {
+   "n": 84,
+   "chave": "084-cap14-um-codigo-de-1969-sob-a-constituicao",
+   "titulo": "Um código de 1969 sob a Constituição de 1988",
+   "tem_artigo": true
+  },
+  {
+   "n": 85,
+   "chave": "085-cap14-aplicacao-do-cppm-arts-1o-a-5o",
+   "titulo": "Aplicação do CPPM: arts. 1º a 5º",
+   "tem_artigo": true
+  },
+  {
+   "n": 86,
+   "chave": "086-cap14-o-sistema-acusatorio-no-processo-pen",
+   "titulo": "O sistema acusatório no processo penal militar",
+   "tem_artigo": true
+  },
+  {
+   "n": 87,
+   "chave": "087-cap14-principios-constitucionais-e-sua-con",
+   "titulo": "Princípios constitucionais e sua concretização no CPPM",
+   "tem_artigo": true
+  },
+  {
+   "n": 88,
+   "chave": "088-cap14-defesa-tecnica-obrigatoria-e-o-inter",
+   "titulo": "Defesa técnica obrigatória e o interrogatório e o HC 127.900",
+   "tem_artigo": false
+  },
+  {
+   "n": 89,
+   "chave": "089-cap14-as-mudancas-legislativas-recentes-o",
+   "titulo": "As mudanças legislativas recentes: o que a Lei 14.688/2023 fez e o que não fez",
+   "tem_artigo": false
+  },
+  {
+   "n": 90,
+   "chave": "090-cap15-o-codigo-de-processo-penal-militar-b",
+   "titulo": "O Código de Processo Penal Militar: base e integração",
+   "tem_artigo": true
+  },
+  {
+   "n": 91,
+   "chave": "091-cap15-o-inquerito-policial-militar-arts-9o",
+   "titulo": "O inquérito policial militar (CPPM, arts. 9º a 28)",
+   "tem_artigo": true
+  },
+  {
+   "n": 92,
+   "chave": "092-cap15-a-acao-penal-militar-e-a-denuncia-ar",
+   "titulo": "A ação penal militar e a denúncia (arts. 29 a 34 e 77 a 81)",
+   "tem_artigo": true
+  },
+  {
+   "n": 93,
+   "chave": "093-cap15-angulo-da-defensoria-publica-e-angul",
+   "titulo": "O ângulo da Defensoria e do Ministério Público Militar no IPM",
+   "tem_artigo": true
+  },
+  {
+   "n": 94,
+   "chave": "094-cap15-roteiro-do-fato-a-denuncia-e-aprofun",
+   "titulo": "Roteiro do fato à denúncia e o IPM na vida do quartel",
+   "tem_artigo": true
+  },
+  {
+   "n": 95,
+   "chave": "095-cap16-onde-este-capitulo-se-encaixa-e-adve",
+   "titulo": "Onde este capítulo se encaixa e a terminologia de 1969 do CPPM",
+   "tem_artigo": true
+  },
+  {
+   "n": 96,
+   "chave": "096-cap16-o-processo-e-o-juiz",
+   "titulo": "O processo e o juiz no processo penal militar",
+   "tem_artigo": true
+  },
+  {
+   "n": 97,
+   "chave": "097-cap16-foro-militar-pessoas-e-materia",
+   "titulo": "Foro militar: pessoas e matéria",
+   "tem_artigo": true
+  },
+  {
+   "n": 98,
+   "chave": "098-cap16-competencia-territorial-cppm-arts-85",
+   "titulo": "Competência territorial e conexão e continência (CPPM)",
+   "tem_artigo": true
+  },
+  {
+   "n": 99,
+   "chave": "099-cap16-desaforamento-e-conflito-e-ministeri",
+   "titulo": "Desaforamento, conflito e Ministério Público Militar",
+   "tem_artigo": true
+  },
+  {
+   "n": 100,
+   "chave": "100-cap16-o-assistente-de-acusacao-e-o-acusado",
+   "titulo": "O assistente de acusação e o acusado",
+   "tem_artigo": true
+  },
+  {
+   "n": 101,
+   "chave": "101-cap16-o-defensor",
+   "titulo": "O defensor no processo penal militar",
+   "tem_artigo": true
+  },
+  {
+   "n": 102,
+   "chave": "102-cap16-peritos-e-auxiliares-e-roteiro-de-de",
+   "titulo": "Peritos, auxiliares e roteiro de defesa sobre competência e partes",
+   "tem_artigo": true
+  },
+  {
+   "n": 103,
+   "chave": "103-cap17-a-moldura-constitucional-e-o-ponto-d",
+   "titulo": "A moldura constitucional da prisão e o ponto de partida do CPPM",
+   "tem_artigo": true
+  },
+  {
+   "n": 104,
+   "chave": "104-cap17-prisao-em-flagrante",
+   "titulo": "Prisão em flagrante no processo penal militar",
+   "tem_artigo": true
+  },
+  {
+   "n": 105,
+   "chave": "105-cap17-audiencia-de-custodia",
+   "titulo": "Audiência de custódia e o CPPM",
+   "tem_artigo": true
+  },
+  {
+   "n": 106,
+   "chave": "106-cap17-prisao-preventiva",
+   "titulo": "Prisão preventiva no processo penal militar",
+   "tem_artigo": true
+  },
+  {
+   "n": 107,
+   "chave": "107-cap17-menagem",
+   "titulo": "Menagem: liberdade vigiada do militar",
+   "tem_artigo": true
+  },
+  {
+   "n": 108,
+   "chave": "108-cap17-liberdade-provisoria-e-detencao-do-i",
+   "titulo": "Liberdade provisória, detenção do indiciado e defesa",
+   "tem_artigo": true
+  },
+  {
+   "n": 109,
+   "chave": "109-cap18-o-que-este-capitulo-cobre-e-questoes",
+   "titulo": "Incidentes do processo e questões prejudiciais",
+   "tem_artigo": true
+  },
+  {
+   "n": 110,
+   "chave": "110-cap18-excecoes",
+   "titulo": "Exceções no processo penal militar",
+   "tem_artigo": true
+  },
+  {
+   "n": 111,
+   "chave": "111-cap18-sanidade-mental-e-falsidade-document",
+   "titulo": "Sanidade mental, falsidade documental e medidas assecuratórias",
+   "tem_artigo": true
+  },
+  {
+   "n": 112,
+   "chave": "112-cap18-providencias-sobre-coisas-busca-apre",
+   "titulo": "Busca, apreensão e restituição, citação, intimação e notificação",
+   "tem_artigo": true
+  },
+  {
+   "n": 113,
+   "chave": "113-cap18-prova",
+   "titulo": "A prova no processo penal militar",
+   "tem_artigo": true
+  },
+  {
+   "n": 114,
+   "chave": "114-cap18-processo-ordinario",
+   "titulo": "O processo ordinário no CPPM",
+   "tem_artigo": true
+  },
+  {
+   "n": 115,
+   "chave": "115-cap18-nulidades",
+   "titulo": "Nulidades no processo penal militar",
+   "tem_artigo": true
+  },
+  {
+   "n": 116,
+   "chave": "116-cap19-o-que-este-capitulo-cobre-e-desercao",
+   "titulo": "O que este capítulo cobre e deserção",
+   "tem_artigo": false
+  },
+  {
+   "n": 117,
+   "chave": "117-cap19-insubmissao",
+   "titulo": "Insubmissão: processo especial",
+   "tem_artigo": true
+  },
+  {
+   "n": 118,
+   "chave": "118-cap19-habeas-corpus-e-outros-processos-esp",
+   "titulo": "Habeas corpus e outros processos especiais",
+   "tem_artigo": true
+  },
+  {
+   "n": 119,
+   "chave": "119-cap19-recursos-regras-gerais-e-recurso-em",
+   "titulo": "Recursos no CPPM: regras gerais, apelação e recurso em sentido estrito",
+   "tem_artigo": true
+  },
+  {
+   "n": 120,
+   "chave": "120-cap19-embargos-revisao-recurso-extraordina",
+   "titulo": "Embargos, revisão, recurso extraordinário e reclamação",
+   "tem_artigo": true
+  },
+  {
+   "n": 121,
+   "chave": "121-cap19-execucao-da-pena",
+   "titulo": "Execução da pena no CPPM",
+   "tem_artigo": true
+  },
+  {
+   "n": 122,
+   "chave": "122-cap19-indulto-comutacao-anistia-reabilitac",
+   "titulo": "Indulto, comutação, anistia, reabilitação e medidas de segurança",
+   "tem_artigo": true
+  },
+  {
+   "n": 123,
+   "chave": "123-cap20-por-que-a-execucao-penal-militar-e-u",
+   "titulo": "Execução penal militar: tema à parte e onde se cumpre a pena",
+   "tem_artigo": true
+  },
+  {
+   "n": 124,
+   "chave": "124-cap20-quem-executa-e-por-qual-lei",
+   "titulo": "Execução penal militar: quem executa e por qual lei",
+   "tem_artigo": true
+  },
+  {
+   "n": 125,
+   "chave": "125-cap20-cpm-x-lep-o-que-vale-para-quem",
+   "titulo": "CPM e LEP: o que vale para quem",
+   "tem_artigo": true
+  },
+  {
+   "n": 126,
+   "chave": "126-cap20-suspensao-condicional-da-pena-sursis",
+   "titulo": "Suspensão condicional da pena (sursis) e livramento condicional no CPM",
+   "tem_artigo": false
+  },
+  {
+   "n": 127,
+   "chave": "127-cap20-indulto-comutacao-graca-e-anistia-na",
+   "titulo": "Indulto, comutação, graça e anistia na execução",
+   "tem_artigo": true
+  },
+  {
+   "n": 128,
+   "chave": "128-cap20-efeitos-da-condenacao-sobre-a-carrei",
+   "titulo": "Efeitos da condenação sobre a carreira militar",
+   "tem_artigo": true
+  },
+  {
+   "n": 129,
+   "chave": "129-cap23-como-ler-a-hierarquia-dos-precedente",
+   "titulo": "Como ler a hierarquia dos precedentes e tabela por tema",
+   "tem_artigo": false
+  }
+ ]
+}
