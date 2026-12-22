@@ -160,6 +160,6 @@ test('no navegador: instala ouvintes globais sem levar a mensagem do erro', () =
 
 test('páginas do Tocar carregam o emissor antes dos demais scripts', () => {
   const fonte = fs.readFileSync(path.join(__dirname, 'index.js'), 'utf8');
-  const tags = fonte.match(/<script src="\/music\/telemetria-cliente\.js" defer><\/script>\s*<script src="\/music\/tocar\/perfis\.js"/g) || [];
+  const tags = fonte.match(/<script src="\/music\/telemetria-cliente\.js" defer><\/script>\s*(?:<script src="\/music\/uso-cliente\.js" defer><\/script>\s*)?<script src="\/music\/tocar\/perfis\.js"/g) || [];
   assert.equal(tags.length, 2, '/music/tocar e /music/tocar/gerenciar');
 });
