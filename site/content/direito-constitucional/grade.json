@@ -1,0 +1,1547 @@
+{
+ "total": 257,
+ "aulas": [
+  {
+   "n": 1,
+   "chave": "001-cap01-caso-de-abertura-e-conceito-de-const",
+   "titulo": "Conceito de Constituição e o caso da revisão estadual",
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "chave": "002-cap01-objeto-funcoes-e-elementos-e-estrutu",
+   "titulo": "Objeto, funções, elementos e estrutura da Constituição de 1988",
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "chave": "003-cap01-classificacao-da-constituicao-de-198",
+   "titulo": "Classificação da Constituição de 1988",
+   "tem_artigo": true
+  },
+  {
+   "n": 4,
+   "chave": "004-cap01-supremacia-rigidez-e-bloco-de-consti",
+   "titulo": "Supremacia, rigidez e bloco de constitucionalidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "chave": "005-cap01-teoria-do-estado-elementos-evolucao",
+   "titulo": "Teoria do Estado: elementos, evolução e justificação",
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "chave": "006-cap01-constitucionalismo-das-origens-ao-ne",
+   "titulo": "Constitucionalismo: das origens ao neoconstitucionalismo",
+   "tem_artigo": true
+  },
+  {
+   "n": 7,
+   "chave": "007-cap01-correntes-contemporaneas-e-sistemas",
+   "titulo": "Correntes contemporâneas e sistemas constitucionais comparados",
+   "tem_artigo": true
+  },
+  {
+   "n": 8,
+   "chave": "008-cap01-historia-constitucional-brasileira",
+   "titulo": "História constitucional brasileira, de 1824 a 1988",
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "chave": "009-cap01-forma-sistema-e-regime-de-governo-pr",
+   "titulo": "Forma de Estado, de governo e regime; princípios fundamentais",
+   "tem_artigo": true
+  },
+  {
+   "n": 10,
+   "chave": "010-cap01-jurisprudencia-essencial-do-capitulo",
+   "titulo": "Jurisprudência essencial sobre preâmbulo e princípios",
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "chave": "011-cap02-caso-de-abertura-e-a-teoria-da-separ",
+   "titulo": "Teoria da separação dos Poderes e o caso da nota militar",
+   "tem_artigo": true
+  },
+  {
+   "n": 12,
+   "chave": "012-cap02-freios-e-contrapesos-na-constituicao",
+   "titulo": "Freios e contrapesos na Constituição de 1988",
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "chave": "013-cap02-fiscalizacao-do-poder-e-defesa-do-es",
+   "titulo": "Fiscalização do Poder e defesa do Estado e das instituições democráticas",
+   "tem_artigo": false
+  },
+  {
+   "n": 14,
+   "chave": "014-cap02-as-forcas-armadas-na-constituicao-ar",
+   "titulo": "As Forças Armadas na Constituição (art. 142)",
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "chave": "015-cap02-responsabilizacao-politica-crimes-de",
+   "titulo": "Responsabilização política: crimes de responsabilidade",
+   "tem_artigo": false
+  },
+  {
+   "n": 16,
+   "chave": "016-cap02-o-direito-penal-da-democracia",
+   "titulo": "O direito penal da democracia (art. 5º, XLIV)",
+   "tem_artigo": true
+  },
+  {
+   "n": 17,
+   "chave": "017-cap02-jurisprudencia-essencial",
+   "titulo": "Jurisprudência essencial",
+   "tem_artigo": false
+  },
+  {
+   "n": 18,
+   "chave": "018-cap02-linha-do-tempo-das-crises-institucio",
+   "titulo": "Linha do tempo das crises institucionais brasileiras",
+   "tem_artigo": false
+  },
+  {
+   "n": 19,
+   "chave": "019-cap03-caso-de-abertura-e-poder-constituint",
+   "titulo": "Poder constituinte originário e o caso da eleição pelo Parlamento",
+   "tem_artigo": true
+  },
+  {
+   "n": 20,
+   "chave": "020-cap03-poder-constituinte-derivado",
+   "titulo": "Poder constituinte derivado: reformador, decorrente e revisor",
+   "tem_artigo": true
+  },
+  {
+   "n": 21,
+   "chave": "021-cap03-o-rito-da-emenda-art-60",
+   "titulo": "O rito da emenda à Constituição (art. 60)",
+   "tem_artigo": true
+  },
+  {
+   "n": 22,
+   "chave": "022-cap03-limites-ao-poder-de-reforma",
+   "titulo": "Limites ao poder de reforma",
+   "tem_artigo": false
+  },
+  {
+   "n": 23,
+   "chave": "023-cap03-controle-das-emendas-e-dupla-revisao",
+   "titulo": "Controle das emendas e dupla revisão",
+   "tem_artigo": false
+  },
+  {
+   "n": 24,
+   "chave": "024-cap03-direito-constitucional-intertemporal",
+   "titulo": "Direito constitucional intertemporal",
+   "tem_artigo": true
+  },
+  {
+   "n": 25,
+   "chave": "025-cap03-o-adct-e-a-leitura-de-emendas-e-emen",
+   "titulo": "O ADCT e a leitura de emendas e emendas por tema (ECs 100 a 143)",
+   "tem_artigo": false
+  },
+  {
+   "n": 26,
+   "chave": "026-cap04-caso-de-abertura-e-eficacia-validade",
+   "titulo": "Eficácia, validade, vigência e aplicabilidade da norma",
+   "tem_artigo": true
+  },
+  {
+   "n": 27,
+   "chave": "027-cap04-classificacao-das-normas-quanto-a-ef",
+   "titulo": "Eficácia das normas constitucionais (José Afonso da Silva)",
+   "tem_artigo": true
+  },
+  {
+   "n": 28,
+   "chave": "028-cap04-eficacia-minima-das-normas-limitadas",
+   "titulo": "Eficácia mínima das normas de eficácia limitada",
+   "tem_artigo": true
+  },
+  {
+   "n": 29,
+   "chave": "029-cap04-inconstitucionalidade-especies-e-tec",
+   "titulo": "Inconstitucionalidade: espécies e técnicas de decisão",
+   "tem_artigo": true
+  },
+  {
+   "n": 30,
+   "chave": "030-cap04-interpretacao-constitucional-metodos",
+   "titulo": "Interpretação constitucional: métodos e princípios",
+   "tem_artigo": true
+  },
+  {
+   "n": 31,
+   "chave": "031-cap04-regras-e-principios-ponderacao-e-pro",
+   "titulo": "Regras e princípios, ponderação e proporcionalidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 32,
+   "chave": "032-cap04-direito-intertemporal-lindb-arts-1o",
+   "titulo": "Direito intertemporal: LINDB, arts. 1º a 6º",
+   "tem_artigo": true
+  },
+  {
+   "n": 33,
+   "chave": "033-cap04-jurisprudencia-essencial",
+   "titulo": "Jurisprudência essencial sobre eficácia das normas",
+   "tem_artigo": true
+  },
+  {
+   "n": 34,
+   "chave": "034-cap05-caso-de-abertura-e-conceito-terminol",
+   "titulo": "Direitos fundamentais: conceito, terminologia e titularidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 35,
+   "chave": "035-cap05-dimensoes-e-terminologia",
+   "titulo": "Dimensões dos direitos fundamentais e terminologia",
+   "tem_artigo": true
+  },
+  {
+   "n": 36,
+   "chave": "036-cap05-caracteristicas-e-funcoes",
+   "titulo": "Características e funções dos direitos fundamentais",
+   "tem_artigo": true
+  },
+  {
+   "n": 37,
+   "chave": "037-cap05-eficacia-aplicacao-imediata-vertical",
+   "titulo": "Eficácia dos direitos fundamentais: imediata, vertical e horizontal",
+   "tem_artigo": true
+  },
+  {
+   "n": 38,
+   "chave": "038-cap05-clausulas-petreas-art-60-4o-e-restri",
+   "titulo": "Cláusulas pétreas (art. 60, § 4º) e limites das restrições",
+   "tem_artigo": true
+  },
+  {
+   "n": 39,
+   "chave": "039-cap05-colisao-e-concorrencia",
+   "titulo": "Colisão e concorrência de direitos fundamentais",
+   "tem_artigo": true
+  },
+  {
+   "n": 40,
+   "chave": "040-cap05-direitos-sociais-minimo-existencial",
+   "titulo": "Direitos sociais: mínimo existencial e reserva do possível",
+   "tem_artigo": false
+  },
+  {
+   "n": 41,
+   "chave": "041-cap05-direitos-fundamentais-e-tratados-de",
+   "titulo": "Direitos fundamentais e tratados de direitos humanos",
+   "tem_artigo": true
+  },
+  {
+   "n": 42,
+   "chave": "042-cap05-jurisprudencia-do-stf-em-sintese-e-p",
+   "titulo": "Jurisprudência do STF sobre direitos fundamentais e pegadinhas",
+   "tem_artigo": true
+  },
+  {
+   "n": 43,
+   "chave": "043-cap05-padroes-de-cobranca-por-banca",
+   "titulo": "Como as bancas cobram direitos fundamentais",
+   "tem_artigo": true
+  },
+  {
+   "n": 44,
+   "chave": "044-cap06-caso-de-abertura-e-conceito-e-fontes",
+   "titulo": "Tratados de direitos humanos: conceito, fontes e o fiel depositário",
+   "tem_artigo": true
+  },
+  {
+   "n": 45,
+   "chave": "045-cap06-incorporacao-as-fases",
+   "titulo": "Incorporação: as fases",
+   "tem_artigo": false
+  },
+  {
+   "n": 46,
+   "chave": "046-cap06-hierarquia-dos-tratados",
+   "titulo": "Hierarquia dos tratados internacionais",
+   "tem_artigo": true
+  },
+  {
+   "n": 47,
+   "chave": "047-cap06-controle-de-convencionalidade",
+   "titulo": "Controle de convencionalidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 48,
+   "chave": "048-cap06-conflitos-entre-tratado-e-lei-e-trib",
+   "titulo": "Conflito entre tratado e lei e o Tribunal Penal Internacional",
+   "tem_artigo": true
+  },
+  {
+   "n": 49,
+   "chave": "049-cap06-extradicao",
+   "titulo": "Extradição: regras constitucionais e legais",
+   "tem_artigo": true
+  },
+  {
+   "n": 50,
+   "chave": "050-cap06-incidente-de-deslocamento-de-compete",
+   "titulo": "Incidente de deslocamento de competência (art. 109, V-A e § 5º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 51,
+   "chave": "051-cap06-jurisprudencia-do-stf-e-pontos-de-pr",
+   "titulo": "Jurisprudência do STF sobre tratados e pegadinhas",
+   "tem_artigo": true
+  },
+  {
+   "n": 52,
+   "chave": "052-cap06-padroes-de-cobranca-por-banca",
+   "titulo": "Como as bancas cobram tratados de direitos humanos",
+   "tem_artigo": true
+  },
+  {
+   "n": 53,
+   "chave": "053-cap07-caso-de-abertura-e-panorama-constitu",
+   "titulo": "Direitos da personalidade: o caso da foto íntima divulgada",
+   "tem_artigo": true
+  },
+  {
+   "n": 54,
+   "chave": "054-cap07-protecao-de-dados-pessoais-da-privac",
+   "titulo": "Proteção de dados pessoais: da privacidade ao direito autônomo",
+   "tem_artigo": true
+  },
+  {
+   "n": 55,
+   "chave": "055-cap07-privacidade-sigilo-e-vigilancia",
+   "titulo": "Privacidade, sigilo e vigilância",
+   "tem_artigo": false
+  },
+  {
+   "n": 56,
+   "chave": "056-cap07-liberdade-de-expressao-nas-redes-e-o",
+   "titulo": "Liberdade de expressão nas redes e o Marco Civil da Internet",
+   "tem_artigo": false
+  },
+  {
+   "n": 57,
+   "chave": "057-cap07-direito-ao-esquecimento-tema-786-e-r",
+   "titulo": "Direito ao esquecimento (Tema 786) e responsabilidade da imprensa (Tema 995)",
+   "tem_artigo": false
+  },
+  {
+   "n": 58,
+   "chave": "058-cap07-criancas-e-adolescentes-no-ambiente",
+   "titulo": "Crianças e adolescentes no ambiente digital: o ECA Digital",
+   "tem_artigo": true
+  },
+  {
+   "n": 59,
+   "chave": "059-cap07-transparencia-e-lei-de-acesso-a-info",
+   "titulo": "Transparência e Lei de Acesso à Informação (Lei 12.527/2011)",
+   "tem_artigo": true
+  },
+  {
+   "n": 60,
+   "chave": "060-cap07-artigos-constitucionais-comentados-l",
+   "titulo": "Artigos constitucionais comentados (lei seca curta) e jurisprudência do STF",
+   "tem_artigo": false
+  },
+  {
+   "n": 61,
+   "chave": "061-cap07-pontos-de-prova-e-pegadinhas-e-padro",
+   "titulo": "Pontos de prova e pegadinhas e padrões de cobrança por banca",
+   "tem_artigo": false
+  },
+  {
+   "n": 62,
+   "chave": "062-cap08-caso-de-abertura-e-caput-os-cinco-di",
+   "titulo": "Caso de abertura e caput: os cinco direitos e a titularidade",
+   "tem_artigo": false
+  },
+  {
+   "n": 63,
+   "chave": "063-cap08-igualdade-e-legalidade-i-e-ii",
+   "titulo": "Igualdade e legalidade (I e II)",
+   "tem_artigo": false
+  },
+  {
+   "n": 64,
+   "chave": "064-cap08-pensamento-expressao-informacao-e-im",
+   "titulo": "Pensamento, expressão, informação e imprensa (IV, V, IX, X, XIV; art. 220)",
+   "tem_artigo": false
+  },
+  {
+   "n": 65,
+   "chave": "065-cap08-consciencia-crenca-e-culto-vi-vii-e",
+   "titulo": "Consciência, crença e culto (art. 5º, VI a VIII)",
+   "tem_artigo": true
+  },
+  {
+   "n": 66,
+   "chave": "066-cap08-domicilio-e-sigilos-xi-e-xii",
+   "titulo": "Domicílio e sigilos: art. 5º, XI e XII",
+   "tem_artigo": true
+  },
+  {
+   "n": 67,
+   "chave": "067-cap08-profissao-informacao-e-locomocao-xii",
+   "titulo": "Profissão, locomoção, reunião e associação (art. 5º, XIII a XXI)",
+   "tem_artigo": true
+  },
+  {
+   "n": 68,
+   "chave": "068-cap08-propriedade-heranca-e-criacao-xxii-a",
+   "titulo": "Propriedade, herança e criação (art. 5º, XXII a XXXI)",
+   "tem_artigo": true
+  },
+  {
+   "n": 69,
+   "chave": "069-cap08-consumidor-informacao-peticao-acesso",
+   "titulo": "Consumidor, petição, acesso à Justiça e segurança jurídica",
+   "tem_artigo": true
+  },
+  {
+   "n": 70,
+   "chave": "070-cap08-lei-9-265-1996-gratuidade-dos-atos-d",
+   "titulo": "Lei 9.265/1996: gratuidade dos atos de cidadania",
+   "tem_artigo": true
+  },
+  {
+   "n": 71,
+   "chave": "071-cap08-artigos-constitucionais-comentados-l",
+   "titulo": "Artigos do art. 5º comentados: a lei seca curta",
+   "tem_artigo": true
+  },
+  {
+   "n": 72,
+   "chave": "072-cap08-pontos-de-prova-e-pegadinhas-e-padro",
+   "titulo": "Pontos de prova e pegadinhas e padrões de cobrança por banca",
+   "tem_artigo": false
+  },
+  {
+   "n": 73,
+   "chave": "073-cap09-caso-de-abertura-e-texto-didatico",
+   "titulo": "Caso de abertura e texto didático",
+   "tem_artigo": false
+  },
+  {
+   "n": 74,
+   "chave": "074-cap10-caso-de-abertura-e-texto-didatico",
+   "titulo": "Caso de abertura e texto didático",
+   "tem_artigo": false
+  },
+  {
+   "n": 75,
+   "chave": "075-cap10-jurisprudencia-essencial",
+   "titulo": "Jurisprudência essencial",
+   "tem_artigo": false
+  },
+  {
+   "n": 76,
+   "chave": "076-cap11-caso-de-abertura-e-texto-didatico",
+   "titulo": "Caso de abertura e texto didático",
+   "tem_artigo": false
+  },
+  {
+   "n": 77,
+   "chave": "077-cap11-jurisprudencia-essencial",
+   "titulo": "Jurisprudência essencial",
+   "tem_artigo": false
+  },
+  {
+   "n": 78,
+   "chave": "078-cap12-caso-de-abertura-e-texto-didatico",
+   "titulo": "Caso de abertura e texto didático",
+   "tem_artigo": false
+  },
+  {
+   "n": 79,
+   "chave": "079-cap12-jurisprudencia-e-decisoes-essenciais",
+   "titulo": "Jurisprudência e decisões essenciais",
+   "tem_artigo": false
+  },
+  {
+   "n": 80,
+   "chave": "080-cap13-caso-de-abertura-e-nacionalidade-cid",
+   "titulo": "Nacionalidade, cidadania e povo: o caso de Helena",
+   "tem_artigo": true
+  },
+  {
+   "n": 81,
+   "chave": "081-cap13-brasileiros-natos-art-12-i",
+   "titulo": "Brasileiros natos (art. 12, I)",
+   "tem_artigo": true
+  },
+  {
+   "n": 82,
+   "chave": "082-cap13-brasileiros-naturalizados-art-12-ii",
+   "titulo": "Brasileiros naturalizados (art. 12, II)",
+   "tem_artigo": true
+  },
+  {
+   "n": 83,
+   "chave": "083-cap13-cargos-privativos-de-brasileiro-nato",
+   "titulo": "Cargos privativos de brasileiro nato (art. 12, § 3º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 84,
+   "chave": "084-cap13-perda-da-nacionalidade-art-12-4o-e-5",
+   "titulo": "Perda da nacionalidade (art. 12, §§ 4º e 5º) e a EC 131/2023",
+   "tem_artigo": true
+  },
+  {
+   "n": 85,
+   "chave": "085-cap13-lingua-e-simbolos-art-13-e-estrangei",
+   "titulo": "Língua e símbolos (art. 13) e igualdade dos estrangeiros",
+   "tem_artigo": true
+  },
+  {
+   "n": 86,
+   "chave": "086-cap13-extradicao-expulsao-deportacao-e-out",
+   "titulo": "Extradição, expulsão, deportação e outras medidas",
+   "tem_artigo": true
+  },
+  {
+   "n": 87,
+   "chave": "087-cap13-lei-de-migracao-lei-13-445-2017-prin",
+   "titulo": "Lei de Migração (Lei 13.445/2017): princípios e garantias",
+   "tem_artigo": true
+  },
+  {
+   "n": 88,
+   "chave": "088-cap13-refugio-e-asilo-lei-9-474-1997",
+   "titulo": "Refúgio e asilo (Lei 9.474/1997)",
+   "tem_artigo": true
+  },
+  {
+   "n": 89,
+   "chave": "089-cap13-artigos-constitucionais-comentados-l",
+   "titulo": "Nacionalidade: artigos comentados e jurisprudência essencial",
+   "tem_artigo": true
+  },
+  {
+   "n": 90,
+   "chave": "090-cap14-caso-de-abertura-e-sufragio-voto-e-a",
+   "titulo": "Caso de abertura e sufrágio, voto e alistamento",
+   "tem_artigo": false
+  },
+  {
+   "n": 91,
+   "chave": "091-cap14-democracia-direta-plebiscito-referen",
+   "titulo": "Democracia direta: plebiscito, referendo e iniciativa popular",
+   "tem_artigo": true
+  },
+  {
+   "n": 92,
+   "chave": "092-cap14-condicoes-de-elegibilidade",
+   "titulo": "Condições de elegibilidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 93,
+   "chave": "093-cap14-inelegibilidades-constitucionais",
+   "titulo": "Inelegibilidades constitucionais (art. 14, §§ 4º a 8º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 94,
+   "chave": "094-cap14-inelegibilidades-da-lc-64-1990-lei-d",
+   "titulo": "Inelegibilidades da LC 64/1990: a Lei da Ficha Limpa",
+   "tem_artigo": true
+  },
+  {
+   "n": 95,
+   "chave": "095-cap14-perda-e-suspensao-dos-direitos-polit",
+   "titulo": "Perda e suspensão dos direitos políticos (art. 15)",
+   "tem_artigo": false
+  },
+  {
+   "n": 96,
+   "chave": "096-cap14-anualidade-eleitoral-art-16-e-partid",
+   "titulo": "Anualidade eleitoral (art. 16) e partidos políticos (art. 17)",
+   "tem_artigo": false
+  },
+  {
+   "n": 97,
+   "chave": "097-cap14-impugnacao-de-mandato-eletivo-art-14",
+   "titulo": "Impugnação de mandato eletivo (art. 14, §§ 10 e 11)",
+   "tem_artigo": true
+  },
+  {
+   "n": 98,
+   "chave": "098-cap15-caso-de-abertura-e-a-federacao-brasi",
+   "titulo": "A federação brasileira: o caso do agrotóxico e das farmácias",
+   "tem_artigo": true
+  },
+  {
+   "n": 99,
+   "chave": "099-cap15-bens-da-uniao-e-dos-estados",
+   "titulo": "Bens da União e dos Estados",
+   "tem_artigo": true
+  },
+  {
+   "n": 100,
+   "chave": "100-cap15-competencias-nocoes-e-tecnica-e-comp",
+   "titulo": "Competências: noções e técnica e competências materiais",
+   "tem_artigo": false
+  },
+  {
+   "n": 101,
+   "chave": "101-cap15-competencias-legislativas",
+   "titulo": "Competências legislativas",
+   "tem_artigo": false
+  },
+  {
+   "n": 102,
+   "chave": "102-cap15-metodo-de-resolucao-de-casos-e-juris",
+   "titulo": "Como resolver casos de competência: método e jurisprudência",
+   "tem_artigo": true
+  },
+  {
+   "n": 103,
+   "chave": "103-cap15-estados-e-municipios",
+   "titulo": "Estados e Municípios",
+   "tem_artigo": false
+  },
+  {
+   "n": 104,
+   "chave": "104-cap15-distrito-federal-e-territorios-e-sim",
+   "titulo": "DF, Territórios, simetria e poder constituinte decorrente",
+   "tem_artigo": true
+  },
+  {
+   "n": 105,
+   "chave": "105-cap15-artigos-constitucionais-comentados-l",
+   "titulo": "Organização do Estado: artigos comentados (arts. 18 e seguintes)",
+   "tem_artigo": true
+  },
+  {
+   "n": 106,
+   "chave": "106-cap16-caso-de-abertura-e-federalismo-de-tr",
+   "titulo": "Caso de abertura e federalismo de três níveis e autonomia local",
+   "tem_artigo": false
+  },
+  {
+   "n": 107,
+   "chave": "107-cap16-o-poder-constituinte-decorrente-cons",
+   "titulo": "O poder constituinte decorrente: as Constituições estaduais",
+   "tem_artigo": true
+  },
+  {
+   "n": 108,
+   "chave": "108-cap16-poderes-estaduais-na-constituicao-fe",
+   "titulo": "Poderes estaduais na Constituição Federal",
+   "tem_artigo": false
+  },
+  {
+   "n": 109,
+   "chave": "109-cap16-municipios-leis-organicas-e-autonomi",
+   "titulo": "Municípios: Leis Orgânicas e autonomia",
+   "tem_artigo": false
+  },
+  {
+   "n": 110,
+   "chave": "110-cap16-distrito-federal-e-iniciativa-legisl",
+   "titulo": "Distrito Federal e iniciativa legislativa estadual e municipal",
+   "tem_artigo": true
+  },
+  {
+   "n": 111,
+   "chave": "111-cap16-controle-de-constitucionalidade-no-a",
+   "titulo": "Controle de constitucionalidade no âmbito estadual e municipal",
+   "tem_artigo": true
+  },
+  {
+   "n": 112,
+   "chave": "112-cap16-autonomia-municipal-e-seus-limites",
+   "titulo": "Autonomia municipal e seus limites",
+   "tem_artigo": false
+  },
+  {
+   "n": 113,
+   "chave": "113-cap16-regioes-metropolitanas-consorcios-e",
+   "titulo": "Regiões metropolitanas, consórcios e convênios",
+   "tem_artigo": true
+  },
+  {
+   "n": 114,
+   "chave": "114-cap16-seguranca-publica-local-e-a-ec-142-2",
+   "titulo": "Segurança pública local e a EC 142/2026",
+   "tem_artigo": false
+  },
+  {
+   "n": 115,
+   "chave": "115-cap16-artigos-constitucionais-comentados-l",
+   "titulo": "Poder decorrente e ADCT: artigos comentados (art. 25)",
+   "tem_artigo": true
+  },
+  {
+   "n": 116,
+   "chave": "116-cap17-mapa-do-capitulo-e-caso-de-abertura",
+   "titulo": "Mapa do capítulo e caso de abertura",
+   "tem_artigo": false
+  },
+  {
+   "n": 117,
+   "chave": "117-cap17-a-regra-da-nao-intervencao",
+   "titulo": "A regra da não intervenção entre os entes",
+   "tem_artigo": true
+  },
+  {
+   "n": 118,
+   "chave": "118-cap17-o-sistema-constitucional-das-crises",
+   "titulo": "O sistema constitucional das crises",
+   "tem_artigo": true
+  },
+  {
+   "n": 119,
+   "chave": "119-cap17-estado-de-defesa-art-136",
+   "titulo": "Estado de defesa (art. 136)",
+   "tem_artigo": true
+  },
+  {
+   "n": 120,
+   "chave": "120-cap17-estado-de-sitio-arts-137-a-141",
+   "titulo": "Estado de sítio (arts. 137 a 141)",
+   "tem_artigo": true
+  },
+  {
+   "n": 121,
+   "chave": "121-cap17-forcas-armadas-arts-142-e-143",
+   "titulo": "Forças Armadas (arts. 142 e 143)",
+   "tem_artigo": true
+  },
+  {
+   "n": 122,
+   "chave": "122-cap17-seguranca-publica-art-144-na-redacao",
+   "titulo": "Segurança pública (art. 144, na redação da EC 142/2026)",
+   "tem_artigo": false
+  },
+  {
+   "n": 123,
+   "chave": "123-cap17-pontos-de-prova-e-armadilhas",
+   "titulo": "Pontos de prova e armadilhas",
+   "tem_artigo": false
+  },
+  {
+   "n": 124,
+   "chave": "124-cap18-mapa-do-capitulo-e-caso-de-abertura",
+   "titulo": "Administração Pública: estrutura e princípios do art. 37",
+   "tem_artigo": true
+  },
+  {
+   "n": 125,
+   "chave": "125-cap18-acesso-concurso-comissao-confianca-e",
+   "titulo": "Acesso ao serviço público: concurso, comissão e contratação temporária",
+   "tem_artigo": true
+  },
+  {
+   "n": 126,
+   "chave": "126-cap18-regime-juridico-e-especies-de-agente",
+   "titulo": "Regime jurídico dos agentes, remuneração, teto e acumulação",
+   "tem_artigo": true
+  },
+  {
+   "n": 127,
+   "chave": "127-cap18-direitos-coletivos-e-sociais-dos-ser",
+   "titulo": "Direitos coletivos e sociais dos servidores e estabilidade, perda do cargo e previdência",
+   "tem_artigo": false
+  },
+  {
+   "n": 128,
+   "chave": "128-cap18-responsabilidade-civil-do-estado-e-i",
+   "titulo": "Responsabilidade civil do Estado e improbidade (art. 37)",
+   "tem_artigo": true
+  },
+  {
+   "n": 129,
+   "chave": "129-cap18-militares-dos-estados-do-df-e-dos-te",
+   "titulo": "Militares dos Estados, do DF e dos Territórios; regiões",
+   "tem_artigo": true
+  },
+  {
+   "n": 130,
+   "chave": "130-cap18-pontos-de-prova-e-armadilhas",
+   "titulo": "Administração Pública: pontos de prova e armadilhas",
+   "tem_artigo": true
+  },
+  {
+   "n": 131,
+   "chave": "131-cap19-mapa-do-capitulo-e-caso-de-abertura",
+   "titulo": "Poder Legislativo: mapa do capítulo e estrutura do Congresso",
+   "tem_artigo": true
+  },
+  {
+   "n": 132,
+   "chave": "132-cap19-estrutura-e-funcionamento-do-congres",
+   "titulo": "Estrutura e funcionamento do Congresso Nacional",
+   "tem_artigo": true
+  },
+  {
+   "n": 133,
+   "chave": "133-cap19-atribuicoes",
+   "titulo": "Atribuições",
+   "tem_artigo": false
+  },
+  {
+   "n": 134,
+   "chave": "134-cap19-comissoes-e-cpi",
+   "titulo": "Comissões parlamentares e CPI",
+   "tem_artigo": true
+  },
+  {
+   "n": 135,
+   "chave": "135-cap19-estatuto-dos-congressistas",
+   "titulo": "Estatuto dos congressistas",
+   "tem_artigo": false
+  },
+  {
+   "n": 136,
+   "chave": "136-cap19-fiscalizacao-contabil-financeira-e-o",
+   "titulo": "Fiscalização contábil, financeira e orçamentária (arts. 70 a 75)",
+   "tem_artigo": false
+  },
+  {
+   "n": 137,
+   "chave": "137-cap19-pontos-de-prova-e-armadilhas",
+   "titulo": "Poder Legislativo: pontos de prova e armadilhas",
+   "tem_artigo": true
+  },
+  {
+   "n": 138,
+   "chave": "138-cap20-mapa-do-capitulo-e-caso-de-abertura",
+   "titulo": "Processo legislativo: mapa do capítulo e espécies normativas",
+   "tem_artigo": true
+  },
+  {
+   "n": 139,
+   "chave": "139-cap20-especies-normativas-art-59",
+   "titulo": "Espécies normativas do processo legislativo (art. 59)",
+   "tem_artigo": true
+  },
+  {
+   "n": 140,
+   "chave": "140-cap20-emenda-constitucional-art-60",
+   "titulo": "Emenda constitucional (art. 60)",
+   "tem_artigo": true
+  },
+  {
+   "n": 141,
+   "chave": "141-cap20-iniciativa-art-61",
+   "titulo": "Iniciativa das leis (art. 61)",
+   "tem_artigo": true
+  },
+  {
+   "n": 142,
+   "chave": "142-cap20-processo-legislativo-ordinario-arts",
+   "titulo": "Processo legislativo ordinário (arts. 64 a 67)",
+   "tem_artigo": true
+  },
+  {
+   "n": 143,
+   "chave": "143-cap20-medida-provisoria-art-62",
+   "titulo": "Medida provisória (art. 62)",
+   "tem_artigo": true
+  },
+  {
+   "n": 144,
+   "chave": "144-cap20-lei-delegada-art-68-e-lei-complement",
+   "titulo": "Lei delegada, lei complementar e técnica legislativa (LC 95/1998)",
+   "tem_artigo": true
+  },
+  {
+   "n": 145,
+   "chave": "145-cap20-simetria-nos-entes-federativos-e-pon",
+   "titulo": "Simetria no processo legislativo e pontos de prova",
+   "tem_artigo": true
+  },
+  {
+   "n": 146,
+   "chave": "146-cap21-caso-de-abertura-e-presidencialismo",
+   "titulo": "Presidencialismo e eleição: o caso do recesso parlamentar",
+   "tem_artigo": true
+  },
+  {
+   "n": 147,
+   "chave": "147-cap21-posse-substituicao-sucessao-e-vacanc",
+   "titulo": "Posse, substituição, sucessão e vacância do Presidente",
+   "tem_artigo": true
+  },
+  {
+   "n": 148,
+   "chave": "148-cap21-atribuicoes-do-presidente-art-84",
+   "titulo": "Atribuições do Presidente (art. 84)",
+   "tem_artigo": false
+  },
+  {
+   "n": 149,
+   "chave": "149-cap21-ministros-de-estado-arts-87-e-88-e-r",
+   "titulo": "Ministros de Estado (arts. 87 e 88) e responsabilidade do Presidente",
+   "tem_artigo": false
+  },
+  {
+   "n": 150,
+   "chave": "150-cap21-governador-e-prefeito",
+   "titulo": "Governador e Prefeito",
+   "tem_artigo": false
+  },
+  {
+   "n": 151,
+   "chave": "151-cap21-conselhos-da-republica-e-de-defesa-n",
+   "titulo": "Conselhos da República e de Defesa Nacional e jurisprudência essencial",
+   "tem_artigo": false
+  },
+  {
+   "n": 152,
+   "chave": "152-cap21-pontos-de-prova-e-pegadinhas",
+   "titulo": "Pontos de prova e pegadinhas",
+   "tem_artigo": false
+  },
+  {
+   "n": 153,
+   "chave": "153-cap22-caso-de-abertura-e-orgaos-e-organiza",
+   "titulo": "Órgãos e organização do Judiciário (arts. 92, 96 e 99)",
+   "tem_artigo": true
+  },
+  {
+   "n": 154,
+   "chave": "154-cap22-estatuto-da-magistratura-art-93",
+   "titulo": "Estatuto da Magistratura (art. 93)",
+   "tem_artigo": true
+  },
+  {
+   "n": 155,
+   "chave": "155-cap22-garantias-e-vedacoes-art-95",
+   "titulo": "Garantias e vedações dos magistrados (art. 95)",
+   "tem_artigo": true
+  },
+  {
+   "n": 156,
+   "chave": "156-cap22-precatorios-art-100",
+   "titulo": "Precatórios (art. 100)",
+   "tem_artigo": false
+  },
+  {
+   "n": 157,
+   "chave": "157-cap22-conselho-nacional-de-justica-art-103",
+   "titulo": "Conselho Nacional de Justiça (art. 103-B)",
+   "tem_artigo": false
+  },
+  {
+   "n": 158,
+   "chave": "158-cap22-sumula-vinculante-art-103-a",
+   "titulo": "Súmula vinculante (art. 103-A)",
+   "tem_artigo": true
+  },
+  {
+   "n": 159,
+   "chave": "159-cap22-jurisprudencia-essencial-e-pontos-de",
+   "titulo": "Jurisprudência essencial e pontos de prova e pegadinhas",
+   "tem_artigo": false
+  },
+  {
+   "n": 160,
+   "chave": "160-cap23-caso-de-abertura-e-supremo-tribunal",
+   "titulo": "Supremo Tribunal Federal (arts. 101 a 103)",
+   "tem_artigo": true
+  },
+  {
+   "n": 161,
+   "chave": "161-cap23-superior-tribunal-de-justica-arts-10",
+   "titulo": "Superior Tribunal de Justiça (arts. 104 e 105)",
+   "tem_artigo": false
+  },
+  {
+   "n": 162,
+   "chave": "162-cap23-justica-federal-arts-106-a-110",
+   "titulo": "Justiça Federal (arts. 106 a 110)",
+   "tem_artigo": false
+  },
+  {
+   "n": 163,
+   "chave": "163-cap23-justica-do-trabalho-arts-111-a-117",
+   "titulo": "Justiça do Trabalho (arts. 111 a 117)",
+   "tem_artigo": true
+  },
+  {
+   "n": 164,
+   "chave": "164-cap23-justica-eleitoral-arts-118-a-121-e-j",
+   "titulo": "Justiça Eleitoral e Justiça Militar",
+   "tem_artigo": true
+  },
+  {
+   "n": 165,
+   "chave": "165-cap23-justica-dos-estados-e-do-df-arts-125",
+   "titulo": "Justiça dos Estados e do DF (arts. 125 e 126)",
+   "tem_artigo": true
+  },
+  {
+   "n": 166,
+   "chave": "166-cap23-jurisprudencia-essencial-e-pontos-de",
+   "titulo": "Jurisprudência essencial sobre o Judiciário e pegadinhas",
+   "tem_artigo": true
+  },
+  {
+   "n": 167,
+   "chave": "167-cap24-caso-de-abertura-e-ministerio-public",
+   "titulo": "Ministério Público: o caso do inquérito civil e da ação civil pública",
+   "tem_artigo": true
+  },
+  {
+   "n": 168,
+   "chave": "168-cap24-conselho-nacional-do-ministerio-publ",
+   "titulo": "Conselho Nacional do Ministério Público (art. 130-A)",
+   "tem_artigo": false
+  },
+  {
+   "n": 169,
+   "chave": "169-cap24-advocacia-publica-arts-131-e-132",
+   "titulo": "Advocacia Pública (arts. 131 e 132)",
+   "tem_artigo": false
+  },
+  {
+   "n": 170,
+   "chave": "170-cap24-advocacia-art-133-e-defensoria-publi",
+   "titulo": "Advocacia (art. 133) e Defensoria Pública (arts. 134 e 135)",
+   "tem_artigo": true
+  },
+  {
+   "n": 171,
+   "chave": "171-cap24-jurisprudencia-essencial-e-pontos-de",
+   "titulo": "Jurisprudência essencial e pontos de prova e pegadinhas",
+   "tem_artigo": false
+  },
+  {
+   "n": 172,
+   "chave": "172-cap25-caso-de-abertura-e-supremacia-rigide",
+   "titulo": "Supremacia, rigidez e parâmetro do controle: a taxa de ruído",
+   "tem_artigo": true
+  },
+  {
+   "n": 173,
+   "chave": "173-cap25-direito-intertemporal-recepcao-e-inc",
+   "titulo": "Direito intertemporal: recepção e inconstitucionalidade e espécies de inconstitucionalidade",
+   "tem_artigo": false
+  },
+  {
+   "n": 174,
+   "chave": "174-cap25-momentos-e-orgaos-do-controle",
+   "titulo": "Momentos e órgãos do controle de constitucionalidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 175,
+   "chave": "175-cap25-os-sistemas-de-controle-e-controle-d",
+   "titulo": "Sistemas de controle de constitucionalidade e controle difuso",
+   "tem_artigo": true
+  },
+  {
+   "n": 176,
+   "chave": "176-cap25-a-clausula-de-reserva-de-plenario-ar",
+   "titulo": "Cláusula de reserva de plenário (art. 97)",
+   "tem_artigo": true
+  },
+  {
+   "n": 177,
+   "chave": "177-cap25-recurso-extraordinario-e-repercussao",
+   "titulo": "Recurso extraordinário e repercussão geral",
+   "tem_artigo": false
+  },
+  {
+   "n": 178,
+   "chave": "178-cap25-o-senado-e-a-abstrativizacao-art-52",
+   "titulo": "O Senado e a abstrativização (art. 52, X)",
+   "tem_artigo": true
+  },
+  {
+   "n": 179,
+   "chave": "179-cap25-sumula-vinculante-art-103-a-e-lei-11",
+   "titulo": "Súmula vinculante (art. 103-A e Lei 11.417/2006)",
+   "tem_artigo": true
+  },
+  {
+   "n": 180,
+   "chave": "180-cap25-jurisprudencia-essencial",
+   "titulo": "Jurisprudência essencial sobre controle de constitucionalidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 181,
+   "chave": "181-cap25-pegadinhas",
+   "titulo": "Controle de constitucionalidade: pegadinhas",
+   "tem_artigo": true
+  },
+  {
+   "n": 182,
+   "chave": "182-cap26-caso-de-abertura-e-controle-concentr",
+   "titulo": "Controle concentrado: ideia, fundamentos e o caso dos aplicativos",
+   "tem_artigo": true
+  },
+  {
+   "n": 183,
+   "chave": "183-cap26-adi-acao-direta-de-inconstitucionali",
+   "titulo": "ADI: ação direta de inconstitucionalidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 184,
+   "chave": "184-cap26-legitimados-do-art-103-e-pertinencia",
+   "titulo": "Legitimados do art. 103 e pertinência temática",
+   "tem_artigo": true
+  },
+  {
+   "n": 185,
+   "chave": "185-cap26-rito-da-adi-lei-9-868-1999",
+   "titulo": "Rito da ADI (Lei 9.868/1999)",
+   "tem_artigo": true
+  },
+  {
+   "n": 186,
+   "chave": "186-cap26-adc-acao-declaratoria-de-constitucio",
+   "titulo": "ADC: ação declaratória de constitucionalidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 187,
+   "chave": "187-cap26-ado-acao-direta-de-inconstitucionali",
+   "titulo": "ADO: ação direta de inconstitucionalidade por omissão",
+   "tem_artigo": true
+  },
+  {
+   "n": 188,
+   "chave": "188-cap26-adpf-arguicao-de-descumprimento-de-p",
+   "titulo": "ADPF: arguição de descumprimento de preceito fundamental",
+   "tem_artigo": false
+  },
+  {
+   "n": 189,
+   "chave": "189-cap26-efeitos-da-decisao",
+   "titulo": "Efeitos da decisão",
+   "tem_artigo": false
+  },
+  {
+   "n": 190,
+   "chave": "190-cap26-tecnicas-decisorias",
+   "titulo": "Técnicas decisórias",
+   "tem_artigo": false
+  },
+  {
+   "n": 191,
+   "chave": "191-cap26-estado-de-coisas-inconstitucional-ec",
+   "titulo": "Estado de coisas inconstitucional (ECI)",
+   "tem_artigo": true
+  },
+  {
+   "n": 192,
+   "chave": "192-cap26-pegadinhas",
+   "titulo": "Ações do controle concentrado: pegadinhas",
+   "tem_artigo": true
+  },
+  {
+   "n": 193,
+   "chave": "193-cap27-caso-de-abertura-e-jurisdicao-consti",
+   "titulo": "Jurisdição constitucional: conceito e modelos",
+   "tem_artigo": true
+  },
+  {
+   "n": 194,
+   "chave": "194-cap27-competencia-originaria-do-stf-e-o-re",
+   "titulo": "Competência originária do STF e o Regimento Interno",
+   "tem_artigo": true
+  },
+  {
+   "n": 195,
+   "chave": "195-cap27-adi-interventiva-representacao-inter",
+   "titulo": "ADI interventiva (representação interventiva)",
+   "tem_artigo": true
+  },
+  {
+   "n": 196,
+   "chave": "196-cap27-teoria-dos-precedentes-conceitos",
+   "titulo": "Teoria dos precedentes: conceitos",
+   "tem_artigo": true
+  },
+  {
+   "n": 197,
+   "chave": "197-cap27-o-cpc-e-o-sistema-brasileiro-de-prec",
+   "titulo": "O CPC e o sistema brasileiro de precedentes",
+   "tem_artigo": false
+  },
+  {
+   "n": 198,
+   "chave": "198-cap27-eficacia-das-decisoes-do-stf-um-mapa",
+   "titulo": "Eficácia das decisões do STF: um mapa",
+   "tem_artigo": false
+  },
+  {
+   "n": 199,
+   "chave": "199-cap27-reclamacao",
+   "titulo": "Reclamação",
+   "tem_artigo": false
+  },
+  {
+   "n": 200,
+   "chave": "200-cap27-superacao-de-precedentes-do-stf-exem",
+   "titulo": "Superação de precedentes do STF: exemplos datados",
+   "tem_artigo": true
+  },
+  {
+   "n": 201,
+   "chave": "201-cap27-ativismo-autocontencao-e-dialogos-in",
+   "titulo": "Ativismo, autocontenção e diálogos institucionais",
+   "tem_artigo": true
+  },
+  {
+   "n": 202,
+   "chave": "202-cap27-pegadinhas",
+   "titulo": "ADI interventiva e precedentes: pegadinhas",
+   "tem_artigo": true
+  },
+  {
+   "n": 203,
+   "chave": "203-cap28-caso-de-abertura-e-o-sistema-tributa",
+   "titulo": "O sistema tributário na Constituição: o caso do abrigo de idosos",
+   "tem_artigo": true
+  },
+  {
+   "n": 204,
+   "chave": "204-cap28-especies-tributarias",
+   "titulo": "Espécies tributárias",
+   "tem_artigo": false
+  },
+  {
+   "n": 205,
+   "chave": "205-cap28-competencia-tributaria-e-lei-complem",
+   "titulo": "Competência tributária e lei complementar",
+   "tem_artigo": true
+  },
+  {
+   "n": 206,
+   "chave": "206-cap28-os-impostos-de-cada-ente",
+   "titulo": "Os impostos da União, dos Estados e dos Municípios",
+   "tem_artigo": true
+  },
+  {
+   "n": 207,
+   "chave": "207-cap28-limitacoes-ao-poder-de-tributar-os-p",
+   "titulo": "Limitações ao poder de tributar: princípios do art. 150",
+   "tem_artigo": true
+  },
+  {
+   "n": 208,
+   "chave": "208-cap28-imunidades-tributarias-art-150-vi",
+   "titulo": "Imunidades tributárias (art. 150, VI)",
+   "tem_artigo": true
+  },
+  {
+   "n": 209,
+   "chave": "209-cap28-reparticao-das-receitas-tributarias",
+   "titulo": "Repartição das receitas tributárias (arts. 157 a 162)",
+   "tem_artigo": true
+  },
+  {
+   "n": 210,
+   "chave": "210-cap28-o-sistema-constitucional-tributario",
+   "titulo": "O sistema constitucional tributário e as ações de controle",
+   "tem_artigo": false
+  },
+  {
+   "n": 211,
+   "chave": "211-cap28-pegadinhas",
+   "titulo": "Direito tributário constitucional: pegadinhas",
+   "tem_artigo": true
+  },
+  {
+   "n": 212,
+   "chave": "212-cap29-mapa-do-capitulo-e-caso-de-abertura",
+   "titulo": "Mapa do capítulo e caso de abertura",
+   "tem_artigo": false
+  },
+  {
+   "n": 213,
+   "chave": "213-cap29-fronteiras-com-os-outros-livros-e-no",
+   "titulo": "Fronteiras com os outros livros e normas gerais de finanças públicas (arts. 163 a 164-C)",
+   "tem_artigo": false
+  },
+  {
+   "n": 214,
+   "chave": "214-cap29-as-leis-orcamentarias-art-165",
+   "titulo": "As leis orçamentárias (art. 165)",
+   "tem_artigo": false
+  },
+  {
+   "n": 215,
+   "chave": "215-cap29-processo-legislativo-orcamentario-e",
+   "titulo": "Processo legislativo orçamentário e emendas (arts. 166 e 166-A)",
+   "tem_artigo": false
+  },
+  {
+   "n": 216,
+   "chave": "216-cap29-vedacoes-e-creditos-adicionais-arts",
+   "titulo": "Vedações e créditos adicionais (arts. 167 e 167-A)",
+   "tem_artigo": true
+  },
+  {
+   "n": 217,
+   "chave": "217-cap29-duodecimos-e-despesa-com-pessoal-art",
+   "titulo": "Duodécimos e despesa com pessoal (arts. 168 e 169)",
+   "tem_artigo": true
+  },
+  {
+   "n": 218,
+   "chave": "218-cap29-reparticao-de-receitas-tributarias-a",
+   "titulo": "Repartição de receitas tributárias e o texto da EC 132/2023",
+   "tem_artigo": true
+  },
+  {
+   "n": 219,
+   "chave": "219-cap29-precatorios-e-requisicoes-de-pequeno",
+   "titulo": "Precatórios e requisições de pequeno valor (art. 100)",
+   "tem_artigo": false
+  },
+  {
+   "n": 220,
+   "chave": "220-cap29-jurisprudencia-e-decisoes-essenciais",
+   "titulo": "Jurisprudência essencial sobre finanças públicas e precatórios",
+   "tem_artigo": true
+  },
+  {
+   "n": 221,
+   "chave": "221-cap29-pontos-de-prova-e-pegadinhas",
+   "titulo": "Finanças públicas: pontos de prova e pegadinhas",
+   "tem_artigo": true
+  },
+  {
+   "n": 222,
+   "chave": "222-cap30-mapa-do-capitulo-e-caso-de-abertura",
+   "titulo": "Ordem econômica e financeira: mapa do capítulo e caso de abertura",
+   "tem_artigo": true
+  },
+  {
+   "n": 223,
+   "chave": "223-cap30-visao-geral-e-remissoes-e-fundamento",
+   "titulo": "Ordem econômica: visão geral, fundamentos e princípios do art. 170",
+   "tem_artigo": true
+  },
+  {
+   "n": 224,
+   "chave": "224-cap30-atividade-economica-do-estado-arts-1",
+   "titulo": "Atividade econômica do Estado (arts. 172 a 174)",
+   "tem_artigo": false
+  },
+  {
+   "n": 225,
+   "chave": "225-cap30-servicos-publicos-concessao-e-permis",
+   "titulo": "Serviços públicos: concessão e permissão (art. 175 e art. 175-A)",
+   "tem_artigo": false
+  },
+  {
+   "n": 226,
+   "chave": "226-cap30-recursos-minerais-energia-e-monopoli",
+   "titulo": "Recursos minerais, energia e monopólio da União (arts. 176 e 177)",
+   "tem_artigo": false
+  },
+  {
+   "n": 227,
+   "chave": "227-cap30-politica-urbana-arts-182-e-183",
+   "titulo": "Política urbana (arts. 182 e 183)",
+   "tem_artigo": true
+  },
+  {
+   "n": 228,
+   "chave": "228-cap30-politica-agricola-fundiaria-e-reform",
+   "titulo": "Política agrícola, fundiária e reforma agrária (arts. 184 a 191)",
+   "tem_artigo": true
+  },
+  {
+   "n": 229,
+   "chave": "229-cap30-sistema-financeiro-nacional-art-192",
+   "titulo": "Sistema financeiro nacional (art. 192) e jurisprudência e decisões essenciais",
+   "tem_artigo": false
+  },
+  {
+   "n": 230,
+   "chave": "230-cap30-pontos-de-prova-e-pegadinhas",
+   "titulo": "Pontos de prova e pegadinhas",
+   "tem_artigo": false
+  },
+  {
+   "n": 231,
+   "chave": "231-cap31-mapa-do-capitulo-e-caso-de-abertura",
+   "titulo": "Mapa do capítulo e caso de abertura",
+   "tem_artigo": false
+  },
+  {
+   "n": 232,
+   "chave": "232-cap31-fronteiras-o-que-e-deste-capitulo-e",
+   "titulo": "Seguridade social: o que é deste capítulo e o que é de outros livros",
+   "tem_artigo": true
+  },
+  {
+   "n": 233,
+   "chave": "233-cap31-financiamento-da-seguridade-art-195",
+   "titulo": "Financiamento da seguridade (art. 195)",
+   "tem_artigo": false
+  },
+  {
+   "n": 234,
+   "chave": "234-cap31-saude-arts-196-a-200",
+   "titulo": "Saúde (arts. 196 a 200)",
+   "tem_artigo": false
+  },
+  {
+   "n": 235,
+   "chave": "235-cap31-previdencia-social-arts-201-e-202",
+   "titulo": "Previdência social (arts. 201 e 202)",
+   "tem_artigo": false
+  },
+  {
+   "n": 236,
+   "chave": "236-cap31-assistencia-social-arts-203-e-204",
+   "titulo": "Assistência social (arts. 203 e 204)",
+   "tem_artigo": false
+  },
+  {
+   "n": 237,
+   "chave": "237-cap31-jurisprudencia-e-decisoes-essenciais",
+   "titulo": "Seguridade social: jurisprudência e decisões essenciais",
+   "tem_artigo": true
+  },
+  {
+   "n": 238,
+   "chave": "238-cap31-pontos-de-prova-e-pegadinhas",
+   "titulo": "Pontos de prova e pegadinhas",
+   "tem_artigo": false
+  },
+  {
+   "n": 239,
+   "chave": "239-cap32-mapa-do-capitulo-e-caso-de-abertura",
+   "titulo": "Mapa do capítulo e caso de abertura e fronteiras com outros livros",
+   "tem_artigo": false
+  },
+  {
+   "n": 240,
+   "chave": "240-cap32-educacao-arts-205-a-214",
+   "titulo": "Educação (arts. 205 a 214)",
+   "tem_artigo": false
+  },
+  {
+   "n": 241,
+   "chave": "241-cap32-cultura-arts-215-e-216-a",
+   "titulo": "Cultura (arts. 215 e 216-A)",
+   "tem_artigo": true
+  },
+  {
+   "n": 242,
+   "chave": "242-cap32-desporto-art-217-e-ciencia-tecnologi",
+   "titulo": "Desporto, ciência, tecnologia e inovação (arts. 217 a 219-B)",
+   "tem_artigo": true
+  },
+  {
+   "n": 243,
+   "chave": "243-cap32-comunicacao-social-arts-220-a-224",
+   "titulo": "Comunicação social (arts. 220 a 224)",
+   "tem_artigo": false
+  },
+  {
+   "n": 244,
+   "chave": "244-cap32-meio-ambiente-art-225",
+   "titulo": "Meio ambiente (art. 225)",
+   "tem_artigo": true
+  },
+  {
+   "n": 245,
+   "chave": "245-cap32-familia-crianca-adolescente-jovem-e",
+   "titulo": "Família, criança, adolescente, jovem e idoso (arts. 226 a 230)",
+   "tem_artigo": true
+  },
+  {
+   "n": 246,
+   "chave": "246-cap32-os-indios-arts-231-e-232",
+   "titulo": "Os índios na Constituição (arts. 231 e 232)",
+   "tem_artigo": true
+  },
+  {
+   "n": 247,
+   "chave": "247-cap32-jurisprudencia-e-decisoes-essenciais",
+   "titulo": "Ordem social: jurisprudência essencial e pegadinhas",
+   "tem_artigo": true
+  },
+  {
+   "n": 248,
+   "chave": "248-cap33-caso-de-abertura-e-o-distrito-federa",
+   "titulo": "O Distrito Federal na organização do Estado: o caso do Município no DF",
+   "tem_artigo": true
+  },
+  {
+   "n": 249,
+   "chave": "249-cap33-a-lei-organica-do-distrito-federal",
+   "titulo": "A Lei Orgânica do Distrito Federal",
+   "tem_artigo": true
+  },
+  {
+   "n": 250,
+   "chave": "250-cap33-quem-organiza-e-mantem-o-que-no-dist",
+   "titulo": "Quem organiza e mantém o quê no Distrito Federal",
+   "tem_artigo": false
+  },
+  {
+   "n": 251,
+   "chave": "251-cap33-os-poderes-do-distrito-federal",
+   "titulo": "Os Poderes do Distrito Federal",
+   "tem_artigo": false
+  },
+  {
+   "n": 252,
+   "chave": "252-cap33-militares-do-distrito-federal-art-42",
+   "titulo": "Militares do Distrito Federal (art. 42)",
+   "tem_artigo": true
+  },
+  {
+   "n": 253,
+   "chave": "253-cap33-disposicoes-constitucionais-gerais-a",
+   "titulo": "Disposições Constitucionais Gerais (arts. 233 a 250)",
+   "tem_artigo": true
+  },
+  {
+   "n": 254,
+   "chave": "254-cap33-o-adct-como-sistema",
+   "titulo": "O ADCT como sistema",
+   "tem_artigo": true
+  },
+  {
+   "n": 255,
+   "chave": "255-cap33-o-poder-constituinte-decorrente",
+   "titulo": "O poder constituinte decorrente",
+   "tem_artigo": true
+  },
+  {
+   "n": 256,
+   "chave": "256-cap35-como-ler-as-fichas-e-mapa-por-ramo",
+   "titulo": "Como ler as fichas e mapa por ramo",
+   "tem_artigo": false
+  },
+  {
+   "n": 257,
+   "chave": "257-cap35-fichas-por-ramo",
+   "titulo": "Fichas por ramo",
+   "tem_artigo": false
+  }
+ ]
+}
