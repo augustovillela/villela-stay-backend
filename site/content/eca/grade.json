@@ -1,0 +1,779 @@
+{
+ "total": 129,
+ "aulas": [
+  {
+   "n": 1,
+   "chave": "001-cap02-por-que-existe-um-direito-da-crianca",
+   "titulo": "Por que existe um direito da criança e do adolescente",
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "chave": "002-cap02-o-fundamento-constitucional",
+   "titulo": "O fundamento constitucional: art. 227 da Constituição",
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "chave": "003-cap02-a-convencao-sobre-os-direitos-da-cri",
+   "titulo": "A Convenção sobre os Direitos da Criança",
+   "tem_artigo": true
+  },
+  {
+   "n": 4,
+   "chave": "004-cap02-quem-e-protegido-crianca-adolescente",
+   "titulo": "Quem é protegido: criança, adolescente e jovem",
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "chave": "005-cap02-os-principios-estruturantes",
+   "titulo": "Os princípios estruturantes do ECA",
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "chave": "006-cap02-como-interpretar-o-eca-art-6o",
+   "titulo": "Como interpretar o ECA (art. 6º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 7,
+   "chave": "007-cap02-jurisprudencia-e-normas-de-referenci",
+   "titulo": "Jurisprudência de referência: Súmula 605 do STJ e Tema 548 do STF",
+   "tem_artigo": true
+  },
+  {
+   "n": 8,
+   "chave": "008-cap03-ideia-central-uma-rede-e-nao-um-orga",
+   "titulo": "O Sistema de Garantia de Direitos: uma rede e seus três eixos",
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "chave": "009-cap03-conanda-e-conselhos-dos-direitos",
+   "titulo": "CONANDA e conselhos dos direitos da criança e do adolescente",
+   "tem_artigo": true
+  },
+  {
+   "n": 10,
+   "chave": "010-cap03-fundos-dos-direitos-da-crianca-e-do",
+   "titulo": "Fundos dos direitos da criança e do adolescente (FIA)",
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "chave": "011-cap03-municipio-como-ponto-de-partida-e-tr",
+   "titulo": "O Município como ponto de partida e as normas internacionais",
+   "tem_artigo": true
+  },
+  {
+   "n": 12,
+   "chave": "012-cap03-jurisprudencia-e-normas-infralegais",
+   "titulo": "Normas infralegais e jurisprudência sobre o sistema de garantia",
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "chave": "013-cap04-o-mapa-dos-direitos-fundamentais-e-v",
+   "titulo": "Mapa dos direitos fundamentais e a proteção da vida desde a gestação",
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "chave": "014-cap04-hospitais-sus-e-saude-da-crianca",
+   "titulo": "Hospitais, SUS e saúde da criança",
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "chave": "015-cap04-liberdade-respeito-e-dignidade-e-cas",
+   "titulo": "Liberdade, respeito, dignidade e castigo físico (Lei 13.010/2014)",
+   "tem_artigo": true
+  },
+  {
+   "n": 16,
+   "chave": "016-cap04-educacao-cultura-esporte-e-lazer",
+   "titulo": "Educação, cultura, esporte e lazer no ECA",
+   "tem_artigo": true
+  },
+  {
+   "n": 17,
+   "chave": "017-cap04-profissionalizacao-e-protecao-no-tra",
+   "titulo": "Profissionalização e proteção no trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 18,
+   "chave": "018-cap04-marco-legal-da-primeira-infancia-lei",
+   "titulo": "Marco Legal da Primeira Infância (Lei 13.257/2016)",
+   "tem_artigo": true
+  },
+  {
+   "n": 19,
+   "chave": "019-cap05-aprendizagem-x-trabalho-infantil",
+   "titulo": "Aprendizagem e trabalho infantil",
+   "tem_artigo": true
+  },
+  {
+   "n": 20,
+   "chave": "020-cap05-crianca-e-adolescente-em-situacao-de",
+   "titulo": "Criança e adolescente em situação de rua",
+   "tem_artigo": true
+  },
+  {
+   "n": 21,
+   "chave": "021-cap05-saude-mental",
+   "titulo": "Saúde mental: o art. 11-A do ECA (Lei 15.413/2026)",
+   "tem_artigo": true
+  },
+  {
+   "n": 22,
+   "chave": "022-cap05-educacao-inclusiva",
+   "titulo": "Educação inclusiva da criança com deficiência",
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "chave": "023-cap05-direito-a-vida-desde-a-concepcao",
+   "titulo": "Direito à vida desde a concepção",
+   "tem_artigo": true
+  },
+  {
+   "n": 24,
+   "chave": "024-cap05-gestante-lactante-e-mae-em-privacao",
+   "titulo": "Gestante, lactante e mãe em privação de liberdade",
+   "tem_artigo": true
+  },
+  {
+   "n": 25,
+   "chave": "025-cap05-criancas-indigenas-e-quilombolas",
+   "titulo": "Crianças indígenas e quilombolas",
+   "tem_artigo": true
+  },
+  {
+   "n": 26,
+   "chave": "026-cap05-jurisprudencia-essencial-e-casos-pra",
+   "titulo": "Jurisprudência essencial e casos práticos sobre vida e saúde",
+   "tem_artigo": true
+  },
+  {
+   "n": 27,
+   "chave": "027-cap06-a-regra-e-a-excecao",
+   "titulo": "A regra e a exceção: convivência familiar e família substituta",
+   "tem_artigo": true
+  },
+  {
+   "n": 28,
+   "chave": "028-cap06-poder-familiar",
+   "titulo": "Poder familiar",
+   "tem_artigo": false
+  },
+  {
+   "n": 29,
+   "chave": "029-cap06-familia-substituta-regras-comuns-art",
+   "titulo": "Família substituta: regras comuns (arts. 28 a 32)",
+   "tem_artigo": true
+  },
+  {
+   "n": 30,
+   "chave": "030-cap06-guarda-arts-33-a-35",
+   "titulo": "Guarda (arts. 33 a 35)",
+   "tem_artigo": true
+  },
+  {
+   "n": 31,
+   "chave": "031-cap06-tutela-arts-36-a-38",
+   "titulo": "Tutela (arts. 36 a 38)",
+   "tem_artigo": true
+  },
+  {
+   "n": 32,
+   "chave": "032-cap06-acolhimento-familiar-e-institucional",
+   "titulo": "Acolhimento familiar e institucional",
+   "tem_artigo": true
+  },
+  {
+   "n": 33,
+   "chave": "033-cap06-entrega-voluntaria-para-adocao-art-1",
+   "titulo": "Entrega voluntária para adoção (art. 19-A)",
+   "tem_artigo": true
+  },
+  {
+   "n": 34,
+   "chave": "034-cap06-procedimento-de-perda-ou-suspensao-d",
+   "titulo": "Procedimento de perda ou suspensão do poder familiar (arts. 155 a 163)",
+   "tem_artigo": true
+  },
+  {
+   "n": 35,
+   "chave": "035-cap06-procedimento-de-colocacao-em-familia",
+   "titulo": "Procedimento de colocação em família substituta (arts. 165 a 170)",
+   "tem_artigo": true
+  },
+  {
+   "n": 36,
+   "chave": "036-cap06-jurisprudencia-e-normas-essenciais",
+   "titulo": "Jurisprudência e normas sobre guarda e família substituta",
+   "tem_artigo": true
+  },
+  {
+   "n": 37,
+   "chave": "037-cap07-por-que-este-capitulo-existe-dois-di",
+   "titulo": "ECA e Código Civil: dois diplomas, um mesmo sujeito",
+   "tem_artigo": true
+  },
+  {
+   "n": 38,
+   "chave": "038-cap07-guarda-unilateral-e-compartilhada",
+   "titulo": "Guarda unilateral e compartilhada (CC, art. 1.583)",
+   "tem_artigo": true
+  },
+  {
+   "n": 39,
+   "chave": "039-cap07-tutela-e-curatela",
+   "titulo": "Tutela e curatela no Código Civil",
+   "tem_artigo": true
+  },
+  {
+   "n": 40,
+   "chave": "040-cap07-alienacao-parental-lei-12-318-2010",
+   "titulo": "Alienação parental (Lei 12.318/2010)",
+   "tem_artigo": false
+  },
+  {
+   "n": 41,
+   "chave": "041-cap07-parentalidade-socioafetiva-e-multipa",
+   "titulo": "Parentalidade socioafetiva e multiparentalidade (Tema 622)",
+   "tem_artigo": true
+  },
+  {
+   "n": 42,
+   "chave": "042-cap07-alimentos-e-abandono-afetivo-e-assis",
+   "titulo": "Alimentos, abandono afetivo e assistência afetiva (Lei 15.240/2025)",
+   "tem_artigo": true
+  },
+  {
+   "n": 43,
+   "chave": "043-cap07-tabela-de-idades-e-prazos-do-capitul",
+   "titulo": "Tabela de idades e prazos de filiação, tutela e poder familiar",
+   "tem_artigo": true
+  },
+  {
+   "n": 44,
+   "chave": "044-cap08-o-que-e-a-adocao-e-quais-sao-suas-ca",
+   "titulo": "O que é a adoção e quais são suas características",
+   "tem_artigo": true
+  },
+  {
+   "n": 45,
+   "chave": "045-cap08-quem-pode-ser-adotado-e-quem-pode-ad",
+   "titulo": "Quem pode ser adotado e quem pode adotar",
+   "tem_artigo": true
+  },
+  {
+   "n": 46,
+   "chave": "046-cap08-consentimentos-e-estagio-de-conviven",
+   "titulo": "Consentimentos e estágio de convivência na adoção (art. 46)",
+   "tem_artigo": true
+  },
+  {
+   "n": 47,
+   "chave": "047-cap08-sentenca-e-efeitos",
+   "titulo": "Sentença de adoção e seus efeitos",
+   "tem_artigo": true
+  },
+  {
+   "n": 48,
+   "chave": "048-cap08-modalidades-cobradas-em-prova",
+   "titulo": "Modalidades de adoção cobradas em prova",
+   "tem_artigo": true
+  },
+  {
+   "n": 49,
+   "chave": "049-cap08-cadastro-e-habilitacao",
+   "titulo": "Cadastro e habilitação para a adoção",
+   "tem_artigo": true
+  },
+  {
+   "n": 50,
+   "chave": "050-cap08-adocao-internacional",
+   "titulo": "Adoção internacional (arts. 51 e seguintes)",
+   "tem_artigo": true
+  },
+  {
+   "n": 51,
+   "chave": "051-cap08-tabela-de-prazos-e-idades",
+   "titulo": "Adoção: tabela de prazos e idades",
+   "tem_artigo": true
+  },
+  {
+   "n": 52,
+   "chave": "052-cap09-o-fluxo-completo-do-processo-de-adoc",
+   "titulo": "O fluxo completo do processo de adoção",
+   "tem_artigo": true
+  },
+  {
+   "n": 53,
+   "chave": "053-cap09-o-cadastro-e-a-ordem-cronologica-reg",
+   "titulo": "Cadastro e ordem cronológica na adoção: regra e limites",
+   "tem_artigo": true
+  },
+  {
+   "n": 54,
+   "chave": "054-cap09-adocao-dirigida-intuitu-personae-e-a",
+   "titulo": "Adoção dirigida (intuitu personae) e adoção à brasileira",
+   "tem_artigo": true
+  },
+  {
+   "n": 55,
+   "chave": "055-cap09-adocao-postuma",
+   "titulo": "Adoção póstuma (art. 42, § 6º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 56,
+   "chave": "056-cap09-casais-homoafetivos-familias-monopar",
+   "titulo": "Adoção por casais homoafetivos, famílias monoparentais e parentes",
+   "tem_artigo": true
+  },
+  {
+   "n": 57,
+   "chave": "057-cap09-busca-ativa-e-sistema-nacional-de-ad",
+   "titulo": "Busca ativa, Sistema Nacional de Adoção e Acolhimento e apadrinhamento",
+   "tem_artigo": true
+  },
+  {
+   "n": 58,
+   "chave": "058-cap09-devolucao-e-adocao-desfeita-e-9-9-a",
+   "titulo": "Devolução e adoção desfeita: o que diz o ECA",
+   "tem_artigo": true
+  },
+  {
+   "n": 59,
+   "chave": "059-cap10-prevencao-geral",
+   "titulo": "Prevenção geral no ECA",
+   "tem_artigo": true
+  },
+  {
+   "n": 60,
+   "chave": "060-cap10-informacao-diversoes-e-espetaculos",
+   "titulo": "Informação, diversões e espetáculos",
+   "tem_artigo": true
+  },
+  {
+   "n": 61,
+   "chave": "061-cap10-produtos-e-servicos-arts-81-e-82",
+   "titulo": "Produtos e serviços proibidos a crianças e adolescentes",
+   "tem_artigo": true
+  },
+  {
+   "n": 62,
+   "chave": "062-cap10-autorizacao-para-viajar",
+   "titulo": "Autorização para viajar (arts. 83 a 85)",
+   "tem_artigo": true
+  },
+  {
+   "n": 63,
+   "chave": "063-cap10-portaria-e-alvara-da-autoridade-judi",
+   "titulo": "Portaria e alvará judicial (art. 149) e proteção da imagem (art. 247)",
+   "tem_artigo": true
+  },
+  {
+   "n": 64,
+   "chave": "064-cap10-eca-digital-lei-15-211-2025",
+   "titulo": "ECA Digital (Lei 15.211/2025)",
+   "tem_artigo": true
+  },
+  {
+   "n": 65,
+   "chave": "065-cap10-tabela-de-idades-e-prazos",
+   "titulo": "Tabela de idades e prazos de prevenção, viagens e ambiente digital",
+   "tem_artigo": true
+  },
+  {
+   "n": 66,
+   "chave": "066-cap11-mapa-das-normas-quem-faz-o-que",
+   "titulo": "Mapa das normas: quem faz o quê na proteção digital",
+   "tem_artigo": true
+  },
+  {
+   "n": 67,
+   "chave": "067-cap11-marco-civil-da-internet-e-a-crianca",
+   "titulo": "Marco Civil da Internet e a criança",
+   "tem_artigo": false
+  },
+  {
+   "n": 68,
+   "chave": "068-cap11-lgpd-art-14-dados-de-criancas-e-adol",
+   "titulo": "LGPD, art. 14: dados de crianças e adolescentes",
+   "tem_artigo": true
+  },
+  {
+   "n": 69,
+   "chave": "069-cap11-publicidade-e-comunicacao-mercadolog",
+   "titulo": "Publicidade e comunicação mercadológica dirigida à criança",
+   "tem_artigo": true
+  },
+  {
+   "n": 70,
+   "chave": "070-cap11-jogos-eletronicos-caixas-de-recompen",
+   "titulo": "Jogos eletrônicos, caixas de recompensa e apostas",
+   "tem_artigo": true
+  },
+  {
+   "n": 71,
+   "chave": "071-cap11-cyberbullying",
+   "titulo": "Cyberbullying e a Lei 13.185/2015",
+   "tem_artigo": true
+  },
+  {
+   "n": 72,
+   "chave": "072-cap11-adultizacao-e-monetizacao-da-imagem",
+   "titulo": "Adultização e monetização da imagem de crianças",
+   "tem_artigo": true
+  },
+  {
+   "n": 73,
+   "chave": "073-cap11-violencia-digital-e-rede-de-protecao",
+   "titulo": "Violência digital e rede de proteção e tabela de idades e prazos",
+   "tem_artigo": false
+  },
+  {
+   "n": 74,
+   "chave": "074-cap12-politica-de-atendimento-arts-86-a-89",
+   "titulo": "Política de atendimento (arts. 86 a 89-A)",
+   "tem_artigo": true
+  },
+  {
+   "n": 75,
+   "chave": "075-cap12-entidades-de-atendimento-arts-90-a-9",
+   "titulo": "Entidades de atendimento e seus oito regimes (arts. 90 a 97)",
+   "tem_artigo": true
+  },
+  {
+   "n": 76,
+   "chave": "076-cap12-medidas-de-protecao-arts-98-a-102",
+   "titulo": "Medidas de proteção (arts. 98 a 102)",
+   "tem_artigo": true
+  },
+  {
+   "n": 77,
+   "chave": "077-cap12-medidas-aplicaveis-aos-pais-ou-respo",
+   "titulo": "Medidas aplicáveis aos pais ou responsável (arts. 129 e 130)",
+   "tem_artigo": true
+  },
+  {
+   "n": 78,
+   "chave": "078-cap12-conselho-tutelar-arts-131-a-140",
+   "titulo": "Conselho Tutelar (arts. 131 a 140)",
+   "tem_artigo": true
+  },
+  {
+   "n": 79,
+   "chave": "079-cap12-tabela-de-prazos-e-idades",
+   "titulo": "Prazos e idades da política de atendimento e das medidas de proteção",
+   "tem_artigo": true
+  },
+  {
+   "n": 80,
+   "chave": "080-cap14-conceito-e-corte-etario",
+   "titulo": "Ato infracional: conceito e corte etário",
+   "tem_artigo": true
+  },
+  {
+   "n": 81,
+   "chave": "081-cap14-direitos-individuais-e-garantias-pro",
+   "titulo": "Direitos individuais e garantias processuais do adolescente",
+   "tem_artigo": true
+  },
+  {
+   "n": 82,
+   "chave": "082-cap14-as-medidas-socioeducativas-arts-112",
+   "titulo": "As medidas socioeducativas (arts. 112 a 125)",
+   "tem_artigo": true
+  },
+  {
+   "n": 83,
+   "chave": "083-cap14-procedimento-de-apuracao-do-ato-infr",
+   "titulo": "Procedimento de apuração do ato infracional (arts. 171 a 190)",
+   "tem_artigo": true
+  },
+  {
+   "n": 84,
+   "chave": "084-cap14-remissao-arts-126-a-128-e-188",
+   "titulo": "Remissão (arts. 126 a 128 e 188)",
+   "tem_artigo": true
+  },
+  {
+   "n": 85,
+   "chave": "085-cap14-sinase-o-sistema-de-execucao-lei-12",
+   "titulo": "Sinase: o sistema de execução (Lei 12.594/2012)",
+   "tem_artigo": true
+  },
+  {
+   "n": 86,
+   "chave": "086-cap14-investigacao-na-internet-arts-190-a",
+   "titulo": "Investigação na internet (arts. 190-A a 190-F)",
+   "tem_artigo": true
+  },
+  {
+   "n": 87,
+   "chave": "087-cap15-fundamentos-da-situacao-irregular-a",
+   "titulo": "Da situação irregular à proteção integral",
+   "tem_artigo": true
+  },
+  {
+   "n": 88,
+   "chave": "088-cap15-prazos-que-decidem-questoes",
+   "titulo": "Prazos que decidem questões sobre ato infracional",
+   "tem_artigo": true
+  },
+  {
+   "n": 89,
+   "chave": "089-cap15-habeas-corpus-coletivos-e-superlotac",
+   "titulo": "Habeas corpus coletivos e superlotação de unidades de internação",
+   "tem_artigo": true
+  },
+  {
+   "n": 90,
+   "chave": "090-cap15-a-maioridade-penal-e-os-debates-de-2",
+   "titulo": "A maioridade penal e os debates de 2026",
+   "tem_artigo": true
+  },
+  {
+   "n": 91,
+   "chave": "091-cap16-marco-normativo-e-principios-da-exec",
+   "titulo": "Marco normativo, princípios e competência na execução das medidas",
+   "tem_artigo": true
+  },
+  {
+   "n": 92,
+   "chave": "092-cap16-o-plano-individual-de-atendimento-pi",
+   "titulo": "O Plano Individual de Atendimento (PIA)",
+   "tem_artigo": true
+  },
+  {
+   "n": 93,
+   "chave": "093-cap16-como-se-cumpre-cada-medida",
+   "titulo": "Como se cumpre cada medida socioeducativa",
+   "tem_artigo": true
+  },
+  {
+   "n": 94,
+   "chave": "094-cap16-direitos-do-adolescente-em-cumprimen",
+   "titulo": "Direitos do adolescente em cumprimento de medida",
+   "tem_artigo": true
+  },
+  {
+   "n": 95,
+   "chave": "095-cap16-reavaliacao-substituicao-progressao",
+   "titulo": "Reavaliação, substituição, progressão e regressão da medida",
+   "tem_artigo": true
+  },
+  {
+   "n": 96,
+   "chave": "096-cap16-unificacao-de-medidas-art-45-e-maior",
+   "titulo": "Unificação de medidas (art. 45) e maiores de 18 e de 21 anos",
+   "tem_artigo": true
+  },
+  {
+   "n": 97,
+   "chave": "097-cap16-extincao-da-execucao-art-46-e-fluxog",
+   "titulo": "Extinção da execução da medida (art. 46) e fluxograma",
+   "tem_artigo": true
+  },
+  {
+   "n": 98,
+   "chave": "098-cap16-jurisprudencia-essencial",
+   "titulo": "Jurisprudência essencial sobre ato infracional e medidas",
+   "tem_artigo": true
+  },
+  {
+   "n": 99,
+   "chave": "099-cap17-acesso-a-justica-representacao-e-sig",
+   "titulo": "Acesso à justiça, representação e sigilo (arts. 141 a 144)",
+   "tem_artigo": true
+  },
+  {
+   "n": 100,
+   "chave": "100-cap17-justica-da-infancia-e-da-juventude-a",
+   "titulo": "Justiça da Infância e da Juventude (arts. 145 a 153)",
+   "tem_artigo": true
+  },
+  {
+   "n": 101,
+   "chave": "101-cap17-ministerio-publico-arts-200-a-205",
+   "titulo": "Ministério Público na infância e na juventude (arts. 200 a 205)",
+   "tem_artigo": true
+  },
+  {
+   "n": 102,
+   "chave": "102-cap17-tutela-dos-interesses-individuais-di",
+   "titulo": "Tutela de interesses individuais, difusos e coletivos (arts. 208-224)",
+   "tem_artigo": true
+  },
+  {
+   "n": 103,
+   "chave": "103-cap17-recursos-arts-198-a-199-e",
+   "titulo": "Recursos no processo da infância (arts. 198 a 199-E)",
+   "tem_artigo": true
+  },
+  {
+   "n": 104,
+   "chave": "104-cap17-apuracao-de-irregularidades-em-entid",
+   "titulo": "Apuração de irregularidades em entidades de atendimento",
+   "tem_artigo": true
+  },
+  {
+   "n": 105,
+   "chave": "105-cap17-danos-causados-por-criancas-e-adoles",
+   "titulo": "Danos causados por crianças e adolescentes",
+   "tem_artigo": true
+  },
+  {
+   "n": 106,
+   "chave": "106-cap18-competencia-territorial-na-pratica",
+   "titulo": "Competência territorial na Justiça da Infância na prática",
+   "tem_artigo": true
+  },
+  {
+   "n": 107,
+   "chave": "107-cap18-vara-da-infancia-e-da-juventude-vara",
+   "titulo": "Vara da Infância e da Juventude ou Vara de Família",
+   "tem_artigo": true
+  },
+  {
+   "n": 108,
+   "chave": "108-cap18-justica-federal-tribunais-e-as-ressa",
+   "titulo": "Justiça Federal, tribunais e as ressalvas do art. 209",
+   "tem_artigo": true
+  },
+  {
+   "n": 109,
+   "chave": "109-cap18-juizados-e-lei-9-099-1995",
+   "titulo": "Juizados Especiais e Lei 9.099/1995 na infância",
+   "tem_artigo": true
+  },
+  {
+   "n": 110,
+   "chave": "110-cap18-prazos-e-recursos-no-processo-da-inf",
+   "titulo": "Prazos e recursos no processo da infância",
+   "tem_artigo": true
+  },
+  {
+   "n": 111,
+   "chave": "111-cap18-acoes-civis-publicas-tipicas",
+   "titulo": "Ações civis públicas típicas da infância",
+   "tem_artigo": true
+  },
+  {
+   "n": 112,
+   "chave": "112-cap19-como-o-titulo-vii-esta-organizado-e",
+   "titulo": "Título VII: crimes, infrações e disposições gerais (arts. 225 a 227-C)",
+   "tem_artigo": true
+  },
+  {
+   "n": 113,
+   "chave": "113-cap19-crimes-em-especie-arts-228-a-244-c",
+   "titulo": "Crimes em espécie do ECA (arts. 228 a 244-C)",
+   "tem_artigo": true
+  },
+  {
+   "n": 114,
+   "chave": "114-cap19-infracoes-administrativas-arts-245-a",
+   "titulo": "Infrações administrativas do ECA (arts. 245 a 258-C)",
+   "tem_artigo": true
+  },
+  {
+   "n": 115,
+   "chave": "115-cap19-lei-13-431-2017-a-vitima-e-a-testemu",
+   "titulo": "Lei 13.431/2017: a criança vítima ou testemunha de violência",
+   "tem_artigo": true
+  },
+  {
+   "n": 116,
+   "chave": "116-cap19-lei-henry-borel-lei-14-344-2022",
+   "titulo": "Lei Henry Borel (Lei 14.344/2022)",
+   "tem_artigo": true
+  },
+  {
+   "n": 117,
+   "chave": "117-cap20-o-mapa-dos-tipos-penais",
+   "titulo": "O mapa dos tipos penais: Código Penal e ECA",
+   "tem_artigo": true
+  },
+  {
+   "n": 118,
+   "chave": "118-cap20-estupro-de-vulneravel-cp-art-217-a",
+   "titulo": "Estupro de vulnerável (CP, art. 217-A)",
+   "tem_artigo": true
+  },
+  {
+   "n": 119,
+   "chave": "119-cap20-estupro-art-213-e-a-vitima-adolescen",
+   "titulo": "Estupro (CP, art. 213) e a vítima adolescente",
+   "tem_artigo": true
+  },
+  {
+   "n": 120,
+   "chave": "120-cap20-corrupcao-de-menores-sexual-satisfac",
+   "titulo": "Induzimento de menor e ato libidinoso (CP, arts. 218 a 218-C)",
+   "tem_artigo": true
+  },
+  {
+   "n": 121,
+   "chave": "121-cap20-crimes-sexuais-do-eca-leitura-em-cha",
+   "titulo": "Crimes sexuais do ECA sob a ótica penal (arts. 240 a 241-E)",
+   "tem_artigo": true
+  },
+  {
+   "n": 122,
+   "chave": "122-cap20-trafico-de-pessoas-e-exploracao-de-c",
+   "titulo": "Tráfico de pessoas e exploração de crianças e adolescentes",
+   "tem_artigo": true
+  },
+  {
+   "n": 123,
+   "chave": "123-cap20-concurso-entre-crimes-e-questoes-pra",
+   "titulo": "Concurso entre crimes e questões práticas",
+   "tem_artigo": true
+  },
+  {
+   "n": 124,
+   "chave": "124-cap21-o-problema-a-dupla-vitimizacao-e-bas",
+   "titulo": "A dupla vitimização e a base normativa da escuta protegida",
+   "tem_artigo": true
+  },
+  {
+   "n": 125,
+   "chave": "125-cap21-principios-e-direitos-e-quatro-conce",
+   "titulo": "Princípios e direitos da vítima e da testemunha e quatro conceitos",
+   "tem_artigo": true
+  },
+  {
+   "n": 126,
+   "chave": "126-cap21-escuta-especializada-a-entrevista-de",
+   "titulo": "Escuta especializada: a entrevista de cuidado",
+   "tem_artigo": true
+  },
+  {
+   "n": 127,
+   "chave": "127-cap21-depoimento-especial-o-passo-a-passo",
+   "titulo": "Depoimento especial: o passo a passo",
+   "tem_artigo": true
+  },
+  {
+   "n": 128,
+   "chave": "128-cap21-depoimento-especial-na-investigacao",
+   "titulo": "Depoimento especial na investigação policial e validade da prova",
+   "tem_artigo": true
+  },
+  {
+   "n": 129,
+   "chave": "129-cap21-escuta-protegida-fora-do-processo-pe",
+   "titulo": "Escuta protegida fora do processo penal, tecnologia e sigilo",
+   "tem_artigo": true
+  }
+ ]
+}
