@@ -47,19 +47,19 @@
    "n": 8,
    "chave": "008-cap02-prisao-disciplinar-e-o-habeas-corpus",
    "titulo": "Prisão disciplinar e habeas corpus (CF, art. 142, § 2º)",
-   "tem_artigo": true
+   "tem_artigo": false
   },
   {
    "n": 9,
    "chave": "009-cap02-independencia-e-comunicacao-das-esfe",
    "titulo": "Independência e comunicação das esferas do militar",
-   "tem_artigo": true
+   "tem_artigo": false
   },
   {
    "n": 10,
    "chave": "010-cap02-conselhos-de-justificacao-e-de-disci",
    "titulo": "Conselhos de justificação e de disciplina",
-   "tem_artigo": true
+   "tem_artigo": false
   },
   {
    "n": 11,
@@ -137,7 +137,7 @@
    "n": 23,
    "chave": "023-cap04-crimes-dolosos-contra-a-vida-os-1o-e",
    "titulo": "Crimes dolosos contra a vida: os §§ 1º e 2º do art. 9º",
-   "tem_artigo": true
+   "tem_artigo": false
   },
   {
    "n": 24,
@@ -173,7 +173,7 @@
    "n": 29,
    "chave": "029-cap05-tratados-e-controle-de-convencionali",
    "titulo": "Tratados e controle de convencionalidade",
-   "tem_artigo": true
+   "tem_artigo": false
   },
   {
    "n": 30,
