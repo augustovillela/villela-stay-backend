@@ -1,0 +1,1121 @@
+{
+ "total": 186,
+ "aulas": [
+  {
+   "n": 1,
+   "chave": "001-cap01-caso-de-abertura-um-flagrante-lido-e",
+   "titulo": "Um flagrante lido em camadas: o processo penal e suas épocas",
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "chave": "002-cap01-por-que-estudar-a-historia-do-proces",
+   "titulo": "Por que estudar a história do processo penal",
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "chave": "003-cap01-republica-e-a-unificacao-do-direito",
+   "titulo": "A República, a unificação processual e o CPP de 1941",
+   "tem_artigo": true
+  },
+  {
+   "n": 4,
+   "chave": "004-cap01-a-constituicao-de-1988-e-a-filtragem",
+   "titulo": "A Constituição de 1988 e a filtragem constitucional do CPP",
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "chave": "005-cap01-as-reformas-da-onda-topica-ao-pacote",
+   "titulo": "As reformas: da onda tópica ao pacote anticrime",
+   "tem_artigo": false
+  },
+  {
+   "n": 6,
+   "chave": "006-cap01-o-projeto-de-novo-codigo-de-processo",
+   "titulo": "O projeto de novo Código de Processo Penal e linha do tempo (esquema)",
+   "tem_artigo": false
+  },
+  {
+   "n": 7,
+   "chave": "007-cap01-decisoes-e-precedentes-essenciais-pa",
+   "titulo": "Decisões e precedentes essenciais para a história do processo penal",
+   "tem_artigo": false
+  },
+  {
+   "n": 8,
+   "chave": "008-cap02-caso-de-abertura-o-juiz-que-quis-aju",
+   "titulo": "O juiz que quis ajudar e o mapa do processo penal",
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "chave": "009-cap02-sistemas-processuais",
+   "titulo": "Sistemas processuais: inquisitivo, acusatório e misto",
+   "tem_artigo": true
+  },
+  {
+   "n": 10,
+   "chave": "010-cap02-principios-do-processo-penal",
+   "titulo": "Princípios do processo penal",
+   "tem_artigo": false
+  },
+  {
+   "n": 11,
+   "chave": "011-cap02-lei-processual-no-tempo-cpp-art-2o",
+   "titulo": "Lei processual no tempo (CPP, art. 2º)",
+   "tem_artigo": false
+  },
+  {
+   "n": 12,
+   "chave": "012-cap02-lei-processual-no-espaco-cpp-art-1o",
+   "titulo": "Lei processual no espaço e quanto às pessoas: imunidades",
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "chave": "013-cap02-o-juiz-das-garantias-cpp-arts-3o-b-a",
+   "titulo": "O juiz das garantias (CPP, arts. 3º-B a 3º-F)",
+   "tem_artigo": false
+  },
+  {
+   "n": 14,
+   "chave": "014-cap02-quem-faz-o-que-ministerio-publico-e",
+   "titulo": "Quem faz o quê: Ministério Público e polícias",
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "chave": "015-cap03-caso-de-abertura-duas-leis-um-preso",
+   "titulo": "Caso de abertura: duas leis, um preso e um relógio",
+   "tem_artigo": false
+  },
+  {
+   "n": 16,
+   "chave": "016-cap03-a-emenda-constitucional-142-2026-e-o",
+   "titulo": "A Emenda Constitucional 142/2026 e o processo penal",
+   "tem_artigo": false
+  },
+  {
+   "n": 17,
+   "chave": "017-cap03-o-controle-de-constitucionalidade-do",
+   "titulo": "O controle de constitucionalidade do CPP",
+   "tem_artigo": false
+  },
+  {
+   "n": 18,
+   "chave": "018-cap03-tratados-de-direitos-humanos-e-proce",
+   "titulo": "Tratados de direitos humanos e processo penal",
+   "tem_artigo": true
+  },
+  {
+   "n": 19,
+   "chave": "019-cap03-audiencia-de-custodia-do-tratado-a-l",
+   "titulo": "Audiência de custódia: do tratado à lei",
+   "tem_artigo": false
+  },
+  {
+   "n": 20,
+   "chave": "020-cap03-a-adpf-347-e-o-sistema-prisional",
+   "titulo": "A ADPF 347 e o sistema prisional",
+   "tem_artigo": true
+  },
+  {
+   "n": 21,
+   "chave": "021-cap03-cadeia-de-precedentes-vinculantes-e",
+   "titulo": "Cadeia de precedentes vinculantes e como citá-los",
+   "tem_artigo": false
+  },
+  {
+   "n": 22,
+   "chave": "022-cap04-caso-de-abertura-a-ligacao-anonima-e",
+   "titulo": "Caso de abertura: a ligação anônima e o inquérito que não fechava",
+   "tem_artigo": false
+  },
+  {
+   "n": 23,
+   "chave": "023-cap04-natureza-e-caracteristicas-do-inquer",
+   "titulo": "Natureza e características do inquérito policial",
+   "tem_artigo": true
+  },
+  {
+   "n": 24,
+   "chave": "024-cap04-instauracao-e-notitia-criminis",
+   "titulo": "Instauração do inquérito e notitia criminis",
+   "tem_artigo": true
+  },
+  {
+   "n": 25,
+   "chave": "025-cap04-diligencias-prazos-e-relatorio",
+   "titulo": "Diligências, prazos e relatório",
+   "tem_artigo": false
+  },
+  {
+   "n": 26,
+   "chave": "026-cap04-elementos-informativos-e-provas-e-in",
+   "titulo": "Elementos informativos, provas, indiciamento e controle interno",
+   "tem_artigo": true
+  },
+  {
+   "n": 27,
+   "chave": "027-cap04-acesso-da-defesa-ao-inquerito-e-inve",
+   "titulo": "Acesso da defesa ao inquérito e investigação pelo Ministério Público",
+   "tem_artigo": false
+  },
+  {
+   "n": 28,
+   "chave": "028-cap04-arquivamento-e-desarquivamento",
+   "titulo": "Arquivamento e desarquivamento",
+   "tem_artigo": false
+  },
+  {
+   "n": 29,
+   "chave": "029-cap04-identificacao-criminal-lei-12-037-20",
+   "titulo": "Identificação criminal (Lei 12.037/2009)",
+   "tem_artigo": true
+  },
+  {
+   "n": 30,
+   "chave": "030-cap05-caso-de-abertura-e-conceito-natureza",
+   "titulo": "Conceito, natureza e condições da ação penal: o caso de Helena",
+   "tem_artigo": true
+  },
+  {
+   "n": 31,
+   "chave": "031-cap05-principios-da-acao-penal",
+   "titulo": "Princípios da ação penal",
+   "tem_artigo": true
+  },
+  {
+   "n": 32,
+   "chave": "032-cap05-especies-de-acao-penal",
+   "titulo": "Espécies de ação penal",
+   "tem_artigo": false
+  },
+  {
+   "n": 33,
+   "chave": "033-cap05-denuncia-e-queixa",
+   "titulo": "Denúncia e queixa: requisitos do art. 41",
+   "tem_artigo": true
+  },
+  {
+   "n": 34,
+   "chave": "034-cap05-legitimidade-na-acao-privada-e-a-aca",
+   "titulo": "Legitimidade na ação privada e a ação subsidiária",
+   "tem_artigo": true
+  },
+  {
+   "n": 35,
+   "chave": "035-cap05-extincao-da-punibilidade-nas-acoes-d",
+   "titulo": "Extinção da punibilidade nas ações de iniciativa do ofendido",
+   "tem_artigo": false
+  },
+  {
+   "n": 36,
+   "chave": "036-cap05-arquivamento-art-28-em-sintese-e-aco",
+   "titulo": "Arquivamento (art. 28) em síntese e acordo de não persecução penal (art. 28-A)",
+   "tem_artigo": false
+  },
+  {
+   "n": 37,
+   "chave": "037-cap05-acao-civil-ex-delicto",
+   "titulo": "Ação civil ex delicto",
+   "tem_artigo": true
+  },
+  {
+   "n": 38,
+   "chave": "038-cap06-caso-de-abertura-e-fundamentos-da-ob",
+   "titulo": "Da obrigatoriedade à negociação: o caso de Beatriz",
+   "tem_artigo": true
+  },
+  {
+   "n": 39,
+   "chave": "039-cap06-composicao-civil-dos-danos-lei-9-099",
+   "titulo": "Composição civil dos danos (Lei 9.099/1995, art. 74)",
+   "tem_artigo": true
+  },
+  {
+   "n": 40,
+   "chave": "040-cap06-suspensao-condicional-do-processo-le",
+   "titulo": "Suspensão condicional do processo (Lei 9.099/1995, art. 89)",
+   "tem_artigo": true
+  },
+  {
+   "n": 41,
+   "chave": "041-cap06-acordo-de-nao-persecucao-penal-cpp-a",
+   "titulo": "ANPP (CPP, art. 28-A) e colaboração premiada (Lei 12.850/2013)",
+   "tem_artigo": true
+  },
+  {
+   "n": 42,
+   "chave": "042-cap06-acordos-extrapenais-que-gravitam-em",
+   "titulo": "Acordos extrapenais que gravitam em torno do crime",
+   "tem_artigo": true
+  },
+  {
+   "n": 43,
+   "chave": "043-cap06-justica-restaurativa-e-fluxo-de-deci",
+   "titulo": "Justiça restaurativa e o fluxo de decisão: qual acordo cabe?",
+   "tem_artigo": true
+  },
+  {
+   "n": 44,
+   "chave": "044-cap07-caso-de-abertura-e-jurisdicao-compet",
+   "titulo": "Jurisdição, competência e a ordem do raciocínio: o caso de Otávio",
+   "tem_artigo": true
+  },
+  {
+   "n": 45,
+   "chave": "045-cap07-qual-justica",
+   "titulo": "Qual justiça?",
+   "tem_artigo": false
+  },
+  {
+   "n": 46,
+   "chave": "046-cap07-qual-foro-o-lugar-da-infracao",
+   "titulo": "Qual foro: o lugar da infração (CPP, art. 70)",
+   "tem_artigo": true
+  },
+  {
+   "n": 47,
+   "chave": "047-cap07-natureza-da-infracao-distribuicao-e",
+   "titulo": "Natureza da infração, distribuição e prevenção",
+   "tem_artigo": true
+  },
+  {
+   "n": 48,
+   "chave": "048-cap07-conexao-e-continencia",
+   "titulo": "Conexão e continência",
+   "tem_artigo": false
+  },
+  {
+   "n": 49,
+   "chave": "049-cap07-conflito-de-competencia",
+   "titulo": "Conflito de competência",
+   "tem_artigo": true
+  },
+  {
+   "n": 50,
+   "chave": "050-cap08-caso-de-abertura-e-natureza-do-foro",
+   "titulo": "Caso de abertura e natureza do foro por prerrogativa de função",
+   "tem_artigo": false
+  },
+  {
+   "n": 51,
+   "chave": "051-cap08-o-mapa-constitucional",
+   "titulo": "O mapa constitucional",
+   "tem_artigo": false
+  },
+  {
+   "n": 52,
+   "chave": "052-cap08-alcance-temporal-e-material-do-foro",
+   "titulo": "Alcance temporal e material do foro",
+   "tem_artigo": false
+  },
+  {
+   "n": 53,
+   "chave": "053-cap08-os-arts-85-a-87-do-cpp-e-acao-penal",
+   "titulo": "Os arts. 85 a 87 do CPP e a ação penal originária",
+   "tem_artigo": true
+  },
+  {
+   "n": 54,
+   "chave": "054-cap08-justica-federal-competencia-criminal",
+   "titulo": "Justiça Federal: competência criminal (CF, art. 109)",
+   "tem_artigo": false
+  },
+  {
+   "n": 55,
+   "chave": "055-cap08-cooperacao-jurisdicional-com-o-exter",
+   "titulo": "Cooperação jurisdicional com o exterior (síntese)",
+   "tem_artigo": false
+  },
+  {
+   "n": 56,
+   "chave": "056-cap09-caso-de-abertura-e-panorama-incident",
+   "titulo": "Questões e processos incidentes: o caso da bigamia",
+   "tem_artigo": true
+  },
+  {
+   "n": 57,
+   "chave": "057-cap09-questoes-prejudiciais-arts-92-a-94",
+   "titulo": "Questões prejudiciais (arts. 92 a 94)",
+   "tem_artigo": true
+  },
+  {
+   "n": 58,
+   "chave": "058-cap09-as-excecoes-arts-95-a-111",
+   "titulo": "As exceções no processo penal (arts. 95 a 111)",
+   "tem_artigo": true
+  },
+  {
+   "n": 59,
+   "chave": "059-cap09-incompatibilidades-e-impedimentos-ar",
+   "titulo": "Incompatibilidades, impedimentos e conflito de jurisdição",
+   "tem_artigo": true
+  },
+  {
+   "n": 60,
+   "chave": "060-cap09-restituicao-de-coisas-apreendidas-ar",
+   "titulo": "Restituição de coisas apreendidas (arts. 118 a 124-A)",
+   "tem_artigo": true
+  },
+  {
+   "n": 61,
+   "chave": "061-cap09-medidas-assecuratorias-arts-125-a-14",
+   "titulo": "Medidas assecuratórias (arts. 125 a 144-A)",
+   "tem_artigo": true
+  },
+  {
+   "n": 62,
+   "chave": "062-cap09-incidente-de-falsidade-documental-ar",
+   "titulo": "Incidente de falsidade documental (arts. 145 a 148)",
+   "tem_artigo": true
+  },
+  {
+   "n": 63,
+   "chave": "063-cap09-incidente-de-insanidade-mental-arts",
+   "titulo": "Incidente de insanidade mental (arts. 149 a 154)",
+   "tem_artigo": false
+  },
+  {
+   "n": 64,
+   "chave": "064-cap10-caso-de-abertura-e-visao-geral-dos-s",
+   "titulo": "Visão geral dos sujeitos do processo: o caso de Helena",
+   "tem_artigo": true
+  },
+  {
+   "n": 65,
+   "chave": "065-cap10-o-juiz",
+   "titulo": "O juiz no processo penal",
+   "tem_artigo": true
+  },
+  {
+   "n": 66,
+   "chave": "066-cap10-o-ministerio-publico",
+   "titulo": "O Ministério Público no processo penal",
+   "tem_artigo": true
+  },
+  {
+   "n": 67,
+   "chave": "067-cap10-o-acusado",
+   "titulo": "O acusado como sujeito de direitos",
+   "tem_artigo": true
+  },
+  {
+   "n": 68,
+   "chave": "068-cap10-o-defensor",
+   "titulo": "O defensor e a defesa técnica obrigatória",
+   "tem_artigo": true
+  },
+  {
+   "n": 69,
+   "chave": "069-cap10-o-assistente-de-acusacao",
+   "titulo": "O assistente de acusação",
+   "tem_artigo": true
+  },
+  {
+   "n": 70,
+   "chave": "070-cap10-auxiliares-da-justica-serventuarios",
+   "titulo": "Auxiliares da justiça: serventuários, peritos e intérpretes",
+   "tem_artigo": true
+  },
+  {
+   "n": 71,
+   "chave": "071-cap10-protecao-a-vitimas-e-testemunhas-e-r",
+   "titulo": "Proteção a vítimas e testemunhas e réu colaborador (Lei 9.807/1999)",
+   "tem_artigo": true
+  },
+  {
+   "n": 72,
+   "chave": "072-cap10-ato-infracional-e-o-adolescente-sint",
+   "titulo": "Ato infracional e o adolescente (síntese)",
+   "tem_artigo": true
+  },
+  {
+   "n": 73,
+   "chave": "073-cap11-caso-de-abertura-e-atos-processuais",
+   "titulo": "Atos processuais: noções gerais e o caso de Valdir",
+   "tem_artigo": true
+  },
+  {
+   "n": 74,
+   "chave": "074-cap11-comunicacao-dos-atos-citacao-intimac",
+   "titulo": "Comunicação dos atos: citação, intimação e notificação",
+   "tem_artigo": true
+  },
+  {
+   "n": 75,
+   "chave": "075-cap11-citacao-com-hora-certa-e-citacao-por",
+   "titulo": "Citação com hora certa e citação por edital",
+   "tem_artigo": true
+  },
+  {
+   "n": 76,
+   "chave": "076-cap11-revelia-art-367-e-intimacoes-arts-37",
+   "titulo": "Revelia (art. 367) e intimações (arts. 370 a 372)",
+   "tem_artigo": true
+  },
+  {
+   "n": 77,
+   "chave": "077-cap11-cartas-rogatorias-e-atos-de-cooperac",
+   "titulo": "Cartas rogatórias e atos de cooperação (arts. 784 a 790)",
+   "tem_artigo": false
+  },
+  {
+   "n": 78,
+   "chave": "078-cap11-prazos-arts-798-a-802",
+   "titulo": "Prazos no processo penal (arts. 798 a 802)",
+   "tem_artigo": true
+  },
+  {
+   "n": 79,
+   "chave": "079-cap11-mapa-do-capitulo",
+   "titulo": "Mapa do capítulo",
+   "tem_artigo": false
+  },
+  {
+   "n": 80,
+   "chave": "080-cap12-caso-de-abertura-e-conceito-objeto-e",
+   "titulo": "Conceito, objeto e finalidade da prova: o caso de Daniela",
+   "tem_artigo": true
+  },
+  {
+   "n": 81,
+   "chave": "081-cap12-prova-e-elemento-informativo-art-155",
+   "titulo": "Prova e elemento informativo (art. 155)",
+   "tem_artigo": true
+  },
+  {
+   "n": 82,
+   "chave": "082-cap12-principios-da-prova-penal-e-onus-da",
+   "titulo": "Princípios da prova penal, ônus da prova e iniciativa do juiz",
+   "tem_artigo": true
+  },
+  {
+   "n": 83,
+   "chave": "083-cap12-sistemas-de-apreciacao-da-prova-e-pa",
+   "titulo": "Sistemas de apreciação da prova e provas ilícitas (art. 157)",
+   "tem_artigo": true
+  },
+  {
+   "n": 84,
+   "chave": "084-cap12-exame-de-corpo-de-delito-art-158-e-c",
+   "titulo": "Exame de corpo de delito (art. 158) e cadeia de custódia",
+   "tem_artigo": true
+  },
+  {
+   "n": 85,
+   "chave": "085-cap12-mapa-do-capitulo",
+   "titulo": "Mapa da teoria geral da prova e da cadeia de custódia",
+   "tem_artigo": true
+  },
+  {
+   "n": 86,
+   "chave": "086-cap13-caso-de-abertura-e-mapa-do-capitulo",
+   "titulo": "Corpo de delito e perícias: o caso de Aline",
+   "tem_artigo": true
+  },
+  {
+   "n": 87,
+   "chave": "087-cap13-exame-de-corpo-de-delito-e-pericias",
+   "titulo": "Exame de corpo de delito e perícias",
+   "tem_artigo": true
+  },
+  {
+   "n": 88,
+   "chave": "088-cap13-interrogatorio-do-acusado-arts-185-a",
+   "titulo": "Interrogatório do acusado (arts. 185 a 196)",
+   "tem_artigo": true
+  },
+  {
+   "n": 89,
+   "chave": "089-cap13-confissao-arts-197-a-200",
+   "titulo": "Confissão (arts. 197 a 200)",
+   "tem_artigo": false
+  },
+  {
+   "n": 90,
+   "chave": "090-cap13-declaracoes-do-ofendido-art-201",
+   "titulo": "Declarações do ofendido (art. 201)",
+   "tem_artigo": true
+  },
+  {
+   "n": 91,
+   "chave": "091-cap13-testemunhas-arts-202-a-225",
+   "titulo": "Testemunhas (arts. 202 a 225)",
+   "tem_artigo": true
+  },
+  {
+   "n": 92,
+   "chave": "092-cap13-abuso-de-autoridade-e-a-colheita-da",
+   "titulo": "Abuso de autoridade e a colheita da prova",
+   "tem_artigo": true
+  },
+  {
+   "n": 93,
+   "chave": "093-cap14-caso-de-abertura-e-meio-de-prova-e-m",
+   "titulo": "Meio de prova e meio de obtenção de prova: o reconhecimento",
+   "tem_artigo": true
+  },
+  {
+   "n": 94,
+   "chave": "094-cap14-reconhecimento-de-pessoas-e-coisas-a",
+   "titulo": "Reconhecimento de pessoas e coisas (arts. 226 a 228)",
+   "tem_artigo": false
+  },
+  {
+   "n": 95,
+   "chave": "095-cap14-acareacao-arts-229-e-230-e-documento",
+   "titulo": "Acareação (arts. 229 e 230) e documentos (arts. 231 a 238)",
+   "tem_artigo": true
+  },
+  {
+   "n": 96,
+   "chave": "096-cap14-indicios-art-239-e-busca-e-apreensao",
+   "titulo": "Indícios (art. 239) e busca e apreensão (arts. 240 a 250)",
+   "tem_artigo": true
+  },
+  {
+   "n": 97,
+   "chave": "097-cap14-interceptacao-das-comunicacoes-telef",
+   "titulo": "Interceptação das comunicações telefônicas (Lei 9.296/1996)",
+   "tem_artigo": true
+  },
+  {
+   "n": 98,
+   "chave": "098-cap14-colaboracao-premiada-lei-12-850-2013",
+   "titulo": "Colaboração premiada (Lei 12.850/2013)",
+   "tem_artigo": true
+  },
+  {
+   "n": 99,
+   "chave": "099-cap15-caso-de-abertura-e-o-que-e-prova-dig",
+   "titulo": "O que é prova digital: o caso do celular desbloqueado",
+   "tem_artigo": true
+  },
+  {
+   "n": 100,
+   "chave": "100-cap15-classificacao-dos-dados-e-grau-de-pr",
+   "titulo": "Classificação dos dados e grau de proteção",
+   "tem_artigo": true
+  },
+  {
+   "n": 101,
+   "chave": "101-cap15-guarda-preservacao-e-requisicao-de-r",
+   "titulo": "Guarda, preservação e requisição de registros",
+   "tem_artigo": true
+  },
+  {
+   "n": 102,
+   "chave": "102-cap15-quebra-de-sigilo-telematico-e-dados",
+   "titulo": "Quebra de sigilo telemático e dados de localização",
+   "tem_artigo": true
+  },
+  {
+   "n": 103,
+   "chave": "103-cap15-dispositivos-eletronicos-apreensao-e",
+   "titulo": "Dispositivos eletrônicos: apreensão e acesso",
+   "tem_artigo": true
+  },
+  {
+   "n": 104,
+   "chave": "104-cap15-cadeia-de-custodia-do-vestigio-digit",
+   "titulo": "Cadeia de custódia do vestígio digital",
+   "tem_artigo": true
+  },
+  {
+   "n": 105,
+   "chave": "105-cap15-meios-especiais-de-investigacao",
+   "titulo": "Meios especiais de investigação",
+   "tem_artigo": true
+  },
+  {
+   "n": 106,
+   "chave": "106-cap15-dados-financeiros-e-relatorios-de-in",
+   "titulo": "Dados financeiros e relatórios de inteligência (RIF e COAF)",
+   "tem_artigo": true
+  },
+  {
+   "n": 107,
+   "chave": "107-cap16-caso-de-abertura-e-visao-geral",
+   "titulo": "Prisão em flagrante e o caso de Caio: visão geral",
+   "tem_artigo": true
+  },
+  {
+   "n": 108,
+   "chave": "108-cap16-a-regra-do-art-283-e-mandado-de-pris",
+   "titulo": "A regra do art. 283 e o mandado de prisão",
+   "tem_artigo": true
+  },
+  {
+   "n": 109,
+   "chave": "109-cap16-prisao-em-flagrante",
+   "titulo": "Prisão em flagrante",
+   "tem_artigo": true
+  },
+  {
+   "n": 110,
+   "chave": "110-cap16-audiencia-de-custodia-art-310",
+   "titulo": "Audiência de custódia (art. 310)",
+   "tem_artigo": false
+  },
+  {
+   "n": 111,
+   "chave": "111-cap16-abuso-de-autoridade-na-prisao-lei-13",
+   "titulo": "Abuso de autoridade na prisão (Lei 13.869/2019)",
+   "tem_artigo": true
+  },
+  {
+   "n": 112,
+   "chave": "112-cap17-caso-de-abertura-e-o-quadro-legal-e",
+   "titulo": "Caso de abertura e o quadro legal e as reformas",
+   "tem_artigo": false
+  },
+  {
+   "n": 113,
+   "chave": "113-cap17-teoria-geral-das-cautelares-pessoais",
+   "titulo": "Teoria geral das cautelares pessoais",
+   "tem_artigo": false
+  },
+  {
+   "n": 114,
+   "chave": "114-cap17-o-art-282-criterios-e-procedimento",
+   "titulo": "O art. 282: critérios e procedimento",
+   "tem_artigo": false
+  },
+  {
+   "n": 115,
+   "chave": "115-cap17-prisao-preventiva-legitimidade-e-mom",
+   "titulo": "Prisão preventiva: legitimidade e momento e pressupostos e fundamentos (art. 312)",
+   "tem_artigo": false
+  },
+  {
+   "n": 116,
+   "chave": "116-cap17-admissibilidade-as-hipoteses-do-art",
+   "titulo": "Admissibilidade: as hipóteses do art. 313 e suas vedações",
+   "tem_artigo": false
+  },
+  {
+   "n": 117,
+   "chave": "117-cap17-fundamentacao-art-315-e-revisao-peri",
+   "titulo": "Fundamentação (art. 315) e revisão periódica (art. 316)",
+   "tem_artigo": false
+  },
+  {
+   "n": 118,
+   "chave": "118-cap17-prisao-domiciliar-arts-317-a-318-b",
+   "titulo": "Prisão domiciliar (arts. 317 a 318-B)",
+   "tem_artigo": true
+  },
+  {
+   "n": 119,
+   "chave": "119-cap17-as-medidas-cautelares-diversas-da-pr",
+   "titulo": "As medidas cautelares diversas da prisão (arts. 319 e 320)",
+   "tem_artigo": true
+  },
+  {
+   "n": 120,
+   "chave": "120-cap17-recursos-e-remedios",
+   "titulo": "Recursos e remédios",
+   "tem_artigo": false
+  },
+  {
+   "n": 121,
+   "chave": "121-cap18-caso-de-abertura-e-onde-este-capitul",
+   "titulo": "Fiança: o caso da extorsão mediante sequestro",
+   "tem_artigo": true
+  },
+  {
+   "n": 122,
+   "chave": "122-cap18-prisao-temporaria-lei-7-960-1989",
+   "titulo": "Prisão temporária (Lei 7.960/1989)",
+   "tem_artigo": false
+  },
+  {
+   "n": 123,
+   "chave": "123-cap18-liberdade-provisoria",
+   "titulo": "Liberdade provisória",
+   "tem_artigo": true
+  },
+  {
+   "n": 124,
+   "chave": "124-cap18-fianca-quem-concede-quando-nao-cabe",
+   "titulo": "Fiança: quem concede, quando não cabe e quanto vale",
+   "tem_artigo": false
+  },
+  {
+   "n": 125,
+   "chave": "125-cap18-obrigacoes-reforco-cassacao-e-quebra",
+   "titulo": "Fiança: obrigações, reforço, cassação e quebramento",
+   "tem_artigo": true
+  },
+  {
+   "n": 126,
+   "chave": "126-cap18-recursos-e-remedios",
+   "titulo": "Recursos e remédios",
+   "tem_artigo": false
+  },
+  {
+   "n": 127,
+   "chave": "127-cap19-caso-de-abertura-e-panorama-do-proce",
+   "titulo": "Panorama do procedimento ordinário: o caso de Rogério",
+   "tem_artigo": true
+  },
+  {
+   "n": 128,
+   "chave": "128-cap19-a-escolha-do-rito-art-394",
+   "titulo": "A escolha do rito (art. 394)",
+   "tem_artigo": true
+  },
+  {
+   "n": 129,
+   "chave": "129-cap19-antes-da-denuncia-a-ponte-com-o-juiz",
+   "titulo": "Antes da denúncia: juiz das garantias e ANPP",
+   "tem_artigo": true
+  },
+  {
+   "n": 130,
+   "chave": "130-cap19-a-resposta-a-acusacao-arts-396-e-396",
+   "titulo": "A resposta à acusação (arts. 396 e 396-A)",
+   "tem_artigo": true
+  },
+  {
+   "n": 131,
+   "chave": "131-cap19-absolvicao-sumaria-art-397",
+   "titulo": "Absolvição sumária (art. 397)",
+   "tem_artigo": true
+  },
+  {
+   "n": 132,
+   "chave": "132-cap19-a-audiencia-una-de-instrucao-e-julga",
+   "titulo": "A audiência una de instrução e julgamento (arts. 399 a 405)",
+   "tem_artigo": false
+  },
+  {
+   "n": 133,
+   "chave": "133-cap19-o-procedimento-sumario-arts-531-a-53",
+   "titulo": "O procedimento sumário (arts. 531 a 538) e nulidades frequentes no rito",
+   "tem_artigo": false
+  },
+  {
+   "n": 134,
+   "chave": "134-cap20-caso-de-abertura-e-atos-do-juiz-e-de",
+   "titulo": "Atos do juiz e dever de fundamentar: o caso de Camila",
+   "tem_artigo": true
+  },
+  {
+   "n": 135,
+   "chave": "135-cap20-requisitos-publicacao-e-intimacao-da",
+   "titulo": "Requisitos, publicação e intimação da sentença",
+   "tem_artigo": true
+  },
+  {
+   "n": 136,
+   "chave": "136-cap20-o-principio-da-correlacao",
+   "titulo": "O princípio da correlação entre acusação e sentença",
+   "tem_artigo": true
+  },
+  {
+   "n": 137,
+   "chave": "137-cap20-sentenca-absolutoria-art-386",
+   "titulo": "Sentença absolutória (art. 386)",
+   "tem_artigo": true
+  },
+  {
+   "n": 138,
+   "chave": "138-cap20-sentenca-condenatoria-art-387",
+   "titulo": "Sentença condenatória (art. 387)",
+   "tem_artigo": true
+  },
+  {
+   "n": 139,
+   "chave": "139-cap20-coisa-julgada-litispendencia-e-ne-bi",
+   "titulo": "Coisa julgada, litispendência e ne bis in idem",
+   "tem_artigo": true
+  },
+  {
+   "n": 140,
+   "chave": "140-cap20-nulidades-no-processo-penal",
+   "titulo": "Nulidades no processo penal",
+   "tem_artigo": true
+  },
+  {
+   "n": 141,
+   "chave": "141-cap21-caso-de-abertura-situacao-problema-e",
+   "titulo": "Caso de abertura (situação-problema) e fundamento constitucional e princípios",
+   "tem_artigo": false
+  },
+  {
+   "n": 142,
+   "chave": "142-cap21-a-primeira-fase-do-recebimento-da-de",
+   "titulo": "Júri: a primeira fase, da denúncia à decisão",
+   "tem_artigo": true
+  },
+  {
+   "n": 143,
+   "chave": "143-cap21-as-quatro-decisoes-da-primeira-fase",
+   "titulo": "As quatro decisões da primeira fase do júri",
+   "tem_artigo": true
+  },
+  {
+   "n": 144,
+   "chave": "144-cap21-preparacao-do-plenario",
+   "titulo": "Júri: preparação do plenário",
+   "tem_artigo": true
+  },
+  {
+   "n": 145,
+   "chave": "145-cap21-o-plenario",
+   "titulo": "O plenário do Tribunal do Júri",
+   "tem_artigo": true
+  },
+  {
+   "n": 146,
+   "chave": "146-cap21-quesitacao-e-votacao",
+   "titulo": "Quesitação e votação no júri",
+   "tem_artigo": true
+  },
+  {
+   "n": 147,
+   "chave": "147-cap21-a-sentenca-do-juiz-presidente-art-49",
+   "titulo": "A sentença do juiz presidente (art. 492)",
+   "tem_artigo": false
+  },
+  {
+   "n": 148,
+   "chave": "148-cap21-recursos-contra-decisoes-do-juri",
+   "titulo": "Recursos contra decisões do júri",
+   "tem_artigo": true
+  },
+  {
+   "n": 149,
+   "chave": "149-cap22-caso-de-abertura-e-juizados-especiai",
+   "titulo": "Juizados Especiais Criminais (Lei 9.099/1995): o caso de Larissa",
+   "tem_artigo": true
+  },
+  {
+   "n": 150,
+   "chave": "150-cap22-fase-preliminar",
+   "titulo": "Fase preliminar",
+   "tem_artigo": false
+  },
+  {
+   "n": 151,
+   "chave": "151-cap22-procedimento-sumarissimo",
+   "titulo": "Procedimento sumaríssimo",
+   "tem_artigo": true
+  },
+  {
+   "n": 152,
+   "chave": "152-cap22-suspensao-condicional-do-processo-ar",
+   "titulo": "Suspensão condicional do processo (art. 89)",
+   "tem_artigo": true
+  },
+  {
+   "n": 153,
+   "chave": "153-cap22-procedimentos-especiais-do-cpp",
+   "titulo": "Procedimentos especiais do CPP",
+   "tem_artigo": true
+  },
+  {
+   "n": 154,
+   "chave": "154-cap22-lei-de-drogas-procedimento-lei-11-34",
+   "titulo": "Lei de Drogas: procedimento (Lei 11.343/2006, arts. 48 a 59)",
+   "tem_artigo": false
+  },
+  {
+   "n": 155,
+   "chave": "155-cap22-violencia-domestica-e-lei-maria-da-p",
+   "titulo": "Violência doméstica e Lei Maria da Penha (Lei 11.340/2006)",
+   "tem_artigo": false
+  },
+  {
+   "n": 156,
+   "chave": "156-cap22-mapa-do-capitulo",
+   "titulo": "Mapa do capítulo: juizados especiais criminais",
+   "tem_artigo": true
+  },
+  {
+   "n": 157,
+   "chave": "157-cap23-caso-de-abertura-e-panorama-como-ler",
+   "titulo": "Procedimentos extravagantes: o caso da fraude em licitações",
+   "tem_artigo": true
+  },
+  {
+   "n": 158,
+   "chave": "158-cap23-organizacoes-criminosas-lei-12-850-2",
+   "titulo": "Organizações criminosas: Lei 12.850/2013",
+   "tem_artigo": false
+  },
+  {
+   "n": 159,
+   "chave": "159-cap23-lavagem-de-dinheiro-lei-9-613-1998",
+   "titulo": "Lavagem de dinheiro: Lei 9.613/1998",
+   "tem_artigo": true
+  },
+  {
+   "n": 160,
+   "chave": "160-cap23-crimes-hediondos-tortura-e-equiparad",
+   "titulo": "Crimes hediondos, tortura e equiparados",
+   "tem_artigo": true
+  },
+  {
+   "n": 161,
+   "chave": "161-cap23-criancas-e-adolescentes-vitimas-e-te",
+   "titulo": "Crianças e adolescentes vítimas e testemunhas de violência",
+   "tem_artigo": true
+  },
+  {
+   "n": 162,
+   "chave": "162-cap23-ato-infracional-e-procedimento-do-ec",
+   "titulo": "Ato infracional e procedimento do ECA (arts. 171 a 190)",
+   "tem_artigo": true
+  },
+  {
+   "n": 163,
+   "chave": "163-cap23-crimes-de-transito-lei-9-503-1997-ar",
+   "titulo": "Crimes de trânsito (Lei 9.503/1997, arts. 291 a 312-B)",
+   "tem_artigo": true
+  },
+  {
+   "n": 164,
+   "chave": "164-cap23-crimes-falimentares-lei-11-101-2005",
+   "titulo": "Crimes falimentares (Lei 11.101/2005, arts. 168 a 188)",
+   "tem_artigo": true
+  },
+  {
+   "n": 165,
+   "chave": "165-cap23-crimes-ambientais-lei-9-605-1998",
+   "titulo": "Crimes ambientais (Lei 9.605/1998)",
+   "tem_artigo": true
+  },
+  {
+   "n": 166,
+   "chave": "166-cap24-caso-de-abertura-e-teoria-geral-dos",
+   "titulo": "Caso de abertura e teoria geral dos recursos penais",
+   "tem_artigo": false
+  },
+  {
+   "n": 167,
+   "chave": "167-cap24-recurso-em-sentido-estrito-arts-581",
+   "titulo": "Recurso em sentido estrito (arts. 581 a 592)",
+   "tem_artigo": false
+  },
+  {
+   "n": 168,
+   "chave": "168-cap24-apelacao-arts-593-a-603",
+   "titulo": "Apelação (arts. 593 a 603)",
+   "tem_artigo": false
+  },
+  {
+   "n": 169,
+   "chave": "169-cap24-embargos-carta-testemunhavel-e-agrav",
+   "titulo": "Embargos, carta testemunhável e agravo em execução",
+   "tem_artigo": true
+  },
+  {
+   "n": 170,
+   "chave": "170-cap24-habeas-corpus-arts-647-a-667-cf-art",
+   "titulo": "Habeas corpus (arts. 647 a 667; CF, art. 5º, LXVIII)",
+   "tem_artigo": true
+  },
+  {
+   "n": 171,
+   "chave": "171-cap24-revisao-criminal-arts-621-a-631",
+   "titulo": "Revisão criminal (arts. 621 a 631)",
+   "tem_artigo": true
+  },
+  {
+   "n": 172,
+   "chave": "172-cap24-mandado-de-seguranca-reclamacao-e-co",
+   "titulo": "Mandado de segurança, reclamação e correição parcial",
+   "tem_artigo": true
+  },
+  {
+   "n": 173,
+   "chave": "173-cap25-caso-de-abertura-e-o-mapa-dos-acesso",
+   "titulo": "O mapa dos acessos aos tribunais superiores: o caso de Helena",
+   "tem_artigo": true
+  },
+  {
+   "n": 174,
+   "chave": "174-cap25-pressupostos-especificos-do-re-e-do",
+   "titulo": "Pressupostos específicos do RE e do REsp",
+   "tem_artigo": true
+  },
+  {
+   "n": 175,
+   "chave": "175-cap25-o-que-nao-se-discute-reexame-de-prov",
+   "titulo": "O que não se discute: reexame de prova e matéria fática",
+   "tem_artigo": true
+  },
+  {
+   "n": 176,
+   "chave": "176-cap25-repercussao-geral-e-relevancia-da-qu",
+   "titulo": "Repercussão geral e relevância da questão federal",
+   "tem_artigo": false
+  },
+  {
+   "n": 177,
+   "chave": "177-cap25-processamento-interposicao-admissibi",
+   "titulo": "Processamento: interposição, admissibilidade e efeitos",
+   "tem_artigo": false
+  },
+  {
+   "n": 178,
+   "chave": "178-cap25-agravo-agravo-interno-embargos-de-de",
+   "titulo": "Agravo, agravo interno, embargos de declaração e embargos de divergência",
+   "tem_artigo": false
+  },
+  {
+   "n": 179,
+   "chave": "179-cap25-recurso-ordinario-constitucional-em",
+   "titulo": "Recurso ordinário constitucional em habeas corpus",
+   "tem_artigo": true
+  },
+  {
+   "n": 180,
+   "chave": "180-cap25-prazos-preparo-e-outros-pontos-prati",
+   "titulo": "Prazos, preparo e outros pontos práticos",
+   "tem_artigo": false
+  },
+  {
+   "n": 181,
+   "chave": "181-cap26-caso-de-abertura-e-execucao-penal-ob",
+   "titulo": "Execução penal: objeto, natureza e princípios: o caso de Marcos",
+   "tem_artigo": true
+  },
+  {
+   "n": 182,
+   "chave": "182-cap26-guia-de-recolhimento-soma-e-unificac",
+   "titulo": "Guia de recolhimento, soma e unificação e progressão e regressão de regime",
+   "tem_artigo": false
+  },
+  {
+   "n": 183,
+   "chave": "183-cap26-saidas-e-remicao",
+   "titulo": "Saídas e remição",
+   "tem_artigo": true
+  },
+  {
+   "n": 184,
+   "chave": "184-cap26-livramento-condicional-e-multa-medid",
+   "titulo": "Livramento condicional, multa, medida de segurança e conversões",
+   "tem_artigo": true
+  },
+  {
+   "n": 185,
+   "chave": "185-cap26-presidios-federais-rdd-e-as-leis-de",
+   "titulo": "Presídios federais, RDD e as leis de 2026",
+   "tem_artigo": false
+  },
+  {
+   "n": 186,
+   "chave": "186-cap26-cooperacao-internacional-em-materia",
+   "titulo": "Cooperação internacional em matéria penal",
+   "tem_artigo": false
+  }
+ ]
+}
