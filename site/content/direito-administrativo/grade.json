@@ -1,0 +1,1481 @@
+{
+ "total": 246,
+ "aulas": [
+  {
+   "n": 1,
+   "chave": "001-cap01-caso-de-abertura-e-por-que-estudar-a",
+   "titulo": "Por que estudar a história do Direito Administrativo",
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "chave": "002-cap01-as-revolucoes-liberais-e-o-estado-de",
+   "titulo": "Revoluções liberais, Estado de direito e origem do ramo",
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "chave": "003-cap01-o-direito-administrativo-brasileiro",
+   "titulo": "O Direito Administrativo no Brasil: do Império à República",
+   "tem_artigo": true
+  },
+  {
+   "n": 4,
+   "chave": "004-cap01-estado-social-e-crescimento-da-admin",
+   "titulo": "Estado social, crise do Estado e reforma gerencial",
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "chave": "005-cap01-o-estado-regulador-e-a-administracao",
+   "titulo": "Estado regulador e Administração consensual",
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "chave": "006-cap01-seguranca-juridica-e-consequencialis",
+   "titulo": "Segurança jurídica, consequencialismo e governo digital",
+   "tem_artigo": true
+  },
+  {
+   "n": 7,
+   "chave": "007-cap01-doutrina-divergente-caixa-e-glossari",
+   "titulo": "Existe Direito Administrativo antes da França? Doutrina e glossário",
+   "tem_artigo": true
+  },
+  {
+   "n": 8,
+   "chave": "008-cap02-caso-de-abertura-e-conceito-objeto-e",
+   "titulo": "Conceito, objeto e função administrativa",
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "chave": "009-cap02-sistemas-administrativos-e-regime-ju",
+   "titulo": "Sistemas administrativos e regime jurídico-administrativo",
+   "tem_artigo": false
+  },
+  {
+   "n": 10,
+   "chave": "010-cap02-principios-expressos-no-art-37-da-co",
+   "titulo": "Os princípios do art. 37 da Constituição",
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "chave": "011-cap02-principios-no-plano-legal",
+   "titulo": "Princípios no plano legal",
+   "tem_artigo": false
+  },
+  {
+   "n": 12,
+   "chave": "012-cap02-principios-implicitos-e-reconhecidos",
+   "titulo": "Princípios implícitos e reconhecidos do Direito Administrativo",
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "chave": "013-cap02-como-usar-os-principios-na-pratica-e",
+   "titulo": "Como usar os princípios do Direito Administrativo na prática",
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "chave": "014-cap03-caso-de-abertura-e-estado-governo-e",
+   "titulo": "Estado, governo e Administração: três conceitos distintos",
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "chave": "015-cap03-separacao-de-poderes-e-funcoes-do-es",
+   "titulo": "Separação de poderes e funções do Estado",
+   "tem_artigo": true
+  },
+  {
+   "n": 16,
+   "chave": "016-cap03-a-funcao-administrativa-no-interior",
+   "titulo": "A função administrativa dentro dos três Poderes",
+   "tem_artigo": true
+  },
+  {
+   "n": 17,
+   "chave": "017-cap03-funcao-de-estado-funcao-de-governo-e",
+   "titulo": "Função de Estado, de governo e de Administração",
+   "tem_artigo": true
+  },
+  {
+   "n": 18,
+   "chave": "018-cap03-doutrina-divergente-caixa",
+   "titulo": "Existe um Poder Administrativo?",
+   "tem_artigo": true
+  },
+  {
+   "n": 19,
+   "chave": "019-cap04-caso-de-abertura",
+   "titulo": "Consórcios públicos: cinco prefeituras unidas pelo lixo",
+   "tem_artigo": true
+  },
+  {
+   "n": 20,
+   "chave": "020-cap04-orgaos-publicos",
+   "titulo": "Órgãos públicos",
+   "tem_artigo": false
+  },
+  {
+   "n": 21,
+   "chave": "021-cap04-administracao-direta-e-indireta-o-qu",
+   "titulo": "Administração direta e indireta: o que cada uma compreende",
+   "tem_artigo": true
+  },
+  {
+   "n": 22,
+   "chave": "022-cap04-autarquias",
+   "titulo": "Autarquias: conceito e características",
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "chave": "023-cap04-fundacoes-publicas-e-empresas-public",
+   "titulo": "Fundações públicas e empresas públicas e sociedades de economia mista",
+   "tem_artigo": false
+  },
+  {
+   "n": 24,
+   "chave": "024-cap04-consorcios-publicos-lei-11-107-2005",
+   "titulo": "Consórcios públicos (Lei 11.107/2005)",
+   "tem_artigo": false
+  },
+  {
+   "n": 25,
+   "chave": "025-cap04-hierarquia-supervisao-e-reforma-admi",
+   "titulo": "Hierarquia, supervisão e reforma administrativa",
+   "tem_artigo": true
+  },
+  {
+   "n": 26,
+   "chave": "026-cap05-caso-de-abertura-e-o-mapa-do-capitul",
+   "titulo": "Terceiro setor: conceito e mapa do capítulo",
+   "tem_artigo": true
+  },
+  {
+   "n": 27,
+   "chave": "027-cap05-entes-de-cooperacao-e-sistema-s",
+   "titulo": "Entes de cooperação e Sistema S",
+   "tem_artigo": true
+  },
+  {
+   "n": 28,
+   "chave": "028-cap05-organizacoes-sociais-lei-9-637-1998",
+   "titulo": "Organizações sociais (Lei 9.637/1998)",
+   "tem_artigo": true
+  },
+  {
+   "n": 29,
+   "chave": "029-cap05-oscip-lei-9-790-1999",
+   "titulo": "OSCIP: conceito e requisitos (Lei 9.790/1999)",
+   "tem_artigo": true
+  },
+  {
+   "n": 30,
+   "chave": "030-cap05-marco-regulatorio-das-organizacoes-d",
+   "titulo": "MROSC: parcerias com organizações da sociedade civil",
+   "tem_artigo": true
+  },
+  {
+   "n": 31,
+   "chave": "031-cap05-convenios-administrativos-e-transfer",
+   "titulo": "Convênios administrativos e transferências voluntárias",
+   "tem_artigo": false
+  },
+  {
+   "n": 32,
+   "chave": "032-cap06-caso-de-abertura-e-o-mapa-do-capitul",
+   "titulo": "Agência reguladora e o governador: autonomia da autarquia",
+   "tem_artigo": true
+  },
+  {
+   "n": 33,
+   "chave": "033-cap06-ordem-economica-e-formas-de-interven",
+   "titulo": "Ordem econômica e formas de intervenção do Estado",
+   "tem_artigo": true
+  },
+  {
+   "n": 34,
+   "chave": "034-cap06-agencias-reguladoras",
+   "titulo": "Agências reguladoras",
+   "tem_artigo": false
+  },
+  {
+   "n": 35,
+   "chave": "035-cap06-agencias-executivas",
+   "titulo": "Agências executivas: uma qualificação, não uma espécie",
+   "tem_artigo": true
+  },
+  {
+   "n": 36,
+   "chave": "036-cap06-empresas-estatais-lei-13-303-2016",
+   "titulo": "Empresas estatais: empresa pública e sociedade de economia mista",
+   "tem_artigo": true
+  },
+  {
+   "n": 37,
+   "chave": "037-cap06-desestatizacao-e-entes-de-regulacao",
+   "titulo": "Desestatização e entes de regulação profissional",
+   "tem_artigo": true
+  },
+  {
+   "n": 38,
+   "chave": "038-cap06-liberdade-economica-diante-dos-atos",
+   "titulo": "Liberdade econômica e atos públicos (Lei 13.874/2019)",
+   "tem_artigo": true
+  },
+  {
+   "n": 39,
+   "chave": "039-cap07-caso-de-abertura-e-conceito-e-distin",
+   "titulo": "Caso de abertura e conceito e distinções",
+   "tem_artigo": false
+  },
+  {
+   "n": 40,
+   "chave": "040-cap07-os-cinco-requisitos-do-ato",
+   "titulo": "Os cinco requisitos do ato",
+   "tem_artigo": false
+  },
+  {
+   "n": 41,
+   "chave": "041-cap07-motivo-motivacao-e-teoria-dos-motivo",
+   "titulo": "Motivo, motivação e teoria dos motivos determinantes",
+   "tem_artigo": true
+  },
+  {
+   "n": 42,
+   "chave": "042-cap07-atributos-do-ato-administrativo-e-cl",
+   "titulo": "Atributos do ato administrativo e classificação dos atos",
+   "tem_artigo": true
+  },
+  {
+   "n": 43,
+   "chave": "043-cap07-vinculacao-discricionariedade-e-meri",
+   "titulo": "Ato vinculado, ato discricionário e mérito",
+   "tem_artigo": true
+  },
+  {
+   "n": 44,
+   "chave": "044-cap07-vicios-do-ato-e-a-lei-de-acao-popula",
+   "titulo": "Vícios do ato e a Lei da Ação Popular (Lei 4.717/1965)",
+   "tem_artigo": true
+  },
+  {
+   "n": 45,
+   "chave": "045-cap08-caso-de-abertura-e-por-que-classific",
+   "titulo": "Por que classificar os atos administrativos em espécie?",
+   "tem_artigo": true
+  },
+  {
+   "n": 46,
+   "chave": "046-cap08-atos-negociais",
+   "titulo": "Atos negociais: licença, autorização e outros",
+   "tem_artigo": true
+  },
+  {
+   "n": 47,
+   "chave": "047-cap08-atos-enunciativos-e-o-parecer",
+   "titulo": "Atos enunciativos: certidão, atestado, apostila e parecer",
+   "tem_artigo": true
+  },
+  {
+   "n": 48,
+   "chave": "048-cap08-atos-punitivos-e-atos-ordinatorios",
+   "titulo": "Atos punitivos e atos ordinatórios",
+   "tem_artigo": false
+  },
+  {
+   "n": 49,
+   "chave": "049-cap08-atos-normativos",
+   "titulo": "Atos normativos",
+   "tem_artigo": false
+  },
+  {
+   "n": 50,
+   "chave": "050-cap08-formalizacao-publicidade-e-eficacia",
+   "titulo": "Formalização, publicidade e eficácia",
+   "tem_artigo": false
+  },
+  {
+   "n": 51,
+   "chave": "051-cap09-caso-de-abertura-e-formas-de-extinca",
+   "titulo": "Formas de extinção do ato administrativo",
+   "tem_artigo": true
+  },
+  {
+   "n": 52,
+   "chave": "052-cap09-anulacao-e-autotutela",
+   "titulo": "Anulação do ato e autotutela da Administração",
+   "tem_artigo": true
+  },
+  {
+   "n": 53,
+   "chave": "053-cap09-decadencia-administrativa-lei-9-784",
+   "titulo": "Decadência administrativa (Lei 9.784/1999, art. 54)",
+   "tem_artigo": false
+  },
+  {
+   "n": 54,
+   "chave": "054-cap09-convalidacao",
+   "titulo": "Convalidação: corrigir o ato com defeito",
+   "tem_artigo": true
+  },
+  {
+   "n": 55,
+   "chave": "055-cap09-revogacao-e-fato-consumado-e-proteca",
+   "titulo": "Revogação e fato consumado e proteção da confiança",
+   "tem_artigo": false
+  },
+  {
+   "n": 56,
+   "chave": "056-cap09-abuso-de-poder-excesso-e-desvio",
+   "titulo": "Abuso de poder: excesso e desvio de finalidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 57,
+   "chave": "057-cap09-silencio-administrativo-e-controle-d",
+   "titulo": "Silêncio administrativo e controle da omissão",
+   "tem_artigo": true
+  },
+  {
+   "n": 58,
+   "chave": "058-cap10-caso-de-abertura-e-poder-dever-e-a-l",
+   "titulo": "Poder-dever e a lógica dos poderes administrativos",
+   "tem_artigo": true
+  },
+  {
+   "n": 59,
+   "chave": "059-cap10-poder-hierarquico",
+   "titulo": "Poder hierárquico: conceito e manifestações",
+   "tem_artigo": true
+  },
+  {
+   "n": 60,
+   "chave": "060-cap10-poder-disciplinar",
+   "titulo": "Poder disciplinar",
+   "tem_artigo": false
+  },
+  {
+   "n": 61,
+   "chave": "061-cap10-poder-regulamentar-e-normativo",
+   "titulo": "Poder regulamentar e normativo",
+   "tem_artigo": false
+  },
+  {
+   "n": 62,
+   "chave": "062-cap10-poder-de-policia",
+   "titulo": "Poder de polícia",
+   "tem_artigo": false
+  },
+  {
+   "n": 63,
+   "chave": "063-cap10-uso-e-abuso-de-poder-abuso-de-autori",
+   "titulo": "Uso e abuso de poder; abuso de autoridade",
+   "tem_artigo": false
+  },
+  {
+   "n": 64,
+   "chave": "064-cap10-prescricao-da-acao-punitiva-da-admin",
+   "titulo": "Prescrição da ação punitiva federal (Lei 9.873/1999)",
+   "tem_artigo": true
+  },
+  {
+   "n": 65,
+   "chave": "065-cap10-doutrina-divergente-caixa",
+   "titulo": "Poder de polícia: poder ou função administrativa?",
+   "tem_artigo": true
+  },
+  {
+   "n": 66,
+   "chave": "066-cap11-caso-de-abertura-e-conceito-natureza",
+   "titulo": "Caso de abertura e conceito, natureza e fundamento",
+   "tem_artigo": false
+  },
+  {
+   "n": 67,
+   "chave": "067-cap11-principios-do-poder-sancionador",
+   "titulo": "Princípios do poder sancionador",
+   "tem_artigo": false
+  },
+  {
+   "n": 68,
+   "chave": "068-cap11-independencia-das-esferas-e-ne-bis-i",
+   "titulo": "Independência das esferas e ne bis in idem",
+   "tem_artigo": true
+  },
+  {
+   "n": 69,
+   "chave": "069-cap11-dosimetria",
+   "titulo": "Dosimetria da sanção administrativa",
+   "tem_artigo": true
+  },
+  {
+   "n": 70,
+   "chave": "070-cap11-acordos-e-consensualidade-no-sancion",
+   "titulo": "Acordos e consensualidade no sancionador",
+   "tem_artigo": false
+  },
+  {
+   "n": 71,
+   "chave": "071-cap11-publicidade-e-cadastros",
+   "titulo": "Publicidade das sanções e cadastros CEIS e CNEP",
+   "tem_artigo": true
+  },
+  {
+   "n": 72,
+   "chave": "072-cap12-caso-de-abertura-e-garantia-constitu",
+   "titulo": "Processo administrativo: garantia constitucional e lei aplicável",
+   "tem_artigo": true
+  },
+  {
+   "n": 73,
+   "chave": "073-cap12-principios-e-criterios",
+   "titulo": "Princípios e critérios do processo administrativo federal",
+   "tem_artigo": true
+  },
+  {
+   "n": 74,
+   "chave": "074-cap12-direitos-e-deveres-do-administrado-e",
+   "titulo": "Direitos e deveres do administrado e início do processo",
+   "tem_artigo": true
+  },
+  {
+   "n": 75,
+   "chave": "075-cap12-impedimento-e-suspeicao-e-forma-temp",
+   "titulo": "Impedimento, suspeição e a forma dos atos do processo",
+   "tem_artigo": true
+  },
+  {
+   "n": 76,
+   "chave": "076-cap12-instrucao",
+   "titulo": "Instrução do processo administrativo",
+   "tem_artigo": true
+  },
+  {
+   "n": 77,
+   "chave": "077-cap12-dever-de-decidir-prazos-e-decisao-co",
+   "titulo": "Dever de decidir, prazos e decisão coordenada",
+   "tem_artigo": false
+  },
+  {
+   "n": 78,
+   "chave": "078-cap12-motivacao-desistencia-extincao-anula",
+   "titulo": "Motivação, desistência, extinção, anulação e convalidação e recursos administrativos",
+   "tem_artigo": false
+  },
+  {
+   "n": 79,
+   "chave": "079-cap12-revisao-prazos-sancoes-e-processos-c",
+   "titulo": "Revisão, prazos, sanções e processos com lei própria",
+   "tem_artigo": true
+  },
+  {
+   "n": 80,
+   "chave": "080-cap12-coisa-julgada-administrativa-e-doutr",
+   "titulo": "Coisa julgada administrativa e a divergência da doutrina",
+   "tem_artigo": true
+  },
+  {
+   "n": 81,
+   "chave": "081-cap13-caso-de-abertura-e-base-constitucion",
+   "titulo": "Licitação: base constitucional e competência legislativa",
+   "tem_artigo": true
+  },
+  {
+   "n": 82,
+   "chave": "082-cap13-ambito-de-aplicacao-arts-1o-a-4o-176",
+   "titulo": "Âmbito de aplicação da Lei 14.133/2021",
+   "tem_artigo": true
+  },
+  {
+   "n": 83,
+   "chave": "083-cap13-principios-e-objetivos-arts-5o-11-a",
+   "titulo": "Princípios e objetivos da licitação",
+   "tem_artigo": true
+  },
+  {
+   "n": 84,
+   "chave": "084-cap13-definicoes-que-mais-caem-art-6o",
+   "titulo": "Definições que mais caem (art. 6º)",
+   "tem_artigo": false
+  },
+  {
+   "n": 85,
+   "chave": "085-cap13-agentes-da-licitacao-arts-7o-a-10-e",
+   "titulo": "Agentes da licitação: designação e responsabilidades",
+   "tem_artigo": true
+  },
+  {
+   "n": 86,
+   "chave": "086-cap13-as-fases-do-processo-art-17-e-fase-p",
+   "titulo": "Fases do processo licitatório e fase preparatória",
+   "tem_artigo": true
+  },
+  {
+   "n": 87,
+   "chave": "087-cap13-modalidades-arts-28-a-32",
+   "titulo": "Modalidades de licitação: pregão, concorrência e outras",
+   "tem_artigo": true
+  },
+  {
+   "n": 88,
+   "chave": "088-cap13-criterios-de-julgamento-arts-33-a-39",
+   "titulo": "Critérios de julgamento (arts. 33 a 39)",
+   "tem_artigo": false
+  },
+  {
+   "n": 89,
+   "chave": "089-cap13-compras-obras-servicos-locacao-e-lic",
+   "titulo": "Compras, obras, serviços, locação e licitação internacional",
+   "tem_artigo": true
+  },
+  {
+   "n": 90,
+   "chave": "090-cap13-tratamento-favorecido-a-me-e-epp-lc",
+   "titulo": "Tratamento favorecido a ME e EPP na licitação",
+   "tem_artigo": true
+  },
+  {
+   "n": 91,
+   "chave": "091-cap13-doutrina-divergente-caixa",
+   "titulo": "Pregão é obrigatório para bens comuns? A divergência",
+   "tem_artigo": true
+  },
+  {
+   "n": 92,
+   "chave": "092-cap14-caso-de-abertura-e-do-edital-a-abert",
+   "titulo": "Do edital à abertura: publicidade, prazos e disputa",
+   "tem_artigo": true
+  },
+  {
+   "n": 93,
+   "chave": "093-cap14-julgamento-desclassificacao-desempat",
+   "titulo": "Julgamento: desclassificação, desempate e negociação",
+   "tem_artigo": true
+  },
+  {
+   "n": 94,
+   "chave": "094-cap14-habilitacao-arts-62-a-70",
+   "titulo": "Habilitação na licitação (arts. 62 a 70)",
+   "tem_artigo": true
+  },
+  {
+   "n": 95,
+   "chave": "095-cap14-recursos-encerramento-e-invalidacao",
+   "titulo": "Recursos, encerramento e invalidação da licitação",
+   "tem_artigo": true
+  },
+  {
+   "n": 96,
+   "chave": "096-cap14-contratacao-direta-arts-72-a-75",
+   "titulo": "Contratação direta (arts. 72 a 75)",
+   "tem_artigo": false
+  },
+  {
+   "n": 97,
+   "chave": "097-cap14-procedimentos-auxiliares-arts-78-a-8",
+   "titulo": "Procedimentos auxiliares da licitação (arts. 78 a 88)",
+   "tem_artigo": true
+  },
+  {
+   "n": 98,
+   "chave": "098-cap14-controle-das-contratacoes-arts-169-a",
+   "titulo": "Controle das contratações: as três linhas de defesa",
+   "tem_artigo": true
+  },
+  {
+   "n": 99,
+   "chave": "099-cap14-crimes-em-licitacoes-e-contratos-cp",
+   "titulo": "Crimes em licitações e contratos (CP, arts. 337-E a 337-P)",
+   "tem_artigo": true
+  },
+  {
+   "n": 100,
+   "chave": "100-cap14-doutrina-divergente-caixa",
+   "titulo": "Inexigibilidade do art. 74, III: ainda se exige singularidade?",
+   "tem_artigo": true
+  },
+  {
+   "n": 101,
+   "chave": "101-cap15-caso-de-abertura-e-regime-juridico-e",
+   "titulo": "Caso de abertura e regime jurídico e cláusulas necessárias (arts. 89 a 95)",
+   "tem_artigo": false
+  },
+  {
+   "n": 102,
+   "chave": "102-cap15-garantias-arts-96-a-102-e-alocacao-d",
+   "titulo": "Garantias e alocação de riscos no contrato",
+   "tem_artigo": true
+  },
+  {
+   "n": 103,
+   "chave": "103-cap15-prerrogativas-da-administracao-art-1",
+   "titulo": "Prerrogativas da Administração e duração dos contratos",
+   "tem_artigo": true
+  },
+  {
+   "n": 104,
+   "chave": "104-cap15-execucao-e-fiscalizacao-arts-115-a-1",
+   "titulo": "Execução e fiscalização (arts. 115 a 123)",
+   "tem_artigo": false
+  },
+  {
+   "n": 105,
+   "chave": "105-cap15-alteracao-do-contrato-e-dos-precos-a",
+   "titulo": "Alteração do contrato e dos preços",
+   "tem_artigo": true
+  },
+  {
+   "n": 106,
+   "chave": "106-cap15-extincao-do-contrato-arts-137-a-139",
+   "titulo": "Extinção do contrato administrativo (arts. 137 a 139)",
+   "tem_artigo": true
+  },
+  {
+   "n": 107,
+   "chave": "107-cap15-recebimento-do-objeto-pagamentos-e-n",
+   "titulo": "Recebimento do objeto, pagamentos e nulidade do contrato",
+   "tem_artigo": true
+  },
+  {
+   "n": 108,
+   "chave": "108-cap15-sancoes-administrativas-arts-155-a-1",
+   "titulo": "Sanções administrativas da Lei 14.133/2021",
+   "tem_artigo": true
+  },
+  {
+   "n": 109,
+   "chave": "109-cap15-responsabilidade-da-administracao-em",
+   "titulo": "Responsabilidade da Administração em terceirização: jurisprudência",
+   "tem_artigo": false
+  },
+  {
+   "n": 110,
+   "chave": "110-cap15-transicao-e-leis-anteriores-e-doutri",
+   "titulo": "Transição e leis anteriores e doutrina divergente (caixa)",
+   "tem_artigo": false
+  },
+  {
+   "n": 111,
+   "chave": "111-cap16-caso-de-abertura-e-do-planejamento-a",
+   "titulo": "Do planejamento à gestão: o contrato nasce no termo de referência",
+   "tem_artigo": true
+  },
+  {
+   "n": 112,
+   "chave": "112-cap16-obras-e-servicos-de-engenharia",
+   "titulo": "Obras e serviços de engenharia na Lei 14.133",
+   "tem_artigo": true
+  },
+  {
+   "n": 113,
+   "chave": "113-cap16-contratacoes-de-tecnologia-da-inform",
+   "titulo": "Contratações de tecnologia da informação e comunicação",
+   "tem_artigo": true
+  },
+  {
+   "n": 114,
+   "chave": "114-cap16-servicos-continuos-com-dedicacao-exc",
+   "titulo": "Serviços contínuos com dedicação exclusiva de mão de obra",
+   "tem_artigo": false
+  },
+  {
+   "n": 115,
+   "chave": "115-cap16-matriz-de-riscos-na-pratica",
+   "titulo": "Matriz de riscos na prática",
+   "tem_artigo": true
+  },
+  {
+   "n": 116,
+   "chave": "116-cap16-fiscalizacao-metodo-e-prova-e-modelo",
+   "titulo": "Fiscalização do contrato: método, prova e cláusulas",
+   "tem_artigo": true
+  },
+  {
+   "n": 117,
+   "chave": "117-cap16-jurisprudencia-do-tcu-e-do-stf-aplic",
+   "titulo": "Jurisprudência do TCU e do STF aplicada à gestão contratual e doutrina divergente (caixa)",
+   "tem_artigo": false
+  },
+  {
+   "n": 118,
+   "chave": "118-cap17-caso-de-abertura-e-conceito-de-servi",
+   "titulo": "Conceito de serviço público e a clínica sem água",
+   "tem_artigo": true
+  },
+  {
+   "n": 119,
+   "chave": "119-cap17-titularidade-e-competencia",
+   "titulo": "Titularidade e competência dos serviços públicos",
+   "tem_artigo": true
+  },
+  {
+   "n": 120,
+   "chave": "120-cap17-classificacao-dos-servicos",
+   "titulo": "Classificação dos serviços públicos",
+   "tem_artigo": true
+  },
+  {
+   "n": 121,
+   "chave": "121-cap17-principios-e-servico-adequado",
+   "titulo": "Princípios do serviço público e serviço adequado",
+   "tem_artigo": true
+  },
+  {
+   "n": 122,
+   "chave": "122-cap17-a-continuidade-e-as-interrupcoes-lic",
+   "titulo": "A continuidade do serviço público e as interrupções lícitas",
+   "tem_artigo": true
+  },
+  {
+   "n": 123,
+   "chave": "123-cap17-direitos-dos-usuarios",
+   "titulo": "Direitos dos usuários de serviços públicos",
+   "tem_artigo": true
+  },
+  {
+   "n": 124,
+   "chave": "124-cap17-responsabilidade-do-prestador-e-pres",
+   "titulo": "Responsabilidade do prestador e prestação direta e indireta",
+   "tem_artigo": true
+  },
+  {
+   "n": 125,
+   "chave": "125-cap17-greve-nos-servicos-essenciais",
+   "titulo": "Greve nos serviços públicos essenciais",
+   "tem_artigo": true
+  },
+  {
+   "n": 126,
+   "chave": "126-cap17-doutrina-divergente",
+   "titulo": "O que é serviço público? As correntes da doutrina",
+   "tem_artigo": true
+  },
+  {
+   "n": 127,
+   "chave": "127-cap18-caso-de-abertura-e-figuras-da-delega",
+   "titulo": "Figuras da delegação: o caso da rodovia concedida",
+   "tem_artigo": true
+  },
+  {
+   "n": 128,
+   "chave": "128-cap18-licitacao-da-concessao-e-contrato-ta",
+   "titulo": "Licitação da concessão, tarifa e equilíbrio econômico-financeiro",
+   "tem_artigo": true
+  },
+  {
+   "n": 129,
+   "chave": "129-cap18-subconcessao-transferencia-financiad",
+   "titulo": "Subconcessão, transferência, garantias e intervenção",
+   "tem_artigo": true
+  },
+  {
+   "n": 130,
+   "chave": "130-cap18-extincao-da-concessao",
+   "titulo": "Extinção da concessão: encampação, caducidade e rescisão",
+   "tem_artigo": true
+  },
+  {
+   "n": 131,
+   "chave": "131-cap18-prorrogacao-e-relicitacao-e-remissoe",
+   "titulo": "Prorrogação e relicitação; setor elétrico, portos e franquia",
+   "tem_artigo": true
+  },
+  {
+   "n": 132,
+   "chave": "132-cap18-parceria-publico-privada-lei-11-079",
+   "titulo": "Parceria público-privada (Lei 11.079/2004)",
+   "tem_artigo": false
+  },
+  {
+   "n": 133,
+   "chave": "133-cap18-doutrina-divergente",
+   "titulo": "Natureza da permissão de serviço público",
+   "tem_artigo": true
+  },
+  {
+   "n": 134,
+   "chave": "134-cap19-caso-de-abertura-e-o-mapa-das-funcoe",
+   "titulo": "Funções administrativas: o caso dos radares e das multas",
+   "tem_artigo": true
+  },
+  {
+   "n": 135,
+   "chave": "135-cap19-poder-de-policia",
+   "titulo": "Poder de polícia",
+   "tem_artigo": false
+  },
+  {
+   "n": 136,
+   "chave": "136-cap19-seguranca-publica-e-as-mudancas-rece",
+   "titulo": "Segurança pública e as mudanças recentes do art. 144",
+   "tem_artigo": false
+  },
+  {
+   "n": 137,
+   "chave": "137-cap19-fomento",
+   "titulo": "Fomento: incentivo estatal à iniciativa privada",
+   "tem_artigo": true
+  },
+  {
+   "n": 138,
+   "chave": "138-cap19-atividade-economica-do-estado",
+   "titulo": "Atividade econômica do Estado e seus três níveis",
+   "tem_artigo": true
+  },
+  {
+   "n": 139,
+   "chave": "139-cap19-doutrina-divergente",
+   "titulo": "Doutrina divergente",
+   "tem_artigo": false
+  },
+  {
+   "n": 140,
+   "chave": "140-cap20-caso-de-abertura-e-conceito-e-especi",
+   "titulo": "Agentes públicos: conceito e espécies",
+   "tem_artigo": true
+  },
+  {
+   "n": 141,
+   "chave": "141-cap20-regime-juridico-regime-unico-ec-19-1",
+   "titulo": "Regime jurídico: regime único, EC 19/1998 e ADI 2135",
+   "tem_artigo": true
+  },
+  {
+   "n": 142,
+   "chave": "142-cap20-acesso-concurso-publico-art-37-i-a-i",
+   "titulo": "Acesso: concurso público (art. 37, I a IV, VIII e § 2º)",
+   "tem_artigo": false
+  },
+  {
+   "n": 143,
+   "chave": "143-cap20-cargos-em-comissao-funcoes-de-confia",
+   "titulo": "Cargos em comissão, funções de confiança e nepotismo (art. 37, V)",
+   "tem_artigo": false
+  },
+  {
+   "n": 144,
+   "chave": "144-cap20-remuneracao-e-teto-art-37-x-a-xv-art",
+   "titulo": "Remuneração e teto (art. 37, X a XV; art. 39)",
+   "tem_artigo": false
+  },
+  {
+   "n": 145,
+   "chave": "145-cap20-acumulacao-de-cargos-art-37-xvi-e-xv",
+   "titulo": "Acumulação de cargos (art. 37, XVI e XVII; § 10; § 14)",
+   "tem_artigo": false
+  },
+  {
+   "n": 146,
+   "chave": "146-cap20-estabilidade-e-vitaliciedade-arts-41",
+   "titulo": "Estabilidade e vitaliciedade (arts. 41 e 95, I)",
+   "tem_artigo": false
+  },
+  {
+   "n": 147,
+   "chave": "147-cap20-empresas-estatais-dispensa-motivada",
+   "titulo": "Dispensa motivada em estatais (Tema 1022) e nulidade da admissão",
+   "tem_artigo": true
+  },
+  {
+   "n": 148,
+   "chave": "148-cap20-emprego-publico-federal-lei-9-962-20",
+   "titulo": "Emprego público federal (Lei 9.962/2000)",
+   "tem_artigo": true
+  },
+  {
+   "n": 149,
+   "chave": "149-cap20-contratacao-temporaria-cf-art-37-ix",
+   "titulo": "Contratação temporária (CF, art. 37, IX; Lei 8.745/1993)",
+   "tem_artigo": true
+  },
+  {
+   "n": 150,
+   "chave": "150-cap20-sindicalizacao-greve-e-mandato-eleti",
+   "titulo": "Sindicalização, greve e mandato eletivo",
+   "tem_artigo": false
+  },
+  {
+   "n": 151,
+   "chave": "151-cap20-doutrina-divergente",
+   "titulo": "Agentes políticos: corrente restrita e corrente ampla",
+   "tem_artigo": true
+  },
+  {
+   "n": 152,
+   "chave": "152-cap21-caso-de-abertura-e-o-mapa-do-capitul",
+   "titulo": "Investidura no cargo: o caso de Marina e o mapa do capítulo",
+   "tem_artigo": true
+  },
+  {
+   "n": 153,
+   "chave": "153-cap21-conceitos-e-requisitos-de-investidur",
+   "titulo": "Conceitos e requisitos de investidura no cargo público",
+   "tem_artigo": true
+  },
+  {
+   "n": 154,
+   "chave": "154-cap21-provimento-investidura-posse-e-exerc",
+   "titulo": "Provimento, investidura, posse e exercício",
+   "tem_artigo": true
+  },
+  {
+   "n": 155,
+   "chave": "155-cap21-estagio-probatorio-e-estabilidade",
+   "titulo": "Estágio probatório e estabilidade",
+   "tem_artigo": false
+  },
+  {
+   "n": 156,
+   "chave": "156-cap21-readaptacao-reversao-reintegracao-re",
+   "titulo": "Readaptação, reversão, reintegração, recondução e aproveitamento",
+   "tem_artigo": true
+  },
+  {
+   "n": 157,
+   "chave": "157-cap21-vacancia-remocao-redistribuicao-e-su",
+   "titulo": "Vacância, remoção, redistribuição e substituição",
+   "tem_artigo": true
+  },
+  {
+   "n": 158,
+   "chave": "158-cap21-vencimento-remuneracao-indenizacoes",
+   "titulo": "Vencimento, remuneração, indenizações e adicionais",
+   "tem_artigo": true
+  },
+  {
+   "n": 159,
+   "chave": "159-cap21-ferias-e-licencas",
+   "titulo": "Férias e licenças do servidor",
+   "tem_artigo": true
+  },
+  {
+   "n": 160,
+   "chave": "160-cap21-afastamentos-concessoes-e-tempo-de-s",
+   "titulo": "Afastamentos, concessões e tempo de serviço",
+   "tem_artigo": true
+  },
+  {
+   "n": 161,
+   "chave": "161-cap21-direito-de-peticao",
+   "titulo": "Direito de petição do servidor",
+   "tem_artigo": true
+  },
+  {
+   "n": 162,
+   "chave": "162-cap21-doutrina-divergente-em-caixa",
+   "titulo": "Doutrina divergente em caixa",
+   "tem_artigo": false
+  },
+  {
+   "n": 163,
+   "chave": "163-cap22-caso-de-abertura-e-o-mapa-do-capitul",
+   "titulo": "Caso de abertura e o mapa do capítulo",
+   "tem_artigo": false
+  },
+  {
+   "n": 164,
+   "chave": "164-cap22-deveres-e-proibicoes-arts-116-e-117",
+   "titulo": "Deveres e proibições do servidor (arts. 116 e 117)",
+   "tem_artigo": true
+  },
+  {
+   "n": 165,
+   "chave": "165-cap22-responsabilidades-civil-penal-e-admi",
+   "titulo": "Responsabilidade civil, penal e administrativa do servidor",
+   "tem_artigo": true
+  },
+  {
+   "n": 166,
+   "chave": "166-cap22-penalidades-arts-127-a-142",
+   "titulo": "Penalidades disciplinares do servidor (arts. 127 a 142)",
+   "tem_artigo": true
+  },
+  {
+   "n": 167,
+   "chave": "167-cap22-prescricao-da-acao-disciplinar-art-1",
+   "titulo": "Prescrição da ação disciplinar (art. 142)",
+   "tem_artigo": true
+  },
+  {
+   "n": 168,
+   "chave": "168-cap22-processo-administrativo-disciplinar",
+   "titulo": "Processo administrativo disciplinar (arts. 143 a 182)",
+   "tem_artigo": true
+  },
+  {
+   "n": 169,
+   "chave": "169-cap22-policiais-federais-e-da-policia-civi",
+   "titulo": "Policiais federais e da Polícia Civil do DF: Lei 15.047/2024",
+   "tem_artigo": false
+  },
+  {
+   "n": 170,
+   "chave": "170-cap22-correicao-e-parecer-juridico-e-regim",
+   "titulo": "Correição, parecer jurídico e regime disciplinar militar",
+   "tem_artigo": true
+  },
+  {
+   "n": 171,
+   "chave": "171-cap22-doutrina-divergente-em-caixa",
+   "titulo": "Controle judicial do mérito disciplinar: a divergência",
+   "tem_artigo": true
+  },
+  {
+   "n": 172,
+   "chave": "172-cap23-caso-de-abertura-e-o-mapa-do-capitul",
+   "titulo": "Nepotismo no DF: o caso de Otávio e Carolina",
+   "tem_artigo": true
+  },
+  {
+   "n": 173,
+   "chave": "173-cap23-conceitos-e-investidura",
+   "titulo": "Conceitos e investidura",
+   "tem_artigo": false
+  },
+  {
+   "n": 174,
+   "chave": "174-cap23-nepotismo-quatro-camadas",
+   "titulo": "Nepotismo no DF: as quatro camadas de regulação",
+   "tem_artigo": true
+  },
+  {
+   "n": 175,
+   "chave": "175-cap23-reingresso-vacancia-mobilidade-e-acu",
+   "titulo": "Reingresso, vacância, mobilidade e acumulação (arts. 34 a 56)",
+   "tem_artigo": true
+  },
+  {
+   "n": 176,
+   "chave": "176-cap23-jornada-remuneracao-reposicao-ao-era",
+   "titulo": "Jornada, remuneração, reposição ao erário e licenças",
+   "tem_artigo": true
+  },
+  {
+   "n": 177,
+   "chave": "177-cap23-responsabilidades-e-regime-disciplin",
+   "titulo": "Responsabilidades e regime disciplinar do servidor do DF",
+   "tem_artigo": true
+  },
+  {
+   "n": 178,
+   "chave": "178-cap23-apuracao-e-processo-disciplinar-arts",
+   "titulo": "Apuração e processo disciplinar no DF (arts. 211 a 267)",
+   "tem_artigo": true
+  },
+  {
+   "n": 179,
+   "chave": "179-cap23-o-distrito-federal-e-a-lei-organica",
+   "titulo": "O Distrito Federal e a Lei Orgânica e policiais civis do DF",
+   "tem_artigo": false
+  },
+  {
+   "n": 180,
+   "chave": "180-cap23-doutrina-divergente-em-caixa",
+   "titulo": "Natureza do Distrito Federal: a divergência da doutrina",
+   "tem_artigo": true
+  },
+  {
+   "n": 181,
+   "chave": "181-cap24-caso-de-abertura-e-o-mapa-do-capitul",
+   "titulo": "Caso de abertura e o mapa do capítulo",
+   "tem_artigo": false
+  },
+  {
+   "n": 182,
+   "chave": "182-cap24-quem-esta-em-cada-regime-e-regras-pe",
+   "titulo": "Quem está em cada regime e regras permanentes do art. 40 da Constituição",
+   "tem_artigo": false
+  },
+  {
+   "n": 183,
+   "chave": "183-cap24-calculo-e-transicoes-ec-103-2019-a-u",
+   "titulo": "Cálculo dos benefícios e regras de transição (EC 103/2019)",
+   "tem_artigo": true
+  },
+  {
+   "n": 184,
+   "chave": "184-cap24-o-regime-proprio-do-distrito-federal",
+   "titulo": "O regime próprio do Distrito Federal (LC 769/2008)",
+   "tem_artigo": false
+  },
+  {
+   "n": 185,
+   "chave": "185-cap24-pensao-por-morte-e-acumulacoes-no-re",
+   "titulo": "Pensão por morte e acumulações no regime federal",
+   "tem_artigo": true
+  },
+  {
+   "n": 186,
+   "chave": "186-cap24-previdencia-complementar-do-servidor",
+   "titulo": "Previdência complementar do servidor federal (Lei 12.618/2012)",
+   "tem_artigo": true
+  },
+  {
+   "n": 187,
+   "chave": "187-cap24-os-militares-inatividade-soldo-e-pen",
+   "titulo": "Os militares: inatividade, soldo e pensão",
+   "tem_artigo": true
+  },
+  {
+   "n": 188,
+   "chave": "188-cap24-comparacao-com-o-rgps-e-doutrina-div",
+   "titulo": "Servidores e RGPS: o que converge e o que diverge",
+   "tem_artigo": true
+  },
+  {
+   "n": 189,
+   "chave": "189-cap25-caso-de-abertura-e-mapa-do-capitulo",
+   "titulo": "Responsabilidade do Estado: o caso da viatura e do buraco",
+   "tem_artigo": true
+  },
+  {
+   "n": 190,
+   "chave": "190-cap25-evolucao-e-teorias",
+   "titulo": "Evolução da responsabilidade do Estado e as teorias",
+   "tem_artigo": true
+  },
+  {
+   "n": 191,
+   "chave": "191-cap25-o-art-37-6o-da-constituicao",
+   "titulo": "O art. 37, § 6º, da Constituição e a responsabilidade objetiva",
+   "tem_artigo": true
+  },
+  {
+   "n": 192,
+   "chave": "192-cap25-acao-e-omissao",
+   "titulo": "Responsabilidade do Estado por ação e por omissão",
+   "tem_artigo": true
+  },
+  {
+   "n": 193,
+   "chave": "193-cap25-a-acao-de-reparacao-a-dupla-garantia",
+   "titulo": "A ação de reparação, a dupla garantia e o regresso",
+   "tem_artigo": false
+  },
+  {
+   "n": 194,
+   "chave": "194-cap25-atos-legislativos-judiciais-e-do-min",
+   "titulo": "Atos legislativos, judiciais e do Ministério Público",
+   "tem_artigo": false
+  },
+  {
+   "n": 195,
+   "chave": "195-cap25-prescricao",
+   "titulo": "Prescrição da pretensão de indenizar o Estado",
+   "tem_artigo": true
+  },
+  {
+   "n": 196,
+   "chave": "196-cap26-caso-de-abertura-e-mapa-do-capitulo",
+   "titulo": "Bens públicos: o caso do quiosque de caldo de cana na praça",
+   "tem_artigo": true
+  },
+  {
+   "n": 197,
+   "chave": "197-cap26-conceito",
+   "titulo": "Conceito de bem público e critério da titularidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 198,
+   "chave": "198-cap26-classificacao-e-regime-juridico",
+   "titulo": "Classificação e regime jurídico dos bens públicos",
+   "tem_artigo": true
+  },
+  {
+   "n": 199,
+   "chave": "199-cap26-afetacao-e-desafetacao-e-alienacao-d",
+   "titulo": "Afetação, desafetação e alienação de bens públicos",
+   "tem_artigo": true
+  },
+  {
+   "n": 200,
+   "chave": "200-cap26-uso-privativo-de-bens-publicos",
+   "titulo": "Uso privativo de bens públicos",
+   "tem_artigo": true
+  },
+  {
+   "n": 201,
+   "chave": "201-cap26-bens-em-especie",
+   "titulo": "Bens da União e outros bens públicos em espécie",
+   "tem_artigo": true
+  },
+  {
+   "n": 202,
+   "chave": "202-cap27-caso-de-abertura-e-funcao-social-da",
+   "titulo": "Função social da propriedade e competências na intervenção",
+   "tem_artigo": true
+  },
+  {
+   "n": 203,
+   "chave": "203-cap27-intervencao-restritiva",
+   "titulo": "Intervenção restritiva: limitação, servidão, requisição e tombamento",
+   "tem_artigo": true
+  },
+  {
+   "n": 204,
+   "chave": "204-cap27-desapropriacao-conceito-especies-e-t",
+   "titulo": "Desapropriação: conceito, espécies e tratamento constitucional",
+   "tem_artigo": true
+  },
+  {
+   "n": 205,
+   "chave": "205-cap27-fase-declaratoria",
+   "titulo": "Desapropriação: a fase declaratória",
+   "tem_artigo": true
+  },
+  {
+   "n": 206,
+   "chave": "206-cap27-fase-executoria",
+   "titulo": "Desapropriação: a fase executória",
+   "tem_artigo": true
+  },
+  {
+   "n": 207,
+   "chave": "207-cap27-indenizacao-e-consectarios",
+   "titulo": "Indenização na desapropriação e seus consectários",
+   "tem_artigo": true
+  },
+  {
+   "n": 208,
+   "chave": "208-cap27-retrocessao-desapropriacao-indireta",
+   "titulo": "Retrocessão, desapropriação indireta e direito de extensão",
+   "tem_artigo": true
+  },
+  {
+   "n": 209,
+   "chave": "209-cap27-desapropriacao-urbanistica-sancionat",
+   "titulo": "Desapropriação urbanística sancionatória",
+   "tem_artigo": true
+  },
+  {
+   "n": 210,
+   "chave": "210-cap27-desapropriacao-para-reforma-agraria",
+   "titulo": "Desapropriação para reforma agrária",
+   "tem_artigo": true
+  },
+  {
+   "n": 211,
+   "chave": "211-cap27-aspectos-processuais-da-intervencao",
+   "titulo": "Aspectos processuais da intervenção do Estado na propriedade",
+   "tem_artigo": true
+  },
+  {
+   "n": 212,
+   "chave": "212-cap28-caso-de-abertura-e-mapa-do-capitulo",
+   "titulo": "Improbidade administrativa: o caso da ponte sem licitação",
+   "tem_artigo": true
+  },
+  {
+   "n": 213,
+   "chave": "213-cap28-matriz-constitucional-e-natureza",
+   "titulo": "Improbidade: matriz constitucional e natureza",
+   "tem_artigo": true
+  },
+  {
+   "n": 214,
+   "chave": "214-cap28-o-elemento-subjetivo-so-dolo",
+   "titulo": "O elemento subjetivo: só dolo",
+   "tem_artigo": false
+  },
+  {
+   "n": 215,
+   "chave": "215-cap28-sujeitos",
+   "titulo": "Sujeitos",
+   "tem_artigo": false
+  },
+  {
+   "n": 216,
+   "chave": "216-cap28-tipologia",
+   "titulo": "Tipologia da improbidade: enriquecimento, prejuízo e princípios",
+   "tem_artigo": true
+  },
+  {
+   "n": 217,
+   "chave": "217-cap28-sancoes-art-12",
+   "titulo": "Sanções por improbidade (art. 12)",
+   "tem_artigo": true
+  },
+  {
+   "n": 218,
+   "chave": "218-cap28-legitimidade-rito-e-indisponibilidad",
+   "titulo": "Legitimidade, rito e indisponibilidade na ação de improbidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 219,
+   "chave": "219-cap28-prescricao",
+   "titulo": "Prescrição",
+   "tem_artigo": false
+  },
+  {
+   "n": 220,
+   "chave": "220-cap28-direito-intertemporal-o-tema-1199-e",
+   "titulo": "Direito intertemporal: o Tema 1199 e esferas e independência",
+   "tem_artigo": false
+  },
+  {
+   "n": 221,
+   "chave": "221-cap28-defesa-e-recursos",
+   "titulo": "Defesa e recursos na ação de improbidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 222,
+   "chave": "222-cap29-caso-de-abertura-e-o-mapa-do-capitul",
+   "titulo": "Caso de abertura e o mapa do capítulo",
+   "tem_artigo": false
+  },
+  {
+   "n": 223,
+   "chave": "223-cap29-lei-anticorrupcao-objeto-sujeitos-e",
+   "titulo": "Lei Anticorrupção: objeto, sujeitos e imputação",
+   "tem_artigo": true
+  },
+  {
+   "n": 224,
+   "chave": "224-cap29-atos-lesivos-art-5o",
+   "titulo": "Atos lesivos à administração pública (art. 5º da Lei 12.846)",
+   "tem_artigo": true
+  },
+  {
+   "n": 225,
+   "chave": "225-cap29-sancoes-administrativas-e-dosimetria",
+   "titulo": "Sanções administrativas e dosimetria",
+   "tem_artigo": false
+  },
+  {
+   "n": 226,
+   "chave": "226-cap29-processo-administrativo-de-responsab",
+   "titulo": "Processo administrativo de responsabilização (PAR)",
+   "tem_artigo": false
+  },
+  {
+   "n": 227,
+   "chave": "227-cap29-acordo-de-leniencia",
+   "titulo": "Acordo de leniência",
+   "tem_artigo": false
+  },
+  {
+   "n": 228,
+   "chave": "228-cap29-prescricao-cadastros-e-integracao-co",
+   "titulo": "Prescrição, cadastros e integração com outras leis e programa de integridade",
+   "tem_artigo": false
+  },
+  {
+   "n": 229,
+   "chave": "229-cap29-anticorrupcao-x-improbidade-e-lei-de",
+   "titulo": "Anticorrupção x improbidade e Lei de Acesso à Informação",
+   "tem_artigo": true
+  },
+  {
+   "n": 230,
+   "chave": "230-cap29-lgpd-no-poder-publico-lei-13-709-201",
+   "titulo": "LGPD no poder público (Lei 13.709/2018)",
+   "tem_artigo": false
+  },
+  {
+   "n": 231,
+   "chave": "231-cap29-etica-conflito-de-interesses-e-prote",
+   "titulo": "Ética, conflito de interesses e proteção ao informante",
+   "tem_artigo": true
+  },
+  {
+   "n": 232,
+   "chave": "232-cap29-doutrina-divergente",
+   "titulo": "A responsabilidade da Lei Anticorrupção é mesmo objetiva?",
+   "tem_artigo": true
+  },
+  {
+   "n": 233,
+   "chave": "233-cap30-caso-de-abertura-e-controle-da-admin",
+   "titulo": "Controle da Administração: conceito e classificações",
+   "tem_artigo": true
+  },
+  {
+   "n": 234,
+   "chave": "234-cap30-controle-administrativo",
+   "titulo": "Controle administrativo e autotutela",
+   "tem_artigo": true
+  },
+  {
+   "n": 235,
+   "chave": "235-cap30-controle-legislativo-e-tribunais-de",
+   "titulo": "Controle legislativo e Tribunais de Contas (CF, arts. 70 a 75)",
+   "tem_artigo": true
+  },
+  {
+   "n": 236,
+   "chave": "236-cap30-controle-judicial",
+   "titulo": "Controle judicial da Administração",
+   "tem_artigo": true
+  },
+  {
+   "n": 237,
+   "chave": "237-cap30-lindb-arts-20-a-30-lei-13-655-2018",
+   "titulo": "LINDB, arts. 20 a 30 (Lei 13.655/2018)",
+   "tem_artigo": false
+  },
+  {
+   "n": 238,
+   "chave": "238-cap30-advocacia-publica",
+   "titulo": "Advocacia pública: AGU e Procuradorias",
+   "tem_artigo": true
+  },
+  {
+   "n": 239,
+   "chave": "239-cap30-consensualidade-na-administracao",
+   "titulo": "Consensualidade na Administração: transação e mediação",
+   "tem_artigo": true
+  },
+  {
+   "n": 240,
+   "chave": "240-cap30-doutrina-divergente",
+   "titulo": "Doutrina divergente",
+   "tem_artigo": false
+  },
+  {
+   "n": 241,
+   "chave": "241-cap31-caso-de-abertura-e-evolucao-e-concei",
+   "titulo": "Governo digital: o caso do benefício cortado por algoritmo",
+   "tem_artigo": true
+  },
+  {
+   "n": 242,
+   "chave": "242-cap31-lei-14-129-2021-principios-regras-e",
+   "titulo": "Lei 14.129/2021: princípios e instrumentos do governo digital",
+   "tem_artigo": true
+  },
+  {
+   "n": 243,
+   "chave": "243-cap31-dados-pessoais-e-decisoes-automatiza",
+   "titulo": "Dados pessoais e decisões automatizadas",
+   "tem_artigo": false
+  },
+  {
+   "n": 244,
+   "chave": "244-cap31-inteligencia-artificial-na-administr",
+   "titulo": "Inteligência artificial na Administração",
+   "tem_artigo": false
+  },
+  {
+   "n": 245,
+   "chave": "245-cap31-contratacao-de-tecnologia-da-informa",
+   "titulo": "Contratação de tecnologia da informação e cibersegurança",
+   "tem_artigo": true
+  },
+  {
+   "n": 246,
+   "chave": "246-cap31-doutrina-divergente",
+   "titulo": "Direito à explicação do algoritmo: a divergência",
+   "tem_artigo": true
+  }
+ ]
+}
