@@ -1,0 +1,647 @@
+{
+ "total": 107,
+ "aulas": [
+  {
+   "n": 1,
+   "chave": "001-cap01-por-que-existe-um-direito-do-consumi",
+   "titulo": "Por que existe um direito do consumidor?",
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "chave": "002-cap01-o-movimento-consumerista-no-mundo",
+   "titulo": "O movimento consumerista no mundo",
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "chave": "003-cap01-o-brasil-antes-e-durante-a-constitui",
+   "titulo": "O Brasil antes e durante a Constituinte",
+   "tem_artigo": true
+  },
+  {
+   "n": 4,
+   "chave": "004-cap01-o-nascimento-do-cdc",
+   "titulo": "O nascimento do CDC (Lei 8.078/1990)",
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "chave": "005-cap01-as-reformas-do-codigo",
+   "titulo": "As reformas do Código de Defesa do Consumidor",
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "chave": "006-cap01-a-rede-institucional-sndc-senacon-e",
+   "titulo": "A rede institucional: SNDC, Senacon e Procons",
+   "tem_artigo": true
+  },
+  {
+   "n": 7,
+   "chave": "007-cap01-a-consolidacao-pela-jurisprudencia",
+   "titulo": "A consolidação do CDC pela jurisprudência",
+   "tem_artigo": true
+  },
+  {
+   "n": 8,
+   "chave": "008-cap01-linha-do-tempo",
+   "titulo": "Linha do tempo do direito do consumidor",
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "chave": "009-cap02-o-cdc-como-microssistema-constitucio",
+   "titulo": "O CDC como microssistema constitucionalizado",
+   "tem_artigo": true
+  },
+  {
+   "n": 10,
+   "chave": "010-cap02-os-elementos-da-relacao-de-consumo",
+   "titulo": "Elementos da relação de consumo: consumidor, fornecedor e objeto",
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "chave": "011-cap02-as-teorias-sobre-o-destinatario-fina",
+   "titulo": "As teorias sobre o destinatário final (art. 2º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 12,
+   "chave": "012-cap02-consumidores-equiparados",
+   "titulo": "Consumidores equiparados",
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "chave": "013-cap02-casos-tipicos-e-dialogo-das-fontes",
+   "titulo": "Aplicação do CDC por setor e diálogo das fontes",
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "chave": "014-cap02-fronteiras-da-relacao-de-consumo",
+   "titulo": "Fronteiras da relação de consumo",
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "chave": "015-cap02-jurisprudencia-essencial-do-capitulo",
+   "titulo": "Jurisprudência essencial sobre o conceito de consumidor e fornecedor",
+   "tem_artigo": true
+  },
+  {
+   "n": 16,
+   "chave": "016-cap03-a-politica-nacional-das-relacoes-de",
+   "titulo": "A Política Nacional das Relações de Consumo (art. 4º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 17,
+   "chave": "017-cap03-instrumentos-da-politica-art-5o-e-di",
+   "titulo": "Instrumentos da política (art. 5º) e direitos básicos (art. 6º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 18,
+   "chave": "018-cap03-a-inversao-do-onus-da-prova-art-6o-v",
+   "titulo": "A inversão do ônus da prova (art. 6º, VIII)",
+   "tem_artigo": true
+  },
+  {
+   "n": 19,
+   "chave": "019-cap03-superendividamento-nocoes-lei-14-181",
+   "titulo": "Superendividamento: noções (Lei 14.181/2021)",
+   "tem_artigo": true
+  },
+  {
+   "n": 20,
+   "chave": "020-cap03-dialogo-das-fontes-e-solidariedade-a",
+   "titulo": "Diálogo das fontes e solidariedade (art. 7º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 21,
+   "chave": "021-cap03-leitura-integrada-como-o-interprete",
+   "titulo": "Leitura integrada dos arts. 4º, 6º e 7º",
+   "tem_artigo": true
+  },
+  {
+   "n": 22,
+   "chave": "022-cap04-vulnerabilidade-o-principio-estrutur",
+   "titulo": "Vulnerabilidade: o princípio estrutural",
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "chave": "023-cap04-as-especies-de-vulnerabilidade",
+   "titulo": "As espécies de vulnerabilidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 24,
+   "chave": "024-cap04-hipervulnerabilidade",
+   "titulo": "Hipervulnerabilidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 25,
+   "chave": "025-cap04-a-boa-fe-objetiva",
+   "titulo": "A boa-fé objetiva",
+   "tem_artigo": true
+  },
+  {
+   "n": 26,
+   "chave": "026-cap04-transparencia-confianca-e-equilibrio",
+   "titulo": "Transparência, confiança e equilíbrio contratual",
+   "tem_artigo": true
+  },
+  {
+   "n": 27,
+   "chave": "027-cap04-a-teoria-do-desvio-produtivo-do-cons",
+   "titulo": "A teoria do desvio produtivo do consumidor",
+   "tem_artigo": true
+  },
+  {
+   "n": 28,
+   "chave": "028-cap04-jurisprudencia-essencial-do-capitulo",
+   "titulo": "Jurisprudência essencial sobre princípios do CDC",
+   "tem_artigo": true
+  },
+  {
+   "n": 29,
+   "chave": "029-cap05-fato-e-vicio-a-distincao-que-decide",
+   "titulo": "Fato e vício: a distinção que decide tudo",
+   "tem_artigo": true
+  },
+  {
+   "n": 30,
+   "chave": "030-cap05-deveres-de-saude-e-seguranca-prevenc",
+   "titulo": "Deveres de saúde e segurança: prevenção (arts. 8º a 10)",
+   "tem_artigo": true
+  },
+  {
+   "n": 31,
+   "chave": "031-cap05-fato-do-produto-arts-12-e-13",
+   "titulo": "Fato do produto (arts. 12 e 13)",
+   "tem_artigo": true
+  },
+  {
+   "n": 32,
+   "chave": "032-cap05-fato-do-servico-art-14",
+   "titulo": "Fato do serviço (art. 14)",
+   "tem_artigo": true
+  },
+  {
+   "n": 33,
+   "chave": "033-cap05-consumidores-equiparados-e-a-vitima",
+   "titulo": "Consumidores equiparados e a vítima do evento (art. 17)",
+   "tem_artigo": true
+  },
+  {
+   "n": 34,
+   "chave": "034-cap05-solidariedade-regresso-e-vedacao-da",
+   "titulo": "Solidariedade, regresso e vedação da denunciação da lide",
+   "tem_artigo": true
+  },
+  {
+   "n": 35,
+   "chave": "035-cap05-prescricao-cinco-anos-art-27",
+   "titulo": "Prescrição de cinco anos do fato do produto ou do serviço (art. 27)",
+   "tem_artigo": true
+  },
+  {
+   "n": 36,
+   "chave": "036-cap06-vicio-a-inadequacao-interna",
+   "titulo": "Vício: a inadequação interna do produto ou serviço",
+   "tem_artigo": true
+  },
+  {
+   "n": 37,
+   "chave": "037-cap06-vicio-de-qualidade-do-produto-art-18",
+   "titulo": "Vício de qualidade do produto (art. 18)",
+   "tem_artigo": true
+  },
+  {
+   "n": 38,
+   "chave": "038-cap06-vicio-de-quantidade-do-produto-art-1",
+   "titulo": "Vício de quantidade do produto e vício do serviço (arts. 19 a 21)",
+   "tem_artigo": true
+  },
+  {
+   "n": 39,
+   "chave": "039-cap06-garantia-legal-e-garantia-contratual",
+   "titulo": "Garantia legal e garantia contratual (arts. 24, 25 e 50)",
+   "tem_artigo": true
+  },
+  {
+   "n": 40,
+   "chave": "040-cap06-decadencia-do-direito-de-reclamar-ar",
+   "titulo": "Decadência do direito de reclamar por vícios (art. 26)",
+   "tem_artigo": true
+  },
+  {
+   "n": 41,
+   "chave": "041-cap06-prescricao-do-fato-art-27-e-quadro-c",
+   "titulo": "Decadência e prescrição: quadro comparativo e jurisprudência",
+   "tem_artigo": true
+  },
+  {
+   "n": 42,
+   "chave": "042-cap07-onde-este-capitulo-se-encaixa",
+   "titulo": "Como se responde pelo fato: quem responde e quanto se indeniza",
+   "tem_artigo": true
+  },
+  {
+   "n": 43,
+   "chave": "043-cap07-o-defeito-o-que-significa-seguranca",
+   "titulo": "O defeito: o que é segurança legitimamente esperada",
+   "tem_artigo": true
+  },
+  {
+   "n": 44,
+   "chave": "044-cap07-quem-responde-a-cadeia-de-fornecimen",
+   "titulo": "A cadeia de fornecimento: quem responde pelo fato",
+   "tem_artigo": true
+  },
+  {
+   "n": 45,
+   "chave": "045-cap07-excludentes-de-responsabilidade",
+   "titulo": "Excludentes de responsabilidade no fato do produto e do serviço",
+   "tem_artigo": true
+  },
+  {
+   "n": 46,
+   "chave": "046-cap07-recall-periculosidade-superveniente",
+   "titulo": "Recall: periculosidade superveniente (art. 10)",
+   "tem_artigo": true
+  },
+  {
+   "n": 47,
+   "chave": "047-cap07-o-dano-indenizavel",
+   "titulo": "O dano indenizável nas relações de consumo",
+   "tem_artigo": true
+  },
+  {
+   "n": 48,
+   "chave": "048-cap07-nexo-causal-prova-e-onus",
+   "titulo": "Nexo causal, prova e ônus no acidente de consumo",
+   "tem_artigo": true
+  },
+  {
+   "n": 49,
+   "chave": "049-cap08-por-que-a-lei-trata-a-oferta-como-vi",
+   "titulo": "A oferta como vínculo e a vinculação da oferta (art. 30)",
+   "tem_artigo": true
+  },
+  {
+   "n": 50,
+   "chave": "050-cap08-descumprimento-da-oferta-art-35",
+   "titulo": "Descumprimento da oferta (art. 35)",
+   "tem_artigo": true
+  },
+  {
+   "n": 51,
+   "chave": "051-cap08-principio-da-identificacao-e-dados-q",
+   "titulo": "Princípio da identificação da publicidade (art. 36)",
+   "tem_artigo": true
+  },
+  {
+   "n": 52,
+   "chave": "052-cap08-onus-da-prova-do-patrocinador-art-38",
+   "titulo": "Ônus da prova do patrocinador (art. 38)",
+   "tem_artigo": true
+  },
+  {
+   "n": 53,
+   "chave": "053-cap09-o-sistema-misto-de-controle-da-publi",
+   "titulo": "O sistema misto de controle da publicidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 54,
+   "chave": "054-cap09-publicidade-dirigida-a-criancas-e-ad",
+   "titulo": "Publicidade dirigida a crianças e adolescentes",
+   "tem_artigo": true
+  },
+  {
+   "n": 55,
+   "chave": "055-cap09-publicidade-subliminar-clandestina-e",
+   "titulo": "Publicidade subliminar, clandestina, merchandising e comparativa",
+   "tem_artigo": true
+  },
+  {
+   "n": 56,
+   "chave": "056-cap09-publicidade-e-informacao-de-precos",
+   "titulo": "Publicidade e informação de preços (Decreto 5.903/2006)",
+   "tem_artigo": true
+  },
+  {
+   "n": 57,
+   "chave": "057-cap09-influenciadores-digitais",
+   "titulo": "Influenciadores digitais e publicidade dissimulada",
+   "tem_artigo": true
+  },
+  {
+   "n": 58,
+   "chave": "058-cap09-mensagens-nao-solicitadas-spam-telem",
+   "titulo": "Mensagens não solicitadas (spam), telemarketing e assédio",
+   "tem_artigo": true
+  },
+  {
+   "n": 59,
+   "chave": "059-cap10-o-que-e-pratica-abusiva-e-o-rol-do-a",
+   "titulo": "Prática abusiva e o rol do art. 39",
+   "tem_artigo": true
+  },
+  {
+   "n": 60,
+   "chave": "060-cap10-orcamento-previo-e-controle-de-preco",
+   "titulo": "Orçamento prévio, controle de preços e cobrança (arts. 40 a 42)",
+   "tem_artigo": true
+  },
+  {
+   "n": 61,
+   "chave": "061-cap10-bancos-de-dados-e-cadastros-de-consu",
+   "titulo": "Bancos de dados e cadastros de consumidores (arts. 43 e 44)",
+   "tem_artigo": true
+  },
+  {
+   "n": 62,
+   "chave": "062-cap11-do-consentimento-ao-conteudo-a-logic",
+   "titulo": "A lógica da proteção contratual: do consentimento ao conteúdo",
+   "tem_artigo": true
+  },
+  {
+   "n": 63,
+   "chave": "063-cap11-interpretacao-mais-favoravel-art-47",
+   "titulo": "Interpretação favorável (art. 47) e arrependimento (art. 49)",
+   "tem_artigo": true
+  },
+  {
+   "n": 64,
+   "chave": "064-cap11-garantia-legal-e-garantia-contratual",
+   "titulo": "Garantias legal e contratual (arts. 24 e 50) e cláusulas abusivas",
+   "tem_artigo": true
+  },
+  {
+   "n": 65,
+   "chave": "065-cap11-comercio-eletronico-o-decreto-7-962",
+   "titulo": "Comércio eletrônico: o Decreto 7.962/2013 (informações e atendimento)",
+   "tem_artigo": true
+  },
+  {
+   "n": 66,
+   "chave": "066-cap11-contrato-de-adesao-art-54",
+   "titulo": "Contrato de adesão (art. 54)",
+   "tem_artigo": true
+  },
+  {
+   "n": 67,
+   "chave": "067-cap12-o-cdc-e-o-sistema-financeiro",
+   "titulo": "O CDC e o sistema financeiro",
+   "tem_artigo": true
+  },
+  {
+   "n": 68,
+   "chave": "068-cap12-informacao-multa-de-mora-e-liquidaca",
+   "titulo": "Informação, multa de mora e liquidação antecipada (art. 52)",
+   "tem_artigo": true
+  },
+  {
+   "n": 69,
+   "chave": "069-cap12-oferta-de-credito-e-credito-responsa",
+   "titulo": "Oferta de crédito e crédito responsável (arts. 54-A a 54-G)",
+   "tem_artigo": true
+  },
+  {
+   "n": 70,
+   "chave": "070-cap12-contratos-bancarios-na-jurisprudenci",
+   "titulo": "Contratos bancários na jurisprudência do STJ",
+   "tem_artigo": true
+  },
+  {
+   "n": 71,
+   "chave": "071-cap12-consorcio-lei-11-795-2008-e-o-cdc",
+   "titulo": "Consórcio (Lei 11.795/2008) e o CDC",
+   "tem_artigo": true
+  },
+  {
+   "n": 72,
+   "chave": "072-cap12-arrendamento-mercantil-leasing-e-rev",
+   "titulo": "Arrendamento mercantil (leasing) e revisão do contrato",
+   "tem_artigo": true
+  },
+  {
+   "n": 73,
+   "chave": "073-cap13-por-que-o-superendividamento-exige-u",
+   "titulo": "Por que o superendividamento exige um regime próprio",
+   "tem_artigo": true
+  },
+  {
+   "n": 74,
+   "chave": "074-cap13-conceito-e-delimitacao-art-54-a",
+   "titulo": "Conceito e delimitação do superendividamento (art. 54-A)",
+   "tem_artigo": true
+  },
+  {
+   "n": 75,
+   "chave": "075-cap13-minimo-existencial-o-parametro-de-pr",
+   "titulo": "Mínimo existencial: o parâmetro de preservação",
+   "tem_artigo": true
+  },
+  {
+   "n": 76,
+   "chave": "076-cap13-prevencao-principios-instrumentos-e",
+   "titulo": "Prevenção do superendividamento: princípios e direitos básicos",
+   "tem_artigo": true
+  },
+  {
+   "n": 77,
+   "chave": "077-cap13-repactuacao-de-dividas-a-fase-da-con",
+   "titulo": "Repactuação de dívidas: a fase da conciliação (art. 104-A)",
+   "tem_artigo": true
+  },
+  {
+   "n": 78,
+   "chave": "078-cap13-processo-por-superendividamento-o-pl",
+   "titulo": "Superendividamento: o plano judicial compulsório (art. 104-B)",
+   "tem_artigo": true
+  },
+  {
+   "n": 79,
+   "chave": "079-cap13-a-fase-administrativa-art-104-c-e-ju",
+   "titulo": "Fase administrativa do superendividamento (art. 104-C)",
+   "tem_artigo": true
+  },
+  {
+   "n": 80,
+   "chave": "080-cap14-como-pensar-um-contrato-de-consumo-e",
+   "titulo": "Como pensar um contrato de consumo \"em espécie",
+   "tem_artigo": false
+  },
+  {
+   "n": 81,
+   "chave": "081-cap14-educacao-contratos-escolares-e-mensa",
+   "titulo": "Contratos escolares e mensalidades (Lei 9.870/1999)",
+   "tem_artigo": true
+  },
+  {
+   "n": 82,
+   "chave": "082-cap14-turismo-hospedagem-e-viagens",
+   "titulo": "Turismo, hospedagem e viagens",
+   "tem_artigo": true
+  },
+  {
+   "n": 83,
+   "chave": "083-cap14-transporte-aereo",
+   "titulo": "Transporte aéreo: regimes doméstico e internacional",
+   "tem_artigo": true
+  },
+  {
+   "n": 84,
+   "chave": "084-cap15-comercio-eletronico-o-decreto-7-962",
+   "titulo": "Comércio eletrônico: origem e finalidade do Decreto 7.962/2013",
+   "tem_artigo": true
+  },
+  {
+   "n": 85,
+   "chave": "085-cap15-plataformas-marketplaces-e-cadeia-de",
+   "titulo": "Plataformas, marketplaces e cadeia de fornecimento",
+   "tem_artigo": false
+  },
+  {
+   "n": 86,
+   "chave": "086-cap15-contratos-eletronicos-assinaturas-e",
+   "titulo": "Contratos eletrônicos, assinaturas e práticas abusivas",
+   "tem_artigo": true
+  },
+  {
+   "n": 87,
+   "chave": "087-cap15-criancas-e-adolescentes-no-ambiente",
+   "titulo": "Crianças e adolescentes no ambiente digital: a Lei 15.211/2025",
+   "tem_artigo": true
+  },
+  {
+   "n": 88,
+   "chave": "088-cap15-dados-pessoais-e-consumo-lgpd-e-cdc",
+   "titulo": "Dados pessoais e consumo: LGPD e CDC",
+   "tem_artigo": true
+  },
+  {
+   "n": 89,
+   "chave": "089-cap15-golpes-e-fraudes-digitais-responsabi",
+   "titulo": "Golpes e fraudes digitais: responsabilidade dos bancos e das plataformas",
+   "tem_artigo": false
+  },
+  {
+   "n": 90,
+   "chave": "090-cap15-algoritmos-discriminacao-e-inteligen",
+   "titulo": "Algoritmos, discriminação e inteligência artificial no consumo",
+   "tem_artigo": true
+  },
+  {
+   "n": 91,
+   "chave": "091-cap16-servicos-publicos-e-o-art-22-do-cdc",
+   "titulo": "Serviços públicos e o art. 22 do CDC",
+   "tem_artigo": true
+  },
+  {
+   "n": 92,
+   "chave": "092-cap16-regulacao-setorial-e-piso-consumeris",
+   "titulo": "Regulação setorial e piso consumerista",
+   "tem_artigo": true
+  },
+  {
+   "n": 93,
+   "chave": "093-cap16-planos-e-seguros-de-saude",
+   "titulo": "Planos e seguros de saúde: Lei 9.656/1998 e CDC",
+   "tem_artigo": true
+  },
+  {
+   "n": 94,
+   "chave": "094-cap16-transporte-aereo-internacional-conve",
+   "titulo": "Transporte aéreo internacional: Convenção de Montreal e CDC",
+   "tem_artigo": true
+  },
+  {
+   "n": 95,
+   "chave": "095-cap16-contrato-de-seguro-lei-15-040-2024-e",
+   "titulo": "Contrato de seguro: Lei 15.040/2024 e CDC",
+   "tem_artigo": true
+  },
+  {
+   "n": 96,
+   "chave": "096-cap17-defesa-individual-em-juizo",
+   "titulo": "Defesa individual do consumidor em juízo",
+   "tem_artigo": true
+  },
+  {
+   "n": 97,
+   "chave": "097-cap17-tutela-especifica-art-84",
+   "titulo": "Tutela específica nas ações do consumidor (art. 84)",
+   "tem_artigo": true
+  },
+  {
+   "n": 98,
+   "chave": "098-cap17-seguradora-e-vedacao-da-denunciacao",
+   "titulo": "Chamamento da seguradora e arbitragem nas relações de consumo",
+   "tem_artigo": true
+  },
+  {
+   "n": 99,
+   "chave": "099-cap17-os-interesses-protegidos-coletivamen",
+   "titulo": "Interesses difusos, coletivos e individuais homogêneos (art. 81)",
+   "tem_artigo": true
+  },
+  {
+   "n": 100,
+   "chave": "100-cap17-condenacao-generica-liquidacao-e-exe",
+   "titulo": "Condenação genérica, liquidação e execução nas ações coletivas",
+   "tem_artigo": true
+  },
+  {
+   "n": 101,
+   "chave": "101-cap17-coisa-julgada-e-litispendencia-arts",
+   "titulo": "Coisa julgada e litispendência nas ações coletivas (arts. 103 e 104)",
+   "tem_artigo": true
+  },
+  {
+   "n": 102,
+   "chave": "102-cap17-desconsideracao-da-personalidade-jur",
+   "titulo": "Desconsideração da personalidade jurídica (art. 28)",
+   "tem_artigo": true
+  },
+  {
+   "n": 103,
+   "chave": "103-cap17-o-ministerio-publico-na-defesa-do-co",
+   "titulo": "O Ministério Público na defesa do consumidor",
+   "tem_artigo": true
+  },
+  {
+   "n": 104,
+   "chave": "104-cap18-o-consumidor-perante-a-justica-um-ma",
+   "titulo": "O consumidor perante a Justiça: um mapa dos caminhos",
+   "tem_artigo": true
+  },
+  {
+   "n": 105,
+   "chave": "105-cap18-foro-do-consumidor-e-clausula-de-ele",
+   "titulo": "Foro do consumidor e cláusula de eleição de foro",
+   "tem_artigo": true
+  },
+  {
+   "n": 106,
+   "chave": "106-cap18-cumprimento-de-sentenca-e-execucao",
+   "titulo": "Cumprimento de sentença e execução nas relações de consumo",
+   "tem_artigo": true
+  },
+  {
+   "n": 107,
+   "chave": "107-cap18-meios-consensuais-e-administrativos",
+   "titulo": "Meios consensuais e administrativos: Consumidor.gov.br",
+   "tem_artigo": true
+  }
+ ]
+}

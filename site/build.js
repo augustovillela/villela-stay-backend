@@ -58,6 +58,8 @@ let FC_PATHS = [];
 let FC_LLMS = '';
 let UR_PATHS = [];
 let UR_LLMS = '';
+let CO_PATHS = [];
+let CO_LLMS = '';
 let GA_PATHS = [];                      // rotas da série Google AI na Prática (só PT)
 let GA_LLMS = '';                       // seção da série Google AI na Prática no llms.txt
 let GK_PATHS = [];                      // rotas da série Grok AI na Prática (só PT)
@@ -4509,6 +4511,7 @@ let lcArtigos = [];
 let csArtigos = [];
 let soArtigos = [];
 let gaArtigos = [];
+let coArtigos = [];
 let urArtigos = [];
 let fcArtigos = [];
 let ecArtigos = [];
@@ -6455,6 +6458,272 @@ Livro completo: ${GA_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${GA
 ${gaArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
     console.log(`Blog Google AI na Prática: hub + ${gaNoAr} de ${gaTotal} artigos + ${gaApoio.length} material(is) de apoio`);
+  }
+
+  // ---- Série "Direito do Consumidor" (curso animado de 25 aulas: Gemini e o ecossistema Google no dia a dia, no estudo e no trabalho): mesmo padrão da série Direito do Consumidor ----
+  // Publicada em 03/10/2026, com o livro já na Livraria e o curso publicado na Academy (produto
+  // aurLkdbxXuyH): os dois anúncios apontam para as páginas de venda próprias. O artigo.css é o
+  // mesmo das séries anteriores, todo sob .cap.
+  const CO_DIR = path.join(__dirname, 'content', 'direito-consumidor');
+  const CO_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-direito-consumidor';
+  const CO_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-direito-consumidor';
+  const coDestexto = s => String(s).replace(/<[^>]+>/g, '')
+    .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
+    .replace(/&([a-z]+);/gi, (m, n) => ENTS[n.toLowerCase()] !== undefined ? ENTS[n.toLowerCase()] : m);
+
+  if (fs.existsSync(CO_DIR)) {
+    const coCss = fs.readFileSync(path.join(CO_DIR, 'artigo.css'), 'utf8');
+    const coLe = n => JSON.parse(fs.readFileSync(path.join(CO_DIR, n), 'utf8').replace(/^﻿/, ''));
+    const coGrade = coLe('grade.json');
+    let coFaq = {}, coApoio = [];
+    try { coFaq = coLe('faq.json'); } catch (e) { console.warn('[direito-consumidor] sem faq.json — artigos sairão sem perguntas frequentes'); }
+    try { coApoio = coLe('apoio.json'); } catch (e) { console.warn('[direito-consumidor] sem apoio.json — hub sairá sem material de apoio'); }
+
+    coArtigos = fs.readdirSync(CO_DIR).filter(f => /^\d{3}-.+\.html$/.test(f)).sort().map(f => {
+      const raw = fs.readFileSync(path.join(CO_DIR, f), 'utf8');
+      const metaMatch = raw.match(/^<!--META (.*?) -->/);
+      if (!metaMatch) throw new Error(`[direito-consumidor] META ausente em ${f}`);
+      const meta = JSON.parse(metaMatch[1]);
+      const corpo = raw.replace(/^<!--META .*? -->\r?\n?/, '');
+      const secoes = corpo.split(/(?=<h2>)/).map(s => s.trim()).filter(Boolean).map(p => {
+        const m = p.match(/^<h2>(.*?)<\/h2>/);
+        return { titulo: m ? coDestexto(m[1]) : 'Abertura', html: p };
+      });
+      if (meta.aplicar_html) secoes.push({ titulo: 'Para aplicar hoje', html: `<div class="box aplicar"><h2>Para aplicar hoje</h2>${meta.aplicar_html}</div>`, final: true });
+      const txt = s => s.html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().length;
+      const fim = secoes.filter(s => s.final);
+      const meio = secoes.filter(s => !s.final);
+      const porParte = Math.max(1500, Math.ceil(meio.reduce((n, s) => n + txt(s), 0) / Math.max(1, 6 - fim.length)));
+      const grupos = [];
+      for (const s of meio) {
+        const ult = grupos[grupos.length - 1];
+        if (ult && txt(ult) < porParte) ult.html += String.fromCharCode(10) + s.html;
+        else grupos.push({ titulo: s.titulo, html: s.html });
+      }
+      const chave = f.replace(/\.html$/, '');
+      const slug = `direito-consumidor-${chave}`;
+      return {
+        ...meta, chave, slug,
+        tituloTexto: coDestexto(meta.titulo), subtituloTexto: coDestexto(meta.subtitulo),
+        secoes: [...grupos, ...fim],
+        indice: (meta.indice || []).map(t => coDestexto(t)),
+        faq: coFaq[chave] || [],
+        min: parseInt((meta.meta.match(/Leitura de (\d+) min/) || [])[1], 10) || 10,
+        caminho: `/blog/${slug}.html`,
+        n: parseInt(meta.modulo, 10),
+      };
+    });
+
+    // Trava: casca vazia não vai ao ar (corpo, resumo e índice), e a grade tem de bater com os arquivos.
+    const coComArtigo = coGrade.aulas.filter(a => a.tem_artigo).map(a => a.n);
+    for (const a of coArtigos) {
+      if (!a.secoes.length || !a.resumo_html || !a.indice.length) {
+        throw new Error(`[direito-consumidor] aula ${a.n} exportada sem material completo (corpo/resumo/índice)`);
+      }
+      if (!coComArtigo.includes(a.n)) throw new Error(`[direito-consumidor] aula ${a.n} tem artigo mas a grade diz que não`);
+    }
+    if (coArtigos.length !== coComArtigo.length) throw new Error(`[direito-consumidor] grade diz ${coComArtigo.length} aulas com artigo, mas há ${coArtigos.length} artigos exportados`);
+    const coSemFaq = coArtigos.filter(a => !a.faq.length).map(a => a.chave);
+    if (coSemFaq.length) console.warn(`[direito-consumidor] SEM perguntas frequentes: ${coSemFaq.join(', ')} — escrever em content/direito-consumidor/faq.json`);
+
+    const coAnuncio = (qual, min = false) => qual === 'livro'
+      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${CO_LIVRO}" target="_blank" rel="noopener">
+          <span class="cap-ad-icone">📘</span>
+          <span class="cap-ad-txt"><strong>Livro Direito do Consumidor</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
+          <span class="cap-ad-btn">Ver na Livraria →</span></a>`
+      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${CO_CURSO}" target="_blank" rel="noopener">
+          <span class="cap-ad-icone">🎓</span>
+          <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
+          <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
+    const CO_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(coAnuncio('livro', true))},${JSON.stringify(coAnuncio('curso', true))}];`);
+    const CO_CSS = `${coCss}${CAP_CSS_EXTRA}
+.cap-hero .cap-trilha a{color:#e8d3a6}
+.cap-hero .cap-trilha a:hover{color:#fff}
+/* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
+/* Endereço longo de fonte (support.google.com/...) não quebra sozinho e alargava a página no celular. */
+@media (max-width:640px){.cap-corpo table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}.cap-corpo code,.cap-corpo li,.cap-corpo p{overflow-wrap:anywhere;word-break:break-word}}
+.cg-estado{display:inline-block;font:700 10px/1.6 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:1px 8px;border-radius:999px;background:#eee8de;color:#7a746b;vertical-align:middle;white-space:nowrap}
+.cap-card .cg-estado{margin-left:6px}
+.cg-estado.no-ar{background:#e6f1ec;color:#1f6b52}
+.cap-sumario-lista .cg-estado{display:block;width:fit-content;margin:4px 0 0}
+.cap-sumario-lista a{flex-wrap:nowrap}
+.cap-sumario-lista a>span.tx{flex:1 1 auto;min-width:0}
+.cap-sumario-lista li.falta{color:#7a746b}
+.cap-sumario-lista li.falta span.tit{display:flex;flex-wrap:nowrap;gap:10px;align-items:baseline;padding:8px 10px;font-size:15px;line-height:1.35}
+.cap-sumario-lista li.falta span.tx{flex:1 1 auto;min-width:0}
+.cap-sumario-lista li.falta b{flex:0 0 auto;min-width:22px;color:#b3aa9c;font-variant-numeric:tabular-nums}
+.cg-apoio{max-width:1080px;margin:34px auto;padding:26px 24px;border:1px solid var(--line);border-radius:18px;background:#fff}
+.cg-apoio h2{margin:0 0 6px;font:700 24px/1.25 Georgia,serif;color:var(--navy)}
+.cg-apoio>p{color:#675f56;margin:0 0 16px}
+.cg-apoio .cap-grade{padding:0}
+.cg-doc{max-width:820px;margin:0 auto;padding:30px 24px 60px}
+.cg-doc h2{font:700 26px/1.25 Georgia,serif;color:var(--navy);margin:34px 0 12px}`;
+
+    const coTotal = coGrade.total;
+    const coLinhaGrade = (aula, atual) => {
+      const art = coArtigos.find(a => a.n === aula.n);
+      if (!art) return `<li class="falta"><span class="tit"><b>${aula.n}</b> <span class="tx">${esc(aula.titulo)}</span></span></li>`;
+      return `<li${atual === aula.n ? ' class="aqui"' : ''}><a href="${art.caminho}"><b>${aula.n}</b> <span class="tx">${esc(art.tituloTexto)}</span></a></li>`;
+    };
+
+    fs.mkdirSync(path.join(od, 'direito-consumidor'), { recursive: true });
+    fs.mkdirSync(path.join(od, 'direito-consumidor', 'apoio'), { recursive: true });
+
+    for (const [iArt, a] of coArtigos.entries()) {
+      const url = `${SITE_URL}${a.caminho}`;
+      const ant = coArtigos[iArt - 1], prox = coArtigos[iArt + 1];
+      const dados = Buffer.from(JSON.stringify({ secoes: a.secoes.map(s => ({ t: s.titulo, h: s.html })) }), 'utf8').toString('base64');
+      const lds = [{
+        '@context': 'https://schema.org', '@type': 'BlogPosting', headline: a.tituloTexto, description: a.descricao, ...serieImagem('direito-consumidor').ld,
+        abstract: a.subtituloTexto, url, mainEntityOfPage: url, inLanguage: 'pt-BR',
+        datePublished: '2026-10-03', dateModified: capHojeISO,
+        author: { '@type': 'Person', name: 'Augusto Villela' }, publisher: { '@id': ORG_ID },
+        isPartOf: { '@type': 'Blog', '@id': `${SITE_URL}/direito-consumidor/#serie` },
+        articleSection: 'Direito do Consumidor', keywords: a.indice.slice(0, 8).join(', '),
+        isBasedOn: { '@type': 'Book', name: 'Direito do Consumidor', author: { '@type': 'Person', name: 'Augusto Villela' }, url: CO_LIVRO },
+        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.cap-resumo', '.cap-faq'] },
+      }, {
+        '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Início', item: SITE_URL },
+          { '@type': 'ListItem', position: 2, name: 'Blog', item: `${SITE_URL}/blog.html` },
+          { '@type': 'ListItem', position: 3, name: 'Direito do Consumidor', item: `${SITE_URL}/direito-consumidor/` },
+          { '@type': 'ListItem', position: 4, name: a.tituloTexto, item: url },
+        ]
+      }];
+      if (a.faq.length) lds.push({
+        '@context': 'https://schema.org', '@type': 'FAQPage',
+        mainEntity: a.faq.map(([q, r]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: r } })),
+      });
+
+      const corpo = `
+<div class="cap cap-artigo">
+  <header class="cap-hero"><div class="in">
+    <nav class="cap-trilha" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <a href="/direito-consumidor/">Direito do Consumidor</a> <span aria-hidden="true">›</span> <span>Post ${a.n} de ${coTotal}</span></nav>
+    <h1>${a.titulo}</h1>
+    <p class="sub">${a.subtitulo}</p>
+    <div class="meta">${a.meta}</div>
+  </div></header>
+  <div class="cap-faixa">${coAnuncio('livro', true)}${coAnuncio('curso', true)}</div>
+  <section class="cap-publico">
+    ${a.resumo_html ? `<div class="cap-resumo"><h2>Resumo da aula</h2>${a.resumo_html}</div>` : ''}
+    ${a.indice.length ? `<div class="cap-indice"><h2>Neste artigo</h2><ol>${a.indice.map(t => `<li>${esc(t)}</li>`).join('')}</ol></div>` : ''}
+  </section>
+  <div class="cap-progresso"><i id="cap-prog"></i></div>
+  <p class="cap-aviso">O artigo é lido por partes. Use os botões abaixo para avançar — a aula em vídeo e o material de apoio ficam no curso, e o método completo, no livro.</p>
+  <noscript><div class="cap-nojs">O desenvolvimento deste artigo é montado no navegador e precisa de JavaScript. O resumo e as perguntas frequentes aqui em cima já respondem o essencial; o método completo está no <a href="${CO_LIVRO}">livro</a> e no <a href="${CO_CURSO}">curso Direito do Consumidor</a>.</div></noscript>
+  <div class="cap-corpo" id="cap-corpo"></div>
+  <nav class="cap-nav" aria-label="Partes do artigo">
+    <button type="button" id="cap-ant">← Anterior</button>
+    <div class="cap-passos" id="cap-passos"></div>
+    <button type="button" id="cap-prox" class="prim">Continuar lendo →</button>
+  </nav>
+  ${a.faq.length ? `<section class="cap-faq"><h2>Perguntas frequentes</h2>${a.faq.map(([q, r]) => `<h3>${esc(q)}</h3><p>${esc(r)}</p>`).join('')}</section>` : ''}
+  <div class="cap-faixa">${coAnuncio('curso')}${coAnuncio('livro')}</div>
+  <nav class="cap-irmaos" aria-label="Outros artigos da série">
+    ${ant ? `<a class="cap-irmao cap-irmao-ant" href="${ant.caminho}"><span class="rot">← Post ${ant.n}</span><span class="tit">${esc(ant.tituloTexto)}</span></a>` : '<span class="cap-irmao cap-irmao-vazio"></span>'}
+    <a class="cap-irmao cap-irmao-indice" href="/direito-consumidor/"><span class="rot">☰ Índice</span><span class="tit">${coArtigos.length === 1 ? 'O artigo publicado' : `Os ${coArtigos.length} artigos publicados`}</span></a>
+    ${prox ? `<a class="cap-irmao cap-irmao-prox" href="${prox.caminho}"><span class="rot">Post ${prox.n} →</span><span class="tit">${esc(prox.tituloTexto)}</span></a>` : '<span class="cap-irmao cap-irmao-vazio"></span>'}
+  </nav>
+  <details class="cap-sumario">
+    <summary>Ir direto para outra aula</summary>
+    <ol class="cap-sumario-lista">${coGrade.aulas.map(g => coLinhaGrade(g, a.n)).join('')}</ol>
+  </details>
+  <div class="cap-rodape-art"><div class="in"><span>Material do curso <strong>Direito do Consumidor</strong>, de Augusto Villela.</span><span><a href="/blog.html">← Voltar ao Blog</a></span></div></div>
+  <script type="application/json" id="cap-dados">${dados}</script>
+</div>`;
+      const html = layout(`${a.tituloTexto} | Blog Direito do Consumidor`, a.descricao, corpo, {
+        caminho: a.caminho, semIdiomas: true, ogType: 'article', ...serieImagem('direito-consumidor').og,
+        extraHead: `<meta name="robots" content="index,follow,noarchive"><style>${CO_CSS}</style>`
+          + lds.map(l => `<script type="application/ld+json">${JSON.stringify(l)}</script>`).join(''),
+      }).replace('</body>', `<script>${CO_JS}</script>\n</body>`);
+      fs.writeFileSync(path.join(od, 'blog', `${a.slug}.html`), html);
+    }
+
+    // Material de apoio aberto (se houver em apoio.json): referência, não o desenvolvimento da aula.
+    for (const doc of coApoio) {
+      const cam = `/direito-consumidor/apoio/${doc.chave}.html`;
+      const urlDoc = `${SITE_URL}${cam}`;
+      const ldDoc = {
+        '@context': 'https://schema.org', '@type': 'WebPage', name: doc.titulo, url: urlDoc,
+        inLanguage: 'pt-BR', isPartOf: { '@id': `${SITE_URL}/direito-consumidor/#serie` },
+        author: { '@type': 'Person', name: 'Augusto Villela' }, publisher: { '@id': ORG_ID },
+      };
+      fs.writeFileSync(path.join(od, 'direito-consumidor', 'apoio', `${doc.chave}.html`), layout(
+        `${doc.titulo} — Direito do Consumidor | Villela Stay`,
+        `${doc.titulo}: material de apoio aberto da série Direito do Consumidor, de Augusto Villela.`,
+        `<div class="cap">
+  <section class="cap-hub-hero"><h1>${esc(doc.titulo)}</h1><p>Material de apoio da série <strong>Direito do Consumidor</strong>, de Augusto Villela.</p></section>
+  <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <a href="/direito-consumidor/">Direito do Consumidor</a> <span aria-hidden="true">›</span> <span>${esc(doc.titulo)}</span></nav>
+  <div class="cg-doc">${doc.html}</div>
+  <div class="cap-faixa">${coAnuncio('livro')}${coAnuncio('curso')}</div>
+</div>`,
+        { caminho: cam, semIdiomas: true, extraHead: `<style>${CO_CSS}</style><script type="application/ld+json">${JSON.stringify(ldDoc)}</script>` }
+      ));
+    }
+
+    // hub da série: /direito-consumidor/
+    const coCards = coArtigos.map(a => `
+  <a class="cap-card" href="${a.caminho}">
+    <span class="n">Post ${a.n}${a.gravada ? '<span class="cg-estado no-ar">artigo e vídeo no ar</span>' : '<span class="cg-estado">artigo no ar · videoaula em produção</span>'}</span>
+    <h3>${esc(a.tituloTexto)}</h3>
+    <p>${esc(a.subtituloTexto)}</p>
+    <span class="min">Leitura de ${a.min} min · ${a.secoes.length} partes</span>
+  </a>`).join('\n');
+    const coApoioCards = coApoio.map(d => `
+  <a class="cap-card" href="/direito-consumidor/apoio/${d.chave}.html">
+    <span class="n">Material de apoio</span>
+    <h3>${esc(d.titulo)}</h3>
+    <p>Aberto, para consultar a qualquer momento — vale para o curso inteiro.</p>
+  </a>`).join('\n');
+    const coNoAr = coArtigos.length;
+    const coHubLd = [{
+      '@context': 'https://schema.org', '@type': 'Blog', '@id': `${SITE_URL}/direito-consumidor/#serie`,
+      name: 'Direito do Consumidor — a série', inLanguage: 'pt-BR', publisher: { '@id': ORG_ID },
+      blogPost: coArtigos.map(a => ({ '@type': 'BlogPosting', headline: a.tituloTexto, url: `${SITE_URL}${a.caminho}`, description: a.descricao })),
+    }, {
+      '@context': 'https://schema.org', '@type': 'ItemList',
+      name: `Direito do Consumidor — ${coNoAr} ${coNoAr === 1 ? 'artigo publicado' : 'artigos publicados'}`,
+      numberOfItems: coNoAr,
+      itemListElement: coArtigos.map((a, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE_URL}${a.caminho}`, name: a.tituloTexto })),
+    }];
+    fs.writeFileSync(path.join(od, 'direito-consumidor', 'index.html'), layout(
+      'Direito do Consumidor: a série do curso | Villela Stay',
+      `A série Direito do Consumidor, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${coNoAr} artigos no ar.`,
+      `
+<div class="cap">
+  <section class="cap-hub-hero">
+    <h1>Direito do Consumidor <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
+    <p>${esc(coGrade.subtitulo)}. São ${coTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+  </section>
+  <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Direito do Consumidor</span></nav>
+  <div class="cap-faixa">${coAnuncio('livro')}${coAnuncio('curso')}</div>
+  <section class="cap-sumario-hub">
+    <h2>Índice da série</h2>
+    <p>As ${coTotal} aulas do curso, na ordem. Cada uma tem o seu artigo.</p>
+    <ol class="cap-sumario-lista">${coGrade.aulas.map(g => coLinhaGrade(g)).join('')}</ol>
+  </section>
+  <div class="cap-grade">${coCards}</div>
+  ${coApoio.length ? `<section class="cg-apoio"><h2>Material de apoio</h2><p>Aberto para qualquer leitor, sem login.</p><div class="cap-grade">${coApoioCards}</div></section>` : ''}
+  <div class="cap-faixa">${coAnuncio('curso')}${coAnuncio('livro')}</div>
+</div>`,
+      { caminho: '/direito-consumidor/', semIdiomas: true, ...serieImagem('direito-consumidor').og, extraHead: `<style>${CO_CSS}</style>` + coHubLd.map(l => `<script type="application/ld+json">${JSON.stringify(l)}</script>`).join('') }
+    ));
+
+    CO_PATHS = ['/direito-consumidor/', ...coArtigos.map(a => a.caminho), ...coApoio.map(d => `/direito-consumidor/apoio/${d.chave}.html`)];
+    CO_LLMS = `## Blog: Direito do Consumidor (${coNoAr} artigos, em português)
+
+Série do livro e do curso *Direito do Consumidor — para o dia a dia, o estudo e o trabalho*, de Augusto
+Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
+que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, conversa por voz,
+escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
+defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
+Índice da série: ${SITE_URL}/direito-consumidor/
+Livro completo: ${CO_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${CO_CURSO.split('?')[0]}
+
+${coArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
+`;
+    console.log(`Blog Direito do Consumidor: hub + ${coNoAr} de ${coTotal} artigos + ${coApoio.length} material(is) de apoio`);
   }
 
   // ---- Série "Direito Urbanístico e Imobiliário" (curso animado de 25 aulas: Gemini e o ecossistema Google no dia a dia, no estudo e no trabalho): mesmo padrão da série Direito Urbanístico e Imobiliário ----
@@ -15567,6 +15836,18 @@ const urCardsHub = LANG !== 'pt' || !urArtigos.length ? '' : `
     </div>
   </a>`;
 
+
+const coCardsHub = LANG !== 'pt' || !coArtigos.length ? '' : `
+  <a class="blog-card blog-card-serie" href="/direito-consumidor/">
+    <div class="blog-card-img">${img('/blog-img/direito-consumidor-1.jpg', { alt: 'Capa da série Direito do Consumidor', width: 1920, height: 1080, sizes: '(max-width: 640px) 100vw, 400px' })}</div>
+    <div class="blog-card-info">
+      <span class="tema-tag tema-chatgpt">🛒 Série · Direito</span>
+      <h3>Direito do Consumidor</h3>
+      <p>Direito do Consumidor em partes curtas, uma por assunto, a partir do livro. O livro completo e o Villela Academy têm o resto.</p>
+      <span class="blog-card-leia">Ver os ${coArtigos.length} artigos →</span>
+    </div>
+  </a>`;
+
 // Série O Homem Contemporâneo (desenvolvimento pessoal). Card com a capa do curso.
 const hoCardsHub = LANG !== 'pt' || !hoArtigos.length ? '' : `
   <a class="blog-card blog-card-serie" href="/homem-contemporaneo/">
@@ -15761,6 +16042,7 @@ const buscaItens = [
     ...ecArtigos.map(a => ({ t: a.tituloTexto, d: a.descricao, s: '👶 ECA', u: a.caminho, n: `Post ${a.n}` })),
     ...fcArtigos.map(a => ({ t: a.tituloTexto, d: a.descricao, s: '🤝 Formas Consensuais', u: a.caminho, n: `Post ${a.n}` })),
     ...urArtigos.map(a => ({ t: a.tituloTexto, d: a.descricao, s: '🏙️ Direito Urbanístico e Imobiliário', u: a.caminho, n: `Post ${a.n}` })),
+    ...coArtigos.map(a => ({ t: a.tituloTexto, d: a.descricao, s: '🛒 Direito do Consumidor', u: a.caminho, n: `Post ${a.n}` })),
     ...gaArtigos.map(a => ({ t: a.tituloTexto, d: a.descricao, s: '✨ Google AI na Prática', u: a.caminho, n: `Aula ${a.n}` })),
     ...gkArtigos.map(a => ({ t: a.tituloTexto, d: a.descricao, s: '✨ Grok AI na Prática', u: a.caminho, n: `Aula ${a.n}` })),
     ...agArtigos.map(a => ({ t: a.tituloTexto, d: a.descricao, s: '🤖 Inteligência Artificial Agêntica na Prática', u: a.caminho, n: `Aula ${a.n}` })),
@@ -15902,6 +16184,7 @@ const blogLd = {
         ...(ecArtigos.length ? [{ '@type': 'Blog', '@id': `${SITE_URL}/eca/#serie`, name: 'ECA — a série', url: `${SITE_URL}/eca/` }] : []),
         ...(fcArtigos.length ? [{ '@type': 'Blog', '@id': `${SITE_URL}/formas-consensuais/#serie`, name: 'Formas Consensuais — a série', url: `${SITE_URL}/formas-consensuais/` }] : []),
         ...(urArtigos.length ? [{ '@type': 'Blog', '@id': `${SITE_URL}/direito-urbanistico/#serie`, name: 'Direito Urbanístico e Imobiliário — a série', url: `${SITE_URL}/direito-urbanistico/` }] : []),
+        ...(coArtigos.length ? [{ '@type': 'Blog', '@id': `${SITE_URL}/direito-consumidor/#serie`, name: 'Direito do Consumidor — a série', url: `${SITE_URL}/direito-consumidor/` }] : []),
         ...(gaArtigos.length ? [{ '@type': 'Blog', '@id': `${SITE_URL}/google-ai/#serie`, name: 'Google AI na Prática — a série', url: `${SITE_URL}/google-ai/` }] : []),
         ...(gkArtigos.length ? [{ '@type': 'Blog', '@id': `${SITE_URL}/grok-ai/#serie`, name: 'Grok AI na Prática — a série', url: `${SITE_URL}/grok-ai/` }] : []),
         ...(agArtigos.length ? [{ '@type': 'Blog', '@id': `${SITE_URL}/ia-agentica/#serie`, name: 'Inteligência Artificial Agêntica na Prática — a série', url: `${SITE_URL}/ia-agentica/` }] : []),
@@ -15935,7 +16218,7 @@ const blogLd = {
 // nenhum card não aparece.
 const ASSUNTOS_HUB = [
   { id: 'direito', nome: t('Direito', 'Law', 'Derecho'),
-    series: [dpCardsHub, dxCardsHub, dgCardsHub, dlCardsHub, dtCardsHub, dhCardsHub, dnCardsHub, dmCardsHub, djCardsHub, ecCardsHub, fcCardsHub, urCardsHub],
+    series: [dpCardsHub, dxCardsHub, dgCardsHub, dlCardsHub, dtCardsHub, dhCardsHub, dnCardsHub, dmCardsHub, djCardsHub, ecCardsHub, fcCardsHub, urCardsHub, coCardsHub],
     slugs: [] },
   { id: 'inteligencia-artificial', nome: t('Inteligência artificial', 'Artificial intelligence', 'Inteligencia artificial'),
     series: [capCardsHub, cjCardsHub, cgCardsHub, gaCardsHub, gkCardsHub, agCardsHub, soCardsHub],
@@ -16506,7 +16789,7 @@ const SALTO = String.fromCharCode(10);
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${rotas.flatMap(r => IDIOMAS.map(lang => `  <url><loc>${absLoc(lang, r.loc)}</loc><lastmod>${hoje}</lastmod><changefreq>${r.changefreq}</changefreq><priority>${r.priority}</priority>${IDIOMAS.map(l => `<xhtml:link rel="alternate" hreflang="${HTML_LANG[l]}" href="${absLoc(l, r.loc)}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${absLoc('pt', r.loc)}"/></url>`)).join('\n')}
-${CAP_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/claude/' || loc === '/claude-juridico/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${SALTO}${CG_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>${loc === '/chatgpt/' ? 'weekly' : 'monthly'}</changefreq><priority>${loc === '/chatgpt/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${LC_PATHS.length ? SALTO : ''}${LC_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/locador/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${CS_PATHS.length ? SALTO : ''}${CS_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/conexoes-de-sucesso/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${SO_PATHS.length ? SALTO : ''}${SO_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/segunda-onda-da-ia/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${DP_PATHS.length ? SALTO : ''}${DP_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DX_PATHS.length ? SALTO : ''}${DX_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DG_PATHS.length ? SALTO : ''}${DG_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DL_PATHS.length ? SALTO : ''}${DL_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DT_PATHS.length ? SALTO : ''}${DT_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DH_PATHS.length ? SALTO : ''}${DH_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DN_PATHS.length ? SALTO : ''}${DN_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DM_PATHS.length ? SALTO : ''}${DM_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DJ_PATHS.length ? SALTO : ''}${DJ_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${EC_PATHS.length ? SALTO : ''}${EC_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${FC_PATHS.length ? SALTO : ''}${FC_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${UR_PATHS.length ? SALTO : ''}${UR_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${GA_PATHS.length ? SALTO : ''}${GA_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/google-ai/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${GK_PATHS.length ? SALTO : ''}${GK_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/grok-ai/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${AG_PATHS.length ? SALTO : ''}${AG_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/ia-agentica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${HO_PATHS.length ? SALTO : ''}${HO_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/homem-contemporaneo/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${HE_PATHS.length ? SALTO : ''}${HE_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/homem-essencial/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${PI_PATHS.length ? SALTO : ''}${PI_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/piscineiro-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${PA_PATHS.length ? SALTO : ''}${PA_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/paisagismo-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${PE_PATHS.length ? SALTO : ''}${PE_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/pedreiro-completo-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${CT_PATHS.length ? SALTO : ''}${CT_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/construcao-com-conteineres-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${DC_PATHS.length ? SALTO : ''}${DC_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/decoracao-de-interiores-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${HT_PATHS.length ? SALTO : ''}${HT_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/horta-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${PN_PATHS.length ? SALTO : ''}${PN_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/pintura-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}
+${CAP_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/claude/' || loc === '/claude-juridico/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${SALTO}${CG_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>${loc === '/chatgpt/' ? 'weekly' : 'monthly'}</changefreq><priority>${loc === '/chatgpt/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${LC_PATHS.length ? SALTO : ''}${LC_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/locador/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${CS_PATHS.length ? SALTO : ''}${CS_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/conexoes-de-sucesso/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${SO_PATHS.length ? SALTO : ''}${SO_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/segunda-onda-da-ia/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${DP_PATHS.length ? SALTO : ''}${DP_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DX_PATHS.length ? SALTO : ''}${DX_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DG_PATHS.length ? SALTO : ''}${DG_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DL_PATHS.length ? SALTO : ''}${DL_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DT_PATHS.length ? SALTO : ''}${DT_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DH_PATHS.length ? SALTO : ''}${DH_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DN_PATHS.length ? SALTO : ''}${DN_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DM_PATHS.length ? SALTO : ''}${DM_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DJ_PATHS.length ? SALTO : ''}${DJ_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${EC_PATHS.length ? SALTO : ''}${EC_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${FC_PATHS.length ? SALTO : ''}${FC_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${UR_PATHS.length ? SALTO : ''}${UR_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${CO_PATHS.length ? SALTO : ''}${CO_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${GA_PATHS.length ? SALTO : ''}${GA_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/google-ai/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${GK_PATHS.length ? SALTO : ''}${GK_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/grok-ai/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${AG_PATHS.length ? SALTO : ''}${AG_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/ia-agentica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${HO_PATHS.length ? SALTO : ''}${HO_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/homem-contemporaneo/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${HE_PATHS.length ? SALTO : ''}${HE_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/homem-essencial/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${PI_PATHS.length ? SALTO : ''}${PI_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/piscineiro-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${PA_PATHS.length ? SALTO : ''}${PA_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/paisagismo-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${PE_PATHS.length ? SALTO : ''}${PE_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/pedreiro-completo-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${CT_PATHS.length ? SALTO : ''}${CT_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/construcao-com-conteineres-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${DC_PATHS.length ? SALTO : ''}${DC_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/decoracao-de-interiores-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${HT_PATHS.length ? SALTO : ''}${HT_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/horta-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${PN_PATHS.length ? SALTO : ''}${PN_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/pintura-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}
 ${EL_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/eletricista-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}
 ${SL_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/serralheria-e-solda-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}
 ${MR_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/marcenaria-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}
@@ -16624,6 +16907,7 @@ ${LC_LLMS}
 ${CS_LLMS}
 ${SO_LLMS}
 ${GA_LLMS}
+${CO_LLMS}
 ${UR_LLMS}
 ${FC_LLMS}
 ${EC_LLMS}
