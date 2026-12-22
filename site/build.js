@@ -52,8 +52,8 @@ let DM_PATHS = [];
 let DM_LLMS = '';
 let DJ_PATHS = [];
 let DJ_LLMS = '';
-let DC_PATHS = [];
-let DC_LLMS = '';
+let EC_PATHS = [];
+let EC_LLMS = '';
 let GA_PATHS = [];                      // rotas da série Google AI na Prática (só PT)
 let GA_LLMS = '';                       // seção da série Google AI na Prática no llms.txt
 let GK_PATHS = [];                      // rotas da série Grok AI na Prática (só PT)
@@ -4505,7 +4505,7 @@ let lcArtigos = [];
 let csArtigos = [];
 let soArtigos = [];
 let gaArtigos = [];
-let dcArtigos = [];
+let ecArtigos = [];
 let djArtigos = [];
 let dmArtigos = [];
 let dnArtigos = [];
@@ -6455,31 +6455,31 @@ ${gaArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // Publicada em 03/10/2026, com o livro já na Livraria e o curso publicado na Academy (produto
   // aurLkdbxXuyH): os dois anúncios apontam para as páginas de venda próprias. O artigo.css é o
   // mesmo das séries anteriores, todo sob .cap.
-  const DC_DIR = path.join(__dirname, 'content', 'eca');
-  const DC_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-eca';
-  const DC_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-eca';
-  const dcDestexto = s => String(s).replace(/<[^>]+>/g, '')
+  const EC_DIR = path.join(__dirname, 'content', 'eca');
+  const EC_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-eca';
+  const EC_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-eca';
+  const ecDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
     .replace(/&([a-z]+);/gi, (m, n) => ENTS[n.toLowerCase()] !== undefined ? ENTS[n.toLowerCase()] : m);
 
-  if (fs.existsSync(DC_DIR)) {
-    const dcCss = fs.readFileSync(path.join(DC_DIR, 'artigo.css'), 'utf8');
-    const dcLe = n => JSON.parse(fs.readFileSync(path.join(DC_DIR, n), 'utf8').replace(/^﻿/, ''));
-    const dcGrade = dcLe('grade.json');
-    let dcFaq = {}, dcApoio = [];
-    try { dcFaq = dcLe('faq.json'); } catch (e) { console.warn('[eca] sem faq.json — artigos sairão sem perguntas frequentes'); }
-    try { dcApoio = dcLe('apoio.json'); } catch (e) { console.warn('[eca] sem apoio.json — hub sairá sem material de apoio'); }
+  if (fs.existsSync(EC_DIR)) {
+    const ecCss = fs.readFileSync(path.join(EC_DIR, 'artigo.css'), 'utf8');
+    const ecLe = n => JSON.parse(fs.readFileSync(path.join(EC_DIR, n), 'utf8').replace(/^﻿/, ''));
+    const ecGrade = ecLe('grade.json');
+    let ecFaq = {}, ecApoio = [];
+    try { ecFaq = ecLe('faq.json'); } catch (e) { console.warn('[eca] sem faq.json — artigos sairão sem perguntas frequentes'); }
+    try { ecApoio = ecLe('apoio.json'); } catch (e) { console.warn('[eca] sem apoio.json — hub sairá sem material de apoio'); }
 
-    dcArtigos = fs.readdirSync(DC_DIR).filter(f => /^\d{3}-.+\.html$/.test(f)).sort().map(f => {
-      const raw = fs.readFileSync(path.join(DC_DIR, f), 'utf8');
+    ecArtigos = fs.readdirSync(EC_DIR).filter(f => /^\d{3}-.+\.html$/.test(f)).sort().map(f => {
+      const raw = fs.readFileSync(path.join(EC_DIR, f), 'utf8');
       const metaMatch = raw.match(/^<!--META (.*?) -->/);
       if (!metaMatch) throw new Error(`[eca] META ausente em ${f}`);
       const meta = JSON.parse(metaMatch[1]);
       const corpo = raw.replace(/^<!--META .*? -->\r?\n?/, '');
       const secoes = corpo.split(/(?=<h2>)/).map(s => s.trim()).filter(Boolean).map(p => {
         const m = p.match(/^<h2>(.*?)<\/h2>/);
-        return { titulo: m ? dcDestexto(m[1]) : 'Abertura', html: p };
+        return { titulo: m ? ecDestexto(m[1]) : 'Abertura', html: p };
       });
       if (meta.aplicar_html) secoes.push({ titulo: 'Para aplicar hoje', html: `<div class="box aplicar"><h2>Para aplicar hoje</h2>${meta.aplicar_html}</div>`, final: true });
       const txt = s => s.html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().length;
@@ -6496,10 +6496,10 @@ ${gaArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       const slug = `eca-${chave}`;
       return {
         ...meta, chave, slug,
-        tituloTexto: dcDestexto(meta.titulo), subtituloTexto: dcDestexto(meta.subtitulo),
+        tituloTexto: ecDestexto(meta.titulo), subtituloTexto: ecDestexto(meta.subtitulo),
         secoes: [...grupos, ...fim],
-        indice: (meta.indice || []).map(t => dcDestexto(t)),
-        faq: dcFaq[chave] || [],
+        indice: (meta.indice || []).map(t => ecDestexto(t)),
+        faq: ecFaq[chave] || [],
         min: parseInt((meta.meta.match(/Leitura de (\d+) min/) || [])[1], 10) || 10,
         caminho: `/blog/${slug}.html`,
         n: parseInt(meta.modulo, 10),
@@ -6507,28 +6507,28 @@ ${gaArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     });
 
     // Trava: casca vazia não vai ao ar (corpo, resumo e índice), e a grade tem de bater com os arquivos.
-    const dcComArtigo = dcGrade.aulas.filter(a => a.tem_artigo).map(a => a.n);
-    for (const a of dcArtigos) {
+    const ecComArtigo = ecGrade.aulas.filter(a => a.tem_artigo).map(a => a.n);
+    for (const a of ecArtigos) {
       if (!a.secoes.length || !a.resumo_html || !a.indice.length) {
         throw new Error(`[eca] aula ${a.n} exportada sem material completo (corpo/resumo/índice)`);
       }
-      if (!dcComArtigo.includes(a.n)) throw new Error(`[eca] aula ${a.n} tem artigo mas a grade diz que não`);
+      if (!ecComArtigo.includes(a.n)) throw new Error(`[eca] aula ${a.n} tem artigo mas a grade diz que não`);
     }
-    if (dcArtigos.length !== dcComArtigo.length) throw new Error(`[eca] grade diz ${dcComArtigo.length} aulas com artigo, mas há ${dcArtigos.length} artigos exportados`);
-    const dcSemFaq = dcArtigos.filter(a => !a.faq.length).map(a => a.chave);
-    if (dcSemFaq.length) console.warn(`[eca] SEM perguntas frequentes: ${dcSemFaq.join(', ')} — escrever em content/eca/faq.json`);
+    if (ecArtigos.length !== ecComArtigo.length) throw new Error(`[eca] grade diz ${ecComArtigo.length} aulas com artigo, mas há ${ecArtigos.length} artigos exportados`);
+    const ecSemFaq = ecArtigos.filter(a => !a.faq.length).map(a => a.chave);
+    if (ecSemFaq.length) console.warn(`[eca] SEM perguntas frequentes: ${ecSemFaq.join(', ')} — escrever em content/eca/faq.json`);
 
-    const dcAnuncio = (qual, min = false) => qual === 'livro'
-      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${DC_LIVRO}" target="_blank" rel="noopener">
+    const ecAnuncio = (qual, min = false) => qual === 'livro'
+      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${EC_LIVRO}" target="_blank" rel="noopener">
           <span class="cap-ad-icone">📘</span>
           <span class="cap-ad-txt"><strong>Livro ECA</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
           <span class="cap-ad-btn">Ver na Livraria →</span></a>`
-      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${DC_CURSO}" target="_blank" rel="noopener">
+      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${EC_CURSO}" target="_blank" rel="noopener">
           <span class="cap-ad-icone">🎓</span>
           <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
           <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
-    const DC_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(dcAnuncio('livro', true))},${JSON.stringify(dcAnuncio('curso', true))}];`);
-    const DC_CSS = `${dcCss}${CAP_CSS_EXTRA}
+    const EC_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(ecAnuncio('livro', true))},${JSON.stringify(ecAnuncio('curso', true))}];`);
+    const EC_CSS = `${ecCss}${CAP_CSS_EXTRA}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 /* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
@@ -6551,9 +6551,9 @@ ${gaArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
 .cg-doc{max-width:820px;margin:0 auto;padding:30px 24px 60px}
 .cg-doc h2{font:700 26px/1.25 Georgia,serif;color:var(--navy);margin:34px 0 12px}`;
 
-    const dcTotal = dcGrade.total;
-    const dcLinhaGrade = (aula, atual) => {
-      const art = dcArtigos.find(a => a.n === aula.n);
+    const ecTotal = ecGrade.total;
+    const ecLinhaGrade = (aula, atual) => {
+      const art = ecArtigos.find(a => a.n === aula.n);
       if (!art) return `<li class="falta"><span class="tit"><b>${aula.n}</b> <span class="tx">${esc(aula.titulo)}</span></span></li>`;
       return `<li${atual === aula.n ? ' class="aqui"' : ''}><a href="${art.caminho}"><b>${aula.n}</b> <span class="tx">${esc(art.tituloTexto)}</span></a></li>`;
     };
@@ -6561,9 +6561,9 @@ ${gaArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     fs.mkdirSync(path.join(od, 'eca'), { recursive: true });
     fs.mkdirSync(path.join(od, 'eca', 'apoio'), { recursive: true });
 
-    for (const [iArt, a] of dcArtigos.entries()) {
+    for (const [iArt, a] of ecArtigos.entries()) {
       const url = `${SITE_URL}${a.caminho}`;
-      const ant = dcArtigos[iArt - 1], prox = dcArtigos[iArt + 1];
+      const ant = ecArtigos[iArt - 1], prox = ecArtigos[iArt + 1];
       const dados = Buffer.from(JSON.stringify({ secoes: a.secoes.map(s => ({ t: s.titulo, h: s.html })) }), 'utf8').toString('base64');
       const lds = [{
         '@context': 'https://schema.org', '@type': 'BlogPosting', headline: a.tituloTexto, description: a.descricao, ...serieImagem('eca').ld,
@@ -6572,7 +6572,7 @@ ${gaArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
         author: { '@type': 'Person', name: 'Augusto Villela' }, publisher: { '@id': ORG_ID },
         isPartOf: { '@type': 'Blog', '@id': `${SITE_URL}/eca/#serie` },
         articleSection: 'ECA', keywords: a.indice.slice(0, 8).join(', '),
-        isBasedOn: { '@type': 'Book', name: 'ECA', author: { '@type': 'Person', name: 'Augusto Villela' }, url: DC_LIVRO },
+        isBasedOn: { '@type': 'Book', name: 'ECA', author: { '@type': 'Person', name: 'Augusto Villela' }, url: EC_LIVRO },
         speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.cap-resumo', '.cap-faq'] },
       }, {
         '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -6590,19 +6590,19 @@ ${gaArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       const corpo = `
 <div class="cap cap-artigo">
   <header class="cap-hero"><div class="in">
-    <nav class="cap-trilha" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <a href="/eca/">ECA</a> <span aria-hidden="true">›</span> <span>Post ${a.n} de ${dcTotal}</span></nav>
+    <nav class="cap-trilha" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <a href="/eca/">ECA</a> <span aria-hidden="true">›</span> <span>Post ${a.n} de ${ecTotal}</span></nav>
     <h1>${a.titulo}</h1>
     <p class="sub">${a.subtitulo}</p>
     <div class="meta">${a.meta}</div>
   </div></header>
-  <div class="cap-faixa">${dcAnuncio('livro', true)}${dcAnuncio('curso', true)}</div>
+  <div class="cap-faixa">${ecAnuncio('livro', true)}${ecAnuncio('curso', true)}</div>
   <section class="cap-publico">
     ${a.resumo_html ? `<div class="cap-resumo"><h2>Resumo da aula</h2>${a.resumo_html}</div>` : ''}
     ${a.indice.length ? `<div class="cap-indice"><h2>Neste artigo</h2><ol>${a.indice.map(t => `<li>${esc(t)}</li>`).join('')}</ol></div>` : ''}
   </section>
   <div class="cap-progresso"><i id="cap-prog"></i></div>
   <p class="cap-aviso">O artigo é lido por partes. Use os botões abaixo para avançar — a aula em vídeo e o material de apoio ficam no curso, e o método completo, no livro.</p>
-  <noscript><div class="cap-nojs">O desenvolvimento deste artigo é montado no navegador e precisa de JavaScript. O resumo e as perguntas frequentes aqui em cima já respondem o essencial; o método completo está no <a href="${DC_LIVRO}">livro</a> e no <a href="${DC_CURSO}">curso ECA</a>.</div></noscript>
+  <noscript><div class="cap-nojs">O desenvolvimento deste artigo é montado no navegador e precisa de JavaScript. O resumo e as perguntas frequentes aqui em cima já respondem o essencial; o método completo está no <a href="${EC_LIVRO}">livro</a> e no <a href="${EC_CURSO}">curso ECA</a>.</div></noscript>
   <div class="cap-corpo" id="cap-corpo"></div>
   <nav class="cap-nav" aria-label="Partes do artigo">
     <button type="button" id="cap-ant">← Anterior</button>
@@ -6610,29 +6610,29 @@ ${gaArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     <button type="button" id="cap-prox" class="prim">Continuar lendo →</button>
   </nav>
   ${a.faq.length ? `<section class="cap-faq"><h2>Perguntas frequentes</h2>${a.faq.map(([q, r]) => `<h3>${esc(q)}</h3><p>${esc(r)}</p>`).join('')}</section>` : ''}
-  <div class="cap-faixa">${dcAnuncio('curso')}${dcAnuncio('livro')}</div>
+  <div class="cap-faixa">${ecAnuncio('curso')}${ecAnuncio('livro')}</div>
   <nav class="cap-irmaos" aria-label="Outros artigos da série">
     ${ant ? `<a class="cap-irmao cap-irmao-ant" href="${ant.caminho}"><span class="rot">← Post ${ant.n}</span><span class="tit">${esc(ant.tituloTexto)}</span></a>` : '<span class="cap-irmao cap-irmao-vazio"></span>'}
-    <a class="cap-irmao cap-irmao-indice" href="/eca/"><span class="rot">☰ Índice</span><span class="tit">${dcArtigos.length === 1 ? 'O artigo publicado' : `Os ${dcArtigos.length} artigos publicados`}</span></a>
+    <a class="cap-irmao cap-irmao-indice" href="/eca/"><span class="rot">☰ Índice</span><span class="tit">${ecArtigos.length === 1 ? 'O artigo publicado' : `Os ${ecArtigos.length} artigos publicados`}</span></a>
     ${prox ? `<a class="cap-irmao cap-irmao-prox" href="${prox.caminho}"><span class="rot">Post ${prox.n} →</span><span class="tit">${esc(prox.tituloTexto)}</span></a>` : '<span class="cap-irmao cap-irmao-vazio"></span>'}
   </nav>
   <details class="cap-sumario">
     <summary>Ir direto para outra aula</summary>
-    <ol class="cap-sumario-lista">${dcGrade.aulas.map(g => dcLinhaGrade(g, a.n)).join('')}</ol>
+    <ol class="cap-sumario-lista">${ecGrade.aulas.map(g => ecLinhaGrade(g, a.n)).join('')}</ol>
   </details>
   <div class="cap-rodape-art"><div class="in"><span>Material do curso <strong>ECA</strong>, de Augusto Villela.</span><span><a href="/blog.html">← Voltar ao Blog</a></span></div></div>
   <script type="application/json" id="cap-dados">${dados}</script>
 </div>`;
       const html = layout(`${a.tituloTexto} | Blog ECA`, a.descricao, corpo, {
         caminho: a.caminho, semIdiomas: true, ogType: 'article', ...serieImagem('eca').og,
-        extraHead: `<meta name="robots" content="index,follow,noarchive"><style>${DC_CSS}</style>`
+        extraHead: `<meta name="robots" content="index,follow,noarchive"><style>${EC_CSS}</style>`
           + lds.map(l => `<script type="application/ld+json">${JSON.stringify(l)}</script>`).join(''),
-      }).replace('</body>', `<script>${DC_JS}</script>\n</body>`);
+      }).replace('</body>', `<script>${EC_JS}</script>\n</body>`);
       fs.writeFileSync(path.join(od, 'blog', `${a.slug}.html`), html);
     }
 
     // Material de apoio aberto (se houver em apoio.json): referência, não o desenvolvimento da aula.
-    for (const doc of dcApoio) {
+    for (const doc of ecApoio) {
       const cam = `/eca/apoio/${doc.chave}.html`;
       const urlDoc = `${SITE_URL}${cam}`;
       const ldDoc = {
@@ -6647,62 +6647,62 @@ ${gaArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   <section class="cap-hub-hero"><h1>${esc(doc.titulo)}</h1><p>Material de apoio da série <strong>ECA</strong>, de Augusto Villela.</p></section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <a href="/eca/">ECA</a> <span aria-hidden="true">›</span> <span>${esc(doc.titulo)}</span></nav>
   <div class="cg-doc">${doc.html}</div>
-  <div class="cap-faixa">${dcAnuncio('livro')}${dcAnuncio('curso')}</div>
+  <div class="cap-faixa">${ecAnuncio('livro')}${ecAnuncio('curso')}</div>
 </div>`,
-        { caminho: cam, semIdiomas: true, extraHead: `<style>${DC_CSS}</style><script type="application/ld+json">${JSON.stringify(ldDoc)}</script>` }
+        { caminho: cam, semIdiomas: true, extraHead: `<style>${EC_CSS}</style><script type="application/ld+json">${JSON.stringify(ldDoc)}</script>` }
       ));
     }
 
     // hub da série: /eca/
-    const dcCards = dcArtigos.map(a => `
+    const ecCards = ecArtigos.map(a => `
   <a class="cap-card" href="${a.caminho}">
     <span class="n">Post ${a.n}${a.gravada ? '<span class="cg-estado no-ar">artigo e vídeo no ar</span>' : '<span class="cg-estado">artigo no ar · videoaula em produção</span>'}</span>
     <h3>${esc(a.tituloTexto)}</h3>
     <p>${esc(a.subtituloTexto)}</p>
     <span class="min">Leitura de ${a.min} min · ${a.secoes.length} partes</span>
   </a>`).join('\n');
-    const dcApoioCards = dcApoio.map(d => `
+    const ecApoioCards = ecApoio.map(d => `
   <a class="cap-card" href="/eca/apoio/${d.chave}.html">
     <span class="n">Material de apoio</span>
     <h3>${esc(d.titulo)}</h3>
     <p>Aberto, para consultar a qualquer momento — vale para o curso inteiro.</p>
   </a>`).join('\n');
-    const dcNoAr = dcArtigos.length;
-    const dcHubLd = [{
+    const ecNoAr = ecArtigos.length;
+    const ecHubLd = [{
       '@context': 'https://schema.org', '@type': 'Blog', '@id': `${SITE_URL}/eca/#serie`,
       name: 'ECA — a série', inLanguage: 'pt-BR', publisher: { '@id': ORG_ID },
-      blogPost: dcArtigos.map(a => ({ '@type': 'BlogPosting', headline: a.tituloTexto, url: `${SITE_URL}${a.caminho}`, description: a.descricao })),
+      blogPost: ecArtigos.map(a => ({ '@type': 'BlogPosting', headline: a.tituloTexto, url: `${SITE_URL}${a.caminho}`, description: a.descricao })),
     }, {
       '@context': 'https://schema.org', '@type': 'ItemList',
-      name: `ECA — ${dcNoAr} ${dcNoAr === 1 ? 'artigo publicado' : 'artigos publicados'}`,
-      numberOfItems: dcNoAr,
-      itemListElement: dcArtigos.map((a, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE_URL}${a.caminho}`, name: a.tituloTexto })),
+      name: `ECA — ${ecNoAr} ${ecNoAr === 1 ? 'artigo publicado' : 'artigos publicados'}`,
+      numberOfItems: ecNoAr,
+      itemListElement: ecArtigos.map((a, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE_URL}${a.caminho}`, name: a.tituloTexto })),
     }];
     fs.writeFileSync(path.join(od, 'eca', 'index.html'), layout(
       'ECA: a série do curso | Villela Stay',
-      `A série ECA, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${dcNoAr} artigos no ar.`,
+      `A série ECA, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${ecNoAr} artigos no ar.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
     <h1>ECA <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(dcGrade.subtitulo)}. São ${dcTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <p>${esc(ecGrade.subtitulo)}. São ${ecTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>ECA</span></nav>
-  <div class="cap-faixa">${dcAnuncio('livro')}${dcAnuncio('curso')}</div>
+  <div class="cap-faixa">${ecAnuncio('livro')}${ecAnuncio('curso')}</div>
   <section class="cap-sumario-hub">
     <h2>Índice da série</h2>
-    <p>As ${dcTotal} aulas do curso, na ordem. Cada uma tem o seu artigo.</p>
-    <ol class="cap-sumario-lista">${dcGrade.aulas.map(g => dcLinhaGrade(g)).join('')}</ol>
+    <p>As ${ecTotal} aulas do curso, na ordem. Cada uma tem o seu artigo.</p>
+    <ol class="cap-sumario-lista">${ecGrade.aulas.map(g => ecLinhaGrade(g)).join('')}</ol>
   </section>
-  <div class="cap-grade">${dcCards}</div>
-  ${dcApoio.length ? `<section class="cg-apoio"><h2>Material de apoio</h2><p>Aberto para qualquer leitor, sem login.</p><div class="cap-grade">${dcApoioCards}</div></section>` : ''}
-  <div class="cap-faixa">${dcAnuncio('curso')}${dcAnuncio('livro')}</div>
+  <div class="cap-grade">${ecCards}</div>
+  ${ecApoio.length ? `<section class="cg-apoio"><h2>Material de apoio</h2><p>Aberto para qualquer leitor, sem login.</p><div class="cap-grade">${ecApoioCards}</div></section>` : ''}
+  <div class="cap-faixa">${ecAnuncio('curso')}${ecAnuncio('livro')}</div>
 </div>`,
-      { caminho: '/eca/', semIdiomas: true, ...serieImagem('eca').og, extraHead: `<style>${DC_CSS}</style>` + dcHubLd.map(l => `<script type="application/ld+json">${JSON.stringify(l)}</script>`).join('') }
+      { caminho: '/eca/', semIdiomas: true, ...serieImagem('eca').og, extraHead: `<style>${EC_CSS}</style>` + ecHubLd.map(l => `<script type="application/ld+json">${JSON.stringify(l)}</script>`).join('') }
     ));
 
-    DC_PATHS = ['/eca/', ...dcArtigos.map(a => a.caminho), ...dcApoio.map(d => `/eca/apoio/${d.chave}.html`)];
-    DC_LLMS = `## Blog: ECA (${dcNoAr} artigos, em português)
+    EC_PATHS = ['/eca/', ...ecArtigos.map(a => a.caminho), ...ecApoio.map(d => `/eca/apoio/${d.chave}.html`)];
+    EC_LLMS = `## Blog: ECA (${ecNoAr} artigos, em português)
 
 Série do livro e do curso *ECA — para o dia a dia, o estudo e o trabalho*, de Augusto
 Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
@@ -6710,11 +6710,11 @@ que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, c
 escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
 defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
 Índice da série: ${SITE_URL}/eca/
-Livro completo: ${DC_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${DC_CURSO.split('?')[0]}
+Livro completo: ${EC_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${EC_CURSO.split('?')[0]}
 
-${dcArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
+${ecArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
-    console.log(`Blog ECA: hub + ${dcNoAr} de ${dcTotal} artigos + ${dcApoio.length} material(is) de apoio`);
+    console.log(`Blog ECA: hub + ${ecNoAr} de ${ecTotal} artigos + ${ecApoio.length} material(is) de apoio`);
   }
 
   // ---- Série "Direito Institucional" (curso animado de 25 aulas: Gemini e o ecossistema Google no dia a dia, no estudo e no trabalho): mesmo padrão da série Direito Institucional ----
@@ -14994,14 +14994,14 @@ const djCardsHub = LANG !== 'pt' || !djArtigos.length ? '' : `
   </a>`;
 
 
-const dcCardsHub = LANG !== 'pt' || !dcArtigos.length ? '' : `
+const ecCardsHub = LANG !== 'pt' || !ecArtigos.length ? '' : `
   <a class="blog-card blog-card-serie" href="/eca/">
     <div class="blog-card-img">${img('/blog-img/eca-1.jpg', { alt: 'Capa da série ECA', width: 1920, height: 1080, sizes: '(max-width: 640px) 100vw, 400px' })}</div>
     <div class="blog-card-info">
       <span class="tema-tag tema-chatgpt">👶 Série · Direito</span>
       <h3>ECA</h3>
       <p>ECA em partes curtas, uma por assunto, a partir do livro. O livro completo e o Villela Academy têm o resto.</p>
-      <span class="blog-card-leia">Ver os ${dcArtigos.length} artigos →</span>
+      <span class="blog-card-leia">Ver os ${ecArtigos.length} artigos →</span>
     </div>
   </a>`;
 
@@ -15196,7 +15196,7 @@ const buscaItens = [
     ...dnArtigos.map(a => ({ t: a.tituloTexto, d: a.descricao, s: '📜 Direito Notarial e Registral', u: a.caminho, n: `Post ${a.n}` })),
     ...dmArtigos.map(a => ({ t: a.tituloTexto, d: a.descricao, s: '📈 Direito Econômico', u: a.caminho, n: `Post ${a.n}` })),
     ...djArtigos.map(a => ({ t: a.tituloTexto, d: a.descricao, s: '🏛️ Direito Institucional', u: a.caminho, n: `Post ${a.n}` })),
-    ...dcArtigos.map(a => ({ t: a.tituloTexto, d: a.descricao, s: '👶 ECA', u: a.caminho, n: `Post ${a.n}` })),
+    ...ecArtigos.map(a => ({ t: a.tituloTexto, d: a.descricao, s: '👶 ECA', u: a.caminho, n: `Post ${a.n}` })),
     ...gaArtigos.map(a => ({ t: a.tituloTexto, d: a.descricao, s: '✨ Google AI na Prática', u: a.caminho, n: `Aula ${a.n}` })),
     ...gkArtigos.map(a => ({ t: a.tituloTexto, d: a.descricao, s: '✨ Grok AI na Prática', u: a.caminho, n: `Aula ${a.n}` })),
     ...agArtigos.map(a => ({ t: a.tituloTexto, d: a.descricao, s: '🤖 Inteligência Artificial Agêntica na Prática', u: a.caminho, n: `Aula ${a.n}` })),
@@ -15335,7 +15335,7 @@ const blogLd = {
         ...(dnArtigos.length ? [{ '@type': 'Blog', '@id': `${SITE_URL}/direito-notarial-registral/#serie`, name: 'Direito Notarial e Registral — a série', url: `${SITE_URL}/direito-notarial-registral/` }] : []),
         ...(dmArtigos.length ? [{ '@type': 'Blog', '@id': `${SITE_URL}/direito-economico/#serie`, name: 'Direito Econômico — a série', url: `${SITE_URL}/direito-economico/` }] : []),
         ...(djArtigos.length ? [{ '@type': 'Blog', '@id': `${SITE_URL}/direito-institucional/#serie`, name: 'Direito Institucional — a série', url: `${SITE_URL}/direito-institucional/` }] : []),
-        ...(dcArtigos.length ? [{ '@type': 'Blog', '@id': `${SITE_URL}/eca/#serie`, name: 'ECA — a série', url: `${SITE_URL}/eca/` }] : []),
+        ...(ecArtigos.length ? [{ '@type': 'Blog', '@id': `${SITE_URL}/eca/#serie`, name: 'ECA — a série', url: `${SITE_URL}/eca/` }] : []),
         ...(gaArtigos.length ? [{ '@type': 'Blog', '@id': `${SITE_URL}/google-ai/#serie`, name: 'Google AI na Prática — a série', url: `${SITE_URL}/google-ai/` }] : []),
         ...(gkArtigos.length ? [{ '@type': 'Blog', '@id': `${SITE_URL}/grok-ai/#serie`, name: 'Grok AI na Prática — a série', url: `${SITE_URL}/grok-ai/` }] : []),
         ...(agArtigos.length ? [{ '@type': 'Blog', '@id': `${SITE_URL}/ia-agentica/#serie`, name: 'Inteligência Artificial Agêntica na Prática — a série', url: `${SITE_URL}/ia-agentica/` }] : []),
@@ -15369,7 +15369,7 @@ const blogLd = {
 // nenhum card não aparece.
 const ASSUNTOS_HUB = [
   { id: 'direito', nome: t('Direito', 'Law', 'Derecho'),
-    series: [dpCardsHub, dxCardsHub, dgCardsHub, dlCardsHub, dtCardsHub, dhCardsHub, dnCardsHub, dmCardsHub, djCardsHub, dcCardsHub],
+    series: [dpCardsHub, dxCardsHub, dgCardsHub, dlCardsHub, dtCardsHub, dhCardsHub, dnCardsHub, dmCardsHub, djCardsHub, ecCardsHub],
     slugs: [] },
   { id: 'inteligencia-artificial', nome: t('Inteligência artificial', 'Artificial intelligence', 'Inteligencia artificial'),
     series: [capCardsHub, cjCardsHub, cgCardsHub, gaCardsHub, gkCardsHub, agCardsHub, soCardsHub],
@@ -15921,7 +15921,7 @@ const SALTO = String.fromCharCode(10);
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${rotas.flatMap(r => IDIOMAS.map(lang => `  <url><loc>${absLoc(lang, r.loc)}</loc><lastmod>${hoje}</lastmod><changefreq>${r.changefreq}</changefreq><priority>${r.priority}</priority>${IDIOMAS.map(l => `<xhtml:link rel="alternate" hreflang="${HTML_LANG[l]}" href="${absLoc(l, r.loc)}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${absLoc('pt', r.loc)}"/></url>`)).join('\n')}
-${CAP_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/claude/' || loc === '/claude-juridico/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${SALTO}${CG_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>${loc === '/chatgpt/' ? 'weekly' : 'monthly'}</changefreq><priority>${loc === '/chatgpt/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${LC_PATHS.length ? SALTO : ''}${LC_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/locador/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${CS_PATHS.length ? SALTO : ''}${CS_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/conexoes-de-sucesso/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${SO_PATHS.length ? SALTO : ''}${SO_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/segunda-onda-da-ia/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${DP_PATHS.length ? SALTO : ''}${DP_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DX_PATHS.length ? SALTO : ''}${DX_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DG_PATHS.length ? SALTO : ''}${DG_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DL_PATHS.length ? SALTO : ''}${DL_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DT_PATHS.length ? SALTO : ''}${DT_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DH_PATHS.length ? SALTO : ''}${DH_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DN_PATHS.length ? SALTO : ''}${DN_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DM_PATHS.length ? SALTO : ''}${DM_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DJ_PATHS.length ? SALTO : ''}${DJ_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DC_PATHS.length ? SALTO : ''}${DC_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${GA_PATHS.length ? SALTO : ''}${GA_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/google-ai/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${GK_PATHS.length ? SALTO : ''}${GK_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/grok-ai/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${AG_PATHS.length ? SALTO : ''}${AG_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/ia-agentica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${HO_PATHS.length ? SALTO : ''}${HO_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/homem-contemporaneo/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${HE_PATHS.length ? SALTO : ''}${HE_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/homem-essencial/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${PI_PATHS.length ? SALTO : ''}${PI_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/piscineiro-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${PA_PATHS.length ? SALTO : ''}${PA_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/paisagismo-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${PE_PATHS.length ? SALTO : ''}${PE_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/pedreiro-completo-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${CT_PATHS.length ? SALTO : ''}${CT_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/construcao-com-conteineres-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${DC_PATHS.length ? SALTO : ''}${DC_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/decoracao-de-interiores-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${HT_PATHS.length ? SALTO : ''}${HT_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/horta-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${PN_PATHS.length ? SALTO : ''}${PN_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/pintura-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}
+${CAP_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/claude/' || loc === '/claude-juridico/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${SALTO}${CG_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>${loc === '/chatgpt/' ? 'weekly' : 'monthly'}</changefreq><priority>${loc === '/chatgpt/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${LC_PATHS.length ? SALTO : ''}${LC_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/locador/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${CS_PATHS.length ? SALTO : ''}${CS_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/conexoes-de-sucesso/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${SO_PATHS.length ? SALTO : ''}${SO_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/segunda-onda-da-ia/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${DP_PATHS.length ? SALTO : ''}${DP_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DX_PATHS.length ? SALTO : ''}${DX_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DG_PATHS.length ? SALTO : ''}${DG_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DL_PATHS.length ? SALTO : ''}${DL_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DT_PATHS.length ? SALTO : ''}${DT_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DH_PATHS.length ? SALTO : ''}${DH_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DN_PATHS.length ? SALTO : ''}${DN_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DM_PATHS.length ? SALTO : ''}${DM_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${DJ_PATHS.length ? SALTO : ''}${DJ_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${EC_PATHS.length ? SALTO : ''}${EC_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join(SALTO)}${GA_PATHS.length ? SALTO : ''}${GA_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/google-ai/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${GK_PATHS.length ? SALTO : ''}${GK_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/grok-ai/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${AG_PATHS.length ? SALTO : ''}${AG_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/ia-agentica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${HO_PATHS.length ? SALTO : ''}${HO_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/homem-contemporaneo/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${HE_PATHS.length ? SALTO : ''}${HE_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/homem-essencial/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${PI_PATHS.length ? SALTO : ''}${PI_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/piscineiro-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${PA_PATHS.length ? SALTO : ''}${PA_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/paisagismo-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${PE_PATHS.length ? SALTO : ''}${PE_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/pedreiro-completo-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${CT_PATHS.length ? SALTO : ''}${CT_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/construcao-com-conteineres-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${DC_PATHS.length ? SALTO : ''}${DC_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/decoracao-de-interiores-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${HT_PATHS.length ? SALTO : ''}${HT_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/horta-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}${PN_PATHS.length ? SALTO : ''}${PN_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/pintura-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}
 ${EL_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/eletricista-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}
 ${SL_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/serralheria-e-solda-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}
 ${MR_PATHS.map(loc => `  <url><loc>${SITE_URL}${loc}</loc><lastmod>${hoje}</lastmod><changefreq>monthly</changefreq><priority>${loc === '/marcenaria-na-pratica/' ? '0.7' : '0.6'}</priority></url>`).join(SALTO)}
@@ -16039,7 +16039,7 @@ ${LC_LLMS}
 ${CS_LLMS}
 ${SO_LLMS}
 ${GA_LLMS}
-${DC_LLMS}
+${EC_LLMS}
 ${DJ_LLMS}
 ${DM_LLMS}
 ${DN_LLMS}
