@@ -1,0 +1,1205 @@
+{
+ "total": 200,
+ "aulas": [
+  {
+   "n": 1,
+   "chave": "001-cap01-o-que-e-direito-tributario",
+   "titulo": "O que é Direito Tributário e os três planos que a prova mistura",
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "chave": "002-cap01-estado-fiscal-tributacao-e-cidadania",
+   "titulo": "Estado fiscal, tributação e cidadania",
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "chave": "003-cap01-receita-publica-nocoes-e-classificac",
+   "titulo": "Receita pública: noções e classificação",
+   "tem_artigo": false
+  },
+  {
+   "n": 4,
+   "chave": "004-cap01-tributo-preco-publico-tarifa-multa-e",
+   "titulo": "Tributo, preço público, tarifa, multa e outras figuras",
+   "tem_artigo": false
+  },
+  {
+   "n": 5,
+   "chave": "005-cap01-a-relacao-juridico-tributaria",
+   "titulo": "A relação jurídico-tributária e o fato gerador",
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "chave": "006-cap01-o-sistema-tributario-nacional-visao",
+   "titulo": "O sistema tributário nacional: visão preliminar e linha do tempo da tributação no Brasil",
+   "tem_artigo": false
+  },
+  {
+   "n": 7,
+   "chave": "007-cap02-o-sistema-tributario-nacional-e-o-ct",
+   "titulo": "O Sistema Tributário Nacional e o CTN",
+   "tem_artigo": false
+  },
+  {
+   "n": 8,
+   "chave": "008-cap02-conceito-de-tributo-ctn-art-3o",
+   "titulo": "Conceito de tributo (CTN, art. 3º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "chave": "009-cap02-especies-de-competencia-tributaria",
+   "titulo": "Espécies de competência tributária",
+   "tem_artigo": true
+  },
+  {
+   "n": 10,
+   "chave": "010-cap02-indelegabilidade-e-capacidade-tribut",
+   "titulo": "Indelegabilidade e capacidade tributária ativa",
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "chave": "011-cap02-legislar-sobre-direito-tributario-co",
+   "titulo": "Legislar sobre direito tributário: competência concorrente",
+   "tem_artigo": true
+  },
+  {
+   "n": 12,
+   "chave": "012-cap02-distrito-federal-e-territorios-e-con",
+   "titulo": "Distrito Federal, Territórios e conflitos de competência",
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "chave": "013-cap02-fiscalidade-extrafiscalidade-e-paraf",
+   "titulo": "Fiscalidade, extrafiscalidade e parafiscalidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "chave": "014-cap03-o-que-sao-fontes-do-direito-tributar",
+   "titulo": "O que são fontes do Direito Tributário",
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "chave": "015-cap03-constituicao-e-emendas-constituciona",
+   "titulo": "Constituição e emendas constitucionais e lei complementar",
+   "tem_artigo": false
+  },
+  {
+   "n": 16,
+   "chave": "016-cap03-lei-ordinaria-lei-delegada-e-medida",
+   "titulo": "Lei ordinária, lei delegada e medida provisória",
+   "tem_artigo": false
+  },
+  {
+   "n": 17,
+   "chave": "017-cap03-resolucoes-do-senado-decretos-legisl",
+   "titulo": "Resoluções do Senado, decretos legislativos e convênios",
+   "tem_artigo": true
+  },
+  {
+   "n": 18,
+   "chave": "018-cap03-tratados-internacionais",
+   "titulo": "Tratados internacionais como fonte do Direito Tributário",
+   "tem_artigo": true
+  },
+  {
+   "n": 19,
+   "chave": "019-cap03-decretos-e-normas-complementares-e-p",
+   "titulo": "Decretos, normas complementares e o mapa dos princípios gerais",
+   "tem_artigo": true
+  },
+  {
+   "n": 20,
+   "chave": "020-cap03-antinomias-como-resolver-conflitos-e",
+   "titulo": "Antinomias: como resolver conflitos entre fontes",
+   "tem_artigo": false
+  },
+  {
+   "n": 21,
+   "chave": "021-cap04-panorama-garantias-do-contribuinte-e",
+   "titulo": "Garantias do contribuinte e legalidade tributária",
+   "tem_artigo": true
+  },
+  {
+   "n": 22,
+   "chave": "022-cap04-anterioridade-anual-e-nonagesimal",
+   "titulo": "Anterioridade anual e nonagesimal",
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "chave": "023-cap04-irretroatividade-e-isonomia-e-capaci",
+   "titulo": "Irretroatividade e isonomia e capacidade contributiva",
+   "tem_artigo": false
+  },
+  {
+   "n": 24,
+   "chave": "024-cap04-vedacao-de-confisco",
+   "titulo": "Vedação de confisco",
+   "tem_artigo": false
+  },
+  {
+   "n": 25,
+   "chave": "025-cap04-liberdade-de-trafego-uniformidade-e",
+   "titulo": "Liberdade de tráfego, uniformidade e não discriminação pela origem",
+   "tem_artigo": true
+  },
+  {
+   "n": 26,
+   "chave": "026-cap04-imunidade-isencao-e-nao-incidencia",
+   "titulo": "Imunidade, isenção e não incidência",
+   "tem_artigo": true
+  },
+  {
+   "n": 27,
+   "chave": "027-cap05-conceito-natureza-e-funcao-da-imunid",
+   "titulo": "Conceito, natureza e função da imunidade tributária",
+   "tem_artigo": true
+  },
+  {
+   "n": 28,
+   "chave": "028-cap05-imunidade-reciproca-art-150-vi-a",
+   "titulo": "Imunidade recíproca (art. 150, VI, a)",
+   "tem_artigo": true
+  },
+  {
+   "n": 29,
+   "chave": "029-cap05-templos-e-entidades-religiosas-art-1",
+   "titulo": "Templos e entidades religiosas (art. 150, VI, b)",
+   "tem_artigo": true
+  },
+  {
+   "n": 30,
+   "chave": "030-cap05-partidos-sindicatos-educacao-e-assis",
+   "titulo": "Imunidade de partidos, sindicatos, educação e assistência social",
+   "tem_artigo": true
+  },
+  {
+   "n": 31,
+   "chave": "031-cap05-entidades-beneficentes-de-assistenci",
+   "titulo": "Entidades beneficentes: art. 195, § 7º, Tema 32 e LC 187/2021",
+   "tem_artigo": true
+  },
+  {
+   "n": 32,
+   "chave": "032-cap05-imunidade-cultural-livros-jornais-pe",
+   "titulo": "Imunidade cultural: livros, jornais, periódicos, papel, e-books e fonogramas",
+   "tem_artigo": false
+  },
+  {
+   "n": 33,
+   "chave": "033-cap05-imunidades-especificas-fora-do-art-1",
+   "titulo": "Imunidades específicas fora do art. 150, VI",
+   "tem_artigo": true
+  },
+  {
+   "n": 34,
+   "chave": "034-cap05-imunidade-e-tributos-indiretos-contr",
+   "titulo": "Imunidade e tributos indiretos: contribuinte de direito e de fato",
+   "tem_artigo": true
+  },
+  {
+   "n": 35,
+   "chave": "035-cap06-reserva-de-lei-art-97",
+   "titulo": "Reserva de lei no CTN (art. 97)",
+   "tem_artigo": true
+  },
+  {
+   "n": 36,
+   "chave": "036-cap06-tratados-decretos-e-normas-complemen",
+   "titulo": "Tratados, decretos e normas complementares",
+   "tem_artigo": false
+  },
+  {
+   "n": 37,
+   "chave": "037-cap06-vigencia-no-espaco-e-no-tempo-arts-1",
+   "titulo": "Vigência da legislação tributária no espaço e no tempo",
+   "tem_artigo": true
+  },
+  {
+   "n": 38,
+   "chave": "038-cap06-aplicacao-da-legislacao-tributaria-n",
+   "titulo": "Aplicação da legislação tributária no tempo (arts. 105 e 106)",
+   "tem_artigo": false
+  },
+  {
+   "n": 39,
+   "chave": "039-cap06-interpretacao-da-legislacao-tributar",
+   "titulo": "Interpretação da legislação tributária (arts. 107 a 112)",
+   "tem_artigo": false
+  },
+  {
+   "n": 40,
+   "chave": "040-cap06-integracao-da-legislacao-tributaria",
+   "titulo": "Integração da legislação tributária e elisão, evasão e elusão",
+   "tem_artigo": true
+  },
+  {
+   "n": 41,
+   "chave": "041-cap07-por-que-o-assunto-existe-liberdade-d",
+   "titulo": "Por que o assunto existe: liberdade de organização e dever de pagar",
+   "tem_artigo": false
+  },
+  {
+   "n": 42,
+   "chave": "042-cap07-elisao-evasao-e-elusao",
+   "titulo": "Elisão, evasão e elusão",
+   "tem_artigo": false
+  },
+  {
+   "n": 43,
+   "chave": "043-cap07-simulacao-o-coracao-da-evasao-que-pa",
+   "titulo": "Simulação: o coração da evasão que parece planejamento",
+   "tem_artigo": false
+  },
+  {
+   "n": 44,
+   "chave": "044-cap07-o-art-116-paragrafo-unico-do-ctn",
+   "titulo": "O art. 116, parágrafo único, do CTN",
+   "tem_artigo": true
+  },
+  {
+   "n": 45,
+   "chave": "045-cap07-proposito-negocial-substancia-sobre",
+   "titulo": "Propósito negocial, substância sobre forma e abuso de direito",
+   "tem_artigo": true
+  },
+  {
+   "n": 46,
+   "chave": "046-cap07-planejamento-tributario-abusivo-quan",
+   "titulo": "Planejamento tributário abusivo e preços de transferência",
+   "tem_artigo": true
+  },
+  {
+   "n": 47,
+   "chave": "047-cap07-tratados-e-planejamento-internaciona",
+   "titulo": "Tratados e planejamento tributário internacional",
+   "tem_artigo": true
+  },
+  {
+   "n": 48,
+   "chave": "048-cap07-decisoes-e-normas-essenciais",
+   "titulo": "Decisões e normas essenciais",
+   "tem_artigo": false
+  },
+  {
+   "n": 49,
+   "chave": "049-cap08-por-que-a-especie-importa",
+   "titulo": "Por que a espécie do tributo importa",
+   "tem_artigo": true
+  },
+  {
+   "n": 50,
+   "chave": "050-cap08-impostos-e-taxas",
+   "titulo": "Impostos e taxas",
+   "tem_artigo": true
+  },
+  {
+   "n": 51,
+   "chave": "051-cap08-taxa-tarifa-e-preco-publico",
+   "titulo": "Taxa, tarifa e preço público",
+   "tem_artigo": true
+  },
+  {
+   "n": 52,
+   "chave": "052-cap08-custas-e-emolumentos-e-contribuicao",
+   "titulo": "Custas, emolumentos e contribuição de melhoria",
+   "tem_artigo": true
+  },
+  {
+   "n": 53,
+   "chave": "053-cap08-emprestimo-compulsorio",
+   "titulo": "Empréstimo compulsório",
+   "tem_artigo": true
+  },
+  {
+   "n": 54,
+   "chave": "054-cap08-fator-de-distincao-entre-especies-ma",
+   "titulo": "Mapa de contrastes entre as espécies de tributo",
+   "tem_artigo": true
+  },
+  {
+   "n": 55,
+   "chave": "055-cap09-contribuicoes-tributos-qualificados",
+   "titulo": "Contribuições: tributos qualificados pela finalidade e o regime constitucional do art. 149",
+   "tem_artigo": false
+  },
+  {
+   "n": 56,
+   "chave": "056-cap09-seguridade-social-o-art-195",
+   "titulo": "Seguridade social: o art. 195",
+   "tem_artigo": true
+  },
+  {
+   "n": 57,
+   "chave": "057-cap09-pis-cofins-e-csll",
+   "titulo": "PIS, COFINS e CSLL",
+   "tem_artigo": true
+  },
+  {
+   "n": 58,
+   "chave": "058-cap09-cide",
+   "titulo": "CIDE: contribuição de intervenção no domínio econômico",
+   "tem_artigo": true
+  },
+  {
+   "n": 59,
+   "chave": "059-cap09-contribuicoes-corporativas-e-parafis",
+   "titulo": "Contribuições corporativas e parafiscais",
+   "tem_artigo": true
+  },
+  {
+   "n": 60,
+   "chave": "060-cap09-cosip-contribuicao-para-o-custeio-da",
+   "titulo": "COSIP: contribuição para o custeio da iluminação pública",
+   "tem_artigo": true
+  },
+  {
+   "n": 61,
+   "chave": "061-cap09-jurisprudencia-essencial",
+   "titulo": "Jurisprudência essencial sobre contribuições",
+   "tem_artigo": true
+  },
+  {
+   "n": 62,
+   "chave": "062-cap10-por-que-classificar-e-criterios-para",
+   "titulo": "Por que classificar os tributos e como identificar a espécie",
+   "tem_artigo": true
+  },
+  {
+   "n": 63,
+   "chave": "063-cap10-as-teorias-sobre-as-especies",
+   "titulo": "As teorias sobre as espécies de tributo",
+   "tem_artigo": true
+  },
+  {
+   "n": 64,
+   "chave": "064-cap10-aplicacao-como-classificar-uma-cobra",
+   "titulo": "Aplicação: como classificar uma cobrança",
+   "tem_artigo": true
+  },
+  {
+   "n": 65,
+   "chave": "065-cap10-outras-classificacoes",
+   "titulo": "Outras classificações dos tributos: vinculados e não vinculados",
+   "tem_artigo": true
+  },
+  {
+   "n": 66,
+   "chave": "066-cap11-obrigacao-principal-e-acessoria",
+   "titulo": "Obrigação principal e acessória",
+   "tem_artigo": false
+  },
+  {
+   "n": 67,
+   "chave": "067-cap11-hipotese-de-incidencia-e-fato-gerado",
+   "titulo": "Hipótese de incidência e fato gerador",
+   "tem_artigo": true
+  },
+  {
+   "n": 68,
+   "chave": "068-cap11-o-aspecto-temporal-quando-o-fato-ger",
+   "titulo": "O aspecto temporal: quando o fato gerador se considera ocorrido",
+   "tem_artigo": true
+  },
+  {
+   "n": 69,
+   "chave": "069-cap11-sujeicao-ativa-e-sujeicao-passiva",
+   "titulo": "Sujeição ativa e sujeição passiva",
+   "tem_artigo": true
+  },
+  {
+   "n": 70,
+   "chave": "070-cap11-solidariedade-tributaria",
+   "titulo": "Solidariedade tributária",
+   "tem_artigo": true
+  },
+  {
+   "n": 71,
+   "chave": "071-cap11-capacidade-tributaria-passiva-e-domi",
+   "titulo": "Capacidade tributária passiva e domicílio tributário",
+   "tem_artigo": false
+  },
+  {
+   "n": 72,
+   "chave": "072-cap12-a-regra-geral-art-128",
+   "titulo": "Responsabilidade tributária: a regra geral do art. 128",
+   "tem_artigo": true
+  },
+  {
+   "n": 73,
+   "chave": "073-cap12-substituicao-tributaria",
+   "titulo": "Substituição tributária",
+   "tem_artigo": true
+  },
+  {
+   "n": 74,
+   "chave": "074-cap12-responsabilidade-dos-sucessores-arts",
+   "titulo": "Responsabilidade dos sucessores (arts. 129 a 133)",
+   "tem_artigo": true
+  },
+  {
+   "n": 75,
+   "chave": "075-cap12-responsabilidade-de-terceiros-arts-1",
+   "titulo": "Responsabilidade de terceiros (arts. 134 e 135)",
+   "tem_artigo": true
+  },
+  {
+   "n": 76,
+   "chave": "076-cap12-responsabilidade-por-infracoes-arts",
+   "titulo": "Responsabilidade por infrações (arts. 136 a 138)",
+   "tem_artigo": false
+  },
+  {
+   "n": 77,
+   "chave": "077-cap12-mapa-de-distincoes-que-a-prova-cobra",
+   "titulo": "Mapa de distinções: substituição, sucessão e responsabilidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 78,
+   "chave": "078-cap13-obrigacao-e-credito-dois-momentos-do",
+   "titulo": "Obrigação e crédito tributário: dois momentos do mesmo vínculo",
+   "tem_artigo": true
+  },
+  {
+   "n": 79,
+   "chave": "079-cap13-conceito-e-natureza-do-lancamento-ct",
+   "titulo": "Conceito e natureza do lançamento (CTN, art. 142)",
+   "tem_artigo": false
+  },
+  {
+   "n": 80,
+   "chave": "080-cap13-regras-sobre-penalidades-no-lancamen",
+   "titulo": "Regras sobre penalidades no lançamento (LC 236/2026)",
+   "tem_artigo": false
+  },
+  {
+   "n": 81,
+   "chave": "081-cap13-conversao-de-moeda-e-lei-aplicavel-a",
+   "titulo": "Conversão de moeda e lei aplicável ao lançamento (arts. 143 e 144)",
+   "tem_artigo": true
+  },
+  {
+   "n": 82,
+   "chave": "082-cap13-as-tres-modalidades-de-lancamento",
+   "titulo": "As três modalidades de lançamento",
+   "tem_artigo": false
+  },
+  {
+   "n": 83,
+   "chave": "083-cap13-alterabilidade-do-lancamento-arts-14",
+   "titulo": "Alterabilidade do lançamento (arts. 145 e 146)",
+   "tem_artigo": false
+  },
+  {
+   "n": 84,
+   "chave": "084-cap13-decadencia-do-lancamento-visao-de-co",
+   "titulo": "Decadência do lançamento: visão de conjunto",
+   "tem_artigo": true
+  },
+  {
+   "n": 85,
+   "chave": "085-cap14-o-mapa-suspender-extinguir-e-excluir",
+   "titulo": "O mapa: suspender, extinguir e excluir e suspensão da exigibilidade (CTN, art. 151)",
+   "tem_artigo": false
+  },
+  {
+   "n": 86,
+   "chave": "086-cap14-extincao-do-credito-ctn-art-156",
+   "titulo": "Extinção do crédito (CTN, art. 156)",
+   "tem_artigo": false
+  },
+  {
+   "n": 87,
+   "chave": "087-cap14-decadencia-art-173-e-prescricao-art",
+   "titulo": "Decadência (art. 173) e prescrição (art. 174)",
+   "tem_artigo": false
+  },
+  {
+   "n": 88,
+   "chave": "088-cap15-exclusao-do-credito-tributario-ctn-a",
+   "titulo": "Exclusão do crédito tributário (CTN, arts. 175 a 182)",
+   "tem_artigo": true
+  },
+  {
+   "n": 89,
+   "chave": "089-cap15-denuncia-espontanea-e-a-multa-de-mor",
+   "titulo": "Denúncia espontânea e a multa de mora (art. 138)",
+   "tem_artigo": false
+  },
+  {
+   "n": 90,
+   "chave": "090-cap15-garantias-do-credito-tributario-arts",
+   "titulo": "Garantias do crédito tributário (arts. 183 a 185-A)",
+   "tem_artigo": true
+  },
+  {
+   "n": 91,
+   "chave": "091-cap15-preferencias-do-credito-tributario-a",
+   "titulo": "Preferências do crédito tributário (arts. 186 a 190)",
+   "tem_artigo": true
+  },
+  {
+   "n": 92,
+   "chave": "092-cap15-prova-de-quitacao-como-condicao-arts",
+   "titulo": "Prova de quitação como condição (arts. 191 a 193)",
+   "tem_artigo": false
+  },
+  {
+   "n": 93,
+   "chave": "093-cap15-parcelamentos-e-programas-de-recuper",
+   "titulo": "Parcelamentos e programas de recuperação fiscal",
+   "tem_artigo": true
+  },
+  {
+   "n": 94,
+   "chave": "094-cap17-administracao-tributaria-e-fiscaliza",
+   "titulo": "Administração tributária e fiscalização (CTN, arts. 194 a 200)",
+   "tem_artigo": false
+  },
+  {
+   "n": 95,
+   "chave": "095-cap17-sigilo-fiscal-e-sigilo-bancario",
+   "titulo": "Sigilo fiscal e sigilo bancário",
+   "tem_artigo": true
+  },
+  {
+   "n": 96,
+   "chave": "096-cap17-divida-ativa-ctn-arts-201-a-204",
+   "titulo": "Dívida ativa (CTN, arts. 201 a 204)",
+   "tem_artigo": false
+  },
+  {
+   "n": 97,
+   "chave": "097-cap17-certidoes-ctn-arts-205-a-208",
+   "titulo": "Certidões (CTN, arts. 205 a 208)",
+   "tem_artigo": false
+  },
+  {
+   "n": 98,
+   "chave": "098-cap17-processo-administrativo-fiscal-norma",
+   "titulo": "Processo administrativo fiscal: normas gerais (CTN, arts. 208-A a 208-J)",
+   "tem_artigo": false
+  },
+  {
+   "n": 99,
+   "chave": "099-cap18-o-mapa-do-contencioso-federal-e-do-i",
+   "titulo": "O mapa do contencioso federal e do início da fiscalização à impugnação",
+   "tem_artigo": true
+  },
+  {
+   "n": 100,
+   "chave": "100-cap18-primeira-instancia-drj-e-segunda-ins",
+   "titulo": "Primeira instância: DRJ e segunda instância: CARF",
+   "tem_artigo": false
+  },
+  {
+   "n": 101,
+   "chave": "101-cap18-voto-de-qualidade-e-a-lei-14-689-202",
+   "titulo": "Voto de qualidade e a Lei 14.689/2023",
+   "tem_artigo": false
+  },
+  {
+   "n": 102,
+   "chave": "102-cap18-transacao-e-autorregularizacao-no-co",
+   "titulo": "Transação e autorregularização no contencioso",
+   "tem_artigo": false
+  },
+  {
+   "n": 103,
+   "chave": "103-cap18-as-normas-gerais-do-ctn-e-o-rito-do",
+   "titulo": "As normas gerais do CTN e o rito do Decreto 70.235",
+   "tem_artigo": false
+  },
+  {
+   "n": 104,
+   "chave": "104-cap19-natureza-e-regime-juridico",
+   "titulo": "Natureza e regime jurídico",
+   "tem_artigo": false
+  },
+  {
+   "n": 105,
+   "chave": "105-cap19-do-ajuizamento-a-citacao-arts-6o-a-8",
+   "titulo": "Execução fiscal: do ajuizamento à citação (arts. 6º a 8º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 106,
+   "chave": "106-cap19-garantia-e-penhora-arts-9o-a-15",
+   "titulo": "Garantia e penhora (arts. 9º a 15)",
+   "tem_artigo": false
+  },
+  {
+   "n": 107,
+   "chave": "107-cap19-defesa-do-executado",
+   "titulo": "Defesa do executado",
+   "tem_artigo": false
+  },
+  {
+   "n": 108,
+   "chave": "108-cap19-expropriacao-preferencia-extincao-e",
+   "titulo": "Execução fiscal: expropriação, preferência, extinção e custas",
+   "tem_artigo": true
+  },
+  {
+   "n": 109,
+   "chave": "109-cap19-prescricao-intercorrente-art-40-da-l",
+   "titulo": "Prescrição intercorrente (art. 40 da LEF)",
+   "tem_artigo": false
+  },
+  {
+   "n": 110,
+   "chave": "110-cap19-redirecionamento-ao-socio-e-protesto",
+   "titulo": "Redirecionamento ao sócio e protesto da CDA",
+   "tem_artigo": false
+  },
+  {
+   "n": 111,
+   "chave": "111-cap19-medida-cautelar-fiscal-lei-8-397-199",
+   "titulo": "Medida cautelar fiscal (Lei 8.397/1992)",
+   "tem_artigo": true
+  },
+  {
+   "n": 112,
+   "chave": "112-cap20-o-mapa-a-via-certa-para-cada-momento",
+   "titulo": "O mapa: a via certa para cada momento e ação declaratória",
+   "tem_artigo": false
+  },
+  {
+   "n": 113,
+   "chave": "113-cap20-acao-anulatoria",
+   "titulo": "Ação anulatória",
+   "tem_artigo": false
+  },
+  {
+   "n": 114,
+   "chave": "114-cap20-repeticao-de-indebito-ctn-arts-165-a",
+   "titulo": "Repetição de indébito (CTN, arts. 165 a 168)",
+   "tem_artigo": false
+  },
+  {
+   "n": 115,
+   "chave": "115-cap20-consignacao-em-pagamento-ctn-art-164",
+   "titulo": "Consignação em pagamento (CTN, art. 164)",
+   "tem_artigo": true
+  },
+  {
+   "n": 116,
+   "chave": "116-cap20-mandado-de-seguranca-lei-12-016-2009",
+   "titulo": "Mandado de segurança em matéria tributária (Lei 12.016/2009)",
+   "tem_artigo": true
+  },
+  {
+   "n": 117,
+   "chave": "117-cap20-outras-vias-e-limites",
+   "titulo": "Outras vias e limites",
+   "tem_artigo": false
+  },
+  {
+   "n": 118,
+   "chave": "118-cap21-conceitos-restituicao-ressarcimento",
+   "titulo": "Restituição, ressarcimento, reembolso e compensação",
+   "tem_artigo": true
+  },
+  {
+   "n": 119,
+   "chave": "119-cap21-a-compensacao-federal-lei-9-430-1996",
+   "titulo": "A compensação federal: Lei 9.430/1996, art. 74",
+   "tem_artigo": false
+  },
+  {
+   "n": 120,
+   "chave": "120-cap21-o-limite-mensal-para-creditos-judici",
+   "titulo": "O limite mensal para créditos judiciais: o art. 74-A",
+   "tem_artigo": true
+  },
+  {
+   "n": 121,
+   "chave": "121-cap21-a-restituicao-administrativa-e-a-com",
+   "titulo": "A restituição administrativa e a compensação de ofício e precatório × compensação",
+   "tem_artigo": false
+  },
+  {
+   "n": 122,
+   "chave": "122-cap21-mandado-de-seguranca-e-compensacao-e",
+   "titulo": "Mandado de segurança e compensação e efeitos da LC 236/2026 neste tema",
+   "tem_artigo": false
+  },
+  {
+   "n": 123,
+   "chave": "123-cap22-o-mapa-do-art-153-e-a-regra-de-ouro",
+   "titulo": "O mapa do art. 153 e a regra de ouro dos impostos da União",
+   "tem_artigo": true
+  },
+  {
+   "n": 124,
+   "chave": "124-cap22-os-impostos-extrafiscais-regra-do-1o",
+   "titulo": "Impostos extrafiscais: a regra do § 1º do art. 153",
+   "tem_artigo": true
+  },
+  {
+   "n": 125,
+   "chave": "125-cap22-imposto-de-importacao-ii-e-imposto-d",
+   "titulo": "Imposto de importação (II) e imposto de exportação (IE)",
+   "tem_artigo": true
+  },
+  {
+   "n": 126,
+   "chave": "126-cap22-imposto-sobre-produtos-industrializa",
+   "titulo": "Imposto sobre produtos industrializados (IPI)",
+   "tem_artigo": true
+  },
+  {
+   "n": 127,
+   "chave": "127-cap22-imposto-sobre-operacoes-financeiras",
+   "titulo": "Imposto sobre operações financeiras (IOF)",
+   "tem_artigo": true
+  },
+  {
+   "n": 128,
+   "chave": "128-cap22-imposto-sobre-a-propriedade-territor",
+   "titulo": "Imposto sobre a propriedade territorial rural (ITR)",
+   "tem_artigo": true
+  },
+  {
+   "n": 129,
+   "chave": "129-cap22-imposto-sobre-grandes-fortunas-igf-e",
+   "titulo": "Imposto sobre grandes fortunas e Imposto Seletivo (art. 153, VIII)",
+   "tem_artigo": true
+  },
+  {
+   "n": 130,
+   "chave": "130-cap22-imposto-de-renda-visao-geral",
+   "titulo": "Imposto de renda: visão geral",
+   "tem_artigo": true
+  },
+  {
+   "n": 131,
+   "chave": "131-cap23-fundamentos-constituicao-e-ctn",
+   "titulo": "Fundamentos: Constituição e CTN",
+   "tem_artigo": false
+  },
+  {
+   "n": 132,
+   "chave": "132-cap23-pessoa-juridica-irpj",
+   "titulo": "Imposto de renda da pessoa jurídica: IRPJ",
+   "tem_artigo": true
+  },
+  {
+   "n": 133,
+   "chave": "133-cap23-lucro-real",
+   "titulo": "Lucro real",
+   "tem_artigo": true
+  },
+  {
+   "n": 134,
+   "chave": "134-cap23-lucro-presumido",
+   "titulo": "Lucro presumido",
+   "tem_artigo": false
+  },
+  {
+   "n": 135,
+   "chave": "135-cap23-lucro-arbitrado-e-juros-sobre-capita",
+   "titulo": "Lucro arbitrado e juros sobre capital próprio (JCP)",
+   "tem_artigo": false
+  },
+  {
+   "n": 136,
+   "chave": "136-cap23-pessoa-fisica-a-reforma-do-irpf-lei",
+   "titulo": "Pessoa física: a reforma do IRPF (Lei 15.270/2025)",
+   "tem_artigo": false
+  },
+  {
+   "n": 137,
+   "chave": "137-cap23-pessoa-fisica-verbas-e-isencoes-e-ga",
+   "titulo": "IRPF: verbas, isenções e ganho de capital da pessoa física",
+   "tem_artigo": true
+  },
+  {
+   "n": 138,
+   "chave": "138-cap23-imposto-de-renda-retido-na-fonte-irr",
+   "titulo": "Imposto de renda retido na fonte (IRRF) e preços de transferência (Lei 14.596/2023)",
+   "tem_artigo": false
+  },
+  {
+   "n": 139,
+   "chave": "139-cap24-o-mapa-dos-impostos-locais",
+   "titulo": "O mapa dos impostos locais: Estados, DF e Municípios",
+   "tem_artigo": true
+  },
+  {
+   "n": 140,
+   "chave": "140-cap24-icms-incidencia",
+   "titulo": "ICMS: incidência",
+   "tem_artigo": true
+  },
+  {
+   "n": 141,
+   "chave": "141-cap24-icms-as-regras-do-art-155-2o-da-cons",
+   "titulo": "ICMS: as regras do art. 155, § 2º, da Constituição",
+   "tem_artigo": true
+  },
+  {
+   "n": 142,
+   "chave": "142-cap24-icms-fato-gerador-base-de-calculo-e",
+   "titulo": "ICMS: fato gerador, base de cálculo e DIFAL (LC 87)",
+   "tem_artigo": false
+  },
+  {
+   "n": 143,
+   "chave": "143-cap24-icms-beneficios-fiscais-e-deliberaca",
+   "titulo": "ICMS: benefícios fiscais, deliberação dos Estados e IPVA",
+   "tem_artigo": true
+  },
+  {
+   "n": 144,
+   "chave": "144-cap24-itcmd",
+   "titulo": "ITCMD",
+   "tem_artigo": false
+  },
+  {
+   "n": 145,
+   "chave": "145-cap24-iptu",
+   "titulo": "IPTU",
+   "tem_artigo": false
+  },
+  {
+   "n": 146,
+   "chave": "146-cap24-itbi",
+   "titulo": "ITBI",
+   "tem_artigo": true
+  },
+  {
+   "n": 147,
+   "chave": "147-cap24-iss",
+   "titulo": "ISS: imposto sobre serviços de qualquer natureza",
+   "tem_artigo": true
+  },
+  {
+   "n": 148,
+   "chave": "148-cap25-por-que-a-nao-cumulatividade-importa",
+   "titulo": "Por que a não cumulatividade importa",
+   "tem_artigo": true
+  },
+  {
+   "n": 149,
+   "chave": "149-cap25-o-credito-direito-vedacoes-e-estorno",
+   "titulo": "ICMS: o direito de crédito, as vedações e o estorno",
+   "tem_artigo": true
+  },
+  {
+   "n": 150,
+   "chave": "150-cap25-tecnicas-de-recolhimento-diferimento",
+   "titulo": "Técnicas de recolhimento: diferimento, substituição e antecipação",
+   "tem_artigo": false
+  },
+  {
+   "n": 151,
+   "chave": "151-cap25-base-de-calculo-por-dentro-e-o-tema",
+   "titulo": "Base de cálculo 'por dentro' do ICMS e o Tema 69",
+   "tem_artigo": true
+  },
+  {
+   "n": 152,
+   "chave": "152-cap25-difal-comercio-eletronico-e-a-lei-co",
+   "titulo": "DIFAL, comércio eletrônico e a lei complementar",
+   "tem_artigo": false
+  },
+  {
+   "n": 153,
+   "chave": "153-cap25-energia-combustiveis-transporte-e-ou",
+   "titulo": "ICMS: energia, combustíveis, transporte e outras peculiaridades",
+   "tem_artigo": true
+  },
+  {
+   "n": 154,
+   "chave": "154-cap25-guerra-fiscal-no-iss-e-a-transicao-p",
+   "titulo": "Guerra fiscal no ISS e a transição para o IBS no ICMS e no ISS",
+   "tem_artigo": true
+  },
+  {
+   "n": 155,
+   "chave": "155-cap26-por-que-uma-reforma-e-o-desenho-iva",
+   "titulo": "Por que uma reforma tributária e o desenho do IVA dual",
+   "tem_artigo": true
+  },
+  {
+   "n": 156,
+   "chave": "156-cap26-o-ibs-na-constituicao-art-156-a",
+   "titulo": "O IBS na Constituição (art. 156-A)",
+   "tem_artigo": true
+  },
+  {
+   "n": 157,
+   "chave": "157-cap26-a-cbs-e-o-imposto-seletivo",
+   "titulo": "A CBS e o Imposto Seletivo",
+   "tem_artigo": true
+  },
+  {
+   "n": 158,
+   "chave": "158-cap26-os-elementos-da-lc-214-2025",
+   "titulo": "Os elementos da LC 214/2025",
+   "tem_artigo": true
+  },
+  {
+   "n": 159,
+   "chave": "159-cap26-o-comite-gestor-do-ibs",
+   "titulo": "O Comitê Gestor do IBS",
+   "tem_artigo": true
+  },
+  {
+   "n": 160,
+   "chave": "160-cap26-contencioso-do-ibs-e-da-cbs-e-repart",
+   "titulo": "Contencioso do IBS e da CBS e repartição da arrecadação",
+   "tem_artigo": true
+  },
+  {
+   "n": 161,
+   "chave": "161-cap26-transicao-a-linha-do-tempo",
+   "titulo": "A transição para o IBS e a CBS: linha do tempo",
+   "tem_artigo": true
+  },
+  {
+   "n": 162,
+   "chave": "162-cap26-decisoes-e-normas-essenciais",
+   "titulo": "Decisões e normas essenciais da reforma do consumo",
+   "tem_artigo": true
+  },
+  {
+   "n": 163,
+   "chave": "163-cap27-por-que-o-direito-aduaneiro-e-um-sub",
+   "titulo": "Por que o direito aduaneiro é um subsistema: território e zonas",
+   "tem_artigo": true
+  },
+  {
+   "n": 164,
+   "chave": "164-cap27-imposto-de-importacao-ii",
+   "titulo": "Imposto de importação (II): fundamento e natureza",
+   "tem_artigo": true
+  },
+  {
+   "n": 165,
+   "chave": "165-cap27-tributos-que-acompanham-a-importacao",
+   "titulo": "Tributos que acompanham a importação",
+   "tem_artigo": true
+  },
+  {
+   "n": 166,
+   "chave": "166-cap27-valoracao-aduaneira",
+   "titulo": "Valoração aduaneira",
+   "tem_artigo": true
+  },
+  {
+   "n": 167,
+   "chave": "167-cap27-regimes-aduaneiros-especiais-e-outro",
+   "titulo": "Regimes aduaneiros especiais e outros regimes",
+   "tem_artigo": true
+  },
+  {
+   "n": 168,
+   "chave": "168-cap27-zona-franca-de-manaus",
+   "titulo": "Zona Franca de Manaus",
+   "tem_artigo": true
+  },
+  {
+   "n": 169,
+   "chave": "169-cap27-infracoes-penalidades-e-perdimento",
+   "titulo": "Infrações, penalidades e perdimento",
+   "tem_artigo": false
+  },
+  {
+   "n": 170,
+   "chave": "170-cap28-ideia-central-competencia-nao-e-titu",
+   "titulo": "Repartição de receitas: competência não é titularidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 171,
+   "chave": "171-cap28-o-que-pertence-aos-municipios-art-15",
+   "titulo": "O que pertence aos Municípios (art. 158)",
+   "tem_artigo": true
+  },
+  {
+   "n": 172,
+   "chave": "172-cap28-o-que-a-uniao-entrega-arts-159-e-159",
+   "titulo": "O que a União entrega aos Estados e Municípios (arts. 159 e 159-A)",
+   "tem_artigo": true
+  },
+  {
+   "n": 173,
+   "chave": "173-cap28-garantias-e-transparencia-arts-160-a",
+   "titulo": "Garantias e transparência na repartição (arts. 160 a 162)",
+   "tem_artigo": true
+  },
+  {
+   "n": 174,
+   "chave": "174-cap28-fundamento-e-finalidade-e-quem-pode",
+   "titulo": "Fundamento e finalidade e quem pode ser ME ou EPP (art. 3º)",
+   "tem_artigo": false
+  },
+  {
+   "n": 175,
+   "chave": "175-cap28-o-regime-tributos-abrangidos-e-forma",
+   "titulo": "Simples Nacional: tributos abrangidos e forma de cálculo",
+   "tem_artigo": true
+  },
+  {
+   "n": 176,
+   "chave": "176-cap28-o-simples-e-a-reforma-tributaria-do",
+   "titulo": "O Simples e a reforma tributária do consumo e finanças públicas: remissão",
+   "tem_artigo": false
+  },
+  {
+   "n": 177,
+   "chave": "177-cap28-jurisprudencia-e-normas-de-referenci",
+   "titulo": "Jurisprudência e normas de referência",
+   "tem_artigo": false
+  },
+  {
+   "n": 178,
+   "chave": "178-cap29-o-lugar-do-tributo-nas-financas-publ",
+   "titulo": "O lugar do tributo nas finanças públicas",
+   "tem_artigo": false
+  },
+  {
+   "n": 179,
+   "chave": "179-cap29-orcamento-o-ciclo-em-que-a-receita-s",
+   "titulo": "Orçamento: o ciclo em que a receita se insere",
+   "tem_artigo": false
+  },
+  {
+   "n": 180,
+   "chave": "180-cap29-vinculacao-de-receitas-e-destino-do",
+   "titulo": "Vinculação de receitas e destino do produto dos impostos",
+   "tem_artigo": true
+  },
+  {
+   "n": 181,
+   "chave": "181-cap29-reparticao-de-receitas-tributarias-e",
+   "titulo": "Repartição de receitas tributárias e transferências",
+   "tem_artigo": true
+  },
+  {
+   "n": 182,
+   "chave": "182-cap29-precatorios-compensacao-e-o-dever-do",
+   "titulo": "Precatórios, compensação e o dever do Fisco de pagar",
+   "tem_artigo": true
+  },
+  {
+   "n": 183,
+   "chave": "183-cap30-do-ilicito-administrativo-ao-crime",
+   "titulo": "Do ilícito administrativo ao crime tributário",
+   "tem_artigo": true
+  },
+  {
+   "n": 184,
+   "chave": "184-cap30-crimes-materiais-contra-a-ordem-trib",
+   "titulo": "Crimes materiais contra a ordem tributária (Lei 8.137/1990, art. 1º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 185,
+   "chave": "185-cap30-crimes-formais-art-2o-funcionais-art",
+   "titulo": "Crimes formais (art. 2º) e funcionais (art. 3º) tributários",
+   "tem_artigo": true
+  },
+  {
+   "n": 186,
+   "chave": "186-cap30-penas-multa-concurso-e-agravantes",
+   "titulo": "Penas, multa, concurso e agravantes",
+   "tem_artigo": false
+  },
+  {
+   "n": 187,
+   "chave": "187-cap30-crimes-previdenciarios-codigo-penal",
+   "titulo": "Crimes previdenciários no Código Penal",
+   "tem_artigo": true
+  },
+  {
+   "n": 188,
+   "chave": "188-cap30-representacao-fiscal-parcelamento-e",
+   "titulo": "Representação fiscal, parcelamento e pagamento",
+   "tem_artigo": true
+  },
+  {
+   "n": 189,
+   "chave": "189-cap30-descaminho-contrabando-e-continuidad",
+   "titulo": "Descaminho, contrabando e continuidade delitiva",
+   "tem_artigo": true
+  },
+  {
+   "n": 190,
+   "chave": "190-cap31-metodo-a-pergunta-ponte-e-tributacao",
+   "titulo": "A pergunta-ponte: tributação e Direito do Trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 191,
+   "chave": "191-cap31-tributacao-e-direito-ambiental",
+   "titulo": "Tributação e Direito Ambiental",
+   "tem_artigo": true
+  },
+  {
+   "n": 192,
+   "chave": "192-cap31-tributacao-e-direito-penal-e-tributa",
+   "titulo": "Tributação, Direito Penal e Direito Previdenciário",
+   "tem_artigo": true
+  },
+  {
+   "n": 193,
+   "chave": "193-cap31-tributacao-e-direito-societario-e-em",
+   "titulo": "Tributação e Direito Societário e Empresarial",
+   "tem_artigo": false
+  },
+  {
+   "n": 194,
+   "chave": "194-cap31-tributacao-e-direito-do-consumidor",
+   "titulo": "Tributação e Direito do Consumidor",
+   "tem_artigo": true
+  },
+  {
+   "n": 195,
+   "chave": "195-cap31-outros-pontos-de-fronteira-visao-rap",
+   "titulo": "Outros pontos de fronteira do Direito Tributário",
+   "tem_artigo": true
+  },
+  {
+   "n": 196,
+   "chave": "196-cap32-como-ler-a-jurisprudencia-tributaria",
+   "titulo": "Como ler a jurisprudência tributária",
+   "tem_artigo": true
+  },
+  {
+   "n": 197,
+   "chave": "197-cap32-painel-do-stf",
+   "titulo": "Painel do STF",
+   "tem_artigo": false
+  },
+  {
+   "n": 198,
+   "chave": "198-cap32-painel-do-stj",
+   "titulo": "Painel do STJ",
+   "tem_artigo": false
+  },
+  {
+   "n": 199,
+   "chave": "199-cap32-linha-do-tempo-das-teses-apenas-data",
+   "titulo": "Linha do tempo das teses (apenas datas confirmadas)",
+   "tem_artigo": false
+  },
+  {
+   "n": 200,
+   "chave": "200-cap32-casos-de-aplicacao-do-painel",
+   "titulo": "Casos de aplicação do painel",
+   "tem_artigo": false
+  }
+ ]
+}
