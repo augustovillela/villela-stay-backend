@@ -1,0 +1,839 @@
+{
+ "total": 139,
+ "aulas": [
+  {
+   "n": 1,
+   "chave": "001-cap01-por-que-estudar-a-historia-antes-da",
+   "titulo": "Por que estudar a história antes da norma econômica",
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "chave": "002-cap01-o-liberalismo-classico-seculos-xviii",
+   "titulo": "O liberalismo clássico e a mão invisível de Adam Smith",
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "chave": "003-cap01-as-primeiras-constituicoes-economica",
+   "titulo": "Constituições do México (1917) e de Weimar (1919)",
+   "tem_artigo": true
+  },
+  {
+   "n": 4,
+   "chave": "004-cap01-a-crise-do-estado-interventor-e-o-ne",
+   "titulo": "A crise do Estado interventor e o neoliberalismo",
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "chave": "005-cap01-objeto-e-autonomia-do-direito-econom",
+   "titulo": "Objeto e autonomia do Direito Econômico",
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "chave": "006-cap01-a-ordem-economica-nas-constituicoes",
+   "titulo": "A ordem econômica nas Constituições brasileiras",
+   "tem_artigo": true
+  },
+  {
+   "n": 7,
+   "chave": "007-cap01-jurisprudencia-e-precedentes-de-refe",
+   "titulo": "ADPF 449 e RE 1.054.110: aplicativos e livre iniciativa",
+   "tem_artigo": true
+  },
+  {
+   "n": 8,
+   "chave": "008-cap02-por-que-o-jurista-precisa-de-economi",
+   "titulo": "Por que o jurista precisa de economia",
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "chave": "009-cap02-mercado-preco-oferta-e-demanda",
+   "titulo": "Mercado, preço, oferta e demanda",
+   "tem_artigo": true
+  },
+  {
+   "n": 10,
+   "chave": "010-cap02-estruturas-de-mercado",
+   "titulo": "Estruturas de mercado: da concorrência perfeita ao oligopólio",
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "chave": "011-cap02-falhas-de-mercado-e-correcoes-juridi",
+   "titulo": "Falhas de mercado e correções jurídicas",
+   "tem_artigo": true
+  },
+  {
+   "n": 12,
+   "chave": "012-cap02-eficiencia-equidade-e-distribuicao-e",
+   "titulo": "Eficiência, equidade e noções de macroeconomia para o jurista",
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "chave": "013-cap02-economia-em-2-minutos-precos-adminis",
+   "titulo": "Preço máximo, preço mínimo, subsídio e tributo",
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "chave": "014-cap02-glossario-ilustrado",
+   "titulo": "Glossário de economia para o estudo do Direito Econômico",
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "chave": "015-cap02-jurisprudencia-e-documentos-de-refer",
+   "titulo": "Economia na jurisprudência: ADPF 449 e Súmula Vinculante 49",
+   "tem_artigo": true
+  },
+  {
+   "n": 16,
+   "chave": "016-cap03-o-que-e-direito-economico",
+   "titulo": "O que é Direito Econômico",
+   "tem_artigo": true
+  },
+  {
+   "n": 17,
+   "chave": "017-cap03-sistemas-economicos",
+   "titulo": "Sistemas econômicos: capitalismo, socialismo e economia mista",
+   "tem_artigo": true
+  },
+  {
+   "n": 18,
+   "chave": "018-cap03-ordem-economica-ordem-juridico-econo",
+   "titulo": "Ordem econômica, ordem jurídico-econômica e Constituição econômica",
+   "tem_artigo": true
+  },
+  {
+   "n": 19,
+   "chave": "019-cap03-como-interpretar-a-constituicao-econ",
+   "titulo": "Como interpretar a Constituição econômica",
+   "tem_artigo": true
+  },
+  {
+   "n": 20,
+   "chave": "020-cap03-os-arts-170-a-181-um-a-um",
+   "titulo": "Os arts. 170 a 181 da Constituição, um a um",
+   "tem_artigo": true
+  },
+  {
+   "n": 21,
+   "chave": "021-cap03-estado-social-desenvolvimentista-sob",
+   "titulo": "Estado social, desenvolvimentista, soberania e planejamento",
+   "tem_artigo": true
+  },
+  {
+   "n": 22,
+   "chave": "022-cap04-fundamentos-e-finalidade-e-os-nove-p",
+   "titulo": "Fundamentos, finalidade e princípios do art. 170",
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "chave": "023-cap04-livre-iniciativa-e-livre-concorrenci",
+   "titulo": "Livre iniciativa e livre concorrência: qual a diferença?",
+   "tem_artigo": true
+  },
+  {
+   "n": 24,
+   "chave": "024-cap04-economia-em-2-minutos-por-que-regras",
+   "titulo": "Por que as regras de entrada no mercado importam",
+   "tem_artigo": true
+  },
+  {
+   "n": 25,
+   "chave": "025-cap04-alteracoes-do-codigo-civil",
+   "titulo": "Lei 13.874/2019 e as mudanças no Código Civil",
+   "tem_artigo": true
+  },
+  {
+   "n": 26,
+   "chave": "026-cap04-microssistemas-paradigmas-do-codigo",
+   "titulo": "Microssistemas, paradigmas do Código Civil e hermenêutica",
+   "tem_artigo": true
+  },
+  {
+   "n": 27,
+   "chave": "027-cap05-duas-formas-de-intervencao",
+   "titulo": "Intervenção direta e indireta do Estado na economia",
+   "tem_artigo": true
+  },
+  {
+   "n": 28,
+   "chave": "028-cap05-o-estado-empresario-cf-art-173",
+   "titulo": "O Estado empresário e o art. 173 da Constituição",
+   "tem_artigo": true
+  },
+  {
+   "n": 29,
+   "chave": "029-cap05-temas-do-stf-sobre-estatais",
+   "titulo": "Estatais no STF: precatórios e o Tema 253",
+   "tem_artigo": true
+  },
+  {
+   "n": 30,
+   "chave": "030-cap05-servicos-publicos-concessao-e-permis",
+   "titulo": "Serviços públicos: concessão e permissão (CF, art. 175)",
+   "tem_artigo": true
+  },
+  {
+   "n": 31,
+   "chave": "031-cap05-o-estatuto-das-estatais-lei-13-303-2",
+   "titulo": "O estatuto jurídico das estatais: Lei 13.303/2016",
+   "tem_artigo": true
+  },
+  {
+   "n": 32,
+   "chave": "032-cap06-o-art-174-e-a-natureza-do-planejamen",
+   "titulo": "O art. 174 e o planejamento determinante e indicativo",
+   "tem_artigo": true
+  },
+  {
+   "n": 33,
+   "chave": "033-cap06-planejamento-e-orcamento-o-plano-na",
+   "titulo": "Planejamento e orçamento: PPA, LDO e a prática do plano",
+   "tem_artigo": true
+  },
+  {
+   "n": 34,
+   "chave": "034-cap06-fomento-conceito-e-instrumentos",
+   "titulo": "Fomento: conceito e instrumentos",
+   "tem_artigo": true
+  },
+  {
+   "n": 35,
+   "chave": "035-cap06-economia-em-2-minutos-politica-indus",
+   "titulo": "Política industrial: por que o Estado incentiva a economia",
+   "tem_artigo": true
+  },
+  {
+   "n": 36,
+   "chave": "036-cap06-compras-publicas-como-instrumento-de",
+   "titulo": "Compras públicas como política econômica e margem de preferência",
+   "tem_artigo": true
+  },
+  {
+   "n": 37,
+   "chave": "037-cap06-jurisprudencia-e-documentos-de-refer",
+   "titulo": "Jurisprudência e planejamento: PPA 2024-2027 e Nova Indústria Brasil",
+   "tem_artigo": true
+  },
+  {
+   "n": 38,
+   "chave": "038-cap07-economia-em-2-minutos-por-que-e-como",
+   "titulo": "Por que o Estado sai ou entra na economia: monopólio natural",
+   "tem_artigo": true
+  },
+  {
+   "n": 39,
+   "chave": "039-cap07-base-constitucional-quem-pode-autori",
+   "titulo": "Quem pode autorizar a saída do Estado da economia",
+   "tem_artigo": true
+  },
+  {
+   "n": 40,
+   "chave": "040-cap07-o-programa-de-parcerias-de-investime",
+   "titulo": "O Programa de Parcerias de Investimentos (Lei 13.334/2016)",
+   "tem_artigo": true
+  },
+  {
+   "n": 41,
+   "chave": "041-cap07-o-que-o-stf-decidiu-adi-5624-e-a-ven",
+   "titulo": "ADI 5624: o que o STF decidiu sobre a venda de estatais",
+   "tem_artigo": true
+  },
+  {
+   "n": 42,
+   "chave": "042-cap07-acao-de-classe-especial-e-golden-sha",
+   "titulo": "Ação de classe especial e golden share",
+   "tem_artigo": true
+  },
+  {
+   "n": 43,
+   "chave": "043-cap07-licitacoes-e-contratos-em-perspectiv",
+   "titulo": "Licitações e contratos como política econômica (Lei 14.133/2021)",
+   "tem_artigo": true
+  },
+  {
+   "n": 44,
+   "chave": "044-cap07-concessoes-permissoes-autorizacoes-e",
+   "titulo": "Concessões, permissões, autorizações e PPPs: quadro geral",
+   "tem_artigo": true
+  },
+  {
+   "n": 45,
+   "chave": "045-cap07-jurisprudencia-essencial",
+   "titulo": "Jurisprudência essencial sobre a venda de estatais",
+   "tem_artigo": true
+  },
+  {
+   "n": 46,
+   "chave": "046-cap08-economia-em-2-minutos-poder-de-merca",
+   "titulo": "Poder de mercado e mercado relevante",
+   "tem_artigo": true
+  },
+  {
+   "n": 47,
+   "chave": "047-cap08-fundamento-constitucional-e-bem-juri",
+   "titulo": "Fundamento constitucional e alcance da Lei 12.529/2011",
+   "tem_artigo": true
+  },
+  {
+   "n": 48,
+   "chave": "048-cap08-o-sbdc-e-o-cade",
+   "titulo": "SBDC e CADE: composição dos órgãos",
+   "tem_artigo": true
+  },
+  {
+   "n": 49,
+   "chave": "049-cap08-a-infracao-da-ordem-economica-art-36",
+   "titulo": "A infração da ordem econômica no art. 36 da Lei 12.529",
+   "tem_artigo": true
+  },
+  {
+   "n": 50,
+   "chave": "050-cap08-quem-responde-e-quais-as-penas",
+   "titulo": "Quem responde e quais as penas na Lei 12.529",
+   "tem_artigo": true
+  },
+  {
+   "n": 51,
+   "chave": "051-cap08-o-procedimento-no-cade",
+   "titulo": "O procedimento administrativo no CADE",
+   "tem_artigo": true
+  },
+  {
+   "n": 52,
+   "chave": "052-cap08-a-acao-do-prejudicado",
+   "titulo": "A ação do prejudicado pela infração à ordem econômica",
+   "tem_artigo": true
+  },
+  {
+   "n": 53,
+   "chave": "053-cap09-onde-este-capitulo-se-encaixa-e-econ",
+   "titulo": "Controle de fusões: por que existe e onde se encaixa",
+   "tem_artigo": true
+  },
+  {
+   "n": 54,
+   "chave": "054-cap09-controle-de-estruturas-atos-de-conce",
+   "titulo": "Atos de concentração e controle de estruturas (arts. 88 a 90)",
+   "tem_artigo": true
+  },
+  {
+   "n": 55,
+   "chave": "055-cap09-termo-de-compromisso-de-cessacao-tcc",
+   "titulo": "Termo de compromisso de cessação (TCC), art. 85",
+   "tem_artigo": true
+  },
+  {
+   "n": 56,
+   "chave": "056-cap09-acordo-de-leniencia-arts-86-e-87",
+   "titulo": "Acordo de leniência no CADE: requisitos e efeitos",
+   "tem_artigo": true
+  },
+  {
+   "n": 57,
+   "chave": "057-cap09-a-resposta-civil-e-penal-ao-cartel",
+   "titulo": "Resposta civil e penal ao cartel",
+   "tem_artigo": true
+  },
+  {
+   "n": 58,
+   "chave": "058-cap09-jurisprudencia-sumulas-e-atos-normat",
+   "titulo": "Atos normativos e guias essenciais do controle concorrencial",
+   "tem_artigo": true
+  },
+  {
+   "n": 59,
+   "chave": "059-cap10-economia-em-2-minutos-ferramentas-de",
+   "titulo": "Elasticidade e teste do monopolista hipotético (SSNIP)",
+   "tem_artigo": true
+  },
+  {
+   "n": 60,
+   "chave": "060-cap10-o-roteiro-de-analise-e-mercado-relev",
+   "titulo": "Roteiro de análise concorrencial em seis passos",
+   "tem_artigo": true
+  },
+  {
+   "n": 61,
+   "chave": "061-cap10-condutas-unilaterais",
+   "titulo": "Condutas unilaterais e preço predatório",
+   "tem_artigo": true
+  },
+  {
+   "n": 62,
+   "chave": "062-cap10-condutas-coordenadas",
+   "titulo": "Condutas coordenadas: cartel e conduta uniforme",
+   "tem_artigo": true
+  },
+  {
+   "n": 63,
+   "chave": "063-cap10-analise-de-fusoes-na-pratica-e-setor",
+   "titulo": "Análise de fusões na prática e guias do CADE",
+   "tem_artigo": true
+  },
+  {
+   "n": 64,
+   "chave": "064-cap10-acoes-privadas-de-reparacao-lei-14-4",
+   "titulo": "Ações privadas de reparação pela Lei 14.470/2022",
+   "tem_artigo": true
+  },
+  {
+   "n": 65,
+   "chave": "065-cap11-economia-em-2-minutos-por-que-proteg",
+   "titulo": "Propriedade industrial: por que proteger e por que limitar",
+   "tem_artigo": true
+  },
+  {
+   "n": 66,
+   "chave": "066-cap11-a-lei-9-279-1996-em-visao-geral-e-pa",
+   "titulo": "Lei 9.279/1996: visão geral e patentes",
+   "tem_artigo": true
+  },
+  {
+   "n": 67,
+   "chave": "067-cap11-desenho-industrial-e-marcas",
+   "titulo": "Desenho industrial e marcas na Lei 9.279/1996",
+   "tem_artigo": true
+  },
+  {
+   "n": 68,
+   "chave": "068-cap11-concorrencia-desleal",
+   "titulo": "Concorrência desleal: conceito, crime e indenização",
+   "tem_artigo": true
+  },
+  {
+   "n": 69,
+   "chave": "069-cap11-trade-dress",
+   "titulo": "Trade dress e a proteção contra a confusão no mercado",
+   "tem_artigo": true
+  },
+  {
+   "n": 70,
+   "chave": "070-cap11-concorrencia-desleal-x-infracao-da-o",
+   "titulo": "Concorrência desleal x infração da ordem econômica",
+   "tem_artigo": true
+  },
+  {
+   "n": 71,
+   "chave": "071-cap11-publicidade-comparativa-e-limites-co",
+   "titulo": "Publicidade comparativa e limites com outros ramos do direito",
+   "tem_artigo": true
+  },
+  {
+   "n": 72,
+   "chave": "072-cap12-economia-em-2-minutos-por-que-regula",
+   "titulo": "Por que regular: falhas de mercado e regulação econômica",
+   "tem_artigo": true
+  },
+  {
+   "n": 73,
+   "chave": "073-cap12-o-estado-regulador-e-as-duas-portas",
+   "titulo": "O Estado regulador e as agências da Lei 13.848/2019",
+   "tem_artigo": true
+  },
+  {
+   "n": 74,
+   "chave": "074-cap12-jurisprudencia-sobre-o-poder-normati",
+   "titulo": "Poder normativo das agências: ADI 4874 e a Anvisa",
+   "tem_artigo": true
+  },
+  {
+   "n": 75,
+   "chave": "075-cap12-concessao-de-servico-publico-lei-8-9",
+   "titulo": "Concessão de serviço público (Lei 8.987/1995)",
+   "tem_artigo": true
+  },
+  {
+   "n": 76,
+   "chave": "076-cap12-parceria-publico-privada-lei-11-079",
+   "titulo": "Parceria público-privada (Lei 11.079/2004)",
+   "tem_artigo": true
+  },
+  {
+   "n": 77,
+   "chave": "077-cap12-agencia-executiva-e-conselhos-de-fis",
+   "titulo": "Agência executiva e conselhos de fiscalização profissional",
+   "tem_artigo": true
+  },
+  {
+   "n": 78,
+   "chave": "078-cap12-jurisprudencia-e-sumulas-essenciais",
+   "titulo": "Jurisprudência essencial sobre agências reguladoras",
+   "tem_artigo": true
+  },
+  {
+   "n": 79,
+   "chave": "079-cap13-por-que-regular-setor-por-setor",
+   "titulo": "Por que regular setor por setor: monopólio natural",
+   "tem_artigo": true
+  },
+  {
+   "n": 80,
+   "chave": "080-cap13-energia-eletrica-aneel",
+   "titulo": "Energia elétrica e a ANEEL (Lei 9.427/1996)",
+   "tem_artigo": true
+  },
+  {
+   "n": 81,
+   "chave": "081-cap13-petroleo-e-biocombustiveis-anp",
+   "titulo": "Petróleo e biocombustíveis: a ANP e a Lei 9.478/1997",
+   "tem_artigo": true
+  },
+  {
+   "n": 82,
+   "chave": "082-cap13-gas-natural-a-lei-14-134-2021-e-o-fi",
+   "titulo": "Nova Lei do Gás (Lei 14.134/2021) e o fim do serviço público",
+   "tem_artigo": true
+  },
+  {
+   "n": 83,
+   "chave": "083-cap13-saneamento-lei-14-026-2020",
+   "titulo": "Saneamento básico e o marco da Lei 14.026/2020",
+   "tem_artigo": true
+  },
+  {
+   "n": 84,
+   "chave": "084-cap13-transportes-terrestres-e-aquaviarios",
+   "titulo": "Transportes terrestres e aquaviários: ANTT e ANTAQ",
+   "tem_artigo": true
+  },
+  {
+   "n": 85,
+   "chave": "085-cap13-aviacao-civil-anac",
+   "titulo": "Aviação civil e a ANAC (Lei 11.182/2005)",
+   "tem_artigo": true
+  },
+  {
+   "n": 86,
+   "chave": "086-cap13-saude-suplementar-ans-e-vigilancia-s",
+   "titulo": "Saúde suplementar e vigilância sanitária: ANS e Anvisa",
+   "tem_artigo": true
+  },
+  {
+   "n": 87,
+   "chave": "087-cap13-mineracao-anm",
+   "titulo": "Mineração e a ANM (Lei 13.575/2017)",
+   "tem_artigo": true
+  },
+  {
+   "n": 88,
+   "chave": "088-cap13-telecomunicacoes-sintese-e-decisoes",
+   "titulo": "Telecomunicações (Anatel) e jurisprudência de referência",
+   "tem_artigo": true
+  },
+  {
+   "n": 89,
+   "chave": "089-cap14-o-problema-autonomia-sem-prestacao-d",
+   "titulo": "Autonomia das agências e a necessidade de prestar contas",
+   "tem_artigo": true
+  },
+  {
+   "n": 90,
+   "chave": "090-cap14-poder-normativo-e-deslegalizacao",
+   "titulo": "Poder normativo das agências e deslegalização",
+   "tem_artigo": true
+  },
+  {
+   "n": 91,
+   "chave": "091-cap14-analise-de-impacto-regulatorio-air",
+   "titulo": "Análise de Impacto Regulatório (AIR)",
+   "tem_artigo": true
+  },
+  {
+   "n": 92,
+   "chave": "092-cap14-processo-decisorio-e-participacao-so",
+   "titulo": "Processo decisório e participação social nas agências",
+   "tem_artigo": true
+  },
+  {
+   "n": 93,
+   "chave": "093-cap14-controle-externo-prestacao-de-contas",
+   "titulo": "Controle externo e judicial das agências reguladoras",
+   "tem_artigo": true
+  },
+  {
+   "n": 94,
+   "chave": "094-cap14-articulacao-com-defesa-da-concorrenc",
+   "titulo": "Articulação das agências com o CADE e outros entes",
+   "tem_artigo": true
+  },
+  {
+   "n": 95,
+   "chave": "095-cap14-captura-regulatoria-sinais-e-antidot",
+   "titulo": "Captura regulatória: sinais de risco e antídotos",
+   "tem_artigo": true
+  },
+  {
+   "n": 96,
+   "chave": "096-cap15-o-sfn-na-constituicao",
+   "titulo": "O sistema financeiro nacional na Constituição (art. 192)",
+   "tem_artigo": true
+  },
+  {
+   "n": 97,
+   "chave": "097-cap15-economia-em-2-minutos-intermediacao",
+   "titulo": "Intermediação financeira e risco sistêmico",
+   "tem_artigo": true
+  },
+  {
+   "n": 98,
+   "chave": "098-cap15-sigilo-bancario-lc-105-2001-e-mercad",
+   "titulo": "Sigilo bancário (LC 105/2001) e mercado de capitais (CVM)",
+   "tem_artigo": true
+  },
+  {
+   "n": 99,
+   "chave": "099-cap15-crimes-contra-o-sfn-e-o-mercado-de-c",
+   "titulo": "Crimes contra o sistema financeiro e o mercado de capitais",
+   "tem_artigo": true
+  },
+  {
+   "n": 100,
+   "chave": "100-cap16-moeda-conceito-curso-legal-e-compete",
+   "titulo": "Moeda: conceito, curso legal e competência",
+   "tem_artigo": true
+  },
+  {
+   "n": 101,
+   "chave": "101-cap16-banco-central-do-brasil-autonomia-lc",
+   "titulo": "Autonomia do Banco Central (LC 179/2021)",
+   "tem_artigo": true
+  },
+  {
+   "n": 102,
+   "chave": "102-cap16-cmn-e-banco-central-quem-faz-o-que-n",
+   "titulo": "CMN e Banco Central: quem faz o quê na política monetária",
+   "tem_artigo": true
+  },
+  {
+   "n": 103,
+   "chave": "103-cap16-cambio-a-lei-14-286-2021",
+   "titulo": "Câmbio: o marco legal da Lei 14.286/2021",
+   "tem_artigo": true
+  },
+  {
+   "n": 104,
+   "chave": "104-cap16-meios-de-pagamento-instituicoes-de-p",
+   "titulo": "Meios de pagamento: instituições de pagamento, Pix e Open Finance",
+   "tem_artigo": true
+  },
+  {
+   "n": 105,
+   "chave": "105-cap16-ativos-virtuais-a-lei-14-478-2022",
+   "titulo": "Ativos virtuais e a Lei 14.478/2022",
+   "tem_artigo": true
+  },
+  {
+   "n": 106,
+   "chave": "106-cap17-por-que-banco-quebra-de-modo-diferen",
+   "titulo": "Por que banco quebra de modo diferente: corrida e contágio",
+   "tem_artigo": true
+  },
+  {
+   "n": 107,
+   "chave": "107-cap17-intervencao-lei-6-024-1974",
+   "titulo": "Intervenção em instituição financeira (Lei 6.024/1974)",
+   "tem_artigo": true
+  },
+  {
+   "n": 108,
+   "chave": "108-cap17-regime-de-administracao-especial-tem",
+   "titulo": "RAET: regime de administração especial temporária",
+   "tem_artigo": true
+  },
+  {
+   "n": 109,
+   "chave": "109-cap17-liquidacao-extrajudicial-lei-6-024-1",
+   "titulo": "Liquidação extrajudicial de instituição financeira",
+   "tem_artigo": true
+  },
+  {
+   "n": 110,
+   "chave": "110-cap17-fundo-garantidor-de-creditos-fgc",
+   "titulo": "Fundo Garantidor de Créditos (FGC)",
+   "tem_artigo": true
+  },
+  {
+   "n": 111,
+   "chave": "111-cap17-supervisao-prudencial-e-acordo-de-ba",
+   "titulo": "Supervisão prudencial e capital bancário (Basileia)",
+   "tem_artigo": true
+  },
+  {
+   "n": 112,
+   "chave": "112-cap17-sigilo-bancario-lc-105-2001",
+   "titulo": "Sigilo bancário: regra, exceções e quebra (LC 105/2001)",
+   "tem_artigo": true
+  },
+  {
+   "n": 113,
+   "chave": "113-cap17-lavagem-de-dinheiro-e-compliance-fin",
+   "titulo": "Lavagem de dinheiro e compliance financeiro (Lei 9.613/1998)",
+   "tem_artigo": true
+  },
+  {
+   "n": 114,
+   "chave": "114-cap18-direito-internacional-economico-come",
+   "titulo": "Direito internacional econômico: comércio, moeda e investimentos",
+   "tem_artigo": true
+  },
+  {
+   "n": 115,
+   "chave": "115-cap18-a-omc-principios-e-solucao-de-contro",
+   "titulo": "A OMC: princípios e solução de controvérsias",
+   "tem_artigo": true
+  },
+  {
+   "n": 116,
+   "chave": "116-cap18-defesa-comercial-dumping-subsidios-e",
+   "titulo": "Defesa comercial: dumping, subsídios e salvaguardas",
+   "tem_artigo": true
+  },
+  {
+   "n": 117,
+   "chave": "117-cap18-mercosul-e-integracao-regional",
+   "titulo": "Mercosul e integração regional",
+   "tem_artigo": true
+  },
+  {
+   "n": 118,
+   "chave": "118-cap18-controles-internos-e-investimentos-e",
+   "titulo": "Tratados, controle do Congresso e investimentos estrangeiros",
+   "tem_artigo": true
+  },
+  {
+   "n": 119,
+   "chave": "119-cap18-omc-e-padroes-trabalhistas-dumping-s",
+   "titulo": "Dumping social, cláusula social e selo social na OMC",
+   "tem_artigo": true
+  },
+  {
+   "n": 120,
+   "chave": "120-cap18-decisoes-essenciais",
+   "titulo": "Decisões essenciais sobre OMC e dumping social",
+   "tem_artigo": true
+  },
+  {
+   "n": 121,
+   "chave": "121-cap19-a-constituicao-e-o-capital-estrangei",
+   "titulo": "A Constituição e o capital estrangeiro",
+   "tem_artigo": true
+  },
+  {
+   "n": 122,
+   "chave": "122-cap19-evolucao-legislativa-do-capital-estr",
+   "titulo": "Evolução legislativa do capital estrangeiro: da Lei 4.131/1962",
+   "tem_artigo": true
+  },
+  {
+   "n": 123,
+   "chave": "123-cap19-principios-dos-tratados-de-investime",
+   "titulo": "Princípios dos tratados de investimento",
+   "tem_artigo": true
+  },
+  {
+   "n": 124,
+   "chave": "124-cap19-solucao-de-controversias-arbitragem",
+   "titulo": "Arbitragem investidor-Estado e o modelo brasileiro",
+   "tem_artigo": true
+  },
+  {
+   "n": 125,
+   "chave": "125-cap19-arbitragem-domestica-e-a-administrac",
+   "titulo": "Arbitragem e Administração Pública (Lei 9.307/1996)",
+   "tem_artigo": true
+  },
+  {
+   "n": 126,
+   "chave": "126-cap19-blocos-regionais-brics-e-cooperacao",
+   "titulo": "Blocos regionais, Brics e cooperação econômica",
+   "tem_artigo": true
+  },
+  {
+   "n": 127,
+   "chave": "127-cap19-tratados-hierarquia-e-controle-de-co",
+   "titulo": "Tratados: incorporação, hierarquia e controle de constitucionalidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 128,
+   "chave": "128-cap19-mapa-do-capitulo-e-jurisprudencia-e",
+   "titulo": "Mapa do capítulo sobre capital estrangeiro e jurisprudência",
+   "tem_artigo": true
+  },
+  {
+   "n": 129,
+   "chave": "129-cap20-meio-ambiente-e-ordem-economica",
+   "titulo": "Meio ambiente e a ordem econômica (art. 170, VI)",
+   "tem_artigo": true
+  },
+  {
+   "n": 130,
+   "chave": "130-cap20-esg-o-que-e-juridico-e-o-que-e-expec",
+   "titulo": "ESG: o que é jurídico e o que é expectativa",
+   "tem_artigo": true
+  },
+  {
+   "n": 131,
+   "chave": "131-cap20-economia-digital-plataformas-dados-e",
+   "titulo": "Economia digital: plataformas, dados e inteligência artificial",
+   "tem_artigo": false
+  },
+  {
+   "n": 132,
+   "chave": "132-cap20-anticorrupcao-a-lei-12-846-2013",
+   "titulo": "A Lei Anticorrupção (Lei 12.846/2013)",
+   "tem_artigo": true
+  },
+  {
+   "n": 133,
+   "chave": "133-cap20-compliance-e-programas-de-integridad",
+   "titulo": "Compliance e programas de integridade",
+   "tem_artigo": true
+  },
+  {
+   "n": 134,
+   "chave": "134-cap20-mapa-do-capitulo-e-jurisprudencia-e",
+   "titulo": "Mapa do capítulo sobre ordem econômica contemporânea",
+   "tem_artigo": true
+  },
+  {
+   "n": 135,
+   "chave": "135-cap22-como-ler-jurisprudencia-para-concurs",
+   "titulo": "Como ler jurisprudência para concurso",
+   "tem_artigo": true
+  },
+  {
+   "n": 136,
+   "chave": "136-cap22-meios-coercitivos-indiretos-de-cobra",
+   "titulo": "Súmulas 70, 323 e 547: meios coercitivos de cobrança",
+   "tem_artigo": true
+  },
+  {
+   "n": 137,
+   "chave": "137-cap22-monopolio-postal-adpf-46",
+   "titulo": "Monopólio postal e a ADPF 46",
+   "tem_artigo": true
+  },
+  {
+   "n": 138,
+   "chave": "138-cap22-estatais-alienacao-de-controle-subsi",
+   "titulo": "Estatais: alienação de controle, subsidiárias e governança",
+   "tem_artigo": true
+  },
+  {
+   "n": 139,
+   "chave": "139-cap22-concorrencia-decisoes-e-orientacoes",
+   "titulo": "Decisões e orientações do CADE e de tribunais sobre concorrência",
+   "tem_artigo": true
+  }
+ ]
+}
