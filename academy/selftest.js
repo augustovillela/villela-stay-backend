@@ -599,6 +599,20 @@ async function main() {
     assert.equal(c.json.status, 'paga');
     assert.equal((await req('GET', '/academy/api/aluno/biblioteca', { jar: 'carla' })).json.cursos.length, 1);
   });
+  await t('admin confere pedido pendente (webhook perdido): paga e matricula; quem não é admin não pode', async () => {
+    const EDU = { nome: 'Edu', email: 'edu@t.com', senha: 'senha-forte-7', aceite_termos: true };
+    await req('POST', '/academy/api/signup', { corpo: EDU, jar: 'edu' });
+    const r = await req('POST', `/academy/api/checkout/${prodId}`, { jar: 'edu' });
+    assert.equal(academy.billing.Pedidos.obter(r.json.order_id).status, 'pendente');
+    const negado = await req('POST', `/academy/api/admin/pedidos/${r.json.order_id}/conferir`, { jar: 'edu' });
+    assert.ok(negado.st >= 400, 'comprador comum não confere pelo admin');
+    assert.equal(academy.billing.Pedidos.obter(r.json.order_id).status, 'pendente');
+    const c = await req('POST', `/academy/api/admin/pedidos/${r.json.order_id}/conferir`, { jar: 'maria' });
+    assert.equal(c.st, 200);
+    assert.deepEqual([c.json.antes, c.json.status], ['pendente', 'paga']);
+    assert.equal((await req('GET', '/academy/api/aluno/biblioteca', { jar: 'edu' })).json.cursos.length, 1);
+    assert.equal((await req('POST', '/academy/api/admin/pedidos/inexistente/conferir', { jar: 'maria' })).st, 404);
+  });
   await t('webhook rejected marca recusada e não matricula', async () => {
     const DANI = { nome: 'Dani', email: 'dani@t.com', senha: 'senha-forte-6', aceite_termos: true };
     await req('POST', '/academy/api/signup', { corpo: DANI, jar: 'dani' });

@@ -61,6 +61,14 @@ function registrarRotasCheckout(app, { requireUsuario, requirePapel }) {
     aud(req, 'pedido.reembolsar', 'orders', req.params.id, s((req.body || {}).motivo, 200));
     res.json(r);
   }));
+  // admin confere um pedido PENDENTE no Mercado Pago (quando o webhook se perdeu): só aplica pagamento que o MP confirma
+  app.post('/academy/api/admin/pedidos/:id/conferir', ...ADM, h(async (req, res) => {
+    const antes = billing.Pedidos.obter(req.params.id);
+    if (!antes) return res.status(404).json({ erro: 'Pedido não encontrado.' });
+    const r = await billing.conferirPedido(antes.id);
+    aud(req, 'pedido.conferir', 'orders', antes.id, `${antes.status} → ${r.status}`);
+    res.json({ ...r, antes: antes.status });
+  }));
 }
 
 // espelho no Portal Staff (dono da plataforma)
@@ -76,6 +84,14 @@ function registrarRotasCheckoutStaff(app, { requireAuth, requireAdmin }) {
   }));
   app.post('/staff/api/academy/pedidos/:id/reembolsar', ...A, h(async (req, res) => {
     res.json(await billing.reembolsar(req.params.id, { motivo: String((req.body || {}).motivo || ''), quem: quem(req) }));
+  }));
+  // confere um pedido pendente no Mercado Pago (webhook perdido); só aplica pagamento que o MP confirma
+  app.post('/staff/api/academy/pedidos/:id/conferir', ...A, h(async (req, res) => {
+    const antes = billing.Pedidos.obter(req.params.id);
+    if (!antes) return res.status(404).json({ erro: 'Pedido não encontrado.' });
+    const r = await billing.conferirPedido(antes.id);
+    repo.Auditoria.registrar({ quem: quem(req), acao: 'pedido.conferir', entidade: 'orders', entidade_id: antes.id, detalhe: `${antes.status} → ${r.status}` });
+    res.json({ ...r, antes: antes.status });
   }));
 }
 

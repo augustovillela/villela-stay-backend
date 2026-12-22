@@ -103,8 +103,18 @@ const ACAD = {
       ${pedidos.length ? tabela(['Produto', 'Comprador', 'Valor', 'Tipo', 'Status', 'Data', ''], pedidos.map(o => [
         esc(o.produto_titulo), esc(o.comprador_email), o.valor_centavos ? ACAD.brl(o.valor_centavos) : 'grátis',
         ACAD.chip(o.tipo || 'avulsa'), ACAD.chip(o.status), ACAD.dt(o.criado_em),
-        o.status === 'paga' && o.valor_centavos ? `<button class="btn secund peq" onclick="ACAD.reembolsar('${o.id}')">↩️ Reembolsar</button>` : '',
+        o.status === 'paga' && o.valor_centavos ? `<button class="btn secund peq" onclick="ACAD.reembolsar('${o.id}')">↩️ Reembolsar</button>`
+          : (o.status === 'pendente' && o.valor_centavos ? `<button class="btn peq" onclick="ACAD.conferir('${o.id}')">🔎 Conferir no Mercado Pago</button>` : ''),
       ])) : '<p class="vazio">Nenhum pedido.</p>'}</div>`;
+  },
+  // pedido pendente cujo aviso do MP se perdeu: consulta o pagamento no MP e, se estiver aprovado, marca como pago e libera o acesso
+  async conferir(id) {
+    if (!confirm('Consultar este pedido no Mercado Pago? Se o pagamento estiver aprovado, o pedido vira "paga" e o acesso é liberado.')) return;
+    try {
+      const r = await ACAD.api('POST', `/pedidos/${id}/conferir`);
+      alert(r.status === 'paga' ? 'Pagamento confirmado: pedido marcado como paga.' : 'Sem pagamento aprovado no Mercado Pago. Status: ' + r.status);
+      ACAD.vPedidos();
+    } catch (e) { alert(e.message); }
   },
   async reembolsar(id) {
     const motivo = prompt('Motivo do reembolso (estorna no MP e revoga o acesso):');
