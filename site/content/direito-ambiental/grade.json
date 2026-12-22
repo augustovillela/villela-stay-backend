@@ -1,0 +1,761 @@
+{
+ "total": 126,
+ "aulas": [
+  {
+   "n": 1,
+   "chave": "001-cap01-por-que-comecar-pela-ecologia-e-conc",
+   "titulo": "Por que começar pela ecologia: conceitos básicos",
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "chave": "002-cap01-do-utilitarismo-a-visao-sistemica-fa",
+   "titulo": "Do utilitarismo à visão sistêmica: fases do Direito Ambiental",
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "chave": "003-cap01-a-dimensao-internacional-tres-marcos",
+   "titulo": "A dimensão internacional do direito ambiental: três marcos",
+   "tem_artigo": true
+  },
+  {
+   "n": 4,
+   "chave": "004-cap01-estado-de-direito-ambiental",
+   "titulo": "Estado de Direito Ambiental",
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "chave": "005-cap01-direitos-da-natureza-e-o-direito-amb",
+   "titulo": "Direitos da natureza e o direito ambiental na ordem econômica",
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "chave": "006-cap02-o-que-e-o-direito-ambiental-e-concei",
+   "titulo": "O que é Direito Ambiental e os conceitos do art. 3º da Lei 6.938/1981",
+   "tem_artigo": true
+  },
+  {
+   "n": 7,
+   "chave": "007-cap02-o-art-225-da-constituicao",
+   "titulo": "O art. 225 da Constituição e suas quatro ideias",
+   "tem_artigo": true
+  },
+  {
+   "n": 8,
+   "chave": "008-cap02-as-quatro-dimensoes-do-meio-ambiente",
+   "titulo": "As quatro dimensões do meio ambiente e a natureza do bem ambiental",
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "chave": "009-cap02-consequencias-da-indisponibilidade-s",
+   "titulo": "Consequências da indisponibilidade: súmulas e teses",
+   "tem_artigo": false
+  },
+  {
+   "n": 10,
+   "chave": "010-cap02-os-principios-do-direito-ambiental",
+   "titulo": "Os princípios do Direito Ambiental",
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "chave": "011-cap02-jurisprudencia-chave-e-pontos-de-ate",
+   "titulo": "Jurisprudência-chave e pontos de atenção em princípios ambientais",
+   "tem_artigo": true
+  },
+  {
+   "n": 12,
+   "chave": "012-cap03-duas-competencias-dois-verbos-e-comp",
+   "titulo": "Competências ambientais: legislar e executar",
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "chave": "013-cap03-competencia-material-comum-art-23",
+   "titulo": "Competência material comum em matéria ambiental (art. 23)",
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "chave": "014-cap03-a-lei-complementar-140-2011",
+   "titulo": "A Lei Complementar 140/2011",
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "chave": "015-cap03-fiscalizacao-e-auto-de-infracao-art",
+   "titulo": "Fiscalização e auto de infração ambiental (LC 140, art. 17)",
+   "tem_artigo": true
+  },
+  {
+   "n": 16,
+   "chave": "016-cap03-a-lei-geral-do-licenciamento-ambient",
+   "titulo": "A Lei Geral do Licenciamento Ambiental e as competências",
+   "tem_artigo": false
+  },
+  {
+   "n": 17,
+   "chave": "017-cap03-roteiro-para-a-prova",
+   "titulo": "Roteiro para a prova",
+   "tem_artigo": false
+  },
+  {
+   "n": 18,
+   "chave": "018-cap04-por-que-estudar-tres-dimensoes-junta",
+   "titulo": "Meio ambiente artificial, cultural e do trabalho: por que juntas",
+   "tem_artigo": true
+  },
+  {
+   "n": 19,
+   "chave": "019-cap04-meio-ambiente-artificial",
+   "titulo": "Meio ambiente artificial",
+   "tem_artigo": true
+  },
+  {
+   "n": 20,
+   "chave": "020-cap04-meio-ambiente-cultural",
+   "titulo": "Meio ambiente cultural",
+   "tem_artigo": true
+  },
+  {
+   "n": 21,
+   "chave": "021-cap04-meio-ambiente-do-trabalho",
+   "titulo": "Meio ambiente do trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 22,
+   "chave": "022-cap04-poluicao-sonora-e-poluicao-visual",
+   "titulo": "Poluição sonora e poluição visual",
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "chave": "023-cap04-jurisprudencia-e-temas-essenciais",
+   "titulo": "Jurisprudência e temas essenciais sobre meio ambiente e trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 24,
+   "chave": "024-cap05-a-politica-nacional-do-meio-ambiente",
+   "titulo": "A Política Nacional do Meio Ambiente e o SISNAMA (art. 6º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 25,
+   "chave": "025-cap05-competencias-do-conama-art-8o",
+   "titulo": "Competências do CONAMA (art. 8º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 26,
+   "chave": "026-cap05-os-instrumentos-da-pnma-art-9o",
+   "titulo": "Os instrumentos da PNMA (art. 9º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 27,
+   "chave": "027-cap05-licenciamento-publicidade-e-informac",
+   "titulo": "Licenciamento, publicidade e informação ambiental",
+   "tem_artigo": true
+  },
+  {
+   "n": 28,
+   "chave": "028-cap05-cadastros-e-tcfa",
+   "titulo": "Cadastros ambientais do IBAMA e a TCFA",
+   "tem_artigo": true
+  },
+  {
+   "n": 29,
+   "chave": "029-cap05-sancoes-administrativas-e-responsabi",
+   "titulo": "Sanções administrativas e responsabilidade civil (Lei 6.938, art. 14)",
+   "tem_artigo": true
+  },
+  {
+   "n": 30,
+   "chave": "030-cap05-leitura-de-conjunto-o-que-mudou-nos",
+   "titulo": "O que mudou na Lei 6.938 e roteiro para a prova",
+   "tem_artigo": true
+  },
+  {
+   "n": 31,
+   "chave": "031-cap06-conceito-natureza-e-fundamento",
+   "titulo": "Conceito, natureza e fundamento",
+   "tem_artigo": false
+  },
+  {
+   "n": 32,
+   "chave": "032-cap06-duas-camadas-normativas-e-o-direito",
+   "titulo": "Duas camadas normativas e o direito intertemporal",
+   "tem_artigo": false
+  },
+  {
+   "n": 33,
+   "chave": "033-cap06-as-licencas",
+   "titulo": "As licenças",
+   "tem_artigo": false
+  },
+  {
+   "n": 34,
+   "chave": "034-cap06-o-que-dispensa-licenciamento-lei-15",
+   "titulo": "O que dispensa licenciamento (Lei 15.190, arts. 8º e 9º)",
+   "tem_artigo": false
+  },
+  {
+   "n": 35,
+   "chave": "035-cap06-licenca-de-operacao-corretiva-loc-e",
+   "titulo": "Licença de Operação Corretiva (LOC) e prazos",
+   "tem_artigo": false
+  },
+  {
+   "n": 36,
+   "chave": "036-cap06-o-procedimento-passo-a-passo-e-condi",
+   "titulo": "O procedimento passo a passo e condicionantes",
+   "tem_artigo": false
+  },
+  {
+   "n": 37,
+   "chave": "037-cap06-revisao-suspensao-e-cancelamento-da",
+   "titulo": "Revisão, suspensão e cancelamento da licença e eIA e RIMA",
+   "tem_artigo": false
+  },
+  {
+   "n": 38,
+   "chave": "038-cap07-comando-e-controle-instrumentos-econ",
+   "titulo": "Comando e controle, instrumentos econômicos e o mix regulatório",
+   "tem_artigo": true
+  },
+  {
+   "n": 39,
+   "chave": "039-cap07-a-base-constitucional-e-legal",
+   "titulo": "Base constitucional e legal dos instrumentos econômicos",
+   "tem_artigo": true
+  },
+  {
+   "n": 40,
+   "chave": "040-cap07-tributacao-ambiental",
+   "titulo": "Tributação ambiental",
+   "tem_artigo": false
+  },
+  {
+   "n": 41,
+   "chave": "041-cap07-pagamento-por-servicos-ambientais-ps",
+   "titulo": "Pagamento por Serviços Ambientais (Lei 14.119/2021)",
+   "tem_artigo": true
+  },
+  {
+   "n": 42,
+   "chave": "042-cap07-servidao-ambiental-cota-de-reserva-a",
+   "titulo": "Servidão ambiental, Cota de Reserva Ambiental e outros instrumentos",
+   "tem_artigo": true
+  },
+  {
+   "n": 43,
+   "chave": "043-cap07-fundos-ambientais-e-mercados-e-instr",
+   "titulo": "Fundos ambientais, mercados e precificação do carbono",
+   "tem_artigo": true
+  },
+  {
+   "n": 44,
+   "chave": "044-cap07-compras-e-contratacoes-publicas-sust",
+   "titulo": "Compras públicas sustentáveis e compliance ambiental",
+   "tem_artigo": true
+  },
+  {
+   "n": 45,
+   "chave": "045-cap07-esg-divulgacao-de-sustentabilidade-e",
+   "titulo": "ESG, divulgação de sustentabilidade, finanças, seguro e certificações",
+   "tem_artigo": true
+  },
+  {
+   "n": 46,
+   "chave": "046-cap08-espacos-territoriais-especialmente-p",
+   "titulo": "Espaços territoriais especialmente protegidos",
+   "tem_artigo": true
+  },
+  {
+   "n": 47,
+   "chave": "047-cap08-os-dois-grupos-e-suas-categorias",
+   "titulo": "Unidades de conservação: os dois grupos e suas categorias",
+   "tem_artigo": true
+  },
+  {
+   "n": 48,
+   "chave": "048-cap08-criacao-ampliacao-transformacao-redu",
+   "titulo": "Criação, ampliação, redução e desafetação de unidades de conservação",
+   "tem_artigo": true
+  },
+  {
+   "n": 49,
+   "chave": "049-cap08-zona-de-amortecimento-corredores-pla",
+   "titulo": "Zona de amortecimento, corredores, plano de manejo e mosaico",
+   "tem_artigo": false
+  },
+  {
+   "n": 50,
+   "chave": "050-cap08-compensacao-ambiental-art-36",
+   "titulo": "Compensação ambiental (art. 36)",
+   "tem_artigo": true
+  },
+  {
+   "n": 51,
+   "chave": "051-cap08-reserva-da-biosfera-e-populacoes-tra",
+   "titulo": "Reserva da biosfera, populações tradicionais e zoneamento ambiental",
+   "tem_artigo": true
+  },
+  {
+   "n": 52,
+   "chave": "052-cap09-o-codigo-florestal-em-perspectiva-am",
+   "titulo": "O Código Florestal em perspectiva ambiental e conceitos (art. 3º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 53,
+   "chave": "053-cap09-app-legal-onde-fica-art-4o",
+   "titulo": "APP legal: onde fica (art. 4º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 54,
+   "chave": "054-cap09-regime-da-app-arts-7o-a-9o-11-e-61-a",
+   "titulo": "Regime da APP (arts. 7º a 9º, 11 e 61-A)",
+   "tem_artigo": true
+  },
+  {
+   "n": 55,
+   "chave": "055-cap09-reserva-legal-arts-12-a-18",
+   "titulo": "Reserva Legal (arts. 12 a 18)",
+   "tem_artigo": true
+  },
+  {
+   "n": 56,
+   "chave": "056-cap09-as-resolucoes-conama-302-e-303-e-as",
+   "titulo": "As Resoluções CONAMA 302 e 303 e as ADPFs 747 a 749",
+   "tem_artigo": false
+  },
+  {
+   "n": 57,
+   "chave": "057-cap09-app-em-area-urbana-tema-1-010-do-stj",
+   "titulo": "APP em área urbana: Tema 1.010 do STJ e a Lei 14.285/2021",
+   "tem_artigo": true
+  },
+  {
+   "n": 58,
+   "chave": "058-cap10-supressao-de-vegetacao-nativa-para-u",
+   "titulo": "Supressão de vegetação nativa para uso alternativo do solo",
+   "tem_artigo": true
+  },
+  {
+   "n": 59,
+   "chave": "059-cap10-cadastro-ambiental-rural-car-arts-29",
+   "titulo": "Cadastro Ambiental Rural (CAR): arts. 29 e 30",
+   "tem_artigo": true
+  },
+  {
+   "n": 60,
+   "chave": "060-cap10-programa-de-regularizacao-ambiental",
+   "titulo": "Programa de Regularização Ambiental (PRA): arts. 59 e 60",
+   "tem_artigo": true
+  },
+  {
+   "n": 61,
+   "chave": "061-cap10-regime-de-transicao-reserva-legal-e",
+   "titulo": "Regime de transição: Reserva Legal e áreas consolidadas",
+   "tem_artigo": true
+  },
+  {
+   "n": 62,
+   "chave": "062-cap10-cota-de-reserva-ambiental-cra-arts-4",
+   "titulo": "Cota de Reserva Ambiental (CRA): arts. 44 a 48",
+   "tem_artigo": true
+  },
+  {
+   "n": 63,
+   "chave": "063-cap10-florestas-publicas-gestao-e-concessa",
+   "titulo": "Florestas públicas: gestão e concessão (Lei 11.284/2006)",
+   "tem_artigo": true
+  },
+  {
+   "n": 64,
+   "chave": "064-cap10-biomas-e-leis-especificas",
+   "titulo": "Biomas e leis específicas",
+   "tem_artigo": true
+  },
+  {
+   "n": 65,
+   "chave": "065-cap10-adc-42-e-as-leis-posteriores-quadro",
+   "titulo": "ADC 42 e as leis posteriores: quadro de atualização",
+   "tem_artigo": false
+  },
+  {
+   "n": 66,
+   "chave": "066-cap11-onde-este-capitulo-se-encaixa",
+   "titulo": "Água: onde este capítulo se encaixa",
+   "tem_artigo": true
+  },
+  {
+   "n": 67,
+   "chave": "067-cap11-politica-nacional-de-recursos-hidric",
+   "titulo": "Política Nacional de Recursos Hídricos (Lei 9.433/1997)",
+   "tem_artigo": true
+  },
+  {
+   "n": 68,
+   "chave": "068-cap11-outorga-de-direito-de-uso",
+   "titulo": "Outorga de direito de uso",
+   "tem_artigo": false
+  },
+  {
+   "n": 69,
+   "chave": "069-cap11-cobranca-pelo-uso-da-agua-e-o-sistem",
+   "titulo": "Cobrança pelo uso da água, comitês e infrações",
+   "tem_artigo": true
+  },
+  {
+   "n": 70,
+   "chave": "070-cap11-saneamento-basico-lei-11-445-2007-re",
+   "titulo": "Saneamento básico: Lei 11.445/2007 e o Novo Marco Legal",
+   "tem_artigo": true
+  },
+  {
+   "n": 71,
+   "chave": "071-cap11-o-usuario-o-prestador-e-a-fraude-e-a",
+   "titulo": "O usuário, o prestador e a fraude e águas marinhas, zona costeira e pesca",
+   "tem_artigo": false
+  },
+  {
+   "n": 72,
+   "chave": "072-cap12-onde-este-capitulo-se-encaixa-e-polu",
+   "titulo": "Poluição: conceito legal e crime",
+   "tem_artigo": true
+  },
+  {
+   "n": 73,
+   "chave": "073-cap12-poluicao-das-aguas-do-ar-e-sonora",
+   "titulo": "Poluição das águas, do ar e sonora",
+   "tem_artigo": true
+  },
+  {
+   "n": 74,
+   "chave": "074-cap12-residuos-solidos-lei-12-305-2010",
+   "titulo": "Resíduos sólidos: a Política Nacional (Lei 12.305/2010)",
+   "tem_artigo": true
+  },
+  {
+   "n": 75,
+   "chave": "075-cap12-produtos-e-rejeitos-perigosos-o-crim",
+   "titulo": "Produtos e rejeitos perigosos: o crime do art. 56",
+   "tem_artigo": true
+  },
+  {
+   "n": 76,
+   "chave": "076-cap12-agrotoxicos-a-sucessao-de-leis-e-a-l",
+   "titulo": "Agrotóxicos: a sucessão de leis e a lei penal no tempo",
+   "tem_artigo": false
+  },
+  {
+   "n": 77,
+   "chave": "077-cap12-oleo-substancias-nocivas-e-perigosas",
+   "titulo": "Óleo e substâncias nocivas ou perigosas (Lei 9.966/2000)",
+   "tem_artigo": true
+  },
+  {
+   "n": 78,
+   "chave": "078-cap12-mineracao-garimpo-e-usurpacao",
+   "titulo": "Mineração, garimpo e usurpação",
+   "tem_artigo": true
+  },
+  {
+   "n": 79,
+   "chave": "079-cap12-barragens-lei-12-334-2010",
+   "titulo": "Segurança de barragens (Lei 12.334/2010)",
+   "tem_artigo": true
+  },
+  {
+   "n": 80,
+   "chave": "080-cap13-onde-este-capitulo-se-encaixa-e-base",
+   "titulo": "Patrimônio genético, biossegurança e fauna: base constitucional",
+   "tem_artigo": true
+  },
+  {
+   "n": 81,
+   "chave": "081-cap13-patrimonio-genetico-e-conhecimento-t",
+   "titulo": "Patrimônio genético e conhecimento tradicional (Lei 13.123/2015)",
+   "tem_artigo": true
+  },
+  {
+   "n": 82,
+   "chave": "082-cap13-biosseguranca-e-ogm-lei-11-105-2005",
+   "titulo": "Biossegurança e organismos geneticamente modificados (Lei 11.105/2005)",
+   "tem_artigo": true
+  },
+  {
+   "n": 83,
+   "chave": "083-cap13-fauna-regime-constitucional-e-lei-5",
+   "titulo": "Fauna: regime constitucional e Lei 5.197/1967",
+   "tem_artigo": true
+  },
+  {
+   "n": 84,
+   "chave": "084-cap13-tutela-penal-da-fauna-na-lei-9-605-1",
+   "titulo": "Tutela penal da fauna na Lei 9.605/1998 e a Lei 15.587/2026",
+   "tem_artigo": true
+  },
+  {
+   "n": 85,
+   "chave": "085-cap13-crueldade-e-cultura-competencia",
+   "titulo": "Crueldade contra animais e cultura; competência",
+   "tem_artigo": true
+  },
+  {
+   "n": 86,
+   "chave": "086-cap14-onde-este-capitulo-se-encaixa-e-terr",
+   "titulo": "Terras indígenas: o regime constitucional",
+   "tem_artigo": true
+  },
+  {
+   "n": 87,
+   "chave": "087-cap14-marco-temporal-da-tese-a-situacao-em",
+   "titulo": "Marco temporal: da tese à situação em dezembro de 2026",
+   "tem_artigo": false
+  },
+  {
+   "n": 88,
+   "chave": "088-cap14-terras-quilombolas",
+   "titulo": "Terras quilombolas",
+   "tem_artigo": true
+  },
+  {
+   "n": 89,
+   "chave": "089-cap14-povos-e-comunidades-tradicionais-e-a",
+   "titulo": "Povos e comunidades tradicionais e a consulta prévia",
+   "tem_artigo": true
+  },
+  {
+   "n": 90,
+   "chave": "090-cap14-justica-ambiental-racismo-ambiental",
+   "titulo": "Justiça ambiental, racismo ambiental e zonas de sacrifício",
+   "tem_artigo": true
+  },
+  {
+   "n": 91,
+   "chave": "091-cap14-refugiados-climaticos-e-deslocados-a",
+   "titulo": "Refugiados climáticos e deslocados ambientais",
+   "tem_artigo": true
+  },
+  {
+   "n": 92,
+   "chave": "092-cap15-onde-este-capitulo-se-encaixa-e-resp",
+   "titulo": "Responsabilidade civil ambiental objetiva e risco integral",
+   "tem_artigo": true
+  },
+  {
+   "n": 93,
+   "chave": "093-cap15-natureza-propter-rem-e-o-adquirente",
+   "titulo": "Natureza propter rem das obrigações ambientais e o adquirente",
+   "tem_artigo": true
+  },
+  {
+   "n": 94,
+   "chave": "094-cap15-cumulacao-de-pedidos-dano-interino-e",
+   "titulo": "Cumulação de pedidos, dano interino e fato consumado",
+   "tem_artigo": true
+  },
+  {
+   "n": 95,
+   "chave": "095-cap15-onus-da-prova-e-o-estado-omisso",
+   "titulo": "Ônus da prova nas ações ambientais e o Estado omisso",
+   "tem_artigo": true
+  },
+  {
+   "n": 96,
+   "chave": "096-cap15-prescricao-reparacao-punicao",
+   "titulo": "Prescrição: reparação do dano e punição",
+   "tem_artigo": true
+  },
+  {
+   "n": 97,
+   "chave": "097-cap15-tutela-processual-a-acao-civil-publi",
+   "titulo": "Tutela processual: a ação civil pública (Lei 7.347/1985)",
+   "tem_artigo": false
+  },
+  {
+   "n": 98,
+   "chave": "098-cap15-outros-instrumentos-processuais",
+   "titulo": "Outros instrumentos processuais",
+   "tem_artigo": false
+  },
+  {
+   "n": 99,
+   "chave": "099-cap16-onde-este-capitulo-se-encaixa-e-infr",
+   "titulo": "Infração administrativa ambiental: onde o capítulo se encaixa",
+   "tem_artigo": true
+  },
+  {
+   "n": 100,
+   "chave": "100-cap16-as-sancoes-do-art-72-da-lei-9-605-19",
+   "titulo": "As sanções do art. 72 da Lei 9.605/1998",
+   "tem_artigo": true
+  },
+  {
+   "n": 101,
+   "chave": "101-cap16-processo-administrativo-ambiental",
+   "titulo": "Processo administrativo ambiental: prazos do art. 71",
+   "tem_artigo": true
+  },
+  {
+   "n": 102,
+   "chave": "102-cap16-prescricao-tres-prazos-que-nao-se-co",
+   "titulo": "Prescrição administrativa ambiental: três prazos que não se confundem",
+   "tem_artigo": true
+  },
+  {
+   "n": 103,
+   "chave": "103-cap16-natureza-subjetiva-da-responsabilida",
+   "titulo": "Natureza subjetiva da responsabilidade administrativa ambiental",
+   "tem_artigo": true
+  },
+  {
+   "n": 104,
+   "chave": "104-cap16-no-distrito-federal",
+   "titulo": "Execução de multas ambientais no Distrito Federal",
+   "tem_artigo": true
+  },
+  {
+   "n": 105,
+   "chave": "105-cap17-onde-este-capitulo-se-encaixa-e-conc",
+   "titulo": "Concurso de agentes e responsabilidade penal ambiental (arts. 2º a 4º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 106,
+   "chave": "106-cap17-aplicacao-da-pena-arts-6o-a-20",
+   "titulo": "Aplicação da pena nos crimes ambientais (arts. 6º a 20)",
+   "tem_artigo": true
+  },
+  {
+   "n": 107,
+   "chave": "107-cap17-penas-da-pessoa-juridica-arts-21-a-2",
+   "titulo": "Penas da pessoa jurídica nos crimes ambientais (arts. 21 a 24)",
+   "tem_artigo": true
+  },
+  {
+   "n": 108,
+   "chave": "108-cap17-crimes-contra-a-flora-e-as-unidades",
+   "titulo": "Crimes contra a flora e as unidades de conservação",
+   "tem_artigo": false
+  },
+  {
+   "n": 109,
+   "chave": "109-cap17-ordenamento-urbano-patrimonio-cultur",
+   "titulo": "Crimes contra o ordenamento urbano e o patrimônio cultural",
+   "tem_artigo": true
+  },
+  {
+   "n": 110,
+   "chave": "110-cap17-competencia-e-questoes-de-aplicacao",
+   "titulo": "Competência nos crimes ambientais e questões de aplicação",
+   "tem_artigo": true
+  },
+  {
+   "n": 111,
+   "chave": "111-cap18-por-que-um-capitulo-sobre-litigancia",
+   "titulo": "Por que um capítulo sobre litigância climática",
+   "tem_artigo": true
+  },
+  {
+   "n": 112,
+   "chave": "112-cap18-adpf-708-o-fundo-clima",
+   "titulo": "ADPF 708: o Fundo Clima",
+   "tem_artigo": true
+  },
+  {
+   "n": 113,
+   "chave": "113-cap18-adpf-760-e-ado-54-desmatamento-na-am",
+   "titulo": "ADPF 760 e ADO 54: desmatamento na Amazônia Legal",
+   "tem_artigo": true
+  },
+  {
+   "n": 114,
+   "chave": "114-cap18-processo-estrutural-do-conceito-as-f",
+   "titulo": "Processo estrutural: do conceito às fases",
+   "tem_artigo": true
+  },
+  {
+   "n": 115,
+   "chave": "115-cap18-acordos-e-termos-de-ajustamento-em-g",
+   "titulo": "Acordos e termos de ajustamento em grandes desastres",
+   "tem_artigo": true
+  },
+  {
+   "n": 116,
+   "chave": "116-cap18-tac-e-acordos-quadro-de-conceitos",
+   "titulo": "TAC e acordos ambientais: quadro de conceitos",
+   "tem_artigo": true
+  },
+  {
+   "n": 117,
+   "chave": "117-cap19-onde-este-capitulo-se-encaixa-e-poli",
+   "titulo": "Política Nacional sobre Mudança do Clima (Lei 12.187/2009)",
+   "tem_artigo": true
+  },
+  {
+   "n": 118,
+   "chave": "118-cap19-o-mercado-regulado-de-carbono-sbce-l",
+   "titulo": "O mercado regulado de carbono: SBCE (Lei 15.042/2024)",
+   "tem_artigo": true
+  },
+  {
+   "n": 119,
+   "chave": "119-cap19-energia-e-mineracao",
+   "titulo": "Energia e mineração: bens da União",
+   "tem_artigo": true
+  },
+  {
+   "n": 120,
+   "chave": "120-cap19-pagamento-por-servicos-ambientais-le",
+   "titulo": "Pagamento por serviços ambientais (Lei 14.119/2021)",
+   "tem_artigo": true
+  },
+  {
+   "n": 121,
+   "chave": "121-cap19-direito-ambiental-internacional-font",
+   "titulo": "Direito ambiental internacional: fontes e princípios",
+   "tem_artigo": true
+  },
+  {
+   "n": 122,
+   "chave": "122-cap20-como-ler-jurisprudencia-para-concurs",
+   "titulo": "Como ler jurisprudência ambiental para concurso",
+   "tem_artigo": true
+  },
+  {
+   "n": 123,
+   "chave": "123-cap20-teses-de-recursos-repetitivos-e-de-r",
+   "titulo": "Teses de recursos repetitivos e de repercussão geral confirmadas",
+   "tem_artigo": false
+  },
+  {
+   "n": 124,
+   "chave": "124-cap20-controle-de-constitucionalidade-o-co",
+   "titulo": "Controle de constitucionalidade: o Código Florestal",
+   "tem_artigo": false
+  },
+  {
+   "n": 125,
+   "chave": "125-cap20-litigio-estrutural-clima-e-povos-ind",
+   "titulo": "Litígio estrutural, clima e povos indígenas",
+   "tem_artigo": false
+  },
+  {
+   "n": 126,
+   "chave": "126-cap20-jurisprudencia-por-tema-o-quadro-tem",
+   "titulo": "Jurisprudência por tema: o quadro \"tema, tese, base legal",
+   "tem_artigo": false
+  }
+ ]
+}
