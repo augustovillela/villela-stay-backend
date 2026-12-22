@@ -265,6 +265,15 @@ function importar(produto, dados, aulaPorTitulo) {
       const onde = `quiz "${s(q.aula_titulo, 80)}"`;
       const lid = aulaId(q, onde);
       if (!lid) throw new Error(`${onde}: informe modulo_titulo e aula_titulo.`);
+      // REMOVER (21/12/2026): apaga SÓ o quiz em rascunho daquela aula (vinculação errada). Publicado nunca some por aqui.
+      if (q.remover === true) {
+        const atual = db.prepare('SELECT status FROM aula_quiz WHERE lesson_id = ? AND product_id = ?').get(lid, produto.id);
+        if (!atual) continue;
+        if (atual.status !== 'rascunho') throw new Error(`${onde}: só se remove quiz em rascunho (este está "${atual.status}"). Despublique antes, de propósito.`);
+        db.prepare('DELETE FROM aula_quiz WHERE lesson_id = ? AND product_id = ?').run(lid, produto.id);
+        r.quizzes_removidos = (r.quizzes_removidos || 0) + 1;
+        continue;
+      }
       const status = STATUS.includes(q.status) ? q.status : 'rascunho';
       const questoes = validarQuestoes(q.questoes, onde);
       db.prepare(`INSERT INTO aula_quiz (lesson_id, product_id, questoes, status, atualizado_em) VALUES (?, ?, ?, ?, ?)

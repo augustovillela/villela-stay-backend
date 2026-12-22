@@ -2161,6 +2161,24 @@ async function main() {
     assert.equal((await req('GET', `/academy/api/aluno/aulas/${a1}/quiz`, { jar: 'caio' })).st, 200, 'degustação libera o quiz');
   });
 
+  await t('remover quiz: rascunho some, publicado recusa e o resto do produto fica intacto', async () => {
+    const B1 = { modulo_titulo: 'Módulo B', aula_titulo: 'Aula B1' };
+    const lista = async () => (await req('GET', `/staff/api/academy/interativo/resumo?produtor_email=${encodeURIComponent(MARIA.email)}&produto_id=${impId}`, { semUser: true, chave: true })).json.resumo.quizzes;
+    const antes = (await lista()).length;
+    let r = await req('POST', '/staff/api/academy/interativo/importar', { semUser: true, chave: true, corpo: INT({ quizzes: [{ ...B1, questoes: [QUESTAO('conhecimento')] }] }) });
+    assert.equal(r.st, 200, r.texto);
+    assert.equal((await lista()).length, antes + 1);
+    r = await req('POST', '/staff/api/academy/interativo/importar', { semUser: true, chave: true, corpo: INT({ quizzes: [{ ...B1, remover: true }] }) });
+    assert.equal(r.st, 200, r.texto); assert.equal(r.json.importado.quizzes_removidos, 1); assert.equal(r.json.importado.quizzes, 0);
+    assert.equal((await lista()).length, antes, 'o rascunho sumiu');
+    r = await req('POST', '/staff/api/academy/interativo/importar', { semUser: true, chave: true, corpo: INT({ quizzes: [{ ...B1, remover: true }] }) });
+    assert.equal(r.st, 200); assert.ok(!r.json.importado.quizzes_removidos, 'remover o que não existe é inofensivo');
+    r = await req('POST', '/staff/api/academy/interativo/importar', { semUser: true, chave: true, corpo: INT({ quizzes: [{ modulo_titulo: 'Módulo A', aula_titulo: 'Aula A2', remover: true }] }) });
+    assert.equal(r.st, 400, 'quiz publicado não se remove'); assert.ok(/só se remove quiz em rascunho/.test(r.json.erro), r.texto);
+    assert.equal((await lista()).length, antes, 'o publicado continua lá');
+    assert.equal((await req('POST', '/staff/api/academy/interativo/importar', { semUser: true, corpo: INT({ quizzes: [{ ...B1, remover: true }] }) })).st, 401, 'sem chave');
+  });
+
   await t('caderno: o aluno escreve, o campo é validado e o caderno imprime com as respostas', async () => {
     const e = await estrutura();
     const a2 = e.estrutura[0].aulas.find(a => a.titulo === 'Aula A2').id;
