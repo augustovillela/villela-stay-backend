@@ -1,0 +1,749 @@
+{
+ "total": 124,
+ "aulas": [
+  {
+   "n": 1,
+   "chave": "001-cap01-o-conflito-e-a-pergunta-que-organiza",
+   "titulo": "O conflito e a pergunta que organiza o estudo dos métodos consensuais",
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "chave": "002-cap01-as-tres-formas-de-solucao-de-conflit",
+   "titulo": "As três formas de solução de conflitos",
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "chave": "003-cap01-o-art-3o-do-cpc-o-quadro-constitucio",
+   "titulo": "O art. 3º do CPC e o quadro constitucional do consenso",
+   "tem_artigo": true
+  },
+  {
+   "n": 4,
+   "chave": "004-cap01-o-juiz-e-a-autocomposicao-art-139-v",
+   "titulo": "O juiz e a autocomposição: art. 139, V, e a Resolução CNJ 125/2010",
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "chave": "005-cap01-como-escolher-o-metodo",
+   "titulo": "Como escolher o método de solução de conflitos",
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "chave": "006-cap01-limites-o-que-admite-autocomposicao",
+   "titulo": "Limites da autocomposição: direitos disponíveis e indisponíveis",
+   "tem_artigo": true
+  },
+  {
+   "n": 7,
+   "chave": "007-cap01-resultados-que-forca-tem-o-acordo-e",
+   "titulo": "Força do acordo e consenso na Administração Pública",
+   "tem_artigo": true
+  },
+  {
+   "n": 8,
+   "chave": "008-cap01-teoria-do-conflito-a-leitura-moderna",
+   "titulo": "Teoria do conflito: a leitura moderna",
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "chave": "009-cap01-mapa-do-capitulo",
+   "titulo": "Mapa do capítulo: teoria geral das formas consensuais",
+   "tem_artigo": true
+  },
+  {
+   "n": 10,
+   "chave": "010-cap02-anatomia-do-conflito",
+   "titulo": "Anatomia do conflito",
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "chave": "011-cap02-tipologia-as-cinco-causas-do-conflit",
+   "titulo": "Tipologia: as cinco causas do conflito segundo Moore",
+   "tem_artigo": true
+  },
+  {
+   "n": 12,
+   "chave": "012-cap02-dinamica-a-escalada-do-conflito",
+   "titulo": "A escalada do conflito segundo Glasl",
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "chave": "013-cap02-estilos-de-lidar-com-o-conflito-thom",
+   "titulo": "Estilos de lidar com o conflito (Thomas-Kilmann) e interesses",
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "chave": "014-cap02-os-quatro-principios-da-negociacao-b",
+   "titulo": "Negociação baseada em princípios: os quatro pilares de Harvard",
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "chave": "015-cap02-maana-batna-valor-de-reserva-e-zona",
+   "titulo": "MAANA (BATNA), valor de reserva e zona de acordo",
+   "tem_artigo": true
+  },
+  {
+   "n": 16,
+   "chave": "016-cap02-negociacao-distributiva-e-integrativ",
+   "titulo": "Negociação distributiva e integrativa",
+   "tem_artigo": true
+  },
+  {
+   "n": 17,
+   "chave": "017-cap02-acesso-a-justica-cultura-da-pacifica",
+   "titulo": "Acesso à justiça, cultura da pacificação e multiportas",
+   "tem_artigo": true
+  },
+  {
+   "n": 18,
+   "chave": "018-cap02-aplicacao-ao-processo-calculo-racion",
+   "titulo": "Cálculo racional do acordo: análise de decisão",
+   "tem_artigo": true
+  },
+  {
+   "n": 19,
+   "chave": "019-cap03-por-que-estudar-a-historia-e-o-direi",
+   "titulo": "Por que estudar a história e o direito comparado do consenso",
+   "tem_artigo": true
+  },
+  {
+   "n": 20,
+   "chave": "020-cap03-o-cpc-de-1973-o-juiz-e-a-conciliacao",
+   "titulo": "O CPC de 1973 e a Lei 7.244/1984 dos Juizados de Pequenas Causas",
+   "tem_artigo": true
+  },
+  {
+   "n": 21,
+   "chave": "021-cap03-a-constituicao-de-1988-e-a-lei-9-099",
+   "titulo": "A Constituição de 1988, a Lei 9.099/1995 e os demais Juizados",
+   "tem_artigo": true
+  },
+  {
+   "n": 22,
+   "chave": "022-cap03-a-lei-de-arbitragem-1996-e-sua-const",
+   "titulo": "A Lei de Arbitragem (Lei 9.307/1996) e sua constitucionalidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "chave": "023-cap03-o-movimento-pela-conciliacao-e-a-res",
+   "titulo": "O Movimento pela Conciliação e a Resolução CNJ 125/2010",
+   "tem_artigo": true
+  },
+  {
+   "n": 24,
+   "chave": "024-cap03-desenvolvimentos-posteriores-e-direi",
+   "titulo": "Desenvolvimentos posteriores e direito comparado do consenso",
+   "tem_artigo": true
+  },
+  {
+   "n": 25,
+   "chave": "025-cap03-linha-do-tempo-da-legislacao-consens",
+   "titulo": "Linha do tempo da legislação consensual brasileira",
+   "tem_artigo": true
+  },
+  {
+   "n": 26,
+   "chave": "026-cap04-negociacao-a-autocomposicao-sem-terc",
+   "titulo": "Negociação: a autocomposição sem terceiro",
+   "tem_artigo": true
+  },
+  {
+   "n": 27,
+   "chave": "027-cap04-os-principios-do-art-166-do-cpc",
+   "titulo": "Os princípios do art. 166 do CPC",
+   "tem_artigo": true
+  },
+  {
+   "n": 28,
+   "chave": "028-cap04-escolha-do-facilitador-art-168-do-cp",
+   "titulo": "Escolha do facilitador (art. 168) e negócios jurídicos processuais",
+   "tem_artigo": true
+  },
+  {
+   "n": 29,
+   "chave": "029-cap04-o-art-190-do-cpc",
+   "titulo": "O art. 190 do CPC: a cláusula geral de negócios processuais",
+   "tem_artigo": true
+  },
+  {
+   "n": 30,
+   "chave": "030-cap04-negocios-tipicos-e-atipicos",
+   "titulo": "Negócios processuais típicos e atípicos",
+   "tem_artigo": true
+  },
+  {
+   "n": 31,
+   "chave": "031-cap04-o-calendario-processual-art-191-e-li",
+   "titulo": "O calendário processual (art. 191) e os limites do negócio",
+   "tem_artigo": true
+  },
+  {
+   "n": 32,
+   "chave": "032-cap04-termo-de-ajustamento-de-conduta-como",
+   "titulo": "TAC como negócio e negociação por princípios no processo",
+   "tem_artigo": true
+  },
+  {
+   "n": 33,
+   "chave": "033-cap05-natureza-e-teoria-do-negocio-juridic",
+   "titulo": "Natureza e teoria do negócio jurídico processual",
+   "tem_artigo": true
+  },
+  {
+   "n": 34,
+   "chave": "034-cap05-classificacoes-uteis",
+   "titulo": "Classificações dos negócios jurídicos processuais",
+   "tem_artigo": true
+  },
+  {
+   "n": 35,
+   "chave": "035-cap05-requisitos-de-validade-em-detalhe",
+   "titulo": "Requisitos de validade dos negócios processuais",
+   "tem_artigo": true
+  },
+  {
+   "n": 36,
+   "chave": "036-cap05-clausulas-comuns-o-que-se-pode-e-o-q",
+   "titulo": "Cláusulas comuns de negócio processual: o que se admite",
+   "tem_artigo": true
+  },
+  {
+   "n": 37,
+   "chave": "037-cap05-quem-pode-celebrar-e-jurisprudencia",
+   "titulo": "Quem pode celebrar negócios processuais e jurisprudência do STJ",
+   "tem_artigo": true
+  },
+  {
+   "n": 38,
+   "chave": "038-cap05-modelos-de-clausulas-didaticos",
+   "titulo": "Modelos didáticos de cláusulas de negócio processual",
+   "tem_artigo": true
+  },
+  {
+   "n": 39,
+   "chave": "039-cap05-relacao-com-outros-institutos",
+   "titulo": "Negócio processual e outros institutos",
+   "tem_artigo": true
+  },
+  {
+   "n": 40,
+   "chave": "040-cap06-o-lugar-da-conciliacao-no-sistema-e",
+   "titulo": "O lugar da conciliação no sistema e o art. 165 do CPC",
+   "tem_artigo": true
+  },
+  {
+   "n": 41,
+   "chave": "041-cap06-escolha-cadastro-e-capacitacao-arts",
+   "titulo": "Escolha, cadastro e capacitação de conciliadores (arts. 167 e 168)",
+   "tem_artigo": true
+  },
+  {
+   "n": 42,
+   "chave": "042-cap06-impedimento-quarentena-e-exclusao-ar",
+   "titulo": "Impedimento, quarentena e exclusão de conciliadores (arts. 170 a 173)",
+   "tem_artigo": true
+  },
+  {
+   "n": 43,
+   "chave": "043-cap06-dialogo-entre-o-cpc-e-a-lei-de-media",
+   "titulo": "CPC, Lei de Mediação e Juizados Especiais Cíveis",
+   "tem_artigo": true
+  },
+  {
+   "n": 44,
+   "chave": "044-cap06-juizados-especiais-da-fazenda-public",
+   "titulo": "Juizados Especiais da Fazenda Pública (Lei 12.153/2009)",
+   "tem_artigo": true
+  },
+  {
+   "n": 45,
+   "chave": "045-cap06-conciliacao-na-justica-do-trabalho-v",
+   "titulo": "Conciliação na Justiça do Trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 46,
+   "chave": "046-cap07-o-que-o-conciliador-faz-e-o-que-nao",
+   "titulo": "O que o conciliador faz e o que não faz",
+   "tem_artigo": true
+  },
+  {
+   "n": 47,
+   "chave": "047-cap07-preparacao-da-sessao-e-roteiro-de-au",
+   "titulo": "Preparação da sessão e roteiro de audiência em seis fases",
+   "tem_artigo": true
+  },
+  {
+   "n": 48,
+   "chave": "048-cap07-tecnicas-do-conciliador-em-quadro-e",
+   "titulo": "Técnicas do conciliador: rapport, escuta ativa e paráfrase",
+   "tem_artigo": true
+  },
+  {
+   "n": 49,
+   "chave": "049-cap07-redacao-do-termo-de-acordo",
+   "titulo": "Redação do termo de acordo",
+   "tem_artigo": true
+  },
+  {
+   "n": 50,
+   "chave": "050-cap07-conciliacao-em-materia-de-familia",
+   "titulo": "Conciliação em matéria de família",
+   "tem_artigo": true
+  },
+  {
+   "n": 51,
+   "chave": "051-cap07-conciliacao-em-materia-de-consumo-e",
+   "titulo": "Conciliação em matéria de consumo e conciliação trabalhista",
+   "tem_artigo": true
+  },
+  {
+   "n": 52,
+   "chave": "052-cap07-conciliacao-pre-processual-e-extraju",
+   "titulo": "Conciliação pré-processual e extrajudicial e vícios de nulidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 53,
+   "chave": "053-cap08-natureza-e-ambito-da-lei",
+   "titulo": "Lei de Mediação (Lei 13.140/2015): natureza e âmbito",
+   "tem_artigo": true
+  },
+  {
+   "n": 54,
+   "chave": "054-cap08-principios-art-2o",
+   "titulo": "Princípios da mediação (art. 2º da Lei 13.140/2015)",
+   "tem_artigo": true
+  },
+  {
+   "n": 55,
+   "chave": "055-cap08-o-mediador-arts-4o-a-9o",
+   "titulo": "O mediador: designação, impedimento e função (arts. 4º a 9º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 56,
+   "chave": "056-cap08-procedimento-comum-arts-14-a-20",
+   "titulo": "Procedimento comum de mediação (arts. 14 a 20)",
+   "tem_artigo": true
+  },
+  {
+   "n": 57,
+   "chave": "057-cap08-mediacao-extrajudicial-arts-21-a-23",
+   "titulo": "Mediação extrajudicial: convite e cláusula (arts. 21 a 23)",
+   "tem_artigo": true
+  },
+  {
+   "n": 58,
+   "chave": "058-cap08-mediacao-judicial-arts-24-a-29",
+   "titulo": "Mediação judicial (arts. 24 a 29)",
+   "tem_artigo": true
+  },
+  {
+   "n": 59,
+   "chave": "059-cap08-confidencialidade-arts-30-e-31",
+   "titulo": "Confidencialidade na mediação (arts. 30 e 31)",
+   "tem_artigo": true
+  },
+  {
+   "n": 60,
+   "chave": "060-cap08-mediacao-pela-internet-e-comparacao",
+   "titulo": "Mediação pela internet e comparação com o CPC",
+   "tem_artigo": true
+  },
+  {
+   "n": 61,
+   "chave": "061-cap08-modelos-e-tecnicas-visao-introdutori",
+   "titulo": "Modelos e técnicas de mediação e a mediação na Defensoria Pública",
+   "tem_artigo": true
+  },
+  {
+   "n": 62,
+   "chave": "062-cap09-o-que-muda-de-uma-area-para-outra-e",
+   "titulo": "Mediação em diferentes áreas e mediação de família",
+   "tem_artigo": true
+  },
+  {
+   "n": 63,
+   "chave": "063-cap09-mediacao-empresarial",
+   "titulo": "Mediação empresarial",
+   "tem_artigo": true
+  },
+  {
+   "n": 64,
+   "chave": "064-cap09-mediacao-comunitaria-e-mediacao-esco",
+   "titulo": "Mediação comunitária e mediação escolar",
+   "tem_artigo": true
+  },
+  {
+   "n": 65,
+   "chave": "065-cap09-mediacao-fundiaria-e-conflitos-colet",
+   "titulo": "Mediação fundiária e conflitos coletivos pela posse (CPC, art. 565)",
+   "tem_artigo": true
+  },
+  {
+   "n": 66,
+   "chave": "066-cap09-mediacao-em-saude-e-modelos-de-media",
+   "titulo": "Mediação em saúde e modelos de mediação",
+   "tem_artigo": true
+  },
+  {
+   "n": 67,
+   "chave": "067-cap09-ferramentas-do-mediador",
+   "titulo": "Ferramentas do mediador",
+   "tem_artigo": true
+  },
+  {
+   "n": 68,
+   "chave": "068-cap09-o-que-o-mediador-nao-faz",
+   "titulo": "O que o mediador não faz",
+   "tem_artigo": true
+  },
+  {
+   "n": 69,
+   "chave": "069-cap10-conceitos-odr-mediacao-digital-e-con",
+   "titulo": "ODR, mediação digital e conciliação por videoconferência",
+   "tem_artigo": true
+  },
+  {
+   "n": 70,
+   "chave": "070-cap10-a-resolucao-cnj-358-2020",
+   "titulo": "A Resolução CNJ 358/2020 e as soluções tecnológicas para conflitos",
+   "tem_artigo": true
+  },
+  {
+   "n": 71,
+   "chave": "071-cap10-plataformas-e-ecossistema",
+   "titulo": "Plataformas e ecossistema de solução online de conflitos",
+   "tem_artigo": true
+  },
+  {
+   "n": 72,
+   "chave": "072-cap10-confidencialidade-e-protecao-de-dado",
+   "titulo": "Confidencialidade e proteção de dados na mediação digital",
+   "tem_artigo": true
+  },
+  {
+   "n": 73,
+   "chave": "073-cap10-roteiro-de-uma-sessao-por-videoconfe",
+   "titulo": "Roteiro de uma sessão de mediação por videoconferência",
+   "tem_artigo": true
+  },
+  {
+   "n": 74,
+   "chave": "074-cap10-valor-juridico-do-acordo-firmado-onl",
+   "titulo": "Valor jurídico do acordo firmado online, vantagens e riscos",
+   "tem_artigo": true
+  },
+  {
+   "n": 75,
+   "chave": "075-cap10-conciliacao-e-mediacao-online-no-con",
+   "titulo": "Conciliação e mediação online no consumo e em demandas de massa",
+   "tem_artigo": true
+  },
+  {
+   "n": 76,
+   "chave": "076-cap11-onde-este-capitulo-se-encaixa-e-natu",
+   "titulo": "Arbitragem: natureza jurídica e a posição do STF",
+   "tem_artigo": true
+  },
+  {
+   "n": 77,
+   "chave": "077-cap11-arbitrabilidade-quem-pode-e-sobre-o",
+   "titulo": "Arbitrabilidade: quem pode arbitrar e sobre o quê",
+   "tem_artigo": true
+  },
+  {
+   "n": 78,
+   "chave": "078-cap11-a-convencao-de-arbitragem",
+   "titulo": "A convenção de arbitragem: cláusula compromissória e compromisso",
+   "tem_artigo": true
+  },
+  {
+   "n": 79,
+   "chave": "079-cap11-resistencia-a-instituicao-arts-6o-e",
+   "titulo": "Resistência à instituição da arbitragem (arts. 6º e 7º) e árbitros",
+   "tem_artigo": true
+  },
+  {
+   "n": 80,
+   "chave": "080-cap11-o-procedimento-arbitral",
+   "titulo": "O procedimento arbitral",
+   "tem_artigo": true
+  },
+  {
+   "n": 81,
+   "chave": "081-cap11-a-sentenca-arbitral",
+   "titulo": "A sentença arbitral: prazo, forma e requisitos",
+   "tem_artigo": true
+  },
+  {
+   "n": 82,
+   "chave": "082-cap11-o-controle-judicial-nulidade",
+   "titulo": "Controle judicial da arbitragem: hipóteses de nulidade (art. 32)",
+   "tem_artigo": true
+  },
+  {
+   "n": 83,
+   "chave": "083-cap11-arbitragem-e-administracao-publica",
+   "titulo": "Arbitragem e Administração Pública",
+   "tem_artigo": true
+  },
+  {
+   "n": 84,
+   "chave": "084-cap11-arbitragem-e-direito-do-trabalho",
+   "titulo": "Arbitragem e Direito do Trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 85,
+   "chave": "085-cap11-jurisprudencia-e-sumulas-essenciais",
+   "titulo": "Jurisprudência e súmulas essenciais sobre arbitragem",
+   "tem_artigo": true
+  },
+  {
+   "n": 86,
+   "chave": "086-cap12-antecedentes-da-lei-de-1996-a-reform",
+   "titulo": "Da Lei 9.307/1996 à reforma da Lei 13.129/2015",
+   "tem_artigo": true
+  },
+  {
+   "n": 87,
+   "chave": "087-cap12-arbitragem-institucional-e-ad-hoc",
+   "titulo": "Arbitragem institucional e ad hoc",
+   "tem_artigo": true
+  },
+  {
+   "n": 88,
+   "chave": "088-cap12-clausulas-patologicas-e-arbitragens",
+   "titulo": "Cláusulas patológicas, arbitragens complexas e o Judiciário",
+   "tem_artigo": true
+  },
+  {
+   "n": 89,
+   "chave": "089-cap12-arbitragem-internacional",
+   "titulo": "Arbitragem internacional e sentença arbitral estrangeira",
+   "tem_artigo": true
+  },
+  {
+   "n": 90,
+   "chave": "090-cap12-arbitragem-com-a-administracao-publi",
+   "titulo": "Arbitragem com a Administração: o regime federal (Decreto 10.025)",
+   "tem_artigo": true
+  },
+  {
+   "n": 91,
+   "chave": "091-cap13-tres-familias-num-so-capitulo-e-prat",
+   "titulo": "Práticas colaborativas e outros campos de conflito",
+   "tem_artigo": true
+  },
+  {
+   "n": 92,
+   "chave": "092-cap13-justica-restaurativa-resolucao-cnj-2",
+   "titulo": "Justiça restaurativa (Resolução CNJ 225/2016)",
+   "tem_artigo": true
+  },
+  {
+   "n": 93,
+   "chave": "093-cap13-consensualidade-penal-o-ponto-de-par",
+   "titulo": "Consensualidade penal: ponto de partida e ANPP em resumo",
+   "tem_artigo": true
+  },
+  {
+   "n": 94,
+   "chave": "094-cap13-colaboracao-premiada-cautelas",
+   "titulo": "Colaboração premiada: cautelas",
+   "tem_artigo": true
+  },
+  {
+   "n": 95,
+   "chave": "095-cap13-mediacao-e-limites-no-processo-penal",
+   "titulo": "Mediação e limites no processo penal",
+   "tem_artigo": true
+  },
+  {
+   "n": 96,
+   "chave": "096-cap14-fundamentos-justica-negocial-e-oport",
+   "titulo": "Justiça negocial e oportunidade regrada no processo penal",
+   "tem_artigo": true
+  },
+  {
+   "n": 97,
+   "chave": "097-cap14-composicao-dos-danos-civis-e-transac",
+   "titulo": "Composição dos danos civis e transação penal (art. 76)",
+   "tem_artigo": true
+  },
+  {
+   "n": 98,
+   "chave": "098-cap14-suspensao-condicional-do-processo-ar",
+   "titulo": "Suspensão condicional do processo (art. 89)",
+   "tem_artigo": true
+  },
+  {
+   "n": 99,
+   "chave": "099-cap14-o-acordo-de-nao-persecucao-penal-cpp",
+   "titulo": "Acordo de não persecução penal (CPP, art. 28-A)",
+   "tem_artigo": true
+  },
+  {
+   "n": 100,
+   "chave": "100-cap14-acordo-de-nao-persecucao-civel-lei-8",
+   "titulo": "Acordo de não persecução cível (Lei 8.429/1992, art. 17-B)",
+   "tem_artigo": true
+  },
+  {
+   "n": 101,
+   "chave": "101-cap14-colaboracao-premiada-lei-12-850-2013",
+   "titulo": "Colaboração premiada (Lei 12.850/2013)",
+   "tem_artigo": true
+  },
+  {
+   "n": 102,
+   "chave": "102-cap15-o-estado-como-parte-em-conflitos-con",
+   "titulo": "O Estado como parte em conflitos consensuais",
+   "tem_artigo": true
+  },
+  {
+   "n": 103,
+   "chave": "103-cap15-ambito-federal-transacao-por-adesao",
+   "titulo": "Transação por adesão e composição extrajudicial no âmbito federal",
+   "tem_artigo": true
+  },
+  {
+   "n": 104,
+   "chave": "104-cap15-transacao-tributaria-lei-13-988-2020",
+   "titulo": "Transação tributária (Lei 13.988/2020)",
+   "tem_artigo": true
+  },
+  {
+   "n": 105,
+   "chave": "105-cap15-acordo-de-leniencia-lei-12-846-2013",
+   "titulo": "Acordo de leniência (Lei 12.846/2013; Decreto 11.129/2022)",
+   "tem_artigo": true
+  },
+  {
+   "n": 106,
+   "chave": "106-cap15-acordo-de-nao-persecucao-civel-tac-e",
+   "titulo": "Acordo de não persecução cível, TAC e recomendação na Administração",
+   "tem_artigo": true
+  },
+  {
+   "n": 107,
+   "chave": "107-cap15-demandas-de-massa-e-superendividamen",
+   "titulo": "Demandas de massa e superendividamento",
+   "tem_artigo": true
+  },
+  {
+   "n": 108,
+   "chave": "108-cap15-a-defensoria-publica-diante-da-admin",
+   "titulo": "A Defensoria Pública diante da Administração",
+   "tem_artigo": true
+  },
+  {
+   "n": 109,
+   "chave": "109-cap16-por-que-temas-especiais-e-improbidad",
+   "titulo": "Temas especiais: improbidade administrativa e ANPC",
+   "tem_artigo": true
+  },
+  {
+   "n": 110,
+   "chave": "110-cap16-tutela-coletiva-o-compromisso-de-aju",
+   "titulo": "Tutela coletiva: o compromisso de ajustamento de conduta",
+   "tem_artigo": true
+  },
+  {
+   "n": 111,
+   "chave": "111-cap16-compromissos-na-area-ambiental-e-no",
+   "titulo": "Compromissos nas áreas ambiental e administrativa",
+   "tem_artigo": true
+  },
+  {
+   "n": 112,
+   "chave": "112-cap16-consumidor-instrumentos-consensuais",
+   "titulo": "Instrumentos consensuais no direito do consumidor",
+   "tem_artigo": true
+  },
+  {
+   "n": 113,
+   "chave": "113-cap16-direitos-indisponiveis-e-acordos-em",
+   "titulo": "Direitos indisponíveis e acordos em ações coletivas",
+   "tem_artigo": true
+  },
+  {
+   "n": 114,
+   "chave": "114-cap16-setor-regulado-e-camaras-administrat",
+   "titulo": "Setor regulado, câmaras administrativas e jurisprudência essencial",
+   "tem_artigo": true
+  },
+  {
+   "n": 115,
+   "chave": "115-cap17-do-dever-de-estimular-ao-desenho-ins",
+   "titulo": "Do dever de estimular ao desenho institucional do consenso",
+   "tem_artigo": true
+  },
+  {
+   "n": 116,
+   "chave": "116-cap17-nucleos-permanentes-nupemec-e-centro",
+   "titulo": "Nupemec e Cejuscs: núcleos permanentes e centros judiciários",
+   "tem_artigo": true
+  },
+  {
+   "n": 117,
+   "chave": "117-cap17-o-regime-do-cpc-para-conciliadores-e",
+   "titulo": "O regime do CPC para conciliadores e mediadores (arts. 165 a 175)",
+   "tem_artigo": true
+  },
+  {
+   "n": 118,
+   "chave": "118-cap17-o-mediador-na-lei-13-140-2015",
+   "titulo": "O mediador na Lei 13.140/2015",
+   "tem_artigo": true
+  },
+  {
+   "n": 119,
+   "chave": "119-cap17-justica-do-trabalho-e-defensoria",
+   "titulo": "Conciliação e mediação na Justiça do Trabalho e na Defensoria",
+   "tem_artigo": true
+  },
+  {
+   "n": 120,
+   "chave": "120-cap18-natureza-e-alcance-do-codigo-de-etic",
+   "titulo": "Código de Ética de conciliadores e mediadores: natureza e princípios",
+   "tem_artigo": true
+  },
+  {
+   "n": 121,
+   "chave": "121-cap18-regras-de-conduta-do-art-2o-e-condut",
+   "titulo": "Regras de conduta do art. 2º do Código de Ética e quadro prático",
+   "tem_artigo": true
+  },
+  {
+   "n": 122,
+   "chave": "122-cap18-hierarquia-de-deveres-codigo-cpc-e-l",
+   "titulo": "Hierarquia de deveres do facilitador e sua responsabilidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 123,
+   "chave": "123-cap18-formacao-capacitacao-e-cadastro",
+   "titulo": "Formação, capacitação e cadastro de conciliadores e mediadores",
+   "tem_artigo": true
+  },
+  {
+   "n": 124,
+   "chave": "124-cap18-decisoes-e-documentos-essenciais",
+   "titulo": "Decisões e documentos essenciais sobre o Código de Ética",
+   "tem_artigo": true
+  }
+ ]
+}
