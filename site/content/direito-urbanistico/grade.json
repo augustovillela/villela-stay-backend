@@ -1,0 +1,683 @@
+{
+ "total": 113,
+ "aulas": [
+  {
+   "n": 1,
+   "chave": "001-cap01-por-que-estudar-a-historia-antes-da",
+   "titulo": "Por que estudar a história antes da lei: o Brasil que virou urbano",
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "chave": "002-cap01-o-urbanismo-moderno-e-a-carta-de-ate",
+   "titulo": "O urbanismo moderno e a Carta de Atenas",
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "chave": "003-cap01-direito-a-cidade-da-ideia-ao-texto-e",
+   "titulo": "Direito à cidade: da ideia ao texto e linha do tempo normativa",
+   "tem_artigo": true
+  },
+  {
+   "n": 4,
+   "chave": "004-cap01-os-marcos-nacionais-um-a-um",
+   "titulo": "Os marcos nacionais do Direito Urbanístico, um a um",
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "chave": "005-cap01-o-plano-internacional-da-carta-de-at",
+   "titulo": "Da Carta de Atenas à Nova Agenda Urbana e mapa do capítulo",
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "chave": "006-cap01-glossario-essencial",
+   "titulo": "Glossário essencial de Direito Urbanístico",
+   "tem_artigo": true
+  },
+  {
+   "n": 7,
+   "chave": "007-cap02-o-que-e-direito-urbanistico",
+   "titulo": "O que é Direito Urbanístico",
+   "tem_artigo": true
+  },
+  {
+   "n": 8,
+   "chave": "008-cap02-quem-legisla-e-quem-executa",
+   "titulo": "Competências urbanísticas: quem legisla e quem executa",
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "chave": "009-cap02-o-art-182-da-constituicao-um-paragra",
+   "titulo": "O art. 182 da Constituição, um parágrafo por vez",
+   "tem_artigo": true
+  },
+  {
+   "n": 10,
+   "chave": "010-cap02-funcao-social-da-cidade-e-da-proprie",
+   "titulo": "Função social da cidade e da propriedade urbana",
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "chave": "011-cap02-usucapiao-especial-urbana-cf-art-183",
+   "titulo": "Usucapião especial urbana (CF, art. 183)",
+   "tem_artigo": true
+  },
+  {
+   "n": 12,
+   "chave": "012-cap02-o-estatuto-da-cidade-em-resumo-e-lei",
+   "titulo": "O Estatuto da Cidade em resumo e o Distrito Federal como exemplo",
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "chave": "013-cap03-por-que-este-capitulo-esta-no-livro",
+   "titulo": "Por que o Direito Civil entra no Direito Urbanístico: a posse",
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "chave": "014-cap03-propriedade",
+   "titulo": "Propriedade: faculdades do proprietário (CC, art. 1.228)",
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "chave": "015-cap03-como-se-adquire-a-propriedade-imovel",
+   "titulo": "Como se adquire a propriedade imóvel",
+   "tem_artigo": true
+  },
+  {
+   "n": 16,
+   "chave": "016-cap03-direitos-reais-sobre-coisa-alheia-vi",
+   "titulo": "Direitos reais sobre coisa alheia: visão geral",
+   "tem_artigo": true
+  },
+  {
+   "n": 17,
+   "chave": "017-cap03-aquisicao-transferencia-e-perda-da-p",
+   "titulo": "Aquisição, transferência e perda da propriedade: quadro-síntese",
+   "tem_artigo": true
+  },
+  {
+   "n": 18,
+   "chave": "018-cap04-as-diretrizes-gerais-da-politica-urb",
+   "titulo": "As diretrizes gerais da política urbana (art. 2º)",
+   "tem_artigo": false
+  },
+  {
+   "n": 19,
+   "chave": "019-cap04-os-instrumentos-da-politica-urbana-a",
+   "titulo": "Os instrumentos da política urbana (art. 4º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 20,
+   "chave": "020-cap04-parcelamento-edificacao-ou-utilizaca",
+   "titulo": "Parcelamento, edificação ou utilização compulsórios (PEUC)",
+   "tem_artigo": true
+  },
+  {
+   "n": 21,
+   "chave": "021-cap04-iptu-progressivo-no-tempo-art-7o",
+   "titulo": "IPTU progressivo no tempo (art. 7º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 22,
+   "chave": "022-cap04-desapropriacao-com-pagamento-em-titu",
+   "titulo": "Desapropriação com pagamento em títulos (art. 8º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "chave": "023-cap04-consorcio-imobiliario-art-46-e-usuca",
+   "titulo": "Consórcio imobiliário (art. 46) e usucapião especial urbana",
+   "tem_artigo": true
+  },
+  {
+   "n": 24,
+   "chave": "024-cap04-direito-de-superficie-arts-21-a-24",
+   "titulo": "Direito de superfície (arts. 21 a 24)",
+   "tem_artigo": true
+  },
+  {
+   "n": 25,
+   "chave": "025-cap04-direito-de-preempcao-arts-25-a-27",
+   "titulo": "Direito de preempção (arts. 25 a 27)",
+   "tem_artigo": true
+  },
+  {
+   "n": 26,
+   "chave": "026-cap04-outorga-onerosa-do-direito-de-constr",
+   "titulo": "Outorga onerosa do direito de construir (arts. 28 a 31)",
+   "tem_artigo": true
+  },
+  {
+   "n": 27,
+   "chave": "027-cap04-improbidade-do-prefeito-art-52",
+   "titulo": "Improbidade do Prefeito (art. 52)",
+   "tem_artigo": false
+  },
+  {
+   "n": 28,
+   "chave": "028-cap05-o-plano-diretor-arts-39-a-42-b",
+   "titulo": "O plano diretor (arts. 39 a 42-B)",
+   "tem_artigo": true
+  },
+  {
+   "n": 29,
+   "chave": "029-cap05-como-funciona-o-plano-diretor-na-pra",
+   "titulo": "Como funciona o plano diretor na prática: o método de leitura",
+   "tem_artigo": true
+  },
+  {
+   "n": 30,
+   "chave": "030-cap05-gestao-democratica-da-cidade-arts-43",
+   "titulo": "Gestão democrática da cidade (arts. 43 a 45)",
+   "tem_artigo": true
+  },
+  {
+   "n": 31,
+   "chave": "031-cap05-operacoes-urbanas-consorciadas-arts",
+   "titulo": "Operações urbanas consorciadas (arts. 32 a 34-A)",
+   "tem_artigo": true
+  },
+  {
+   "n": 32,
+   "chave": "032-cap05-transferencia-do-direito-de-construi",
+   "titulo": "Transferência do direito de construir (art. 35)",
+   "tem_artigo": true
+  },
+  {
+   "n": 33,
+   "chave": "033-cap05-regioes-metropolitanas-e-o-estatuto",
+   "titulo": "Regiões metropolitanas e o Estatuto da Metrópole (Lei 13.089/2015)",
+   "tem_artigo": true
+  },
+  {
+   "n": 34,
+   "chave": "034-cap06-quem-manda-no-solo-urbano",
+   "titulo": "Quem manda no solo urbano: competências",
+   "tem_artigo": true
+  },
+  {
+   "n": 35,
+   "chave": "035-cap06-zoneamento-o-que-e-e-como-se-le",
+   "titulo": "Zoneamento: o que é e como se lê",
+   "tem_artigo": true
+  },
+  {
+   "n": 36,
+   "chave": "036-cap06-plano-diretor-zoneamento-e-perimetro",
+   "titulo": "Plano diretor, zoneamento e perímetro urbano: como se relacionam",
+   "tem_artigo": true
+  },
+  {
+   "n": 37,
+   "chave": "037-cap06-codigo-de-obras-edificacao-e-alvara",
+   "titulo": "Código de obras, edificação e alvará",
+   "tem_artigo": true
+  },
+  {
+   "n": 38,
+   "chave": "038-cap06-licenciamento-ambiental-e-urbanistic",
+   "titulo": "Licenciamento ambiental e urbanístico: duas trilhas que se cruzam",
+   "tem_artigo": true
+  },
+  {
+   "n": 39,
+   "chave": "039-cap06-areas-de-preservacao-permanente-em-a",
+   "titulo": "Áreas de preservação permanente em área urbana",
+   "tem_artigo": true
+  },
+  {
+   "n": 40,
+   "chave": "040-cap06-zonas-especiais-de-interesse-social",
+   "titulo": "ZEIS e fluxograma de aprovação de um empreendimento",
+   "tem_artigo": true
+  },
+  {
+   "n": 41,
+   "chave": "041-cap07-mapa-das-receitas-ligadas-ao-imovel",
+   "titulo": "Mapa das receitas ligadas ao imóvel",
+   "tem_artigo": true
+  },
+  {
+   "n": 42,
+   "chave": "042-cap07-iptu",
+   "titulo": "IPTU: fato gerador e zona urbana",
+   "tem_artigo": true
+  },
+  {
+   "n": 43,
+   "chave": "043-cap07-itbi",
+   "titulo": "ITBI: fato gerador, competência e não incidência",
+   "tem_artigo": true
+  },
+  {
+   "n": 44,
+   "chave": "044-cap07-taxas-e-contribuicao-de-melhoria",
+   "titulo": "Taxas e contribuição de melhoria",
+   "tem_artigo": true
+  },
+  {
+   "n": 45,
+   "chave": "045-cap07-outorga-onerosa-e-outras-formas-de-c",
+   "titulo": "Outorga onerosa e outras formas de capturar o valor da terra",
+   "tem_artigo": true
+  },
+  {
+   "n": 46,
+   "chave": "046-cap07-imoveis-da-uniao-foro-laudemio-e-tax",
+   "titulo": "Imóveis da União: foro, laudêmio e taxa de ocupação",
+   "tem_artigo": true
+  },
+  {
+   "n": 47,
+   "chave": "047-cap07-reforma-tributaria-ibs-cbs-e-o-imove",
+   "titulo": "Reforma tributária: IBS, CBS e o imóvel",
+   "tem_artigo": true
+  },
+  {
+   "n": 48,
+   "chave": "048-cap08-conceitos-basicos-arts-1o-a-2o-a",
+   "titulo": "Parcelamento do solo: conceitos básicos da Lei 6.766/1979",
+   "tem_artigo": true
+  },
+  {
+   "n": 49,
+   "chave": "049-cap08-onde-e-como-se-pode-parcelar-arts-3o",
+   "titulo": "Onde e como se pode parcelar o solo (arts. 3º a 5º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 50,
+   "chave": "050-cap08-procedimento-de-aprovacao-arts-6o-a",
+   "titulo": "Procedimento de aprovação do parcelamento (arts. 6º a 17)",
+   "tem_artigo": true
+  },
+  {
+   "n": 51,
+   "chave": "051-cap08-registro-do-loteamento-arts-18-a-24",
+   "titulo": "Registro do loteamento (arts. 18 a 24)",
+   "tem_artigo": true
+  },
+  {
+   "n": 52,
+   "chave": "052-cap08-contratos-de-lotes-arts-25-a-36-a",
+   "titulo": "Contratos de lotes (arts. 25 a 36-A)",
+   "tem_artigo": true
+  },
+  {
+   "n": 53,
+   "chave": "053-cap08-loteamento-irregular-clandestino-e-a",
+   "titulo": "Loteamento irregular e clandestino e proteção do adquirente",
+   "tem_artigo": true
+  },
+  {
+   "n": 54,
+   "chave": "054-cap08-crimes-e-responsabilidade-arts-47-a",
+   "titulo": "Crimes e responsabilidade no parcelamento do solo (arts. 47 a 52)",
+   "tem_artigo": true
+  },
+  {
+   "n": 55,
+   "chave": "055-cap08-o-parcelamento-no-distrito-federal",
+   "titulo": "O parcelamento do solo no Distrito Federal",
+   "tem_artigo": true
+  },
+  {
+   "n": 56,
+   "chave": "056-cap09-fundamentos-ordem-urbanistica-e-as-t",
+   "titulo": "Ordem urbanística: fundamentos e as três esferas de responsabilidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 57,
+   "chave": "057-cap09-acao-civil-publica-em-defesa-da-orde",
+   "titulo": "Ação civil pública em defesa da ordem urbanística",
+   "tem_artigo": true
+  },
+  {
+   "n": 58,
+   "chave": "058-cap09-termo-de-ajustamento-de-conduta-tac",
+   "titulo": "TAC e responsabilidade do loteador",
+   "tem_artigo": true
+  },
+  {
+   "n": 59,
+   "chave": "059-cap09-posicao-do-adquirente-e-responsabili",
+   "titulo": "Posição do adquirente e responsabilidade do Município e do DF",
+   "tem_artigo": true
+  },
+  {
+   "n": 60,
+   "chave": "060-cap09-crimes",
+   "titulo": "Crimes do parcelamento irregular do solo (Lei 6.766/1979)",
+   "tem_artigo": true
+  },
+  {
+   "n": 61,
+   "chave": "061-cap09-demolicao-tres-caminhos",
+   "titulo": "Demolição: três caminhos",
+   "tem_artigo": true
+  },
+  {
+   "n": 62,
+   "chave": "062-cap09-prova-e-prescricao-no-dano-ambiental",
+   "titulo": "Prova e prescrição no dano ambiental-urbanístico",
+   "tem_artigo": true
+  },
+  {
+   "n": 63,
+   "chave": "063-cap10-onde-este-capitulo-se-encaixa-e-reur",
+   "titulo": "Reurb: conceito e núcleo urbano informal (arts. 9º e 11)",
+   "tem_artigo": true
+  },
+  {
+   "n": 64,
+   "chave": "064-cap10-modalidades-legitimados-e-custos-art",
+   "titulo": "Reurb-S e Reurb-E: modalidades, legitimados e custos",
+   "tem_artigo": true
+  },
+  {
+   "n": 65,
+   "chave": "065-cap10-instrumentos-da-reurb-art-15-e-legit",
+   "titulo": "Instrumentos da Reurb, legitimação fundiária e legitimação de posse",
+   "tem_artigo": true
+  },
+  {
+   "n": 66,
+   "chave": "066-cap10-procedimento-e-registro-arts-28-a-44",
+   "titulo": "Procedimento e registro da Reurb (arts. 28 a 44)",
+   "tem_artigo": true
+  },
+  {
+   "n": 67,
+   "chave": "067-cap10-usucapiao-urbana-e-extrajudicial",
+   "titulo": "Usucapião urbana e usucapião extrajudicial",
+   "tem_artigo": true
+  },
+  {
+   "n": 68,
+   "chave": "068-cap10-bens-publicos-cuem-e-cdru",
+   "titulo": "Bens públicos, CUEM e CDRU",
+   "tem_artigo": true
+  },
+  {
+   "n": 69,
+   "chave": "069-cap10-reurb-e-usucapiao-no-distrito-federa",
+   "titulo": "Reurb e usucapião no Distrito Federal e moradia em imóvel público",
+   "tem_artigo": true
+  },
+  {
+   "n": 70,
+   "chave": "070-cap10-mandado-possessorio-coletivo-o-que-o",
+   "titulo": "Mandado possessório coletivo: o que o oficial cumpre",
+   "tem_artigo": true
+  },
+  {
+   "n": 71,
+   "chave": "071-cap11-caso-de-abertura-e-a-moradia-como-di",
+   "titulo": "A moradia como direito e a reintegração de posse coletiva",
+   "tem_artigo": true
+  },
+  {
+   "n": 72,
+   "chave": "072-cap11-politica-habitacional-e-o-programa-m",
+   "titulo": "Política habitacional e o Programa Minha Casa, Minha Vida",
+   "tem_artigo": true
+  },
+  {
+   "n": 73,
+   "chave": "073-cap11-da-posse-ao-titulo-os-caminhos-da-re",
+   "titulo": "Da posse ao título: os caminhos da regularização",
+   "tem_artigo": true
+  },
+  {
+   "n": 74,
+   "chave": "074-cap11-conflitos-fundiarios-coletivos-o-pro",
+   "titulo": "Conflitos fundiários coletivos: o processo",
+   "tem_artigo": true
+  },
+  {
+   "n": 75,
+   "chave": "075-cap11-a-adpf-828-despejos-pandemia-e-regim",
+   "titulo": "ADPF 828: despejos, pandemia e regime de transição",
+   "tem_artigo": true
+  },
+  {
+   "n": 76,
+   "chave": "076-cap12-caso-de-abertura-e-condominio-edilic",
+   "titulo": "Condomínio edilício: o que é e como nasce",
+   "tem_artigo": true
+  },
+  {
+   "n": 77,
+   "chave": "077-cap12-incorporacao-imobiliaria",
+   "titulo": "Incorporação imobiliária (Lei 4.591/1964)",
+   "tem_artigo": true
+  },
+  {
+   "n": 78,
+   "chave": "078-cap12-patrimonio-de-afetacao",
+   "titulo": "Patrimônio de afetação",
+   "tem_artigo": true
+  },
+  {
+   "n": 79,
+   "chave": "079-cap12-o-contrato-quadro-resumo-atraso-e-di",
+   "titulo": "O contrato: quadro-resumo, atraso e distrato (Lei 13.786/2018)",
+   "tem_artigo": false
+  },
+  {
+   "n": 80,
+   "chave": "080-cap12-condominio-de-lotes-urbano-simples-m",
+   "titulo": "Condomínio de lotes, urbano simples, multipropriedade e laje",
+   "tem_artigo": true
+  },
+  {
+   "n": 81,
+   "chave": "081-cap13-caso-de-abertura-e-panorama-o-iter-d",
+   "titulo": "O caminho do negócio imobiliário: caso de abertura e panorama",
+   "tem_artigo": true
+  },
+  {
+   "n": 82,
+   "chave": "082-cap13-compra-e-venda-de-imoveis-codigo-civ",
+   "titulo": "Compra e venda de imóveis (Código Civil, arts. 481 a 504)",
+   "tem_artigo": true
+  },
+  {
+   "n": 83,
+   "chave": "083-cap13-contrato-preliminar-e-promessa-de-co",
+   "titulo": "Contrato preliminar e promessa de compra e venda",
+   "tem_artigo": true
+  },
+  {
+   "n": 84,
+   "chave": "084-cap13-arras-codigo-civil-arts-417-a-420-e",
+   "titulo": "Arras (CC, arts. 417 a 420) e adjudicação compulsória",
+   "tem_artigo": true
+  },
+  {
+   "n": 85,
+   "chave": "085-cap13-distrato-o-quadro-e-a-jurisprudencia",
+   "titulo": "Distrato: o quadro e a jurisprudência",
+   "tem_artigo": false
+  },
+  {
+   "n": 86,
+   "chave": "086-cap13-vicios-do-imovel-eviccao-e-outros-ri",
+   "titulo": "Vícios do imóvel, evicção e outros riscos",
+   "tem_artigo": true
+  },
+  {
+   "n": 87,
+   "chave": "087-cap13-corretagem-cc-arts-722-a-729",
+   "titulo": "Corretagem imobiliária (CC, arts. 722 a 729)",
+   "tem_artigo": true
+  },
+  {
+   "n": 88,
+   "chave": "088-cap13-modelo-de-contrato-comentado-autoral",
+   "titulo": "Modelo comentado de promessa de compra e venda de unidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 89,
+   "chave": "089-cap14-caso-de-abertura-e-direito-de-vizinh",
+   "titulo": "Direito de vizinhança: o caso do condômino antissocial",
+   "tem_artigo": true
+  },
+  {
+   "n": 90,
+   "chave": "090-cap14-condominio-geral",
+   "titulo": "Condomínio geral: voluntário, necessário e tradicional",
+   "tem_artigo": true
+  },
+  {
+   "n": 91,
+   "chave": "091-cap14-condominio-edilicio-na-vida-real",
+   "titulo": "Condomínio edilício na vida real: instituição e convenção",
+   "tem_artigo": true
+  },
+  {
+   "n": 92,
+   "chave": "092-cap14-assembleia-e-quoruns",
+   "titulo": "Assembleia de condomínio: convocação e quóruns",
+   "tem_artigo": true
+  },
+  {
+   "n": 93,
+   "chave": "093-cap14-inadimplencia-condominial",
+   "titulo": "Inadimplência condominial",
+   "tem_artigo": true
+  },
+  {
+   "n": 94,
+   "chave": "094-cap14-condominio-de-lotes-e-multiproprieda",
+   "titulo": "Condomínio de lotes e multipropriedade: regras de convivência",
+   "tem_artigo": true
+  },
+  {
+   "n": 95,
+   "chave": "095-cap15-caso-de-abertura-e-locacao-urbana-le",
+   "titulo": "Locação urbana (Lei 8.245/1991): caso de abertura",
+   "tem_artigo": true
+  },
+  {
+   "n": 96,
+   "chave": "096-cap15-sistema-financeiro-da-habitacao-sfh",
+   "titulo": "Sistema Financeiro da Habitação (SFH)",
+   "tem_artigo": true
+  },
+  {
+   "n": 97,
+   "chave": "097-cap15-garantias-reais-comuns",
+   "titulo": "Garantias reais comuns: penhor, anticrese e hipoteca",
+   "tem_artigo": true
+  },
+  {
+   "n": 98,
+   "chave": "098-cap15-alienacao-fiduciaria-moveis-e-imovei",
+   "titulo": "Alienação fiduciária: móveis e imóveis na visão empresarial",
+   "tem_artigo": true
+  },
+  {
+   "n": 99,
+   "chave": "099-cap16-por-que-este-capitulo-existe-e-conce",
+   "titulo": "Alienação fiduciária na prática: inadimplência e conceitos",
+   "tem_artigo": true
+  },
+  {
+   "n": 100,
+   "chave": "100-cap16-mapa-do-procedimento-e-fase-a-fase",
+   "titulo": "Mapa do procedimento de execução da alienação fiduciária",
+   "tem_artigo": true
+  },
+  {
+   "n": 101,
+   "chave": "101-cap16-alienacao-fiduciaria-x-hipoteca",
+   "titulo": "Alienação fiduciária e hipoteca: comparação",
+   "tem_artigo": true
+  },
+  {
+   "n": 102,
+   "chave": "102-cap16-bem-de-familia-e-a-execucao-da-garan",
+   "titulo": "Bem de família e a execução da garantia",
+   "tem_artigo": true
+  },
+  {
+   "n": 103,
+   "chave": "103-cap17-panorama-das-formas-de-intervencao",
+   "titulo": "Intervenção do Estado na propriedade: panorama",
+   "tem_artigo": true
+  },
+  {
+   "n": 104,
+   "chave": "104-cap17-desapropriacao-por-utilidade-publica",
+   "titulo": "Desapropriação por utilidade pública (Decreto-Lei 3.365/1941)",
+   "tem_artigo": true
+  },
+  {
+   "n": 105,
+   "chave": "105-cap17-desapropriacao-por-interesse-social",
+   "titulo": "Desapropriação por interesse social (Lei 4.132/1962)",
+   "tem_artigo": true
+  },
+  {
+   "n": 106,
+   "chave": "106-cap17-tombamento-decreto-lei-25-1937",
+   "titulo": "Tombamento (Decreto-Lei 25/1937)",
+   "tem_artigo": true
+  },
+  {
+   "n": 107,
+   "chave": "107-cap17-bens-publicos-e-sua-gestao",
+   "titulo": "Bens públicos e sua gestão",
+   "tem_artigo": true
+  },
+  {
+   "n": 108,
+   "chave": "108-cap18-a-divisao-de-competencias-o-mapa-con",
+   "titulo": "Divisão de competências urbanísticas: o mapa constitucional",
+   "tem_artigo": true
+  },
+  {
+   "n": 109,
+   "chave": "109-cap18-mobilidade-urbana-lei-12-587-2012",
+   "titulo": "Mobilidade urbana (Lei 12.587/2012)",
+   "tem_artigo": true
+  },
+  {
+   "n": 110,
+   "chave": "110-cap18-saneamento-basico-lei-11-445-2007-co",
+   "titulo": "Saneamento básico (Lei 11.445/2007 e Lei 14.026/2020)",
+   "tem_artigo": true
+  },
+  {
+   "n": 111,
+   "chave": "111-cap18-residuos-solidos-lei-12-305-2010",
+   "titulo": "Resíduos sólidos (Lei 12.305/2010)",
+   "tem_artigo": true
+  },
+  {
+   "n": 112,
+   "chave": "112-cap18-habitacao-e-defesa-civil-e-areas-de",
+   "titulo": "Habitação, defesa civil e áreas de risco (Lei 12.608/2012)",
+   "tem_artigo": true
+  },
+  {
+   "n": 113,
+   "chave": "113-cap18-patrimonio-cultural-urbano",
+   "titulo": "Patrimônio cultural urbano",
+   "tem_artigo": true
+  }
+ ]
+}
