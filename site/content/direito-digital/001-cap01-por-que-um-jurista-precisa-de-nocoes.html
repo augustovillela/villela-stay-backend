@@ -1,0 +1,70 @@
+<!--META {"arquivo": "001-cap01-por-que-um-jurista-precisa-de-nocoes", "modulo": "1", "titulo": "Noções técnicas para o jurista e a arquitetura da internet", "subtitulo": "Veja por que o jurista precisa de noções técnicas: para identificar o autor de uma ofensa online é preciso saber que a plataforma guarda o IP e o provedor de conexão sabe quem o usava.", "meta": "<span>Augusto Villela</span><span>Leitura de 5 min</span><span>Direito Digital</span><span>Livro 15, cap. 1</span>", "descricao": "Veja por que o jurista precisa de noções técnicas: para identificar o autor de uma ofensa online é preciso saber que a plataforma guarda o IP e o provedor de conexão sabe quem o usava.", "gravada": false, "resumo_html": "<ul><li>Veja por que o jurista precisa de noções técnicas: para identificar o autor de uma ofensa online é preciso saber que a plataforma guarda o IP e o provedor de conexão sabe quem o usava.</li></ul>", "indice": ["Por que um jurista precisa de noções técnicas", "A arquitetura básica da internet", "1.2.1 Rede de redes e pacotes", "1.2.2 Endereço IP", "1.2.3 Nome de domínio, DNS, URL e protocolo", "1.2.4 Servidor, cliente e data center", "1.2.5 Quem é quem: os atores técnicos e o direito"]} -->
+<h2>Por que um jurista precisa de noções técnicas</h2>
+<p>Quatro situações mostram o problema:</p>
+<ul>
+<li>A vítima de uma ofensa online quer descobrir <strong>quem</strong> a ofendeu. A resposta técnica é: a plataforma guarda o <strong>registro de acesso à aplicação</strong> (data, hora e IP); com o IP, descobre-se o <strong>provedor de conexão</strong>, que sabe qual cliente usava aquele IP naquele momento. São duas ordens judiciais, a dois provedores diferentes.</li>
+<li>Uma empresa sofre vazamento. Para saber se houve violação do dever de segurança, é preciso saber se os dados estavam <strong>criptografados</strong>, quem tinha <strong>credenciais</strong> e se havia <strong>controle de acesso</strong>.</li>
+<li>Uma plataforma de comércio eletrônico usa um algoritmo para precificar. Para saber se há discriminação, é preciso entender <strong>quais dados</strong> alimentam o sistema.</li>
+<li>Um contrato de nuvem prevê servidores no exterior. Para saber qual lei incide, é preciso saber <strong>onde</strong> o dado é armazenado e <strong>quem</strong> o controla.</li>
+</ul>
+<p>A lei brasileira parte dessas distinções técnicas: o Marco Civil define conexão, registro de conexão, aplicações e registro de acesso (art. 5º); a LGPD trabalha com dado pessoal, tratamento, anonimização e segurança. Quem confunde os conceitos errará o sujeito passivo, o prazo ou o meio de prova.</p>
+<h2>A arquitetura básica da internet</h2>
+<h2>1.2.1 Rede de redes e pacotes</h2>
+<p>A internet não é uma "coisa" única: é a interligação de milhares de redes de operadoras, empresas, universidades e governos, que combinam entre si regras comuns de comunicação (os <strong>protocolos</strong>). Quando você envia uma mensagem, ela é dividida em <strong>pacotes</strong>, que seguem caminhos variados e são remontados no destino. O Marco Civil protege justamente o tratamento isonômico desses pacotes (neutralidade, art. 9º).</p>
+<h2>1.2.2 Endereço IP</h2>
+<p>O <strong>endereço IP</strong> (<em>Internet Protocol</em>) é o número que identifica um terminal ou uma conexão na rede, como um "endereço postal" técnico. Existem duas versões em uso: o <strong>IPv4</strong>, escasso, e o <strong>IPv6</strong>, de espaço muito maior.</p>
+<p>Ponto prático importante: por escassez de IPv4, muitos provedores de conexão fazem <strong>compartilhamento de um mesmo IP</strong> entre vários clientes, distinguidos pela <strong>porta lógica de origem</strong>. Nesse cenário, o IP sozinho não identifica o cliente: é preciso também a porta e o horário exato. O Decreto 8.771/2016, com a redação dada pelo Decreto 12.975/2026, passou a prever que a guarda de IP inclui a <strong>porta lógica de origem</strong>, quando necessária para identificar o terminal, e que esse dever independe de requisição prévia (art. 15-A).</p>
+<p>O IP, além disso, nem sempre aponta para o autor: pode ser de rede pública (café, hotel), de rede corporativa ou de rede comprometida. Por isso, o IP é <strong>indício</strong>, e a autoria exige outras provas (ver capítulo 19).</p>
+<h2>1.2.3 Nome de domínio, DNS, URL e protocolo</h2>
+<ul>
+<li><strong>Nome de domínio:</strong> o nome legível de um endereço (por exemplo, o nome de um site). O <strong>DNS</strong> (<em>Domain Name System</em>) traduz o nome em número IP, como uma "lista telefônica" da rede.</li>
+<li><strong>URL:</strong> o endereço completo de um conteúdo específico (a página, a imagem, o vídeo). É a <strong>URL</strong> que a ordem judicial de remoção deve indicar para permitir a <strong>localização inequívoca</strong> do conteúdo (Marco Civil, art. 19, § 1º).</li>
+<li><strong>HTTP e HTTPS:</strong> protocolos de acesso a páginas; o HTTPS adiciona criptografia à comunicação entre o navegador e o servidor.</li>
+<li>No Brasil, o registro de nomes de domínio sob o ".br" é ligado à estrutura do Comitê Gestor da Internet no Brasil (CGI.br), criado pela Portaria Interministerial 147, de 31 de maio de 1995, e organizado em seu modelo atual de governança pelo Decreto 4.829, de 3 de setembro de 2003, que orienta a relação entre governo e sociedade em temas como registro de domínios, alocação de endereços IP e administração do domínio ".br".</li>
+</ul>
+<h2>1.2.4 Servidor, cliente e data center</h2>
+<p>Um <strong>servidor</strong> é o computador que armazena e entrega conteúdo; o <strong>cliente</strong> (seu celular, seu navegador) o solicita. Os servidores ficam em <strong>data centers</strong>, que podem estar no Brasil ou no exterior. A localização física importa para a jurisdição e para a transferência internacional de dados, mas o Marco Civil (art. 11) e a LGPD (art. 3º) aplicam-se a operações ligadas ao território nacional, ainda que o provedor seja estrangeiro (ver capítulos 5 e 9).</p>
+<h2>1.2.5 Quem é quem: os atores técnicos e o direito</h2>
+<table>
+<thead>
+<tr>
+<th>Ator técnico</th>
+<th>O que faz</th>
+<th>Marco Civil</th>
+<th>O que guarda</th>
+<th>Responsabilidade por conteúdo de terceiros</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Administrador de sistema autônomo</strong></td>
+<td>Administra blocos de endereços IP e o respectivo sistema autônomo de roteamento (art. 5º, IV)</td>
+<td>Art. 13</td>
+<td>Registros de <strong>conexão</strong>, por 1 ano, sob sigilo</td>
+<td>Não é o foco do art. 18</td>
+</tr>
+<tr>
+<td><strong>Provedor de conexão</strong></td>
+<td>Habilita o terminal à internet (atribui ou autentica IP)</td>
+<td>Arts. 13, 14 e 18</td>
+<td>Registros de conexão; <strong>é vedado</strong> guardar registros de acesso a aplicações (art. 14)</td>
+<td><strong>Não responde</strong> por conteúdo de terceiros (art. 18)</td>
+</tr>
+<tr>
+<td><strong>Provedor de aplicações</strong></td>
+<td>Oferece funcionalidades acessadas pelo terminal (rede social, e-mail, nuvem, loja)</td>
+<td>Arts. 15, 16, 19 a 21</td>
+<td>Registros de <strong>acesso a aplicações</strong>, por 6 meses, se pessoa jurídica que atue de forma organizada, profissional e com fins econômicos</td>
+<td>Regime dos arts. 19 e 21, conforme interpretação do STF (capítulos 5 a 7)</td>
+</tr>
+<tr>
+<td><strong>Usuário</strong></td>
+<td>Quem usa a conexão ou a aplicação</td>
+<td>Arts. 7º e 8º</td>
+<td>Seus dados são guardados por terceiros</td>
+<td>Responde pelo que publica (CC, arts. 186 e 927)</td>
+</tr>
+</tbody>
+</table>
+<p><em>Atenção:</em> um mesmo grupo empresarial pode ser, ao mesmo tempo, provedor de conexão (telefonia móvel) e de aplicações (aplicativo próprio). A classificação é <strong>por atividade</strong>, não por empresa, em linha com o princípio da responsabilização "de acordo com suas atividades" (art. 3º, VI).</p>
+<div class="box"><p>Este post é um trecho do livro <strong>Direito Digital</strong>. O livro completo traz o capítulo inteiro, quadros-resumo, casos práticos comentados e flashcards: <a href="https://livros.villelastay.com.br">Livraria Villela</a>. Assinantes do <strong>Villela Academy</strong> têm os livros, os vídeos, o material das aulas, as questões e todas as funcionalidades de estudo: <a href="https://academia.villelastay.com.br">conhecer o Villela Academy</a>. O <strong>Villela Legal</strong> é o sistema disponível para assinantes: <a href="https://juridico.villelastay.com.br">conhecer</a>.</p></div>

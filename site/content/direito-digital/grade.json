@@ -1,0 +1,1235 @@
+{
+ "total": 205,
+ "aulas": [
+  {
+   "n": 1,
+   "chave": "001-cap01-por-que-um-jurista-precisa-de-nocoes",
+   "titulo": "Noções técnicas para o jurista e a arquitetura da internet",
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "chave": "002-cap01-registros-dados-cadastrais-e-conteud",
+   "titulo": "Registros, dados cadastrais e conteúdo: as quatro camadas",
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "chave": "003-cap01-seguranca-criptografia-hash-e-contro",
+   "titulo": "Criptografia, hash, controle de acesso e computação em nuvem",
+   "tem_artigo": true
+  },
+  {
+   "n": 4,
+   "chave": "004-cap01-algoritmos-aprendizado-de-maquina-e",
+   "titulo": "Algoritmos, aprendizado de máquina e inteligência artificial",
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "chave": "005-cap01-internet-das-coisas-e-outros-termos",
+   "titulo": "Internet das coisas, VPN e outros termos técnicos",
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "chave": "006-cap02-por-que-estudar-a-historia-e-fase-1",
+   "titulo": "Por que estudar a história do direito digital: informática e redes",
+   "tem_artigo": true
+  },
+  {
+   "n": 7,
+   "chave": "007-cap02-fase-2-processo-eletronico-acesso-a",
+   "titulo": "Processo eletrônico, acesso à informação e crimes (2006 a 2013)",
+   "tem_artigo": true
+  },
+  {
+   "n": 8,
+   "chave": "008-cap02-fase-4-plataformas-criancas-e-inteli",
+   "titulo": "Fase 4: plataformas, crianças e inteligência artificial (2023 a 2026)",
+   "tem_artigo": false
+  },
+  {
+   "n": 9,
+   "chave": "009-cap03-o-que-e-direito-digital-e-principios",
+   "titulo": "O que é Direito Digital: conceito, princípios e tensões",
+   "tem_artigo": true
+  },
+  {
+   "n": 10,
+   "chave": "010-cap03-governanca-da-internet-e-diretrizes",
+   "titulo": "Governança da internet: o CGI.br e as diretrizes do Estado",
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "chave": "011-cap03-acesso-a-informacao-e-transparencia",
+   "titulo": "Acesso à informação e transparência: a Lei 12.527/2011",
+   "tem_artigo": true
+  },
+  {
+   "n": 12,
+   "chave": "012-cap03-mapa-do-livro-de-onde-vem-cada-capit",
+   "titulo": "Mapa do livro de Direito Digital e decisões essenciais",
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "chave": "013-cap04-direitos-fundamentais-e-ambiente-dig",
+   "titulo": "Direitos fundamentais no ambiente digital e liberdade de expressão",
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "chave": "014-cap04-direito-de-resposta",
+   "titulo": "Direito de resposta: Constituição e Lei 13.188/2015",
+   "tem_artigo": true
+  },
+  {
+   "n": 15,
+   "chave": "015-cap04-honra-imagem-privacidade-e-intimidad",
+   "titulo": "Honra, imagem, privacidade e intimidade na internet",
+   "tem_artigo": true
+  },
+  {
+   "n": 16,
+   "chave": "016-cap04-protecao-de-dados-pessoais-como-dire",
+   "titulo": "Proteção de dados pessoais como direito fundamental",
+   "tem_artigo": true
+  },
+  {
+   "n": 17,
+   "chave": "017-cap04-discurso-de-odio",
+   "titulo": "Discurso de ódio",
+   "tem_artigo": false
+  },
+  {
+   "n": 18,
+   "chave": "018-cap04-desinformacao-fake-news",
+   "titulo": "Desinformação (\"fake news\")",
+   "tem_artigo": false
+  },
+  {
+   "n": 19,
+   "chave": "019-cap04-censura-moderacao-e-plataformas-priv",
+   "titulo": "Censura, moderação e plataformas privadas",
+   "tem_artigo": false
+  },
+  {
+   "n": 20,
+   "chave": "020-cap04-ponderacao-roteiro-de-analise",
+   "titulo": "Ponderação entre expressão e personalidade: roteiro de análise",
+   "tem_artigo": true
+  },
+  {
+   "n": 21,
+   "chave": "021-cap05-fundamentos-e-principios-arts-1o-a-3",
+   "titulo": "Marco Civil da Internet: fundamentos, princípios e conceitos",
+   "tem_artigo": true
+  },
+  {
+   "n": 22,
+   "chave": "022-cap05-direitos-do-usuario-arts-7o-e-8o",
+   "titulo": "Direitos do usuário da internet (Marco Civil, arts. 7º e 8º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "chave": "023-cap05-neutralidade-de-rede-art-9o-e-o-decr",
+   "titulo": "Neutralidade de rede (art. 9º) e o Decreto 8.771/2016",
+   "tem_artigo": false
+  },
+  {
+   "n": 24,
+   "chave": "024-cap05-guarda-e-disponibilizacao-de-registr",
+   "titulo": "Guarda e disponibilização de registros e dados (arts. 10 a 17)",
+   "tem_artigo": true
+  },
+  {
+   "n": 25,
+   "chave": "025-cap05-responsabilidade-dos-provedores-arts",
+   "titulo": "Responsabilidade dos provedores no Marco Civil (arts. 18 a 21)",
+   "tem_artigo": true
+  },
+  {
+   "n": 26,
+   "chave": "026-cap05-o-art-19-e-o-stf-temas-987-e-533",
+   "titulo": "O art. 19 e o STF: Temas 987 e 533",
+   "tem_artigo": false
+  },
+  {
+   "n": 27,
+   "chave": "027-cap05-o-decreto-12-975-2026",
+   "titulo": "O Decreto 12.975/2026",
+   "tem_artigo": false
+  },
+  {
+   "n": 28,
+   "chave": "028-cap05-aplicacao-territorial-dados-no-exter",
+   "titulo": "Aplicação territorial, dados no exterior e cooperação",
+   "tem_artigo": true
+  },
+  {
+   "n": 29,
+   "chave": "029-cap06-regime-geral-quem-responde-pelo-ilic",
+   "titulo": "Regime geral de responsabilidade: quem responde pelo ilícito digital",
+   "tem_artigo": true
+  },
+  {
+   "n": 30,
+   "chave": "030-cap06-provedores-conexao-e-aplicacoes",
+   "titulo": "Provedores de conexão e de aplicações: regimes de responsabilidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 31,
+   "chave": "031-cap06-o-art-19-e-a-interpretacao-do-stf-te",
+   "titulo": "O art. 19 e a interpretação do STF (Temas 987 e 533)",
+   "tem_artigo": false
+  },
+  {
+   "n": 32,
+   "chave": "032-cap06-lgpd-incidentes-e-dano",
+   "titulo": "LGPD, incidentes e dano: reparação e excludentes",
+   "tem_artigo": true
+  },
+  {
+   "n": 33,
+   "chave": "033-cap06-funcoes-da-responsabilidade-civil-e",
+   "titulo": "Funções da responsabilidade civil e tutela inibitória",
+   "tem_artigo": true
+  },
+  {
+   "n": 34,
+   "chave": "034-cap07-conceitos-basicos-para-quem-comeca",
+   "titulo": "Conceitos básicos: provedor de aplicações, de conexão e de hospedagem",
+   "tem_artigo": true
+  },
+  {
+   "n": 35,
+   "chave": "035-cap07-mapa-das-vias-de-remocao-e-o-regime",
+   "titulo": "Mapa das vias de remoção de conteúdo e o regime do Marco Civil",
+   "tem_artigo": true
+  },
+  {
+   "n": 36,
+   "chave": "036-cap07-o-que-decidiu-o-stf-temas-987-e-533",
+   "titulo": "O que decidiu o STF: Temas 987 e 533",
+   "tem_artigo": false
+  },
+  {
+   "n": 37,
+   "chave": "037-cap07-requisitos-de-uma-ordem-de-remocao-v",
+   "titulo": "Requisitos de uma ordem judicial de remoção válida",
+   "tem_artigo": true
+  },
+  {
+   "n": 38,
+   "chave": "038-cap07-pornografia-de-vinganca-e-divulgacao",
+   "titulo": "Pornografia de vingança e divulgação de intimidade: caso-modelo",
+   "tem_artigo": true
+  },
+  {
+   "n": 39,
+   "chave": "039-cap07-moderacao-privada-e-direitos-do-usua",
+   "titulo": "Moderação privada, direitos do usuário e jurisprudência essencial",
+   "tem_artigo": true
+  },
+  {
+   "n": 40,
+   "chave": "040-cap08-por-que-o-cdc-se-aplica-ao-ambiente",
+   "titulo": "Por que o CDC se aplica ao ambiente digital",
+   "tem_artigo": true
+  },
+  {
+   "n": 41,
+   "chave": "041-cap08-informacao-clara-e-atendimento-facil",
+   "titulo": "Informação clara e atendimento facilitado: Decreto 7.962/2013",
+   "tem_artigo": true
+  },
+  {
+   "n": 42,
+   "chave": "042-cap08-o-direito-de-arrependimento-cdc-art",
+   "titulo": "O direito de arrependimento nas compras online (CDC, art. 49)",
+   "tem_artigo": true
+  },
+  {
+   "n": 43,
+   "chave": "043-cap08-termos-de-uso-politicas-e-contratos",
+   "titulo": "Termos de uso, políticas de privacidade e contratos de adesão",
+   "tem_artigo": true
+  },
+  {
+   "n": 44,
+   "chave": "044-cap08-plataformas-e-marketplaces-quem-resp",
+   "titulo": "Plataformas e marketplaces: quem responde perante o consumidor",
+   "tem_artigo": true
+  },
+  {
+   "n": 45,
+   "chave": "045-cap08-publicidade-digital",
+   "titulo": "Publicidade digital e o CDC",
+   "tem_artigo": true
+  },
+  {
+   "n": 46,
+   "chave": "046-cap08-padroes-obscuros-dark-patterns",
+   "titulo": "Padrões obscuros (dark patterns) no consumo digital",
+   "tem_artigo": true
+  },
+  {
+   "n": 47,
+   "chave": "047-cap08-dados-do-consumidor-e-criancas-no-am",
+   "titulo": "Dados do consumidor e crianças no ambiente digital",
+   "tem_artigo": true
+  },
+  {
+   "n": 48,
+   "chave": "048-cap08-golpes-e-fraudes-digitais",
+   "titulo": "Golpes e fraudes digitais contra o consumidor",
+   "tem_artigo": true
+  },
+  {
+   "n": 49,
+   "chave": "049-cap09-para-quem-comeca-dado-tratamento-e-p",
+   "titulo": "Dado pessoal, tratamento e por que proteger",
+   "tem_artigo": true
+  },
+  {
+   "n": 50,
+   "chave": "050-cap09-ambito-de-aplicacao-arts-3o-e-4o",
+   "titulo": "Âmbito de aplicação da LGPD (arts. 3º e 4º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 51,
+   "chave": "051-cap09-conceitos-centrais-art-5o-e-anonimiz",
+   "titulo": "Conceitos centrais da LGPD (art. 5º) e anonimização (art. 12)",
+   "tem_artigo": true
+  },
+  {
+   "n": 52,
+   "chave": "052-cap09-principios-art-6o-e-bases-legais-art",
+   "titulo": "Princípios (art. 6º) e bases legais (art. 7º) da LGPD",
+   "tem_artigo": true
+  },
+  {
+   "n": 53,
+   "chave": "053-cap09-dados-sensiveis-art-11",
+   "titulo": "Tratamento de dados pessoais sensíveis (art. 11)",
+   "tem_artigo": true
+  },
+  {
+   "n": 54,
+   "chave": "054-cap09-criancas-e-adolescentes-art-14",
+   "titulo": "Dados de crianças e adolescentes (LGPD, art. 14)",
+   "tem_artigo": true
+  },
+  {
+   "n": 55,
+   "chave": "055-cap09-termino-do-tratamento-arts-15-e-16-e",
+   "titulo": "Término do tratamento e direitos do titular (arts. 15 a 22)",
+   "tem_artigo": true
+  },
+  {
+   "n": 56,
+   "chave": "056-cap09-poder-publico-arts-23-a-30-e-transfe",
+   "titulo": "Poder público e transferência internacional de dados na LGPD",
+   "tem_artigo": true
+  },
+  {
+   "n": 57,
+   "chave": "057-cap09-a-lgpd-na-relacao-de-emprego",
+   "titulo": "A LGPD na relação de emprego",
+   "tem_artigo": true
+  },
+  {
+   "n": 58,
+   "chave": "058-cap09-9-19-a-caso-pratico-comentado",
+   "titulo": "Caso prático: academia, reconhecimento facial e consentimento",
+   "tem_artigo": true
+  },
+  {
+   "n": 59,
+   "chave": "059-cap10-os-agentes-de-tratamento-e-o-encarre",
+   "titulo": "Controlador, operador e encarregado na prática",
+   "tem_artigo": true
+  },
+  {
+   "n": 60,
+   "chave": "060-cap10-responsabilidade-civil-e-ressarcimen",
+   "titulo": "Responsabilidade civil e ressarcimento na LGPD (arts. 42 a 45)",
+   "tem_artigo": true
+  },
+  {
+   "n": 61,
+   "chave": "061-cap10-seguranca-boas-praticas-e-governanca",
+   "titulo": "Segurança, boas práticas e governança na LGPD (arts. 46 a 51)",
+   "tem_artigo": true
+  },
+  {
+   "n": 62,
+   "chave": "062-cap10-sancoes-administrativas-art-52",
+   "titulo": "Sanções administrativas da LGPD (art. 52)",
+   "tem_artigo": true
+  },
+  {
+   "n": 63,
+   "chave": "063-cap10-a-anpd-natureza-estrutura-e-competen",
+   "titulo": "A ANPD: natureza jurídica, estrutura e competências",
+   "tem_artigo": true
+  },
+  {
+   "n": 64,
+   "chave": "064-cap11-metodo-comum-o-roteiro-de-quatro-per",
+   "titulo": "Roteiro de quatro perguntas para aplicar a LGPD em cada setor",
+   "tem_artigo": true
+  },
+  {
+   "n": 65,
+   "chave": "065-cap11-educacao",
+   "titulo": "LGPD na educação: dados de alunos, famílias e profissionais",
+   "tem_artigo": true
+  },
+  {
+   "n": 66,
+   "chave": "066-cap11-trabalho-sintese-e-setor-financeiro",
+   "titulo": "LGPD no trabalho e no setor financeiro",
+   "tem_artigo": true
+  },
+  {
+   "n": 67,
+   "chave": "067-cap11-criancas-e-adolescentes",
+   "titulo": "LGPD e crianças e adolescentes: as quatro camadas do regime",
+   "tem_artigo": true
+  },
+  {
+   "n": 68,
+   "chave": "068-cap11-marketing-publicidade-e-cookies",
+   "titulo": "Marketing, publicidade e cookies na LGPD",
+   "tem_artigo": true
+  },
+  {
+   "n": 69,
+   "chave": "069-cap11-cameras-videomonitoramento-biometria",
+   "titulo": "Câmeras, videomonitoramento, biometria e reconhecimento facial",
+   "tem_artigo": true
+  },
+  {
+   "n": 70,
+   "chave": "070-cap11-ripd-passo-a-passo",
+   "titulo": "RIPD passo a passo: o relatório de impacto à proteção de dados",
+   "tem_artigo": true
+  },
+  {
+   "n": 71,
+   "chave": "071-cap11-incidentes-de-seguranca-passo-a-pass",
+   "titulo": "Incidentes de segurança passo a passo",
+   "tem_artigo": false
+  },
+  {
+   "n": 72,
+   "chave": "072-cap12-o-que-a-lei-pede-e-o-que-premia-e-fa",
+   "titulo": "Programa de adequação à LGPD: o que a lei pede e as fases",
+   "tem_artigo": true
+  },
+  {
+   "n": 73,
+   "chave": "073-cap12-fase-0-patrocinio-encarregado-e-gove",
+   "titulo": "Fase 0 do programa de adequação: patrocínio, encarregado e governança",
+   "tem_artigo": true
+  },
+  {
+   "n": 74,
+   "chave": "074-cap12-fase-1-mapeamento-de-dados-e-ropa",
+   "titulo": "Fase 1 do programa de adequação: mapeamento de dados e ROPA",
+   "tem_artigo": true
+  },
+  {
+   "n": 75,
+   "chave": "075-cap12-fase-2-bases-legais-riscos-e-relator",
+   "titulo": "Fases 2 e 3: bases legais, riscos, relatório de impacto e documentos",
+   "tem_artigo": true
+  },
+  {
+   "n": 76,
+   "chave": "076-cap12-contratos-com-operadores-e-fornecedo",
+   "titulo": "Contratos com operadores e fornecedores de dados",
+   "tem_artigo": true
+  },
+  {
+   "n": 77,
+   "chave": "077-cap12-fase-3-continuacao-direitos-do-titul",
+   "titulo": "Direitos do titular, canal de atendimento, transparência e treinamento",
+   "tem_artigo": true
+  },
+  {
+   "n": 78,
+   "chave": "078-cap12-fase-5-monitoramento-auditoria-e-ind",
+   "titulo": "Monitoramento, auditoria e indicadores e adequação por porte",
+   "tem_artigo": true
+  },
+  {
+   "n": 79,
+   "chave": "079-cap12-checklist-de-adequacao-40-itens",
+   "titulo": "Checklist de adequação à LGPD em 40 itens",
+   "tem_artigo": true
+  },
+  {
+   "n": 80,
+   "chave": "080-cap12-jurisprudencia-e-atos-essenciais",
+   "titulo": "Jurisprudência e atos essenciais",
+   "tem_artigo": false
+  },
+  {
+   "n": 81,
+   "chave": "081-cap13-por-que-estudar-o-gdpr-num-livro-de",
+   "titulo": "Por que estudar o GDPR e quais são sua natureza e suas fontes",
+   "tem_artigo": true
+  },
+  {
+   "n": 82,
+   "chave": "082-cap13-ambito-de-aplicacao-onde-cada-lei-al",
+   "titulo": "Âmbito de aplicação do GDPR e da LGPD: onde cada lei alcança",
+   "tem_artigo": true
+  },
+  {
+   "n": 83,
+   "chave": "083-cap13-principios-e-bases-legais-seis-no-gd",
+   "titulo": "Princípios e bases legais: seis no GDPR e dez na LGPD",
+   "tem_artigo": true
+  },
+  {
+   "n": 84,
+   "chave": "084-cap13-direitos-dos-titulares",
+   "titulo": "Direitos dos titulares no GDPR e na LGPD",
+   "tem_artigo": true
+  },
+  {
+   "n": 85,
+   "chave": "085-cap13-deveres-dos-agentes-de-tratamento",
+   "titulo": "Deveres dos agentes de tratamento no GDPR",
+   "tem_artigo": true
+  },
+  {
+   "n": 86,
+   "chave": "086-cap13-responsabilidade-civil-e-sancoes",
+   "titulo": "Responsabilidade civil e sanções no GDPR",
+   "tem_artigo": true
+  },
+  {
+   "n": 87,
+   "chave": "087-cap13-autoridades-e-cooperacao-o-balcao-un",
+   "titulo": "Balcão único, autoridades e transferências internacionais de dados",
+   "tem_artigo": true
+  },
+  {
+   "n": 88,
+   "chave": "088-cap13-os-casos-schrems-e-a-transferencia-p",
+   "titulo": "Os casos Schrems e a transferência de dados para os EUA",
+   "tem_artigo": true
+  },
+  {
+   "n": 89,
+   "chave": "089-cap13-jurisprudencia-e-decisoes-essenciais",
+   "titulo": "Jurisprudência essencial sobre proteção de dados na União Europeia",
+   "tem_artigo": true
+  },
+  {
+   "n": 90,
+   "chave": "090-cap14-o-que-e-contrato-eletronico-e-formac",
+   "titulo": "Contrato eletrônico: conceito e formação",
+   "tem_artigo": true
+  },
+  {
+   "n": 91,
+   "chave": "091-cap14-contratos-de-adesao-termos-de-uso-e",
+   "titulo": "Contratos de adesão, termos de uso e licenças digitais",
+   "tem_artigo": true
+  },
+  {
+   "n": 92,
+   "chave": "092-cap14-cadastros-de-consumidores-e-cadastro",
+   "titulo": "Cadastros de consumidores e cadastro positivo",
+   "tem_artigo": true
+  },
+  {
+   "n": 93,
+   "chave": "093-cap14-lgpd-nas-relacoes-empresariais-e-de",
+   "titulo": "LGPD nas relações empresariais e de consumo",
+   "tem_artigo": true
+  },
+  {
+   "n": 94,
+   "chave": "094-cap14-contratos-inteligentes-e-blockchain",
+   "titulo": "Contratos inteligentes e blockchain",
+   "tem_artigo": true
+  },
+  {
+   "n": 95,
+   "chave": "095-cap14-mapa-do-capitulo",
+   "titulo": "Mapa do capítulo: contratos e comércio eletrônicos",
+   "tem_artigo": true
+  },
+  {
+   "n": 96,
+   "chave": "096-cap15-por-que-o-digital-muda-a-concorrenci",
+   "titulo": "Por que o digital muda a concorrência: efeitos de rede e plataformas",
+   "tem_artigo": true
+  },
+  {
+   "n": 97,
+   "chave": "097-cap15-a-lei-12-529-2011-instrumentos-tradi",
+   "titulo": "Lei 12.529/2011: instrumentos tradicionais de defesa da concorrência",
+   "tem_artigo": true
+  },
+  {
+   "n": 98,
+   "chave": "098-cap15-o-limite-da-abordagem-tradicional-e",
+   "titulo": "Limites da abordagem tradicional e o Digital Markets Act europeu",
+   "tem_artigo": true
+  },
+  {
+   "n": 99,
+   "chave": "099-cap15-brasil-da-proposta-ao-congresso",
+   "titulo": "Brasil: da proposta ao Congresso",
+   "tem_artigo": false
+  },
+  {
+   "n": 100,
+   "chave": "100-cap15-a-tramitacao-no-congresso-dezembro-d",
+   "titulo": "Tramitação no Congresso do projeto sobre mercados digitais (dez. 2026)",
+   "tem_artigo": true
+  },
+  {
+   "n": 101,
+   "chave": "101-cap15-conexoes-com-os-outros-capitulos-do",
+   "titulo": "Conexões do direito concorrencial digital com outros capítulos",
+   "tem_artigo": true
+  },
+  {
+   "n": 102,
+   "chave": "102-cap16-visao-geral-tres-perguntas-para-qual",
+   "titulo": "Tributação digital: três perguntas para qualquer operação",
+   "tem_artigo": true
+  },
+  {
+   "n": 103,
+   "chave": "103-cap16-a-reforma-tributaria-do-consumo-ec-1",
+   "titulo": "A reforma tributária do consumo (EC 132/2023) e o digital",
+   "tem_artigo": true
+  },
+  {
+   "n": 104,
+   "chave": "104-cap16-pagamentos-eletronicos-a-base-legal",
+   "titulo": "Pagamentos eletrônicos: conceitos da Lei 12.865/2013",
+   "tem_artigo": true
+  },
+  {
+   "n": 105,
+   "chave": "105-cap16-pix",
+   "titulo": "Pix: regulamento e base legal",
+   "tem_artigo": true
+  },
+  {
+   "n": 106,
+   "chave": "106-cap16-open-finance-sistema-financeiro-aber",
+   "titulo": "Open Finance, pagamentos e responsabilidade em fraudes",
+   "tem_artigo": true
+  },
+  {
+   "n": 107,
+   "chave": "107-cap16-jurisprudencia-e-decisoes-essenciais",
+   "titulo": "Jurisprudência essencial sobre tributação digital",
+   "tem_artigo": true
+  },
+  {
+   "n": 108,
+   "chave": "108-cap17-mapa-da-propriedade-intelectual",
+   "titulo": "Mapa da propriedade intelectual no ambiente digital",
+   "tem_artigo": true
+  },
+  {
+   "n": 109,
+   "chave": "109-cap17-direito-de-autor-lei-9-610-1998",
+   "titulo": "Direito de autor (Lei 9.610/1998): o que é protegido",
+   "tem_artigo": true
+  },
+  {
+   "n": 110,
+   "chave": "110-cap17-programa-de-computador-lei-9-609-199",
+   "titulo": "Programa de computador (Lei 9.609/1998): regime e prazo",
+   "tem_artigo": true
+  },
+  {
+   "n": 111,
+   "chave": "111-cap17-crimes-contra-a-propriedade-intelect",
+   "titulo": "Crimes contra a propriedade intelectual no meio digital",
+   "tem_artigo": true
+  },
+  {
+   "n": 112,
+   "chave": "112-cap17-plataformas-compartilhamento-e-respo",
+   "titulo": "Plataformas, compartilhamento e responsabilidade por direito autoral",
+   "tem_artigo": true
+  },
+  {
+   "n": 113,
+   "chave": "113-cap17-inteligencia-artificial-e-direito-au",
+   "titulo": "Inteligência artificial e direito autoral",
+   "tem_artigo": true
+  },
+  {
+   "n": 114,
+   "chave": "114-cap17-propriedade-industrial-o-essencial-p",
+   "titulo": "Propriedade industrial: o essencial para o digital",
+   "tem_artigo": true
+  },
+  {
+   "n": 115,
+   "chave": "115-cap18-o-quadro-dos-sinais-e-dos-bens-imate",
+   "titulo": "Marcas, nome empresarial e outros sinais na internet",
+   "tem_artigo": true
+  },
+  {
+   "n": 116,
+   "chave": "116-cap18-nomes-de-dominio",
+   "titulo": "Nomes de domínio: natureza jurídica e proteção",
+   "tem_artigo": true
+  },
+  {
+   "n": 117,
+   "chave": "117-cap18-marca-e-links-patrocinados-o-que-o-s",
+   "titulo": "Marca e links patrocinados: o que o STJ decidiu",
+   "tem_artigo": true
+  },
+  {
+   "n": 118,
+   "chave": "118-cap18-patentes-e-programas-de-computador",
+   "titulo": "Patentes e programas de computador",
+   "tem_artigo": true
+  },
+  {
+   "n": 119,
+   "chave": "119-cap18-segredo-de-empresa-e-concorrencia-de",
+   "titulo": "Segredo de empresa e concorrência desleal",
+   "tem_artigo": true
+  },
+  {
+   "n": 120,
+   "chave": "120-cap18-jurisprudencia-e-decisoes-essenciais",
+   "titulo": "Jurisprudência essencial de propriedade intelectual no digital",
+   "tem_artigo": true
+  },
+  {
+   "n": 121,
+   "chave": "121-cap19-nocoes-para-quem-comeca-e-classifica",
+   "titulo": "Crimes cibernéticos: noções iniciais e classificação",
+   "tem_artigo": true
+  },
+  {
+   "n": 122,
+   "chave": "122-cap19-tipos-em-destaque-codigo-penal",
+   "titulo": "Tipos penais em destaque: invasão de dispositivo informático",
+   "tem_artigo": true
+  },
+  {
+   "n": 123,
+   "chave": "123-cap19-exploracao-sexual-infantojuvenil-no",
+   "titulo": "Exploração sexual infantojuvenil no meio digital",
+   "tem_artigo": true
+  },
+  {
+   "n": 124,
+   "chave": "124-cap19-dados-registros-e-reserva-de-jurisdi",
+   "titulo": "Dados, registros e reserva de jurisdição na investigação",
+   "tem_artigo": true
+  },
+  {
+   "n": 125,
+   "chave": "125-cap19-competencia-nos-crimes-ciberneticos",
+   "titulo": "Competência nos crimes cibernéticos e prova digital",
+   "tem_artigo": true
+  },
+  {
+   "n": 126,
+   "chave": "126-cap19-celular-apreendido-tema-977-do-stf-e",
+   "titulo": "Celular apreendido: Tema 977 do STF e noções de deep web",
+   "tem_artigo": true
+  },
+  {
+   "n": 127,
+   "chave": "127-cap20-por-que-cooperar-nocoes-para-quem-co",
+   "titulo": "Cooperação internacional e a Convenção de Budapeste",
+   "tem_artigo": true
+  },
+  {
+   "n": 128,
+   "chave": "128-cap20-canais-de-cooperacao-quadro-comparat",
+   "titulo": "Canais de cooperação jurídica internacional: quadro comparativo",
+   "tem_artigo": true
+  },
+  {
+   "n": 129,
+   "chave": "129-cap20-marco-civil-art-11-e-a-adc-51",
+   "titulo": "Marco Civil, art. 11 e a ADC 51",
+   "tem_artigo": true
+  },
+  {
+   "n": 130,
+   "chave": "130-cap20-competencia-no-crime-cibernetico-tra",
+   "titulo": "Competência no crime cibernético transnacional",
+   "tem_artigo": true
+  },
+  {
+   "n": 131,
+   "chave": "131-cap20-prova-obtida-no-exterior-validade-e",
+   "titulo": "Prova obtida no exterior: validade, cuidados e outras fontes",
+   "tem_artigo": true
+  },
+  {
+   "n": 132,
+   "chave": "132-cap21-conceitos-para-quem-comeca",
+   "titulo": "Segurança da informação e cibersegurança: conceitos iniciais",
+   "tem_artigo": true
+  },
+  {
+   "n": 133,
+   "chave": "133-cap21-normas-tecnicas-e-a-lei",
+   "titulo": "Normas técnicas e a lei: ISO/IEC 27001 e família 27000",
+   "tem_artigo": true
+  },
+  {
+   "n": 134,
+   "chave": "134-cap21-regulamento-de-comunicacao-de-incide",
+   "titulo": "Regulamento de comunicação de incidentes de segurança da ANPD",
+   "tem_artigo": true
+  },
+  {
+   "n": 135,
+   "chave": "135-cap21-resposta-a-incidentes-passo-a-passo",
+   "titulo": "Resposta a incidentes passo a passo e ransomware",
+   "tem_artigo": true
+  },
+  {
+   "n": 136,
+   "chave": "136-cap21-politica-nacional-de-ciberseguranca",
+   "titulo": "Política Nacional de Cibersegurança e o poder público",
+   "tem_artigo": true
+  },
+  {
+   "n": 137,
+   "chave": "137-cap21-sancoes-e-responsabilizacao-e-gestao",
+   "titulo": "Sanções, responsabilização e checklist de plano de resposta",
+   "tem_artigo": true
+  },
+  {
+   "n": 138,
+   "chave": "138-cap22-contexto-e-para-quem-comeca",
+   "titulo": "ECA Digital: contexto e o que ele é e não é",
+   "tem_artigo": true
+  },
+  {
+   "n": 139,
+   "chave": "139-cap22-ambito-de-aplicacao-arts-1o-e-2o",
+   "titulo": "ECA Digital: âmbito de aplicação (arts. 1º e 2º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 140,
+   "chave": "140-cap22-principios-e-deveres-gerais-arts-3o",
+   "titulo": "ECA Digital: princípios e deveres gerais (arts. 3º a 8º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 141,
+   "chave": "141-cap22-idade-verificacao-afericao-e-consent",
+   "titulo": "ECA Digital: verificação de idade e consentimento parental",
+   "tem_artigo": true
+  },
+  {
+   "n": 142,
+   "chave": "142-cap22-informacao-e-supervisao-parental-art",
+   "titulo": "ECA Digital: informação e supervisão parental (arts. 16 a 19)",
+   "tem_artigo": true
+  },
+  {
+   "n": 143,
+   "chave": "143-cap22-violacoes-graves-notificacao-remocao",
+   "titulo": "ECA Digital: violações graves, notificação e remoção (arts. 27 a 33)",
+   "tem_artigo": true
+  },
+  {
+   "n": 144,
+   "chave": "144-cap22-autoridade-modulacao-e-fiscalizacao",
+   "titulo": "ECA Digital: autoridade, modulação e fiscalização (arts. 34 a 40)",
+   "tem_artigo": true
+  },
+  {
+   "n": 145,
+   "chave": "145-cap22-sancoes-art-35-e-destinacao-das-mult",
+   "titulo": "ECA Digital: sanções (art. 35) e destinação das multas",
+   "tem_artigo": true
+  },
+  {
+   "n": 146,
+   "chave": "146-cap23-para-quem-comeca-o-que-e-ia-e-concei",
+   "titulo": "O que é IA e os conceitos normativos da Resolução CNJ 615/2025",
+   "tem_artigo": true
+  },
+  {
+   "n": 147,
+   "chave": "147-cap23-os-problemas-da-ia-vies-transparenci",
+   "titulo": "Problemas da IA: viés, transparência e imputação",
+   "tem_artigo": true
+  },
+  {
+   "n": 148,
+   "chave": "148-cap23-responsabilidade-e-prova",
+   "titulo": "Responsabilidade e prova no uso de IA",
+   "tem_artigo": true
+  },
+  {
+   "n": 149,
+   "chave": "149-cap24-por-que-regular-a-ia-e-o-ai-act-euro",
+   "titulo": "Por que regular a IA? e o AI Act europeu",
+   "tem_artigo": false
+  },
+  {
+   "n": 150,
+   "chave": "150-cap24-outros-modelos-visao-geral-e-o-pl-2",
+   "titulo": "Outros modelos (visão geral) e o PL 2.338/2023 no Brasil",
+   "tem_artigo": false
+  },
+  {
+   "n": 151,
+   "chave": "151-cap24-direito-a-explicacao-e-a-revisao-lgp",
+   "titulo": "Direito à explicação e à revisão (LGPD, art. 20) e vieses",
+   "tem_artigo": true
+  },
+  {
+   "n": 152,
+   "chave": "152-cap24-deepfakes-conceito-e-quadro-juridico",
+   "titulo": "Deepfakes: conceito e quadro jurídico",
+   "tem_artigo": true
+  },
+  {
+   "n": 153,
+   "chave": "153-cap24-7a-quem-responde-na-cadeia-da-ia-lei",
+   "titulo": "7A. Quem responde na cadeia da IA: leitura prática",
+   "tem_artigo": false
+  },
+  {
+   "n": 154,
+   "chave": "154-cap24-mapa-do-regime-brasileiro-dezembro-d",
+   "titulo": "Mapa do regime brasileiro (dezembro de 2026)",
+   "tem_artigo": false
+  },
+  {
+   "n": 155,
+   "chave": "155-cap25-para-quem-comeca-identidade-autentic",
+   "titulo": "Identificação, autenticação e assinatura eletrônica",
+   "tem_artigo": true
+  },
+  {
+   "n": 156,
+   "chave": "156-cap25-a-lei-14-063-2020-objeto-e-ambito",
+   "titulo": "Lei 14.063/2020: objeto e âmbito das assinaturas eletrônicas",
+   "tem_artigo": true
+  },
+  {
+   "n": 157,
+   "chave": "157-cap25-conceitos-do-art-3o-e-os-tres-tipos",
+   "titulo": "Conceitos do art. 3º e os três tipos de assinatura (art. 4º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 158,
+   "chave": "158-cap25-nivel-minimo-exigido-nas-interacoes",
+   "titulo": "Nível mínimo de assinatura nas interações com o ente público (art. 5º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 159,
+   "chave": "159-cap25-outras-regras-da-lei-14-063-2020",
+   "titulo": "Outras regras da Lei 14.063/2020: atas e demais disposições",
+   "tem_artigo": true
+  },
+  {
+   "n": 160,
+   "chave": "160-cap25-icp-brasil-e-mp-2-200-2-2001",
+   "titulo": "ICP-Brasil e a MP 2.200-2/2001",
+   "tem_artigo": true
+  },
+  {
+   "n": 161,
+   "chave": "161-cap25-identidade-digital-e-autenticacao-do",
+   "titulo": "Identidade digital e autenticação do cidadão no gov.br",
+   "tem_artigo": true
+  },
+  {
+   "n": 162,
+   "chave": "162-cap25-documento-eletronico-e-prova",
+   "titulo": "Documento eletrônico e prova no Código Civil",
+   "tem_artigo": true
+  },
+  {
+   "n": 163,
+   "chave": "163-cap25-mapa-do-capitulo-e-jurisprudencia-e",
+   "titulo": "Mapa do capítulo: identidade digital e assinatura eletrônica",
+   "tem_artigo": true
+  },
+  {
+   "n": 164,
+   "chave": "164-cap26-para-quem-comeca-conceitos-tecnicos",
+   "titulo": "Blockchain, chaves e carteiras: conceitos técnicos",
+   "tem_artigo": true
+  },
+  {
+   "n": 165,
+   "chave": "165-cap26-linha-do-tempo-regulatoria-para-loca",
+   "titulo": "Linha do tempo regulatória (para localizar as normas)",
+   "tem_artigo": false
+  },
+  {
+   "n": 166,
+   "chave": "166-cap26-ambito-da-lei-e-a-fronteira-com-a-cv",
+   "titulo": "Marco legal dos ativos virtuais: âmbito e a fronteira com a CVM",
+   "tem_artigo": true
+  },
+  {
+   "n": 167,
+   "chave": "167-cap26-a-prestadora-de-servicos-de-ativos-v",
+   "titulo": "A prestadora de serviços de ativos virtuais (arts. 2º, 5º, 8º e 9º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 168,
+   "chave": "168-cap26-o-regulador-decreto-11-563-2023-e-no",
+   "titulo": "O regulador dos ativos virtuais: Decreto 11.563/2023 e Banco Central",
+   "tem_artigo": true
+  },
+  {
+   "n": 169,
+   "chave": "169-cap26-consequencias-penais-e-de-prevencao",
+   "titulo": "Consequências penais e prevenção à lavagem nos ativos virtuais",
+   "tem_artigo": true
+  },
+  {
+   "n": 170,
+   "chave": "170-cap26-consumidor-dados-e-responsabilidade",
+   "titulo": "Consumidor, dados e responsabilidade e tributação e obrigações acessórias (visão geral)",
+   "tem_artigo": false
+  },
+  {
+   "n": 171,
+   "chave": "171-cap26-apreensao-custodia-e-liquidacao-de-a",
+   "titulo": "Apreensão, custódia e liquidação de ativos virtuais",
+   "tem_artigo": true
+  },
+  {
+   "n": 172,
+   "chave": "172-cap26-mapa-do-capitulo-e-jurisprudencia-e",
+   "titulo": "Mapa do capítulo: criptoativos e blockchain",
+   "tem_artigo": true
+  },
+  {
+   "n": 173,
+   "chave": "173-cap27-metaverso",
+   "titulo": "Metaverso: conceito e questões jurídicas",
+   "tem_artigo": true
+  },
+  {
+   "n": 174,
+   "chave": "174-cap27-nfts",
+   "titulo": "NFTs: conceito e natureza jurídica",
+   "tem_artigo": true
+  },
+  {
+   "n": 175,
+   "chave": "175-cap27-internet-das-coisas-iot",
+   "titulo": "Internet das coisas (IoT) e proteção de dados",
+   "tem_artigo": true
+  },
+  {
+   "n": 176,
+   "chave": "176-cap27-big-data-e-analise-de-dados",
+   "titulo": "Big data, análise de dados e princípios da LGPD sob tensão",
+   "tem_artigo": true
+  },
+  {
+   "n": 177,
+   "chave": "177-cap27-computacao-em-nuvem",
+   "titulo": "Computação em nuvem: modelos de serviço e questões jurídicas",
+   "tem_artigo": true
+  },
+  {
+   "n": 178,
+   "chave": "178-cap27-mapa-do-capitulo-e-atos-infralegais",
+   "titulo": "Mapa do capítulo: tecnologias emergentes",
+   "tem_artigo": true
+  },
+  {
+   "n": 179,
+   "chave": "179-cap28-para-quem-comeca-o-que-mudou-e-a-lei",
+   "titulo": "Processo eletrônico: o que mudou e a Lei 11.419/2006",
+   "tem_artigo": true
+  },
+  {
+   "n": 180,
+   "chave": "180-cap28-cpc-e-atos-processuais-digitais",
+   "titulo": "CPC e atos processuais digitais",
+   "tem_artigo": true
+  },
+  {
+   "n": 181,
+   "chave": "181-cap28-juizo-100-digital-res-cnj-345-2020",
+   "titulo": "Juízo 100% Digital (Resolução CNJ 345/2020)",
+   "tem_artigo": true
+  },
+  {
+   "n": 182,
+   "chave": "182-cap28-audiencias-por-videoconferencia-e-te",
+   "titulo": "Audiências por videoconferência e telepresenciais (Res. CNJ 354/2020)",
+   "tem_artigo": true
+  },
+  {
+   "n": 183,
+   "chave": "183-cap28-portal-de-servicos-djen-domicilio-ju",
+   "titulo": "Portal jus.br, DJEN, Domicílio Judicial Eletrônico e indisponibilidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 184,
+   "chave": "184-cap28-plataformas-do-judiciario-e-estrateg",
+   "titulo": "Plataformas do Judiciário, estratégia e IA na justiça digital",
+   "tem_artigo": true
+  },
+  {
+   "n": 185,
+   "chave": "185-cap28-jurisprudencia-e-atos-de-referencia",
+   "titulo": "Processo eletrônico: jurisprudência e atos de referência",
+   "tem_artigo": true
+  },
+  {
+   "n": 186,
+   "chave": "186-cap29-para-quem-comeca-o-que-e-governo-dig",
+   "titulo": "O que é governo digital e a Lei 14.129/2021",
+   "tem_artigo": true
+  },
+  {
+   "n": 187,
+   "chave": "187-cap29-a-estrategia-de-governo-digital-decr",
+   "titulo": "Estratégia de governo digital: Decretos 12.069/2024 e 12.198/2024",
+   "tem_artigo": true
+  },
+  {
+   "n": 188,
+   "chave": "188-cap29-o-gov-br-e-a-identidade-digital-do-c",
+   "titulo": "O gov.br, a identidade digital e a Lei de Acesso à Informação",
+   "tem_artigo": true
+  },
+  {
+   "n": 189,
+   "chave": "189-cap29-lgpd-e-tratamento-de-dados-pelo-pode",
+   "titulo": "LGPD e tratamento de dados pelo poder público",
+   "tem_artigo": true
+  },
+  {
+   "n": 190,
+   "chave": "190-cap29-contratacoes-publicas-de-tecnologia",
+   "titulo": "Contratações públicas de tecnologia da informação",
+   "tem_artigo": true
+  },
+  {
+   "n": 191,
+   "chave": "191-cap29-responsabilidade-e-controle-o-que-o",
+   "titulo": "Responsabilidade e controle no governo digital: o que ter",
+   "tem_artigo": true
+  },
+  {
+   "n": 192,
+   "chave": "192-cap29-jurisprudencia-e-atos-de-referencia",
+   "titulo": "Governo digital: jurisprudência e atos de referência",
+   "tem_artigo": true
+  },
+  {
+   "n": 193,
+   "chave": "193-cap30-por-que-o-direito-digital-precisa-co",
+   "titulo": "Por que o Direito Digital precisa conhecer a Justiça Eleitoral",
+   "tem_artigo": true
+  },
+  {
+   "n": 194,
+   "chave": "194-cap30-a-propaganda-na-internet-na-lei-das",
+   "titulo": "A propaganda eleitoral na internet na Lei das Eleições",
+   "tem_artigo": true
+  },
+  {
+   "n": 195,
+   "chave": "195-cap30-controle-do-conteudo-remocao-respost",
+   "titulo": "Controle do conteúdo eleitoral: remoção, resposta, suspensão e sanção",
+   "tem_artigo": true
+  },
+  {
+   "n": 196,
+   "chave": "196-cap30-inteligencia-artificial-conteudo-sin",
+   "titulo": "Inteligência artificial, conteúdo sintético e deepfake nas eleições",
+   "tem_artigo": true
+  },
+  {
+   "n": 197,
+   "chave": "197-cap30-desinformacao-honra-e-liberdade-de-e",
+   "titulo": "Desinformação, honra e liberdade de expressão nas eleições",
+   "tem_artigo": true
+  },
+  {
+   "n": 198,
+   "chave": "198-cap30-protecao-de-dados-e-campanha-e-prova",
+   "titulo": "Proteção de dados em campanha e prova digital eleitoral",
+   "tem_artigo": true
+  },
+  {
+   "n": 199,
+   "chave": "199-cap31-por-que-um-capitulo-sobre-trabalho-n",
+   "titulo": "Por que um capítulo sobre trabalho no Direito Digital",
+   "tem_artigo": true
+  },
+  {
+   "n": 200,
+   "chave": "200-cap31-trabalho-a-distancia-e-subordinacao",
+   "titulo": "Trabalho a distância, subordinação telemática e teletrabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 201,
+   "chave": "201-cap31-conectividade-sobreaviso-e-desconexa",
+   "titulo": "Conectividade, sobreaviso e direito à desconexão",
+   "tem_artigo": true
+  },
+  {
+   "n": 202,
+   "chave": "202-cap31-poder-diretivo-monitoramento-e-priva",
+   "titulo": "Poder diretivo, monitoramento e privacidade do empregado",
+   "tem_artigo": true
+  },
+  {
+   "n": 203,
+   "chave": "203-cap31-lgpd-na-relacao-de-emprego",
+   "titulo": "LGPD na relação de emprego: papéis e bases legais",
+   "tem_artigo": true
+  },
+  {
+   "n": 204,
+   "chave": "204-cap31-trabalho-por-plataformas-digitais",
+   "titulo": "Trabalho por plataformas digitais: subordinação ou autonomia",
+   "tem_artigo": true
+  },
+  {
+   "n": 205,
+   "chave": "205-cap31-inteligencia-artificial-e-gestao-de",
+   "titulo": "Inteligência artificial e gestão de pessoas",
+   "tem_artigo": true
+  }
+ ]
+}
