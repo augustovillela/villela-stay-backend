@@ -1,0 +1,6 @@
+# Codigo-fonte sempre em LF (evita conflito falso de fim de linha em merge no Windows)
+*.js text eol=lf
+*.mjs text eol=lf
+*.cjs text eol=lf
+*.css text eol=lf
+*.json text eol=lf
