@@ -1,0 +1,887 @@
+{
+ "total": 147,
+ "aulas": [
+  {
+   "n": 1,
+   "chave": "001-cap01-por-que-estudar-a-historia-de-uma-ma",
+   "titulo": "Por que estudar a história e os três estágios da proteção social",
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "chave": "002-cap01-a-linha-do-tempo-brasileira",
+   "titulo": "A linha do tempo da previdência no Brasil",
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "chave": "003-cap01-reparticao-e-capitalizacao",
+   "titulo": "Repartição e capitalização: como se financiam os benefícios",
+   "tem_artigo": true
+  },
+  {
+   "n": 4,
+   "chave": "004-cap01-por-que-as-reformas-acontecem-e-glos",
+   "titulo": "Por que as reformas previdenciárias acontecem e glossário básico",
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "chave": "005-cap02-o-que-e-a-seguridade-social",
+   "titulo": "O que é a seguridade social (CF, art. 194)",
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "chave": "006-cap02-os-objetivos-do-art-194-paragrafo-un",
+   "titulo": "Os objetivos da seguridade social no art. 194, parágrafo único",
+   "tem_artigo": true
+  },
+  {
+   "n": 7,
+   "chave": "007-cap02-como-a-seguridade-e-financiada-art-1",
+   "titulo": "Como a seguridade social é financiada (CF, art. 195)",
+   "tem_artigo": true
+  },
+  {
+   "n": 8,
+   "chave": "008-cap02-a-previdencia-social-no-art-201",
+   "titulo": "A previdência social no art. 201 da Constituição",
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "chave": "009-cap02-regimes-de-previdencia-e-a-posicao-d",
+   "titulo": "Regimes de previdência e a posição do RGPS",
+   "tem_artigo": true
+  },
+  {
+   "n": 10,
+   "chave": "010-cap02-principios-proprios-da-previdencia-s",
+   "titulo": "Princípios próprios da previdência social",
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "chave": "011-cap02-origem-e-evolucao-resumo",
+   "titulo": "Origem e evolução da previdência: resumo para provas",
+   "tem_artigo": true
+  },
+  {
+   "n": 12,
+   "chave": "012-cap03-as-contribuicoes-do-art-195-e-a-sua",
+   "titulo": "As contribuições do art. 195 e sua natureza",
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "chave": "013-cap03-quem-contribui-e-salario-de-contribu",
+   "titulo": "Quem contribui e o salário de contribuição",
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "chave": "014-cap03-aliquotas",
+   "titulo": "Alíquotas",
+   "tem_artigo": false
+  },
+  {
+   "n": 15,
+   "chave": "015-cap03-arrecadacao-recolhimento-e-retencao",
+   "titulo": "Arrecadação, recolhimento e retenção das contribuições",
+   "tem_artigo": true
+  },
+  {
+   "n": 16,
+   "chave": "016-cap03-imunidade-isencao-e-certidao-negativ",
+   "titulo": "Imunidade, isenção e certidão negativa",
+   "tem_artigo": true
+  },
+  {
+   "n": 17,
+   "chave": "017-cap03-inadimplemento-e-execucao-trabalhist",
+   "titulo": "Inadimplemento das contribuições e execução trabalhista",
+   "tem_artigo": true
+  },
+  {
+   "n": 18,
+   "chave": "018-cap03-responsabilidade-e-decadencia-e-pres",
+   "titulo": "Responsabilidade, decadência e prescrição das contribuições",
+   "tem_artigo": true
+  },
+  {
+   "n": 19,
+   "chave": "019-cap03-crimes-contra-a-previdencia-social",
+   "titulo": "Crimes contra a Previdência Social",
+   "tem_artigo": true
+  },
+  {
+   "n": 20,
+   "chave": "020-cap04-por-que-um-capitulo-so-sobre-fontes",
+   "titulo": "Fontes do direito previdenciário e sua hierarquia",
+   "tem_artigo": true
+  },
+  {
+   "n": 21,
+   "chave": "021-cap04-o-principio-tempus-regit-actum",
+   "titulo": "O princípio tempus regit actum na previdência",
+   "tem_artigo": true
+  },
+  {
+   "n": 22,
+   "chave": "022-cap04-direito-adquirido-expectativa-de-dir",
+   "titulo": "Direito adquirido, expectativa de direito e regras de transição",
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "chave": "023-cap04-marcos-temporais-classicos",
+   "titulo": "Marcos temporais clássicos do direito previdenciário",
+   "tem_artigo": true
+  },
+  {
+   "n": 24,
+   "chave": "024-cap04-roteiro-de-cinco-passos-para-qualque",
+   "titulo": "Roteiro de cinco passos para resolver qualquer caso previdenciário",
+   "tem_artigo": true
+  },
+  {
+   "n": 25,
+   "chave": "025-cap05-filiacao-e-inscricao",
+   "titulo": "Filiação e inscrição no RGPS",
+   "tem_artigo": true
+  },
+  {
+   "n": 26,
+   "chave": "026-cap05-segurados-obrigatorios",
+   "titulo": "Segurados obrigatórios do RGPS (Lei 8.213, art. 11)",
+   "tem_artigo": true
+  },
+  {
+   "n": 27,
+   "chave": "027-cap05-mapa-das-categorias-e-o-segurado-esp",
+   "titulo": "Mapa das categorias de segurados e o segurado especial",
+   "tem_artigo": true
+  },
+  {
+   "n": 28,
+   "chave": "028-cap05-o-segurado-facultativo",
+   "titulo": "O segurado facultativo (Lei 8.213, art. 13)",
+   "tem_artigo": true
+  },
+  {
+   "n": 29,
+   "chave": "029-cap05-dependentes",
+   "titulo": "Dependentes do segurado do RGPS",
+   "tem_artigo": true
+  },
+  {
+   "n": 30,
+   "chave": "030-cap05-o-cnis-e-a-prova-da-filiacao",
+   "titulo": "O CNIS e a prova da filiação",
+   "tem_artigo": true
+  },
+  {
+   "n": 31,
+   "chave": "031-cap06-tres-exigencias-que-nao-se-confundem",
+   "titulo": "Qualidade de segurado, carência e período de graça",
+   "tem_artigo": true
+  },
+  {
+   "n": 32,
+   "chave": "032-cap06-carencia-conceito-e-o-quadro-de-care",
+   "titulo": "Carência: conceito e quadro de carências",
+   "tem_artigo": true
+  },
+  {
+   "n": 33,
+   "chave": "033-cap06-prestacoes-que-independem-de-carenci",
+   "titulo": "Prestações que independem de carência (art. 26)",
+   "tem_artigo": true
+  },
+  {
+   "n": 34,
+   "chave": "034-cap06-computo-da-carencia-e-nova-filiacao",
+   "titulo": "Cômputo da carência e nova filiação (art. 27)",
+   "tem_artigo": true
+  },
+  {
+   "n": 35,
+   "chave": "035-cap06-prova-do-tempo-e-dos-vinculos",
+   "titulo": "Prova do tempo e dos vínculos previdenciários",
+   "tem_artigo": true
+  },
+  {
+   "n": 36,
+   "chave": "036-cap07-o-mapa-antes-dos-casos",
+   "titulo": "Mapa dos segurados antes dos casos práticos",
+   "tem_artigo": true
+  },
+  {
+   "n": 37,
+   "chave": "037-cap07-empregado-o-caso-mais-simples-e-suas",
+   "titulo": "Empregado e empregado doméstico no RGPS",
+   "tem_artigo": true
+  },
+  {
+   "n": 38,
+   "chave": "038-cap07-trabalhador-avulso-e-contribuinte-in",
+   "titulo": "Trabalhador avulso e contribuinte individual",
+   "tem_artigo": true
+  },
+  {
+   "n": 39,
+   "chave": "039-cap07-mei-e-a-fronteira-com-o-empregado-e",
+   "titulo": "MEI, empregado e segurado facultativo: as fronteiras",
+   "tem_artigo": true
+  },
+  {
+   "n": 40,
+   "chave": "040-cap07-atividade-concomitante",
+   "titulo": "Atividade concomitante no RGPS",
+   "tem_artigo": true
+  },
+  {
+   "n": 41,
+   "chave": "041-cap07-o-servidor-de-regime-proprio-com-ati",
+   "titulo": "O servidor de regime próprio com atividade privada",
+   "tem_artigo": true
+  },
+  {
+   "n": 42,
+   "chave": "042-cap08-tempo-de-servico-tempo-de-contribuic",
+   "titulo": "Tempo de serviço, tempo de contribuição e carência",
+   "tem_artigo": true
+  },
+  {
+   "n": 43,
+   "chave": "043-cap08-como-se-prova-o-tempo-a-escada-da-pr",
+   "titulo": "Como se prova o tempo de contribuição: a escada da prova",
+   "tem_artigo": true
+  },
+  {
+   "n": 44,
+   "chave": "044-cap08-tempo-rural",
+   "titulo": "Tempo rural na previdência",
+   "tem_artigo": true
+  },
+  {
+   "n": 45,
+   "chave": "045-cap08-tempo-especial-o-ponto-de-contato-co",
+   "titulo": "Tempo especial e o tempo de contribuição",
+   "tem_artigo": true
+  },
+  {
+   "n": 46,
+   "chave": "046-cap08-aposentadoria-da-pessoa-com-deficien",
+   "titulo": "Aposentadoria da pessoa com deficiência",
+   "tem_artigo": true
+  },
+  {
+   "n": 47,
+   "chave": "047-cap08-o-controle-do-tribunal-de-contas-sob",
+   "titulo": "Controle do Tribunal de Contas sobre a aposentadoria do servidor",
+   "tem_artigo": true
+  },
+  {
+   "n": 48,
+   "chave": "048-cap09-conceito-e-fundamento",
+   "titulo": "Aposentadoria especial: conceito e fundamento",
+   "tem_artigo": true
+  },
+  {
+   "n": 49,
+   "chave": "049-cap09-os-tres-caminhos-do-tempo-especial-e",
+   "titulo": "Os três caminhos do tempo especial e a lei de cada período",
+   "tem_artigo": true
+  },
+  {
+   "n": 50,
+   "chave": "050-cap09-a-prova-ltcat-ppp-e-outros-documento",
+   "titulo": "Prova do tempo especial: LTCAT, PPP e outros documentos",
+   "tem_artigo": true
+  },
+  {
+   "n": 51,
+   "chave": "051-cap09-o-epi-quando-afasta-e-quando-nao-afa",
+   "titulo": "O EPI na aposentadoria especial: quando afasta e quando não afasta",
+   "tem_artigo": true
+  },
+  {
+   "n": 52,
+   "chave": "052-cap09-o-ruido-em-profundidade",
+   "titulo": "O ruído como agente nocivo: limites e jurisprudência",
+   "tem_artigo": true
+  },
+  {
+   "n": 53,
+   "chave": "053-cap09-o-vigilante-e-outras-atividades-por",
+   "titulo": "Vigilante e outras atividades reconhecidas por categoria",
+   "tem_artigo": true
+  },
+  {
+   "n": 54,
+   "chave": "054-cap09-conversao-de-tempo-especial-em-comum",
+   "titulo": "Conversão de tempo especial em comum",
+   "tem_artigo": true
+  },
+  {
+   "n": 55,
+   "chave": "055-cap09-aposentadoria-especial-requisitos-e",
+   "titulo": "Aposentadoria especial: requisitos e regras de transição",
+   "tem_artigo": true
+  },
+  {
+   "n": 56,
+   "chave": "056-cap09-passo-a-passo-como-analisar-um-ppp",
+   "titulo": "Como analisar um PPP passo a passo",
+   "tem_artigo": true
+  },
+  {
+   "n": 57,
+   "chave": "057-cap10-quatro-perguntas-nesta-ordem-e-salar",
+   "titulo": "Salário de contribuição, PBC e as quatro perguntas do cálculo",
+   "tem_artigo": true
+  },
+  {
+   "n": 58,
+   "chave": "058-cap10-o-salario-de-beneficio",
+   "titulo": "O salário de benefício: regra antiga e regra atual",
+   "tem_artigo": true
+  },
+  {
+   "n": 59,
+   "chave": "059-cap10-do-salario-de-beneficio-a-renda-mens",
+   "titulo": "Do salário de benefício à renda mensal inicial (RMI)",
+   "tem_artigo": true
+  },
+  {
+   "n": 60,
+   "chave": "060-cap10-o-fator-previdenciario-e-reajuste",
+   "titulo": "O fator previdenciário e o reajuste dos benefícios",
+   "tem_artigo": true
+  },
+  {
+   "n": 61,
+   "chave": "061-cap10-acumulacao-de-beneficios",
+   "titulo": "Acumulação de benefícios (Lei 8.213, art. 124)",
+   "tem_artigo": true
+  },
+  {
+   "n": 62,
+   "chave": "062-cap10-revisoes",
+   "titulo": "Revisões",
+   "tem_artigo": false
+  },
+  {
+   "n": 63,
+   "chave": "063-cap11-as-quatro-perguntas-na-ordem-e-tabel",
+   "titulo": "Quatro perguntas e a tabela de coeficientes (60% + 2 pontos)",
+   "tem_artigo": true
+  },
+  {
+   "n": 64,
+   "chave": "064-cap11-as-15-simulacoes",
+   "titulo": "Quinze simulações de cálculo de aposentadoria",
+   "tem_artigo": true
+  },
+  {
+   "n": 65,
+   "chave": "065-cap11-erros-mais-comuns-e-planilha-modelo",
+   "titulo": "Erros mais comuns no cálculo e planilha-modelo",
+   "tem_artigo": true
+  },
+  {
+   "n": 66,
+   "chave": "066-cap11-11-5-a-roteiro-de-revisao-antes-de-f",
+   "titulo": "Roteiro de revisão antes de fechar o cálculo",
+   "tem_artigo": true
+  },
+  {
+   "n": 67,
+   "chave": "067-cap12-o-marco-de-13-11-2019-e-o-direito-ad",
+   "titulo": "O marco de 13/11/2019 e o direito adquirido",
+   "tem_artigo": true
+  },
+  {
+   "n": 68,
+   "chave": "068-cap12-a-regra-permanente-aposentadoria-pro",
+   "titulo": "A regra permanente: aposentadoria programada",
+   "tem_artigo": true
+  },
+  {
+   "n": 69,
+   "chave": "069-cap12-as-regras-de-transicao-para-quem-era",
+   "titulo": "As regras de transição para quem era filiado até 13/11/2019",
+   "tem_artigo": true
+  },
+  {
+   "n": 70,
+   "chave": "070-cap12-trabalhador-rural-professor-e-hibrid",
+   "titulo": "Aposentadoria do trabalhador rural, do professor e híbrida",
+   "tem_artigo": true
+  },
+  {
+   "n": 71,
+   "chave": "071-cap12-a-aposentadoria-especial",
+   "titulo": "A aposentadoria especial após a reforma",
+   "tem_artigo": true
+  },
+  {
+   "n": 72,
+   "chave": "072-cap12-a-aposentadoria-da-pessoa-com-defici",
+   "titulo": "A aposentadoria da pessoa com deficiência pós-reforma",
+   "tem_artigo": true
+  },
+  {
+   "n": 73,
+   "chave": "073-cap12-qual-coeficiente-acompanha-cada-regr",
+   "titulo": "Qual coeficiente acompanha cada regra de aposentadoria",
+   "tem_artigo": true
+  },
+  {
+   "n": 74,
+   "chave": "074-cap12-a-perda-da-qualidade-de-segurado-e-b",
+   "titulo": "Perda da qualidade de segurado e roteiro de decisão",
+   "tem_artigo": true
+  },
+  {
+   "n": 75,
+   "chave": "075-cap13-a-logica-das-transicoes-e-tabela-de",
+   "titulo": "A lógica das transições e a tabela de pontos (art. 15)",
+   "tem_artigo": true
+  },
+  {
+   "n": 76,
+   "chave": "076-cap13-tabela-da-idade-minima-progressiva-a",
+   "titulo": "Tabela da idade mínima progressiva ano a ano (art. 16)",
+   "tem_artigo": true
+  },
+  {
+   "n": 77,
+   "chave": "077-cap13-os-pedagios-em-tabela-comparativa",
+   "titulo": "Pedágios de 50% e de 100% em tabela comparativa",
+   "tem_artigo": true
+  },
+  {
+   "n": 78,
+   "chave": "078-cap13-atividade-especial-regra-permanente",
+   "titulo": "Atividade especial e pessoa com deficiência: permanente e transição",
+   "tem_artigo": true
+  },
+  {
+   "n": 79,
+   "chave": "079-cap13-casos-resolvidos-com-calculos-numero",
+   "titulo": "Casos resolvidos com cálculos de aposentadoria (valores hipotéticos)",
+   "tem_artigo": true
+  },
+  {
+   "n": 80,
+   "chave": "080-cap13-comparacao-servidor-federal-e-regime",
+   "titulo": "Comparação entre o servidor federal e o regime geral",
+   "tem_artigo": true
+  },
+  {
+   "n": 81,
+   "chave": "081-cap14-dois-nomes-para-os-mesmos-beneficios",
+   "titulo": "Auxílio-doença e aposentadoria por invalidez: os dois nomes",
+   "tem_artigo": true
+  },
+  {
+   "n": 82,
+   "chave": "082-cap14-o-auxilio-por-incapacidade-temporari",
+   "titulo": "O auxílio por incapacidade temporária",
+   "tem_artigo": true
+  },
+  {
+   "n": 83,
+   "chave": "083-cap14-a-aposentadoria-por-incapacidade-per",
+   "titulo": "A aposentadoria por incapacidade permanente",
+   "tem_artigo": true
+  },
+  {
+   "n": 84,
+   "chave": "084-cap14-o-auxilio-acidente-e-reabilitacao-pr",
+   "titulo": "Auxílio-acidente e reabilitação profissional",
+   "tem_artigo": true
+  },
+  {
+   "n": 85,
+   "chave": "085-cap14-o-acidente-do-trabalho-conceito-espe",
+   "titulo": "Acidente do trabalho: conceito, espécies e equiparações",
+   "tem_artigo": true
+  },
+  {
+   "n": 86,
+   "chave": "086-cap14-a-estabilidade-acidentaria-art-118",
+   "titulo": "Estabilidade acidentária (art. 118 da Lei 8.213)",
+   "tem_artigo": true
+  },
+  {
+   "n": 87,
+   "chave": "087-cap15-quem-sao-os-dependentes-lei-8-213-ar",
+   "titulo": "Quem são os dependentes (Lei 8.213, art. 16)",
+   "tem_artigo": true
+  },
+  {
+   "n": 88,
+   "chave": "088-cap15-a-pensao-por-morte-requisitos-e-inic",
+   "titulo": "Pensão por morte: requisitos, início, perda do direito e habilitação",
+   "tem_artigo": true
+  },
+  {
+   "n": 89,
+   "chave": "089-cap15-o-valor-da-pensao-o-art-75-esta-supe",
+   "titulo": "O valor da pensão por morte: o art. 75 está superado",
+   "tem_artigo": true
+  },
+  {
+   "n": 90,
+   "chave": "090-cap15-duracao-da-pensao-lei-8-213-art-77-2",
+   "titulo": "Duração da pensão (Lei 8.213, art. 77, § 2º)",
+   "tem_artigo": false
+  },
+  {
+   "n": 91,
+   "chave": "091-cap15-ex-conjuge-acumulacao-de-pensoes-e-a",
+   "titulo": "Ex-cônjuge, acumulação de pensões e com outros benefícios",
+   "tem_artigo": true
+  },
+  {
+   "n": 92,
+   "chave": "092-cap15-o-auxilio-reclusao",
+   "titulo": "O auxílio-reclusão",
+   "tem_artigo": false
+  },
+  {
+   "n": 93,
+   "chave": "093-cap16-tres-prestacoes-tres-logicas-e-salar",
+   "titulo": "Salário-maternidade e as três lógicas das prestações com empregador",
+   "tem_artigo": true
+  },
+  {
+   "n": 94,
+   "chave": "094-cap16-salario-paternidade-lei-15-371-2026",
+   "titulo": "Salário-paternidade (Lei 15.371/2026)",
+   "tem_artigo": true
+  },
+  {
+   "n": 95,
+   "chave": "095-cap16-salario-familia",
+   "titulo": "Salário-família",
+   "tem_artigo": false
+  },
+  {
+   "n": 96,
+   "chave": "096-cap16-seguro-desemprego",
+   "titulo": "Seguro-desemprego: natureza e base constitucional",
+   "tem_artigo": true
+  },
+  {
+   "n": 97,
+   "chave": "097-cap16-salario-familia-salario-educacao-pis",
+   "titulo": "Salário-família, salário-educação, PIS/Pasep e seguro-desemprego",
+   "tem_artigo": true
+  },
+  {
+   "n": 98,
+   "chave": "098-cap17-como-ler-o-sistema-as-quatro-pergunt",
+   "titulo": "As quatro perguntas para ler o sistema e o rol do art. 18",
+   "tem_artigo": true
+  },
+  {
+   "n": 99,
+   "chave": "099-cap17-tabela-mestre-das-prestacoes",
+   "titulo": "Tabela mestre das prestações do RGPS",
+   "tem_artigo": true
+  },
+  {
+   "n": 100,
+   "chave": "100-cap17-quem-se-filiou-antes-de-13-11-2019-a",
+   "titulo": "Transições para quem se filiou antes de 13/11/2019: tabela",
+   "tem_artigo": true
+  },
+  {
+   "n": 101,
+   "chave": "101-cap17-carencia-o-filtro-de-decisao-e-como",
+   "titulo": "Carência como filtro de decisão e como se calcula o valor",
+   "tem_artigo": true
+  },
+  {
+   "n": 102,
+   "chave": "102-cap17-pagamento-decadencia-e-prescricao-e",
+   "titulo": "Pagamento, decadência e prescrição e serviços",
+   "tem_artigo": false
+  },
+  {
+   "n": 103,
+   "chave": "103-cap17-beneficios-extintos-ou-fechados-e-co",
+   "titulo": "Benefícios extintos ou fechados e comparação com outros regimes",
+   "tem_artigo": true
+  },
+  {
+   "n": 104,
+   "chave": "104-cap17-dispositivos-centrais-sintese-do-tex",
+   "titulo": "Dispositivos centrais da Lei 8.213/1991: síntese",
+   "tem_artigo": true
+  },
+  {
+   "n": 105,
+   "chave": "105-cap18-a-assistencia-social-na-constituicao",
+   "titulo": "A assistência social na Constituição e a LOAS: conceito e princípios",
+   "tem_artigo": true
+  },
+  {
+   "n": 106,
+   "chave": "106-cap18-organizacao-suas-protecao-basica-e-e",
+   "titulo": "Organização: Suas, proteção básica e especial e o benefício de prestação continuada (BPC)",
+   "tem_artigo": false
+  },
+  {
+   "n": 107,
+   "chave": "107-cap18-revisao-suspensao-cessacao-e-retomad",
+   "titulo": "BPC: revisão, suspensão, cessação e retomada",
+   "tem_artigo": true
+  },
+  {
+   "n": 108,
+   "chave": "108-cap18-auxilio-inclusao-loas-arts-26-a-a-26",
+   "titulo": "Auxílio-inclusão (LOAS, arts. 26-A a 26-H)",
+   "tem_artigo": true
+  },
+  {
+   "n": 109,
+   "chave": "109-cap18-competencia-e-processo-e-dispositivo",
+   "titulo": "BPC: competência, processo e dispositivos centrais",
+   "tem_artigo": true
+  },
+  {
+   "n": 110,
+   "chave": "110-cap19-o-regime-proprio-na-constituicao-art",
+   "titulo": "O regime próprio de previdência na Constituição (art. 40)",
+   "tem_artigo": true
+  },
+  {
+   "n": 111,
+   "chave": "111-cap19-aposentadoria-do-servidor-federal-de",
+   "titulo": "Aposentadoria do servidor federal depois da EC 103/2019",
+   "tem_artigo": true
+  },
+  {
+   "n": 112,
+   "chave": "112-cap19-lei-9-717-1998-normas-gerais-dos-rpp",
+   "titulo": "Lei 9.717/1998: normas gerais dos regimes próprios",
+   "tem_artigo": true
+  },
+  {
+   "n": 113,
+   "chave": "113-cap19-militares-da-uniao",
+   "titulo": "Militares da União: inatividade e proteção social",
+   "tem_artigo": true
+  },
+  {
+   "n": 114,
+   "chave": "114-cap19-rpps-e-rgps-lado-a-lado-e-previdenci",
+   "titulo": "RPPS e RGPS lado a lado e previdência complementar",
+   "tem_artigo": true
+  },
+  {
+   "n": 115,
+   "chave": "115-cap19-dispositivos-centrais-sintese-do-tex",
+   "titulo": "Dispositivos centrais do regime próprio: síntese do art. 40",
+   "tem_artigo": true
+  },
+  {
+   "n": 116,
+   "chave": "116-cap20-base-constitucional-e-fontes-normati",
+   "titulo": "Previdência complementar: base constitucional e fontes normativas",
+   "tem_artigo": true
+  },
+  {
+   "n": 117,
+   "chave": "117-cap20-quem-faz-o-que-estado-regulacao-e-fi",
+   "titulo": "Previdência complementar: Estado, regulação e fiscalização",
+   "tem_artigo": true
+  },
+  {
+   "n": 118,
+   "chave": "118-cap20-entidades-fechadas-efpc",
+   "titulo": "Entidades fechadas de previdência complementar (EFPC)",
+   "tem_artigo": true
+  },
+  {
+   "n": 119,
+   "chave": "119-cap20-entidades-abertas-eapc",
+   "titulo": "Entidades abertas de previdência complementar (EAPC)",
+   "tem_artigo": true
+  },
+  {
+   "n": 120,
+   "chave": "120-cap20-planos-de-beneficios",
+   "titulo": "Planos de benefícios: benefício definido e contribuição definida",
+   "tem_artigo": true
+  },
+  {
+   "n": 121,
+   "chave": "121-cap20-institutos-obrigatorios-lc-109-arts",
+   "titulo": "Institutos obrigatórios dos planos (LC 109, arts. 14 a 17)",
+   "tem_artigo": true
+  },
+  {
+   "n": 122,
+   "chave": "122-cap20-tributacao-lei-11-053-2004",
+   "titulo": "Tributação da previdência complementar (Lei 11.053/2004)",
+   "tem_artigo": true
+  },
+  {
+   "n": 123,
+   "chave": "123-cap20-previdencia-complementar-do-servidor",
+   "titulo": "Previdência complementar do servidor federal (Lei 12.618/2012)",
+   "tem_artigo": true
+  },
+  {
+   "n": 124,
+   "chave": "124-cap20-lc-108-2001-patrocinador-publico-e-r",
+   "titulo": "LC 108/2001: patrocinador público, intervenção e liquidação",
+   "tem_artigo": true
+  },
+  {
+   "n": 125,
+   "chave": "125-cap20-contrato-de-trabalho-prescricao-e-co",
+   "titulo": "Previdência complementar: contrato de trabalho e competência",
+   "tem_artigo": true
+  },
+  {
+   "n": 126,
+   "chave": "126-cap21-visao-geral-as-fases-do-processo",
+   "titulo": "Processo administrativo previdenciário: as fases",
+   "tem_artigo": true
+  },
+  {
+   "n": 127,
+   "chave": "127-cap21-o-requerimento-e-a-carta-de-exigenci",
+   "titulo": "O requerimento e a carta de exigência",
+   "tem_artigo": true
+  },
+  {
+   "n": 128,
+   "chave": "128-cap21-reafirmacao-da-der-e-opcao-pelo-melh",
+   "titulo": "Reafirmação da DER e opção pelo melhor benefício",
+   "tem_artigo": false
+  },
+  {
+   "n": 129,
+   "chave": "129-cap21-recurso-administrativo-o-conselho-de",
+   "titulo": "Recurso administrativo ao Conselho de Recursos da Previdência",
+   "tem_artigo": true
+  },
+  {
+   "n": 130,
+   "chave": "130-cap21-decadencia-e-prescricao-os-tres-relo",
+   "titulo": "Decadência e prescrição: os três relógios",
+   "tem_artigo": false
+  },
+  {
+   "n": 131,
+   "chave": "131-cap21-descontos-e-devolucao-de-valores-rec",
+   "titulo": "Descontos e devolução de valores recebidos indevidamente",
+   "tem_artigo": false
+  },
+  {
+   "n": 132,
+   "chave": "132-cap21-acumulacao-de-beneficios-e-abono-anu",
+   "titulo": "Acumulação de benefícios, abono anual e pagamento (art. 109)",
+   "tem_artigo": true
+  },
+  {
+   "n": 133,
+   "chave": "133-cap21-principios-do-processo-administrativ",
+   "titulo": "Princípios do processo administrativo (Lei 9.784/1999)",
+   "tem_artigo": true
+  },
+  {
+   "n": 134,
+   "chave": "134-cap22-competencia-onde-a-acao-previdenciar",
+   "titulo": "Competência: onde corre a ação previdenciária",
+   "tem_artigo": true
+  },
+  {
+   "n": 135,
+   "chave": "135-cap22-o-juizado-especial-federal-lei-10-25",
+   "titulo": "O Juizado Especial Federal (Lei 10.259/2001)",
+   "tem_artigo": true
+  },
+  {
+   "n": 136,
+   "chave": "136-cap22-interesse-de-agir-o-requerimento-pre",
+   "titulo": "Interesse de agir: o requerimento prévio no INSS",
+   "tem_artigo": true
+  },
+  {
+   "n": 137,
+   "chave": "137-cap22-prova-pericia-e-honorarios-periciais",
+   "titulo": "Prova pericial e honorários periciais nas ações previdenciárias",
+   "tem_artigo": true
+  },
+  {
+   "n": 138,
+   "chave": "138-cap22-a-sentenca-e-a-execucao",
+   "titulo": "A sentença e a execução nas ações previdenciárias",
+   "tem_artigo": true
+  },
+  {
+   "n": 139,
+   "chave": "139-cap22-a-atuacao-da-defensoria-publica-da-u",
+   "titulo": "A atuação da Defensoria Pública da União (DPU)",
+   "tem_artigo": true
+  },
+  {
+   "n": 140,
+   "chave": "140-cap22-a-fazenda-publica-em-juizo-pontos-de",
+   "titulo": "A Fazenda Pública em juízo nas ações previdenciárias",
+   "tem_artigo": true
+  },
+  {
+   "n": 141,
+   "chave": "141-cap23-como-se-forma-a-jurisprudencia-previ",
+   "titulo": "Como se forma a jurisprudência previdenciária",
+   "tem_artigo": false
+  },
+  {
+   "n": 142,
+   "chave": "142-cap23-desaposentacao-tema-503-do-stf",
+   "titulo": "Desaposentação: Tema 503 do STF",
+   "tem_artigo": false
+  },
+  {
+   "n": 143,
+   "chave": "143-cap23-revisao-da-vida-toda-tema-1-102-do-s",
+   "titulo": "Revisão da vida toda: Tema 1.102 do STF",
+   "tem_artigo": false
+  },
+  {
+   "n": 144,
+   "chave": "144-cap23-reafirmacao-da-der-tema-995-do-stj-e",
+   "titulo": "Reafirmação da DER: Tema 995 do STJ e devolução de valores: Tema 692 do STJ",
+   "tem_artigo": false
+  },
+  {
+   "n": 145,
+   "chave": "145-cap23-decadencia-e-a-adi-6096-re-626-489-e",
+   "titulo": "Decadência e a ADI 6096; RE 626.489 e atividade especial: EPI, ruído e outras teses",
+   "tem_artigo": false
+  },
+  {
+   "n": 146,
+   "chave": "146-cap23-bpc-e-miserabilidade",
+   "titulo": "BPC e miserabilidade",
+   "tem_artigo": false
+  },
+  {
+   "n": 147,
+   "chave": "147-cap23-consectarios-correcao-juros-e-honora",
+   "titulo": "Consectários nas ações previdenciárias: correção, juros e honorários",
+   "tem_artigo": true
+  }
+ ]
+}
