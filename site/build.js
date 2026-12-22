@@ -16455,6 +16455,21 @@ if (fs.existsSync(GASTRO_ILLUSTRATIONS_DIR)) {
 }
 GASTRO_PATHS.unshift('/gastronomia-villela-table/');
 }
+// Páginas antigas da série retirada: o servidor mantém arquivos de deploys anteriores, então cada
+// endereço antigo recebe um aviso curto (sem indexação) que leva de volta ao blog.
+else {
+  const GASTRO_RETIRADO = '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex,follow"><meta http-equiv="refresh" content="0;url=/blog.html"><title>Conteúdo retirado | Villela Stay</title><link rel="canonical" href="https://villelastay.com.br/blog.html"></head><body><p>Este conteúdo foi retirado do site. <a href="/blog.html">Ir para o blog</a>.</p></body></html>';
+  const gastroGradeAntiga = JSON.parse(fs.readFileSync(path.join(__dirname, 'content', 'gastronomia-villela-table', 'grade.json'), 'utf8'));
+  const gastroAulasAntigas = fs.readdirSync(path.join(__dirname, 'content', 'gastronomia-villela-table', 'aulas')).filter(n => n.endsWith('.html') && n !== 'index.html');
+  const gastroAlvos = ['blog/formacao-completa-gastronomia-villela-table.html', 'en/blog/formacao-completa-gastronomia-villela-table.html', 'es/blog/formacao-completa-gastronomia-villela-table.html', 'gastronomia-villela-table/index.html']
+    .concat(gastroGradeAntiga.volumes.map(v => `gastronomia-villela-table/${v.slug}/index.html`))
+    .concat(gastroAulasAntigas.map(n => `gastronomia-villela-table/${n}`));
+  for (const alvo of gastroAlvos) {
+    const destino = path.join(DIST, alvo);
+    fs.mkdirSync(path.dirname(destino), { recursive: true });
+    fs.writeFileSync(destino, GASTRO_RETIRADO);
+  }
+}
 
 // ------------------------- sitemap.xml e robots.txt -------------------------
 const hoje = new Date().toISOString().slice(0, 10);
