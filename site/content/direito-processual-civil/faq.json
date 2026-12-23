@@ -1,1 +1,2032 @@
-{}
+{
+ "002-cap01-das-origens-ao-processo-medieval": [
+  [
+   "Quais eram os três sistemas do processo romano?",
+   "A tradição romanista divide o processo romano em legis actiones, processo formulário e cognitio extra ordinem. Eles se sucedem e se sobrepõem ao longo do tempo."
+  ],
+  [
+   "O que foi o processo romano-canônico?",
+   "Foi o processo da Baixa Idade Média, nascido do contato entre o direito romano redescoberto e o direito da Igreja. Era escrito, formal e dividido em muitas etapas, com prazos e recursos numerosos."
+  ]
+ ],
+ "003-cap01-a-ciencia-processual-moderna": [
+  [
+   "Como o processo era visto antes de se tornar uma ciência própria?",
+   "Até o século XIX, o processo era visto como um apêndice do direito material, isto é, um conjunto de formas para fazer valer direitos que já existiam. A mudança veio por etapas, a partir da discussão sobre o significado da actio romana."
+  ],
+  [
+   "Qual a importância da obra de Oskar von Bülow para o direito processual?",
+   "A obra de Bülow, de 1868, é o marco convencional da autonomia científica do processo. Ele descreveu o processo como uma relação jurídica própria, entre autor, réu e juiz, com pressupostos distintos dos requisitos do direito material."
+  ]
+ ],
+ "006-cap01-a-constituicao-de-1988-e-a-constituc": [
+  [
+   "O que significa dizer que a Constituição de 1988 criou um modelo constitucional de processo?",
+   "Significa que a Constituição reuniu garantias que orientam todo o processo, como a inafastabilidade da jurisdição, o juiz natural, o devido processo legal, o contraditório e a ampla defesa, a publicidade e a razoável duração do processo. A partir daí, o Código anterior passou a ser lido conforme a Constituição."
+  ],
+  [
+   "Quando o CPC atual foi criado e quando passou a valer?",
+   "O Código foi instituído pela Lei 13.105, sancionada em 16 de março de 2015, e entrou em vigor em 18 de março de 2016, um ano após a publicação. Ele nasceu de uma comissão de juristas instituída no Senado Federal e presidida por Luiz Fux."
+  ]
+ ],
+ "007-cap01-a-transicao-entre-codigos-a-historia": [
+  [
+   "Uma lei processual nova vale para processos que já estão em andamento?",
+   "Sim. Segundo o art. 14 do CPC, a norma processual não retroage e se aplica de imediato aos processos em curso, respeitando os atos já praticados e as situações consolidadas."
+  ],
+  [
+   "O que significa o sistema do isolamento dos atos processuais?",
+   "Significa que cada ato é regido pela lei vigente quando foi praticado, e a lei nova alcança apenas os atos futuros do mesmo processo. Para recursos, o post informa que o cabimento e a admissibilidade seguem a lei vigente na data da publicação da decisão recorrida."
+  ]
+ ],
+ "008-cap02-caso-de-abertura-e-conceito-ramo-e-f": [
+  [
+   "O juiz pode reconhecer a prescrição por conta própria, sem ouvir as partes?",
+   "A lei permite que o juiz reconheça a prescrição sem provocação, mas isso não o dispensa de ouvir as partes antes de decidir. No caso do post, o juiz abriu prazo e o autor mostrou que houve interrupção do prazo. A ideia central é que poder de ofício não é poder de surpreender."
+  ],
+  [
+   "Qual é a diferença entre processo e procedimento?",
+   "Processo é o método, o conjunto de atos pelo qual a jurisdição se exerce, em contraditório. Procedimento é a forma e a sequência desses atos, que pode ser comum ou especial."
+  ]
+ ],
+ "009-cap02-principios-constitucionais-do-proces": [
+  [
+   "O que significa dizer que o contraditório hoje é um direito de influência?",
+   "Significa que a parte tem direito de participar da formação da decisão, e não apenas de ser informada e reagir. O juiz tem o dever de considerar os argumentos relevantes que ela apresenta, e por isso se veda a decisão surpresa."
+  ],
+  [
+   "É preciso esgotar a via administrativa antes de ir ao Judiciário?",
+   "Em regra, não. Segundo o post, a Constituição abre exceção apenas para a justiça desportiva. No caso previdenciário, o STF exige requerimento prévio ao INSS, o que é exigência de interesse de agir e não de esgotamento da via administrativa. Cada caso depende dos fatos."
+  ]
+ ],
+ "011-cap02-as-normas-fundamentais-do-cpc-arts-1": [
+  [
+   "As normas fundamentais do CPC estão todas nos artigos 1º a 12?",
+   "Não. Esses artigos abrem o Código, mas o rol não é exaustivo: há normas fundamentais também na Constituição e em outros pontos do Código, como o autorregramento da vontade e a coerência da jurisprudência."
+  ],
+  [
+   "O que significa a boa-fé objetiva no processo?",
+   "É uma norma de conduta que independe de intenção e vale para partes, advogados, terceiros, auxiliares e até para o juiz. Dela decorrem, por exemplo, a vedação do comportamento contraditório e a repressão ao abuso do direito processual."
+  ]
+ ],
+ "012-cap02-aplicacao-da-lei-processual-espaco-t": [
+  [
+   "Uma nova lei processual atinge os processos que já estão em andamento?",
+   "Sim. A norma processual não retroage, mas se aplica imediatamente aos processos em curso, respeitados os atos já praticados e as situações jurídicas consolidadas sob a lei antiga. O CPC adota o sistema do isolamento dos atos processuais."
+  ],
+  [
+   "Qual a diferença entre aplicação subsidiária e supletiva do CPC a outros processos?",
+   "A aplicação subsidiária preenche uma lacuna total, quando não há norma sobre o assunto. A supletiva complementa uma disciplina que existe, mas é incompleta. No processo do trabalho, o CPC só entra se houver omissão e compatibilidade com os princípios do processo laboral."
+  ]
+ ],
+ "014-cap02-pontos-de-prova-e-armadilhas": [
+  [
+   "A União e os Estados podem legislar privativamente sobre processo civil?",
+   "Não. Segundo o post, a competência privativa para legislar sobre processo civil é da União, e aos Estados cabe, de forma concorrente, legislar sobre procedimentos em matéria processual."
+  ],
+  [
+   "O juiz pode decidir de ofício sem ouvir as partes?",
+   "Não. O post explica que o poder de decidir de ofício não dispensa a oitiva das partes, pois o art. 10 veda decisão com base em fundamento não debatido, ainda que de ofício."
+  ]
+ ],
+ "015-cap02-padroes-de-cobranca-por-banca": [
+  [
+   "Como a FGV costuma cobrar as normas fundamentais do processo?",
+   "Segundo o post, a FGV costuma cobrar a aplicação do art. 10 a casos práticos, a diferença entre contraditório prévio e diferido e a leitura do art. 12 como regra preferencial."
+  ],
+  [
+   "Esses padrões de cobrança por banca são estatísticas oficiais?",
+   "Não. O post explica que são tendências observadas na preparação, e não estatística oficial, por isso é preciso confirmar sempre o edital e o histórico de cada banca."
+  ]
+ ],
+ "016-cap03-caso-de-abertura-e-o-mapa-do-capitul": [
+  [
+   "Uma cláusula que escolhe tribunal estrangeiro afasta automaticamente a jurisdição brasileira?",
+   "O post apresenta essa dúvida no caso de uma empresa brasileira e remete às respostas aos arts. 21 a 25, 26 a 41 e 960 e seguintes do CPC. O texto mostra o caminho para analisar a questão, e cada caso depende dos fatos e do contrato."
+  ],
+  [
+   "O que é jurisdição e por que se diz que o juiz é inerte?",
+   "Jurisdição é a função do Estado de dizer e realizar o direito por meio de um terceiro imparcial, em decisão imperativa e apta a se tornar definitiva. A inércia significa que o processo começa por iniciativa da parte: ela impede o juiz de iniciar o processo, mas não de impulsioná-lo depois."
+  ]
+ ],
+ "017-cap03-limites-da-jurisdicao-nacional-arts": [
+  [
+   "Qual a diferença entre competência concorrente e exclusiva da justiça brasileira?",
+   "Na competência concorrente, a autoridade brasileira pode julgar sem excluir a estrangeira, como quando o réu é domiciliado no Brasil. Na exclusiva, só a justiça brasileira pode julgar, como nas ações sobre imóveis situados no Brasil."
+  ],
+  [
+   "Uma ação já proposta em tribunal estrangeiro impede a justiça brasileira de julgar a mesma causa?",
+   "Em regra, não. O post explica que a ação em tribunal estrangeiro não induz litispendência, ressalvadas disposições de tratados e acordos bilaterais em vigor no Brasil. Cada caso depende dos fatos e dos tratados aplicáveis."
+  ]
+ ],
+ "018-cap03-cooperacao-juridica-internacional-ar": [
+  [
+   "Em que a cooperação jurídica internacional se baseia?",
+   "Ela se rege por tratado de que o Brasil faz parte; sem tratado, pode ocorrer com base em reciprocidade manifestada por via diplomática. Não se admite ato que contrarie as normas fundamentais do Estado brasileiro."
+  ],
+  [
+   "Qual a diferença entre auxílio direto e carta rogatória?",
+   "No auxílio direto, a medida não decorre diretamente de decisão de autoridade jurisdicional estrangeira a ser submetida a juízo de delibação no Brasil, e o juízo federal julga com cognição plena. Na carta rogatória, o procedimento corre no STJ, depende de exequatur e não admite revisão do mérito da decisão estrangeira."
+  ]
+ ],
+ "019-cap03-acao": [
+  [
+   "Quais são os elementos que identificam uma demanda?",
+   "A demanda se identifica pelas partes, pela causa de pedir e pelo pedido. Esses três elementos também servem para reconhecer litispendência, coisa julgada, conexão e continência."
+  ],
+  [
+   "O que é litispendência e como ela difere da coisa julgada?",
+   "Reproduz-se ação já ajuizada quando há as mesmas partes, a mesma causa de pedir e o mesmo pedido. Se a primeira ainda está em curso, há litispendência; se já foi decidida em decisão transitada em julgado, há coisa julgada. A litispendência leva à extinção do processo sem resolução do mérito."
+  ]
+ ],
+ "020-cap03-condicoes-da-acao-interesse-e-legiti": [
+  [
+   "O que a pessoa precisa ter para poder postular em juízo?",
+   "Segundo o art. 17, é necessário ter interesse e legitimidade. O interesse de agir reúne necessidade, utilidade e adequação, e a legitimidade é a pertinência subjetiva da demanda."
+  ],
+  [
+   "A possibilidade jurídica do pedido ainda é condição da ação?",
+   "Não. Ela saiu do rol, e a impossibilidade jurídica do pedido passou a ser questão de mérito, levando à improcedência. Cada caso depende dos fatos e da análise do juiz."
+  ]
+ ],
+ "021-cap03-processo-e-pressupostos-processuais": [
+  [
+   "O que são pressupostos processuais?",
+   "São os requisitos de existência e de validade da relação processual. A falta de um pressuposto de validade leva à extinção do processo sem resolução do mérito."
+  ],
+  [
+   "O que acontece quando o juiz percebe incapacidade processual ou irregularidade de representação?",
+   "O juiz suspende o processo e fixa prazo razoável para a correção. Se o vício não for sanado e a providência cabia ao autor, o processo é extinto; se cabia ao réu, ele é considerado revel."
+  ]
+ ],
+ "022-cap03-objeto-do-processo-demandas-e-cumula": [
+  [
+   "Posso pedir várias coisas contra o mesmo réu em uma só ação?",
+   "Sim, é lícita a cumulação de vários pedidos contra o mesmo réu, ainda que não haja conexão entre eles. Os pedidos precisam ser compatíveis, de competência do mesmo juízo e adequados ao mesmo procedimento, conforme o post."
+  ],
+  [
+   "Até quando o autor pode alterar o pedido ou a causa de pedir?",
+   "Até a citação, o autor pode aditar ou alterar o pedido ou a causa de pedir sem o consentimento do réu. Até o saneamento do processo isso ainda é possível, mas com o consentimento do réu e com contraditório assegurado."
+  ]
+ ],
+ "023-cap03-questoes-preliminares-e-prejudiciais": [
+  [
+   "Qual é a diferença entre questão preliminar e questão prejudicial?",
+   "A preliminar decide se o juiz pode julgar a questão seguinte, e, se acolhida, impede o exame do mérito. A prejudicial condiciona o teor da decisão seguinte, mas não impede que ela seja julgada."
+  ],
+  [
+   "Prescrição e decadência são preliminares?",
+   "Não. O post explica que são matéria de mérito e são decididas com resolução do mérito. Se o juiz as decidir de ofício, as partes precisam ser ouvidas antes."
+  ]
+ ],
+ "024-cap03-pontos-de-prova-e-armadilhas": [
+  [
+   "A jurisdição brasileira é exclusiva sempre que o réu for estrangeiro?",
+   "Não. A competência é concorrente quando o réu está domiciliado no Brasil, a obrigação deve ser cumprida aqui ou o fato ocorreu aqui, e a exclusiva é só a do art. 23."
+  ],
+  [
+   "Uma ação proposta no exterior gera litispendência no Brasil?",
+   "Em regra, não: a ação proposta no exterior não induz litispendência, ressalvados os tratados. Outro ponto lembrado no post é que a cláusula de foro exclusivo estrangeiro precisa ser arguida pelo réu na contestação, e o juiz não a reconhece de ofício."
+  ]
+ ],
+ "025-cap03-padroes-de-cobranca-por-banca": [
+  [
+   "Como as bancas costumam cobrar o tema da jurisdição com elemento estrangeiro?",
+   "Segundo o post, FGV e OAB cobram a distinção entre competência concorrente e exclusiva em casos com elemento estrangeiro, além da regra da cláusula de foro estrangeiro, que deve ser arguida na contestação. O Cebraspe tende a explorar a literalidade dos artigos em itens de certo ou errado."
+  ],
+  [
+   "Esses padrões de cobrança são estatísticas oficiais das bancas?",
+   "Não. O post esclarece que se trata de tendências de estudo, e não de estatísticas oficiais. Servem como orientação, e cada prova depende do edital e da banca."
+  ]
+ ],
+ "026-cap04-fluxograma-como-se-define-a-competen": [
+  [
+   "Qual é o caminho para descobrir qual juízo é competente para uma causa?",
+   "O fluxograma do post parte da jurisdição brasileira, passa pela definição da Justiça, estadual ou federal, e chega ao foro, cuja regra geral é o domicílio do réu, e depois ao juízo. Em seguida, verifica-se se a competência é absoluta ou relativa e se há conexão, continência ou eleição de foro."
+  ],
+  [
+   "O que é competência?",
+   "Competência é a medida da jurisdição. A jurisdição é una, e a competência a reparte entre órgãos, para que cada causa seja julgada pelo órgão adequado."
+  ]
+ ],
+ "027-cap04-perpetuacao-da-jurisdicao-art-43-e-e": [
+  [
+   "Se o réu mudar de domicílio depois de a ação ser ajuizada, o foro muda?",
+   "Não. A competência é determinada no momento do registro ou da distribuição da petição inicial, e mudanças posteriores de fato ou de direito são irrelevantes, em regra. O post dá justamente esse exemplo, lembrando que o foro territorial é relativo."
+  ],
+  [
+   "Quando um processo de outro juízo vai para a Justiça Federal?",
+   "Quando intervém no processo a União, suas empresas públicas, autarquias e fundações ou conselho de fiscalização profissional, como parte ou terceiro interveniente. O post cita exceções, como recuperação judicial, falência, insolvência civil e acidente de trabalho."
+  ]
+ ],
+ "028-cap04-os-foros-arts-46-a-53": [
+  [
+   "Em regra, em qual foro deve ser proposta uma ação sobre direito pessoal?",
+   "Em regra, a ação fundada em direito pessoal ou em direito real sobre bens móveis é proposta no foro de domicílio do réu. O post traz regras específicas para réu com mais de um domicílio, domicílio desconhecido ou residente fora do Brasil."
+  ],
+  [
+   "Onde se propõe uma ação sobre direito real de imóveis?",
+   "Para as ações fundadas em direito real sobre imóveis, é competente o foro de situação da coisa. O autor pode optar pelo foro de domicílio do réu ou de eleição, salvo em litígios sobre propriedade, vizinhança, servidão, divisão e demarcação de terras e nunciação de obra nova."
+  ]
+ ],
+ "029-cap04-competencia-absoluta-e-relativa-e-mo": [
+  [
+   "Quando a incompetência relativa pode ser alegada e por quem?",
+   "Só pelo réu, em preliminar de contestação, e não pode ser conhecida de ofício pelo juiz. Se o réu não alegar, a competência se prorroga."
+  ],
+  [
+   "O que é conexão e o que acontece com os processos conexos?",
+   "Duas ações são conexas quando têm em comum o pedido ou a causa de pedir. Em regra, elas são reunidas para decisão conjunta, salvo se um dos processos já foi sentenciado."
+  ]
+ ],
+ "032-cap04-conflito-de-competencia-arts-66-e-95": [
+  [
+   "Quando há conflito de competência?",
+   "Há conflito quando dois ou mais juízes se declaram competentes, quando se consideram incompetentes atribuindo uns aos outros a competência, ou quando surge controvérsia sobre a reunião ou separação de processos."
+  ],
+  [
+   "Quem pode suscitar o conflito de competência?",
+   "Qualquer das partes, o Ministério Público ou o juiz. A parte que arguiu incompetência relativa no processo não pode suscitar o conflito, embora a outra parte possa."
+  ]
+ ],
+ "034-cap04-padroes-de-cobranca-por-banca": [
+  [
+   "O que as bancas costumam cobrar sobre competência e foro de eleição?",
+   "Conforme o post, a FGV e a OAB trazem casos concretos com foro de eleição em contrato de adesão ou de consumo, sob a Lei 14.879/2024, e perguntam onde propor a ação. O Cebraspe costuma cobrar a Súmula 33 do STJ, o art. 64 e a Justiça Federal em itens de certo ou errado."
+  ],
+  [
+   "Há alguma mudança de data que afete a preparação para provas de competência?",
+   "O post informa que provas posteriores a 13 de dezembro de 2026 podem cobrar a nova redação do art. 109, § 2º. Esses padrões são tendências de estudo, sem valor estatístico oficial."
+  ]
+ ],
+ "035-cap05-caso-de-abertura-e-as-tres-capacidad": [
+  [
+   "Quais são as três capacidades estudadas no processo?",
+   "São a capacidade de ser parte, que é a aptidão para figurar como autor ou réu, a capacidade de estar em juízo, de quem exerce seus direitos, e a capacidade postulatória, que em regra é do advogado inscrito na OAB."
+  ],
+  [
+   "Capacidade processual e legitimidade são a mesma coisa?",
+   "Não. A capacidade processual é pressuposto relativo à parte, enquanto a legitimidade é condição da ação, ligada ao vínculo entre o sujeito e o direito discutido."
+  ]
+ ],
+ "036-cap05-deveres-das-partes-e-de-todos-que-pa": [
+  [
+   "Quem está sujeito aos deveres do art. 77 do CPC?",
+   "Os deveres alcançam as partes, seus procuradores e todos que de alguma forma participem do processo, incluindo testemunhas, peritos e terceiros. Um deles é expor os fatos conforme a verdade."
+  ],
+  [
+   "Qual é a consequência de um ato atentatório à dignidade da justiça?",
+   "Só a violação dos incisos IV e VI do art. 77 configura esse ato. Antes da sanção o juiz adverte o agente, e a punição é multa de até vinte por cento do valor da causa, conforme a gravidade."
+  ]
+ ],
+ "037-cap05-dano-processual-e-litigancia-de-ma-f": [
+  [
+   "O que a lei considera litigância de má-fé?",
+   "O post lista sete condutas, como alterar a verdade dos fatos, usar o processo para objetivo ilegal, provocar incidente manifestamente infundado ou interpor recurso com intuito manifestamente protelatório. Quem litiga de má-fé responde por perdas e danos."
+  ],
+  [
+   "Qual é a sanção para quem litiga de má-fé e a quem vai a multa?",
+   "O juiz condena o litigante de má-fé a pagar multa superior a um por cento e inferior a dez por cento do valor corrigido da causa, a indenizar a parte contrária e a arcar com honorários e despesas. As sanções impostas ao litigante de má-fé revertem em benefício da parte contrária."
+  ]
+ ],
+ "038-cap05-despesas-processuais-arts-82-a-97": [
+  [
+   "Quem paga as despesas do processo durante o andamento?",
+   "Em regra, as partes antecipam o pagamento das despesas dos atos que realizarem ou requererem, desde o início até a sentença final. Ao final, a sentença condena o vencido a pagar ao vencedor as despesas que este antecipou."
+  ],
+  [
+   "Quem mora fora do Brasil precisa prestar caução para ajuizar uma ação?",
+   "O autor que reside fora do Brasil presta caução para custas e honorários da parte contrária, se não tiver bens imóveis no país que assegurem o pagamento. O critério é a residência, e não a nacionalidade, e há exceções como a reconvenção. Cada caso depende dos fatos."
+  ]
+ ],
+ "039-cap05-honorarios-advocaticios-arts-85-a-90": [
+  [
+   "De quem são os honorários de sucumbência?",
+   "A sentença condena o vencido a pagar honorários ao advogado do vencedor, e eles pertencem ao advogado, com natureza alimentar. O advogado pode pedir que o pagamento seja feito à sociedade de que é sócio."
+  ],
+  [
+   "Qual é o percentual geral dos honorários?",
+   "Como regra geral, ficam entre dez e vinte por cento sobre o valor da condenação, do proveito econômico obtido ou, se não for possível mensurá-lo, do valor atualizado da causa. Contra a Fazenda Pública, os percentuais são escalonados por faixas do valor em salários mínimos."
+  ]
+ ],
+ "041-cap05-a-fazenda-publica-e-as-despesas-sint": [
+  [
+   "Os recursos da Fazenda Pública precisam de preparo?",
+   "Não. Os recursos do Ministério Público, da União, dos Estados, do Distrito Federal, dos Municípios e de suas autarquias são dispensados de preparo, conforme o art. 1.007, § 1º."
+  ],
+  [
+   "Quem paga as despesas dos atos requeridos pela Fazenda Pública?",
+   "Os atos requeridos pela Fazenda, pelo Ministério Público ou pela Defensoria são pagos ao final pelo vencido (art. 91). Quanto aos honorários periciais, o post menciona a Súmula 232 do STJ, que submete a Fazenda ao depósito prévio."
+  ]
+ ],
+ "042-cap06-caso-de-abertura-e-procuradores-e-ma": [
+  [
+   "O advogado pode fazer um acordo em nome do cliente só com a procuração geral para o foro?",
+   "Segundo o caso de abertura do post, o advogado não pode transigir sem poderes especiais. Por isso, a procuração geral para o foro, sozinha, não basta para propor um acordo."
+  ],
+  [
+   "O advogado pode atuar sem procuração?",
+   "Em regra não, mas o art. 104 admite que ele postule sem procuração para evitar preclusão, decadência ou prescrição ou para praticar ato urgente. Nesses casos, deve exibir a procuração em quinze dias, prorrogáveis por igual período."
+  ]
+ ],
+ "043-cap06-sucessao-das-partes-e-dos-procurador": [
+  [
+   "Se o réu vender o imóvel disputado durante o processo, o comprador passa a ser réu?",
+   "Não automaticamente. A alienação não altera a legitimidade das partes, e o adquirente só entra no lugar do vendedor com o consentimento da parte contrária. Os efeitos da sentença, porém, o alcançam."
+  ],
+  [
+   "O que ocorre com o processo quando uma das partes morre?",
+   "O processo se suspende e, na sequência, sucedem a parte o espólio ou os sucessores. Se o réu morreu, o autor é intimado para promover a citação do espólio ou dos sucessores no prazo de dois a seis meses."
+  ]
+ ],
+ "044-cap06-litisconsorcio": [
+  [
+   "Quando duas ou mais pessoas podem litigar juntas no mesmo processo?",
+   "Quando houver comunhão de direitos ou obrigações quanto à lide, conexão pelo pedido ou pela causa de pedir, ou afinidade de questões por ponto comum de fato ou de direito (art. 113). Isso pode acontecer no polo ativo, no passivo ou em ambos."
+  ],
+  [
+   "O que acontece se a sentença for proferida sem citar todos os litisconsortes necessários?",
+   "A sentença de mérito é nula se a decisão deveria ser uniforme para todos os que deveriam ter participado, e ineficaz, apenas para quem não foi citado, nos outros casos. Nos casos de litisconsórcio passivo necessário, o juiz manda o autor requerer a citação de todos, sob pena de extinção do processo."
+  ]
+ ],
+ "045-cap06-assistencia-arts-119-a-124": [
+  [
+   "Quem pode ingressar em um processo como assistente?",
+   "O terceiro que tem interesse jurídico em que a sentença seja favorável a uma das partes. Um interesse apenas econômico ou moral não basta."
+  ],
+  [
+   "Qual a diferença entre assistência simples e litisconsorcial?",
+   "O assistente simples é um auxiliar da parte principal e não tem relação própria com o adversário. O litisconsorcial tem relação jurídica própria com o adversário do assistido, por isso tem posição mais autônoma."
+  ]
+ ],
+ "046-cap06-denunciacao-da-lide-arts-125-a-129": [
+  [
+   "O que é a denunciação da lide?",
+   "É uma ação regressiva eventual e incidental, em que o denunciante pede que, se perder a causa principal, o denunciado seja condenado a ressarci-lo. Pode ser promovida por qualquer das partes nas hipóteses do art. 125."
+  ],
+  [
+   "Quem não faz a denunciação da lide perde o direito de regresso?",
+   "Não. A denunciação não é obrigatória, e o direito regressivo pode ser exercido por ação autônoma quando a denunciação for indeferida, deixar de ser promovida ou não for permitida."
+  ]
+ ],
+ "047-cap06-chamamento-ao-processo-arts-130-a-13": [
+  [
+   "Quando o réu pode chamar outras pessoas ao processo?",
+   "O chamamento ao processo é admitido a pedido do réu em três situações: para chamar o afiançado, na ação em que o fiador for réu; os demais fiadores, na ação proposta contra um ou alguns deles; e os demais devedores solidários, quando o credor cobra de apenas alguns. É uma faculdade do réu, exercida na contestação."
+  ],
+  [
+   "Qual a diferença entre chamamento ao processo e denunciação da lide?",
+   "O chamamento só pode ser requerido pelo réu e se funda na solidariedade, como na fiança ou na dívida comum. A denunciação pode ser requerida pelo autor ou pelo réu e busca o direito de regresso eventual. Nos dois casos, a citação deve ser promovida em 30 dias, ou 2 meses se o chamado estiver em outra comarca ou em lugar incerto."
+  ]
+ ],
+ "048-cap06-incidente-de-desconsideracao-da-pers": [
+  [
+   "Quem pode pedir a desconsideração da personalidade jurídica e em que fases cabe o incidente?",
+   "O pedido pode ser feito pela parte ou pelo Ministério Público, quando lhe couber intervir. O incidente cabe em todas as fases do conhecimento, no cumprimento de sentença e na execução de título extrajudicial."
+  ],
+  [
+   "O incidente sempre é necessário e suspende o processo?",
+   "Não é necessário se a desconsideração for pedida na própria petição inicial, caso em que o sócio ou a pessoa jurídica é citado como réu. Quando instaurado, o incidente suspende o processo, salvo nessa hipótese."
+  ]
+ ],
+ "049-cap06-amicus-curiae-art-138": [
+  [
+   "O que é o amicus curiae?",
+   "É uma pessoa, órgão ou entidade especializada, com representatividade adequada, admitida no processo para contribuir com informação e perspectiva técnica. Ele não é parte nem tem interesse jurídico próprio."
+  ],
+  [
+   "Quem decide se o amicus curiae participa, e dá para recorrer dessa decisão?",
+   "O juiz ou o relator decide, de ofício ou a requerimento, considerando a relevância da matéria, a especificidade do tema ou a repercussão social. A decisão é irrecorrível, e a intervenção não altera a competência nem autoriza recursos, salvo as ressalvas previstas no texto."
+  ]
+ ],
+ "051-cap07-impedimento-e-suspeicao": [
+  [
+   "Qual é a diferença entre impedimento e suspeição do juiz?",
+   "O impedimento tem causas objetivas, e a parcialidade do juiz é presumida de forma absoluta. A suspeição tem causas subjetivas, como ser amigo íntimo ou inimigo de uma das partes ou de seus advogados."
+  ],
+  [
+   "Em quanto tempo a parte deve alegar o impedimento ou a suspeição?",
+   "A parte alega em petição específica, dirigida ao juiz do processo, no prazo de quinze dias contados do conhecimento do fato, indicando o fundamento e podendo juntar documentos e rol de testemunhas."
+  ]
+ ],
+ "052-cap07-auxiliares-da-justica-arts-149-a-175": [
+  [
+   "Quais são as principais tarefas do oficial de justiça?",
+   "Fazer pessoalmente citações, prisões, penhoras, arrestos e demais diligências, certificando o ocorrido no mandado. Ele também executa ordens do juiz, auxilia na manutenção da ordem, faz avaliações e certifica propostas de autocomposição."
+  ],
+  [
+   "Em que ordem o escrivão deve cumprir os pronunciamentos do juiz?",
+   "Preferencialmente pela ordem cronológica de recebimento, com lista pública dos processos recebidos. Há exceções para atos urgentes e preferências legais, e a parte preterida pode reclamar ao juiz."
+  ]
+ ],
+ "053-cap07-ministerio-publico-arts-176-a-181": [
+  [
+   "Quando o Ministério Público intervém como fiscal da ordem jurídica?",
+   "Quando a lei ou a Constituição prevê, e nos processos que envolvam interesse público ou social, interesse de incapaz ou litígios coletivos pela posse de terra rural ou urbana. A participação da Fazenda Pública não configura, por si só, hipótese de intervenção."
+  ],
+  [
+   "O que acontece se o Ministério Público não é intimado em processo em que deveria intervir?",
+   "O processo é nulo, e o juiz invalida os atos a partir do momento em que o membro deveria ter sido intimado. Porém, a nulidade só pode ser decretada depois da intimação do MP, que se manifestará sobre a existência ou não de prejuízo."
+  ]
+ ],
+ "054-cap07-advocacia-publica-arts-182-a-184-e-d": [
+  [
+   "Os entes públicos têm prazo em dobro no processo?",
+   "Sim. A União, os Estados, o Distrito Federal, os Municípios e suas autarquias e fundações de direito público têm prazo em dobro para todas as suas manifestações, contado da intimação pessoal. A dobra não vale quando a lei fixa expressamente prazo próprio."
+  ],
+  [
+   "A Defensoria Pública precisa pedir o prazo em dobro?",
+   "Não. A Defensoria tem prazo em dobro para todas as manifestações, desde a intimação pessoal do defensor, independentemente de requerimento. Essa dobra decorre da função da Defensoria e não se confunde com a dobra dos litisconsortes."
+  ]
+ ],
+ "055-cap07-a-magistratura-em-uma-nota": [
+  [
+   "Como é organizada a magistratura segundo o post?",
+   "A organização da magistratura é matéria de lei complementar de iniciativa do STF. A atual Lei Orgânica da Magistratura Nacional continua em vigor no que for compatível com a Constituição."
+  ],
+  [
+   "Quais pontos da magistratura costumam ser úteis para provas cíveis?",
+   "O post destaca as garantias, como a vitaliciedade, a inamovibilidade e a irredutibilidade de subsídio, além da imparcialidade e da publicidade, que dialogam com os arts. 139, 144 e 145."
+  ]
+ ],
+ "056-cap08-caso-de-abertura-e-forma-dos-atos-pr": [
+  [
+   "Os atos processuais precisam seguir uma forma específica?",
+   "Em regra, não. O art. 188 diz que os atos independem de forma determinada, salvo quando a lei exigir, e são válidos os realizados de outro modo que cumpram sua finalidade essencial."
+  ],
+  [
+   "Todos os processos são públicos?",
+   "Em regra, sim, os atos processuais são públicos. O post lembra que tramitam em segredo de justiça, por exemplo, os processos em que o exija o interesse público ou social e os que tratam de casamento, divórcio, união estável, filiação e alimentos."
+  ]
+ ],
+ "057-cap08-atos-das-partes-do-juiz-e-do-escriva": [
+  [
+   "Qual é a diferença entre sentença, decisão interlocutória e despacho?",
+   "A sentença põe fim à fase cognitiva do procedimento comum, com fundamento nos arts. 485 ou 487, ou extingue a execução. A decisão interlocutória é todo pronunciamento de natureza decisória que não seja sentença, e o despacho é o que não tem conteúdo decisório e, em regra, não admite recurso."
+  ],
+  [
+   "A desistência da ação produz efeitos imediatamente?",
+   "Não. As declarações de vontade das partes produzem efeitos imediatos, mas a desistência da ação só produz efeitos depois de homologada pelo juiz."
+  ]
+ ],
+ "058-cap08-tempo-e-lugar-dos-atos": [
+  [
+   "Até que horas posso protocolar uma petição eletrônica no último dia do prazo?",
+   "A prática eletrônica pode ocorrer em qualquer horário até as 24 horas do último dia do prazo. Vale o horário do juízo perante o qual o ato deve ser praticado, o que importa em comarcas de fuso diferente."
+  ],
+  [
+   "Em que dias e horários os atos processuais são realizados?",
+   "Em dias úteis, das 6 às 20 horas. Citações, intimações e penhoras podem ocorrer fora desse horário e nas férias e feriados sem autorização judicial, respeitada a inviolabilidade do domicílio."
+  ]
+ ],
+ "059-cap08-prazos-regras-gerais": [
+  [
+   "Os prazos processuais em dias contam dias corridos ou úteis?",
+   "Na contagem de prazo em dias, computam-se somente os dias úteis, e a regra vale apenas para prazos processuais. Prazos de direito material, como prescrição e decadência, seguem o Código Civil e a legislação própria."
+  ],
+  [
+   "O que acontece com os prazos entre 20 de dezembro e 20 de janeiro?",
+   "O curso do prazo processual fica suspenso nesses dias, inclusive, e o prazo restante retoma depois. Suspensão é diferente de interrupção, em que o prazo recomeça por inteiro."
+  ]
+ ],
+ "060-cap08-prazos-do-juiz-e-dos-serventuarios-e": [
+  [
+   "Quais são os prazos que o juiz deve observar para despachar e sentenciar?",
+   "O juiz profere despachos em 5 dias, decisões interlocutórias em 10 dias e sentenças em 30 dias. Havendo motivo justificado, pode exceder esses prazos por igual tempo. Esses prazos são impróprios, ou seja, o descumprimento não gera preclusão, mas pode acarretar penalidades."
+  ],
+  [
+   "Quando começa a contar o prazo depois de uma intimação pelo Diário da Justiça?",
+   "Na intimação pelo Diário da Justiça, impresso ou eletrônico, o dia do começo do prazo é a data da publicação. O post lista outros marcos conforme a forma de comunicação, como a juntada do aviso de recebimento, no caso do correio. Cada caso depende da forma de comunicação usada."
+  ]
+ ],
+ "061-cap08-penalidades-pelo-excesso-de-prazo-ar": [
+  [
+   "O que acontece quando um serventuário passa do prazo sem motivo legítimo?",
+   "O juiz verifica o excesso e, constatada a falta, ordena a instauração de processo administrativo. Qualquer das partes, o Ministério Público ou a Defensoria pode representar ao juiz."
+  ],
+  [
+   "Qual é a consequência para o advogado que não devolve os autos no prazo?",
+   "Se, intimado, o advogado não devolver os autos em 3 dias, perde o direito à vista fora de cartório e incorre em multa de metade do salário-mínimo. O juiz também comunica a OAB para procedimento disciplinar."
+  ]
+ ],
+ "062-cap08-recursos-e-suspensao-processual-pont": [
+  [
+   "Qual é o prazo para recorrer e para responder a um recurso?",
+   "Excetuados os embargos de declaração, o prazo para interpor e responder aos recursos é de 15 dias, conforme o art. 1.003, § 5º, do CPC."
+  ],
+  [
+   "Se o recurso for enviado pelo correio, vale a data da postagem?",
+   "Sim. O post informa que, remetido pelo correio, vale a data de postagem. Cada caso, porém, depende dos fatos e das regras aplicáveis."
+  ]
+ ],
+ "063-cap09-caso-de-abertura-e-cartas-arts-236-a": [
+  [
+   "Quais são os tipos de carta previstos no CPC e para que servem?",
+   "O art. 237 enumera quatro: a carta de ordem, do tribunal para juízo a ele vinculado; a rogatória, para órgão jurisdicional estrangeiro; a precatória, entre órgãos brasileiros de competência territorial diversa; e a arbitral, do juízo arbitral ao Judiciário."
+  ],
+  [
+   "O juiz que recebe uma carta precatória pode recusar o cumprimento?",
+   "Sim, mas só em três casos e com decisão motivada: falta de requisitos legais, falta de competência material ou hierárquica, ou dúvida sobre a autenticidade. O juiz que recebe a carta não discute o mérito do ato."
+  ]
+ ],
+ "064-cap09-citacao": [
+  [
+   "Para que serve a citação e ela é indispensável?",
+   "A citação convoca o réu, o executado ou o interessado para integrar o processo. Ela é indispensável para a validade do processo, salvo indeferimento da inicial ou improcedência liminar."
+  ],
+  [
+   "O que acontece se o réu comparece ao processo sem ter sido citado?",
+   "O comparecimento espontâneo supre a falta ou a nulidade da citação, e o prazo de contestação ou de embargos passa a correr dessa data. Cada caso depende dos fatos."
+  ]
+ ],
+ "065-cap09-intimacao-arts-269-a-275": [
+  [
+   "O que é intimação e como ela é feita?",
+   "É o ato pelo qual se dá ciência a alguém dos atos e termos do processo. Realiza-se, sempre que possível, por meio eletrônico; sem meio eletrônico, vale a publicação no órgão oficial."
+  ],
+  [
+   "O que é intimação pessoal?",
+   "É a feita por carga, remessa ou meio eletrônico. Ela inicia o prazo em dobro do Ministério Público, da Fazenda Pública e da Defensoria Pública."
+  ]
+ ],
+ "066-cap09-lei-11-419-2006-processo-eletronico": [
+  [
+   "Quem pode enviar peças pelo processo eletrônico?",
+   "O envio de peças exige assinatura eletrônica e credenciamento prévio no Judiciário, com identificação presencial. A lei se aplica aos processos civil, penal e trabalhista, aos juizados e a qualquer grau."
+  ],
+  [
+   "Até que horas posso protocolar uma petição no último dia do prazo?",
+   "Os prazos aceitam peças até as 24 horas do último dia. Se houver indisponibilidade técnica do sistema, o prazo é prorrogado para o primeiro dia útil seguinte à solução do problema."
+  ]
+ ],
+ "067-cap09-nulidades-arts-276-a-283": [
+  [
+   "Quem deu causa a uma nulidade pode pedir que ela seja decretada?",
+   "Não. Pelo art. 276, quem deu causa à nulidade não pode requerer a sua decretação, como a parte que forneceu endereço errado para atrasar a citação."
+  ],
+  [
+   "Um ato com defeito de forma sempre é anulado?",
+   "Não necessariamente. Se a forma não for cominada com nulidade, o ato é válido quando alcança a finalidade (art. 277), e só se anulam os atos não aproveitáveis. Além disso, a nulidade deve ser alegada na primeira oportunidade."
+  ]
+ ],
+ "068-cap09-registro-distribuicao-e-dependencia": [
+  [
+   "Para que serve a distribuição por dependência?",
+   "Ela liga a nova causa a outra já ajuizada, por exemplo quando há conexão ou continência, ou quando se repete um pedido de processo extinto sem resolução de mérito. Segundo o post, isso impede a escolha do juiz por quem reproduz ação extinta."
+  ],
+  [
+   "Toda causa precisa ter valor, mesmo sem conteúdo econômico imediato?",
+   "Sim. O art. 291 determina que se atribua valor certo a toda causa, ainda que sem conteúdo econômico imediato, e esse valor consta da petição inicial ou da reconvenção."
+  ]
+ ],
+ "069-cap09-pontos-de-prova-e-armadilhas": [
+  [
+   "A citação por correio vale em qualquer situação?",
+   "Não. O post aponta que há cinco exceções à citação por correio, previstas no art. 247."
+  ],
+  [
+   "O autor tem prazo para viabilizar a citação do réu?",
+   "Sim, o prazo é de 10 dias, conforme o art. 240, § 2º, sem prejuízo da demora do serviço judiciário. Além disso, mesmo a citação feita por juízo incompetente produz os efeitos do art. 240, e a prescrição se interrompe pelo despacho."
+  ]
+ ],
+ "070-cap10-caso-de-abertura-e-fundamentos-const": [
+  [
+   "O CPC incentiva a solução consensual de conflitos?",
+   "Sim. O post mostra que o Estado deve promover a solução consensual sempre que possível, e que juízes, advogados, defensores e membros do Ministério Público devem estimular a conciliação e a mediação, inclusive durante o processo."
+  ],
+  [
+   "Existe diferença entre chamar esses métodos de alternativos ou de adequados?",
+   "A doutrina prefere falar em meios adequados, porque a escolha do método depende do tipo de conflito. O CPC também permite a arbitragem, na forma da lei."
+  ]
+ ],
+ "071-cap10-conciliacao-mediacao-negociacao-e-ar": [
+  [
+   "Qual a diferença entre conciliador e mediador?",
+   "O conciliador atua preferencialmente quando não há vínculo anterior entre as partes e pode sugerir soluções para o litígio. O mediador atua preferencialmente quando há vínculo anterior e ajuda as partes a encontrarem, por si próprias, soluções consensuais."
+  ],
+  [
+   "O mediador decide o conflito?",
+   "Não. Na mediação o terceiro não decide, não julga e não impõe: a decisão de fundo pertence às partes, embora o mediador possa usar técnicas negociais para favorecer um ambiente de acordo."
+  ]
+ ],
+ "072-cap10-o-regime-do-cpc-principios-camaras-e": [
+  [
+   "Quais princípios regem a conciliação e a mediação?",
+   "O art. 166 lista os princípios da independência, imparcialidade, autonomia da vontade, confidencialidade, oralidade, informalidade e decisão informada. Em razão do sigilo, conciliador, mediador e suas equipes não podem divulgar nem depor sobre fatos ocorridos na sessão."
+  ],
+  [
+   "O conciliador ou mediador pode depois advogar para uma das partes?",
+   "Não por um período. O conciliador e o mediador ficam impedidos, por 1 ano contado da última audiência em que atuaram, de assessorar, representar ou patrocinar qualquer das partes. O advogado cadastrado como conciliador ou mediador também fica impedido de advogar nos juízos em que atue."
+  ]
+ ],
+ "073-cap10-a-lei-13-140-2015-mediacao": [
+  [
+   "A mediação serve apenas para direitos disponíveis?",
+   "Não. Segundo o post, ela pode tratar de direitos disponíveis ou de direitos indisponíveis que admitam transação, e nesse segundo caso o acordo deve ser homologado em juízo, com oitiva do Ministério Público."
+  ],
+  [
+   "Quais são os princípios da mediação?",
+   "O post lista a imparcialidade do mediador, a isonomia entre as partes, a oralidade, a informalidade, a autonomia da vontade, a busca do consenso, a confidencialidade e a boa-fé. Havendo cláusula contratual de mediação, as partes devem comparecer à primeira reunião, mas ninguém é obrigado a permanecer no procedimento."
+  ]
+ ],
+ "074-cap10-a-resolucao-cnj-125-2010": [
+  [
+   "O que é a Resolução CNJ 125/2010?",
+   "É o ato de 29 de novembro de 2010 que instituiu a Política Judiciária Nacional de tratamento adequado dos conflitos de interesses no Judiciário. Ele é anterior ao CPC/2015 e foi alterado por emendas e resoluções posteriores."
+  ],
+  [
+   "O que são o NUPEMEC e o CEJUSC?",
+   "O NUPEMEC é o Núcleo Permanente de Métodos Consensuais de Solução de Conflitos, existente em cada tribunal, que planeja e mantém as ações da política. Os CEJUSCs são unidades judiciárias que realizam sessões de conciliação e mediação, pré-processuais e processuais."
+  ]
+ ],
+ "075-cap10-interface-com-o-art-334-do-cpc-a-aud": [
+  [
+   "A audiência de conciliação ou mediação é sempre realizada?",
+   "Não. Ela não se realiza quando ambas as partes manifestam desinteresse ou quando a causa não admite autocomposição. O desinteresse do autor, sozinho, não dispensa a audiência."
+  ],
+  [
+   "O que acontece com quem falta à audiência de conciliação sem justificativa?",
+   "A ausência injustificada é considerada ato atentatório à dignidade da justiça, com multa de até 2% da vantagem econômica pretendida ou do valor da causa. A multa é revertida em favor da União ou do Estado, e não da parte contrária."
+  ]
+ ],
+ "076-cap10-o-resultado-da-autocomposicao-acordo": [
+  [
+   "Um acordo fechado em mediação pode ser executado diretamente?",
+   "O post indica que o instrumento de transação referendado por advogados dos transatores, pelo Ministério Público, pela Defensoria ou por mediador credenciado é título executivo extrajudicial. Por isso, pode ser executado sem ação de conhecimento prévia."
+  ],
+  [
+   "O acordo feito na audiência do art. 334 vira título executivo?",
+   "Sim, quando é reduzido a termo e homologado. Nesse caso, ele é título executivo judicial."
+  ]
+ ],
+ "077-cap10-a-lei-9-307-1996-arbitragem": [
+  [
+   "Quem pode usar a arbitragem e para quais conflitos?",
+   "Podem usá-la as pessoas capazes de contratar, para litígios sobre direitos patrimoniais disponíveis. A administração pública direta e indireta também pode utilizá-la, e nesse caso a arbitragem é sempre de direito e respeita a publicidade."
+  ],
+  [
+   "Qual a diferença entre cláusula compromissória e compromisso arbitral?",
+   "A cláusula compromissória é firmada antes do conflito e trata de litígios que possam surgir de um contrato. O compromisso arbitral é firmado depois, para um litígio já existente."
+  ]
+ ],
+ "078-cap10-interface-entre-arbitragem-e-process": [
+  [
+   "O juiz pode reconhecer por conta própria que existe cláusula de arbitragem?",
+   "Não. A convenção de arbitragem deve ser alegada em preliminar de contestação e não pode ser conhecida de ofício. Se a parte não alegar, isso implica aceitação da jurisdição estatal e renúncia ao juízo arbitral."
+  ],
+  [
+   "O que acontece quando o juiz acolhe ou rejeita a alegação de convenção de arbitragem?",
+   "Se acolhe, o processo é extinto sem resolução de mérito, por sentença. Se rejeita, cabe agravo de instrumento contra a decisão. Cada caso depende dos fatos e do que foi contratado."
+  ]
+ ],
+ "079-cap10-jurisprudencia-e-enunciados-e-pontos": [
+  [
+   "A arbitragem alcança qualquer direito?",
+   "Não. O post aponta que a arbitragem alcança direitos patrimoniais disponíveis, conforme o art. 1º da Lei 9.307/1996."
+  ],
+  [
+   "A sentença arbitral precisa ser homologada pela Justiça?",
+   "Em regra não, pois a sentença arbitral não fica sujeita a recurso nem a homologação. Apenas a sentença arbitral estrangeira é homologada pelo STJ."
+  ]
+ ],
+ "080-cap11-caso-de-abertura-e-disposicoes-gerai": [
+  [
+   "Quais são os fundamentos da tutela provisória?",
+   "Segundo o art. 294, ela pode se fundamentar em urgência ou em evidência. A tutela de urgência, cautelar ou antecipada, pode ser concedida em caráter antecedente ou incidental."
+  ],
+  [
+   "Pedir a tutela provisória de forma incidental exige pagar custas?",
+   "O post indica que a tutela provisória requerida em caráter incidental independe do pagamento de custas. Cada caso concreto depende dos fatos e da análise do juiz."
+  ]
+ ],
+ "081-cap11-tutela-de-urgencia-regime-comum-arts": [
+  [
+   "Quais são os requisitos para a tutela de urgência?",
+   "O art. 300 exige elementos que evidenciem a probabilidade do direito e o perigo de dano ou o risco ao resultado útil do processo. Os requisitos são os mesmos para a tutela antecipada e para a cautelar, que se diferenciam pela natureza da medida."
+  ],
+  [
+   "Quem pede a tutela de urgência pode ter de indenizar a outra parte?",
+   "Sim. Segundo o art. 302, a parte responde pelo prejuízo que a efetivação da medida causar ao adversário, por exemplo se a sentença lhe for desfavorável. A responsabilidade é objetiva, ou seja, dispensa culpa, e cada caso depende dos fatos."
+  ]
+ ],
+ "082-cap11-tutela-antecipada-requerida-em-carat": [
+  [
+   "O que o autor deve fazer depois que a tutela antecipada requerida em caráter antecedente é concedida?",
+   "Deve aditar a petição inicial, complementando a argumentação, juntando novos documentos e confirmando o pedido de tutela final, em 15 dias ou prazo maior fixado pelo juiz. Se não o fizer, o processo é extinto sem resolução do mérito."
+  ],
+  [
+   "Quando a tutela antecipada se torna estável?",
+   "Quando a decisão que a concede não é objeto de recurso. Nesse caso o processo é extinto, mas qualquer das partes pode ajuizar ação para rever, reformar ou invalidar a tutela estabilizada."
+  ]
+ ],
+ "083-cap11-tutela-cautelar-requerida-em-carater": [
+  [
+   "Qual é o prazo para formular o pedido principal depois da tutela cautelar antecedente?",
+   "Efetivada a tutela cautelar, o pedido principal deve ser formulado em 30 dias, nos mesmos autos e sem novas custas. Esse pedido pode ser feito também em conjunto com o pedido cautelar."
+  ],
+  [
+   "Quando a eficácia da tutela cautelar antecedente cessa?",
+   "Cessa se o autor não deduzir o pedido principal no prazo, se a medida não for efetivada em 30 dias, ou se o pedido principal for julgado improcedente ou o processo extinto sem resolução de mérito. Cada caso depende dos fatos concretos."
+  ]
+ ],
+ "084-cap11-tutela-da-evidencia-art-311": [
+  [
+   "O que é a tutela da evidência e ela exige urgência?",
+   "A tutela da evidência é concedida independentemente da demonstração de perigo de dano ou de risco ao resultado útil do processo. Sua justificativa é o grau de probabilidade do direito, que a lei chama de evidência."
+  ],
+  [
+   "Em quais situações o juiz pode concedê-la liminarmente?",
+   "Nas hipóteses dos incisos II e III do art. 311, o juiz pode decidir liminarmente. São elas a de prova documental com tese firmada em casos repetitivos ou súmula vinculante, e a do pedido de entrega de objeto de contrato de depósito. Nas hipóteses I e IV, em regra o réu é ouvido antes."
+  ]
+ ],
+ "085-cap11-efetivacao-tutela-especifica-e-recur": [
+  [
+   "Quem responde se a tutela provisória efetivada for depois revertida?",
+   "A efetivação corre por iniciativa e responsabilidade do exequente, que se obriga a reparar os danos se a decisão for reformada. Se a decisão for modificada ou anulada, a medida fica sem efeito, com restituição das partes ao estado anterior."
+  ],
+  [
+   "Qual a diferença entre tutela inibitória, de remoção do ilícito e ressarcitória?",
+   "A inibitória impede a prática, a reiteração ou a continuação do ilícito, e a de remoção elimina os efeitos do ilícito já praticado, e nenhuma delas pressupõe dano. A ressarcitória repara o dano ocorrido e, por isso, pressupõe dano."
+  ]
+ ],
+ "086-cap11-das-cautelares-do-cpc-1973-a-tutela": [
+  [
+   "O que mudou das cautelares do CPC de 1973 para o CPC atual?",
+   "O CPC atual não tem mais processo cautelar autônomo: as cautelares foram fundidas na tutela provisória, e o pedido principal é apresentado nos mesmos autos. Algumas cautelares antigas migraram para procedimentos próprios, como a produção antecipada de prova."
+  ],
+  [
+   "A tutela de evidência exige perigo de dano?",
+   "Não. O post esclarece que a tutela de evidência é concedida independentemente de perigo de dano e é sempre incidental, nunca antecedente."
+  ]
+ ],
+ "087-cap12-caso-de-abertura-e-formacao-do-proce": [
+  [
+   "Quando se considera proposta a ação?",
+   "Considera-se proposta a ação quando a petição inicial é protocolada (art. 312). Porém, em relação ao réu, os efeitos do art. 240 só se produzem depois de ele ser validamente citado."
+  ],
+  [
+   "Antes de o réu ser citado, o juiz já pode tomar alguma providência?",
+   "Sim. Antes da citação, o juiz já pode indeferir a petição inicial, julgar liminarmente improcedente o pedido e conceder tutela provisória, pois a relação processual se forma de modo gradual."
+  ]
+ ],
+ "088-cap12-suspensao-do-processo-arts-313-a-315": [
+  [
+   "O que é a suspensão do processo?",
+   "É a paralisação temporária do andamento do processo, sem extinguir o vínculo processual. O post a distingue da suspensão de prazos e da suspensão da prescrição."
+  ],
+  [
+   "Quanto tempo dura a suspensão quando o advogado único da causa se torna pai ou a advogada tem parto ou adoção?",
+   "Para a advogada única patrona, a suspensão por parto ou adoção dura 30 dias. Para o advogado único que se torna pai, dura 8 dias. Em ambos os casos exigem-se a comprovação e a notificação ao cliente."
+  ]
+ ],
+ "089-cap12-extincao-do-processo-e-dever-de-prev": [
+  [
+   "O juiz pode extinguir o processo sem dar chance de corrigir o defeito?",
+   "Antes de proferir decisão sem resolução de mérito, o juiz deve conceder à parte oportunidade para, se possível, corrigir o vício. Isso decorre do dever de prevenção e da primazia da decisão de mérito."
+  ],
+  [
+   "A que causas se aplica o procedimento comum?",
+   "Aplica-se a todas as causas, salvo disposição em contrário do Código ou de lei, e subsidiariamente aos procedimentos especiais e ao processo de execução. O CPC não prevê procedimento sumário."
+  ]
+ ],
+ "090-cap12-emenda-da-inicial-art-321-e-o-pedido": [
+  [
+   "O que o juiz faz quando a petição inicial tem defeitos?",
+   "Ele determina que o autor, em 15 dias, emende ou complete a inicial, indicando com precisão o que deve ser corrigido. Se o autor não cumprir a diligência, o juiz indeferirá a petição inicial."
+  ],
+  [
+   "O pedido na petição inicial pode ser genérico?",
+   "Em regra o pedido deve ser certo e determinado, mas é lícito formular pedido genérico em alguns casos. Entre eles estão as ações universais, quando o autor não puder individuar os bens, e quando não for possível determinar desde logo as consequências do ato ou do fato."
+  ]
+ ],
+ "091-cap12-indeferimento-da-peticao-inicial-art": [
+  [
+   "Quando a petição inicial é considerada inepta?",
+   "Segundo o post, ela é inepta quando falta pedido ou causa de pedir, quando o pedido é indeterminado fora das hipóteses legais de pedido genérico, quando da narração dos fatos não decorre logicamente a conclusão ou quando há pedidos incompatíveis entre si."
+  ],
+  [
+   "O que o autor pode fazer se a inicial for indeferida?",
+   "Ele pode apelar, e o juiz pode, em 5 dias, retratar-se. Se não houver retratação, o juiz manda citar o réu para responder ao recurso. Cada caso depende dos fatos concretos."
+  ]
+ ],
+ "092-cap12-pontos-de-prova-e-armadilhas": [
+  [
+   "A ação é considerada proposta quando o réu é citado?",
+   "Não. A ação se considera proposta com o protocolo da petição, e só os efeitos do art. 240 contra o réu dependem da citação válida."
+  ],
+  [
+   "O que o juiz faz diante de uma petição inicial com defeitos?",
+   "Ele não indefere de imediato: concede 15 dias para a emenda, indicando com precisão o que deve ser corrigido (art. 321). Contra o indeferimento da inicial cabe apelação, com possibilidade de retratação em 5 dias."
+  ]
+ ],
+ "093-cap13-fluxograma-do-capitulo-e-caso-de-abe": [
+  [
+   "O prazo para contestar sempre conta da citação do réu?",
+   "Não. Quando há audiência de conciliação ou mediação, o prazo de contestação corre da audiência, ou da última sessão, se não houver acordo, e não da citação (art. 335). Nos demais casos, as regras variam conforme o post."
+  ],
+  [
+   "Quantos dias tem o réu para contestar e como se contam?",
+   "O fluxograma do post indica o prazo de 15 dias úteis para a contestação. Contar dias úteis, e não corridos, ajuda a evitar a perda do prazo."
+  ]
+ ],
+ "094-cap13-a-autocomposicao-no-processo-civil": [
+  [
+   "Qual a diferença entre conciliador e mediador?",
+   "O conciliador atua preferencialmente quando não há vínculo anterior entre as partes e pode sugerir soluções. O mediador atua preferencialmente quando há vínculo anterior e ajuda as partes a identificarem elas mesmas as soluções."
+  ],
+  [
+   "As informações ditas em uma conciliação ou mediação podem ser usadas depois?",
+   "Não para fim diverso do deliberado pelas partes. O post explica que a confidencialidade alcança todas as informações produzidas no procedimento, e que conciliador e mediador não podem divulgar ou depor sobre o que apuraram."
+  ]
+ ],
+ "095-cap13-a-audiencia-de-conciliacao-ou-de-med": [
+  [
+   "O réu é citado para contestar na audiência de conciliação?",
+   "Não. O réu é citado para comparecer à audiência, e o prazo da contestação só começa a contar conforme o art. 335."
+  ],
+  [
+   "Em que casos a audiência de conciliação não se realiza?",
+   "Não se realiza se ambas as partes manifestarem expressamente desinteresse na composição consensual, ou quando a autocomposição não for admitida. O autor indica o desinteresse na petição inicial, e o réu o faz por petição com 10 dias de antecedência."
+  ]
+ ],
+ "096-cap13-contestacao-prazo-e-termo-inicial-ar": [
+  [
+   "Qual é o prazo para contestar e como ele é contado?",
+   "O réu pode oferecer contestação no prazo de 15 dias, contados em dias úteis. O termo inicial depende da situação, como a data da audiência de conciliação ou o protocolo do pedido de cancelamento da audiência."
+  ],
+  [
+   "Quando não há audiência, a partir de quando conta o prazo da contestação?",
+   "Nos demais casos, vale a data prevista no art. 231, conforme o modo de citação. Na citação eletrônica regular, o prazo depende da confirmação do recebimento e do quinto dia útil seguinte, conforme o inciso IX incluído pela Lei 14.195/2021."
+  ]
+ ],
+ "097-cap13-preliminares-art-337": [
+  [
+   "O que o réu pode alegar antes de discutir o mérito?",
+   "O art. 337 traz um rol de 13 incisos, com matérias como inexistência ou nulidade da citação, incompetência, incorreção do valor da causa, inépcia da inicial, litispendência, coisa julgada, conexão e ausência de legitimidade ou de interesse processual."
+  ],
+  [
+   "A nulidade da citação pode ser alegada a qualquer tempo?",
+   "Segundo o post, a nulidade da citação pode ser arguida a qualquer tempo, e se a alegação for rejeitada o réu é considerado revel. O comparecimento espontâneo supre a falta ou a nulidade da citação."
+  ]
+ ],
+ "098-cap13-substituicao-do-reu-e-incompetencia": [
+  [
+   "Se o réu disser que não é o responsável, o processo é extinto?",
+   "Não necessariamente. O juiz dá ao autor 15 dias para alterar a inicial e substituir o réu, o que permite corrigir o polo passivo sem extinguir o processo. Feita a substituição, o autor reembolsa as despesas e paga honorários ao procurador do réu excluído."
+  ],
+  [
+   "Onde o réu pode apresentar a contestação quando alega incompetência?",
+   "Segundo o art. 340, a contestação pode ser protocolada no foro de domicílio do réu, com comunicação imediata ao juiz da causa. O objetivo é facilitar a defesa de quem não mora na comarca."
+  ]
+ ],
+ "099-cap13-impugnacao-especificada-e-alegacoes": [
+  [
+   "Basta dizer na contestação que nega tudo?",
+   "Não. A negativa geral não basta: o réu deve se manifestar precisamente sobre as alegações de fato da inicial, e os fatos não impugnados presumem-se verdadeiros (art. 341)."
+  ],
+  [
+   "Depois de apresentar a contestação, o réu ainda pode trazer novas alegações?",
+   "Só em casos limitados: quando se referirem a direito ou fato superveniente, quando o juiz puder conhecê-las de ofício ou quando a lei autorizar que sejam feitas em qualquer tempo e grau de jurisdição (art. 342)."
+  ]
+ ],
+ "100-cap13-reconvencao-art-343-e-revelia-arts-3": [
+  [
+   "O que é a reconvenção e como ela é apresentada?",
+   "É a ação do réu contra o autor dentro do mesmo processo, para manifestar pretensão própria conexa com a ação principal ou com o fundamento da defesa. Ela não é peça autônoma e é apresentada na própria contestação."
+  ],
+  [
+   "Revelia significa que o réu perde automaticamente a ação?",
+   "Não. Revelia é a ausência de contestação e faz presumir verdadeiras as alegações de fato do autor, mas a presunção é relativa. Revelia não é confissão, e o juiz ainda verifica se os fatos levam à consequência jurídica pedida."
+  ]
+ ],
+ "101-cap13-enunciados-do-fppc-sumulas-e-temas-e": [
+  [
+   "Quem não comparece à audiência de conciliação é considerado revel?",
+   "Não. O não comparecimento gera multa de até 2%, e o prazo de contestação corre a partir da audiência."
+  ],
+  [
+   "Basta o desinteresse do autor para a audiência não ser realizada?",
+   "Não. É preciso o desinteresse de ambas as partes, e no litisconsórcio todos os litisconsortes devem manifestá-lo."
+  ]
+ ],
+ "102-cap13-padroes-de-cobranca-por-banca": [
+  [
+   "Quais pontos da contestação as bancas mais cobram?",
+   "Segundo o post, aparecem a troca de números de prazos, o litisconsórcio no § 6º do art. 334, o rol de matérias de ofício do art. 337, § 5º, e a revelia com direitos indisponíveis. Para a OAB, a primeira fase privilegia a literalidade e a diferença entre revelia e confissão."
+  ],
+  [
+   "Quais são as armadilhas recorrentes nas provas sobre o tema?",
+   "O post cita a troca de \"ambas\" por \"qualquer\" das partes, o uso de \"citado para contestar\", o prazo da reconvenção e a convenção de arbitragem conhecida de ofício. Esses padrões são tendências de estudo, e não regras oficiais de cobrança."
+  ]
+ ],
+ "103-cap14-fluxograma-do-capitulo-e-caso-de-abe": [
+  [
+   "O que acontece depois do fim do prazo da contestação?",
+   "Começam as providências preliminares, como a especificação de provas pelo autor em caso de revelia sem o efeito do art. 344 e a réplica em 15 dias quando o réu alega fatos novos ou matérias do art. 337. Depois vem o julgamento conforme o estado do processo e, se for preciso, o saneamento e a audiência de instrução."
+  ],
+  [
+   "Quanto tempo o autor tem para a réplica?",
+   "O fluxograma indica réplica em 15 dias, tanto quando o réu alega fato impeditivo, modificativo ou extintivo quanto quando alega matéria do art. 337."
+  ]
+ ],
+ "104-cap14-providencias-preliminares-arts-347-a": [
+  [
+   "O réu revel perde o direito de produzir provas?",
+   "Não. O revel pode produzir provas contrapostas às alegações do autor, desde que se faça representar nos autos a tempo de praticar os atos indispensáveis. Em regra, ele perde o prazo da defesa, não o direito à prova."
+  ],
+  [
+   "A réplica do autor é obrigatória em todo processo?",
+   "Não. Ela só é necessária quando o réu alega fato impeditivo, modificativo ou extintivo do direito do autor, quando alega as matérias do art. 337 ou quando junta documento novo. Nesses casos o prazo é de 15 dias."
+  ]
+ ],
+ "107-cap14-audiencia-de-instrucao-e-julgamento": [
+  [
+   "Em que ordem são ouvidas as pessoas na audiência de instrução e julgamento?",
+   "Preferencialmente, ouvem-se primeiro o perito e os assistentes técnicos, depois o autor e o réu em depoimento pessoal e, por fim, as testemunhas. A ordem é preferencial, e o juiz pode alterá-la."
+  ],
+  [
+   "O juiz tenta conciliar as partes mesmo na audiência de instrução?",
+   "Sim. Ao instalar a audiência, o juiz tentará conciliar as partes, independentemente do emprego anterior de outros métodos de solução consensual, como a mediação e a arbitragem."
+  ]
+ ],
+ "109-cap14-padroes-de-cobranca-por-banca": [
+  [
+   "Quais armadilhas aparecem com frequência nas provas sobre saneamento e julgamento parcial?",
+   "O post cita misturar prazos do saneamento com os dos debates, atribuir ao pedido de esclarecimentos natureza de recurso e esquecer o agravo contra a decisão parcial de mérito."
+  ],
+  [
+   "O que a primeira fase da OAB costuma cobrar nesse tema?",
+   "Segundo o post, cobra prazos e números (15, 30, 5, 10 e 3) e a ordem das provas orais. Na segunda fase, pede a identificação do recurso cabível diante de decisão de saneamento ou de julgamento parcial."
+  ]
+ ],
+ "110-cap15-caso-de-abertura-e-teoria-geral-da-p": [
+  [
+   "O que precisa ser provado no processo?",
+   "Provam-se os fatos controvertidos e relevantes. Não dependem de prova os fatos notórios, os confessados pela parte contrária, os incontroversos e aqueles em favor dos quais há presunção legal."
+  ],
+  [
+   "Quais meios de prova a parte pode usar?",
+   "A parte pode empregar todos os meios legais e os moralmente legítimos, ainda que não especificados no Código. O limite é a prova obtida por meio ilícito, inadmissível por força da Constituição."
+  ]
+ ],
+ "111-cap15-producao-antecipada-da-prova-arts-38": [
+  [
+   "Em que situações é possível pedir a produção antecipada de prova?",
+   "O art. 381 admite em três hipóteses: receio de que se torne impossível ou muito difícil verificar certos fatos durante a ação; prova que possa viabilizar a autocomposição; e conhecimento prévio dos fatos que possa justificar ou evitar o ajuizamento da ação. Só a primeira hipótese exige urgência."
+  ],
+  [
+   "Na produção antecipada de prova cabe defesa ou recurso?",
+   "Em regra não. Neste procedimento não se admite defesa ou recurso, salvo contra a decisão que indeferir totalmente a produção da prova pedida pelo requerente originário. O juiz também não se pronuncia sobre a ocorrência do fato nem sobre suas consequências jurídicas."
+  ]
+ ],
+ "112-cap15-ata-notarial-art-384-e-depoimento-pe": [
+  [
+   "Para que serve a ata notarial?",
+   "Ela atesta ou documenta a existência e o modo de existir de um fato, a pedido do interessado, em ata lavrada por tabelião. Pode incluir dados em imagem ou som gravados em arquivos eletrônicos, como páginas da internet e conversas em aplicativos."
+  ],
+  [
+   "O que acontece se a parte não comparece ao depoimento pessoal?",
+   "Aplica-se a pena de confesso à parte pessoalmente intimada e advertida dessa pena que não comparece ou, comparecendo, se recusa a depor. A intimação é feita à parte pessoalmente, e não ao advogado."
+  ]
+ ],
+ "113-cap15-confissao-arts-389-a-395": [
+  [
+   "O que é confissão no processo civil?",
+   "Há confissão quando a parte admite a verdade de um fato contrário ao seu interesse e favorável ao do adversário. Ela pode ser judicial ou extrajudicial, e a judicial pode ser espontânea ou provocada."
+  ],
+  [
+   "Uma confissão pode ser desfeita depois?",
+   "A confissão é irrevogável, mas pode ser anulada se decorreu de erro de fato ou de coação. A ação anulatória cabe ao confitente e pode ser transferida aos herdeiros se ele falecer após a propositura."
+  ]
+ ],
+ "114-cap15-exibicao-de-documento-ou-coisa-arts": [
+  [
+   "Em quanto tempo a parte deve responder a um pedido de exibição de documento?",
+   "O requerido responde em 5 dias subsequentes à intimação. Se afirmar que não possui o documento, o requerente pode provar, por qualquer meio, que a declaração não corresponde à verdade."
+  ],
+  [
+   "O que acontece se a parte se recusa ilegitimamente a exibir o documento?",
+   "O juiz admite como verdadeiros os fatos que, por meio do documento ou da coisa, a parte pretendia provar (art. 400). Pode ainda determinar medidas indutivas, coercitivas, mandamentais ou sub-rogatórias, se necessário."
+  ]
+ ],
+ "115-cap15-enunciados-do-fppc-sumulas-e-temas-e": [
+  [
+   "A multa cominatória cabe na ação de exibição de documentos?",
+   "A Súmula 372 do STJ diz que não cabe. Para processos regidos pelo CPC/2015, porém, o Tema 1000 admite a multa nas condições da tese, como prova provável da relação jurídica e do documento e tentativa prévia de busca e apreensão ou outra medida coercitiva."
+  ],
+  [
+   "Quem precisa provar o direito federal ou estrangeiro no processo?",
+   "O juiz conhece o direito federal, e a parte não precisa prová-lo. Apenas o direito municipal, estadual, estrangeiro ou consuetudinário pode exigir prova, se o juiz determinar."
+  ]
+ ],
+ "116-cap15-padroes-de-cobranca-por-banca": [
+  [
+   "O que as provas de concurso costumam cobrar sobre o tema das provas no processo?",
+   "Segundo o post, as provas cobram pontos como ônus dinâmico, produção antecipada, confissão e exibição de documentos. Na primeira fase da OAB, a literalidade dos arts. 369 a 404, com troca de prazos e requisitos."
+  ],
+  [
+   "Quais são as armadilhas recorrentes nessas provas?",
+   "Confundir ata notarial com perícia, aplicar a presunção do art. 400 ao terceiro e exigir urgência em toda produção antecipada de prova."
+  ]
+ ],
+ "118-cap16-documento-eletronico-e-prova-digital": [
+  [
+   "Um documento eletrônico vale como original no processo eletrônico?",
+   "Sim. A Lei 11.419/2006 considera originais, para todos os efeitos legais, os documentos produzidos eletronicamente e juntados aos processos eletrônicos com garantia da origem e de seu signatário. Os documentos digitalizados juntados pelos órgãos indicados têm a mesma força probante dos originais, ressalvada a alegação motivada de adulteração."
+  ],
+  [
+   "Como a parte pode obter registros de conexão ou de acesso na internet para usar como prova?",
+   "O Marco Civil da Internet autoriza a parte interessada a pedir ao juiz que ordene ao responsável pela guarda o fornecimento desses registros. O requerimento deve conter, sob pena de inadmissibilidade, fundados indícios do ilícito, justificativa da utilidade dos registros e o período a que se referem."
+  ]
+ ],
+ "119-cap16-prova-testemunhal-arts-442-a-463": [
+  [
+   "A prova testemunhal sempre pode ser usada?",
+   "Em regra sim, pois ela é sempre admissível quando a lei não dispõe de modo diverso (art. 442). O juiz, porém, indefere a inquirição sobre fatos já provados por documento ou confissão e sobre fatos que só por documento ou perícia possam ser provados."
+  ],
+  [
+   "Quem não pode depor como testemunha?",
+   "O post explica que podem depor todas as pessoas, exceto as incapazes, impedidas ou suspeitas. Entre as incapazes está quem tem menos de 16 anos, e entre as impedidas estão, em regra, o cônjuge, o companheiro e parentes de alguma das partes."
+  ]
+ ],
+ "120-cap16-prova-pericial-arts-464-a-480": [
+  [
+   "Quando o juiz pode negar a prova pericial?",
+   "O juiz indefere a perícia quando a prova do fato não depender de conhecimento especial de técnico, quando for desnecessária diante de outras provas ou quando a verificação for impraticável (art. 464, § 1º)."
+  ],
+  [
+   "O que é a prova técnica simplificada?",
+   "É a inquirição de um especialista pelo juiz sobre um ponto que exija conhecimento técnico ou científico, usada em substituição à perícia quando o ponto controvertido é de menor complexidade. O especialista deve ter formação acadêmica específica na área."
+  ]
+ ],
+ "121-cap16-inspecao-judicial-arts-481-a-484-e-e": [
+  [
+   "O que é a inspeção judicial?",
+   "É o ato em que o juiz, de ofício ou a requerimento, inspeciona pessoas ou coisas, em qualquer fase do processo, para se esclarecer sobre fato que interesse à decisão (art. 481). Ele pode ser assistido por um ou mais peritos."
+  ],
+  [
+   "As partes podem acompanhar a inspeção judicial?",
+   "Sim. As partes têm sempre direito de assistir à inspeção, prestando esclarecimentos e fazendo observações. Ao final, o juiz manda lavrar auto circunstanciado, que pode ser instruído com desenho, gráfico ou fotografia."
+  ]
+ ],
+ "122-cap16-padroes-de-cobranca-por-banca": [
+  [
+   "Quais temas de prova são mais cobrados nas provas de magistratura, MP e Defensoria?",
+   "O post cita ônus na falsidade e na autenticidade, coisa julgada na falsidade principal, prova digital, perícia consensual e prova técnica simplificada."
+  ],
+  [
+   "Que confusões costumam derrubar candidatos nesse tema?",
+   "O post aponta trocar os prazos de 5 dias e 15 dias na perícia e confundir informante com testemunha compromissada."
+  ]
+ ],
+ "123-cap17-caso-de-abertura-e-licitude-e-circul": [
+  [
+   "Prova obtida de forma ilícita pode ser usada no processo?",
+   "Não. A Constituição declara inadmissíveis, no processo, as provas obtidas por meios ilícitos, o que protege direitos fundamentais como a intimidade e o sigilo das comunicações. A jurisprudência discute casos específicos, como a gravação ambiental."
+  ],
+  [
+   "O que é prova emprestada?",
+   "É a prova produzida em outro processo e utilizada no atual, com o valor que o juiz considerar adequado. O requisito central é a observância do contraditório."
+  ]
+ ],
+ "124-cap17-como-obter-a-prova-onus-dinamico-exi": [
+  [
+   "O que é a distribuição dinâmica do ônus da prova?",
+   "A regra geral é que o autor prova o fato constitutivo do seu direito e o réu prova fatos impeditivos, modificativos ou extintivos. Em casos de impossibilidade ou excessiva dificuldade de cumprir o encargo, ou de maior facilidade de obtenção da prova pela outra parte, o juiz pode atribuir o ônus de modo diverso, por decisão fundamentada."
+  ],
+  [
+   "O juiz pode mandar a outra parte exibir um documento?",
+   "Sim. O juiz pode ordenar que a parte exiba documento ou coisa que se encontre em seu poder. O pedido deve conter a descrição, tão completa quanto possível, do documento ou da coisa, a finalidade da prova e as circunstâncias em que o requerente se funda."
+  ]
+ ],
+ "125-cap17-videoconferencia-prova-oral-e-prova": [
+  [
+   "O CPC permite audiências e depoimentos por videoconferência?",
+   "Sim. O art. 236, § 3º, admite atos processuais por videoconferência ou outro recurso de transmissão de sons e imagens em tempo real, e o post cita o depoimento pessoal de quem mora em outra comarca, a oitiva de testemunha em comarca diversa e a acareação."
+  ],
+  [
+   "O que é a prova técnica simplificada?",
+   "É uma alternativa à perícia, usada quando o ponto controvertido é de menor complexidade, e consiste na inquirição de especialista pelo juiz sobre ponto que demande conhecimento científico ou técnico. O especialista pode usar recurso tecnológico de transmissão de sons e imagens."
+  ]
+ ],
+ "126-cap17-inteligencia-artificial-e-prova": [
+  [
+   "Imagens e áudios feitos por inteligência artificial valem como prova?",
+   "Segundo o post, continua valendo o art. 422: a reprodução faz prova se não for impugnada; se for impugnada, exige-se autenticação eletrônica ou perícia. A facilidade de falsificação torna a impugnação mais frequente, e a perícia forense digital ganha papel decisivo."
+  ],
+  [
+   "Existe regra processual civil específica sobre prova gerada por IA?",
+   "Até onde se confirmou no post, não há regra processual civil específica. O marco geral de IA e as regras sobre conteúdo sintético estavam em debate no Congresso na data de referência, e o leitor deve acompanhar a situação."
+  ]
+ ],
+ "127-cap17-standards-probatorios-e-cadeia-de-cu": [
+  [
+   "O CPC fixa um grau numérico de prova para o juiz considerar um fato provado?",
+   "Não. O post explica que o CPC brasileiro não codifica números nem fórmulas de standard probatório. O juiz aprecia a prova constante dos autos e deve indicar as razões da formação de seu convencimento (art. 371)."
+  ],
+  [
+   "O que é cadeia de custódia?",
+   "No processo penal, o CPP a define como o conjunto de procedimentos usados para manter e documentar a história cronológica do vestígio coletado, rastreando sua posse e manuseio desde o reconhecimento até o descarte."
+  ]
+ ],
+ "128-cap17-padroes-de-cobranca-por-banca-sem-re": [
+  [
+   "A ata notarial prova que o conteúdo de uma mensagem é verdadeiro?",
+   "Não. Segundo o post, a ata notarial atesta a existência e o modo de existir do fato, mas não a veracidade do conteúdo."
+  ],
+  [
+   "Captura de tela sem ata notarial é inadmissível como prova?",
+   "Não. O post explica que ela é admissível, mas, se a autenticidade for impugnada, exige-se autenticação eletrônica ou perícia. Cada caso depende dos fatos."
+  ]
+ ],
+ "129-cap18-caso-de-abertura-e-conceito-e-especi": [
+  [
+   "O que é sentença segundo o CPC?",
+   "É o pronunciamento pelo qual o juiz, com fundamento nos arts. 485 e 487, põe fim à fase cognitiva do procedimento comum ou extingue a execução. A decisão que resolve apenas parte do mérito não é sentença, mas decisão interlocutória."
+  ],
+  [
+   "O juiz pode extinguir o processo por abandono sem avisar a parte?",
+   "Não. Nos casos de paralisação e abandono, a parte deve ser intimada pessoalmente para suprir a falta em 5 dias, e intimar só o advogado não basta."
+  ]
+ ],
+ "130-cap18-elementos-da-sentenca-e-dever-de-fun": [
+  [
+   "Quais são os elementos essenciais de uma sentença?",
+   "São o relatório, que identifica as partes e o caso e resume o pedido e a contestação; os fundamentos, que analisam as questões de fato e de direito; e o dispositivo, que resolve as questões principais submetidas pelas partes."
+  ],
+  [
+   "Quando uma decisão judicial não é considerada fundamentada?",
+   "O art. 489, § 1º, traz seis hipóteses, como limitar-se a reproduzir ato normativo, usar motivos que serviriam para qualquer outra decisão, ou não enfrentar os argumentos capazes de infirmar a conclusão. A falta de fundamentação é causa de nulidade, que pode ser arguida em apelação."
+  ]
+ ],
+ "131-cap18-congruencia-e-outras-regras-de-conte": [
+  [
+   "O que é o princípio da congruência na sentença?",
+   "É a regra de que o juiz decide o mérito nos limites propostos pelas partes. Ele não pode proferir decisão de natureza diversa da pedida nem condenar em quantidade superior ou em objeto diverso do demandado."
+  ],
+  [
+   "Qual a diferença entre sentença extra petita, ultra petita e citra petita?",
+   "A extra petita decide fora do pedido, a ultra petita concede além do pedido e a citra petita deixa de decidir parte do pedido. Por exemplo, pedidos R$ 50 mil e condenação em R$ 80 mil configura ultra petita."
+  ]
+ ],
+ "133-cap18-sentencas-de-fazer-nao-fazer-entrega": [
+  [
+   "O que é tutela específica e resultado prático equivalente?",
+   "A tutela específica entrega ao credor exatamente o bem da vida prometido. O resultado prático equivalente é uma providência alternativa que satisfaz o mesmo interesse, como contratar um terceiro, à custa do devedor, para realizar a obra."
+  ],
+  [
+   "É preciso provar dano para impedir um ilícito?",
+   "Não. Para a tutela específica que visa inibir a prática, a repetição ou a continuação de um ilícito, ou removê-lo, é irrelevante demonstrar dano, culpa ou dolo. O dano é pressuposto da tutela ressarcitória, não da inibitória."
+  ]
+ ],
+ "134-cap18-coisa-julgada-arts-502-a-508": [
+  [
+   "Qual é a diferença entre coisa julgada formal e material?",
+   "A coisa julgada formal é a imutabilidade dentro do processo, produzida por qualquer sentença quando já não cabe recurso. A coisa julgada material projeta-se para fora do processo e só nasce de decisão de mérito."
+  ],
+  [
+   "Os motivos da sentença também ficam protegidos pela coisa julgada?",
+   "Não. A coisa julgada recai sobre a questão principal expressamente decidida, e não sobre os motivos nem sobre a verdade dos fatos estabelecida como fundamento da sentença (arts. 503 e 504)."
+  ]
+ ],
+ "135-cap18-superacao-da-coisa-julgada": [
+  [
+   "De que formas a coisa julgada pode ser superada?",
+   "O post cita a ação rescisória, a querela nullitatis para vícios gravíssimos e a inexigibilidade do título fundado em norma declarada inconstitucional pelo STF. A rescisória tem prazo de dois anos do trânsito em julgado e hipóteses taxativas."
+  ],
+  [
+   "Para que vícios serve a querela nullitatis?",
+   "Para vícios gravíssimos, como a falta ou a nulidade de citação em processo que correu à revelia. O post indica que ela não tem prazo."
+  ]
+ ],
+ "136-cap18-padroes-de-cobranca-por-banca-sem-re": [
+  [
+   "A sentença sem resolução do mérito impede uma nova ação?",
+   "Em regra, não, pois o art. 486 permite nova propositura, e em alguns casos se condiciona à correção do vício. A exceção citada no post é a perempção."
+  ],
+  [
+   "Citar uma súmula basta para fundamentar uma sentença?",
+   "Não. Segundo o post, a decisão que apenas cita súmula, sem relacioná-la ao caso, não está devidamente fundamentada (art. 489, § 1º, V)."
+  ]
+ ],
+ "137-cap19-fluxograma-do-cumprimento-de-sentenc": [
+  [
+   "Quanto tempo o devedor tem para pagar no cumprimento de sentença de quantia?",
+   "Depois de intimado, o executado tem 15 dias para pagar. Se não pagar, incidem multa de 10% e honorários de 10%, e é expedido mandado de penhora e avaliação."
+  ],
+  [
+   "Depois do prazo para pagar, o devedor pode se defender?",
+   "Sim. Ele tem 15 dias para a impugnação, sem nova intimação e sem penhora. O efeito suspensivo só ocorre se o juízo estiver garantido e houver fundamentos relevantes."
+  ]
+ ],
+ "138-cap19-liquidacao-de-sentenca-arts-509-a-51": [
+  [
+   "Para que serve a liquidação de sentença?",
+   "Quando a sentença condena ao pagamento de quantia ilíquida, a liquidação define quanto é devido, já que a sentença só definiu que o valor é devido. Ela pode ser requerida pelo credor ou pelo devedor."
+  ],
+  [
+   "Qual a diferença entre liquidação por arbitramento e pelo procedimento comum?",
+   "O arbitramento é usado quando basta avaliar com base em elementos já existentes, como o valor de um bem, de uma obra ou de um dano. O procedimento comum é usado quando é preciso alegar e provar fato novo, com contestação em 15 dias."
+  ]
+ ],
+ "139-cap19-cumprimento-de-sentenca-disposicoes": [
+  [
+   "O cumprimento de sentença é uma nova ação?",
+   "Não. O CPC adotou o processo sincrético: o cumprimento do título judicial é uma fase do mesmo processo, e não uma nova ação com citação."
+  ],
+  [
+   "O cumprimento de sentença que manda pagar quantia começa de ofício?",
+   "Em regra, não. Ele se faz a requerimento do exequente, e o devedor é intimado, por exemplo, pelo Diário da Justiça, na pessoa de seu advogado constituído nos autos."
+  ]
+ ],
+ "141-cap19-cumprimento-definitivo-de-quantia-e": [
+  [
+   "Qual é o prazo para pagar depois de intimado no cumprimento de sentença?",
+   "O executado é intimado para pagar o débito em 15 dias, acrescido de custas, se houver. Se não pagar no prazo, o débito é acrescido de multa de 10% e de honorários de advogado de 10%."
+  ],
+  [
+   "O devedor pode oferecer o pagamento antes de ser intimado para o cumprimento?",
+   "Sim. O art. 526 permite que o réu compareça em juízo e ofereça o valor que entende devido, com memória discriminada do cálculo. O autor é ouvido em 5 dias e pode impugnar o valor."
+  ]
+ ],
+ "143-cap19-obrigacoes-de-fazer-nao-fazer-e-entr": [
+  [
+   "Que medidas o juiz pode tomar para fazer cumprir uma obrigação de fazer ou não fazer?",
+   "Pode determinar as medidas necessárias à satisfação do exequente, como multa, busca e apreensão, remoção de pessoas e coisas, desfazimento de obras e impedimento de atividade nociva, podendo requisitar força policial."
+  ],
+  [
+   "A multa por descumprimento depende de pedido da parte?",
+   "Não. O post explica que a multa independe de requerimento, pode ser aplicada em qualquer fase e deve ser suficiente, compatível com a obrigação e acompanhada de prazo razoável. O juiz pode modificar ou excluir a multa vincenda."
+  ]
+ ],
+ "145-cap20-fluxograma-da-execucao-de-titulo-ext": [
+  [
+   "Quais são as etapas básicas da execução de título extrajudicial?",
+   "O fluxograma parte de um título com obrigação certa, líquida e exigível, passa pela petição inicial e pelo despacho de citação, e segue conforme o tipo de obrigação (entregar coisa, fazer ou não fazer, ou quantia certa). Depois vêm as defesas e, por fim, a satisfação e a extinção."
+  ],
+  [
+   "O que o despacho de citação provoca na execução?",
+   "Ele interrompe a prescrição, retroativamente. O fluxograma também lembra que o juiz pode determinar emenda da inicial em 15 dias ou indeferi-la."
+  ]
+ ],
+ "146-cap20-disposicoes-gerais-arts-771-a-777": [
+  [
+   "Em favor de quem a execução é realizada?",
+   "Ressalvado o caso de insolvência do devedor, a execução se realiza no interesse do exequente, que adquire pela penhora o direito de preferência sobre os bens penhorados. Havendo mais de uma penhora sobre o mesmo bem, cada exequente conserva o seu título de preferência."
+  ],
+  [
+   "O devedor pode pedir que a execução seja feita do modo menos gravoso?",
+   "O art. 805 manda que a execução se faça pelo modo menos gravoso ao executado quando houver vários meios. Mas quem alega que a medida é mais gravosa deve indicar outros meios mais eficazes e menos onerosos, sob pena de manutenção dos atos já determinados."
+  ]
+ ],
+ "147-cap20-partes-cumulacao-e-competencia-arts": [
+  [
+   "Quem pode promover a execução forçada?",
+   "Pode promovê-la o credor a quem a lei confere título executivo. Em sucessão ao credor original, podem prosseguir nela, por exemplo, o Ministério Público nos casos previstos em lei, os herdeiros ou sucessores, o cessionário e o sub-rogado, sem necessidade de consentimento do executado."
+  ],
+  [
+   "Quais os requisitos para cumular várias execuções?",
+   "O art. 780 exige o mesmo executado, o mesmo juízo competente e procedimento idêntico, e os títulos podem ser diferentes. Cumular uma execução de quantia certa com uma de entrega de coisa, por exemplo, falha no requisito do procedimento idêntico."
+  ]
+ ],
+ "148-cap20-requisitos-e-titulos-executivos-arts": [
+  [
+   "Quais requisitos o título precisa ter para fundar uma execução?",
+   "A execução funda-se sempre em título de obrigação certa, líquida e exigível (art. 783). Certeza é a existência da obrigação, liquidez é a determinação do valor ou da coisa, e exigibilidade é o vencimento e o inadimplemento, sem condição ou termo pendente."
+  ],
+  [
+   "O rol de títulos executivos extrajudiciais pode ser ampliado livremente?",
+   "Não. O rol do art. 784 é taxativo, pois só a lei cria títulos executivos. O inciso XII admite os demais títulos a que a lei, por disposição expressa, atribuir força executiva."
+  ]
+ ],
+ "149-cap20-responsabilidade-patrimonial-e-fraud": [
+  [
+   "Com quais bens o devedor responde pelas suas dívidas?",
+   "O devedor responde com todos os seus bens presentes e futuros, salvo as restrições estabelecidas em lei, como as impenhorabilidades (art. 789)."
+  ],
+  [
+   "Os bens pessoais do sócio respondem pelas dívidas da sociedade?",
+   "Em regra, não: os bens particulares dos sócios só respondem pelas dívidas da sociedade nos casos previstos em lei (art. 795). Para a desconsideração da personalidade jurídica, é obrigatório observar o incidente previsto no Código."
+  ]
+ ],
+ "150-cap20-inicio-da-execucao-interrupcao-da-pr": [
+  [
+   "O que deve acompanhar a petição inicial de uma execução de título extrajudicial?",
+   "O título executivo extrajudicial e, na execução de quantia certa, o demonstrativo do débito atualizado. Quando for o caso, também a prova de que a condição ocorreu ou de que o exequente cumpriu sua contraprestação."
+  ],
+  [
+   "Por que o exequente deve requerer a intimação de certos terceiros antes da penhora?",
+   "Porque a alienação de bem gravado por penhor, hipoteca ou anticrese é ineficaz em relação ao credor que não foi intimado. O post lista outros terceiros que devem ser intimados conforme o bem penhorado."
+  ]
+ ],
+ "151-cap20-execucao-para-entrega-de-coisa-arts": [
+  [
+   "Qual o prazo para o devedor entregar a coisa certa na execução?",
+   "O devedor é citado para satisfazer a obrigação em 15 dias. Ao despachar a inicial, o juiz pode fixar multa por dia de atraso."
+  ],
+  [
+   "O que acontece se o devedor não entregar a coisa no prazo?",
+   "O mandado de citação já traz ordem de imissão na posse, se for imóvel, ou de busca e apreensão, se for móvel, cumprida de imediato se o executado não satisfizer a obrigação. O credor ainda tem direito a perdas e danos e ao valor da coisa quando ela não for entregue ou encontrada."
+  ]
+ ],
+ "152-cap20-execucao-de-obrigacao-de-fazer-e-de": [
+  [
+   "O que acontece se o devedor não cumprir uma obrigação de fazer no prazo?",
+   "O exequente pode requerer, nos próprios autos, que a obrigação seja satisfeita à custa do executado ou que seja convertida em perdas e danos. A indenização é apurada em liquidação, seguindo-se a execução para cobrança de quantia certa."
+  ],
+  [
+   "Qual a diferença entre obrigação fungível e infungível na execução?",
+   "Se a obrigação for fungível, isto é, puder ser satisfeita por terceiro, o juiz pode autorizar que um terceiro a cumpra à custa do executado. Se for infungível, porque se convencionou que o executado a cumpra pessoalmente, havendo recusa ou mora a obrigação converte-se em perdas e danos."
+  ]
+ ],
+ "153-cap20-padroes-de-cobranca-por-banca-sem-re": [
+  [
+   "O rol de títulos executivos extrajudiciais do art. 784 é exemplificativo?",
+   "Não. O post afirma que o rol é taxativo, com a abertura do inciso XII."
+  ],
+  [
+   "A fraude à execução é nula?",
+   "Não. Segundo o post, ela é ineficaz (art. 792, § 1º), e, sem averbação, exige a má-fé do adquirente, conforme a Súmula 375."
+  ]
+ ],
+ "154-cap21-fluxograma-do-capitulo-e-caso-de-abe": [
+  [
+   "Em quanto tempo o executado deve pagar depois de citado na execução por quantia certa?",
+   "O fluxograma do post indica citação para pagar em 3 dias (art. 829). Se pagar nesse prazo, os honorários são reduzidos pela metade e o processo se extingue."
+  ],
+  [
+   "O que acontece se o executado não é encontrado para a citação?",
+   "Segundo o post, o oficial pode realizar o arresto, depois vem a citação por edital, e o arresto se converte em penhora se não houver pagamento. Depois vem a expropriação, que começa pela adjudicação."
+  ]
+ ],
+ "155-cap21-mapa-e-logica-do-procedimento-e-disp": [
+  [
+   "O que significa remir a execução?",
+   "É o direito do executado de encerrar o processo pagando. Antes de os bens serem adjudicados ou alienados, ele pode pagar ou consignar a importância atualizada da dívida, com juros, custas e honorários (art. 826)."
+  ],
+  [
+   "Como funcionam os honorários na execução por quantia certa?",
+   "O juiz fixa honorários de dez por cento ao despachar a inicial. Se o executado pagar integralmente em três dias, eles são reduzidos pela metade, e podem ser elevados até vinte por cento em certas situações."
+  ]
+ ],
+ "157-cap21-avaliacao-arts-870-a-875": [
+  [
+   "Quem faz a avaliação dos bens penhorados?",
+   "Em regra, o oficial de justiça. O juiz só nomeia avaliador quando são necessários conhecimentos especializados e o valor da execução comporta o custo."
+  ],
+  [
+   "Quando a avaliação dos bens penhorados é dispensada ou pode ser refeita?",
+   "Ela é dispensada, por exemplo, quando uma parte aceita a estimativa da outra ou quando o bem tem cotação em bolsa ou em mercado. Nova avaliação cabe se houver erro ou dolo alegado fundamentadamente, mudança posterior de valor ou dúvida fundada do juiz."
+  ]
+ ],
+ "158-cap21-expropriacao-arts-876-a-903": [
+  [
+   "Qual a ordem dos meios de expropriação na execução?",
+   "Primeiro vem a adjudicação, em que o credor fica com o bem. Depois, a alienação por iniciativa particular ou por corretor ou leiloeiro credenciado e, por fim, o leilão judicial, preferencialmente eletrônico."
+  ],
+  [
+   "O que é adjudicação?",
+   "É a forma de pagamento em que o exequente, oferecendo preço não inferior ao da avaliação, fica com o bem penhorado. Se o crédito for menor que o valor do bem, o requerente deposita a diferença; se for maior, a execução continua pelo saldo."
+  ]
+ ],
+ "159-cap21-satisfacao-do-credito-e-concurso-de": [
+  [
+   "Como o credor é pago na execução?",
+   "A satisfação do crédito se faz pela entrega do dinheiro ou pela adjudicação dos bens penhorados. Pago o principal, os juros, as custas e os honorários, o que sobrar é restituído ao executado."
+  ],
+  [
+   "O que ocorre quando há vários credores disputando o mesmo dinheiro?",
+   "O dinheiro é distribuído conforme a ordem das respectivas preferências. Não havendo título legal à preferência, observa-se a anterioridade de cada penhora. A disputa entre os exequentes versa unicamente sobre o direito de preferência e a anterioridade da penhora."
+  ]
+ ],
+ "160-cap21-dispositivos-centrais-lei-seca-curta": [
+  [
+   "Como se realiza a execução por quantia certa?",
+   "Pelo art. 824, ela se realiza pela expropriação de bens do executado, ressalvadas as execuções especiais."
+  ],
+  [
+   "Em quanto tempo o executado é citado para pagar e como se ordena a penhora?",
+   "O art. 829 prevê citação para pagar a dívida em 3 dias, contados da citação. A penhora observa, preferencialmente, uma ordem, em que o dinheiro vem em primeiro lugar (art. 835)."
+  ]
+ ],
+ "161-cap22-fluxograma-do-capitulo-e-caso-de-abe": [
+  [
+   "Qual é o prazo para o executado apresentar embargos à execução de título extrajudicial?",
+   "O fluxograma indica o prazo de 15 dias para os embargos, que independem de penhora. Em regra, eles não têm efeito suspensivo, salvo tutela e garantia."
+  ],
+  [
+   "A execução contra a Fazenda Pública segue o mesmo caminho da execução comum?",
+   "Não. Segundo o post, a Fazenda Pública é citada e tem 30 dias para os embargos, e o pagamento se dá por precatório ou RPV, sem penhora de bens como na execução contra particulares."
+  ]
+ ],
+ "163-cap22-execucao-de-alimentos": [
+  [
+   "O que o devedor de alimentos deve fazer ao ser citado na execução de título extrajudicial?",
+   "No prazo de três dias, ele deve pagar as parcelas, provar que já pagou ou justificar a impossibilidade de pagar (art. 911). Só é aceita a justificativa de impossibilidade absoluta."
+  ],
+  [
+   "Qualquer dívida de alimentos autoriza a prisão civil?",
+   "Não. Segundo a Súmula 309 do STJ, a prisão alcança o débito das três prestações anteriores ao ajuizamento da execução e as que vencerem no curso do processo. O restante da dívida mais antiga é cobrado por penhora, sem prisão."
+  ]
+ ],
+ "164-cap22-embargos-do-executado-arts-914-a-920": [
+  [
+   "É preciso garantir o juízo para apresentar embargos à execução?",
+   "Não. Segundo o post, o executado pode embargar independentemente de penhora, depósito ou caução. A garantia só aparece como requisito para o efeito suspensivo."
+  ],
+  [
+   "Qual o prazo dos embargos à execução e vale o prazo em dobro?",
+   "O prazo é de quinze dias, contado na forma do art. 231. O prazo em dobro para litisconsortes com advogados diferentes não se aplica aos embargos."
+  ]
+ ],
+ "165-cap22-suspensao-arts-921-a-923": [
+  [
+   "Em que situações a execução é suspensa?",
+   "Por exemplo, quando os embargos são recebidos com efeito suspensivo, quando o executado não possui bens penhoráveis ou quando é concedido o parcelamento do art. 916. Também se suspende nas hipóteses dos arts. 313 e 315, no que couber."
+  ],
+  [
+   "O que é prescrição intercorrente?",
+   "É a prescrição que corre depois de ajuizada a execução, pela inércia do credor em encontrar bens do devedor. Não localizados o executado ou bens penhoráveis, o juiz suspende a execução por um ano, e depois ordena o arquivamento dos autos."
+  ]
+ ],
+ "166-cap22-extincao-arts-924-e-925-e-nocoes-de": [
+  [
+   "Em quais casos a execução é extinta?",
+   "Extingue-se a execução quando a petição inicial é indeferida, a obrigação é satisfeita, o executado obtém por outro meio a extinção total da dívida, o exequente renuncia ao crédito ou ocorre a prescrição intercorrente. A extinção só produz efeito quando declarada por sentença."
+  ],
+  [
+   "Quais as diferenças da execução fiscal em relação à execução do CPC?",
+   "Na execução fiscal, regida pela Lei 6.830/1980, os embargos são oferecidos em trinta dias, e não em quinze. Além disso, só são admitidos depois de garantida a execução."
+  ]
+ ],
+ "167-cap22-dispositivos-centrais-lei-seca-curta": [
+  [
+   "Qual o prazo da Fazenda Pública para opor embargos na execução de título extrajudicial?",
+   "Pelo art. 910, a Fazenda Pública é citada para opor embargos em 30 dias."
+  ],
+  [
+   "Os embargos à execução suspendem a execução?",
+   "Pelo art. 919, os embargos à execução não terão efeito suspensivo. O prazo para oferecê-los é de 15 dias, contado conforme o art. 231."
+  ]
+ ],
+ "168-cap23-fluxograma-do-capitulo-e-caso-de-abe": [
+  [
+   "O que é a CDA na execução fiscal?",
+   "A Certidão de Dívida Ativa é o título executivo da execução fiscal, com presunção relativa de certeza e liquidez (art. 3º da Lei 6.830/1980)."
+  ],
+  [
+   "Como o devedor pode se defender na execução fiscal?",
+   "Segundo o fluxograma, o devedor que garante a execução, por depósito, fiança, seguro garantia ou bens, pode oferecer embargos em 30 dias. O post destaca que a prescrição intercorrente pode ocorrer quando não há devedor ou bens, após a suspensão de um ano e o arquivamento."
+  ]
+ ],
+ "171-cap23-peticao-inicial-despacho-e-citacao": [
+  [
+   "O que precisa constar na petição inicial da execução fiscal?",
+   "A petição inicial indica apenas o juiz a quem é dirigida, o pedido e o requerimento para a citação. A CDA integra a petição como se estivesse nela transcrita, e o valor da causa é o da dívida constante da certidão."
+  ],
+  [
+   "Em quanto tempo o executado deve pagar ou garantir a execução fiscal?",
+   "O executado é citado para, no prazo de cinco dias, pagar a dívida com juros, multa de mora e encargos indicados na CDA, ou garantir a execução. A citação é feita, em regra, pelo correio, com aviso de recepção."
+  ]
+ ],
+ "172-cap23-garantia-penhora-e-substituicao": [
+  [
+   "Como o executado pode garantir a execução fiscal?",
+   "Por depósito em dinheiro, fiança bancária, seguro garantia, nomeação de bens à penhora ou indicação de bens oferecidos por terceiros e aceitos pela Fazenda. Só o depósito em dinheiro faz cessar a responsabilidade pela atualização monetária e pelos juros de mora."
+  ],
+  [
+   "Fiança bancária e seguro garantia podem ser executados antes do fim do processo?",
+   "Segundo o post, a Lei 14.689/2023 prevê que elas só são liquidadas após o trânsito em julgado de decisão de mérito em desfavor do contribuinte, vedada a liquidação antecipada."
+  ]
+ ],
+ "173-cap23-defesa-do-executado": [
+  [
+   "Qual o prazo dos embargos na execução fiscal?",
+   "O executado tem trinta dias para oferecer embargos, contados do depósito, da juntada da prova da fiança bancária ou do seguro garantia, ou da intimação da penhora. Segundo a lei, não são admissíveis embargos antes de garantida a execução."
+  ],
+  [
+   "O que é a exceção de pré-executividade?",
+   "É o meio de o executado levar ao juiz, por simples petição e sem garantia do juízo, matérias que o juiz poderia conhecer de ofício."
+  ]
+ ],
+ "174-cap23-expropriacao-preferencias-e-extincao": [
+  [
+   "Como é divulgado o leilão na execução fiscal?",
+   "O edital de leilão é afixado na sede do juízo e publicado, em resumo, uma só vez no órgão oficial. O intervalo entre a publicação e o leilão não pode ser superior a trinta dias nem inferior a dez dias."
+  ],
+  [
+   "O que acontece se a inscrição da dívida ativa for cancelada durante a execução fiscal?",
+   "Se o cancelamento ocorrer antes da decisão de primeira instância, a execução fiscal é extinta, sem qualquer ônus para as partes. O post lembra que isso é cobrado como exceção à regra de sucumbência."
+  ]
+ ],
+ "176-cap23-dispositivos-centrais-lei-seca-curta": [
+  [
+   "A dívida ativa inscrita tem presunção de certeza?",
+   "Sim. O art. 3º da Lei 6.830/1980 diz que a Dívida Ativa regularmente inscrita goza de presunção de certeza e liquidez, e essa presunção é relativa, podendo ser afastada por prova inequívoca."
+  ],
+  [
+   "Qual o prazo para o executado oferecer embargos na execução fiscal?",
+   "O art. 16 fixa 30 dias, contados do depósito, da juntada da prova da fiança bancária ou do seguro garantia ou da intimação da penhora. Não são admissíveis embargos antes de garantida a execução."
+  ]
+ ],
+ "177-cap24-fluxograma-do-capitulo-e-caso-de-abe": [
+  [
+   "Para que serve a reclamação nos tribunais?",
+   "Segundo o fluxograma, a reclamação trata de questões de competência, de autoridade e de observância de precedente. No caso de abertura, o banco ajuizou reclamação porque um juiz ignorou a tese fixada em incidente."
+  ],
+  [
+   "O que é o IRDR e como ele difere do IAC?",
+   "O IRDR exige repetição de processos e visa isonomia e segurança jurídica. O IAC trata de questão relevante, de grande repercussão social, mas sem repetição, conforme o fluxograma do post."
+  ]
+ ],
+ "180-cap24-incidente-de-assuncao-de-competencia": [
+  [
+   "Quando é admissível o incidente de assunção de competência?",
+   "Quando o julgamento envolver relevante questão de direito, com grande repercussão social, sem repetição em múltiplos processos (art. 947). A ideia é levar a questão importante, mas isolada, a um órgão de maior composição."
+  ],
+  [
+   "Quem pode declarar uma lei inconstitucional em um tribunal?",
+   "A declaração só pode ser feita pelo voto da maioria absoluta dos membros do tribunal ou do órgão especial, onde houver (CF, art. 97). É a chamada cláusula de reserva de plenário, que protege a presunção de constitucionalidade das leis."
+  ]
+ ],
+ "181-cap24-conflito-de-competencia-arts-951-a-9": [
+  [
+   "O que é conflito de competência e quem pode suscitá-lo?",
+   "Há conflito quando dois ou mais juízes se declaram competentes, ou se consideram incompetentes, ou divergem sobre reunir ou separar processos. Podem suscitá-lo qualquer das partes, o Ministério Público ou o juiz."
+  ],
+  [
+   "Quem alegou incompetência relativa pode suscitar o conflito de competência?",
+   "Não. O art. 952, citado no post, impede de suscitar o conflito a parte que arguiu incompetência relativa no processo."
+  ]
+ ],
+ "182-cap24-homologacao-de-decisao-estrangeira-e": [
+  [
+   "Uma decisão estrangeira vale automaticamente no Brasil?",
+   "Em regra, não: ela só terá eficácia após a homologação pelo STJ ou a concessão do exequatur às cartas rogatórias, salvo disposição em sentido contrário de lei ou tratado. O STJ examina requisitos formais e a compatibilidade com a ordem pública, sem rever o mérito."
+  ],
+  [
+   "A sentença estrangeira de divórcio precisa ser homologada?",
+   "Quando o divórcio é consensual, a sentença estrangeira produz efeitos no Brasil independentemente de homologação pelo STJ."
+  ]
+ ],
+ "186-cap25-caso-de-abertura-e-natureza-e-objeto": [
+  [
+   "A ação rescisória é um recurso?",
+   "Não. A rescisória é uma ação, e não um recurso. O recurso prolonga o mesmo processo antes do trânsito em julgado, enquanto a rescisória inaugura nova relação processual depois dele, e é de competência originária de tribunal."
+  ],
+  [
+   "O que são o juízo rescindente e o juízo rescisório?",
+   "No juízo rescindente, o tribunal desconstitui a decisão. No juízo rescisório, profere novo julgamento da causa, quando isso for necessário. Nem toda rescisória tem juízo rescisório, e cada caso depende de seus fatos."
+  ]
+ ],
+ "187-cap25-as-hipoteses-do-art-966": [
+  [
+   "O rol de cabimento da ação rescisória é taxativo?",
+   "Sim. O post explica que o rol do art. 966 é taxativo, e que é preciso distinguir o erro de julgamento, que se corrige em recurso, do vício grave que a lei admite rescindir."
+  ],
+  [
+   "Quais são exemplos de hipóteses que permitem a rescisória?",
+   "O quadro do post inclui corrupção do juiz, juiz impedido ou juízo absolutamente incompetente, dolo ou coação da parte vencedora, ofensa à coisa julgada, violação manifesta de norma jurídica, prova falsa, prova nova e erro de fato."
+  ]
+ ],
+ "188-cap25-legitimidade-art-967": [
+  [
+   "Quem pode propor a ação rescisória segundo o art. 967?",
+   "Têm legitimidade quem foi parte no processo ou seu sucessor, o terceiro juridicamente interessado, o Ministério Público nas hipóteses previstas e quem não foi ouvido em processo em que sua intervenção era obrigatória."
+  ],
+  [
+   "Qual é a diferença entre interesse jurídico e interesse apenas econômico do terceiro?",
+   "O terceiro juridicamente interessado sofre efeito jurídico da decisão. Segundo o post, o credor de uma das partes tem, em regra, interesse de fato, enquanto o titular de relação jurídica dependente da decisão tem interesse jurídico."
+  ]
+ ],
+ "189-cap25-prazo-art-975": [
+  [
+   "Qual é o prazo para propor a ação rescisória?",
+   "O direito à rescisão extingue-se em 2 anos, contados do trânsito em julgado da última decisão proferida no processo (art. 975). É prazo decadencial, sem suspensão ou interrupção por regra geral."
+  ],
+  [
+   "E se a rescisória se basear em prova nova?",
+   "Nesse caso, o termo inicial é a data de descoberta da prova nova, observado o prazo máximo de 5 anos contados do trânsito em julgado da última decisão do processo."
+  ]
+ ],
+ "190-cap25-competencia-peticao-inicial-e-proced": [
+  [
+   "Que tribunal julga a ação rescisória?",
+   "Em regra, o tribunal que proferiu a decisão rescindenda. O STF rescinde seus julgados, o STJ os seus, os TRFs os seus e os dos juízes federais da região, e os Tribunais de Justiça as sentenças de juízes estaduais e seus próprios acórdãos."
+  ],
+  [
+   "Quem precisa depositar 5% do valor da causa ao propor a rescisória?",
+   "O autor, como garantia da multa caso a ação seja declarada inadmissível ou improcedente por unanimidade, até o limite de 1.000 salários mínimos. Estão dispensados, entre outros, os entes públicos, o MP, a Defensoria e quem tem gratuidade da justiça."
+  ]
+ ],
+ "194-cap26-apelacao-arts-1-009-a-1-014": [
+  [
+   "A apelação suspende os efeitos da sentença?",
+   "Em regra sim, pois a apelação tem efeito suspensivo. Há exceções em que a sentença produz efeitos imediatamente após a publicação, como a que condena a pagar alimentos ou a que confirma, concede ou revoga tutela provisória."
+  ],
+  [
+   "O que é a teoria da causa madura?",
+   "Se o processo estiver em condições de imediato julgamento, o tribunal decide desde logo o mérito em hipóteses como a de reformar sentença fundada no art. 485. Assim, não é necessário devolver o processo ao juiz de primeiro grau."
+  ]
+ ],
+ "196-cap26-agravo-interno-art-1-021-e-embargos": [
+  [
+   "Qual o prazo e o cabimento do agravo interno?",
+   "O agravo interno cabe contra decisão proferida pelo relator, para o respectivo órgão colegiado, no prazo de 15 dias úteis. O agravante deve impugnar especificadamente os fundamentos da decisão agravada."
+  ],
+  [
+   "Quando o agravo interno pode gerar multa?",
+   "Se for declarado manifestamente inadmissível ou improcedente em votação unânime, o órgão colegiado, em decisão fundamentada, condenará o agravante a pagar multa entre 1% e 5% do valor atualizado da causa. A multa não decorre do simples desprovimento do recurso."
+  ]
+ ],
+ "197-cap26-remessa-necessaria-e-sucedaneos-recu": [
+  [
+   "A remessa necessária é um recurso?",
+   "Não. Segundo o post, é condição de eficácia da sentença proferida contra a União, os Estados, o Distrito Federal, os Municípios e suas autarquias e fundações de direito público."
+  ],
+  [
+   "Em quais casos a remessa necessária é dispensada?",
+   "O post cita dispensas por valor, conforme limites de salários mínimos para cada ente, e dispensas por fundamento, como sentença baseada em súmula de tribunal superior ou em acórdão em casos repetitivos. Cada caso depende dos fatos."
+  ]
+ ],
+ "200-cap27-recurso-extraordinario-e-recurso-esp": [
+  [
+   "Por que o recurso extraordinário e o especial são chamados de excepcionais?",
+   "Porque têm fundamentação vinculada, cabem contra causa decidida em única ou última instância e não servem para corrigir a justiça do caso concreto. Eles preservam a ordem jurídica: a Constituição no STF e a lei federal no STJ."
+  ],
+  [
+   "Para qual tribunal vai o recurso quando se contesta ato de governo local em face de lei federal?",
+   "Segundo o post, ato de governo local contestado em face de lei federal vai ao STJ, enquanto lei local contestada em face de lei federal vai ao STF. O texto alerta que as bancas costumam inverter esses termos."
+  ]
+ ],
+ "201-cap27-requisitos-e-obices-sumulares": [
+  [
+   "O que é o prequestionamento e por que ele atrapalha recursos extraordinário e especial?",
+   "É a exigência de que a questão tenha sido decidida no acórdão recorrido. Se a questão não foi ventilada na decisão, ou houve omissão sem embargos de declaração, o recurso encontra óbice nas súmulas citadas no post."
+  ],
+  [
+   "O recurso especial serve para reexaminar provas ou interpretar cláusulas de contrato?",
+   "Não. O post cita a Súmula 7 do STJ, pela qual o simples reexame de prova não enseja recurso especial, e a Súmula 5, pela qual a simples interpretação de cláusula contratual também não enseja."
+  ]
+ ],
+ "202-cap27-repercussao-geral": [
+  [
+   "O que é repercussão geral e para qual recurso ela é exigida?",
+   "É requisito exclusivo do recurso extraordinário. O STF considera se a questão constitucional tem relevância econômica, política, social ou jurídica que ultrapasse os interesses das partes."
+  ],
+  [
+   "O que acontece quando o STF reconhece a repercussão geral de uma questão?",
+   "O relator determina a suspensão de todos os processos pendentes sobre a questão em todo o território nacional. O recurso deve ser julgado no prazo de um ano, com preferência sobre os demais."
+  ]
+ ],
+ "207-cap28-caso-de-abertura-e-procedimento-comu": [
+  [
+   "Qual a relação entre procedimento comum e procedimentos especiais?",
+   "O procedimento comum aplica-se a todas as causas, salvo disposição em contrário, e subsidiariamente aos procedimentos especiais. O procedimento especial surge quando a lei adapta as fases iniciais por razões de direito material, e depois disso o rito comum geralmente retoma."
+  ],
+  [
+   "A liminar em reintegração de posse depende do tempo da ocupação?",
+   "Segundo o post, com posse nova, de menos de ano e dia, a liminar é possível. Quando o esbulho tem mais de ano e dia, é exigida a mediação do art. 565, e cada caso depende dos fatos."
+  ]
+ ],
+ "209-cap28-acao-de-exigir-contas-arts-550-a-553": [
+  [
+   "Como funciona a ação de exigir contas?",
+   "O procedimento tem duas fases. Na primeira, o réu é citado para prestar as contas ou contestar em 15 dias; se o pedido for julgado procedente, ele é condenado a prestar as contas em 15 dias. Na segunda, as contas são apuradas, e a sentença final apura o saldo e constitui título executivo judicial."
+  ],
+  [
+   "O que acontece se o réu condenado não prestar as contas?",
+   "O réu perde a possibilidade de impugnar as contas que o autor apresentar. Nessa hipótese, o autor tem 15 dias para apresentar as contas, e o juiz pode determinar perícia, se necessário."
+  ]
+ ],
+ "211-cap28-demarcacao-e-divisao-de-terras-parti": [
+  [
+   "Qual a diferença entre demarcação e divisão de terras?",
+   "A demarcação cabe ao proprietário para obrigar o confinante a estremar os prédios, fixando limites novos ou aviventando os apagados. A divisão cabe ao condômino para obrigar os demais a estremar os quinhões."
+  ],
+  [
+   "Demarcação e divisão podem ser feitas sem processo judicial?",
+   "Sim, o art. 571 admite que sejam feitas por escritura pública, desde que todos os interessados sejam maiores, capazes e concordes."
+  ]
+ ],
+ "212-cap28-dissolucao-parcial-de-sociedade-arts": [
+  [
+   "Para que serve a ação de dissolução parcial de sociedade?",
+   "Ela pode ter por objeto a resolução da sociedade em relação ao sócio falecido, excluído ou que exerceu retirada ou recesso, a apuração dos haveres desse sócio, ou somente uma delas (art. 599)."
+  ],
+  [
+   "Quem é citado nessa ação e em quanto tempo deve responder?",
+   "Os sócios e a sociedade são citados para, em 15 dias, concordar com o pedido ou apresentar contestação (art. 601). A sociedade não será citada se todos os sócios o forem, mas sofre os efeitos da coisa julgada."
+  ]
+ ],
+ "214-cap29-embargos-de-terceiro": [
+  [
+   "Quem pode opor embargos de terceiro?",
+   "Quem não é parte no processo e defende bem seu ou direito incompatível com a constrição judicial, como penhora ou arresto. Podem embargar o proprietário, inclusive o fiduciário, ou o possuidor (art. 674)."
+  ],
+  [
+   "Até quando os embargos de terceiro podem ser apresentados?",
+   "No processo de conhecimento, a qualquer tempo, enquanto não transitada em julgado a sentença. No cumprimento de sentença ou na execução, até cinco dias depois da adjudicação, da alienação por iniciativa particular ou da arrematação, mas sempre antes da assinatura da respectiva carta."
+  ]
+ ],
+ "215-cap29-oposicao-e-habilitacao": [
+  [
+   "O que é oposição e até quando pode ser oferecida?",
+   "É a ação em que um terceiro pretende, no todo ou em parte, a coisa ou o direito discutido entre autor e réu, colocando-se contra ambos. Pode ser oferecida até ser proferida a sentença."
+  ],
+  [
+   "Para que serve a habilitação?",
+   "Serve para que, falecida uma das partes, os interessados passem a sucedê-la no processo. Ela é processada nos autos do processo principal, que fica suspenso a partir de então."
+  ]
+ ],
+ "216-cap29-acao-monitoria": [
+  [
+   "Quando se usa a ação monitória?",
+   "Quando alguém tem prova escrita sem eficácia de título executivo e quer exigir pagamento em dinheiro, entrega de coisa ou obrigação de fazer ou não fazer. O juiz expede mandado para o devedor cumprir em quinze dias."
+  ],
+  [
+   "O que acontece se o devedor não reagir ao mandado monitório?",
+   "Se o devedor nada faz, o mandado se converte em título executivo judicial e o processo segue como cumprimento de sentença. A iniciativa do contraditório fica com o devedor, que pode apresentar embargos."
+  ]
+ ],
+ "217-cap29-enunciados-do-fppc-sumulas-e-temas": [
+  [
+   "O post cita enunciados do Fórum Permanente de Processualistas Civis?",
+   "Não. O post informa que nenhum enunciado do FPPC foi confirmado em fonte oficial naquele ciclo, e por isso nenhum é citado."
+  ],
+  [
+   "Quais súmulas foram confirmadas e usadas neste capítulo?",
+   "São a Súmula 542 do STF e as Súmulas 84, 134, 195, 247, 282, 299, 339, 503, 504 e 531 do STJ."
+  ]
+ ],
+ "218-cap30-caso-de-abertura-e-acoes-de-familia": [
+  [
+   "O divórcio consensual pode ser feito em cartório quando há filho incapaz?",
+   "No caso do post, a tabeliã informa que só faz a escritura se não houver filho incapaz, e por isso o casal precisa de homologação judicial. Cada caso depende dos fatos."
+  ],
+  [
+   "A ação de alimentos segue o mesmo rito das demais ações de família?",
+   "Não. O post alerta que a ação de alimentos e a que trata de interesse de criança ou adolescente seguem a legislação específica, e o capítulo do CPC só se aplica a elas no que couber. A ação de alimentos segue a Lei 5.478/1968."
+  ]
+ ],
+ "219-cap30-divorcio-uniao-estavel-e-regime-de-b": [
+  [
+   "A separação judicial ainda é requisito para o divórcio?",
+   "Não. Segundo o post, a EC 66/2010 eliminou os requisitos prévios, e o STF, no Tema 1.053, fixou que a separação judicial deixou de ser requisito e não subsiste como figura autônoma."
+  ],
+  [
+   "O divórcio pode ser feito em cartório?",
+   "Sim, por escritura pública, quando for consensual e não houver nascituro ou filhos incapazes. O tabelião só lavra a escritura se as partes estiverem assistidas por advogado ou defensor público. Cada situação, porém, depende dos fatos."
+  ]
+ ],
+ "221-cap30-penhor-legal-avaria-grossa-e-restaur": [
+  [
+   "O que é o penhor legal e o credor precisa de ordem do juiz para exercê-lo?",
+   "É a garantia que a lei confere, por exemplo, ao hospedeiro sobre as bagagens dos consumidores e ao locador sobre os móveis do inquilino. Pode ser tomado sem prévia ordem judicial em caso de perigo na demora, mas o credor deve pedir imediatamente a homologação."
+  ],
+  [
+   "O que é avaria grossa?",
+   "É o dano ou a despesa deliberadamente assumida para salvar o navio e a carga de perigo comum, rateados entre os interessados na expedição marítima. Se não há consenso sobre o regulador, o juiz nomeia um de notório conhecimento."
+  ]
+ ],
+ "222-cap30-jurisdicao-voluntaria": [
+  [
+   "O que é jurisdição voluntária?",
+   "É a atuação do juiz na administração de interesses privados, sem lide, quando a lei exige a participação do Estado-juiz para a validade ou eficácia de certos atos. Por isso se fala em interessados, e não em partes."
+  ],
+  [
+   "O juiz na jurisdição voluntária pode decidir sem seguir a legalidade estrita?",
+   "Pode adotar a solução que considerar mais conveniente ou oportuna, mas continua obrigado a fundamentar a decisão e a respeitar o contraditório. Da sentença cabe apelação."
+  ]
+ ],
+ "225-cap31-superendividamento-do-consumidor-nao": [
+  [
+   "O que é superendividamento?",
+   "É a impossibilidade manifesta de o consumidor pessoa natural, de boa-fé, pagar todas as suas dívidas de consumo sem comprometer o mínimo existencial. Ficam fora as dívidas contraídas por fraude ou má-fé e as de produtos ou serviços de luxo de alto valor."
+  ],
+  [
+   "O pedido de repactuação de dívidas declara a insolvência civil do consumidor?",
+   "Não. A lei afasta essa leitura, e o plano de pagamento tem prazo máximo de cinco anos, preservado o mínimo existencial. O resultado em cada situação depende dos fatos."
+  ]
+ ],
+ "226-cap31-improbidade-administrativa-rito-de-l": [
+  [
+   "Qual procedimento se aplica à ação de improbidade administrativa?",
+   "A ação para aplicação das sanções é proposta pelo Ministério Público e segue o procedimento comum do CPC, salvo o que a própria lei dispuser. O réu é citado para contestar em 30 dias, em prazo comum."
+  ],
+  [
+   "É possível fazer acordo em ação de improbidade?",
+   "Sim. A lei admite o acordo de não persecução cível, com ressarcimento integral do dano e reversão da vantagem indevida, oitiva do ente lesado, aprovação pelo órgão competente do Ministério Público e homologação judicial. Cada caso depende dos fatos."
+  ]
+ ],
+ "227-cap31-vias-nao-judiciais-quando-o-juiz-sai": [
+  [
+   "Inventário e divórcio podem ser feitos em cartório?",
+   "Sim, em certas condições. O inventário e a partilha podem ser feitos por escritura pública quando os interessados são capazes e concordes, e o divórcio consensual, quando não há nascituro nem filhos incapazes. Em ambos é necessário advogado ou defensor."
+  ],
+  [
+   "A usucapião pode ser pedida sem ir ao juiz?",
+   "Sim. O post informa que o pedido pode ser processado no cartório de registro de imóveis da comarca, com advogado, ata notarial, planta e memorial descritivo, certidões e documentos da posse."
+  ]
+ ],
+ "228-cap32-caso-de-abertura-e-juizado-especial": [
+  [
+   "Quais princípios orientam o processo no Juizado Especial Cível?",
+   "O processo orienta-se pela oralidade, simplicidade, informalidade, economia processual e celeridade, buscando sempre que possível a conciliação ou a transação (art. 2º da Lei 9.099/1995)."
+  ],
+  [
+   "O CPC se aplica ao Juizado Especial?",
+   "O post traz como regra de método que o CPC é aplicável ao Juizado de forma subsidiária. No caso de abertura, o réu que pede a condenação do autor na própria contestação faz pedido contraposto, e não reconvenção."
+  ]
+ ],
+ "229-cap32-juizado-especial-da-fazenda-publica": [
+  [
+   "Que causas o Juizado Especial da Fazenda Pública pode julgar?",
+   "Causas cíveis de interesse dos Estados, do Distrito Federal, dos Territórios e dos Municípios, até o valor de 60 salários mínimos. Ficam excluídas, entre outras, mandado de segurança, desapropriação, execuções fiscais e ações de improbidade."
+  ],
+  [
+   "O poder público tem prazo em dobro ou reexame necessário no Juizado da Fazenda?",
+   "Não. O post informa que não há prazo diferenciado para os atos processuais, inclusive para recursos, e que não há reexame necessário (arts. 7º e 11)."
+  ]
+ ],
+ "230-cap32-juizado-especial-federal-civel-lei-1": [
+  [
+   "Qual o limite de valor das causas no Juizado Especial Federal Cível?",
+   "Sessenta salários mínimos. O post lista ainda causas excluídas, como mandado de segurança, execução fiscal e ações sobre direitos difusos, coletivos ou individuais homogêneos."
+  ],
+  [
+   "Quem pode ser autor e réu no Juizado Especial Federal?",
+   "Podem ser autores as pessoas físicas, as microempresas e as empresas de pequeno porte. Os réus são a União, as autarquias, as fundações e as empresas públicas federais, e a Caixa Econômica Federal pode ser ré, mas não autora."
+  ]
+ ],
+ "231-cap33-caso-de-abertura-e-o-microssistema-e": [
+  [
+   "O que é o microssistema das ações coletivas?",
+   "É o conjunto formado pela LACP, pelo CDC e por outras leis coletivas, que se completam. Diante de uma lacuna, procura-se a solução primeiro dentro do microssistema e só depois no CPC."
+  ],
+  [
+   "Quais são as categorias de direitos coletivos do CDC?",
+   "O CDC define três: difusos, coletivos em sentido estrito e individuais homogêneos. Os difusos são transindividuais e indivisíveis, com titulares indeterminados ligados por circunstâncias de fato, como o direito ao meio ambiente equilibrado."
+  ]
+ ],
+ "232-cap33-legitimidade": [
+  [
+   "Quem pode propor ação coletiva?",
+   "Entre os legitimados estão o Ministério Público, a Defensoria Pública, a União, os Estados, o Distrito Federal, os Municípios, autarquias, empresas públicas, fundações, sociedades de economia mista e associações. Os legitimados são concorrentes e disjuntivos, ou seja, qualquer um deles pode agir sozinho."
+  ],
+  [
+   "Quais requisitos uma associação precisa cumprir para propor ação coletiva?",
+   "Ela precisa estar constituída há pelo menos um ano e ter, entre suas finalidades institucionais, a proteção do bem tutelado (pertinência temática). Não precisa de autorização da assembleia, e o juiz pode dispensar o prazo de um ano quando houver manifesto interesse social."
+  ]
+ ],
+ "233-cap33-competencia": [
+  [
+   "Onde deve ser proposta a ação civil pública?",
+   "Segundo o art. 2º da LACP, no foro do local onde ocorrer o dano, cujo juízo tem competência funcional para processar e julgar a causa. Essa competência é tratada como absoluta."
+  ],
+  [
+   "E se o dano for regional ou nacional?",
+   "Pelo art. 93 do CDC, se o dano é de âmbito nacional ou regional, o foro é o da Capital do Estado ou do Distrito Federal. Havendo interesse federal, a competência da Justiça Federal pode deslocar a ação."
+  ]
+ ],
+ "234-cap33-inquerito-civil-recomendacao-tac-fun": [
+  [
+   "O inquérito civil é obrigatório antes da ação civil pública?",
+   "Não. O post esclarece que o inquérito civil não é condição para a ação civil pública: o Ministério Público e os demais legitimados podem ajuizá-la sem inquérito."
+  ],
+  [
+   "O que é o termo de ajustamento de conduta (TAC)?",
+   "É um compromisso de ajustamento de conduta às exigências legais, tomado pelos órgãos públicos legitimados, com cominações e eficácia de título executivo extrajudicial (art. 5º, § 6º, da LACP). O post destaca que só órgãos públicos o tomam."
+  ]
+ ],
+ "236-cap33-coisa-julgada-coletiva-cdc-art-103-l": [
+  [
+   "Como funciona a coisa julgada nas ações coletivas sobre direitos difusos?",
+   "A coisa julgada tem eficácia erga omnes, exceto se o pedido for julgado improcedente por insuficiência de provas. Nesse caso, qualquer legitimado pode propor nova ação, com o mesmo fundamento, valendo-se de nova prova."
+  ],
+  [
+   "A sentença coletiva de improcedência impede a ação individual?",
+   "Não. Os efeitos da coisa julgada nos difusos e coletivos não prejudicam os direitos individuais dos integrantes do grupo. Nos individuais homogêneos, quem não interveio como litisconsorte pode propor ação de indenização individual."
+  ]
+ ],
+ "237-cap33-danos-individuais-homogeneos-condena": [
+  [
+   "O que é a condenação genérica na ação coletiva por danos individuais homogêneos?",
+   "É a sentença de procedência que fixa a responsabilidade do réu pelos danos causados, sem individualizar valores nem identificar as vítimas. A prova do dano individual e do nexo fica para a liquidação."
+  ],
+  [
+   "O que é a recuperação fluida (fluid recovery)?",
+   "Se, passado um ano, não houver habilitação de interessados em número compatível com a gravidade do dano, os legitimados podem liquidar e executar a indenização. O produto reverte ao fundo da LACP."
+  ]
+ ],
+ "238-cap33-acao-popular-lei-4-717-1965": [
+  [
+   "Quem pode propor ação popular?",
+   "Qualquer cidadão, provando a cidadania com o título eleitoral ou documento correspondente. Pessoa jurídica não tem legitimidade."
+  ],
+  [
+   "Se a ação popular for julgada improcedente, ela pode ser proposta de novo?",
+   "Se a improcedência foi por deficiência de prova, qualquer cidadão pode propor outra ação com idêntico fundamento, valendo-se de nova prova. Nos demais casos, a sentença tem eficácia erga omnes."
+  ]
+ ],
+ "239-cap33-outros-temas-improbidade-processo-es": [
+  [
+   "O que é um processo estrutural?",
+   "É o litígio em que se pretende reorganizar uma estrutura burocrática, social ou institucional, como uma política pública, um presídio ou um sistema de saúde, que causa ou perpetua a violação de direitos. As decisões costumam ser em cascata, com metas, planos e monitoramento da execução."
+  ],
+  [
+   "Quem pode propor a ação de improbidade, segundo o post?",
+   "A Lei 14.230/2021 atribuiu a legitimidade ao Ministério Público, mas o STF, nas ADIs 7042 e 7043, afastou a exclusividade e reconheceu legitimidade concorrente também ao ente lesado."
+  ]
+ ],
+ "240-cap34-caso-de-abertura-e-mandado-de-segura": [
+  [
+   "Quando cabe mandado de segurança?",
+   "Cabe para proteger direito líquido e certo, não amparado por habeas corpus ou habeas data, quando alguém sofre ou tem justo receio de sofrer violação, ilegal ou com abuso de poder, por parte de autoridade."
+  ],
+  [
+   "Cabe mandado de segurança contra atos de gestão comercial de empresas públicas?",
+   "Não. O art. 1º, § 2º, da Lei 12.016/2009 afasta o mandado contra atos de gestão comercial de administradores de empresas públicas, sociedades de economia mista e concessionárias, e o STF considerou esse parágrafo constitucional na ADI 4296."
+  ]
+ ],
+ "241-cap34-mandado-de-seguranca-coletivo-arts-2": [
+  [
+   "Quem pode impetrar mandado de segurança coletivo?",
+   "Partido político com representação no Congresso Nacional e organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano (art. 21)."
+  ],
+  [
+   "O mandado de segurança coletivo protege direitos difusos?",
+   "Não. Segundo o post, o parágrafo único do art. 21 cobre direitos coletivos e individuais homogêneos, e os direitos difusos não estão no rol do mandado de segurança coletivo."
+  ]
+ ],
+ "242-cap34-habeas-corpus-civel-a-prisao-por-ali": [
+  [
+   "Ainda é possível a prisão civil no Brasil?",
+   "Sim, mas apenas por dívida de pensão alimentícia. A prisão do depositário infiel foi superada pela Súmula Vinculante 25, segundo o post, e restou a prisão por alimentos."
+  ],
+  [
+   "O que o habeas corpus examina na prisão civil por alimentos?",
+   "Ele examina a legalidade da ordem de prisão, como a intimação pessoal, a natureza do débito e os limites do prazo. Não examina o mérito da obrigação alimentar nem a sua revisão."
+  ]
+ ],
+ "243-cap34-habeas-data-lei-9-507-1997": [
+  [
+   "Para que serve o habeas data?",
+   "Serve para conhecer informações sobre a própria pessoa do impetrante em registros de entidades governamentais ou públicas, retificar dados e anotar contestação ou explicação sobre dado verdadeiro, mas sob pendência. Não serve para obter informação sobre terceiros."
+  ],
+  [
+   "É preciso pedir administrativamente antes de ajuizar o habeas data?",
+   "Sim. A inicial deve provar a recusa ou o decurso do prazo sem decisão, que é de mais de dez dias para o acesso e de mais de quinze para retificação ou anotação. Sem essa tentativa, falta interesse de agir."
+  ]
+ ],
+ "244-cap34-mandado-de-injuncao-lei-13-300-2016": [
+  [
+   "Quando cabe mandado de injunção?",
+   "Cabe sempre que a falta total ou parcial de norma regulamentadora torne inviável o exercício de direitos e liberdades constitucionais e de prerrogativas ligadas à nacionalidade, à soberania e à cidadania. A regulamentação é parcial quando as normas editadas são insuficientes."
+  ],
+  [
+   "O que o juiz pode decidir no mandado de injunção?",
+   "Reconhecida a mora legislativa, pode determinar prazo razoável para a edição da norma e estabelecer as condições para o exercício do direito. A decisão tem, em regra, eficácia limitada às partes, podendo ter eficácia mais ampla quando isso for indispensável ao exercício do direito."
+  ]
+ ],
+ "246-cap34-alienacao-fiduciaria-busca-e-apreens": [
+  [
+   "Como o credor comprova a mora do devedor na alienação fiduciária?",
+   "A mora se comprova por carta registrada com aviso de recebimento, sem exigir que a assinatura no aviso seja a do próprio destinatário. O protesto do título não é mais indicado como meio de comprovação, por constar apenas em redação anterior do dispositivo."
+  ],
+  [
+   "Depois da busca e apreensão liminar, o devedor ainda pode agir?",
+   "Sim. No prazo de cinco dias, o devedor pode pagar a integralidade da dívida pendente, segundo os valores apresentados pelo credor, e o bem lhe será restituído livre do ônus. Ele tem quinze dias da execução da liminar para contestar. Cada caso depende dos fatos."
+  ]
+ ],
+ "247-cap34-desapropriacao-imissao-na-posse-e-us": [
+  [
+   "O que a desapropriação por utilidade pública exige?",
+   "Exige declaração de utilidade pública e justa e prévia indenização em dinheiro, conforme o art. 5º, XXIV, da Constituição. Ela se processa na Justiça comum do local do bem."
+  ],
+  [
+   "O que pode ser discutido na contestação da desapropriação?",
+   "Segundo o art. 20 do decreto-lei, a contestação só pode tratar de vício do processo judicial ou de impugnação do preço. Qualquer outra questão deve ser decidida por ação direta."
+  ]
+ ],
+ "248-cap35-caso-de-abertura-e-quem-e-fazenda-pu": [
+  [
+   "Quem é considerado Fazenda Pública para o prazo em dobro?",
+   "O art. 183 do CPC dá o prazo em dobro à União, aos Estados, ao Distrito Federal, aos Municípios e às respectivas autarquias e fundações de direito público."
+  ],
+  [
+   "Quem representa a União e os Estados em juízo?",
+   "A União é representada pela Advocacia-Geral da União, e os Estados e o Distrito Federal pelas Procuradorias. Os Municípios são representados por procuradorias municipais ou advogados, segundo o post."
+  ]
+ ],
+ "250-cap35-prescricao-contra-a-fazenda": [
+  [
+   "Em quanto tempo prescrevem as dívidas e ações contra a Fazenda Pública?",
+   "Em regra, prescrevem em cinco anos, contados da data do ato ou fato do qual se originarem, conforme o art. 1º do Decreto 20.910/1932. Há ressalva para prescrições de menor prazo previstas em outras leis."
+  ],
+  [
+   "Qual é a diferença entre a Fazenda negar o direito e apenas reduzir parcelas?",
+   "Se a Fazenda nega o próprio direito, a prescrição atinge o fundo de direito a partir da data do ato. Se apenas nega ou reduz parcelas, a prescrição é progressiva e alcança só o que venceu há mais de cinco anos da propositura da ação; cada caso depende dos fatos."
+  ]
+ ]
+}
