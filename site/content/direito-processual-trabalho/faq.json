@@ -1,1 +1,1242 @@
-{}
+{
+ "001-cap01-o-que-e-o-direito-processual-do-trab": [
+  [
+   "Para que serve o direito processual do trabalho?",
+   "Ele reúne os princípios, as normas e as instituições que organizam a solução, pela Justiça, dos conflitos individuais e coletivos nascidos das relações de trabalho. Seu núcleo está no Título X da CLT, complementado por leis esparsas e pelo CPC."
+  ],
+  [
+   "O processo do trabalho é totalmente independente do processo civil?",
+   "Não. O post apresenta a posição mais segura como autonomia relativa: o processo do trabalho tem institutos próprios, mas a CLT e o CPC admitem a aplicação subsidiária do processo comum. O CPC funciona como regra de integração, e não de substituição."
+  ]
+ ],
+ "002-cap01-principios": [
+  [
+   "A proibição de decisão-surpresa vale na Justiça do Trabalho?",
+   "Sim. A vedação da decisão-surpresa também vale no processo do trabalho. Segundo a IN 39/2016 do TST, é surpresa a decisão que aplica fundamento jurídico ou se apoia em fato que não foi submetido à manifestação prévia de uma ou das duas partes."
+  ],
+  [
+   "O recurso não conhecido por falta de prazo ou preparo é uma decisão-surpresa?",
+   "Não. Como a parte sabe que o recurso exige pressupostos de admissibilidade, como prazo, preparo e representação, não conhecer do recurso por falta de um deles não é decisão-surpresa. Mas, se o preparo das custas for insuficiente, a lei prevê oportunidade de complementação."
+  ]
+ ],
+ "003-cap01-interpretacao-e-integracao-subsidiar": [
+  [
+   "O que o juiz deve levar em conta ao interpretar as regras do processo do trabalho?",
+   "Valem os métodos clássicos de interpretação (gramatical, lógico, sistemático, histórico e teleológico) e a interpretação conforme a Constituição. Como norte, o art. 8º do CPC manda atender aos fins sociais e às exigências do bem comum."
+  ],
+  [
+   "O CPC pode ser usado no processo do trabalho quando a CLT não diz nada?",
+   "Sim, de forma subsidiária e supletiva, em caso de omissão e desde que haja compatibilidade com as normas e os princípios do processo do trabalho. O art. 15 do CPC não revogou o art. 769 da CLT, então o requisito duplo permanece."
+  ]
+ ],
+ "004-cap01-eficacia-da-lei-processual-no-tempo": [
+  [
+   "Uma lei processual nova vale para processos que já estão em andamento?",
+   "Sim, em regra. Pelo art. 14 do CPC, a norma processual não retroage e se aplica imediatamente aos processos em curso, respeitados os atos já praticados e as situações consolidadas sob a lei antiga. Isso é chamado de teoria do isolamento dos atos processuais."
+  ],
+  [
+   "A partir de quando as regras novas da Reforma Trabalhista, como os honorários de sucumbência, passam a valer nos processos?",
+   "Segundo o post, a Lei 13.467/2017 é situada pelo TST e pela IN 41/2018 como em vigor desde 11 de novembro de 2017. Os honorários de sucumbência do art. 791-A da CLT, por exemplo, só valem para ações propostas depois dessa data. Cada caso depende dos fatos e da data de ajuizamento."
+  ]
+ ],
+ "005-cap02-por-que-estudar-a-historia-do-proces": [
+  [
+   "De que formas a história do processo do trabalho costuma aparecer em concursos?",
+   "Segundo o post, aparece de três formas: perguntas de linha do tempo, de intertemporalidade (se uma regra vale para ações propostas antes da Reforma) e de conceito. A de conceito pede que se relacione a origem do sistema com traços atuais, como a conciliação e a oralidade."
+  ],
+  [
+   "Por que o procedimento trabalhista tem audiência una, defesa oral e ênfase na conciliação?",
+   "O post explica que esses traços são herança da origem do sistema, concebido para resolver conflitos de forma rápida, com participação de representantes de empregados e empregadores. A tensão entre essa herança e a modernização ajuda a entender mudanças como a Reforma de 2017."
+  ]
+ ],
+ "006-cap02-a-constituicao-de-1988-e-as-emendas": [
+  [
+   "O que mudou na Justiça do Trabalho com a Emenda Constitucional 24/1999?",
+   "A emenda extinguiu a representação classista. As antigas Juntas de Conciliação e Julgamento, com juiz togado e dois classistas, deram lugar às Varas do Trabalho com juiz singular, e os Tribunais Regionais deixaram de ter juízes classistas."
+  ],
+  [
+   "De onde vem a execução de contribuições previdenciárias pela Justiça do Trabalho?",
+   "Ela começou com a Emenda Constitucional 20/1998, que atribuiu à Justiça do Trabalho a execução de ofício das contribuições sociais decorrentes das sentenças que proferir. Com a EC 45/2004, o conteúdo passou ao inciso VIII do art. 114."
+  ]
+ ],
+ "011-cap03-o-desenho-constitucional": [
+  [
+   "Quais são os órgãos da Justiça do Trabalho?",
+   "Segundo o art. 111 da Constituição, são os Juízes do Trabalho (nas Varas) no primeiro grau, os Tribunais Regionais do Trabalho no segundo grau e o Tribunal Superior do Trabalho como instância superior. Junto ao TST funcionam ainda a ENAMAT e o CSJT."
+  ],
+  [
+   "Por que a CLT ainda fala em Junta de Conciliação e Julgamento?",
+   "É uma questão histórica. Desde a EC 24/1999, onde a CLT diz Junta lê-se Vara do Trabalho, e onde diz presidente da Junta lê-se juiz do trabalho. A mesma Emenda extinguiu a representação classista."
+  ]
+ ],
+ "012-cap03-o-tribunal-superior-do-trabalho": [
+  [
+   "Quem pode ser Ministro do Tribunal Superior do Trabalho e como é escolhido?",
+   "O TST tem vinte e sete Ministros, com mais de 35 e menos de 70 anos, notável saber jurídico e reputação ilibada. A nomeação é feita pelo Presidente da República, após aprovação da maioria absoluta do Senado Federal."
+  ],
+  [
+   "Todo juiz de TRT pode concorrer às vagas do TST destinadas à magistratura de carreira?",
+   "Não. O juiz que chegou ao TRT pelo quinto constitucional, como advogado ou membro do MPT, não concorre a essas vagas, porque a Constituição exige juízes oriundos da magistratura da carreira."
+  ]
+ ],
+ "013-cap03-os-tribunais-regionais-do-trabalho": [
+  [
+   "Como são formados os Tribunais Regionais do Trabalho?",
+   "Os TRTs têm no mínimo sete juízes, nomeados pelo Presidente da República entre brasileiros com mais de trinta e menos de setenta anos. Um quinto vem da advocacia e do Ministério Público do Trabalho, e os demais são juízes do trabalho promovidos por antiguidade e merecimento, alternadamente."
+  ],
+  [
+   "Todo Estado tem um TRT próprio?",
+   "Não necessariamente. A redação atual da Constituição não garante um tribunal em cada Estado, e a divisão das Regiões é fixada em lei. Por isso, a jurisdição de um TRT pode abranger mais de um Estado."
+  ]
+ ],
+ "014-cap03-as-varas-do-trabalho-e-os-juizes": [
+  [
+   "Como alguém ingressa na carreira de juiz do trabalho?",
+   "O cargo inicial é o de juiz do trabalho substituto, por concurso público de provas e títulos, com participação da OAB em todas as fases. O bacharel em Direito precisa ter, no mínimo, três anos de atividade jurídica."
+  ],
+  [
+   "O que a Vara do Trabalho faz e quem a auxilia?",
+   "A Vara concilia e julga os dissídios individuais, como os de remuneração, férias e indenizações por rescisão, além de executar suas decisões. Conta com secretaria, distribuidor, quando há mais de uma Vara, e oficiais de justiça avaliadores."
+  ]
+ ],
+ "015-cap03-juizes-de-direito-com-jurisdicao-tra": [
+  [
+   "Quando um juiz de direito pode julgar causas trabalhistas?",
+   "Quando a comarca não é abrangida por uma Vara do Trabalho, a lei pode atribuir a jurisdição trabalhista ao juiz de direito. Ele tem a mesma competência da Vara e aplica o rito da CLT."
+  ],
+  [
+   "Para onde vai o recurso contra a decisão do juiz de direito em causa trabalhista?",
+   "O recurso vai sempre ao Tribunal Regional do Trabalho, e não ao Tribunal de Justiça. Além disso, quando a Vara do Trabalho é instalada, cessa a competência trabalhista do juiz de direito, inclusive para executar as sentenças que ele proferiu."
+  ]
+ ],
+ "016-cap03-corregedorias": [
+  [
+   "O que mudou na Corregedoria-Geral da Justiça do Trabalho depois de 2024?",
+   "A Lei 14.824/2024 revogou o art. 709 da CLT e passou a regular a matéria no âmbito do CSJT. O Corregedor-Geral é eleito pelo Pleno do TST e fiscaliza os serviços judiciários de segundo grau, além de decidir correições parciais contra atos dos TRTs ou de seus membros."
+  ],
+  [
+   "Quem faz a correição sobre as Varas do Trabalho?",
+   "O Corregedor-Geral não fiscaliza diretamente as Varas. A correição sobre elas cabe ao Presidente do TRT, pelo menos uma vez por ano, ou ao Corregedor Regional, onde existir."
+  ]
+ ],
+ "018-cap04-competencia-em-razao-da-pessoa-e-fun": [
+  [
+   "Quem está sujeito à jurisdição da Justiça do Trabalho?",
+   "Estão sujeitos a ela empregados e empregadores, trabalhadores avulsos e seus tomadores, operadores portuários e OGMO, sindicatos, o MPT e, em certas hipóteses, a União. Cada caso depende dos fatos."
+  ],
+  [
+   "Um Estado estrangeiro pode ser processado na Justiça do Trabalho por causa trabalhista?",
+   "Em causas sobre atos de gestão, como a contratação de empregados locais, não há imunidade de jurisdição. A imunidade de execução, porém, é conservada, salvo renúncia ou bens não afetos à representação diplomática ou consular."
+  ]
+ ],
+ "019-cap04-competencia-em-razao-do-lugar-clt-ar": [
+  [
+   "Em qual cidade devo ajuizar a reclamação trabalhista?",
+   "A regra do art. 651 da CLT é a localidade onde o empregado presta serviços ao empregador, ainda que tenha sido contratado em outro local ou no estrangeiro. Há exceções, como a do agente ou viajante comercial e a do empregador que promove atividades fora do lugar do contrato, em que o empregado pode optar. Cada caso depende dos fatos."
+  ],
+  [
+   "Como o reclamado pode contestar o local escolhido para o processo?",
+   "Por meio da exceção de incompetência territorial, apresentada em cinco dias a contar da notificação, antes da audiência. Ela suspende o processo até ser decidida, e a decisão em regra não tem recurso imediato."
+  ]
+ ],
+ "020-cap04-conflitos-de-competencia": [
+  [
+   "O que é um conflito de competência e quem pode suscitá-lo?",
+   "Há conflito quando dois ou mais juízes se consideram competentes (positivo) ou incompetentes (negativo) para a mesma causa. Podem suscitá-lo os juízes e tribunais do trabalho, o Ministério Público do Trabalho e a parte interessada ou seu representante."
+  ],
+  [
+   "Quem julga o conflito de competência e quando ele não existe?",
+   "Quem julga depende de quem está em conflito: por exemplo, o TRT decide entre Varas da mesma região e o TST entre TRTs. Não há conflito entre o TRT e a Vara a ele vinculada, nem quando já existe sentença transitada em julgado de um dos juízos."
+  ]
+ ],
+ "021-cap05-ponto-de-partida-como-se-fixa-a-comp": [
+  [
+   "Como se decide se a Justiça do Trabalho é competente para uma ação?",
+   "A competência é definida à vista da petição inicial: se o autor narra uma relação de trabalho e faz pedido que dela decorre, a Justiça do Trabalho pode examinar a existência dessa relação. Isso vale mesmo que, ao final, ela conclua que o vínculo não existe."
+  ],
+  [
+   "A Justiça do Trabalho só julga casos de emprego com carteira assinada?",
+   "Não, pois a expressão \"relação de trabalho\" é mais ampla que \"relação de emprego\" e abrange, em tese, o trabalho de pessoa natural em favor de outrem, com ou sem subordinação. Ainda assim há filtros, que excluem, por exemplo, o servidor estatutário, as relações de consumo e a matéria penal. Cada caso depende dos fatos narrados."
+  ]
+ ],
+ "022-cap05-relacao-de-trabalho-relacao-de-consu": [
+  [
+   "Se um advogado ou médico cobra honorários do cliente, qual Justiça julga?",
+   "Segundo a Súmula 363 do STJ, a cobrança ajuizada por profissional liberal contra o cliente é da Justiça estadual. A relação é de prestação de serviço a cliente, de natureza civil ou de consumo, e não relação de trabalho."
+  ],
+  [
+   "Como saber se o caso é de relação de trabalho ou de consumo?",
+   "Quem presta o serviço como fornecedor e cobra do destinatário final configura relação de consumo, de competência da Justiça estadual. Quem presta trabalho pessoal a um tomador e faz pedido de natureza trabalhista traz uma relação de trabalho, em regra da Justiça do Trabalho. Reconhecer ou não o vínculo é outra questão, que depende do mérito de cada caso."
+  ]
+ ],
+ "023-cap05-servidores-publicos": [
+  [
+   "Toda ação de servidor público contra o ente público é julgada pela Justiça do Trabalho?",
+   "Não. No julgamento da ADI 3395, o STF fixou que a expressão relação do trabalho exclui os vínculos jurídico-estatutários. Assim, o servidor estatutário litiga na Justiça comum, e o empregado público celetista, na Justiça do Trabalho quanto às verbas trabalhistas."
+  ],
+  [
+   "E o servidor que começou como celetista e depois passou a estatutário?",
+   "Segundo o post, a Justiça do Trabalho julga o período celetista, e a Justiça comum julga o período posterior à instituição do regime jurídico único. O caso concreto pode trazer particularidades."
+  ]
+ ],
+ "024-cap05-acidente-de-trabalho-sumula-vinculan": [
+  [
+   "Quem julga a ação de indenização por acidente de trabalho contra o empregador?",
+   "A Justiça do Trabalho. O STF mudou seu entendimento em 2005 e consolidou a regra na Súmula Vinculante 22, que alcança também as ações de dependentes ou sucessores do trabalhador falecido."
+  ],
+  [
+   "E as ações contra o INSS por causa de acidente de trabalho, ficam em qual Justiça?",
+   "Segundo o post, o benefício acidentário, em que o segurado litiga contra o INSS, continua na Justiça estadual. Já a ação regressiva do INSS contra o empregador seria da Justiça Federal, segundo o curso, com a ressalva de confirmar em fonte oficial."
+  ]
+ ],
+ "025-cap05-contribuicoes-previdenciarias-sumula": [
+  [
+   "A Justiça do Trabalho pode cobrar contribuições previdenciárias de ofício?",
+   "Sim, mas apenas as relativas ao objeto da condenação das sentenças que proferir e dos acordos que homologar, conforme a Súmula Vinculante 53 e o art. 114, VIII, da Constituição. Ou seja, a execução de ofício está ligada ao título judicial."
+  ],
+  [
+   "E se a sentença apenas reconhece o vínculo de emprego, sem condenar em salários?",
+   "Segundo o post, nesse caso não há execução de ofício das contribuições do período reconhecido, porque a decisão não é título executivo delas. A situação muda quando há condenação em verbas salariais ou acordo homologado com parcelas de natureza salarial."
+  ]
+ ],
+ "027-cap05-outras-fronteiras-que-a-prova-explor": [
+  [
+   "A Justiça do Trabalho julga crimes ligados ao trabalho?",
+   "Não. O post informa que ela não processa ações penais, ainda que o fato decorra da relação de trabalho, como no caso de crime contra a organização do trabalho."
+  ],
+  [
+   "Que outros assuntos estão dentro ou fora da competência trabalhista?",
+   "Estão dentro, por exemplo, os dissídios do trabalhador avulso e portuário, as penalidades administrativas da fiscalização do trabalho e a homologação de acordo extrajudicial em matéria trabalhista. A contribuição sindical de servidor estatutário, por sua vez, fica na Justiça comum."
+  ]
+ ],
+ "028-cap06-as-partes-e-suas-capacidades": [
+  [
+   "Qual a diferença entre capacidade de ser parte, capacidade processual e capacidade postulatória?",
+   "A capacidade de ser parte é a aptidão para ser titular de direitos e deveres processuais, e pertence a toda pessoa natural ou jurídica e a entes como o espólio e a massa falida. A capacidade processual é a aptidão para praticar sozinho os atos do processo, e o trabalhador a adquire aos 18 anos. A capacidade postulatória é a aptidão para formular pedidos e praticar atos técnicos, em regra do advogado."
+  ],
+  [
+   "Como um menor de 18 anos pode reclamar na Justiça do Trabalho?",
+   "Pelo art. 793 da CLT, a reclamação do menor de 18 anos é feita por seus representantes legais e, na falta deles, pela Procuradoria da Justiça do Trabalho, pelo sindicato, pelo Ministério Público estadual ou por curador nomeado em juízo. Se houver falha na representação, o juiz deve suspender o processo e fixar prazo para corrigi-la, em vez de extingui-lo de imediato."
+  ]
+ ],
+ "030-cap06-jus-postulandi": [
+  [
+   "O trabalhador pode ir à Justiça do Trabalho sem advogado?",
+   "Sim, em regra. O art. 791 da CLT permite que empregados e empregadores reclamem pessoalmente e acompanhem a reclamação até o final, mas esse direito se limita às Varas do Trabalho e aos Tribunais Regionais do Trabalho."
+  ],
+  [
+   "Em quais situações a presença de advogado é obrigatória?",
+   "Segundo a Súmula 425 do TST, não há jus postulandi na ação rescisória, na ação cautelar, no mandado de segurança e nos recursos de competência do TST. A homologação de acordo extrajudicial também exige que as partes tenham advogado, e elas não podem ter advogado comum."
+  ]
+ ],
+ "031-cap06-o-mandato": [
+  [
+   "De que formas o advogado pode ter poderes para representar a parte no processo do trabalho?",
+   "Há três formas: o mandato expresso, por procuração escrita; o apud acta, registrado em ata de audiência a requerimento verbal do advogado e com anuência da parte; e o tácito, quando o advogado comparece com a parte em audiência e isso é registrado em ata."
+  ],
+  [
+   "O mandato tácito dá ao advogado todos os poderes?",
+   "Não. Ele confere apenas os poderes gerais para o foro, a cláusula ad judicia, e não autoriza poderes especiais como confessar, transigir ou desistir, que devem constar expressamente da procuração."
+  ]
+ ],
+ "032-cap06-substituicao-processual-pelo-sindica": [
+  [
+   "O sindicato precisa de procuração dos trabalhadores para ir à Justiça?",
+   "Não. Com base no art. 8º, III, da Constituição e no entendimento do STF no Tema 823, o sindicato age em nome próprio, sem procuração, sem lista de substituídos e sem importar se o trabalhador é filiado. Cada caso, porém, depende dos fatos."
+  ],
+  [
+   "Qual a diferença entre a atuação do sindicato e a de uma associação?",
+   "O sindicato atua por substituição processual, em nome próprio e sem autorização. A associação, como regra, atua por representação e precisa de autorização expressa dos associados."
+  ]
+ ],
+ "033-cap06-litisconsorcio": [
+  [
+   "O que é reclamação plúrima?",
+   "É a reunião, num só processo, de várias reclamações com identidade de matéria, desde que os empregados sejam da mesma empresa ou estabelecimento. Continua sendo um dissídio individual, e não coletivo, e o juiz pode limitar o número de litigantes se isso dificultar a defesa ou a rápida solução."
+  ],
+  [
+   "Quando há vários reclamados, a revelia de um deles gera confissão?",
+   "Se algum dos reclamados contestar, a revelia dos demais não produz confissão. Já o prazo em dobro para litisconsortes com advogados diferentes, segundo o post, não se aplica a autos eletrônicos, como os do PJe."
+  ]
+ ],
+ "035-cap07-o-ministerio-publico-do-trabalho": [
+  [
+   "De que formas o Ministério Público do Trabalho atua em um processo?",
+   "Pode atuar como parte, propondo a ação, produzindo provas e recorrendo, como na ação civil pública. Também pode atuar como fiscal da ordem jurídica, emitindo parecer e requerendo diligências sem ser autor nem réu."
+  ],
+  [
+   "O que acontece se o MPT deveria ser intimado como fiscal e não foi?",
+   "Quando a intervenção é obrigatória nas hipóteses legais, a ausência de intimação pode gerar nulidade, desde que haja prejuízo. Cada situação depende dos fatos do processo."
+  ]
+ ],
+ "036-cap07-os-sindicatos-no-processo": [
+  [
+   "De que formas o sindicato pode atuar em um processo trabalhista?",
+   "O post lista cinco papéis: substituto processual, parte em dissídio coletivo, autor da ação de cumprimento, prestador de assistência judiciária e litisconsorte necessário nas ações de anulação de cláusulas de convenção ou acordo."
+  ],
+  [
+   "O sindicato precisa de autorização dos trabalhadores para defender a categoria em juízo?",
+   "Na substituição processual, não. A legitimidade é ampla, independe de autorização e de rol de substituídos, e a ação sindical interrompe a prescrição dos substituídos, segundo a jurisprudência do TST."
+  ]
+ ],
+ "039-cap08-atos-e-termos-processuais": [
+  [
+   "Em quais dias e horários os atos processuais podem ser praticados?",
+   "Pelo art. 770 da CLT, os atos são públicos e realizados em dias úteis, das 6 às 20 horas. A penhora pode ocorrer em domingo ou feriado, com autorização expressa do juiz. As audiências têm regra própria, em dias úteis das 8 às 18 horas, sem ultrapassar cinco horas seguidas, salvo matéria urgente."
+  ],
+  [
+   "Até que horas posso enviar uma petição pelo sistema eletrônico no último dia do prazo?",
+   "Pelo post, as petições enviadas por meio eletrônico para cumprir prazo são tempestivas se chegarem até as 24 horas do último dia. Se o sistema do Judiciário ficar indisponível por motivo técnico, o prazo é prorrogado até o primeiro dia útil seguinte à solução do problema."
+  ]
+ ],
+ "040-cap08-prazos": [
+  [
+   "Os prazos processuais trabalhistas contam dias corridos ou dias úteis?",
+   "Desde a Lei 13.467/2017, o art. 775 da CLT manda contar os prazos processuais em dias úteis, excluindo o dia do começo e incluindo o do vencimento. A regra não vale para prazos de direito material, como a prescrição e o aviso prévio."
+  ],
+  [
+   "O juiz pode aumentar um prazo? Até quando?",
+   "Sim. O art. 775 permite ao juiz dilatar os prazos processuais, adequando-os às necessidades do conflito, mas isso deve ser determinado antes do vencimento. Prazo já consumado não se reabre, salvo a justa causa prevista no CPC."
+  ]
+ ],
+ "041-cap08-comunicacao-dos-atos": [
+  [
+   "Como o reclamado é avisado de que foi processado na Justiça do Trabalho?",
+   "Em regra, a notificação é feita por registro postal, bastando a entrega no endereço correto. Pela Súmula 16 do TST, presume-se recebida 48 horas depois da postagem, e quem alega não ter recebido deve provar isso."
+  ],
+  [
+   "Quando é possível a citação por edital?",
+   "Se o reclamado criar embaraços ao recebimento ou não for encontrado, a notificação pode ser feita por edital. No procedimento sumaríssimo, porém, ela não é cabível, e cabe ao autor indicar o nome e o endereço corretos do reclamado."
+  ]
+ ],
+ "042-cap08-custas-e-despesas-processuais": [
+  [
+   "Quanto são as custas no processo do trabalho e quem paga?",
+   "As custas são de 2% sobre a base de cálculo, observados o mínimo e o máximo fixados em lei. Em regra são pagas pelo vencido, após o trânsito em julgado, ou dentro do prazo do recurso, se houver recurso. No acordo, são divididas em partes iguais, salvo ajuste diverso."
+  ],
+  [
+   "O que é deserção de um recurso?",
+   "É a pena de não conhecimento do recurso por falta de preparo, que inclui as custas e, quando exigível, o depósito recursal. Se o recolhimento for apenas insuficiente, o recorrente intimado pode complementar o valor em cinco dias, mas a ausência total de comprovação no prazo do recurso não pode ser corrigida."
+  ]
+ ],
+ "043-cap08-responsabilidade-por-dano-processual": [
+  [
+   "O que a CLT considera litigância de má-fé?",
+   "O art. 793-B traz hipóteses como deduzir pretensão ou defesa contra texto expresso de lei ou fato incontroverso, alterar a verdade dos fatos, resistir sem justificativa ao andamento do processo e interpor recurso com intuito protelatório."
+  ],
+  [
+   "Qual a consequência para quem litiga de má-fé?",
+   "O juízo condena a pessoa a pagar multa superior a 1% e inferior a 10% do valor corrigido da causa, a indenizar a parte contrária pelos prejuízos e a arcar com honorários e despesas. A testemunha que altera a verdade intencionalmente também pode receber multa."
+  ]
+ ],
+ "044-cap08-nulidades": [
+  [
+   "Todo ato processual com defeito é automaticamente anulado?",
+   "Não. A nulidade depende de pronunciamento judicial, e até lá o ato viciado produz efeitos. Além disso, o art. 794 da CLT só admite nulidade quando houver manifesto prejuízo às partes."
+  ],
+  [
+   "O que a parte deve fazer se o juiz indeferir uma prova na audiência e ela se sentir prejudicada?",
+   "Deve registrar o protesto na própria ata da audiência, o chamado protesto antipreclusivo. Sem esse protesto, a nulidade se convalida, e guardá-la para alegar só depois da sentença desfavorável é a chamada nulidade de algibeira, que viola a boa-fé processual."
+  ]
+ ],
+ "045-cap08-preclusao": [
+  [
+   "Qual é um exemplo de preclusão temporal e outro de preclusão lógica?",
+   "Preclusão é a perda de uma faculdade processual. O post apresenta quatro modalidades: temporal, lógica, consumativa e a que impede o juiz de reexaminar questão já decidida."
+  ],
+  [
+   "Dê um exemplo de preclusão temporal e outro de preclusão lógica.",
+   "Perder o prazo para recorrer é preclusão temporal, porque a faculdade não foi exercida no prazo. Pagar a condenação e depois recorrer é preclusão lógica, pois o ato anterior é incompatível com o recurso."
+  ]
+ ],
+ "046-cap09-o-processo-judicial-eletronico-na-ju": [
+  [
+   "O que é o PJe na Justiça do Trabalho?",
+   "É o sistema informatizado único de tramitação dos processos judiciais trabalhistas, ratificado pela Resolução 185/2017 do CSJT. Nele os atos são produzidos, registrados e publicados exclusivamente em meio eletrônico, com assinatura digital."
+  ],
+  [
+   "Até que horas é possível enviar uma petição no processo eletrônico para cumprir o prazo?",
+   "O ato é considerado praticado no dia e na hora do envio ao sistema, e as petições são tempestivas se enviadas até as 24 horas do último dia do prazo. Se o sistema ficar indisponível por motivo técnico, o prazo é prorrogado até o primeiro dia útil seguinte à solução do problema."
+  ]
+ ],
+ "047-cap09-comunicacao-eletronica-dos-atos-quat": [
+  [
+   "Como se contam os prazos quando a intimação é feita pelo portal do sistema?",
+   "Se a pessoa cadastrada consulta a intimação, ela se considera feita no dia da consulta, e o prazo começa no primeiro dia útil seguinte. Se não consulta, a intimação se considera realizada ao fim de dez dias corridos contados do envio, e o prazo começa no dia útil seguinte."
+  ],
+  [
+   "Os dez dias corridos da ciência tácita são um prazo processual?",
+   "Não. Esses dez dias são o prazo para consultar a intimação, fixado em dias corridos pela própria lei. A regra de dias úteis da CLT vale para os prazos processuais. Por isso, o controle de prazos deve acompanhar o envio da intimação, e não só a leitura."
+  ]
+ ],
+ "048-cap09-prazos-em-dias-uteis-metodo-de-conta": [
+  [
+   "Os prazos no processo do trabalho contam em dias corridos ou úteis?",
+   "Contam em dias úteis, com exclusão do dia do começo e inclusão do dia do vencimento. Dia útil é, em linhas gerais, aquele em que há expediente forense, o que exclui sábados, domingos e feriados."
+  ],
+  [
+   "Os prazos correm no fim do ano?",
+   "O art. 775-A da CLT suspende o curso do prazo processual de 20 de dezembro a 20 de janeiro, inclusive. Nesse período não há audiências nem sessões de julgamento, embora juízes e auxiliares continuem trabalhando."
+  ]
+ ],
+ "049-cap09-deposito-recursal": [
+  [
+   "Para que serve o depósito recursal e quem precisa fazê-lo?",
+   "Ele é uma garantia do juízo, e não uma taxa: serve para assegurar a futura execução e desestimular recursos protelatórios. É exigido apenas do empregador condenado em pecúnia, para poder recorrer."
+  ],
+  [
+   "O que acontece se o depósito recursal for insuficiente ou não for comprovado no prazo?",
+   "Se for insuficiente, a parte é intimada para complementar em cinco dias, e sem a complementação o recurso é considerado deserto. Se não houver comprovação do depósito no prazo do recurso, não se concede prazo para regularizar. Os valores são atualizados anualmente, e o post orienta consultar a tabela vigente do TST."
+  ]
+ ],
+ "050-cap10-dissidio-individual-e-dissidio-colet": [
+  [
+   "O dissídio é coletivo quando tem muitos autores?",
+   "Não. O critério é a natureza do interesse: no coletivo ele é abstrato, de categorias, por seus sindicatos. Cinquenta empregados da mesma empresa pedindo horas extras formam um dissídio individual plúrimo, pois cada um tem direito concreto."
+  ],
+  [
+   "O que é a sentença normativa e como ela é cumprida?",
+   "É a sentença do dissídio coletivo que cria ou interpreta normas, com vigência máxima de quatro anos. Ela não se executa diretamente: cumpre-se por ação de cumprimento, proposta na Vara do Trabalho pelos empregados ou pelo sindicato."
+  ]
+ ],
+ "051-cap10-os-procedimentos-do-dissidio-individ": [
+  [
+   "Qual a diferença entre os ritos sumário, sumaríssimo e ordinário?",
+   "O critério principal é o valor da causa: o rito sumário vai até dois salários mínimos, o sumaríssimo até 40 e o ordinário acima de 40, além das causas com a Administração direta, autárquica e fundacional. Cada rito tem regras próprias, como o número de testemunhas e a possibilidade de citação por edital."
+  ],
+  [
+   "O autor pode escolher livremente o rito sumaríssimo?",
+   "Não. Segundo o post, o rito é de ordem pública, não é opção do autor, e o juiz o controla de ofício. O valor considerado é o da soma dos pedidos na data do ajuizamento."
+  ]
+ ],
+ "052-cap10-a-peticao-inicial-clt-art-840": [
+  [
+   "O que a petição inicial trabalhista precisa conter?",
+   "Quando escrita, deve conter a designação do juízo, a qualificação das partes, a breve exposição dos fatos, o pedido certo, determinado e com indicação de valor, e a data e a assinatura. Não se exigem fundamentos jurídicos nem requerimento de provas, mas a causa de pedir precisa ser compreensível."
+  ],
+  [
+   "O que acontece com o pedido sem indicação de valor?",
+   "Pelo art. 840, § 3º, os pedidos que não atendam aos requisitos são extintos sem resolução do mérito, e a extinção atinge os pedidos defeituosos, não necessariamente todo o processo. Segundo as fontes citadas no post, o STF validou a exigência de valor na ADI 6002, admitindo valor estimado e oportunidade de correção da inicial."
+  ]
+ ],
+ "053-cap10-emenda-indeferimento-e-aditamento": [
+  [
+   "A petição inicial pode ser rejeitada logo de cara?",
+   "A leitura dominante é que o indeferimento só cabe se a parte, intimada a corrigir o defeito em quinze dias e com indicação precisa do que ajustar, não o fizer, ressalvadas as hipóteses do art. 330 do CPC. Da decisão cabe recurso ordinário."
+  ],
+  [
+   "Até quando o autor pode alterar o pedido ou a causa de pedir?",
+   "O aditamento é livre até o recebimento da defesa. Depois da defesa, só com a concordância do reclamado, e encerrada a instrução a demanda não pode mais ser alterada."
+  ]
+ ],
+ "054-cap10-o-pedido": [
+  [
+   "O que significa dizer que o pedido deve ser certo e determinado?",
+   "Certo é o pedido expresso, e determinado é o que está definido em qualidade e quantidade. O juiz decide nos limites do pedido, sob pena de a sentença ser extra, ultra ou citra petita."
+  ],
+  [
+   "Preciso pedir juros e correção monetária para recebê-los?",
+   "Segundo o post, juros e correção monetária são pedidos implícitos, compreendidos no principal mesmo sem menção. O mesmo vale para as prestações sucessivas vencidas durante o processo e para os honorários de sucumbência."
+  ]
+ ],
+ "055-cap10-o-procedimento-sumarissimo-da-inicia": [
+  [
+   "Quais as exigências para a petição inicial no procedimento sumaríssimo?",
+   "O pedido deve ser certo ou determinado e indicar o valor correspondente. Não há citação por edital, então cabe ao autor indicar corretamente o nome e o endereço do reclamado."
+  ],
+  [
+   "Como é a audiência e a sentença no sumaríssimo?",
+   "As demandas são instruídas e julgadas em audiência única, com todas as provas produzidas nela e ata resumida. A sentença dispensa o relatório, mas a fundamentação continua obrigatória."
+  ]
+ ],
+ "056-cap11-a-audiencia-trabalhista-estrutura-e": [
+  [
+   "O que acontece na audiência trabalhista?",
+   "É o ato solene, oral e concentrado em que o juiz tenta a conciliação, recebe a defesa, colhe a prova oral e, quando possível, julga. Na prática, costuma ser dividida em sessões, como audiência inicial e de instrução, mas tecnicamente a audiência é uma só."
+  ],
+  [
+   "O que ocorre se o juiz atrasar para a audiência? E se a parte atrasar?",
+   "Pela Lei 14.657/2023, se a audiência não começar em trinta minutos após a hora marcada sem justificativa, partes e advogados podem se retirar, e o juiz deve remarcá-la sem penalidade às partes. Para o atraso das partes, a CLT não prevê tolerância, conforme a OJ 245 da SDI-1 do TST."
+  ]
+ ],
+ "057-cap11-comparecimento-das-partes-e-nao-comp": [
+  [
+   "O que acontece se o reclamante ou o reclamado não vai à audiência?",
+   "Pelo art. 844 da CLT, a ausência do reclamante importa o arquivamento da reclamação, e a ausência do reclamado importa revelia, além de confissão quanto à matéria de fato. O reclamante ausente deve pagar as custas, salvo se provar em quinze dias que a ausência teve motivo legalmente justificável."
+  ],
+  [
+   "A empresa pode mandar um preposto à audiência? Ele precisa ser empregado?",
+   "Sim, o empregador pode ser substituído por preposto que tenha conhecimento dos fatos. Desde a Reforma Trabalhista, o preposto não precisa ser empregado da parte reclamada. O desconhecimento dos fatos pelo preposto equivale ao da parte, e sua confissão vincula o empregador."
+  ]
+ ],
+ "058-cap11-conciliacao": [
+  [
+   "A tentativa de conciliação é obrigatória na Justiça do Trabalho?",
+   "Sim. A lei exige duas tentativas obrigatórias, ao abrir a audiência e após as razões finais, e o descumprimento da tentativa renovada, segundo a jurisprudência, pode gerar nulidade."
+  ],
+  [
+   "É possível recorrer de um acordo homologado pelo juiz?",
+   "O termo de conciliação vale como decisão irrecorrível, salvo para a Previdência Social quanto às contribuições. Só pode ser impugnado por ação rescisória, e a quitação ampla dada sem ressalvas alcança as demais parcelas do extinto contrato."
+  ]
+ ],
+ "059-cap11-a-resposta-do-reclamado": [
+  [
+   "Como e quando o reclamado apresenta sua defesa na reclamação trabalhista?",
+   "Não havendo acordo, o reclamado tem vinte minutos para apresentar a defesa em audiência, após a leitura da reclamação. A Reforma Trabalhista permitiu a defesa escrita pelo PJe até a audiência, e na prática a contestação é inserida no sistema antes do ato."
+  ],
+  [
+   "O que acontece se o reclamado simplesmente negar tudo, sem responder a cada pedido?",
+   "A contestação genérica tende a gerar a presunção de veracidade dos fatos não impugnados, o que a aproxima da revelia parcial. Pelo princípio da eventualidade, toda a matéria de defesa deve ser concentrada na contestação."
+  ]
+ ],
+ "060-cap11-excecoes-clt-arts-799-a-802": [
+  [
+   "Quais matérias podem ser alegadas por meio de exceção?",
+   "Só suspeição, impedimento e incompetência são admitidas como exceção, e elas suspendem o processo. As demais matérias de defesa são alegadas na contestação."
+  ],
+  [
+   "Qual o prazo e o efeito da exceção de incompetência territorial?",
+   "Segundo o art. 800, ela deve ser apresentada em cinco dias a contar da notificação, antes da audiência. Apresentada, o processo fica suspenso e a audiência não se realiza; se a parte não a arguir, a competência territorial, que é relativa, fica prorrogada."
+  ]
+ ],
+ "061-cap11-compensacao-deducao-e-retencao-e-rec": [
+  [
+   "Qual a diferença entre compensação e dedução no processo do trabalho?",
+   "A compensação supõe créditos recíprocos e distintos e só vale para dívidas de natureza trabalhista; ela deve ser alegada como matéria de defesa, junto com a contestação. A dedução supõe um único crédito parcialmente satisfeito, para evitar enriquecimento sem causa, e pode ser reconhecida de ofício."
+  ],
+  [
+   "O que é reconvenção?",
+   "É a ação do réu contra o autor, no mesmo processo, proposta na contestação, quando conexa com a ação principal ou com o fundamento da defesa. Ela tem autonomia: a desistência ou a extinção da ação principal não impede o seu prosseguimento."
+  ]
+ ],
+ "062-cap11-intervencao-de-terceiros": [
+  [
+   "A denunciação da lide e o chamamento ao processo cabem no processo do trabalho?",
+   "São excepcionais. Cabem quando a relação regressiva ou solidária também é trabalhista e não prejudica a celeridade. A OJ 227 da SDI-1, que declarava a denunciação incompatível com o processo do trabalho, foi cancelada."
+  ],
+  [
+   "Como funciona a desconsideração da personalidade jurídica na Justiça do Trabalho?",
+   "Ela segue o art. 855-A da CLT e os arts. 133 a 137 do CPC. A instauração suspende o processo, salvo se pedida na própria inicial. Na fase de conhecimento a decisão não tem recurso imediato, e na execução cabe agravo de petição sem necessidade de garantia do juízo."
+  ]
+ ],
+ "063-cap11-mapa-do-capitulo": [
+  [
+   "O que acontece se o reclamante ou o reclamado faltam à audiência?",
+   "Segundo o mapa, a ausência do reclamante leva ao arquivamento com custas, e a do reclamado gera revelia e confissão. O art. 844, § 4º, prevê revelia sem confissão, e o § 5º trata da defesa quando o advogado está presente."
+  ],
+  [
+   "Em que momentos o juiz tenta conciliar durante a audiência?",
+   "O roteiro mostra a tentativa de conciliar no início, antes da defesa (art. 846), e novamente após as razões finais (art. 850)."
+  ]
+ ],
+ "064-cap12-principios-e-peculiaridades": [
+  [
+   "Todo fato alegado no processo precisa ser provado?",
+   "Não. Provam-se os fatos controvertidos e relevantes. Independem de prova os fatos notórios, os confessados, os incontroversos e aqueles em favor dos quais há presunção legal de existência ou veracidade."
+  ],
+  [
+   "Quando a prova fica dividida, o juiz decide a favor do empregado?",
+   "Não. O post explica que o in dubio pro operario não é regra de valoração de prova. Quando a prova é dividida ou insuficiente, a dúvida se resolve pelo ônus da prova, e não por presunção favorável ao empregado."
+  ]
+ ],
+ "065-cap12-onus-da-prova-clt-art-818": [
+  [
+   "Quem tem de provar o quê no processo trabalhista?",
+   "Pelo art. 818 da CLT, o reclamante prova o fato constitutivo do seu direito, e o reclamado prova fato impeditivo, modificativo ou extintivo do direito do reclamante. Por exemplo, quem pede horas extras prova que as trabalhou, e a empresa que diz ter pago prova o pagamento."
+  ],
+  [
+   "O juiz pode mudar a quem cabe provar?",
+   "Pode, em casos de impossibilidade ou excessiva dificuldade de produzir a prova, ou de maior facilidade de obtê-la pela outra parte, por decisão fundamentada. Essa decisão deve vir antes da instrução e dar à parte a chance de produzir a prova, o que torna incorreto inverter o ônus apenas na sentença."
+  ]
+ ],
+ "066-cap12-oportunidade-da-prova-e-interrogator": [
+  [
+   "Até quando é possível juntar documentos no processo trabalhista?",
+   "Os documentos são juntados com a petição inicial e com a defesa. Depois disso, só se admitem documentos novos, de fatos supervenientes ou para contrapor documentos produzidos, e no recurso apenas diante de justo impedimento ou de fato posterior à sentença."
+  ],
+  [
+   "O que é confissão ficta?",
+   "É a confissão presumida, que decorre, por exemplo, do não comparecimento para depor, da recusa em depor e das respostas evasivas. Trata-se de presunção relativa, que pode ser confrontada com prova já existente nos autos."
+  ]
+ ],
+ "067-cap12-documentos-e-incidente-de-falsidade": [
+  [
+   "Uma cópia de documento vale como prova na Justiça do Trabalho?",
+   "Sim. O documento em cópia pode ser declarado autêntico pelo próprio advogado, sob sua responsabilidade pessoal (CLT, art. 830). Se a cópia for impugnada, exibe-se o original."
+  ],
+  [
+   "A perícia é obrigatória para insalubridade e periculosidade?",
+   "Segundo o art. 195, § 2º, da CLT, arguida em juízo a insalubridade ou a periculosidade, o juiz designará perito habilitado. A exigência vale mesmo na revelia, pois a confissão não supre a prova técnica, e há exceções, como o pagamento do adicional por mera liberalidade."
+  ]
+ ],
+ "068-cap12-testemunhas": [
+  [
+   "Quantas testemunhas cada parte pode levar?",
+   "São três por parte no procedimento ordinário, seis no inquérito e duas no sumaríssimo. As testemunhas comparecem independentemente de notificação, e as faltosas podem ser intimadas e sujeitas a condução coercitiva e multa."
+  ],
+  [
+   "O que é a contradita da testemunha e quando deve ser feita?",
+   "É a impugnação da testemunha por impedimento, suspeição ou incapacidade. Deve ocorrer após a qualificação e antes do compromisso, sob pena de preclusão, e pode ser provada por documentos ou até três testemunhas."
+  ]
+ ],
+ "069-cap12-mapa-do-capitulo": [
+  [
+   "Quem tem o ônus de provar o quê no processo do trabalho?",
+   "Segundo o mapa do capítulo, o autor prova o fato constitutivo do seu direito, e o réu prova os fatos impeditivos, modificativos ou extintivos. O ônus pode ser distribuído de forma dinâmica, por decisão fundamentada, antes da instrução e sem exigir prova impossível."
+  ],
+  [
+   "Em que situações a perícia é obrigatória?",
+   "De acordo com o mapa, a perícia é obrigatória em casos de insalubridade e periculosidade. O mapa também registra que a perícia não exige adiantamento de honorários."
+  ]
+ ],
+ "070-cap13-jornada-de-trabalho-e-horas-extras": [
+  [
+   "Por que o empregador costuma ser o responsável por registrar a jornada?",
+   "Porque a prova da jornada está, em regra, em poder do empregador, como controles de ponto e sistemas eletrônicos. Por isso a lei exige o registro de entrada e saída nos estabelecimentos com mais de 20 trabalhadores."
+  ],
+  [
+   "O que acontece se a empresa não apresenta os controles de ponto?",
+   "Segundo a Súmula 338 do TST, a não apresentação injustificada gera presunção relativa de veracidade da jornada alegada na inicial, que pode ser afastada por prova em contrário. Cartões com horários uniformes são inválidos como prova e invertem o ônus para o empregador."
+  ]
+ ],
+ "071-cap13-insalubridade": [
+  [
+   "Por que a perícia é obrigatória nos casos de insalubridade?",
+   "A CLT exige que a caracterização da insalubridade e da periculosidade seja feita por perícia de médico ou engenheiro do trabalho. O post explica que a perícia é obrigatória mesmo na revelia, porque a confissão, sendo presunção, não supre a prova técnica exigida em lei."
+  ],
+  [
+   "Fornecer EPI ao empregado elimina o adicional de insalubridade?",
+   "Nem sempre. O post indica que, pela Súmula 289 do TST, o simples fornecimento do aparelho não exime o empregador do adicional, cabendo-lhe adotar medidas que reduzam ou eliminem a nocividade, inclusive o uso efetivo do equipamento. Cada caso depende do que a perícia constatar."
+  ]
+ ],
+ "072-cap13-periculosidade": [
+  [
+   "Quanto é o adicional de periculosidade e sobre o que incide?",
+   "O trabalho em condições de periculosidade assegura adicional de trinta por cento sobre o salário, sem os acréscimos de gratificações, prêmios ou participações nos lucros (CLT, art. 193, § 1º)."
+  ],
+  [
+   "Dá para receber adicional de periculosidade e de insalubridade ao mesmo tempo?",
+   "Pelo art. 193, § 2º, da CLT, o empregado pode optar pelo adicional de insalubridade, sem soma automática. Segundo o post, o TST fixou no IRR-239-55.2011.5.02.0319 que a cumulação é vedada, ainda que os fatos geradores sejam distintos. A situação de cada trabalhador depende dos fatos."
+  ]
+ ],
+ "073-cap13-vinculo-de-emprego": [
+  [
+   "Quais são os requisitos para reconhecer vínculo de emprego?",
+   "São a pessoalidade, a não eventualidade, a subordinação e a onerosidade. Vale a primazia da realidade: um contrato escrito de prestação de serviços ou de pessoa jurídica não prevalece se a realidade for de emprego."
+  ],
+  [
+   "Quem precisa provar o vínculo quando a empresa diz que o trabalhador era autônomo?",
+   "Se o reclamado admite a prestação de serviços sob outra natureza, cabe a ele provar essa natureza, por ser fato impeditivo do vínculo. Se ele nega qualquer prestação de serviços, o reclamante é quem prova a prestação e os elementos do emprego."
+  ]
+ ],
+ "074-cap13-prova-emprestada-e-prova-digital-e-t": [
+  [
+   "O que é prova emprestada e quando ela pode ser usada?",
+   "É a prova produzida em outro processo e trazida ao atual como documento, admitida pelo CPC com o valor que o juiz considerar adequado, respeitado o contraditório. Costuma ser útil, por exemplo, quando o local de trabalho foi desativado ou a empresa encerrou as atividades."
+  ],
+  [
+   "Mensagens de aplicativo e prints de conversa valem como prova na Justiça do Trabalho?",
+   "Podem valer, mas a prova digital se submete aos limites da intimidade, da privacidade e da proteção de dados. Os prints são admitidos, porém, se sua autenticidade for impugnada, o juiz pode exigir meios adicionais, como ata notarial ou perícia. Cada caso depende dos fatos."
+  ]
+ ],
+ "075-cap13-mapa-do-capitulo": [
+  [
+   "Quais são os temas clássicos de prova resumidos no mapa do capítulo?",
+   "O mapa lista jornada, insalubridade e periculosidade, vínculo, prova emprestada e prova digital. Cada um vem com os pontos centrais para revisão."
+  ],
+  [
+   "O que o mapa diz sobre a prova da jornada?",
+   "Ele resume que o registro é obrigatório (art. 74, § 2º), que a Súmula 338 prevê presunção relativa e que cartão de ponto uniforme é inválido. É um resumo para revisão, e o detalhe está no capítulo completo."
+  ]
+ ],
+ "076-cap14-a-sentenca-nos-dissidios-individuais": [
+  [
+   "O que a sentença trabalhista deve conter?",
+   "Conforme o art. 832 da CLT, deve constar o nome das partes, o resumo do pedido e da defesa, a apreciação das provas, os fundamentos da decisão e a conclusão. No procedimento sumaríssimo, dispensa-se o relatório."
+  ],
+  [
+   "O juiz pode decidir além do que foi pedido?",
+   "Em regra, a sentença se limita ao pedido, mas a lei e a jurisprudência admitem atenuações. Um exemplo é a conversão da reintegração em indenização quando o retorno é desaconselhável; outro é a inclusão de juros e correção monetária na liquidação, mesmo que a sentença seja omissa."
+  ]
+ ],
+ "077-cap14-honorarios-periciais-clt-art-790-b": [
+  [
+   "Quem paga os honorários do perito no processo do trabalho?",
+   "Em regra, quem perde na pretensão objeto da perícia, e não quem perde a causa inteira (CLT, art. 790-B). Assim, o reclamante que vence em horas extras mas perde no pedido que exigiu perícia paga os honorários periciais."
+  ],
+  [
+   "E se quem perdeu a perícia tem justiça gratuita?",
+   "Segundo o post, após a ADI 5766 os honorários periciais são pagos pela União, na forma da Súmula 457 do TST, quando o beneficiário da gratuidade é sucumbente na pretensão periciada. O juiz também não pode exigir adiantamento de valores para a perícia."
+  ]
+ ],
+ "078-cap14-honorarios-advocaticios-de-sucumbenc": [
+  [
+   "Qual o percentual dos honorários de sucumbência na Justiça do Trabalho?",
+   "O art. 791-A fixa honorários entre 5% e 15% sobre o valor da liquidação da sentença, o proveito econômico obtido ou, se não for possível medir, o valor atualizado da causa."
+  ],
+  [
+   "O beneficiário da justiça gratuita pode ser condenado a pagá-los?",
+   "Pode, mas a obrigação fica sob condição suspensiva de exigibilidade por dois anos após o trânsito em julgado. Cabe ao credor provar que a insuficiência de recursos cessou, e, findo o prazo, a obrigação se extingue."
+  ]
+ ],
+ "079-cap14-termo-de-conciliacao-e-seus-efeitos": [
+  [
+   "Dá para recorrer de um acordo homologado na Justiça do Trabalho?",
+   "Em regra não. O termo de conciliação vale como decisão irrecorrível, e só pode ser impugnado por ação rescisória. A exceção é a União, quanto às contribuições previdenciárias."
+  ],
+  [
+   "O que acontece se uma das partes não cumprir o acordo?",
+   "O termo de conciliação é título executivo, ou seja, pode ser cobrado em execução. Havendo previsão no acordo, as prestações podem ter vencimento antecipado."
+  ]
+ ],
+ "080-cap14-tutela-provisoria": [
+  [
+   "De onde vêm as regras de tutela provisória usadas na Justiça do Trabalho?",
+   "A CLT traz só duas liminares típicas: a suspensão de transferência abusiva e a reintegração de dirigente sindical afastado. O restante vem dos arts. 294 a 311 do CPC, aplicados por força do art. 769 da CLT e do art. 15 do CPC."
+  ],
+  [
+   "Quais requisitos a tutela de urgência exige?",
+   "Exige probabilidade do direito e perigo de dano ou risco ao resultado útil do processo. A caução pode ser dispensada da parte economicamente hipossuficiente, o que é a regra normal para o reclamante; cada caso depende dos fatos."
+  ]
+ ],
+ "081-cap14-tutela-especifica-das-obrigacoes-de": [
+  [
+   "O que é tutela específica?",
+   "É a decisão em que o juiz determina o cumprimento da própria obrigação ou providências que assegurem resultado prático equivalente. A conversão em perdas e danos só ocorre a pedido do autor ou se a tutela específica for impossível."
+  ],
+  [
+   "Para que serve a multa chamada astreinte?",
+   "Ela serve para pressionar o devedor a cumprir a ordem judicial; pode ser fixada a qualquer tempo, independe de requerimento e o valor pertence ao exequente. O post registra ainda que, no caso da anotação da CTPS, a Secretaria pode suprir a anotação, sem impedir a multa para compelir o empregador."
+  ]
+ ],
+ "082-cap14-mapa-do-capitulo": [
+  [
+   "O que o mapa do capítulo resume sobre honorários na sentença?",
+   "Resume que os honorários periciais são pagos pelo sucumbente na perícia, e pela União se houver gratuidade. Os honorários advocatícios variam de 5% a 15%, são recíprocos e têm condição suspensiva de 2 anos."
+  ],
+  [
+   "Como se pede efeito suspensivo, segundo a Súmula 414 mencionada no mapa?",
+   "Se a tutela vem na sentença, o caminho é o recurso com efeito suspensivo. Se vem antes da sentença, o caminho é o mandado de segurança. Cada caso depende dos fatos."
+  ]
+ ],
+ "083-cap15-principios-do-sistema-recursal": [
+  [
+   "O que acontece com uma decisão interlocutória da qual a parte discorda?",
+   "Em regra, ela não é recorrível de imediato e é impugnada no recurso da decisão definitiva. Por isso a parte deve protestar na hora, constar na ata e renovar a irresignação no recurso da sentença, para evitar preclusão."
+  ],
+  [
+   "O que significa o princípio da taxatividade dos recursos?",
+   "Só cabem os recursos previstos em lei, como embargos, recurso ordinário, revista e agravo, além de embargos de declaração e recurso extraordinário. Vale também a unirrecorribilidade: um só recurso por decisão."
+  ]
+ ],
+ "084-cap15-pressupostos-de-admissibilidade": [
+  [
+   "Quais são os prazos para recorrer no processo do trabalho?",
+   "O prazo comum para recurso é de oito dias úteis, e os embargos de declaração têm prazo de cinco dias. A Fazenda Pública tem prazo em dobro, mas litisconsortes com advogados diferentes não têm prazo em dobro."
+  ],
+  [
+   "Quem precisa pagar custas e depósito recursal para recorrer?",
+   "As custas são pagas pelo vencido e comprovadas dentro do prazo do recurso. O depósito recursal é exigido somente do empregador condenado em pecúnia, a cada novo recurso, até o limite legal ou o valor da condenação. Há reduções e isenções previstas na lei, e cada caso depende dos fatos."
+  ]
+ ],
+ "085-cap15-efeitos-e-procedimento-e-especies-re": [
+  [
+   "O recurso trabalhista suspende a execução da decisão?",
+   "Em regra, não: o efeito é meramente devolutivo, o que permite a execução provisória, que vai até a penhora. O efeito suspensivo vem por tutela provisória pedida ao tribunal, ao relator ou ao presidente ou vice-presidente do tribunal recorrido."
+  ],
+  [
+   "Quais são os principais recursos e seus prazos?",
+   "O recurso ordinário e o agravo de petição têm prazo de 8 dias, e o agravo de instrumento também. Os embargos de declaração têm prazo de 5 dias."
+  ]
+ ],
+ "086-cap15-recurso-de-revista": [
+  [
+   "Para que serve o recurso de revista?",
+   "Serve para uniformizar a interpretação do direito, e não para corrigir uma suposta injustiça do caso nem reexaminar fatos. Cabe, em regra, contra decisões dos Tribunais Regionais do Trabalho em recurso ordinário, em dissídio individual, para uma Turma do TST."
+  ],
+  [
+   "O recurso de revista tem as mesmas hipóteses de cabimento em qualquer rito?",
+   "Não. No rito ordinário cabem todas as hipóteses do art. 896; no sumaríssimo, apenas contrariedade a súmula do TST ou súmula vinculante e violação direta da Constituição. Na execução, só cabe por ofensa direta e literal à Constituição, com exceções."
+  ]
+ ],
+ "087-cap15-recursos-nos-dissidios-coletivos": [
+  [
+   "Qual recurso cabe contra a sentença normativa do TRT?",
+   "Cabe recurso ordinário para a SDC do TST, em oito dias (CLT, art. 895, II). Não cabem recurso de revista nem embargos à SDI."
+  ],
+  [
+   "Há depósito recursal no recurso contra sentença normativa?",
+   "Não. O depósito recursal pressupõe condenação em pecúnia (Súmula 161 do TST), e a sentença normativa não contém condenação desse tipo. As custas, por sua vez, são calculadas sobre o valor arbitrado, e as partes vencidas respondem solidariamente."
+  ]
+ ],
+ "089-cap15-incidente-de-recursos-de-revista-rep": [
+  [
+   "Para que serve o incidente de recursos de revista repetitivos?",
+   "Ele se aplica quando há multiplicidade de recursos sobre idêntica questão de direito, não de fato. Afetado o tema à SDI-1 ou ao Pleno, os recursos idênticos ficam suspensos até o julgamento."
+  ],
+  [
+   "O que acontece com os recursos suspensos depois que o TST fixa a tese?",
+   "Se o acórdão recorrido coincide com a tese, nega-se seguimento ao recurso. Se diverge, o Regional faz juízo de retratação e, mantida a divergência, o recurso passa ao exame de admissibilidade e sobe."
+  ]
+ ],
+ "090-cap15-como-ler-e-aplicar-a-jurisprudencia": [
+  [
+   "Qual é a diferença entre súmula e orientação jurisprudencial?",
+   "As súmulas são aprovadas pelo Pleno e expressam jurisprudência uniforme. As orientações jurisprudenciais são enunciados das seções do tribunal, sem o rito da súmula."
+  ],
+  [
+   "O que verificar antes de citar uma súmula ou orientação em uma peça ou prova?",
+   "O post sugere identificar a espécie, o número, o órgão e a redação vigente, e confrontar com lei posterior, como a Reforma de 2017. Também é preciso testar a atualidade, por cancelamentos e revisões, e comparar os fatos do caso com os do precedente."
+  ]
+ ],
+ "091-cap15-mapa-do-capitulo": [
+  [
+   "O que o mapa do capítulo de recursos resume?",
+   "Ele resume princípios, pressupostos e espécies de recursos, como recurso ordinário, agravo de petição, agravo de instrumento, embargos de declaração, recurso adesivo e recurso de revista. Também aborda o dissídio coletivo e os precedentes."
+  ],
+  [
+   "Quais prazos o mapa destaca?",
+   "O mapa indica o prazo de 8 dias úteis para os recursos em geral e de 5 dias para os embargos de declaração. Serve só como revisão, e os detalhes estão no capítulo."
+  ]
+ ],
+ "092-cap16-teoria-geral-dos-recursos-no-process": [
+  [
+   "O CPC vale para os recursos trabalhistas?",
+   "Sim, mas só de forma supletiva e subsidiária: onde a CLT regula o ponto, ela prevalece, e o CPC entra apenas se houver omissão e compatibilidade. Por isso os prazos de 15 dias do CPC para apelação e agravo não substituem os 8 dias da CLT."
+  ],
+  [
+   "Se a parte entrar com o recurso errado, ele pode ser aproveitado?",
+   "Pelo princípio da fungibilidade, o recurso errado pode ser recebido como o correto, desde que não haja erro grosseiro nem má-fé e que seja dentro do prazo do recurso adequado. O post cita como erro grosseiro interpor revista no lugar de recurso ordinário."
+  ]
+ ],
+ "093-cap16-recurso-ordinario": [
+  [
+   "Quando cabe recurso ordinário na Justiça do Trabalho?",
+   "Cabe das sentenças das Varas, para o TRT, e das decisões originárias dos TRTs em ações de sua competência, como dissídio coletivo, ação rescisória, mandado de segurança e habeas corpus, para o TST. O recurso examina fatos, provas e direito."
+  ],
+  [
+   "Dá para recorrer imediatamente de decisões interlocutórias?",
+   "Em regra, não. A parte registra o protesto na ata da audiência e impugna a decisão nas razões do recurso contra a decisão final. Há exceções, como o julgamento antecipado parcial do mérito e as hipóteses da Súmula 214 do TST."
+  ]
+ ],
+ "094-cap16-recurso-de-revista-e-transcendencia": [
+  [
+   "Para que serve o recurso de revista?",
+   "Não serve para rediscutir a justiça da decisão nem reexaminar fatos e provas, mas para uniformizar a interpretação da lei federal e da Constituição pelo TST. Cabe contra acórdãos dos TRTs em recurso ordinário, em dissídio individual."
+  ],
+  [
+   "Em quais hipóteses o recurso de revista é cabível?",
+   "Pelo art. 896, cabe por divergência na interpretação de lei federal, por divergência na interpretação de norma de alcance maior que a jurisdição do TRT, e por violação literal de lei federal ou afronta direta à Constituição. No sumaríssimo, as hipóteses são mais restritas."
+  ]
+ ],
+ "095-cap16-embargos-a-sdi-e-embargos-infringent": [
+  [
+   "Quando cabem embargos de divergência à SDI-1 no TST?",
+   "Cabem, em 8 dias, contra decisões de Turma que divergirem entre si ou das decisões da SDI, ou que forem contrárias a súmula ou orientação jurisprudencial do TST ou a súmula vinculante do STF. A divergência deve ser atual."
+  ],
+  [
+   "Os embargos à SDI servem para rediscutir as provas do processo?",
+   "Não. Eles exigem divergência de tese sobre o mesmo tema, com identidade fática suficiente e cotejo analítico das teses, e não servem para rediscutir prova."
+  ]
+ ],
+ "096-cap16-agravo-de-instrumento-agravo-de-peti": [
+  [
+   "Para que serve cada um dos três agravos?",
+   "O agravo de instrumento destranca recurso que teve o seguimento negado. O agravo de petição ataca decisões na execução, e o agravo interno submete ao colegiado a decisão individual do relator."
+  ],
+  [
+   "O agravo de petição exige alguma indicação especial do agravante?",
+   "Sim, o agravante deve delimitar, de forma justificada, as matérias e os valores que impugna. Com isso, a parte não impugnada pode ser executada de imediato."
+  ]
+ ],
+ "097-cap16-embargos-de-declaracao-clt-art-897-a": [
+  [
+   "Quando cabem embargos de declaração?",
+   "Cabem de sentença ou acórdão, em 5 dias, para sanar omissão, contradição ou manifesto equívoco no exame dos pressupostos extrínsecos do recurso. Eles também servem para prequestionar a matéria, requisito do recurso de revista e do extraordinário."
+  ],
+  [
+   "Os embargos de declaração interrompem o prazo para outros recursos?",
+   "Sim, os embargos interrompem o prazo para outros recursos, por qualquer das partes, salvo se forem intempestivos ou irregulares na representação. Embargos manifestamente protelatórios sujeitam a parte a multa de até 2% do valor atualizado da causa."
+  ]
+ ],
+ "098-cap17-titulos-competencia-e-impulso": [
+  [
+   "Quais são os títulos que permitem a execução trabalhista?",
+   "Os judiciais são as decisões transitadas em julgado ou sem recurso com efeito suspensivo, e os acordos homologados em juízo não cumpridos. Os extrajudiciais são os termos de ajuste de conduta firmados perante o Ministério Público do Trabalho e os termos de conciliação firmados perante as Comissões de Conciliação Prévia (CLT, art. 876)."
+  ],
+  [
+   "Quem dá andamento à execução depois da Reforma Trabalhista?",
+   "A execução é promovida pelas partes, e o juiz só pode agir de ofício quando as partes não estiverem representadas por advogado (CLT, art. 878). A execução das contribuições previdenciárias continua de ofício. Além disso, a prescrição intercorrente ocorre em dois anos, conforme o art. 11-A."
+  ]
+ ],
+ "099-cap17-execucao-provisoria-e-definitiva-e-l": [
+  [
+   "Qual a diferença entre execução provisória e definitiva?",
+   "A definitiva se baseia em título transitado em julgado ou extrajudicial. A provisória ocorre com decisão pendente de recurso apenas devolutivo e vai até a penhora, por conta e risco do exequente, que responde pelos danos se a decisão for reformada."
+  ],
+  [
+   "O que é a liquidação e quais são suas modalidades?",
+   "A liquidação dá valor à condenação ilíquida, por cálculo, arbitramento ou artigos. Ela cumpre o título e não pode modificar ou inovar a sentença nem rediscutir a causa principal."
+  ]
+ ],
+ "100-cap17-execucao-por-quantia-certa-contra-de": [
+  [
+   "O que acontece quando o devedor é citado na execução trabalhista?",
+   "Ele é citado, por oficial de justiça, para pagar em 48 horas ou garantir a execução, sob pena de penhora. A garantia pode ser feita por depósito, seguro-garantia judicial ou nomeação de bens à penhora."
+  ],
+  [
+   "Quais bens podem ser penhorados?",
+   "O dinheiro é o bem preferencial, geralmente penhorado por bloqueio eletrônico. Há limites, como as impenhorabilidades do CPC e a lei do bem de família. A penhora de percentual do faturamento da empresa é possível se não inviabilizar a atividade."
+  ]
+ ],
+ "101-cap17-defesas-na-execucao": [
+  [
+   "Qual o prazo dos embargos à execução e o que é necessário para apresentá-los?",
+   "O prazo é de 5 dias, a contar da garantia da execução ou da intimação da penhora. Em regra, é preciso garantir o juízo, com exceções como as entidades filantrópicas."
+  ],
+  [
+   "O que é a exceção de pré-executividade?",
+   "É um meio de defesa sem previsão na CLT, admitido pela jurisprudência para matérias de ordem pública ou fatos demonstráveis de plano, como pagamento comprovado. Dispensa garantia e não tem prazo."
+  ]
+ ],
+ "102-cap17-expropriacao-arrematacao-adjudicacao": [
+  [
+   "Como funciona o pagamento de quem arremata um bem na execução trabalhista?",
+   "Vence o maior lance, e o arrematante paga sinal de 20% e tem 24 horas para o restante, sob pena de perder o sinal e de o bem voltar à praça. O post também menciona o parcelamento do CPC, com 25% à vista e saldo em até 30 meses."
+  ],
+  [
+   "Depois de assinado o auto, a arrematação pode ser desfeita?",
+   "Assinado o auto pelo juiz, pelo arrematante e pelo leiloeiro, a arrematação é considerada perfeita, acabada e irretratável, mas pode ser invalidada, considerada ineficaz ou resolvida nas hipóteses legais. O interessado provoca o juízo em 10 dias por simples petição; depois de expedida a carta, só por ação autônoma."
+  ]
+ ],
+ "103-cap17-execucao-contra-a-fazenda-publica": [
+  [
+   "Por que não há penhora contra a Fazenda Pública?",
+   "Porque os bens públicos são impenhoráveis, e o pagamento só ocorre por precatório, na ordem cronológica de apresentação. Não há citação para pagar em 48 horas, penhora, avaliação, leilão, adjudicação ou remição."
+  ],
+  [
+   "Como funciona o procedimento da execução contra a Fazenda?",
+   "Liquidada a sentença, a Fazenda é citada para opor embargos em 30 dias. Não opostos ou rejeitados os embargos, expede-se ofício requisitório ao presidente do TRT (precatório) ou requisição direta (RPV, requisição de pequeno valor). Os créditos alimentares, entre os quais os trabalhistas, têm preferência."
+  ]
+ ],
+ "104-cap18-ampliando-o-polo-passivo-panorama": [
+  [
+   "Como se pode cobrar uma dívida trabalhista de quem não era o devedor original?",
+   "O post apresenta instrumentos como a desconsideração da personalidade jurídica, o grupo econômico, a sucessão de empregadores, a responsabilidade subsidiária do tomador e a fraude à execução, cada um com base e via processual próprias."
+  ],
+  [
+   "Alguém pode ser executado sem ter chance de se defender?",
+   "Não. Ninguém é executado sem ter tido oportunidade de defesa. O título executivo define quem pode ser executado, e para os demais é preciso um procedimento de inclusão com contraditório."
+  ]
+ ],
+ "105-cap18-grupo-economico-clt-art-2o-2o-e-3o": [
+  [
+   "O que caracteriza um grupo econômico para fins trabalhistas?",
+   "Há grupo econômico quando empresas com personalidade jurídica própria estão sob a direção, o controle ou a administração de outra, e respondem solidariamente pelas obrigações da relação de emprego. A mera identidade de sócios não basta: é preciso demonstrar interesse integrado, comunhão de interesses e atuação conjunta."
+  ],
+  [
+   "Uma empresa do grupo que não participou do processo pode ser incluída depois na execução?",
+   "Segundo os resumos do Tema 1232 do STF citados no post, a execução não pode ser promovida contra empresa que não participou da fase de conhecimento. Os corresponsáveis devem ser indicados na petição inicial, com exceções como sucessão empresarial e abuso da personalidade, seguidas do incidente próprio."
+  ]
+ ],
+ "106-cap18-sucessao-de-empregadores-clt-arts-10": [
+  [
+   "O que acontece com os empregados quando a empresa é vendida ou incorporada?",
+   "A mudança na estrutura jurídica da empresa não afeta os direitos adquiridos dos empregados. O sucessor responde pelas obrigações trabalhistas, inclusive as anteriores à sucessão."
+  ],
+  [
+   "Quais ferramentas o juiz usa para encontrar bens do devedor?",
+   "O post cita sistemas como SISBAJUD, para bloqueio de dinheiro, RENAJUD, para veículos, e INFOJUD, para informações da Receita Federal. O bloqueio de dinheiro é limitado ao valor da execução, e o executado pode provar a impenhorabilidade em 5 dias."
+  ]
+ ],
+ "107-cap18-execucao-de-oficio-impulso-e-prescri": [
+  [
+   "Quem dá andamento à execução trabalhista?",
+   "Quando as partes têm advogado, a execução é promovida por elas. Se estiverem sem advogado, o juiz ou o presidente do tribunal pode executar de ofício, e as contribuições previdenciárias são executadas de ofício."
+  ],
+  [
+   "O que é a prescrição intercorrente na execução?",
+   "É a perda do direito de prosseguir com a execução por inércia do exequente: o prazo é de dois anos, quando ele deixa de cumprir determinação judicial. O juiz deve antes intimar o exequente para cumprir a determinação, e o prazo só corre a partir do descumprimento."
+  ]
+ ],
+ "108-cap18-atualizacao-do-credito-adc-58-juros": [
+  [
+   "O que o STF decidiu nas ADCs 58 e 59 sobre a correção dos débitos trabalhistas?",
+   "Em 18/12/2020, o STF declarou a TR inconstitucional para a atualização dos débitos trabalhistas. Passou a valer o IPCA-E na fase pré-judicial e a SELIC na fase judicial, vedada a cumulação."
+  ],
+  [
+   "Como se calcula a atualização do crédito trabalhista em método?",
+   "Separam-se as fases. Na fase pré-judicial, aplicam-se IPCA-E e juros legais trabalhistas, e na fase judicial aplica-se a SELIC, que já inclui correção e juros, sem outro juro. Se o título transitado em julgado já fixou índice e juros de forma expressa, prevalece o título."
+  ]
+ ],
+ "109-cap18-roteiro-pratico-da-execucao-do-exequ": [
+  [
+   "Quais são as etapas da execução trabalhista segundo o roteiro?",
+   "O roteiro vai do trânsito em julgado ou título extrajudicial à liquidação, citação, pesquisas de bens, penhora, avaliação, embargos e impugnação, depois expropriação e, por fim, pagamento ou extinção."
+  ],
+  [
+   "O que fazer quando a empresa devedora não tem patrimônio?",
+   "Segundo o roteiro, pode-se recorrer ao IDPJ para alcançar sócios, ou a grupo econômico e sucessão, conforme a tese do STF. É preciso ainda cuidar para não incidir prescrição intercorrente."
+  ]
+ ],
+ "110-cap19-parte-a-execucao-das-contribuicoes-p": [
+  [
+   "A Justiça do Trabalho cobra as contribuições previdenciárias?",
+   "Sim, nos limites da Súmula Vinculante 53: ela executa, de ofício, as contribuições decorrentes das sentenças que proferir e dos acordos que homologar, sobre as parcelas salariais. Não há lançamento administrativo nem inscrição em dívida ativa, pois o título é a sentença ou o acordo."
+  ],
+  [
+   "E se a sentença apenas reconhecer o vínculo de emprego, sem condenar ao pagamento de salários?",
+   "Nesse caso, segundo o post, a sentença não é título executivo para as contribuições do período, e a cobrança fica a cargo da Receita Federal, pelas vias próprias, perante a Justiça Federal."
+  ]
+ ],
+ "111-cap19-base-de-incidencia-e-acordos": [
+  [
+   "Sobre quais valores incide a contribuição previdenciária em acordos trabalhistas?",
+   "Incide sobre as parcelas de natureza salarial, e não sobre as indenizatórias. A decisão ou o acordo deve discriminar a natureza das parcelas; sem discriminação, a contribuição incide sobre o valor total do pagamento."
+  ],
+  [
+   "A União pode recorrer de um acordo homologado?",
+   "Sim, quando o acordo contém parcela indenizatória, a União intimada pode recorrer quanto às contribuições. É a única exceção à irrecorribilidade do termo de conciliação."
+  ]
+ ],
+ "112-cap19-fato-gerador-responsabilidade-e-impo": [
+  [
+   "Qual é o fato gerador das contribuições previdenciárias nas ações trabalhistas?",
+   "Segundo a Súmula 368 do TST, até 4/3/2009 o fato gerador é o efetivo pagamento; a partir de 5/3/2009 é a prestação dos serviços. A apuração faz-se mês a mês."
+  ],
+  [
+   "Os descontos previdenciários e fiscais dependem de a sentença mencioná-los?",
+   "Não, pois são determinados mesmo que a sentença seja omissa. O empregador responde pelo recolhimento, e sua culpa pelo inadimplemento não exime o empregado do imposto de renda e da contribuição de sua cota-parte."
+  ]
+ ],
+ "113-cap19-procedimento-da-execucao-previdencia": [
+  [
+   "As contribuições previdenciárias são executadas na Justiça do Trabalho?",
+   "Sim. A execução delas é de ofício, e o mandado de citação inclui as contribuições (CLT, art. 880). A atualização segue a legislação previdenciária, que utiliza a SELIC, diversamente do crédito trabalhista."
+  ],
+  [
+   "Qual o prazo da União para se manifestar sobre os cálculos?",
+   "A União é intimada para se manifestar em 10 dias, sob pena de preclusão (CLT, art. 879, § 3º). Segundo o post, desde outubro de 2023 a declaração dos fatos geradores é feita pelo eSocial e a confissão pela DCTFWeb, com DARF, o que não muda a competência."
+  ]
+ ],
+ "114-cap19-parte-b-acao-rescisoria-e-natureza-e": [
+  [
+   "O que é a ação rescisória?",
+   "É uma ação autônoma, de competência originária dos tribunais, que busca desconstituir decisão de mérito transitada em julgado e, se for o caso, proferir novo julgamento. Exige advogado e, na CLT, depósito prévio de 20% do valor da causa, salvo prova de miserabilidade jurídica."
+  ],
+  [
+   "Um acordo homologado em juízo pode ser desfeito por rescisória?",
+   "Sim, e só por rescisória, conforme a Súmula 259 do TST. Já a homologação de arrematação ou adjudicação consta no quadro do post como decisão não rescindível pela Súmula 399."
+  ]
+ ],
+ "115-cap19-competencia-e-hipoteses-de-rescisao": [
+  [
+   "Qual tribunal julga a ação rescisória?",
+   "A rescisória é sempre de competência de tribunal: o TRT julga as rescisórias contra sentenças das Varas e contra seus próprios acórdãos, e o TST, pela SDI-2, as contra decisões das Turmas e das seções de dissídios individuais. Se houver erro de direcionamento, o CPC permite emendar a inicial e remeter ao órgão competente."
+  ],
+  [
+   "Em quais situações é possível rescindir uma decisão já transitada em julgado?",
+   "Apenas nas hipóteses do art. 966 do CPC, cujo rol é taxativo, como prevaricação do juiz, juiz impedido, dolo ou colusão, ofensa à coisa julgada, violação manifesta de norma jurídica, prova falsa, prova nova e erro de fato. Cada caso depende dos fatos e das provas."
+  ]
+ ],
+ "116-cap19-prazo": [
+  [
+   "Qual o prazo para propor ação rescisória?",
+   "Em regra, dois anos contados do trânsito em julgado da última decisão do processo. O prazo é decadencial, não se suspende nem se interrompe, mas é prorrogado para o primeiro dia útil se terminar em dia sem expediente."
+  ],
+  [
+   "Há casos em que o prazo da rescisória é contado de outra forma?",
+   "Sim. Por exemplo, no caso de prova nova o prazo conta da descoberta, limitado a cinco anos do trânsito em julgado, e no caso de simulação ou colusão conta da ciência para o terceiro prejudicado e o Ministério Público."
+  ]
+ ],
+ "117-cap19-juizos-rescindente-e-rescisorio-legi": [
+  [
+   "O que são juízo rescindente e juízo rescisório na ação rescisória?",
+   "O juízo rescindente desconstitui a decisão, e o juízo rescisório rejulga a causa; ambos podem ser cumulados na petição inicial. Nem sempre há rejulgamento, como na hipótese de coisa julgada, em que basta desconstituir a segunda decisão."
+  ],
+  [
+   "Existe depósito prévio para entrar com ação rescisória?",
+   "Sim, de 20% do valor da causa, conforme a CLT, art. 836. Ele é dispensado para beneficiários da justiça gratuita, a Fazenda Pública, o Ministério Público, a Defensoria Pública e a massa falida."
+  ]
+ ],
+ "118-cap20-criterio-geral-de-admissibilidade-da": [
+  [
+   "Que rito seguem as ações especiais na Justiça do Trabalho?",
+   "A CLT regula só a reclamação, o inquérito e o dissídio coletivo; as demais ações entram por omissão e compatibilidade. Pela IN 27/2005 do TST, as ações da nova competência seguem o rito ordinário ou sumaríssimo da CLT, salvo as de rito especial expresso, como mandado de segurança, ação rescisória e consignação em pagamento. O sistema recursal é sempre o da CLT."
+  ],
+  [
+   "Para que serve o inquérito para apuração de falta grave?",
+   "É a ação em que o empregador pede ao juiz que reconheça a falta grave de empregado estável e resolva o contrato. O empregador não pode despedir o estável por ato unilateral: a despedida só se torna efetiva após o inquérito que verifique a acusação."
+  ]
+ ],
+ "119-cap20-mandado-de-seguranca": [
+  [
+   "Quando cabe mandado de segurança?",
+   "Para proteger direito líquido e certo, não amparado por habeas corpus ou habeas data, quando houver ilegalidade ou abuso de poder de autoridade. O direito deve ser provado de plano."
+  ],
+  [
+   "Qual tribunal julga o mandado de segurança contra ato de um juiz do trabalho?",
+   "O TRT julga o mandado contra ato de juiz do trabalho e de seus órgãos, com recurso ordinário ao TST em 8 dias. Não há jus postulandi nem alçada, ou seja, exige-se advogado."
+  ]
+ ],
+ "120-cap20-consignacao-em-pagamento-cpc-arts-53": [
+  [
+   "Para que serve a ação de consignação em pagamento na área trabalhista?",
+   "Serve para o devedor, tipicamente o empregador, depositar o valor ou a coisa devida com efeito de pagamento. Por exemplo, quando o empregado não comparece para receber as verbas rescisórias ou recusa a quitação. Ela afasta a mora e a multa do art. 477, § 8º, da CLT."
+  ],
+  [
+   "A consignação dá quitação geral do contrato de trabalho?",
+   "Não. O efeito liberatório alcança apenas as parcelas e os valores consignados, sem quitação geral do contrato."
+  ]
+ ],
+ "121-cap20-acao-de-exigir-contas-cpc-arts-550-a": [
+  [
+   "Quando o empregado pode usar a ação de exigir contas?",
+   "Nas hipóteses trabalhistas citadas, quando gere numerário ou mercadorias, como vendedor-cobrador, caixa ou gerente, ou quando depende de base de cálculo em poder do empregador, como comissões e prêmios. Só existe o procedimento especial para quem exige as contas."
+  ],
+  [
+   "Para que serve a ação monitória?",
+   "Serve a quem tem prova escrita sem força de título executivo e quer exigir pagamento, entrega de coisa ou cumprimento de obrigação. O juiz, sendo evidente o direito, manda pagar em 15 dias, e o réu pode apresentar embargos no mesmo prazo, sem garantia do juízo."
+  ]
+ ],
+ "122-cap20-acao-anulatoria": [
+  [
+   "Quem pode propor ação para anular cláusula de convenção ou acordo coletivo?",
+   "O legitimado ordinário é o Ministério Público do Trabalho; excepcionalmente, sindicatos e empresas signatários, por vício de vontade. O trabalhador individual não tem legitimidade, mas pode pedir declaração incidental em reclamação."
+  ],
+  [
+   "Quais tipos de ação anulatória aparecem na Justiça do Trabalho?",
+   "O post trata da anulatória de cláusula coletiva, da anulatória de ato judicial, como arrematação e adjudicação, e da anulatória de auto de infração, esta na Vara do Trabalho, com a União no polo passivo. Cada uma tem regras próprias de competência e legitimidade."
+  ]
+ ],
+ "123-cap21-o-ministerio-publico-do-trabalho": [
+  [
+   "O MPT atua no Supremo Tribunal Federal?",
+   "Não diretamente. O MPT é ramo do Ministério Público da União, chefiado pelo Procurador-Geral da República, e no STF quem atua é o Procurador-Geral da República."
+  ],
+  [
+   "Qual a diferença entre órgão agente e órgão interveniente?",
+   "Como órgão agente, o MPT é autor, promovendo ações como a ação civil pública e a ação anulatória de cláusulas. Como órgão interveniente, atua como fiscal da ordem jurídica (art. 83 da LC 75/1993)."
+  ]
+ ],
+ "124-cap21-o-microssistema-da-tutela-coletiva": [
+  [
+   "De onde vêm as regras da tutela coletiva no processo do trabalho?",
+   "A CLT não regula a tutela coletiva, que entra por integração a partir do art. 769 da CLT. Combinam-se a Constituição, a Lei da Ação Civil Pública, o CDC, a LC 75/1993, a Lei 8.073/1990 e, subsidiariamente, o CPC."
+  ],
+  [
+   "Quais são as três categorias de direitos coletivos?",
+   "Direitos difusos, coletivos em sentido estrito e individuais homogêneos. O pedido formulado na inicial, e não o fato em si, define em qual categoria a ação se enquadra."
+  ]
+ ],
+ "125-cap21-legitimados-substituicao-processual": [
+  [
+   "O sindicato pode entrar com ação em nome dos trabalhadores sem autorização de cada um?",
+   "Sim. O sindicato atua por substituição processual, em nome próprio, na defesa de direito da categoria. O STF, no Tema 823, reconheceu ampla legitimidade, inclusive na liquidação e execução, independentemente de autorização dos substituídos."
+  ],
+  [
+   "Qual a diferença entre a atuação do sindicato e a de uma associação civil em ação coletiva?",
+   "A associação age por representação: precisa de autorização expressa, e a decisão beneficia apenas os associados constantes da lista apresentada com a inicial. O sindicato, por substituição processual, dispensa autorização e lista de beneficiários."
+  ]
+ ],
+ "126-cap21-competencia-sentenca-coisa-julgada-e": [
+  [
+   "Qual juízo é competente para a ação civil pública trabalhista?",
+   "Em primeiro grau, é a Vara do Trabalho, e a competência territorial é absoluta, fixada pelo local do dano. Quando o dano ultrapassa uma comarca, a orientação do TST define a competência conforme a extensão do dano."
+  ],
+  [
+   "A sentença coletiva alcança trabalhadores de outras regiões?",
+   "Segundo o post, o STF declarou inconstitucional a limitação territorial dos efeitos da coisa julgada no Tema 1.075. Assim, uma sentença coletiva de uma Vara pode alcançar beneficiários de todo o território nacional, observados os limites da própria ação."
+  ]
+ ],
+ "127-cap21-dissidio-coletivo": [
+  [
+   "O que é dissídio coletivo?",
+   "É o processo de competência originária dos tribunais do trabalho que busca compor conflitos coletivos: criar normas e condições de trabalho, interpretar normas ou decidir sobre greve. Nele a Justiça do Trabalho exerce o poder normativo."
+  ],
+  [
+   "O que significa a exigência de comum acordo no dissídio coletivo econômico?",
+   "Após a EC 45/2004, o art. 114, § 2º, faculta às partes ajuizar o dissídio econômico de comum acordo, exigência que o STF declarou constitucional no Tema 841. Se a falta de comum acordo for arguida a tempo, o processo é extinto sem resolução do mérito; a exigência não vale para o dissídio de greve nem para o jurídico."
+  ]
+ ],
+ "128-cap21-sentenca-normativa-extensao-revisao": [
+  [
+   "A sentença normativa pode ser revista ou estendida?",
+   "Sim. Passado mais de um ano de vigência, cabe revisão quando as circunstâncias mudaram a ponto de tornar as condições injustas ou inaplicáveis (CLT, art. 873). A extensão a toda a categoria exige a concordância de três quartos dos empregadores e três quartos dos empregados (arts. 869 e 870)."
+  ],
+  [
+   "O que fazer se a empresa não cumpre a sentença normativa?",
+   "O caminho é a ação de cumprimento (CLT, art. 872), ação de conhecimento condenatória, pois a sentença normativa não é título executivo. Ela corre na Vara do Trabalho, e são legitimados os empregados e o sindicato."
+  ]
+ ],
+ "129-cap22-panorama-e-vigencia-da-reforma-e-hom": [
+  [
+   "Quando a reforma trabalhista passou a valer?",
+   "A Lei 13.467/2017 foi publicada em 14 de julho de 2017 e entrou em vigor após cento e vinte dias, o que resulta em 11 de novembro de 2017, data adotada pelo TST. A lei não traz regras próprias de transição, e coube à jurisprudência e ao TST disciplinar o tema."
+  ],
+  [
+   "Para que serve a homologação de acordo extrajudicial?",
+   "A reforma criou um processo de jurisdição voluntária para que as partes submetam o acordo à homologação judicial, em que o juiz verifica a manifestação livre da vontade. Antes, o acordo fora de juízo valia como transação sujeita a questionamento posterior."
+  ]
+ ],
+ "130-cap22-incidente-de-desconsideracao-da-pers": [
+  [
+   "O que é o incidente de desconsideração da personalidade jurídica?",
+   "É o procedimento que permite alcançar o patrimônio dos sócios, ou de outra pessoa jurídica do grupo, para satisfazer dívida da sociedade, quando a lei autoriza. Há contraditório prévio, e o art. 855-A da CLT o aplica expressamente ao processo do trabalho."
+  ],
+  [
+   "Cabe recurso da decisão que resolve o incidente?",
+   "Depende da fase. Na fase de conhecimento a decisão não tem recurso imediato. Na execução cabe agravo de petição, sem exigir garantia do juízo, e, se a decisão for do relator em incidente instaurado no tribunal, cabe agravo interno."
+  ]
+ ],
+ "131-cap22-quitacao-anual-de-obrigacoes-trabalh": [
+  [
+   "O que é o termo de quitação anual de obrigações trabalhistas?",
+   "É o termo firmado por empregado e empregador perante o sindicato da categoria dos empregados, previsto no art. 507-B. Ele deve discriminar as obrigações cumpridas mensalmente e tem efeito liberatório quanto às parcelas especificadas."
+  ],
+  [
+   "Quando a cláusula de arbitragem pode ser pactuada no contrato individual de trabalho?",
+   "Quando a remuneração for superior a duas vezes o limite máximo dos benefícios do RGPS, por iniciativa do empregado ou com sua concordância expressa, nos termos da Lei de Arbitragem. O tema é controverso, e cada caso depende dos fatos."
+  ]
+ ],
+ "132-cap22-negociado-sobre-o-legislado": [
+  [
+   "O que é a prevalência do negociado sobre o legislado?",
+   "É a regra do art. 611-A da CLT, pela qual convenção e acordo coletivo têm prevalência sobre a lei ao tratar de temas como jornada respeitados os limites constitucionais, banco de horas, intervalo intrajornada e teletrabalho. O rol é exemplificativo, pois a expressão \"entre outros\" permite outros temas."
+  ],
+  [
+   "Existem limites para o que a negociação coletiva pode reduzir?",
+   "Sim. O art. 611-B lista, exclusivamente, os direitos cuja supressão ou redução constitui objeto ilícito de convenção ou acordo coletivo. Se a cláusula reduzir salário ou jornada, o instrumento deve prever proteção contra dispensa imotivada durante sua vigência."
+  ]
+ ],
+ "133-cap23-nocoes-de-direito-intertemporal-proc": [
+  [
+   "A lei processual nova se aplica aos processos que já estão em andamento?",
+   "Sim, desde logo, mas sem retroagir. Os atos já praticados continuam regidos pela lei do seu tempo, os atos futuros seguem a lei nova, e os direitos processuais já adquiridos são preservados."
+  ],
+  [
+   "Por que o critério muda de regra para regra na IN 41/2018?",
+   "Porque cada norma processual tem um evento gerador. Por exemplo, honorários nascem com o ajuizamento, recursos com a decisão recorrida e a exceção de incompetência territorial com a notificação do reclamado. A IN 41/2018 escolhe o evento adequado para cada instituto."
+  ]
+ ],
+ "134-cap23-direito-material-e-direito-processua": [
+  [
+   "Por que importa distinguir normas materiais e processuais da reforma trabalhista?",
+   "A IN 41/2018 regula apenas as normas processuais. O direito material é regido pela irretroatividade e pelo respeito ao ato jurídico perfeito, ao direito adquirido e à coisa julgada, considerados pela jurisprudência em cada tema."
+  ],
+  [
+   "O que são normas mistas?",
+   "São normas de natureza material e processual ao mesmo tempo, como os honorários de sucumbência, que o TST tratou como regra processual de marco no ajuizamento, embora o fundamento seja de acesso à justiça e responsabilidade por despesas."
+  ]
+ ],
+ "137-cap23-aplicacao-do-cpc-ao-processo-do-trab": [
+  [
+   "Quando o CPC pode ser usado no processo do trabalho?",
+   "Quando a CLT for omissa e a regra do CPC for compatível com os princípios do processo do trabalho, conforme o art. 769 da CLT e o art. 15 do CPC. A jurisprudência também exige que a aplicação não prejudique a celeridade nem a proteção ao trabalhador."
+  ],
+  [
+   "Qual a diferença entre aplicação subsidiária e supletiva do CPC?",
+   "A subsidiária se aplica quando a CLT é omissa. A supletiva completa uma norma que existe, mas é incompleta."
+  ]
+ ]
+}
