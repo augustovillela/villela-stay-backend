@@ -77,7 +77,7 @@
    "n": 13,
    "chave": "013-cap02-fiscalizacao-do-poder-e-defesa-do-es",
    "titulo": "Fiscalização do Poder e defesa do Estado e das instituições democráticas",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 14,
@@ -149,7 +149,7 @@
    "n": 25,
    "chave": "025-cap03-o-adct-e-a-leitura-de-emendas-e-emen",
    "titulo": "O ADCT e a leitura de emendas e emendas por tema (ECs 100 a 143)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 26,
@@ -329,7 +329,7 @@
    "n": 55,
    "chave": "055-cap07-privacidade-sigilo-e-vigilancia",
    "titulo": "Privacidade, sigilo e vigilância",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 56,
@@ -371,7 +371,7 @@
    "n": 62,
    "chave": "062-cap08-caso-de-abertura-e-caput-os-cinco-di",
    "titulo": "Caso de abertura e caput: os cinco direitos e a titularidade",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 63,
@@ -539,7 +539,7 @@
    "n": 90,
    "chave": "090-cap14-caso-de-abertura-e-sufragio-voto-e-a",
    "titulo": "Caso de abertura e sufrágio, voto e alistamento",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 91,
@@ -599,13 +599,13 @@
    "n": 100,
    "chave": "100-cap15-competencias-nocoes-e-tecnica-e-comp",
    "titulo": "Competências: noções e técnica e competências materiais",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 101,
    "chave": "101-cap15-competencias-legislativas",
    "titulo": "Competências legislativas",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 102,
@@ -683,7 +683,7 @@
    "n": 114,
    "chave": "114-cap16-seguranca-publica-local-e-a-ec-142-2",
    "titulo": "Segurança pública local e a EC 142/2026",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 115,
@@ -965,7 +965,7 @@
    "n": 161,
    "chave": "161-cap23-superior-tribunal-de-justica-arts-10",
    "titulo": "Superior Tribunal de Justiça (arts. 104 e 105)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 162,
@@ -1007,7 +1007,7 @@
    "n": 168,
    "chave": "168-cap24-conselho-nacional-do-ministerio-publ",
    "titulo": "Conselho Nacional do Ministério Público (art. 130-A)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 169,
@@ -1061,7 +1061,7 @@
    "n": 177,
    "chave": "177-cap25-recurso-extraordinario-e-repercussao",
    "titulo": "Recurso extraordinário e repercussão geral",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 178,
@@ -1181,7 +1181,7 @@
    "n": 197,
    "chave": "197-cap27-o-cpc-e-o-sistema-brasileiro-de-prec",
    "titulo": "O CPC e o sistema brasileiro de precedentes",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 198,
@@ -1271,7 +1271,7 @@
    "n": 212,
    "chave": "212-cap29-mapa-do-capitulo-e-caso-de-abertura",
    "titulo": "Mapa do capítulo e caso de abertura",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 213,
@@ -1283,7 +1283,7 @@
    "n": 214,
    "chave": "214-cap29-as-leis-orcamentarias-art-165",
    "titulo": "As leis orçamentárias (art. 165)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 215,
@@ -1343,19 +1343,19 @@
    "n": 224,
    "chave": "224-cap30-atividade-economica-do-estado-arts-1",
    "titulo": "Atividade econômica do Estado (arts. 172 a 174)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 225,
    "chave": "225-cap30-servicos-publicos-concessao-e-permis",
    "titulo": "Serviços públicos: concessão e permissão (art. 175 e art. 175-A)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 226,
    "chave": "226-cap30-recursos-minerais-energia-e-monopoli",
    "titulo": "Recursos minerais, energia e monopólio da União (arts. 176 e 177)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 227,
@@ -1379,13 +1379,13 @@
    "n": 230,
    "chave": "230-cap30-pontos-de-prova-e-pegadinhas",
    "titulo": "Pontos de prova e pegadinhas",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 231,
    "chave": "231-cap31-mapa-do-capitulo-e-caso-de-abertura",
    "titulo": "Mapa do capítulo e caso de abertura",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 232,
@@ -1409,7 +1409,7 @@
    "n": 235,
    "chave": "235-cap31-previdencia-social-arts-201-e-202",
    "titulo": "Previdência social (arts. 201 e 202)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 236,
@@ -1433,7 +1433,7 @@
    "n": 239,
    "chave": "239-cap32-mapa-do-capitulo-e-caso-de-abertura",
    "titulo": "Mapa do capítulo e caso de abertura e fronteiras com outros livros",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 240,
@@ -1457,7 +1457,7 @@
    "n": 243,
    "chave": "243-cap32-comunicacao-social-arts-220-a-224",
    "titulo": "Comunicação social (arts. 220 a 224)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 244,
@@ -1499,13 +1499,13 @@
    "n": 250,
    "chave": "250-cap33-quem-organiza-e-mantem-o-que-no-dist",
    "titulo": "Quem organiza e mantém o quê no Distrito Federal",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 251,
    "chave": "251-cap33-os-poderes-do-distrito-federal",
    "titulo": "Os Poderes do Distrito Federal",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 252,
