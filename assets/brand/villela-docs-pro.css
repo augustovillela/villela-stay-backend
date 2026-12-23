@@ -217,9 +217,15 @@ body[data-vertical="docs"] .dx-foot a{color:#CBD5E6!important;text-decoration:no
   .dx-foot-grid{grid-template-columns:1fr 1fr}
 }
 @media(max-width:640px){
-  .dx-nav{display:none}
-  .dx-top .dx-wrap{height:60px;gap:12px}.dx-brand img{height:34px}
-  .dx-link{display:none}
+  /* Celular em retrato: linha 1 = logo + Entrar + Teste grátis; linha 2 = menu rolável (antes o menu e o Entrar sumiam) */
+  .dx-top .dx-wrap{flex-wrap:wrap;height:auto;gap:4px 12px;padding-top:9px;padding-bottom:0}
+  .dx-brand img{height:34px}
+  .dx-cta{gap:12px}
+  .dx-link{font-size:14px}
+  .dx-top .btn{padding:9px 14px;font-size:13.5px;white-space:nowrap}
+  .dx-nav{order:3;flex:0 0 100%;display:flex;gap:22px;overflow-x:auto;white-space:nowrap;padding:8px 0 10px;border-top:1px solid rgba(255,255,255,.10);-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .dx-nav::-webkit-scrollbar{display:none}
+  .dx-nav a{font-size:14px}
   .dx-hero{padding:48px 0 56px}.dx-sec{padding:56px 0}
   .dx-g3,.dx-g2,.dx-steps,.dx-secure-grid,.dx-plans,.dx-versus,.dx-trust .dx-wrap,.dx-foot-grid{grid-template-columns:1fr}
   .dx-final{padding:40px 22px;border-radius:18px}
