@@ -1,1 +1,1382 @@
-{}
+{
+ "001-cap01-por-que-estudar-a-historia-antes-da": [
+  [
+   "Por que conhecer a história econômica ajuda a entender a Constituição?",
+   "Segundo o texto, cada princípio da ordem econômica do art. 170 é a marca de um debate antigo, como o liberalismo, o Estado social e a reação aos trustes. Conhecer essas camadas permite interpretar a norma em vez de apenas decorá-la."
+  ],
+  [
+   "O que foi o mercantilismo e qual sua relação com a livre iniciativa?",
+   "O mercantilismo foi o sistema europeu entre os séculos XVI e XVIII em que o Estado absolutista dirigia a economia, com preços tabelados, monopólios e tarifas. A ideia moderna de liberdade econômica nasce como reação a ele, e parte dessa memória está embutida na expressão \"livre iniciativa\" da Constituição de 1988."
+  ]
+ ],
+ "002-cap01-o-liberalismo-classico-seculos-xviii": [
+  [
+   "Qual era a ideia central do liberalismo econômico clássico?",
+   "Adam Smith defendeu, em 1776, que a divisão do trabalho e a busca do interesse próprio num mercado competitivo levam a resultados benéficos para a sociedade, como se uma \"mão invisível\" harmonizasse os interesses. No Estado liberal, o governo teria funções mínimas, como segurança, justiça e defesa."
+  ],
+  [
+   "Quais problemas o liberalismo puro mostrou no século XIX?",
+   "O texto aponta a questão social, com trabalhadores em condições degradantes e contratos entre partes desiguais, e a concentração econômica, com cartéis, trustes e monopólios. Também cita as crises cíclicas, que mostraram as fraquezas do modelo."
+  ]
+ ],
+ "003-cap01-as-primeiras-constituicoes-economica": [
+  [
+   "O que as Constituições do México e de Weimar mudaram em relação ao constitucionalismo liberal?",
+   "No século XIX, as Constituições tratavam de organização do poder e de direitos de liberdade, deixando a economia de fora. A mexicana de 1917 trouxe direitos trabalhistas e sociais e limites à propriedade, e a alemã de 1919 dedicou uma parte à vida econômica, subordinando a liberdade econômica à justiça social e à existência digna."
+  ],
+  [
+   "Por que a crise de 1929 e Keynes importam para o Estado social?",
+   "A Grande Depressão mostrou que o desemprego não era passageiro, como dizia a teoria liberal. Em 1936, Keynes argumentou que a economia pode ficar em equilíbrio com desemprego por falta de demanda e que o Estado deve estimular a demanda com gasto público e política monetária, o que justifica a intervenção anticíclica."
+  ]
+ ],
+ "004-cap01-a-crise-do-estado-interventor-e-o-ne": [
+  [
+   "Por que o modelo de Estado do pós-guerra entrou em crise a partir dos anos 1970?",
+   "O texto aponta choques do petróleo, estagflação (inflação com baixo crescimento e desemprego), déficits fiscais e endividamento. Nesse cenário, críticos do dirigismo, como Hayek e Friedman, ganharam audiência."
+  ],
+  [
+   "O que é o Estado regulador e como ele difere do Estado mínimo?",
+   "O resultado da fase neoliberal não foi a volta ao Estado mínimo, e sim o Estado regulador. Ele deixa de executar diretamente atividades (privatiza, delega, concede), mas mantém e reforça funções normativas, de fiscalização e de correção de falhas de mercado."
+  ]
+ ],
+ "005-cap01-objeto-e-autonomia-do-direito-econom": [
+  [
+   "O que estuda o Direito Econômico?",
+   "É o ramo do direito que trata da juridicização da política econômica, isto é, das normas pelas quais o Estado orienta, regula e fiscaliza a atividade econômica e define direitos e deveres dos agentes. Seu objeto é a relação entre o poder público e os agentes privados no mercado."
+  ],
+  [
+   "Como diferenciar o Direito Econômico do Direito Empresarial e do Tributário?",
+   "O Empresarial olha o agente e seus atos, como a empresa e as sociedades, enquanto o Econômico olha o mercado e a política pública. O Tributário trata dos tributos, que só tocam o Econômico quando servem para induzir comportamentos. Uma forma de decidir é perguntar qual interesse a norma protege: o do agente, o da arrecadação ou o da ordem econômica."
+  ]
+ ],
+ "006-cap01-a-ordem-economica-nas-constituicoes": [
+  [
+   "Desde quando a liberdade econômica deixou de ser absoluta nas Constituições brasileiras?",
+   "Segundo o post, a liberdade econômica nunca foi absoluta desde 1934, quando a Constituição passou a ter um título de ordem econômica e social e fixou a existência digna como finalidade."
+  ],
+  [
+   "Em que a Constituição de 1988 se distingue das anteriores quanto à ordem econômica?",
+   "Além de repetir a tradição de conciliar liberdade de iniciativa com valorização do trabalho, a de 1988 incluiu entre os princípios a defesa do consumidor, a defesa do meio ambiente e a redução das desigualdades. Também tratou a exploração direta de atividade econômica pelo Estado como exceção e o planejamento como determinante para o setor público e indicativo para o privado."
+  ]
+ ],
+ "007-cap01-jurisprudencia-e-precedentes-de-refe": [
+  [
+   "O que o STF decidiu em 2019 sobre os aplicativos de transporte?",
+   "Em maio de 2019, no julgamento da ADPF 449 e do RE 1.054.110, o STF decidiu que proibir ou restringir de forma desproporcional o transporte por motoristas de aplicativos viola a livre iniciativa e a livre concorrência. Também decidiu que Municípios e Distrito Federal não podem contrariar parâmetros fixados em lei federal ao regulamentar o serviço."
+  ],
+  [
+   "O que diz a Súmula Vinculante 49 sobre lojas do mesmo ramo?",
+   "A súmula afirma que ofende a livre concorrência a lei municipal que impede a instalação de estabelecimentos comerciais do mesmo ramo em determinada área. Ela serve como exemplo de limite à intervenção sobre a livre iniciativa."
+  ]
+ ],
+ "008-cap02-por-que-o-jurista-precisa-de-economi": [
+  [
+   "Por que um estudante de Direito precisa conhecer noções de economia?",
+   "Porque a Constituição usa conceitos econômicos sem defini-los, como abuso do poder econômico e política monetária, e decisões do CADE, do Banco Central e do STF dependem de raciocínio econômico. Sem noções básicas, a pessoa lê a norma, mas não entende o problema que ela tenta resolver."
+  ],
+  [
+   "O que é custo de oportunidade?",
+   "É o valor da melhor alternativa abandonada quando se faz uma escolha. Por exemplo, se o governo gasta R$ 1 bilhão em uma estrada, o custo econômico é o que esse dinheiro faria em escolas ou hospitais."
+  ]
+ ],
+ "009-cap02-mercado-preco-oferta-e-demanda": [
+  [
+   "Como o preço funciona como sinal em um mercado competitivo?",
+   "Em mercados competitivos, o preço informa a escassez relativa e incentiva a produzir mais daquilo que é valorizado. Por isso é descrito como sinal e como incentivo."
+  ],
+  [
+   "O que acontece quando o governo tabela um preço abaixo do equilíbrio?",
+   "No exemplo do pão, o preço máximo de R$ 1,00, abaixo do equilíbrio de R$ 1,50, faz a demanda subir e a oferta cair. O resultado descrito é filas, mercado paralelo, queda de qualidade e desabastecimento."
+  ]
+ ],
+ "010-cap02-estruturas-de-mercado": [
+  [
+   "Qual a diferença entre concorrência perfeita, oligopólio e monopólio?",
+   "Na concorrência perfeita há muitíssimos vendedores de produto homogêneo, entrada livre e nenhum poder de preço. No oligopólio há poucos vendedores, com barreiras à entrada e poder considerável. No monopólio há um só vendedor, sem substituto próximo e com entrada bloqueada."
+  ],
+  [
+   "Ter poder de mercado é ilegal?",
+   "Não, ter poder de mercado por si só não é ilícito. O que a lei reprime é o abuso desse poder, ou a posição dominante obtida por meios ilícitos. A posição dominante é um fato econômico e o abuso é a conduta ilícita."
+  ]
+ ],
+ "011-cap02-falhas-de-mercado-e-correcoes-juridi": [
+  [
+   "O que são externalidades e como o Direito pode corrigi-las?",
+   "Externalidade é o efeito de uma atividade sobre terceiros que não participaram da troca e que não aparece no preço, como a poluição de uma fábrica (negativa) ou a vacinação (positiva). O post cita como correções jurídicas a responsabilidade civil, o licenciamento ambiental, tributos corretivos, subsídios e a regulação direta."
+  ],
+  [
+   "Por que o mercado oferece pouco de bens como a iluminação de ruas?",
+   "Porque esses bens públicos, no sentido econômico, não são rivais nem excludentes: é difícil impedir o acesso de quem não paga, e surge o problema do carona. O mercado então oferta pouco ou nada, e a correção apontada é a provisão pública financiada por tributos."
+  ]
+ ],
+ "012-cap02-eficiencia-equidade-e-distribuicao-e": [
+  [
+   "Qual é a diferença entre eficiência e equidade na economia?",
+   "Eficiência é usar os recursos de modo a maximizar o valor total, enquanto equidade trata da justiça na distribuição. Um mercado eficiente pode gerar desigualdade extrema, e por isso o direito pondera os dois critérios."
+  ],
+  [
+   "O que é inflação e o que significa a busca do pleno emprego?",
+   "Inflação é a elevação generalizada e contínua dos preços. A busca do pleno emprego é princípio da ordem econômica, mas não é uma garantia individual de emprego: é uma diretriz de política."
+  ]
+ ],
+ "013-cap02-economia-em-2-minutos-precos-adminis": [
+  [
+   "O que acontece quando o governo fixa um teto de preço?",
+   "Se o preço máximo for fixado abaixo do equilíbrio de mercado, ele gera escassez, filas e mercado paralelo. Já o piso, fixado acima do equilíbrio, gera excedentes."
+  ],
+  [
+   "O que é a análise econômica do Direito e qual a ideia de Coase?",
+   "É o uso de instrumentos da economia para explicar e avaliar normas jurídicas. Coase mostrou que, sem custos de transação, as partes negociariam a solução eficiente do conflito, mas como esses custos existem na prática, a alocação inicial de direitos importa e o direito deve distribuí-los de modo a minimizá-los."
+  ]
+ ],
+ "014-cap02-glossario-ilustrado": [
+  [
+   "O que é preço predatório, segundo o glossário?",
+   "É o preço abaixo do custo, praticado para expulsar rivais, com a expectativa de recuperar o prejuízo depois. O exemplo dado é a rede que vende abaixo do custo até o concorrente local quebrar."
+  ],
+  [
+   "Qual a diferença entre integração vertical e integração horizontal?",
+   "Na integração vertical, a empresa atua em etapas sucessivas da cadeia, como uma refinaria que também distribui combustível. Na horizontal, há fusão entre concorrentes diretos, como duas redes de farmácias."
+  ]
+ ],
+ "015-cap02-jurisprudencia-e-documentos-de-refer": [
+  [
+   "O que o STF decidiu sobre restrições ao transporte por aplicativos?",
+   "Ao julgar a ADPF 449 e o RE 1.054.110 (Tema 967), em 2019, a Corte usou a lógica econômica de que proibições de entrada no mercado, sem justificativa proporcional, ofendem a livre iniciativa e a livre concorrência."
+  ],
+  [
+   "Uma lei municipal pode impedir a instalação de estabelecimentos do mesmo ramo numa área?",
+   "Segundo a Súmula Vinculante 49, a lei municipal que impede a instalação de estabelecimentos do mesmo ramo em determinada área ofende a livre concorrência. O post lembra que há julgados que admitem exceções ligadas a segurança, saúde e meio ambiente, como a distância mínima entre postos de combustíveis."
+  ]
+ ],
+ "016-cap03-o-que-e-direito-economico": [
+  [
+   "O Direito Econômico é a mesma coisa que o Direito Comercial?",
+   "Não. O Direito Comercial disciplina a empresa e seus atos, enquanto o Direito Econômico trata da relação entre o poder público e os agentes privados no mercado, como abuso do poder econômico, intervenção, planejamento e defesa do consumidor. Ele também não se confunde com os Direitos Tributário e Financeiro, que cuidam da receita e do gasto públicos."
+  ],
+  [
+   "Quem pode legislar sobre Direito Econômico?",
+   "A competência é concorrente: a União fixa normas gerais, e Estados e Distrito Federal legislam de modo suplementar. Segundo o post, uma lei estadual pode suplementar a norma geral, mas não pode contrariá-la."
+  ]
+ ],
+ "017-cap03-sistemas-economicos": [
+  [
+   "Quais são os três grandes sistemas econômicos?",
+   "O capitalismo tem propriedade privada dos meios de produção e preços formados pela oferta e pela procura. O socialismo tem propriedade coletiva e plano central obrigatório, e a economia mista combina o mercado com um Estado que regula, planeja e, em certos setores, executa."
+  ],
+  [
+   "A Constituição de 1988 adotou o capitalismo ou o socialismo?",
+   "Nenhum dos dois em estado puro: ela adota a economia de mercado, mas a submete a fins sociais, como a existência digna e a redução das desigualdades. O texto chama isso de economia de mercado com intervenção, o \"capitalismo social\" da doutrina."
+  ]
+ ],
+ "018-cap03-ordem-economica-ordem-juridico-econo": [
+  [
+   "Qual a diferença entre ordem econômica, ordem jurídico-econômica e Constituição econômica?",
+   "A ordem econômica, em sentido material, é a realidade de como se produzem, circulam e se consomem bens. A ordem jurídico-econômica é essa realidade enquadrada pelo direito, e a Constituição econômica é o conjunto das normas constitucionais que traçam essa moldura."
+  ],
+  [
+   "Onde está a Constituição econômica brasileira?",
+   "O núcleo está no Título VII, Da Ordem Econômica e Financeira, nos arts. 170 a 192, dividido em quatro capítulos. Mas ela vai além do título, pois inclui, por exemplo, os valores sociais do trabalho e da livre iniciativa como fundamento da República e o desenvolvimento nacional como objetivo fundamental."
+  ]
+ ],
+ "019-cap03-como-interpretar-a-constituicao-econ": [
+  [
+   "O que significa dizer que a Constituição de 1988 é dirigente moderada?",
+   "Significa que ela traz fins, princípios e instrumentos para a ordem econômica, mas deixa a conformação das políticas ao legislador. A doutrina a descreve assim, em contraste com as leituras liberal, dirigente e procedimental."
+  ],
+  [
+   "Pode o juiz escolher a política econômica a ser seguida?",
+   "Não. O texto explica que a norma programática vincula e orienta, mas não autoriza o juiz a escolher o programa. O juiz pode afastar lei ou ato que a contrarie, sem substituir o legislador na definição de políticas."
+  ]
+ ],
+ "020-cap03-os-arts-170-a-181-um-a-um": [
+  [
+   "Em que se baseia a ordem econômica segundo o art. 170 da Constituição?",
+   "Ela é fundada na valorização do trabalho humano e na livre iniciativa, tem por fim assegurar a todos existência digna, conforme os ditames da justiça social, e observa nove princípios, como a livre concorrência, a defesa do consumidor e a defesa do meio ambiente."
+  ],
+  [
+   "Alguém precisa de autorização do poder público para exercer uma atividade econômica?",
+   "Em regra não: o parágrafo único do art. 170 assegura o livre exercício de qualquer atividade econômica, independentemente de autorização, salvo nos casos previstos em lei. Só lei pode criar a exigência de autorização, e portaria, resolução de agência ou decreto autônomo não criam o requisito."
+  ]
+ ],
+ "021-cap03-estado-social-desenvolvimentista-sob": [
+  [
+   "O que significa dizer que o planejamento é determinante para o setor público e indicativo para o privado?",
+   "Significa que o planejamento vincula a Administração, mas apenas orienta o particular, que só se sujeita por meio de incentivos, financiamento e condições fixadas em lei."
+  ],
+  [
+   "O Judiciário pode escrever o plano econômico do governo?",
+   "Segundo o post, não. O Judiciário controla a legalidade do ato e sua coerência com o plano, mas não escreve o plano."
+  ]
+ ],
+ "022-cap04-fundamentos-e-finalidade-e-os-nove-p": [
+  [
+   "Em que se funda a ordem econômica da Constituição?",
+   "Ela é fundada na valorização do trabalho humano e na livre iniciativa e tem por fim assegurar a todos existência digna, conforme os ditames da justiça social. Por isso o texto afasta tanto a leitura apenas liberal quanto a apenas social."
+  ],
+  [
+   "A justiça social permite qualquer restrição à livre iniciativa?",
+   "Não. O texto explica que a livre iniciativa é fundamento da ordem econômica e que as restrições precisam de lei e de proporcionalidade. Cada situação concreta depende dos fatos e da norma aplicável."
+  ]
+ ],
+ "023-cap04-livre-iniciativa-e-livre-concorrenci": [
+  [
+   "Livre iniciativa e livre concorrência são a mesma coisa?",
+   "Não. A livre iniciativa protege o agente que quer entrar e atuar no mercado, e a livre concorrência protege o mercado, os competidores e o consumidor. Uma pergunta ajuda: na primeira, posso exercer esta atividade?; na segunda, posso competir em condições equilibradas?"
+  ],
+  [
+   "Como esses dois princípios podem entrar em tensão?",
+   "Quando a livre iniciativa de um agente forte restringe a concorrência, como uma grande empresa que adquire os concorrentes, a defesa da concorrência limita a livre iniciativa. Em outros casos, uma regra feita para proteger a concorrência pode apenas proteger quem já está no mercado e ofender ambos os princípios."
+  ]
+ ],
+ "024-cap04-economia-em-2-minutos-por-que-regras": [
+  [
+   "Por que licenças, cotas e distâncias mínimas podem prejudicar os consumidores?",
+   "Essas barreiras legais reduzem o número de competidores e, em regra, isso significa preço maior, menos inovação e qualidade menor. Quem já está no mercado costuma apoiá-las porque protegem sua renda, o que a economia chama de busca de renda."
+  ],
+  [
+   "Toda barreira de entrada ao mercado é ilegítima?",
+   "Não. O texto diz que barreiras podem ter justificativa legítima, como segurança, saúde e meio ambiente. O problema é a barreira desproporcional ou sem justificativa, que a Lei 13.874/2019 combate."
+  ]
+ ],
+ "025-cap04-alteracoes-do-codigo-civil": [
+  [
+   "O que a Lei 13.874/2019 mudou sobre a autonomia da pessoa jurídica?",
+   "O art. 49-A do Código Civil passou a dizer que a pessoa jurídica não se confunde com seus sócios, associados, instituidores ou administradores. Sua autonomia patrimonial é instrumento lícito de alocação e segregação de riscos, criado para estimular empreendimentos e a geração de empregos, renda e inovação."
+  ],
+  [
+   "Quando é possível desconsiderar a personalidade jurídica segundo o art. 50?",
+   "É preciso abuso da personalidade jurídica, caracterizado por desvio de finalidade ou confusão patrimonial. A mera existência de grupo econômico, sem esses requisitos, não autoriza a desconsideração. Cada caso depende dos fatos."
+  ]
+ ],
+ "026-cap04-microssistemas-paradigmas-do-codigo": [
+  [
+   "O que é descodificação e como convivem o Código Civil e as leis especiais?",
+   "Descodificação é o fenômeno em que leis especiais passaram a disciplinar setores inteiros, formando microssistemas como o Código de Defesa do Consumidor. O Código Civil de 2002 é o centro de referência, e a técnica da doutrina majoritária é o diálogo das fontes, que aplica as normas de forma coordenada em vez de excluir uma pela outra."
+  ],
+  [
+   "A Lei 13.874/2019 é uma desregulação geral das relações de trabalho?",
+   "Segundo o post, não. A lei ressalva que o horário livre de funcionamento observa a legislação trabalhista, e a regra de dúvida a favor da autonomia privada não menciona o direito do trabalho."
+  ]
+ ],
+ "027-cap05-duas-formas-de-intervencao": [
+  [
+   "Qual é a diferença entre intervenção direta e indireta do Estado na economia?",
+   "Na intervenção direta, o Estado atua como agente econômico, explorando atividade econômica ou exercendo monopólio. Na indireta, atua como agente normativo e regulador, por fiscalização, incentivo e planejamento, sem exercer a atividade."
+  ],
+  [
+   "Qual a diferença entre serviço público e atividade econômica em sentido estrito?",
+   "O serviço público tem como titular o Poder Público, segue regime de direito público adaptado e pode ser prestado por concessão ou permissão com licitação. A atividade econômica em sentido estrito pertence, em regra, à iniciativa privada e segue o direito privado, com livre iniciativa e livre concorrência."
+  ]
+ ],
+ "028-cap05-o-estado-empresario-cf-art-173": [
+  [
+   "Quando o Estado pode explorar diretamente uma atividade econômica?",
+   "Apenas em exceção: quando for necessário aos imperativos da segurança nacional ou a relevante interesse coletivo, conforme definidos em lei. A estatal só nasce com autorização legal que indique esses motivos."
+  ],
+  [
+   "Por que as estatais não podem ter privilégios fiscais em relação às empresas privadas?",
+   "A regra protege a concorrência: a estatal que explora atividade econômica não pode competir com uma vantagem tributária que o particular não tem. Por isso, os privilégios fiscais só são permitidos se também forem estendidos ao setor privado."
+  ]
+ ],
+ "029-cap05-temas-do-stf-sobre-estatais": [
+  [
+   "Estatais que atuam em concorrência com empresas privadas podem usar o regime de precatórios?",
+   "Segundo o Tema 253, as sociedades de economia mista que exercem atividade econômica em regime concorrencial não se beneficiam do regime de precatórios do art. 100 da Constituição. O fundamento é que estender essa prerrogativa a quem compete no mercado desequilibraria artificialmente a concorrência."
+  ],
+  [
+   "Uma estatal precisa justificar a demissão de empregados concursados?",
+   "Sim. Pela tese do Tema 1022, empresas públicas e sociedades de economia mista devem motivar, em ato formal, a demissão de empregados concursados, sem necessidade de processo administrativo. A motivação deve ser um fundamento razoável, não precisando se enquadrar nas hipóteses de justa causa."
+  ]
+ ],
+ "030-cap05-servicos-publicos-concessao-e-permis": [
+  [
+   "Como o poder público pode prestar um serviço público?",
+   "Segundo o art. 175 da Constituição, diretamente ou sob regime de concessão ou permissão, sempre por meio de licitação. A lei deve tratar do regime das concessionárias, dos direitos dos usuários, da política tarifária e da obrigação de manter serviço adequado."
+  ],
+  [
+   "Qual a diferença entre concessão e permissão?",
+   "Na concessão, o serviço é delegado por licitação a uma pessoa jurídica ou consórcio, por sua conta e risco e por prazo determinado. Na permissão, a delegação é feita a título precário, também por licitação, a pessoa física ou jurídica que demonstre capacidade para o serviço."
+  ]
+ ],
+ "031-cap05-o-estatuto-das-estatais-lei-13-303-2": [
+  [
+   "A quem se aplica a Lei das Estatais?",
+   "Ela dispõe sobre o estatuto da empresa pública, da sociedade de economia mista e de suas subsidiárias de todos os entes da Federação que explorem atividade econômica de produção ou comercialização de bens ou de prestação de serviços. Aplica-se também às sociedades controladas por estatal."
+  ],
+  [
+   "Qual a diferença entre empresa pública e sociedade de economia mista?",
+   "Ambas têm direito privado e criação autorizada por lei. A empresa pública tem capital integralmente detido pelos entes federativos, enquanto a sociedade de economia mista é uma sociedade anônima cujas ações com direito a voto pertencem majoritariamente ao poder público."
+  ]
+ ],
+ "032-cap06-o-art-174-e-a-natureza-do-planejamen": [
+  [
+   "Quais são as funções do Estado como agente normativo e regulador?",
+   "São três: fiscalização, incentivo e planejamento, todas exercidas na forma da lei. Isso significa que não há planejamento nem fomento \"livre\" da Administração."
+  ],
+  [
+   "O planejamento estatal obriga as empresas privadas?",
+   "Não. O planejamento é determinante para o setor público, que ele vincula, e indicativo para o setor privado, a quem apenas orienta. O particular só se sujeita ao plano se aderir a incentivos, financiamento e condições que a lei fixe."
+  ]
+ ],
+ "033-cap06-planejamento-e-orcamento-o-plano-na": [
+  [
+   "Qual a sequência entre PPA, LDO e LOA?",
+   "O plano plurianual (PPA) é a base do planejamento de médio prazo, a lei de diretrizes orçamentárias (LDO) fixa metas e prioridades do exercício e liga o PPA ao orçamento, e a lei orçamentária anual (LOA) autoriza receitas e despesas e torna o plano executável."
+  ],
+  [
+   "Um investimento de vários anos pode começar sem estar no PPA?",
+   "Não. Nenhum investimento cuja execução ultrapasse um exercício financeiro pode ser iniciado sem prévia inclusão no plano plurianual ou sem lei que autorize a inclusão, sob pena de crime de responsabilidade. Também é vedado iniciar programa ou projeto não incluído na lei orçamentária anual."
+  ]
+ ],
+ "034-cap06-fomento-conceito-e-instrumentos": [
+  [
+   "O que é fomento e como ele se diferencia da polícia administrativa e do serviço público?",
+   "Fomento é a atuação do Estado que estimula atividades privadas de interesse público por meio de benefícios, sem impor a conduta. Diferente da polícia, que limita liberdades, e do serviço público, em que o Estado presta, o fomento é negocial: o particular decide se adere."
+  ],
+  [
+   "Quais são exemplos de instrumentos de fomento?",
+   "O texto cita crédito público, incentivo fiscal, subsídio e subvenção, garantias e seguros, compras públicas, apoio não financeiro e regimes especiais regionais. Como exemplos aparecem as linhas do BNDES e os benefícios da Zona Franca de Manaus."
+  ]
+ ],
+ "035-cap06-economia-em-2-minutos-politica-indus": [
+  [
+   "Por que o Estado concede incentivos à indústria e à inovação?",
+   "Para corrigir falhas de mercado, como as externalidades positivas (a pesquisa beneficia toda a sociedade, mas o empresário captura só parte do ganho), as falhas de coordenação e as assimetrias de informação no crédito para inovação."
+  ],
+  [
+   "Quais são os riscos da política industrial?",
+   "O Estado pode escolher mal os setores, ser capturado por grupos de interesse, gerar dependência de subsídios e distorcer preços e concorrência. Todo incentivo tributário também é gasto indireto, pago pelo contribuinte em geral. O post cita como boas práticas metas verificáveis, prazo certo, contrapartidas e avaliação independente."
+  ]
+ ],
+ "036-cap06-compras-publicas-como-instrumento-de": [
+  [
+   "O que é margem de preferência nas licitações?",
+   "É um benefício previsto no edital que favorece determinados bens e serviços na comparação de preços, como os manufaturados nacionais e os bens reciclados. Na regra geral, a margem pode chegar a até 10%, e a até 20% para bens e serviços nacionais decorrentes de desenvolvimento e inovação tecnológica."
+  ],
+  [
+   "A preferência por produtos nacionais tem algum custo para o Estado?",
+   "Sim. O post a descreve como um subsídio implícito, pois o contribuinte paga um preço maior em nome de objetivos como emprego e tecnologia. A análise de custo-benefício e o limite da margem são formas de controlar esse custo."
+  ]
+ ],
+ "037-cap06-jurisprudencia-e-documentos-de-refer": [
+  [
+   "O STF controla o mérito das políticas econômicas?",
+   "O texto diz que a Corte reconhece ao legislador e ao administrador a escolha das políticas e controla apenas os limites constitucionais, como reserva legal, proporcionalidade, isonomia e competência federativa. Em matéria de incentivos, isonomia e proporcionalidade são o filtro."
+  ],
+  [
+   "Que documentos oficiais de planejamento o post indica para estudo?",
+   "Indica o PPA 2024-2027 (Lei 14.802/2024), o plano de ação da Nova Indústria Brasil e os relatórios anuais do Ministério da Ciência, Tecnologia e Inovação sobre a Lei do Bem. O TCU também publica orientações sobre margem de preferência e fiscaliza programas de fomento."
+  ]
+ ],
+ "038-cap07-economia-em-2-minutos-por-que-e-como": [
+  [
+   "O que é monopólio natural e por que ele importa para a desestatização?",
+   "É a situação de atividades com custo fixo altíssimo e custo marginal baixo, como redes de água ou ferrovias, em que duplicar a rede seria desperdício e o mercado tende a ter um único prestador. Nesses casos, a escolha não é entre mercado ou Estado, mas sobre quem opera e sob qual regulação."
+  ],
+  [
+   "Privatizar significa acabar com a regulação?",
+   "Não. Uma empresa privada em monopólio natural, sem regulação, cobraria preço de monopolista. Por isso as desestatizações brasileiras vêm acompanhadas de agência reguladora, edital, contrato e metas."
+  ]
+ ],
+ "039-cap07-base-constitucional-quem-pode-autori": [
+  [
+   "Quem pode autorizar a criação de uma estatal?",
+   "Pelo art. 37, XIX, somente lei específica pode criar autarquia e autorizar a instituição de empresa pública, sociedade de economia mista e fundação. Para estatais exploradoras de atividade econômica, o art. 173 exige segurança nacional ou relevante interesse coletivo, conforme definidos em lei."
+  ],
+  [
+   "O Estado pode vender seus ativos livremente?",
+   "Não. O art. 37, XXI exige licitação pública para obras, serviços, compras e alienações, ressalvados os casos previstos na legislação. Assim, vender ativos públicos exige procedimento que assegure igualdade de condições."
+  ]
+ ],
+ "040-cap07-o-programa-de-parcerias-de-investime": [
+  [
+   "Para que foi criado o Programa de Parcerias de Investimentos (PPI)?",
+   "Foi criado, pela Lei 13.334/2016, para ampliar e fortalecer a interação entre o Estado e a iniciativa privada em empreendimentos públicos de infraestrutura e em outras medidas de desestatização."
+  ],
+  [
+   "O PPI é a mesma coisa que o PND?",
+   "Não. O PND (1997) é instrumento de desestatização, centrado na venda de ativos e na delegação. O PPI (2016) é um programa de parcerias que qualifica empreendimentos e lhes dá prioridade nacional, e absorve medidas do PND. Os dois coexistem."
+  ]
+ ],
+ "041-cap07-o-que-o-stf-decidiu-adi-5624-e-a-ven": [
+  [
+   "O que o STF decidiu na ADI 5624 sobre a venda de estatais?",
+   "Em sessão de 6 de junho de 2019, o Plenário referendou parcialmente a liminar e entendeu que a venda do controle de empresa pública ou sociedade de economia mista (a matriz) exige lei autorizativa e licitação."
+  ],
+  [
+   "E a venda do controle de subsidiárias, exige lei?",
+   "Segundo o post, não exige nova lei autorizativa, mas exige um procedimento competitivo que observe a impessoalidade, a publicidade e a isonomia do art. 37 da Constituição. A licitação formal é dispensada. Como o tema volta com frequência ao STF, convém conferir o andamento de cada caso concreto."
+  ]
+ ],
+ "042-cap07-acao-de-classe-especial-e-golden-sha": [
+  [
+   "O que é golden share?",
+   "É a ação que, mesmo minoritária, dá ao titular poderes especiais de veto sobre decisões estratégicas. O Programa Nacional de Desestatização prevê que a União pode deter ação de classe especial, com poderes definidos no estatuto social, quando houver razões que justifiquem."
+  ],
+  [
+   "Como a golden share aparece no caso da Eletrobras?",
+   "A Lei 14.182/2021 exigiu a criação de uma ação preferencial de classe especial, de titularidade exclusiva da União, com poder de veto em matérias previstas no estatuto. Exigiu também um teto de 10% dos votos por acionista ou grupo, mostrando que desestatizar não significa perder toda influência."
+  ]
+ ],
+ "043-cap07-licitacoes-e-contratos-em-perspectiv": [
+  [
+   "Quais órgãos e empresas seguem a Lei 14.133/2021?",
+   "A lei se aplica à Administração direta, autárquica e fundacional, aos fundos especiais e às entidades controladas pela Administração. Empresas públicas, sociedades de economia mista e suas subsidiárias são regidas pela Lei 13.303/2016, ressalvado o art. 178 da própria Lei 14.133."
+  ],
+  [
+   "Quais são as modalidades de licitação previstas na Lei 14.133/2021?",
+   "São pregão, concorrência, concurso, leilão e diálogo competitivo, e a lei proíbe criar outras ou combiná-las. A concorrência e o diálogo competitivo são as modalidades usadas nas concessões comuns e nas PPPs."
+  ]
+ ],
+ "044-cap07-concessoes-permissoes-autorizacoes-e": [
+  [
+   "Qual a diferença entre concessão comum e permissão?",
+   "A concessão comum delega a prestação de serviço público, mediante licitação, a quem a exerce por sua conta e risco e por prazo determinado, com remuneração pela tarifa do usuário. A permissão é uma delegação a título precário, também mediante licitação, formalizada por contrato de adesão."
+  ],
+  [
+   "Uma concessão comum é o mesmo que uma PPP?",
+   "Não. O texto afirma que a concessão comum não é PPP. A PPP é o contrato de concessão nas modalidades patrocinada ou administrativa, com prazo de no mínimo 5 e no máximo 35 anos."
+  ]
+ ],
+ "045-cap07-jurisprudencia-essencial": [
+  [
+   "O que o STF decidiu na ADI 5624 sobre a venda de estatais?",
+   "Em referendo parcial de liminar, em 6/6/2019, o Plenário entendeu que a venda do controle da matriz exige lei autorizativa e licitação. A venda de subsidiárias e controladas dispensa lei, mas exige procedimento competitivo conforme o art. 37."
+  ],
+  [
+   "As decisões posteriores do STF seguiram essa orientação?",
+   "O post informa que decisões posteriores aplicam a ADI 5624 a casos concretos de venda de subsidiárias. Há divergências internas sobre o alcance do art. 37, XIX e XX."
+  ]
+ ],
+ "046-cap08-economia-em-2-minutos-poder-de-merca": [
+  [
+   "O que é poder de mercado?",
+   "É a capacidade de uma empresa, ou de um grupo de empresas, de elevar preços acima do nível competitivo, ou reduzir qualidade, quantidade ou inovação, de forma lucrativa e sustentável. Em concorrência perfeita nenhuma empresa tem esse poder."
+  ],
+  [
+   "Ter uma grande participação de mercado já é uma infração?",
+   "Não. O post explica que a participação de mercado é apenas um indício de poder de mercado, e que a empresa que cresce porque produz melhor e mais barato não comete infração. O ilícito está em excluir concorrentes ou coordenar com eles para manter margem."
+  ]
+ ],
+ "047-cap08-fundamento-constitucional-e-bem-juri": [
+  [
+   "Em que a Lei 12.529/2011 se apoia na Constituição?",
+   "Ela cumpre o mandato do art. 173, § 4º, segundo o qual a lei reprimirá o abuso do poder econômico, e se apoia na livre concorrência como princípio da ordem econômica. A lei estrutura o SBDC e trata da prevenção e da repressão às infrações contra a ordem econômica."
+  ],
+  [
+   "Uma prática combinada no exterior pode ser alcançada pela lei brasileira?",
+   "Sim, segundo a teoria dos efeitos adotada pela lei: ela se aplica a práticas cometidas no todo ou em parte no território nacional ou que nele produzam ou possam produzir efeitos. O exemplo do texto é um cartel internacional que eleve o preço de insumos no Brasil."
+  ]
+ ],
+ "048-cap08-o-sbdc-e-o-cade": [
+  [
+   "Como o SBDC é formado?",
+   "O Sistema Brasileiro de Defesa da Concorrência é formado pelo CADE e pela Secretaria de Acompanhamento Econômico do Ministério da Fazenda. O CADE é uma autarquia federal com jurisdição em todo o território nacional e sede no Distrito Federal."
+  ],
+  [
+   "As decisões do Tribunal do CADE podem ser revistas pelo Ministro da Justiça ou pelo Presidente?",
+   "Não. As decisões do Tribunal não comportam revisão no âmbito do Poder Executivo, de modo que nem o Ministro da Justiça nem o Presidente da República podem reformá-las. O controle é judicial."
+  ]
+ ],
+ "049-cap08-a-infracao-da-ordem-economica-art-36": [
+  [
+   "É preciso provar culpa ou dolo para haver infração da ordem econômica?",
+   "Não. A infração se configura independentemente de culpa, bastando a conduta e o objeto ou efeito anticompetitivo. O texto chama isso de responsabilidade objetiva administrativa."
+  ],
+  [
+   "A conduta pode ser punida mesmo que o efeito prejudicial não tenha ocorrido?",
+   "Sim. A lei alcança atos que tenham por objeto ou possam produzir os efeitos listados, ainda que não sejam alcançados. O exemplo é o cartel que combinou preços, mas foi desmantelado antes de aplicá-los: já há infração."
+  ]
+ ],
+ "050-cap08-quem-responde-e-quais-as-penas": [
+  [
+   "Quem responde por uma infração à ordem econômica?",
+   "Respondem a empresa e, individualmente, seus dirigentes ou administradores, de forma solidária, embora a multa do administrador dependa de culpa ou dolo. Empresas de um mesmo grupo econômico também respondem solidariamente quando pelo menos uma delas pratica a infração."
+  ],
+  [
+   "Quais são as multas previstas para a empresa infratora?",
+   "A multa vai de 0,1% a 20% do faturamento bruto da empresa, grupo ou conglomerado no último exercício anterior à instauração do processo, no ramo em que ocorreu a infração, e nunca é inferior à vantagem auferida quando ela puder ser estimada. A reincidência dobra as multas, e podem existir penas acessórias, conforme a gravidade dos fatos."
+  ]
+ ],
+ "051-cap08-o-procedimento-no-cade": [
+  [
+   "Quais são as principais fases do procedimento no CADE?",
+   "Segundo o post, o procedimento pode começar com um procedimento preparatório opcional, seguido do inquérito administrativo, do processo administrativo com contraditório, da instrução e do julgamento pelo Plenário. A decisão que reconhece a infração indica fatos, providências, multas e prazos."
+  ],
+  [
+   "O CADE pode agir antes da decisão final para evitar prejuízo ao mercado?",
+   "Sim. Em qualquer fase do inquérito ou do processo, pode ser adotada medida preventiva quando houver indício ou receio fundado de lesão irreparável ou de difícil reparação ao mercado, ou de que o resultado final do processo fique ineficaz. Cada caso depende dos fatos."
+  ]
+ ],
+ "052-cap08-a-acao-do-prejudicado": [
+  [
+   "Quem foi prejudicado por uma infração à ordem econômica precisa esperar o processo administrativo para ir à Justiça?",
+   "Não. O art. 47 permite que os prejudicados, e os legitimados do art. 82 do CDC, ingressem em juízo para obter a cessação da prática e a indenização, independentemente do inquérito ou processo administrativo. Esse processo não é suspenso por causa da ação."
+  ],
+  [
+   "Qual é o prazo para pedir reparação e o que é ação follow-on?",
+   "A pretensão à reparação prescreve em 5 anos, e o prazo não corre durante o inquérito ou o processo administrativo no CADE. A ação follow-on é proposta depois de decisão condenatória do CADE, que serve de prova, enquanto a stand-alone é proposta sem essa decisão. Cada caso depende dos fatos."
+  ]
+ ],
+ "053-cap09-onde-este-capitulo-se-encaixa-e-econ": [
+  [
+   "Por que fusões e aquisições precisam ser controladas?",
+   "Elas têm razões legítimas, como ganhos de escala e transferência de tecnologia, mas podem também reduzir a rivalidade entre as empresas. Por isso o CADE examina fatores como mercado relevante, barreiras à entrada e eficiências em benefício dos consumidores."
+  ],
+  [
+   "Quais são os tipos de concentração entre empresas?",
+   "A horizontal une concorrentes diretos, a vertical une empresas de níveis diferentes da cadeia e a conglomerada une empresas de mercados diferentes. A horizontal traz risco de efeitos unilaterais e coordenados, a vertical traz risco de fechamento de mercado, e a conglomerada tende a ter risco menor."
+  ]
+ ],
+ "054-cap09-controle-de-estruturas-atos-de-conce": [
+  [
+   "O que a lei considera ato de concentração?",
+   "São casos como a fusão de empresas antes independentes, a aquisição do controle ou de partes de outras empresas, a incorporação e a celebração de contrato associativo, consórcio ou joint venture. Consórcios e joint ventures destinados a licitações públicas não são considerados atos de concentração."
+  ],
+  [
+   "Quando um ato de concentração deve ser submetido ao CADE?",
+   "Quando, cumulativamente, um dos grupos envolvidos atinge o primeiro limite de faturamento no Brasil e outro grupo atinge o segundo limite. O texto da lei traz R$ 400 milhões e R$ 30 milhões, mas os valores vigentes citados são R$ 750 milhões e R$ 75 milhões, fixados pela Portaria Interministerial 994/2012."
+  ]
+ ],
+ "055-cap09-termo-de-compromisso-de-cessacao-tcc": [
+  [
+   "O que é o Termo de Compromisso de Cessação (TCC)?",
+   "É um compromisso que o CADE pode tomar do investigado para que cesse a prática sob investigação ou seus efeitos lesivos, quando entender, em juízo fundamentado de conveniência e oportunidade, que isso atende aos interesses protegidos por lei. Não é direito subjetivo do investigado."
+  ],
+  [
+   "O que acontece com o processo depois que o TCC é assinado?",
+   "Durante o cumprimento, o processo fica suspenso apenas para o signatário, e, cumprido integralmente o termo, é arquivado. Se houver descumprimento, aplicam-se as sanções do termo e o processo prossegue. O termo é público e funciona como título executivo extrajudicial."
+  ]
+ ],
+ "056-cap09-acordo-de-leniencia-arts-86-e-87": [
+  [
+   "O que é o acordo de leniência do CADE e quais os seus efeitos?",
+   "É um acordo firmado com a Superintendência-Geral com quem colabora efetivamente com as investigações e ajuda a identificar os demais envolvidos e a obter provas. Se a proposta for apresentada sem que a Superintendência conhecesse a infração, a ação punitiva é extinta; nos demais casos, a pena é reduzida de 1 a 2/3."
+  ],
+  [
+   "Quais são os requisitos para a empresa fazer o acordo?",
+   "A empresa precisa ser a primeira a se qualificar, cessar completamente seu envolvimento na infração, confessar sua participação e cooperar plena e permanentemente. Também é exigido que a Superintendência não tenha provas suficientes para condenar quando a proposta é apresentada."
+  ]
+ ],
+ "057-cap09-a-resposta-civil-e-penal-ao-cartel": [
+  [
+   "O que a Lei 14.470/2022 mudou na indenização por cartel?",
+   "Ela assegurou o ressarcimento em dobro nas infrações de cartel e de conduta uniforme ou concertada. Quem celebrou leniência ou TCC com cumprimento declarado responde somente pelo dano que causou, sem o dobro e sem solidariedade pelos demais."
+  ],
+  [
+   "O cartel também é crime?",
+   "Sim. O art. 4º, II, da Lei 8.137/1990 trata do acordo entre ofertantes para fixar artificialmente preços ou quantidades, controlar mercados regionalizados ou redes de distribuição, com pena de reclusão de 2 a 5 anos e multa. As penas podem ser agravadas em certas hipóteses do art. 12."
+  ]
+ ],
+ "058-cap09-jurisprudencia-sumulas-e-atos-normat": [
+  [
+   "O que a Portaria Interministerial 994/2012 estabelece?",
+   "Ela fixa os limites de faturamento do art. 88 em R$ 750 milhões e R$ 75 milhões, publicada pelos Ministérios da Fazenda e da Justiça."
+  ],
+  [
+   "Os guias do CADE substituem a lei?",
+   "Não. Os guias de TCC em cartel, de leniência e de remédios antitruste orientam a negociação e a análise, mas não substituem a lei. O CADE também lançou um guia sobre consumação prévia, o gun jumping, que define o conceito e lista condutas de risco."
+  ]
+ ],
+ "059-cap10-economia-em-2-minutos-ferramentas-de": [
+  [
+   "Para que serve o teste do monopolista hipotético (SSNIP)?",
+   "Ele ajuda a definir o mercado relevante. Pergunta-se se um monopolista hipotético conseguiria impor, de forma lucrativa, um aumento pequeno, mas significativo e não transitório de preço; se não conseguir porque os consumidores migrariam, o mercado deve ser ampliado para incluir esses substitutos."
+  ],
+  [
+   "Por que as barreiras à entrada importam para o poder de mercado?",
+   "Porque o poder de mercado só se sustenta se a entrada de novos concorrentes for difícil. Se rivais entram com rapidez atraídos pelo preço elevado, o poder desaparece."
+  ]
+ ],
+ "060-cap10-o-roteiro-de-analise-e-mercado-relev": [
+  [
+   "Como analisar um caso de infração à concorrência, segundo o roteiro do livro?",
+   "O roteiro tem seis passos: mercado relevante, poder de mercado, conduta, efeito, eficiências e justificativa, e por fim sanção e defesa. Serve para qualquer caso, de cartel a fusão. Em condutas por objeto, como o cartel clássico, alguns desses passos perdem peso."
+  ],
+  [
+   "Ter 25% do mercado significa que a empresa cometeu infração?",
+   "Não. Segundo o post, a participação de 20% ou mais gera presunção relativa de posição dominante, mas deter posição dominante não é infração. O ilícito é abusar dela ou obtê-la por meio de práticas que limitem a concorrência."
+  ]
+ ],
+ "061-cap10-condutas-unilaterais": [
+  [
+   "O que é venda casada no direito da concorrência?",
+   "É subordinar a venda de um bem à compra de outro bem ou ao uso de determinado serviço, ou condicionar um serviço a outro serviço ou bem. No direito concorrencial, é preciso demonstrar o efeito de fechamento, enquanto no direito do consumidor ela é prática abusiva com regime próprio."
+  ],
+  [
+   "Uma empresa pode ser punida por vender abaixo do preço de custo?",
+   "Pode haver infração de preço predatório quando a venda abaixo do custo é injustificada. A análise verifica se o preço está abaixo de uma medida de custo relevante sem justificativa, como liquidação de estoques ou lançamento promocional, e se é plausível recuperar o prejuízo depois com preços elevados."
+  ]
+ ],
+ "062-cap10-condutas-coordenadas": [
+  [
+   "Que condutas formam o cartel clássico?",
+   "São o acordo entre concorrentes sobre preços, a produção ou comercialização de quantidade restrita, a divisão de partes ou segmentos de mercado e a combinação de preços, condições ou abstenção em licitação pública. O inciso II trata ainda da conduta comercial uniforme ou concertada entre concorrentes."
+  ],
+  [
+   "Como funciona o cartel em licitações?",
+   "As técnicas descritas incluem a supressão de propostas, as propostas de cobertura, o rodízio entre vencedores, a divisão de mercado e a subcontratação dos \"perdedores\". Entre os sinais de alerta estão lances iguais ou com diferenças mínimas, propostas com o mesmo erro e rodízio previsível."
+  ]
+ ],
+ "063-cap10-analise-de-fusoes-na-pratica-e-setor": [
+  [
+   "Quais são os passos básicos para analisar uma fusão?",
+   "São sete perguntas: se o ato é de concentração, se supera os limites do art. 88, qual é o mercado relevante, qual a concentração e sua variação, se há barreiras e probabilidade de entrada, se há eficiências e se são necessários remédios."
+  ],
+  [
+   "O que é gun jumping e qual a multa?",
+   "É a consumação ou integração prematura da operação, antes da aprovação, como troca de informações sensíveis, fixação conjunta de preços ou ingerência na gestão da empresa-alvo. A multa vai de R$ 60 mil a R$ 60 milhões."
+  ]
+ ],
+ "064-cap10-acoes-privadas-de-reparacao-lei-14-4": [
+  [
+   "O que a Lei 14.470/2022 mudou para estimular as ações privadas de reparação?",
+   "Ela alterou a Lei 12.529 para prever, entre outros pontos, ressarcimento em dobro em cartel e conduta uniforme ou concertada, responsabilidade limitada do signatário de leniência ou de TCC com cumprimento declarado e prescrição de 5 anos. Também prevê que, no caso de sobrepreço, não há presunção de repasse e o ônus é do réu."
+  ],
+  [
+   "O Projeto de Lei 4.675/2025 sobre plataformas digitais já é lei?",
+   "O texto trata o projeto como debate, não como norma vigente. Ele altera a Lei 12.529/2011 para tratar de agentes econômicos de relevância sistêmica em mercados digitais e criar uma Superintendência de Mercados Digitais no CADE."
+  ]
+ ],
+ "065-cap11-economia-em-2-minutos-por-que-proteg": [
+  [
+   "Por que o direito protege invenções com patente?",
+   "Porque o conhecimento pode ser copiado a custo quase zero, e sem proteção ninguém investiria em pesquisa. A patente dá ao inventor exclusividade temporária para recuperar o investimento e, em troca, ele divulga a invenção, que cai em domínio público ao fim do prazo."
+  ],
+  [
+   "Qual a diferença econômica entre patente e marca?",
+   "A patente é temporária e termina com a invenção em domínio público. A marca é renovável indefinidamente enquanto for usada e funciona como sinal distintivo em determinado ramo de atividade, reduzindo os custos de busca do consumidor, e não como monopólio sobre uma ideia."
+  ]
+ ],
+ "066-cap11-a-lei-9-279-1996-em-visao-geral-e-pa": [
+  [
+   "Quais requisitos uma invenção precisa para ser patenteada?",
+   "Segundo o post, são três requisitos cumulativos: novidade, atividade inventiva e aplicação industrial. A lei também prevê um período de graça de 12 meses para divulgações feitas pelo inventor antes do depósito."
+  ],
+  [
+   "Qual a duração da proteção de patentes, desenhos industriais e marcas?",
+   "A patente de invenção dura 20 anos do depósito e a de modelo de utilidade, 15 anos. O desenho industrial dura 10 anos do depósito, prorrogáveis por 3 períodos de 5, e o registro de marca dura 10 anos da concessão, renováveis por períodos iguais."
+  ]
+ ],
+ "067-cap11-desenho-industrial-e-marcas": [
+  [
+   "O que o desenho industrial protege?",
+   "Protege o aspecto estético: a forma plástica ornamental de um objeto, ou o conjunto ornamental de linhas e cores, que seja nova e original. Não protege a função técnica, e o prazo é de 10 anos do depósito, prorrogáveis por 3 períodos de 5 anos, até 25 anos."
+  ],
+  [
+   "Quais sinais não podem ser registrados como marca?",
+   "O art. 124 traz várias proibições, como brasões, bandeiras e emblemas oficiais e sinais genéricos, necessários, comuns, vulgares ou simplesmente descritivos. O exemplo do texto é que a palavra \"maçã\" não pode ser registrada para vender maçãs."
+  ]
+ ],
+ "068-cap11-concorrencia-desleal": [
+  [
+   "O que é concorrência desleal?",
+   "É o uso, na disputa por clientela, de meios contrários à honestidade nos negócios, que prejudicam concorrente determinado ou geram confusão no consumidor. A lei brasileira a trata em dois planos: o penal e o civil."
+  ],
+  [
+   "Qual a pena do crime de concorrência desleal e como se processa?",
+   "O art. 195 prevê detenção de 3 meses a 1 ano, ou multa. A ação penal é privada, por meio de queixa, ressalvado o crime do art. 191, em que a ação é pública."
+  ]
+ ],
+ "069-cap11-trade-dress": [
+  [
+   "O que é trade dress?",
+   "É o conjunto de elementos visuais e sensoriais que identificam um produto ou estabelecimento, como embalagem, cores, formato, disposição e decoração. A lei não o define; sua proteção decorre da repressão à concorrência desleal."
+  ],
+  [
+   "Para provar imitação de trade dress basta mostrar que se usa certo conjunto-imagem?",
+   "Não. Segundo o REsp 1.943.690-SP, são exigidos, em síntese, ausência de caráter meramente funcional, distintividade, confusão ou associação indevida pelo consumidor e anterioridade de uso. Cada caso depende dos fatos e das provas."
+  ]
+ ],
+ "070-cap11-concorrencia-desleal-x-infracao-da-o": [
+  [
+   "Qual a diferença entre concorrência desleal e infração da ordem econômica?",
+   "Na concorrência desleal, o dano atinge um concorrente específico por meio desleal, como falsidade, fraude ou confusão. Na infração da ordem econômica, o prejuízo é ao mercado como um todo, por limitação da concorrência, e o titular do bem protegido é a coletividade."
+  ],
+  [
+   "Quem trata cada uma dessas situações?",
+   "A concorrência desleal é tratada pelo juízo cível e criminal, com o INPI nos registros. A infração da ordem econômica é apurada pelo CADE, com controle judicial. Cada caso depende dos fatos."
+  ]
+ ],
+ "071-cap11-publicidade-comparativa-e-limites-co": [
+  [
+   "O que é publicidade comparativa?",
+   "É a publicidade que compara produtos ou serviços de concorrentes."
+  ],
+  [
+   "Onde se tratam outros temas próximos, como publicidade enganosa e programas de computador?",
+   "O post indica que a publicidade enganosa e abusiva tem regime próprio no Código de Defesa do Consumidor. Os programas de computador têm regime próprio no direito autoral, e o art. 10 da lei de propriedade industrial exclui o programa em si das patentes."
+  ]
+ ],
+ "072-cap12-economia-em-2-minutos-por-que-regula": [
+  [
+   "Por que o Estado regula certos setores da economia?",
+   "Porque, em alguns setores, o mercado sozinho não produz bons resultados. O texto cita o monopólio natural, a assimetria de informação e as externalidades e bens essenciais, e a regulação estabelece tarifas, metas e acesso."
+  ],
+  [
+   "O que é captura regulatória?",
+   "É o risco de a agência passar a defender o interesse do setor regulado, e não o do usuário. Por isso a lei prevê mandato fixo, quarentena, transparência e participação social."
+  ]
+ ],
+ "073-cap12-o-estado-regulador-e-as-duas-portas": [
+  [
+   "Qual a diferença entre serviço público e atividade econômica regulada?",
+   "O serviço público é prestado pelo Poder Público, direta ou indiretamente, por concessão ou permissão com licitação, e tem regime público. A atividade econômica regulada é explorada por particular, em regra por autorização, com fiscalização da agência e regime privado."
+  ],
+  [
+   "Quais funções a Constituição dá ao Estado como agente regulador?",
+   "As funções de fiscalização, incentivo e planejamento, sendo o planejamento determinante para o setor público e indicativo para o setor privado. As agências reguladoras são onde regulação e concessão se encontram, pois fiscalizam o contrato e editam as normas do setor."
+  ]
+ ],
+ "074-cap12-jurisprudencia-sobre-o-poder-normati": [
+  [
+   "O que o STF decidiu sobre a norma da Anvisa que proibiu cigarros com aditivos?",
+   "Na ADI 4874, em 2018, o Plenário ficou empatado e não alcançou o quórum necessário para declarar a inconstitucionalidade, e a ação foi julgada sem efeito vinculante. A controvérsia voltou ao Tribunal em recurso extraordinário com repercussão geral (Tema 1252)."
+  ],
+  [
+   "Os atos normativos das agências podem ser questionados na Justiça?",
+   "Sim. O texto diz que a escolha técnica merece deferência, mas o ato normativo editado sem AIR nem nota técnica, sem consulta pública ou com restrição desproporcional pode ser impugnado. Cada caso depende de seus fatos."
+  ]
+ ],
+ "075-cap12-concessao-de-servico-publico-lei-8-9": [
+  [
+   "O que a Lei 8.987/1995 considera serviço adequado?",
+   "É o que satisfaz as condições de regularidade, continuidade, eficiência, segurança, atualidade, generalidade, cortesia na prestação e modicidade das tarifas. Toda concessão ou permissão pressupõe esse serviço adequado."
+  ],
+  [
+   "A tarifa de uma concessão pode ser revista?",
+   "Sim. A tarifa é fixada pelo preço da proposta vencedora, e os contratos podem prever mecanismos de revisão para manter o equilíbrio econômico-financeiro. Se tributos ou encargos legais mudarem depois da proposta, com impacto comprovado, a revisão é obrigatória, para mais ou para menos, ressalvados os impostos sobre a renda."
+  ]
+ ],
+ "076-cap12-parceria-publico-privada-lei-11-079": [
+  [
+   "Qual a diferença entre concessão patrocinada e concessão administrativa em uma PPP?",
+   "Na concessão patrocinada, além da tarifa paga pelos usuários há uma contraprestação pecuniária do parceiro público ao privado. Na concessão administrativa, o contrato é de prestação de serviços em que a Administração é a usuária direta ou indireta. A concessão comum, sem contraprestação do parceiro público, não é PPP."
+  ],
+  [
+   "Existem limites de valor e de prazo para um contrato de PPP?",
+   "Sim. O post informa que é vedada a PPP de valor inferior a R$ 10 milhões ou com período de prestação do serviço inferior a 5 anos. O prazo de vigência não pode ser inferior a 5 nem superior a 35 anos, incluída eventual prorrogação."
+  ]
+ ],
+ "077-cap12-agencia-executiva-e-conselhos-de-fis": [
+  [
+   "O que é uma agência executiva?",
+   "Não é uma nova espécie de entidade, mas uma qualificação que o Presidente da República pode conferir a autarquia ou fundação com plano estratégico de reestruturação em andamento e contrato de gestão com o ministério supervisor. Não deve ser confundida com a agência reguladora."
+  ],
+  [
+   "Por que os conselhos de fiscalização profissional têm natureza autárquica?",
+   "Porque o STF, na ADI 1717, declarou inconstitucional delegar a entidades privadas a fiscalização das profissões regulamentadas, já que essa atividade típica de Estado é indelegável. As anuidades são contribuições cobradas por execução fiscal na Justiça Federal."
+  ]
+ ],
+ "078-cap12-jurisprudencia-e-sumulas-essenciais": [
+  [
+   "O que o STF decidiu na ADI 1668 sobre a Anatel?",
+   "Decidiu que novas modalidades de licitação para a Anatel só podem ser criadas por lei, e não por ato infralegal. Também considerou inconstitucional a busca e apreensão sem ordem judicial."
+  ],
+  [
+   "O que dizem as Súmulas 66 e 673 do STJ sobre conselhos de fiscalização?",
+   "A Súmula 66 diz que compete à Justiça Federal processar e julgar execução fiscal promovida por conselho de fiscalização profissional. A Súmula 673 exige comprovação da regular notificação do executado, ou esgotamento da via administrativa, para constituir e executar a anuidade de conselho."
+  ]
+ ],
+ "079-cap13-por-que-regular-setor-por-setor": [
+  [
+   "O que é monopólio natural?",
+   "É a situação em que um só operador atende o mercado a custo menor do que dois operadores atenderiam, como ocorre com linhas de transmissão, gasodutos e malhas ferroviárias. Se não for controlado, tende a cobrar mais e prestar pior."
+  ],
+  [
+   "De que formas a regulação responde ao monopólio natural?",
+   "O texto indica três: regula o preço (a tarifa é fixada e revista por regra pública), regula a qualidade e o acesso, e separa o que é rede do que pode ter concorrência. Para a tarifa, cita a regulação por taxa de retorno e por preço-teto."
+  ]
+ ],
+ "080-cap13-energia-eletrica-aneel": [
+  [
+   "Qual é a função da ANEEL?",
+   "A ANEEL é autarquia sob regime especial, criada pela Lei 9.427/1996, que regula e fiscaliza a produção, transmissão, distribuição, armazenamento e comercialização de energia elétrica, segundo as políticas e diretrizes do governo federal."
+  ],
+  [
+   "Como a ANEEL é dirigida e como se financia?",
+   "É dirigida por um Diretor-Geral e quatro Diretores, em colegiado, com mandatos não coincidentes de cinco anos, sem recondução, e nomeação após aprovação do Senado. Sua receita própria inclui a Taxa de Fiscalização de Serviços de Energia Elétrica, devida por concessionários, permissionários e autorizados."
+  ]
+ ],
+ "081-cap13-petroleo-e-biocombustiveis-anp": [
+  [
+   "De quem é o petróleo brasileiro e o que faz a ANP?",
+   "Os depósitos de petróleo e gás natural pertencem à União, e a pesquisa, a lavra e a refinação são monopólio da União. A ANP é uma autarquia que regula, contrata e fiscaliza as atividades das indústrias do petróleo, do gás natural e dos biocombustíveis."
+  ],
+  [
+   "O que são royalties do petróleo?",
+   "São a compensação paga ao proprietário do recurso pela retirada do petróleo, que é esgotável, e não se confundem com tributo sobre renda. Segundo o post, correspondem a 10% da produção de petróleo ou gás, com possibilidade de o edital prever redução para, no mínimo, 5%."
+  ]
+ ],
+ "082-cap13-gas-natural-a-lei-14-134-2021-e-o-fi": [
+  [
+   "O que a Nova Lei do Gás disciplina?",
+   "Ela trata do transporte de gás natural por condutos, da importação e exportação e de atividades como escoamento, tratamento, processamento, estocagem e comercialização. A ANP regula e fiscaliza essas atividades."
+  ],
+  [
+   "Transportar gás natural é serviço público?",
+   "Segundo a lei, não: as atividades são exercidas por conta e risco do operador e não constituem prestação de serviço público. Por isso o transporte opera, em regra, em regime de autorização, e não de concessão."
+  ]
+ ],
+ "083-cap13-saneamento-lei-14-026-2020": [
+  [
+   "O que mudou com o novo marco do saneamento na forma de contratar o serviço?",
+   "Quando o prestador não integra a administração do titular, a prestação depende de contrato de concessão precedido de licitação, vedados contrato de programa, convênio ou instrumento precário. A Lei 11.107/2005 também passou a vedar novos contratos de programa para saneamento."
+  ],
+  [
+   "Quais são as metas de universalização do saneamento?",
+   "Os contratos devem prever o atendimento de 99% da população com água potável e de 90% com coleta e tratamento de esgoto até 31 de dezembro de 2033. O prestador que descumpra as metas não pode distribuir lucros e dividendos."
+  ]
+ ],
+ "084-cap13-transportes-terrestres-e-aquaviarios": [
+  [
+   "Quais são as diferenças de esfera entre ANTT e ANTAQ?",
+   "A ANTT trata do transporte ferroviário e rodoviário e da infraestrutura correspondente. A ANTAQ cuida da navegação fluvial, lacustre, de cabotagem e de longo curso, dos portos organizados e dos terminais portuários privativos."
+  ],
+  [
+   "Quais são os modelos de outorga no setor de transportes?",
+   "São a concessão, a permissão e a autorização. A concessão se refere à exploração de infraestrutura pública de transporte, a permissão a serviços regulares de passageiros não associados à infraestrutura, e as de concessão ou permissão são sempre precedidas de licitação."
+  ]
+ ],
+ "085-cap13-aviacao-civil-anac": [
+  [
+   "O que é a ANAC e como ela é caracterizada?",
+   "É uma entidade da administração indireta em regime autárquico especial, criada pela Lei 11.182/2005, vinculada ao Ministério da Defesa. Seu regime se caracteriza por independência administrativa, autonomia financeira, ausência de subordinação hierárquica e mandato fixo dos dirigentes."
+  ],
+  [
+   "A ANAC controla o preço das passagens aéreas?",
+   "Não. A liberdade tarifária aplica-se à prestação de serviços aéreos, então o preço da passagem é livre. As tarifas aeroportuárias, por sua vez, seguem o regime fixado pela agência e pelos contratos de concessão."
+  ]
+ ],
+ "086-cap13-saude-suplementar-ans-e-vigilancia-s": [
+  [
+   "O que a ANS regula?",
+   "A ANS é a agência criada pela Lei 9.961/2000 para promover a defesa do interesse público na assistência suplementar à saúde, regulando as operadoras de planos. Entre suas competências estão elaborar o rol de procedimentos, autorizar reajustes, fiscalizar as operadoras e aplicar penalidades."
+  ],
+  [
+   "Qual a função da Anvisa?",
+   "A Anvisa promove a proteção da saúde da população pelo controle sanitário da produção e da comercialização de produtos e serviços, além do controle de portos, aeroportos e fronteiras. Pode, por exemplo, conceder registros, interditar locais, proibir produtos e aplicar penalidades."
+  ]
+ ],
+ "087-cap13-mineracao-anm": [
+  [
+   "O que a Lei 13.575/2017 fez?",
+   "Criou a Agência Nacional de Mineração (ANM) e extinguiu o Departamento Nacional de Produção Mineral (DNPM). A ANM é autarquia em regime especial vinculada ao Ministério de Minas e Energia e sucede o DNPM em direitos, obrigações e processos."
+  ],
+  [
+   "Quais são as principais competências da ANM?",
+   "Ela gere os direitos e títulos minerários, fiscaliza, sanciona e celebra termos de ajustamento de conduta. Também regula, fiscaliza e arrecada a Compensação Financeira pela Exploração de Recursos Minerais (CFEM), mas decisões como a concessão de lavra cabem ao Ministro de Minas e Energia."
+  ]
+ ],
+ "088-cap13-telecomunicacoes-sintese-e-decisoes": [
+  [
+   "Como a Anatel se articula com o CADE?",
+   "A Anatel exerce, em telecomunicações, as competências legais de controle, prevenção e repressão de infrações à ordem econômica, ressalvadas as atribuições do CADE. A lei da agência também prevê mandato de cinco anos para os conselheiros."
+  ],
+  [
+   "O que o STF afirmou na ADI 4874 sobre o poder normativo da Anvisa?",
+   "O Plenário afirmou que o poder normativo da agência sanitária se insere no poder geral de polícia da Administração sanitária, desde que os atos sejam técnicos e respeitem a Constituição e a legislação setorial. O tema de fundo voltou ao STF em repercussão geral, como Tema 1252, ainda em discussão no fechamento do texto."
+  ]
+ ],
+ "089-cap14-o-problema-autonomia-sem-prestacao-d": [
+  [
+   "O que caracteriza a natureza especial de uma agência reguladora?",
+   "Segundo a Lei 13.848/2019, é a ausência de tutela ou subordinação hierárquica, a autonomia funcional, decisória, administrativa e financeira e o mandato a termo dos dirigentes. A ideia é garantir decisões técnicas e estáveis em setores de investimento de longo prazo."
+  ],
+  [
+   "Se a agência é autônoma, ela escapa de controle?",
+   "Não. O texto afirma que quem edita normas que afetam preços, investimentos e direitos de usuários precisa justificar e ser controlado. Ele organiza o controle em seis camadas: interna, social, de impacto, legislativa e de contas, judicial e concorrencial e consumerista."
+  ]
+ ],
+ "090-cap14-poder-normativo-e-deslegalizacao": [
+  [
+   "O que é deslegalização?",
+   "É a técnica pela qual a lei fixa os parâmetros e remete ao regulador a definição de aspectos técnicos de detalhe, que passam a ser tratados por norma infralegal. Isso não significa que a agência possa criar direitos ou deveres sem base legal."
+  ],
+  [
+   "Que limites existem para as normas das agências reguladoras?",
+   "O poder normativo é legítimo, mas secundário, subordinado à lei e à Constituição. A agência deve respeitar a proporcionalidade, motivar suas decisões e, nos atos normativos de interesse geral, fazer análise de impacto regulatório e consulta pública."
+  ]
+ ],
+ "091-cap14-analise-de-impacto-regulatorio-air": [
+  [
+   "O que é a análise de impacto regulatório (AIR)?",
+   "É um procedimento de avaliação feito antes da edição de atos normativos, a partir da definição de um problema regulatório. Reúne informações e dados sobre os prováveis efeitos da norma para verificar a razoabilidade do impacto e apoiar a decisão."
+  ],
+  [
+   "A AIR pode ser dispensada?",
+   "Sim, por decisão fundamentada do órgão, em hipóteses como urgência, baixo impacto ou redução de custos regulatórios. A dispensa exige nota técnica ou documento equivalente, publicado, salvo restrição de acesso."
+  ]
+ ],
+ "092-cap14-processo-decisorio-e-participacao-so": [
+  [
+   "Como as agências reguladoras tomam decisões segundo a Lei 13.848/2019?",
+   "A decisão regulatória é tomada pelo colegiado, por maioria absoluta. As reuniões deliberativas são públicas e gravadas, com pauta divulgada com três dias úteis de antecedência."
+  ],
+  [
+   "Qual é o prazo mínimo de uma consulta pública nas agências?",
+   "Minutas de atos normativos de interesse geral são submetidas a consulta pública com duração mínima de 45 dias. As contribuições e a resposta da agência são publicadas."
+  ]
+ ],
+ "093-cap14-controle-externo-prestacao-de-contas": [
+  [
+   "Quem exerce o controle externo das agências reguladoras?",
+   "O controle externo cabe ao Congresso Nacional, com o auxílio do Tribunal de Contas da União. O TCU não substitui o juízo técnico-regulatório da agência, mas pode apontar ilegalidades e determinar correções."
+  ],
+  [
+   "As decisões das agências podem ser revistas pelo Judiciário?",
+   "Sim. Nenhuma decisão de agência está imune a controle judicial, em razão da inafastabilidade da jurisdição assegurada pela Constituição. Cada caso, porém, depende dos fatos e do tipo de controle em debate."
+  ]
+ ],
+ "094-cap14-articulacao-com-defesa-da-concorrenc": [
+  [
+   "Como as agências reguladoras se relacionam com o CADE?",
+   "As agências cooperam com o CADE e devem comunicar imediatamente indícios de infração à ordem econômica. O CADE, por sua vez, deve notificar a agência sobre decisões relevantes em até 48 horas da publicação do acórdão."
+  ],
+  [
+   "O que a lei entende por abuso do poder regulatório?",
+   "É o exercício indevido da regulamentação para, por exemplo, criar reserva de mercado em favor de um grupo, impedir a entrada de novos competidores ou exigir especificação técnica desnecessária. A Lei 13.874/2019, art. 4º, impõe o dever de evitar essas práticas."
+  ]
+ ],
+ "095-cap14-captura-regulatoria-sinais-e-antidot": [
+  [
+   "Quais antídotos o ordenamento prevê contra a captura regulatória?",
+   "O post cita, entre outros, vedações à indicação de dirigentes oriundos do setor regulado, quarentena de seis meses com remuneração compensatória, mandato fixo, reuniões públicas e gravadas, análise de impacto regulatório, consulta pública, ouvidoria e controle externo."
+  ],
+  [
+   "Como analisar se uma resolução de agência é válida?",
+   "O roteiro do post pede que se verifique a competência da agência, se a norma apenas detalha ou inova além da lei, o procedimento seguido, a motivação e a proporcionalidade, o eventual abuso do poder regulatório e os indícios de captura. Se faltarem motivação, estudo ou base legal, o controle judicial é pleno."
+  ]
+ ],
+ "096-cap15-o-sfn-na-constituicao": [
+  [
+   "Como a Constituição trata o sistema financeiro nacional hoje?",
+   "O art. 192 prevê que o sistema financeiro, estruturado para promover o desenvolvimento equilibrado do País e servir aos interesses da coletividade, será regulado por leis complementares. Segundo o post, o dispositivo hoje contém apenas o caput, após a Emenda Constitucional 40/2003."
+  ],
+  [
+   "Ainda existe limite constitucional de juros?",
+   "Não. O post explica que o antigo parágrafo que limitava os juros foi esvaziado pela Emenda Constitucional 40/2003, e questões antigas que citam esse limite como norma constitucional estão desatualizadas."
+  ]
+ ],
+ "097-cap15-economia-em-2-minutos-intermediacao": [
+  [
+   "Como um banco ganha dinheiro e por que o setor é tão regulado?",
+   "O banco capta depósitos de quem poupa, empresta a quem precisa e ganha a diferença, o spread. O setor é muito regulado por causa do descasamento de prazos, que pode causar a corrida bancária, e do risco de contágio entre bancos."
+  ],
+  [
+   "Qual é a diferença entre o papel do Banco Central e o da CVM?",
+   "O texto resume que o Banco Central cuida da solidez, enquanto a CVM cuida da transparência. No mercado de capitais, a regulação se concentra em informação, e não em solvência."
+  ]
+ ],
+ "098-cap15-sigilo-bancario-lc-105-2001-e-mercad": [
+  [
+   "O que o sigilo bancário protege e quando ele não é violado?",
+   "As instituições financeiras conservam sigilo de suas operações ativas e passivas e dos serviços prestados. Não há violação, por exemplo, na troca de informações cadastrais entre instituições, na comunicação de ilícitos às autoridades ou na revelação com consentimento expresso do interessado."
+  ],
+  [
+   "O que a Lei 6.385/1976 regula?",
+   "Disciplina e fiscaliza a emissão e a distribuição de valores mobiliários, sua negociação e intermediação, o funcionamento das bolsas, a administração de carteiras, a custódia e a auditoria das companhias abertas. São exemplos de valores mobiliários as ações, as debêntures e as cotas de fundos de investimento."
+  ]
+ ],
+ "099-cap15-crimes-contra-o-sfn-e-o-mercado-de-c": [
+  [
+   "O que é instituição financeira para fins penais?",
+   "A Lei 7.492/1986 define como a pessoa jurídica que tenha como atividade principal ou acessória a captação, intermediação ou aplicação de recursos financeiros de terceiros, ou a custódia e negociação de valores mobiliários. Também há equiparações, como a pessoa natural que exerça essas atividades, ainda que de forma eventual."
+  ],
+  [
+   "Quem responde pelos crimes contra o sistema financeiro nacional?",
+   "São responsáveis o controlador e os administradores da instituição financeira, como diretores e gerentes, equiparando-se a eles o interventor, o liquidante e o síndico. O coautor ou partícipe que, por confissão espontânea, revelar toda a trama tem a pena reduzida de um a dois terços."
+  ]
+ ],
+ "100-cap16-moeda-conceito-curso-legal-e-compete": [
+  [
+   "Quais são as funções da moeda e por que o Estado cuida dela?",
+   "A moeda é meio de troca, unidade de conta e reserva de valor. Quando perde poder de compra rapidamente há inflação, que corrói salários, contratos e investimentos, e por isso o controle da moeda é atividade de Estado."
+  ],
+  [
+   "Pode o banco central emprestar dinheiro ao Tesouro Nacional?",
+   "Não. O art. 164, § 1º, da Constituição veda ao banco central conceder, direta ou indiretamente, empréstimos ao Tesouro Nacional. A regra protege a moeda, porque, se o governo pudesse imprimir dinheiro para pagar suas despesas, a inflação seria quase inevitável."
+  ]
+ ],
+ "101-cap16-banco-central-do-brasil-autonomia-lc": [
+  [
+   "O que mudou com a autonomia do Banco Central?",
+   "A LC 179/2021 tornou o Banco Central uma autarquia de natureza especial, sem vinculação a Ministério, com autonomia técnica, operacional, administrativa e financeira. Seus dirigentes passaram a ter mandato e estabilidade durante ele."
+  ],
+  [
+   "Qual é o objetivo fundamental do Banco Central?",
+   "É assegurar a estabilidade de preços. Sem prejuízo desse objetivo, o Banco Central zela pela estabilidade e eficiência do sistema financeiro, suaviza as flutuações da atividade econômica e fomenta o pleno emprego."
+  ]
+ ],
+ "102-cap16-cmn-e-banco-central-quem-faz-o-que-n": [
+  [
+   "Quem define a meta de inflação e a taxa Selic?",
+   "A meta de inflação é fixada pelo CMN. A taxa básica de juros (Selic) é conduzida pelo Banco Central por meio do Copom, e juros mais altos encarecem o crédito e desestimulam o consumo."
+  ],
+  [
+   "Como funciona a meta de inflação atual?",
+   "A meta é contínua desde 2025, com verificação mensal pelo IPCA acumulado em doze meses. Ela foi fixada em 3,00%, com tolerância de 1,5 ponto para cima e para baixo, e é considerada descumprida se a inflação ficar fora do intervalo por seis meses consecutivos."
+  ]
+ ],
+ "103-cap16-cambio-a-lei-14-286-2021": [
+  [
+   "Qual o objetivo da Lei 14.286/2021?",
+   "É o marco legal do câmbio e busca reduzir a burocracia, aproximar o País de padrões internacionais e dar ao Banco Central poder regulamentar mais flexível. Ela foi publicada em 30/12/2021, com vigência um ano depois."
+  ],
+  [
+   "Quem pode operar câmbio e como a lei trata o capital estrangeiro?",
+   "Somente instituições autorizadas pelo Banco Central podem operar câmbio, e as operações são livres de limite de valor, observadas a legislação e a regulamentação. O capital estrangeiro recebe tratamento jurídico igual ao do capital nacional, em igualdade de condições."
+  ]
+ ],
+ "104-cap16-meios-de-pagamento-instituicoes-de-p": [
+  [
+   "O que é uma instituição de pagamento?",
+   "É a pessoa jurídica que adere a um ou mais arranjos de pagamento e presta serviços como emissão de moeda eletrônica, credenciamento e remessa de fundos. Ela não pode exercer atividades privativas de instituição financeira."
+  ],
+  [
+   "O dinheiro mantido em conta de pagamento fica protegido se a instituição quebrar?",
+   "Segundo o art. 12 da Lei 12.865/2013, os recursos em contas de pagamento constituem patrimônio separado do da instituição, não respondem por suas obrigações e não integram o ativo para fins de falência ou liquidação. É a proteção do usuário em caso de quebra."
+  ]
+ ],
+ "105-cap16-ativos-virtuais-a-lei-14-478-2022": [
+  [
+   "O que a Lei 14.478/2022 considera ativo virtual?",
+   "É a representação digital de valor que pode ser negociada ou transferida por meios eletrônicos e usada para pagamentos ou com finalidade de investimento. Ficam de fora, por exemplo, a moeda nacional e as estrangeiras, a moeda eletrônica, os pontos de fidelidade e os valores mobiliários."
+  ],
+  [
+   "Uma empresa pode oferecer serviços de ativos virtuais sem autorização?",
+   "Não. A prestadora só pode funcionar mediante autorização prévia de órgão ou entidade da Administração Pública federal. A lei também acrescentou ao Código Penal o crime de fraude com ativos virtuais, com pena de reclusão de 4 a 8 anos e multa."
+  ]
+ ],
+ "106-cap17-por-que-banco-quebra-de-modo-diferen": [
+  [
+   "O que é uma corrida bancária?",
+   "O banco guarda só uma fração dos depósitos em caixa e empresta o restante. Se os depositantes suspeitarem de problemas e sacarem ao mesmo tempo, mesmo um banco saudável pode ficar sem liquidez, de modo que o medo acaba causando a quebra."
+  ],
+  [
+   "Quais são os regimes para bancos em crise?",
+   "O post apresenta a intervenção, o RAET e a liquidação extrajudicial. Na intervenção, o Banco Central assume a gestão temporariamente. No RAET, a instituição continua operando sob um conselho diretor nomeado pelo Banco Central. Na liquidação extrajudicial, encerra-se a atividade com um liquidante nomeado pelo Banco Central."
+  ]
+ ],
+ "107-cap17-intervencao-lei-6-024-1974": [
+  [
+   "Quando o Banco Central pode decretar a intervenção em uma instituição financeira?",
+   "Quando há prejuízo por má administração que sujeite a risco os credores, reiteradas infrações à legislação bancária não regularizadas, ou quando a medida for adequada para evitar a liquidação extrajudicial. Ela serve a casos com esperança de recuperação."
+  ],
+  [
+   "Quanto tempo dura a intervenção e quais são seus efeitos?",
+   "Dura até seis meses, prorrogáveis uma única vez por até mais seis, e o Banco Central nomeia um interventor com plenos poderes de gestão. Desde a decretação, as obrigações vencidas deixam de ser exigíveis, as vincendas ficam suspensas e os depósitos não podem ser reclamados."
+  ]
+ ],
+ "108-cap17-regime-de-administracao-especial-tem": [
+  [
+   "O que é o RAET?",
+   "É o regime de administração especial temporária, criado pelo Decreto-Lei 2.321/1987 e decretado pelo Banco Central. É o regime mais brando, pois a instituição continua funcionando."
+  ],
+  [
+   "O que acontece com os administradores quando o RAET é decretado?",
+   "Cessa o mandato dos administradores e dos membros do Conselho Fiscal, e o Banco Central nomeia um conselho diretor com plenos poderes de gestão. Atos que ultrapassem a gestão ordinária e onerem ou disponham do patrimônio exigem autorização prévia do Banco Central."
+  ]
+ ],
+ "109-cap17-liquidacao-extrajudicial-lei-6-024-1": [
+  [
+   "Quando o Banco Central decreta a liquidação extrajudicial de uma instituição?",
+   "Pode decretá-la de ofício, em casos como impontualidade, infrações graves à legislação ou prejuízos que sujeitem a risco os credores quirografários, ou a pedido dos administradores ou do interventor. O Banco Central pode optar pela intervenção se esta bastar."
+  ],
+  [
+   "Liquidação extrajudicial é o mesmo que falência?",
+   "Não. A liquidação é conduzida pelo Banco Central, e não por juiz, e não se confunde com a falência da Lei 11.101/2005. A Lei 6.024 prevê hipóteses em que, no curso da liquidação, se requer a falência, como quando o ativo não cobre ao menos a metade dos créditos quirografários."
+  ]
+ ],
+ "110-cap17-fundo-garantidor-de-creditos-fgc": [
+  [
+   "O que é o FGC e para que serve?",
+   "É uma associação civil privada, sem fins lucrativos, mantida pelas instituições financeiras associadas. Paga aos credores, até um limite, os créditos contra instituição associada que sofra intervenção ou liquidação extrajudicial, e sua razão de ser é prevenir a corrida bancária."
+  ],
+  [
+   "Qual o limite de cobertura do FGC?",
+   "Segundo o FGC, o limite ordinário é de R$ 250 mil por CPF ou CNPJ, por instituição associada ou conglomerado financeiro, com teto global de R$ 1 milhão por credor a cada quatro anos. O limite pode mudar por decisão do CMN, e investimentos como ações, cotas de fundos e debêntures não constam da lista de créditos garantidos."
+  ]
+ ],
+ "111-cap17-supervisao-prudencial-e-acordo-de-ba": [
+  [
+   "Para que serve o capital de um banco?",
+   "Capital é a parte do ativo que não é dívida, formada pelo que os sócios colocaram e pelos lucros retidos. Funciona como colchão para absorver perdas antes que elas atinjam os depositantes."
+  ],
+  [
+   "Os padrões do Comitê de Basileia têm força de lei?",
+   "Não por si só. Segundo o post, esses padrões internacionais de capital e liquidez são incorporados por cada país por meio de regulação, como a Resolução CMN 4.958/2021, que fixa mínimos de capital em percentual dos ativos ponderados pelo risco."
+  ]
+ ],
+ "112-cap17-sigilo-bancario-lc-105-2001": [
+  [
+   "O sigilo bancário é absoluto?",
+   "Não. A regra é que as instituições financeiras conservem sigilo, mas o § 4º do art. 1º admite a quebra quando necessária para apurar qualquer ilícito, em qualquer fase do inquérito ou do processo judicial. O § 3º lista hipóteses que não violam o sigilo, como o consentimento expresso."
+  ],
+  [
+   "Quem pode ter acesso às informações bancárias?",
+   "O texto traz um quadro com o Banco Central e a CVM na fiscalização, o Poder Judiciário, o Poder Legislativo, a administração tributária, o Ministério Público e o Coaf, cada um nas condições da lei. A quebra do sigilo fora das hipóteses da lei é crime."
+  ]
+ ],
+ "113-cap17-lavagem-de-dinheiro-e-compliance-fin": [
+  [
+   "O que é o crime de lavagem de dinheiro?",
+   "É ocultar ou dissimular a natureza, origem, localização, disposição, movimentação ou propriedade de bens, direitos ou valores provenientes, direta ou indiretamente, de infração penal. A pena é de reclusão de 3 a 10 anos e multa."
+  ],
+  [
+   "Quem são os sujeitos obrigados pela lei a adotar deveres de prevenção?",
+   "São pessoas físicas e jurídicas que atuam, de forma permanente ou eventual, com captação, intermediação ou aplicação de recursos de terceiros, câmbio e valores mobiliários, entre outros. A lista inclui bolsas, seguradoras, factoring, joalherias, juntas comerciais e prestadoras de serviços de ativos virtuais."
+  ]
+ ],
+ "114-cap18-direito-internacional-economico-come": [
+  [
+   "Quais são as três frentes do direito internacional econômico?",
+   "São comércio (GATT e depois OMC), moeda e finanças (FMI e Banco Mundial) e investimentos (tratados bilaterais, capítulos de acordos comerciais e legislação interna). Para investimentos, o texto ressalta a ausência de tratado multilateral abrangente."
+  ],
+  [
+   "Qual é a origem da OMC e do FMI?",
+   "O FMI e o Banco Mundial nasceram da conferência de Bretton Woods, em 1944. A OMC sucedeu ao GATT de 1947 depois da Rodada Uruguai, e seu acordo constitutivo foi assinado em Marraqueche, em 12 de abril de 1994."
+  ]
+ ],
+ "115-cap18-a-omc-principios-e-solucao-de-contro": [
+  [
+   "Qual a diferença entre nação mais favorecida e tratamento nacional na OMC?",
+   "Pela nação mais favorecida, a vantagem concedida a um Membro estende-se aos demais, nivelando os estrangeiros entre si. Pelo tratamento nacional, o produto importado, depois de entrar no mercado, não recebe tratamento menos favorável que o nacional. São dois princípios distintos."
+  ],
+  [
+   "Empresas podem levar um litígio diretamente ao sistema de solução de controvérsias da OMC?",
+   "Não. O Órgão de Solução de Controvérsias lida com litígios entre Estados, e empresas e particulares não têm acesso direto. As fases são consultas, painel, apelação, adoção do relatório e implementação, e o Órgão de Apelação não funciona desde 11 de dezembro de 2019."
+  ]
+ ],
+ "116-cap18-defesa-comercial-dumping-subsidios-e": [
+  [
+   "O que é dumping?",
+   "É vender no mercado de exportação a preço menor do que o valor normal, em geral o preço praticado no mercado doméstico do exportador. Só há resposta legítima se houver dano à indústria doméstica e nexo causal com as importações."
+  ],
+  [
+   "Qual a diferença entre antidumping e salvaguarda?",
+   "O antidumping exige prática desleal de preço e atinge exportadores e países determinados. A salvaguarda responde a um aumento das importações que cause ou ameace causar prejuízo grave, sem exigir prática desleal, e vale para todas as origens."
+  ]
+ ],
+ "117-cap18-mercosul-e-integracao-regional": [
+  [
+   "Quais são as espécies de integração entre países?",
+   "Da menos à mais profunda: zona de preferências tarifárias, zona de livre comércio, união aduaneira, mercado comum, união econômica e monetária e integração política. A união aduaneira acrescenta tarifa externa comum e política comercial comum."
+  ],
+  [
+   "O que é o Mercosul e como suas normas valem no Brasil?",
+   "O Mercosul foi instituído pelo Tratado de Assunção, de 1991, com o objetivo de formar um mercado comum, mas na prática é uma união aduaneira imperfeita. Suas normas são obrigatórias, mas precisam ser incorporadas ao ordenamento de cada país, pois não há supranacionalidade nem efeito direto automático."
+  ]
+ ],
+ "118-cap18-controles-internos-e-investimentos-e": [
+  [
+   "Qual o papel do Presidente e do Congresso na celebração de tratados?",
+   "O Presidente da República celebra tratados, convenções e atos internacionais, sujeitos a referendo do Congresso Nacional. O Congresso resolve definitivamente sobre os que acarretem encargos ou compromissos gravosos ao patrimônio nacional."
+  ],
+  [
+   "Como é o regime internacional dos investimentos estrangeiros?",
+   "Não há tratado multilateral abrangente sobre investimentos. O regime se forma por tratados bilaterais e capítulos de acordos comerciais, que costumam prever tratamento justo e equitativo, nação mais favorecida e proteção contra expropriação."
+  ]
+ ],
+ "119-cap18-omc-e-padroes-trabalhistas-dumping-s": [
+  [
+   "Dumping social é a mesma coisa que dumping técnico?",
+   "Não. O dumping técnico é a exportação a preço inferior ao valor normal, com dano à indústria doméstica e nexo causal, regulado no art. VI do GATT. O dumping social, vantagem obtida com o desrespeito a direitos trabalhistas mínimos, não se enquadra nesse conceito nem autoriza direito antidumping."
+  ],
+  [
+   "A OMC adota a cláusula social?",
+   "Não. A cláusula social condicionaria as vantagens do comércio ao respeito a padrões trabalhistas, com sanção comercial, mas a OMC não a adota. A Organização Internacional do Trabalho é considerada o foro competente."
+  ]
+ ],
+ "120-cap18-decisoes-essenciais": [
+  [
+   "Qual a situação do Órgão de Apelação da OMC?",
+   "Segundo o post, ele está inoperante desde 11 de dezembro de 2019. A 14ª Conferência Ministerial, em Yaoundé, concluída em 30/3/2026, terminou sem texto de reforma adotado."
+  ],
+  [
+   "O que significa dumping social na Justiça do Trabalho?",
+   "É uma expressão usada na Justiça do Trabalho com sentido próprio, distinto do dumping tratado no GATT."
+  ]
+ ],
+ "121-cap19-a-constituicao-e-o-capital-estrangei": [
+  [
+   "A Constituição ainda reserva setores gerais a empresas de capital nacional?",
+   "Não. O art. 171, que distinguia a empresa brasileira de capital nacional, foi revogado pela Emenda Constitucional 6/1995. Hoje a Constituição fala em empresa constituída sob as leis brasileiras, com sede e administração no País, e as reservas que restam são setoriais."
+  ],
+  [
+   "O que diz o art. 172 sobre o capital estrangeiro?",
+   "Ele determina que a lei discipline, com base no interesse nacional, os investimentos de capital estrangeiro, incentive os reinvestimentos e regule a remessa de lucros. O interesse nacional autoriza restrições, mas não proibições gerais."
+  ]
+ ],
+ "122-cap19-evolucao-legislativa-do-capital-estr": [
+  [
+   "O que a Lei 4.131/1962 estabelecia sobre o capital estrangeiro?",
+   "Ela definiu o capital estrangeiro, garantiu em seu art. 2º tratamento jurídico igual ao do capital nacional e criou um serviço de registro de capitais estrangeiros. Esse controle refletia a escassez de divisas e a preocupação com o balanço de pagamentos da época."
+  ],
+  [
+   "O que mudou com a Lei 14.286/2021?",
+   "Ela trata do mercado de câmbio, do capital brasileiro no exterior e do capital estrangeiro no País, e revogou quase toda a Lei 4.131/1962. Passou a valer a liberdade cambial regulada, com operações realizadas livremente, sem limite de valor, respeitadas a legislação e o regulamento do Banco Central."
+  ]
+ ],
+ "123-cap19-principios-dos-tratados-de-investime": [
+  [
+   "O que é o tratamento nacional nos tratados de investimento?",
+   "É o princípio que impede o Estado receptor de tratar o investidor estrangeiro ou seu investimento de modo menos favorável do que trata o investidor nacional em situação semelhante. A comparação é entre iguais, e as cortes e os árbitros examinam as circunstâncias semelhantes em cada caso."
+  ],
+  [
+   "O que é expropriação indireta?",
+   "Ocorre quando medidas estatais esvaziam o valor econômico do investimento sem tomar o título formal da propriedade. Os tratados costumam prever compensação nos casos de expropriação."
+  ]
+ ],
+ "124-cap19-solucao-de-controversias-arbitragem": [
+  [
+   "Como funciona a arbitragem investidor-Estado nos tratados tradicionais?",
+   "Nos tratados bilaterais de investimento tradicionais, o investidor lesado pode demandar o Estado receptor diretamente em um tribunal arbitral internacional, sem passar pela jurisdição interna. As críticas centrais são a assimetria, o custo, a imprevisibilidade e o efeito sobre a margem de regulação do Estado."
+  ],
+  [
+   "O que é o ACFI desenvolvido pelo Brasil?",
+   "É o Acordo de Cooperação e Facilitação de Investimentos, modelo próprio que enfatiza cooperação e facilitação, prevenção de controvérsias por um ponto focal nacional e um comitê conjunto. Quando prevista, a arbitragem fica no plano Estado-Estado, como último recurso."
+  ]
+ ],
+ "125-cap19-arbitragem-domestica-e-a-administrac": [
+  [
+   "A administração pública pode usar arbitragem?",
+   "Sim. A Lei 9.307/1996 permite que a administração pública direta e indireta use a arbitragem para conflitos sobre direitos patrimoniais disponíveis. A arbitragem será sempre de direito, e não de equidade, e respeita o princípio da publicidade."
+  ],
+  [
+   "Quem homologa uma sentença arbitral estrangeira no Brasil?",
+   "A homologação cabe exclusivamente ao Superior Tribunal de Justiça. A sentença é reconhecida e executada conforme os tratados em vigor e, na falta deles, conforme a Lei de Arbitragem."
+  ]
+ ],
+ "126-cap19-blocos-regionais-brics-e-cooperacao": [
+  [
+   "O Brics é um bloco com tratado constitutivo como o Mercosul?",
+   "Não. O post descreve o Brics como um agrupamento informal de economias emergentes, sem tratado constitutivo equivalente ao do Mercosul. Seus mecanismos mais relevantes são o Novo Banco de Desenvolvimento e o Arranjo Contingente de Reservas."
+  ],
+  [
+   "Em que estágio de integração econômica está o Mercosul?",
+   "É descrito como uma união aduaneira em construção, com exceções à tarifa externa comum e à livre circulação. Tem como meta declarada o mercado comum."
+  ]
+ ],
+ "127-cap19-tratados-hierarquia-e-controle-de-co": [
+  [
+   "Como um tratado internacional passa a valer no Brasil?",
+   "A celebração compete ao Presidente da República e depende de referendo do Congresso Nacional. O fluxo inclui negociação e assinatura, mensagem ao Congresso, decreto legislativo, ratificação e promulgação por decreto presidencial, e só então o tratado é incorporado ao ordenamento interno."
+  ],
+  [
+   "Qual é a hierarquia dos tratados econômicos e comerciais?",
+   "Segundo a posição histórica do STF, os tratados em geral ingressam com status de lei ordinária. Os de direitos humanos podem ter status de emenda constitucional, se aprovados nos termos do art. 5º, § 3º, ou posição supralegal nos demais casos."
+  ]
+ ],
+ "128-cap19-mapa-do-capitulo-e-jurisprudencia-e": [
+  [
+   "Qual a hierarquia dos tratados no Brasil segundo o STF?",
+   "O STF reconhece, como regra, status de lei ordinária aos tratados comuns. Os tratados de direitos humanos não aprovados pelo rito do § 3º do art. 5º têm caráter supralegal."
+  ],
+  [
+   "A arbitragem pode ser usada em contratos com o Poder Público?",
+   "Segundo o texto, o STJ e o STF vêm reconhecendo a validade da arbitragem em contratos administrativos, e a Lei 13.129/2015 consolidou a previsão legal. A homologação de sentença arbitral estrangeira é do STJ."
+  ]
+ ],
+ "129-cap20-meio-ambiente-e-ordem-economica": [
+  [
+   "O que diz o art. 170, VI, sobre o meio ambiente na ordem econômica?",
+   "Ele inclui a defesa do meio ambiente entre os princípios da ordem econômica, admitindo tratamento diferenciado conforme o impacto ambiental de produtos, serviços e processos. Isso permite, por exemplo, tributação, licenciamento mais rigoroso ou incentivos a tecnologias limpas, sem violar a isonomia."
+  ],
+  [
+   "O desenvolvimento sustentável nega a livre iniciativa?",
+   "Não. Juridicamente, ele opera como critério de ponderação: não nega a livre iniciativa, mas condiciona seu exercício. O STF costuma harmonizar os valores do art. 170 com o art. 225, rejeitando tanto o ambientalismo absoluto quanto a livre iniciativa sem freios."
+  ]
+ ],
+ "130-cap20-esg-o-que-e-juridico-e-o-que-e-expec": [
+  [
+   "O que significa ESG e o que é obrigatório juridicamente?",
+   "ESG designa critérios ambientais, sociais e de governança usados por investidores, financiadores e reguladores para avaliar uma organização além do financeiro. Só a primeira camada, a das leis e regulamentos obrigatórios, traz dever jurídico e sanção; padrões voluntários e expectativas de mercado, em regra, não."
+  ],
+  [
+   "O que é greenwashing e como o direito o trata?",
+   "É a divulgação enganosa de atributos ambientais de produto, serviço ou empresa. Pode caracterizar publicidade enganosa nas relações de consumo, ilícito concorrencial e, em companhias abertas, falha de divulgação. Cada caso depende dos fatos."
+  ]
+ ],
+ "132-cap20-anticorrupcao-a-lei-12-846-2013": [
+  [
+   "A empresa pode ser punida pela Lei Anticorrupção mesmo sem culpa?",
+   "Sim. A responsabilidade da pessoa jurídica é objetiva nos âmbitos administrativo e civil, ou seja, independe de culpa. A punição da empresa não exclui a de dirigentes e administradores, na medida de sua culpabilidade."
+  ],
+  [
+   "Qual a multa administrativa prevista na Lei Anticorrupção?",
+   "É de 0,1% a 20% do faturamento bruto do último exercício anterior à instauração do processo, sem tributos, e nunca inferior à vantagem auferida, quando possível estimá-la. Se não for possível usar o faturamento, a multa vai de seis mil reais a sessenta milhões de reais."
+  ]
+ ],
+ "133-cap20-compliance-e-programas-de-integridad": [
+  [
+   "O que é compliance e o que é um programa de integridade?",
+   "Compliance é o conjunto de políticas, estruturas e práticas que busca garantir a conformidade com leis e normas e prevenir, detectar e remediar desvios. O programa de integridade é a expressão do compliance voltada à prevenção de fraude e corrupção, no vocabulário da Lei 12.846/2013."
+  ],
+  [
+   "Que elementos formam um programa de integridade efetivo?",
+   "Entre eles estão o comprometimento da alta direção, o código de ética, a análise periódica de riscos, o treinamento, os controles internos e o canal de denúncias com proteção ao denunciante. O texto ressalta que importa a efetividade, e o programa \"de fachada\" não gera benefício."
+  ]
+ ],
+ "134-cap20-mapa-do-capitulo-e-jurisprudencia-e": [
+  [
+   "Como a responsabilização da pessoa jurídica funciona na Lei Anticorrupção?",
+   "A responsabilização da pessoa jurídica independe de culpa, ou seja, é objetiva. Em fusão ou incorporação, a sucessão é limitada ao patrimônio transferido."
+  ],
+  [
+   "O que a Súmula Vinculante 49 estabelece?",
+   "Veda lei municipal que impeça a instalação de estabelecimentos do mesmo ramo em determinada área. A jurisprudência admite temperamentos por razões de segurança, saúde e meio ambiente."
+  ]
+ ],
+ "135-cap22-como-ler-jurisprudencia-para-concurs": [
+  [
+   "Qual a diferença de efeito entre súmula e súmula vinculante?",
+   "A súmula do STF ou do STJ orienta a jurisprudência, sem força vinculante própria. A súmula vinculante vincula o Judiciário e a Administração direta e indireta, em todas as esferas, e contra decisão que a contrarie cabe reclamação ao STF."
+  ],
+  [
+   "O que diz a Súmula Vinculante 49?",
+   "Seu enunciado é que ofende o princípio da livre concorrência lei municipal que impede a instalação de estabelecimentos comerciais do mesmo ramo em determinada área. Ela resultou da conversão da Súmula 646 em súmula vinculante."
+  ]
+ ],
+ "136-cap22-meios-coercitivos-indiretos-de-cobra": [
+  [
+   "O Estado pode fechar uma empresa ou apreender mercadorias para forçar o pagamento de tributo?",
+   "Em regra não. As Súmulas 70, 323 e 547 do STF consideram inadmissíveis a interdição de estabelecimento e a apreensão de mercadorias como meio coercitivo de cobrança, chamadas de sanções políticas. O Estado deve usar o meio próprio, que é o lançamento, a inscrição em dívida ativa e a execução fiscal."
+  ],
+  [
+   "Protestar uma certidão de dívida ativa é sanção política?",
+   "Segundo a ADI 5135, julgada em 9/11/2016, o STF entendeu que o protesto de CDA não é sanção política, porque não restringe de modo desproporcional e irrazoável os direitos fundamentais do contribuinte. Cada caso depende dos fatos."
+  ]
+ ],
+ "137-cap22-monopolio-postal-adpf-46": [
+  [
+   "O que o STF decidiu na ADPF 46 sobre o monopólio dos Correios?",
+   "Em 2009, por seis votos a quatro, o Plenário considerou que a lei do monopólio postal foi recebida pela Constituição de 1988. O fundamento central é que o serviço postal é serviço público, e não atividade econômica em sentido estrito."
+  ],
+  [
+   "O monopólio postal abrange toda atividade de entrega?",
+   "Não. Segundo o post, encomendas e serviços de logística estão fora do monopólio. Além disso, a recepção da lei não impede que o legislador altere o regime no futuro."
+  ]
+ ],
+ "138-cap22-estatais-alienacao-de-controle-subsi": [
+  [
+   "A venda do controle de uma estatal exige autorização legislativa?",
+   "Segundo o entendimento fixado pelo STF em 2019, a alienação do controle acionário de empresas públicas e sociedades de economia mista (as matrizes) pressupõe, em regra, autorização legislativa e licitação. Isso não vale para a venda de subsidiárias e controladas, que deve seguir ao menos um procedimento competitivo."
+  ],
+  [
+   "O que o STF analisou na ADI 7331 sobre indicações políticas nas estatais?",
+   "Analisou as restrições da Lei das Estatais à indicação de ministros, secretários e dirigentes de partidos e campanhas para diretorias e conselhos. Segundo o texto, o Plenário, em 9 de maio de 2024, por maioria, entendeu que as restrições são constitucionais."
+  ]
+ ],
+ "139-cap22-concorrencia-decisoes-e-orientacoes": [
+  [
+   "Qual o valor das decisões do Tribunal do CADE?",
+   "Formam um corpo de precedentes administrativos e se sujeitam ao controle judicial, mas costumam ser tratadas com deferência técnica quanto à análise econômica. O CADE também edita súmulas administrativas e guias que orientam a análise de condutas e de atos de concentração."
+  ],
+  [
+   "O paralelismo de preços basta para condenar por cartel?",
+   "Não. O paralelismo de preços não basta, isoladamente, para condenar, sendo exigidos elementos adicionais. Já o cartel é infração por objeto, bastando o acordo para configurá-lo, e a prova pode ser direta ou indiciária."
+  ]
+ ]
+}
