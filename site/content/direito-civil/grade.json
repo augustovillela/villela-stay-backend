@@ -1,0 +1,2147 @@
+{
+ "total": 357,
+ "aulas": [
+  {
+   "n": 1,
+   "chave": "001-cap02-caso-de-abertura-a-academia-e-o-soci",
+   "titulo": "A academia e o sócio não ouvido: o caso de abertura",
+   "tem_artigo": true
+  },
+  {
+   "n": 2,
+   "chave": "002-cap02-constitucionalizacao-do-direito-civi",
+   "titulo": "Constitucionalização do Direito Civil",
+   "tem_artigo": true
+  },
+  {
+   "n": 3,
+   "chave": "003-cap02-diretrizes-e-principios-do-codigo-de",
+   "titulo": "Diretrizes e princípios do Código Civil de 2002",
+   "tem_artigo": true
+  },
+  {
+   "n": 4,
+   "chave": "004-cap02-clausulas-gerais-e-conceitos-juridic",
+   "titulo": "Cláusulas gerais, conceitos indeterminados e diálogo das fontes",
+   "tem_artigo": true
+  },
+  {
+   "n": 5,
+   "chave": "005-cap02-hermeneutica-do-negocio-juridico",
+   "titulo": "Hermenêutica do negócio jurídico (art. 113)",
+   "tem_artigo": true
+  },
+  {
+   "n": 6,
+   "chave": "006-cap02-a-lei-de-liberdade-economica-lei-13",
+   "titulo": "A Lei de Liberdade Econômica (Lei 13.874/2019)",
+   "tem_artigo": true
+  },
+  {
+   "n": 7,
+   "chave": "007-cap02-artigos-chave-em-sequencia-lei-seca",
+   "titulo": "Artigos-chave de interpretação do Código Civil",
+   "tem_artigo": true
+  },
+  {
+   "n": 8,
+   "chave": "008-cap02-ponte-para-outros-ramos",
+   "titulo": "Introdução ao Direito Civil: pontes para outros ramos",
+   "tem_artigo": true
+  },
+  {
+   "n": 9,
+   "chave": "009-cap03-caso-de-abertura-a-lei-que-vira-do-d",
+   "titulo": "Natureza e objeto da LINDB: o caso da lei publicada na sexta",
+   "tem_artigo": true
+  },
+  {
+   "n": 10,
+   "chave": "010-cap03-vigencia-validade-eficacia-e-obrigat",
+   "titulo": "Vigência, validade, eficácia e obrigatoriedade (arts. 1º e 3º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 11,
+   "chave": "011-cap03-revogacao-art-2o",
+   "titulo": "Revogação da lei (art. 2º da LINDB)",
+   "tem_artigo": true
+  },
+  {
+   "n": 12,
+   "chave": "012-cap03-antinomias-e-hierarquia-das-fontes",
+   "titulo": "Antinomias e hierarquia das fontes",
+   "tem_artigo": true
+  },
+  {
+   "n": 13,
+   "chave": "013-cap03-integracao-e-interpretacao-arts-4o-e",
+   "titulo": "Integração e interpretação da lei (arts. 4º e 5º da LINDB)",
+   "tem_artigo": true
+  },
+  {
+   "n": 14,
+   "chave": "014-cap03-direito-intertemporal-art-6o",
+   "titulo": "Direito intertemporal: ato jurídico perfeito e coisa julgada (art. 6º)",
+   "tem_artigo": false
+  },
+  {
+   "n": 15,
+   "chave": "015-cap03-direito-internacional-privado-arts-7",
+   "titulo": "Direito internacional privado na LINDB (arts. 7º a 19)",
+   "tem_artigo": true
+  },
+  {
+   "n": 16,
+   "chave": "016-cap03-seguranca-juridica-no-direito-public",
+   "titulo": "Segurança jurídica no direito público: arts. 20 a 30 da LINDB",
+   "tem_artigo": false
+  },
+  {
+   "n": 17,
+   "chave": "017-cap03-artigos-chave-em-sequencia-lei-seca",
+   "titulo": "Artigos-chave da LINDB em sequência",
+   "tem_artigo": true
+  },
+  {
+   "n": 18,
+   "chave": "018-cap03-ponte-para-outros-ramos",
+   "titulo": "LINDB: pontes para outros ramos",
+   "tem_artigo": true
+  },
+  {
+   "n": 19,
+   "chave": "019-cap04-caso-de-abertura-o-contrato-de-lucio",
+   "titulo": "Personalidade e capacidade: o caso de Lúcio e o contrato",
+   "tem_artigo": true
+  },
+  {
+   "n": 20,
+   "chave": "020-cap04-capacidade-e-legitimacao-e-incapacid",
+   "titulo": "Capacidade, legitimação e incapacidades após o Estatuto",
+   "tem_artigo": true
+  },
+  {
+   "n": 21,
+   "chave": "021-cap04-emancipacao-art-5o",
+   "titulo": "Emancipação (art. 5º do Código Civil)",
+   "tem_artigo": true
+  },
+  {
+   "n": 22,
+   "chave": "022-cap04-a-pessoa-com-deficiencia",
+   "titulo": "A pessoa com deficiência na lei civil",
+   "tem_artigo": true
+  },
+  {
+   "n": 23,
+   "chave": "023-cap04-curatela-e-tomada-de-decisao-apoiada",
+   "titulo": "Curatela e tomada de decisão apoiada",
+   "tem_artigo": false
+  },
+  {
+   "n": 24,
+   "chave": "024-cap04-saude-mental-lei-10-216-2001",
+   "titulo": "Saúde mental: a Lei 10.216/2001",
+   "tem_artigo": true
+  },
+  {
+   "n": 25,
+   "chave": "025-cap04-artigos-chave-em-sequencia-lei-seca",
+   "titulo": "Artigos-chave sobre pessoa natural em sequência",
+   "tem_artigo": true
+  },
+  {
+   "n": 26,
+   "chave": "026-cap04-ponte-para-outros-ramos",
+   "titulo": "Pessoa natural: pontes para outros ramos",
+   "tem_artigo": true
+  },
+  {
+   "n": 27,
+   "chave": "027-cap05-caso-de-abertura-a-foto-no-cartaz-e",
+   "titulo": "Nome, ausência e domicílio: o caso da foto e do irmão desaparecido",
+   "tem_artigo": false
+  },
+  {
+   "n": 28,
+   "chave": "028-cap05-nome-e-registro-civil-das-pessoas-na",
+   "titulo": "Nome e registro civil das pessoas naturais",
+   "tem_artigo": false
+  },
+  {
+   "n": 29,
+   "chave": "029-cap05-ausencia-arts-22-a-39",
+   "titulo": "Ausência (arts. 22 a 39)",
+   "tem_artigo": false
+  },
+  {
+   "n": 30,
+   "chave": "030-cap05-domicilio-arts-70-a-78",
+   "titulo": "Domicílio (arts. 70 a 78)",
+   "tem_artigo": true
+  },
+  {
+   "n": 31,
+   "chave": "031-cap05-artigos-chave-em-sequencia-lei-seca",
+   "titulo": "Artigos-chave sobre direitos da personalidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 32,
+   "chave": "032-cap05-ponte-para-outros-ramos",
+   "titulo": "Personalidade e domicílio: pontes para outros ramos",
+   "tem_artigo": true
+  },
+  {
+   "n": 33,
+   "chave": "033-cap06-caso-de-abertura-e-natureza-e-classi",
+   "titulo": "Pessoa jurídica: o caso do clube de corrida e sua natureza",
+   "tem_artigo": true
+  },
+  {
+   "n": 34,
+   "chave": "034-cap06-inicio-registro-administracao-e-fim",
+   "titulo": "Pessoa jurídica: início, registro, administração e fim",
+   "tem_artigo": false
+  },
+  {
+   "n": 35,
+   "chave": "035-cap06-autonomia-patrimonial-e-desconsidera",
+   "titulo": "Autonomia patrimonial e desconsideração da personalidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 36,
+   "chave": "036-cap06-associacoes-arts-53-a-61",
+   "titulo": "Associações (arts. 53 a 61)",
+   "tem_artigo": true
+  },
+  {
+   "n": 37,
+   "chave": "037-cap06-fundacoes-arts-62-a-69",
+   "titulo": "Fundações (arts. 62 a 69)",
+   "tem_artigo": true
+  },
+  {
+   "n": 38,
+   "chave": "038-cap06-entes-despersonalizados-cooperativas",
+   "titulo": "Entes despersonalizados, cooperativas e fraude",
+   "tem_artigo": true
+  },
+  {
+   "n": 39,
+   "chave": "039-cap06-ponte-para-outros-ramos",
+   "titulo": "Pessoa jurídica: pontes para outros ramos",
+   "tem_artigo": true
+  },
+  {
+   "n": 40,
+   "chave": "040-cap07-caso-de-abertura-e-base-o-regime-do",
+   "titulo": "Direitos da personalidade: o caso da professora e do vídeo cortado",
+   "tem_artigo": false
+  },
+  {
+   "n": 41,
+   "chave": "041-cap07-imagem",
+   "titulo": "Direito à imagem (art. 20 do Código Civil)",
+   "tem_artigo": true
+  },
+  {
+   "n": 42,
+   "chave": "042-cap07-honra-e-vida-privada",
+   "titulo": "Honra e vida privada",
+   "tem_artigo": true
+  },
+  {
+   "n": 43,
+   "chave": "043-cap07-liberdade-de-expressao-e-personalida",
+   "titulo": "Liberdade de expressão e personalidade: três decisões do STF",
+   "tem_artigo": true
+  },
+  {
+   "n": 44,
+   "chave": "044-cap07-responsabilidade-das-plataformas",
+   "titulo": "Responsabilidade das plataformas pelo conteúdo de terceiros",
+   "tem_artigo": false
+  },
+  {
+   "n": 45,
+   "chave": "045-cap07-dados-pessoais-como-direito-da-perso",
+   "titulo": "Dados pessoais como direito da personalidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 46,
+   "chave": "046-cap07-temas-de-fronteira",
+   "titulo": "Temas de fronteira: herança digital e outros",
+   "tem_artigo": false
+  },
+  {
+   "n": 47,
+   "chave": "047-cap07-ponte-para-outros-ramos",
+   "titulo": "Direitos da personalidade: pontes para outros ramos",
+   "tem_artigo": true
+  },
+  {
+   "n": 48,
+   "chave": "048-cap08-caso-de-abertura-e-conceito-bem-e-co",
+   "titulo": "Conceito de bem e coisa e bens considerados em si mesmos",
+   "tem_artigo": true
+  },
+  {
+   "n": 49,
+   "chave": "049-cap08-bens-reciprocamente-considerados",
+   "titulo": "Bens reciprocamente considerados: principal e acessório",
+   "tem_artigo": true
+  },
+  {
+   "n": 50,
+   "chave": "050-cap08-bens-fora-do-comercio-e-inalienabili",
+   "titulo": "Bens fora do comércio, inalienabilidade e bens públicos",
+   "tem_artigo": true
+  },
+  {
+   "n": 51,
+   "chave": "051-cap08-patrimonio-e-bem-de-familia-legal-le",
+   "titulo": "Patrimônio e bem de família legal (Lei 8.009/1990)",
+   "tem_artigo": false
+  },
+  {
+   "n": 52,
+   "chave": "052-cap08-bem-de-familia-convencional-cc-arts",
+   "titulo": "Bem de família convencional (CC, arts. 1.711 a 1.722)",
+   "tem_artigo": false
+  },
+  {
+   "n": 53,
+   "chave": "053-cap08-impenhorabilidade-no-cpc-art-833",
+   "titulo": "Impenhorabilidade no CPC (art. 833)",
+   "tem_artigo": true
+  },
+  {
+   "n": 54,
+   "chave": "054-cap08-ponte-para-outros-ramos",
+   "titulo": "Bens: pontes para outros ramos",
+   "tem_artigo": true
+  },
+  {
+   "n": 55,
+   "chave": "055-cap09-caso-de-abertura-e-fato-juridico-ato",
+   "titulo": "Fato jurídico, ato e negócio: o caso do terreno rural",
+   "tem_artigo": true
+  },
+  {
+   "n": 56,
+   "chave": "056-cap09-os-tres-planos-e-classificacao-dos-n",
+   "titulo": "Os três planos e a classificação dos negócios jurídicos",
+   "tem_artigo": true
+  },
+  {
+   "n": 57,
+   "chave": "057-cap09-requisitos-de-validade-art-104",
+   "titulo": "Requisitos de validade do negócio jurídico (art. 104)",
+   "tem_artigo": true
+  },
+  {
+   "n": 58,
+   "chave": "058-cap09-vontade-boa-fe-e-interpretacao-arts",
+   "titulo": "Vontade, boa-fé e interpretação do negócio (arts. 110 a 114)",
+   "tem_artigo": false
+  },
+  {
+   "n": 59,
+   "chave": "059-cap09-representacao-arts-115-a-120",
+   "titulo": "Representação no negócio jurídico (arts. 115 a 120)",
+   "tem_artigo": true
+  },
+  {
+   "n": 60,
+   "chave": "060-cap09-condicao-termo-e-encargo",
+   "titulo": "Condição, termo e encargo",
+   "tem_artigo": true
+  },
+  {
+   "n": 61,
+   "chave": "061-cap09-legitimidade-e-teoria-da-aparencia",
+   "titulo": "Legitimidade e teoria da aparência nos negócios jurídicos",
+   "tem_artigo": true
+  },
+  {
+   "n": 62,
+   "chave": "062-cap09-ponte-para-outros-ramos",
+   "titulo": "Negócio jurídico: pontes para contratos, reais e trabalho",
+   "tem_artigo": true
+  },
+  {
+   "n": 63,
+   "chave": "063-cap10-caso-de-abertura-e-visao-geral-dos-d",
+   "titulo": "Defeitos do negócio jurídico: o caso do apartamento vendido às pressas",
+   "tem_artigo": true
+  },
+  {
+   "n": 64,
+   "chave": "064-cap10-erro-ou-ignorancia-arts-138-a-144",
+   "titulo": "Erro ou ignorância (arts. 138 a 144)",
+   "tem_artigo": true
+  },
+  {
+   "n": 65,
+   "chave": "065-cap10-dolo-arts-145-a-150-e-coacao-arts-15",
+   "titulo": "Dolo (arts. 145 a 150) e coação (arts. 151 a 155)",
+   "tem_artigo": true
+  },
+  {
+   "n": 66,
+   "chave": "066-cap10-estado-de-perigo-e-lesao-arts-156-e",
+   "titulo": "Estado de perigo e lesão (arts. 156 e 157)",
+   "tem_artigo": true
+  },
+  {
+   "n": 67,
+   "chave": "067-cap10-fraude-contra-credores-arts-158-a-16",
+   "titulo": "Fraude contra credores (arts. 158 a 165)",
+   "tem_artigo": true
+  },
+  {
+   "n": 68,
+   "chave": "068-cap10-simulacao-art-167",
+   "titulo": "Simulação (art. 167)",
+   "tem_artigo": false
+  },
+  {
+   "n": 69,
+   "chave": "069-cap10-invalidade-nulidade-e-anulabilidade",
+   "titulo": "Invalidade do negócio: nulidade e anulabilidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 70,
+   "chave": "070-cap10-efeitos-da-invalidade-arts-180-a-184",
+   "titulo": "Efeitos da invalidade do negócio jurídico (arts. 180 a 184)",
+   "tem_artigo": true
+  },
+  {
+   "n": 71,
+   "chave": "071-cap10-boa-fe-abuso-de-direito-e-conservaca",
+   "titulo": "Boa-fé, abuso de direito e conservação do negócio",
+   "tem_artigo": true
+  },
+  {
+   "n": 72,
+   "chave": "072-cap11-caso-de-abertura-e-o-ato-ilicito-art",
+   "titulo": "Ato ilícito (arts. 185 a 188): o caso da criança atingida pelo carro",
+   "tem_artigo": true
+  },
+  {
+   "n": 73,
+   "chave": "073-cap11-abuso-de-direito-art-187",
+   "titulo": "Abuso de direito (art. 187)",
+   "tem_artigo": true
+  },
+  {
+   "n": 74,
+   "chave": "074-cap11-excludentes-de-ilicitude-art-188-e-p",
+   "titulo": "Excludentes de ilicitude (art. 188) e noções de prescrição",
+   "tem_artigo": true
+  },
+  {
+   "n": 75,
+   "chave": "075-cap11-regras-gerais-da-prescricao-arts-190",
+   "titulo": "Regras gerais da prescrição (arts. 190 a 196)",
+   "tem_artigo": true
+  },
+  {
+   "n": 76,
+   "chave": "076-cap11-causas-que-impedem-ou-suspendem-a-pr",
+   "titulo": "Causas que impedem ou suspendem a prescrição (arts. 197 a 201)",
+   "tem_artigo": true
+  },
+  {
+   "n": 77,
+   "chave": "077-cap11-causas-que-interrompem-a-prescricao",
+   "titulo": "Causas que interrompem a prescrição (arts. 202 a 204)",
+   "tem_artigo": true
+  },
+  {
+   "n": 78,
+   "chave": "078-cap11-prazos-de-prescricao-visao-geral-e-p",
+   "titulo": "Prazos de prescrição e prescrição intercorrente (art. 206-A)",
+   "tem_artigo": false
+  },
+  {
+   "n": 79,
+   "chave": "079-cap11-decadencia-arts-207-a-211",
+   "titulo": "Decadência (arts. 207 a 211)",
+   "tem_artigo": true
+  },
+  {
+   "n": 80,
+   "chave": "080-cap11-a-prova-dos-fatos-juridicos-arts-212",
+   "titulo": "A prova dos fatos jurídicos (arts. 212 a 232)",
+   "tem_artigo": true
+  },
+  {
+   "n": 81,
+   "chave": "081-cap11-artigos-chave-do-codigo-civil-lei-se",
+   "titulo": "Artigos-chave sobre ato ilícito, prescrição e prova",
+   "tem_artigo": true
+  },
+  {
+   "n": 82,
+   "chave": "082-cap11-ponte-para-outros-ramos",
+   "titulo": "Prescrição e prova: pontes para outros ramos",
+   "tem_artigo": true
+  },
+  {
+   "n": 83,
+   "chave": "083-cap13-caso-de-abertura-e-estrutura-da-obri",
+   "titulo": "Estrutura da obrigação: o caso da mesa de jacarandá",
+   "tem_artigo": true
+  },
+  {
+   "n": 84,
+   "chave": "084-cap13-obrigacoes-de-dar",
+   "titulo": "Obrigações de dar",
+   "tem_artigo": true
+  },
+  {
+   "n": 85,
+   "chave": "085-cap13-obrigacoes-de-fazer-e-de-nao-fazer",
+   "titulo": "Obrigações de fazer e de não fazer",
+   "tem_artigo": true
+  },
+  {
+   "n": 86,
+   "chave": "086-cap13-obrigacoes-alternativas-e-facultativ",
+   "titulo": "Obrigações alternativas e facultativas",
+   "tem_artigo": true
+  },
+  {
+   "n": 87,
+   "chave": "087-cap13-obrigacoes-divisiveis-e-indivisiveis",
+   "titulo": "Obrigações divisíveis, indivisíveis e solidariedade",
+   "tem_artigo": true
+  },
+  {
+   "n": 88,
+   "chave": "088-cap13-cessao-de-credito",
+   "titulo": "Cessão de crédito",
+   "tem_artigo": true
+  },
+  {
+   "n": 89,
+   "chave": "089-cap13-assuncao-de-divida",
+   "titulo": "Assunção de dívida",
+   "tem_artigo": true
+  },
+  {
+   "n": 90,
+   "chave": "090-cap13-artigos-chave-lei-seca",
+   "titulo": "Artigos-chave sobre as obrigações",
+   "tem_artigo": true
+  },
+  {
+   "n": 91,
+   "chave": "091-cap13-ponte-para-outros-ramos",
+   "titulo": "Obrigações: pontes para consumidor e processo civil",
+   "tem_artigo": true
+  },
+  {
+   "n": 92,
+   "chave": "092-cap14-caso-de-abertura-e-o-pagamento",
+   "titulo": "O pagamento: o caso do dentista que não atende",
+   "tem_artigo": true
+  },
+  {
+   "n": 93,
+   "chave": "093-cap14-pagamento-em-consignacao-arts-334-a",
+   "titulo": "Pagamento em consignação (arts. 334 a 345)",
+   "tem_artigo": true
+  },
+  {
+   "n": 94,
+   "chave": "094-cap14-pagamento-com-sub-rogacao-arts-346-a",
+   "titulo": "Pagamento com sub-rogação (arts. 346 a 351)",
+   "tem_artigo": true
+  },
+  {
+   "n": 95,
+   "chave": "095-cap14-imputacao-do-pagamento-arts-352-a-35",
+   "titulo": "Imputação do pagamento e dação em pagamento",
+   "tem_artigo": true
+  },
+  {
+   "n": 96,
+   "chave": "096-cap14-novacao-arts-360-a-367",
+   "titulo": "Novação (arts. 360 a 367)",
+   "tem_artigo": true
+  },
+  {
+   "n": 97,
+   "chave": "097-cap14-compensacao-arts-368-a-380",
+   "titulo": "Compensação (arts. 368 a 380)",
+   "tem_artigo": true
+  },
+  {
+   "n": 98,
+   "chave": "098-cap14-confusao-e-remissao-e-artigos-chave",
+   "titulo": "Confusão e remissão e artigos-chave",
+   "tem_artigo": true
+  },
+  {
+   "n": 99,
+   "chave": "099-cap14-ponte-para-outros-ramos",
+   "titulo": "Extinção das obrigações: pontes para outros ramos",
+   "tem_artigo": true
+  },
+  {
+   "n": 100,
+   "chave": "100-cap15-caso-de-abertura-e-disposicoes-gerai",
+   "titulo": "Inadimplemento: o caso dos móveis planejados e as regras gerais",
+   "tem_artigo": false
+  },
+  {
+   "n": 101,
+   "chave": "101-cap15-a-mora-arts-394-a-401",
+   "titulo": "A mora (arts. 394 a 401)",
+   "tem_artigo": false
+  },
+  {
+   "n": 102,
+   "chave": "102-cap15-perdas-e-danos-arts-402-a-405",
+   "titulo": "Perdas e danos (arts. 402 a 405)",
+   "tem_artigo": false
+  },
+  {
+   "n": 103,
+   "chave": "103-cap15-juros-legais-arts-406-e-407",
+   "titulo": "Juros legais (arts. 406 e 407)",
+   "tem_artigo": false
+  },
+  {
+   "n": 104,
+   "chave": "104-cap15-clausula-penal-arts-408-a-416",
+   "titulo": "Cláusula penal (arts. 408 a 416)",
+   "tem_artigo": true
+  },
+  {
+   "n": 105,
+   "chave": "105-cap15-arras-ou-sinal-arts-417-a-420",
+   "titulo": "Arras ou sinal (arts. 417 a 420)",
+   "tem_artigo": false
+  },
+  {
+   "n": 106,
+   "chave": "106-cap15-lei-de-usura-decreto-22-626-1933",
+   "titulo": "Lei de Usura (Decreto 22.626/1933)",
+   "tem_artigo": false
+  },
+  {
+   "n": 107,
+   "chave": "107-cap15-preferencias-e-privilegios-creditori",
+   "titulo": "Preferências e privilégios creditórios (arts. 955 a 965)",
+   "tem_artigo": true
+  },
+  {
+   "n": 108,
+   "chave": "108-cap15-insolvencia-civil",
+   "titulo": "Insolvência civil e o concurso de credores",
+   "tem_artigo": true
+  },
+  {
+   "n": 109,
+   "chave": "109-cap15-artigos-chave-lei-seca",
+   "titulo": "Artigos-chave sobre inadimplemento",
+   "tem_artigo": true
+  },
+  {
+   "n": 110,
+   "chave": "110-cap15-ponte-para-outros-ramos",
+   "titulo": "Inadimplemento: pontes para consumidor e empresarial",
+   "tem_artigo": true
+  },
+  {
+   "n": 111,
+   "chave": "111-cap16-caso-de-abertura-e-o-mapa-por-que-es",
+   "titulo": "Teoria geral das obrigações: o caso da câmara fria e o mapa",
+   "tem_artigo": false
+  },
+  {
+   "n": 112,
+   "chave": "112-cap16-teoria-da-imprevisao-e-revisao-contr",
+   "titulo": "Teoria da imprevisão e revisão contratual",
+   "tem_artigo": false
+  },
+  {
+   "n": 113,
+   "chave": "113-cap16-boa-fe-objetiva-e-deveres-anexos",
+   "titulo": "Boa-fé objetiva e deveres anexos",
+   "tem_artigo": true
+  },
+  {
+   "n": 114,
+   "chave": "114-cap16-adimplemento-substancial",
+   "titulo": "Adimplemento substancial",
+   "tem_artigo": true
+  },
+  {
+   "n": 115,
+   "chave": "115-cap16-obrigacao-natural",
+   "titulo": "Obrigação natural",
+   "tem_artigo": true
+  },
+  {
+   "n": 116,
+   "chave": "116-cap16-obrigacoes-propter-rem-ou-ambulatori",
+   "titulo": "Obrigações propter rem, ou ambulatórias",
+   "tem_artigo": false
+  },
+  {
+   "n": 117,
+   "chave": "117-cap16-casos-comentados",
+   "titulo": "Casos comentados sobre obrigações e contratos",
+   "tem_artigo": false
+  },
+  {
+   "n": 118,
+   "chave": "118-cap16-ponte-para-outros-ramos",
+   "titulo": "Obrigações especiais: pontes para consumidor e empresarial",
+   "tem_artigo": false
+  },
+  {
+   "n": 119,
+   "chave": "119-cap17-caso-de-abertura-e-o-lugar-da-teoria",
+   "titulo": "Teoria geral dos contratos: o caso da proposta por e-mail",
+   "tem_artigo": true
+  },
+  {
+   "n": 120,
+   "chave": "120-cap17-principios-contratuais",
+   "titulo": "Princípios contratuais",
+   "tem_artigo": true
+  },
+  {
+   "n": 121,
+   "chave": "121-cap17-formacao-do-contrato",
+   "titulo": "Formação do contrato",
+   "tem_artigo": true
+  },
+  {
+   "n": 122,
+   "chave": "122-cap17-contrato-preliminar-e-contrato-com-p",
+   "titulo": "Contrato preliminar e contrato com pessoa a declarar",
+   "tem_artigo": true
+  },
+  {
+   "n": 123,
+   "chave": "123-cap17-estipulacao-em-favor-de-terceiro-e-p",
+   "titulo": "Estipulação em favor de terceiro e promessa de fato de terceiro",
+   "tem_artigo": true
+  },
+  {
+   "n": 124,
+   "chave": "124-cap17-vicios-redibitorios",
+   "titulo": "Vícios redibitórios",
+   "tem_artigo": true
+  },
+  {
+   "n": 125,
+   "chave": "125-cap17-eviccao",
+   "titulo": "Evicção",
+   "tem_artigo": true
+  },
+  {
+   "n": 126,
+   "chave": "126-cap17-contratos-aleatorios-e-classificacao",
+   "titulo": "Contratos aleatórios e classificação dos contratos",
+   "tem_artigo": true
+  },
+  {
+   "n": 127,
+   "chave": "127-cap17-extincao-do-contrato",
+   "titulo": "Extinção do contrato",
+   "tem_artigo": false
+  },
+  {
+   "n": 128,
+   "chave": "128-cap17-onerosidade-excessiva-e-revisao-sint",
+   "titulo": "Onerosidade excessiva, contratos empresariais e dependência econômica",
+   "tem_artigo": true
+  },
+  {
+   "n": 129,
+   "chave": "129-cap17-contratos-inteligentes-blockchain-e",
+   "titulo": "Contratos inteligentes, blockchain e algoritmos",
+   "tem_artigo": true
+  },
+  {
+   "n": 130,
+   "chave": "130-cap18-caso-de-abertura-e-compra-e-venda-co",
+   "titulo": "Compra e venda: o caso da casa vendida ao filho",
+   "tem_artigo": true
+  },
+  {
+   "n": 131,
+   "chave": "131-cap18-preco-e-efeitos-da-compra-e-venda",
+   "titulo": "Preço e efeitos da compra e venda",
+   "tem_artigo": true
+  },
+  {
+   "n": 132,
+   "chave": "132-cap18-vendas-proibidas-e-limitadas",
+   "titulo": "Vendas proibidas e limitadas",
+   "tem_artigo": true
+  },
+  {
+   "n": 133,
+   "chave": "133-cap18-venda-por-medida-e-preferencia-do-co",
+   "titulo": "Venda por medida e preferência do condômino",
+   "tem_artigo": true
+  },
+  {
+   "n": 134,
+   "chave": "134-cap18-clausulas-especiais-a-compra-e-venda",
+   "titulo": "Cláusulas especiais à compra e venda",
+   "tem_artigo": true
+  },
+  {
+   "n": 135,
+   "chave": "135-cap18-troca-e-contrato-estimatorio-e-doaca",
+   "titulo": "Troca, contrato estimatório e doação",
+   "tem_artigo": false
+  },
+  {
+   "n": 136,
+   "chave": "136-cap18-locacao-de-coisas",
+   "titulo": "Locação de coisas",
+   "tem_artigo": false
+  },
+  {
+   "n": 137,
+   "chave": "137-cap18-comodato-e-mutuo",
+   "titulo": "Comodato e mútuo",
+   "tem_artigo": false
+  },
+  {
+   "n": 138,
+   "chave": "138-cap18-compra-e-venda-entre-empresarios-e-o",
+   "titulo": "Compra e venda entre empresários e outros ramos",
+   "tem_artigo": true
+  },
+  {
+   "n": 139,
+   "chave": "139-cap19-caso-de-abertura-e-prestacao-de-serv",
+   "titulo": "Prestação de serviço: o caso do sobrado",
+   "tem_artigo": true
+  },
+  {
+   "n": 140,
+   "chave": "140-cap19-empreitada",
+   "titulo": "Empreitada",
+   "tem_artigo": true
+  },
+  {
+   "n": 141,
+   "chave": "141-cap19-deposito",
+   "titulo": "Depósito",
+   "tem_artigo": false
+  },
+  {
+   "n": 142,
+   "chave": "142-cap19-mandato",
+   "titulo": "Mandato",
+   "tem_artigo": false
+  },
+  {
+   "n": 143,
+   "chave": "143-cap19-comissao",
+   "titulo": "Comissão",
+   "tem_artigo": true
+  },
+  {
+   "n": 144,
+   "chave": "144-cap19-agencia-e-distribuicao",
+   "titulo": "Agência e distribuição",
+   "tem_artigo": true
+  },
+  {
+   "n": 145,
+   "chave": "145-cap19-corretagem",
+   "titulo": "Corretagem",
+   "tem_artigo": true
+  },
+  {
+   "n": 146,
+   "chave": "146-cap19-transporte",
+   "titulo": "Transporte",
+   "tem_artigo": false
+  },
+  {
+   "n": 147,
+   "chave": "147-cap19-ponte-para-outros-ramos",
+   "titulo": "Contratos de serviço: pontes para outros ramos",
+   "tem_artigo": true
+  },
+  {
+   "n": 148,
+   "chave": "148-cap20-caso-de-abertura-e-seguro-o-novo-mar",
+   "titulo": "Seguro e o novo marco legal: o caso do prêmio atrasado",
+   "tem_artigo": false
+  },
+  {
+   "n": 149,
+   "chave": "149-cap20-constituicao-de-renda-e-jogo-e-apost",
+   "titulo": "Constituição de renda, jogo e aposta",
+   "tem_artigo": true
+  },
+  {
+   "n": 150,
+   "chave": "150-cap20-fianca",
+   "titulo": "Fiança",
+   "tem_artigo": false
+  },
+  {
+   "n": 151,
+   "chave": "151-cap20-transacao",
+   "titulo": "Transação",
+   "tem_artigo": true
+  },
+  {
+   "n": 152,
+   "chave": "152-cap20-compromisso-e-arbitragem-e-contratos",
+   "titulo": "Compromisso, arbitragem, contratos bancários e garantias fiduciárias",
+   "tem_artigo": false
+  },
+  {
+   "n": 153,
+   "chave": "153-cap20-ponte-para-outros-ramos",
+   "titulo": "Contratos em espécie: pontes para consumidor e empresarial",
+   "tem_artigo": true
+  },
+  {
+   "n": 154,
+   "chave": "154-cap21-caso-de-abertura-e-atos-unilaterais",
+   "titulo": "Atos unilaterais: o caso do cartaz da cadelinha perdida",
+   "tem_artigo": true
+  },
+  {
+   "n": 155,
+   "chave": "155-cap21-promessa-de-recompensa-arts-854-a-86",
+   "titulo": "Promessa de recompensa (arts. 854 a 860)",
+   "tem_artigo": true
+  },
+  {
+   "n": 156,
+   "chave": "156-cap21-gestao-de-negocios-arts-861-a-875",
+   "titulo": "Gestão de negócios (arts. 861 a 875)",
+   "tem_artigo": true
+  },
+  {
+   "n": 157,
+   "chave": "157-cap21-pagamento-indevido-arts-876-a-883",
+   "titulo": "Pagamento indevido (arts. 876 a 883)",
+   "tem_artigo": true
+  },
+  {
+   "n": 158,
+   "chave": "158-cap21-enriquecimento-sem-causa-arts-884-a",
+   "titulo": "Enriquecimento sem causa (arts. 884 a 886)",
+   "tem_artigo": false
+  },
+  {
+   "n": 159,
+   "chave": "159-cap21-titulos-de-credito-nocoes-gerais-art",
+   "titulo": "Títulos de crédito: noções gerais (arts. 887 a 903)",
+   "tem_artigo": false
+  },
+  {
+   "n": 160,
+   "chave": "160-cap21-titulo-ao-portador-arts-904-a-909-e",
+   "titulo": "Título ao portador, à ordem e endosso (arts. 904 a 920)",
+   "tem_artigo": true
+  },
+  {
+   "n": 161,
+   "chave": "161-cap21-titulo-nominativo-arts-921-a-926-e-p",
+   "titulo": "Título nominativo (arts. 921 a 926) e pontes para outros ramos",
+   "tem_artigo": true
+  },
+  {
+   "n": 162,
+   "chave": "162-cap22-caso-de-abertura-e-ambito-da-lei-art",
+   "titulo": "Lei do Inquilinato: o caso do imóvel vendido durante a locação",
+   "tem_artigo": false
+  },
+  {
+   "n": 163,
+   "chave": "163-cap22-disposicoes-gerais-arts-2o-a-8o",
+   "titulo": "Locação: disposições gerais (arts. 2º a 8º)",
+   "tem_artigo": true
+  },
+  {
+   "n": 164,
+   "chave": "164-cap22-desfazimento-morte-separacao-e-sublo",
+   "titulo": "Desfazimento, morte, separação e sublocação da locação",
+   "tem_artigo": true
+  },
+  {
+   "n": 165,
+   "chave": "165-cap22-aluguel-arts-17-a-21-e-deveres-do-lo",
+   "titulo": "Aluguel e deveres do locador e do locatário (arts. 17 a 26)",
+   "tem_artigo": true
+  },
+  {
+   "n": 166,
+   "chave": "166-cap22-direito-de-preferencia-do-locatario",
+   "titulo": "Direito de preferência do locatário (arts. 27 a 34)",
+   "tem_artigo": true
+  },
+  {
+   "n": 167,
+   "chave": "167-cap22-benfeitorias-arts-35-e-36-e-garantia",
+   "titulo": "Benfeitorias e garantias locatícias (arts. 35 a 42)",
+   "tem_artigo": false
+  },
+  {
+   "n": 168,
+   "chave": "168-cap22-penalidades-e-nulidades-arts-43-a-45",
+   "titulo": "Penalidades, nulidades e locação residencial (arts. 43 a 47)",
+   "tem_artigo": false
+  },
+  {
+   "n": 169,
+   "chave": "169-cap22-locacao-para-temporada-arts-48-a-50",
+   "titulo": "Locação para temporada e locação não residencial (arts. 48 a 57)",
+   "tem_artigo": true
+  },
+  {
+   "n": 170,
+   "chave": "170-cap22-despejo-e-demais-acoes-visao-de-conj",
+   "titulo": "Despejo e demais ações locatícias: visão de conjunto",
+   "tem_artigo": true
+  },
+  {
+   "n": 171,
+   "chave": "171-cap22-a-fazenda-publica-e-a-locacao-e-pont",
+   "titulo": "A Fazenda Pública e a locação",
+   "tem_artigo": false
+  },
+  {
+   "n": 172,
+   "chave": "172-cap23-caso-de-abertura-e-tipicidade-e-atip",
+   "titulo": "Contratos típicos e atípicos: o caso da pizzaria",
+   "tem_artigo": true
+  },
+  {
+   "n": 173,
+   "chave": "173-cap23-contrato-de-adesao",
+   "titulo": "Contrato de adesão",
+   "tem_artigo": true
+  },
+  {
+   "n": 174,
+   "chave": "174-cap23-relacoes-de-consumo-e-codigo-civil-q",
+   "titulo": "Relações de consumo e Código Civil: qual lei se aplica?",
+   "tem_artigo": true
+  },
+  {
+   "n": 175,
+   "chave": "175-cap23-clausulas-abusivas",
+   "titulo": "Cláusulas abusivas",
+   "tem_artigo": true
+  },
+  {
+   "n": 176,
+   "chave": "176-cap23-credito-ao-consumo-superendividament",
+   "titulo": "Crédito ao consumo, superendividamento e contrato eletrônico",
+   "tem_artigo": true
+  },
+  {
+   "n": 177,
+   "chave": "177-cap23-contratos-inteligentes-smart-contrac",
+   "titulo": "Contratos inteligentes (smart contracts)",
+   "tem_artigo": true
+  },
+  {
+   "n": 178,
+   "chave": "178-cap23-ponte-para-outros-ramos",
+   "titulo": "Contratos de adesão e consumo: pontes para outros ramos",
+   "tem_artigo": true
+  },
+  {
+   "n": 179,
+   "chave": "179-cap25-caso-de-abertura-e-ato-ilicito-abuso",
+   "titulo": "Responsabilidade civil: o caso dos freios mal trocados",
+   "tem_artigo": true
+  },
+  {
+   "n": 180,
+   "chave": "180-cap25-pressupostos-da-responsabilidade-civ",
+   "titulo": "Pressupostos da responsabilidade civil",
+   "tem_artigo": true
+  },
+  {
+   "n": 181,
+   "chave": "181-cap25-especies-e-classificacoes",
+   "titulo": "Espécies de responsabilidade civil: subjetiva e objetiva",
+   "tem_artigo": false
+  },
+  {
+   "n": 182,
+   "chave": "182-cap25-responsabilidade-por-fato-da-coisa-d",
+   "titulo": "Responsabilidade por fato da coisa, do animal e do edifício",
+   "tem_artigo": false
+  },
+  {
+   "n": 183,
+   "chave": "183-cap25-excludentes-de-responsabilidade",
+   "titulo": "Excludentes de responsabilidade civil",
+   "tem_artigo": true
+  },
+  {
+   "n": 184,
+   "chave": "184-cap25-independencia-das-esferas-e-transmis",
+   "titulo": "Independência das esferas e transmissão do dever de indenizar",
+   "tem_artigo": true
+  },
+  {
+   "n": 185,
+   "chave": "185-cap25-responsabilidade-civil-e-fazenda-pub",
+   "titulo": "Responsabilidade civil e Fazenda Pública: visão de conjunto",
+   "tem_artigo": false
+  },
+  {
+   "n": 186,
+   "chave": "186-cap25-ponte-para-outros-ramos",
+   "titulo": "Responsabilidade civil: pontes para consumidor e Estado",
+   "tem_artigo": true
+  },
+  {
+   "n": 187,
+   "chave": "187-cap26-caso-de-abertura-e-a-regra-da-repara",
+   "titulo": "Reparação integral (art. 944): o caso da arquiteta atropelada",
+   "tem_artigo": false
+  },
+  {
+   "n": 188,
+   "chave": "188-cap26-as-verbas-especificas-dos-arts-948-a",
+   "titulo": "Verbas específicas de indenização (arts. 948 a 954)",
+   "tem_artigo": true
+  },
+  {
+   "n": 189,
+   "chave": "189-cap26-as-especies-de-dano",
+   "titulo": "As espécies de dano: patrimonial, moral e outros",
+   "tem_artigo": true
+  },
+  {
+   "n": 190,
+   "chave": "190-cap26-dano-coletivo-e-dano-social",
+   "titulo": "Dano coletivo e dano social",
+   "tem_artigo": true
+  },
+  {
+   "n": 191,
+   "chave": "191-cap26-dano-ambiental-e-danos-a-bens-de-val",
+   "titulo": "Dano ambiental e danos a bens de valor cultural",
+   "tem_artigo": true
+  },
+  {
+   "n": 192,
+   "chave": "192-cap26-responsabilidade-na-internet-marco-c",
+   "titulo": "Responsabilidade na internet: Marco Civil (Lei 12.965/2014)",
+   "tem_artigo": false
+  },
+  {
+   "n": 193,
+   "chave": "193-cap26-protecao-de-dados-e-responsabilidade",
+   "titulo": "Proteção de dados e responsabilidade: LGPD, arts. 42 a 45",
+   "tem_artigo": true
+  },
+  {
+   "n": 194,
+   "chave": "194-cap26-pegadinhas-certo-ou-errado",
+   "titulo": "Responsabilidade civil: pegadinhas de certo ou errado",
+   "tem_artigo": false
+  },
+  {
+   "n": 195,
+   "chave": "195-cap26-ponte-para-outros-ramos",
+   "titulo": "Responsabilidade civil: pontes para consumidor e ambiental",
+   "tem_artigo": true
+  },
+  {
+   "n": 196,
+   "chave": "196-cap27-caso-de-abertura-e-dano-moral",
+   "titulo": "Dano moral: o caso do exame esquecido na cirurgia",
+   "tem_artigo": true
+  },
+  {
+   "n": 197,
+   "chave": "197-cap27-perda-de-uma-chance",
+   "titulo": "Perda de uma chance",
+   "tem_artigo": true
+  },
+  {
+   "n": 198,
+   "chave": "198-cap27-dano-estetico-e-danos-punitivos-puni",
+   "titulo": "Dano estético e danos punitivos",
+   "tem_artigo": true
+  },
+  {
+   "n": 199,
+   "chave": "199-cap27-responsabilidade-medica",
+   "titulo": "Responsabilidade médica",
+   "tem_artigo": true
+  },
+  {
+   "n": 200,
+   "chave": "200-cap27-responsabilidade-civil-do-estado",
+   "titulo": "Responsabilidade civil do Estado no Código Civil",
+   "tem_artigo": true
+  },
+  {
+   "n": 201,
+   "chave": "201-cap27-responsabilidade-do-empregador",
+   "titulo": "Responsabilidade do empregador e do comitente",
+   "tem_artigo": true
+  },
+  {
+   "n": 202,
+   "chave": "202-cap27-dano-ambiental-resumo-para-provas-e",
+   "titulo": "Dano ambiental (resumo para provas) e acidentes de trânsito",
+   "tem_artigo": true
+  },
+  {
+   "n": 203,
+   "chave": "203-cap27-pegadinhas-certo-ou-errado",
+   "titulo": "Dano moral e estético: pegadinhas de certo ou errado",
+   "tem_artigo": true
+  },
+  {
+   "n": 204,
+   "chave": "204-cap27-ponte-para-outros-ramos",
+   "titulo": "Dano moral e responsabilidade: pontes para outros ramos",
+   "tem_artigo": true
+  },
+  {
+   "n": 205,
+   "chave": "205-cap28-caso-de-abertura-e-direitos-reais-em",
+   "titulo": "Direitos reais em geral: o caso da casa de campo emprestada",
+   "tem_artigo": false
+  },
+  {
+   "n": 206,
+   "chave": "206-cap28-conceito-de-posse-e-figuras-proximas",
+   "titulo": "Conceito de posse e figuras próximas",
+   "tem_artigo": true
+  },
+  {
+   "n": 207,
+   "chave": "207-cap28-classificacao-da-posse",
+   "titulo": "Classificação da posse",
+   "tem_artigo": true
+  },
+  {
+   "n": 208,
+   "chave": "208-cap28-aquisicao-transmissao-e-perda-da-pos",
+   "titulo": "Aquisição, perda e proteção possessória (arts. 1.204 a 1.213)",
+   "tem_artigo": false
+  },
+  {
+   "n": 209,
+   "chave": "209-cap28-efeitos-da-posse-frutos-perdas-e-ben",
+   "titulo": "Efeitos da posse: frutos, perdas e benfeitorias (arts. 1.214 a 1.222)",
+   "tem_artigo": true
+  },
+  {
+   "n": 210,
+   "chave": "210-cap28-as-acoes-possessorias-cpc-arts-554-a",
+   "titulo": "Ações possessórias no CPC (arts. 554 a 568)",
+   "tem_artigo": false
+  },
+  {
+   "n": 211,
+   "chave": "211-cap28-pegadinhas-certo-ou-errado",
+   "titulo": "Posse e direitos reais: pegadinhas de certo ou errado",
+   "tem_artigo": false
+  },
+  {
+   "n": 212,
+   "chave": "212-cap28-ponte-para-outros-ramos",
+   "titulo": "Posse e direitos reais: pontes para outros ramos",
+   "tem_artigo": true
+  },
+  {
+   "n": 213,
+   "chave": "213-cap29-caso-de-abertura-e-conceito-e-atribu",
+   "titulo": "Conceito e atributos da propriedade: o caso do lote de 180 m²",
+   "tem_artigo": true
+  },
+  {
+   "n": 214,
+   "chave": "214-cap29-usucapiao-de-imoveis",
+   "titulo": "Usucapião de imóveis",
+   "tem_artigo": false
+  },
+  {
+   "n": 215,
+   "chave": "215-cap29-o-processo-da-usucapiao",
+   "titulo": "O processo da usucapião",
+   "tem_artigo": true
+  },
+  {
+   "n": 216,
+   "chave": "216-cap29-usucapiao-extrajudicial-lei-6-015-19",
+   "titulo": "Usucapião extrajudicial (Lei 6.015/1973, art. 216-A)",
+   "tem_artigo": false
+  },
+  {
+   "n": 217,
+   "chave": "217-cap29-registro-e-aquisicao-derivada-arts-1",
+   "titulo": "Registro e aquisição derivada da propriedade (arts. 1.245 a 1.247)",
+   "tem_artigo": true
+  },
+  {
+   "n": 218,
+   "chave": "218-cap29-acessao-arts-1-248-a-1-259",
+   "titulo": "Acessão (arts. 1.248 a 1.259)",
+   "tem_artigo": true
+  },
+  {
+   "n": 219,
+   "chave": "219-cap29-pegadinhas-certo-ou-errado",
+   "titulo": "Propriedade: pegadinhas de certo ou errado",
+   "tem_artigo": true
+  },
+  {
+   "n": 220,
+   "chave": "220-cap29-ponte-para-outros-ramos",
+   "titulo": "Propriedade: pontes para outros ramos",
+   "tem_artigo": true
+  },
+  {
+   "n": 221,
+   "chave": "221-cap30-caso-de-abertura-e-aquisicao-da-prop",
+   "titulo": "Propriedade móvel: o caso do violino do brechó",
+   "tem_artigo": true
+  },
+  {
+   "n": 222,
+   "chave": "222-cap30-perda-da-propriedade-arts-1-275-e-1",
+   "titulo": "Perda da propriedade e direitos de vizinhança",
+   "tem_artigo": true
+  },
+  {
+   "n": 223,
+   "chave": "223-cap30-condominio-geral-arts-1-314-a-1-330",
+   "titulo": "Condomínio geral (arts. 1.314 a 1.330)",
+   "tem_artigo": false
+  },
+  {
+   "n": 224,
+   "chave": "224-cap30-pegadinhas-certo-ou-errado",
+   "titulo": "Propriedade móvel e condomínio: pegadinhas de certo ou errado",
+   "tem_artigo": true
+  },
+  {
+   "n": 225,
+   "chave": "225-cap30-ponte-para-outros-ramos",
+   "titulo": "Vizinhança e condomínio: pontes para outros ramos",
+   "tem_artigo": true
+  },
+  {
+   "n": 226,
+   "chave": "226-cap31-caso-de-abertura-e-mapa-do-capitulo",
+   "titulo": "Condomínio edilício: o caso da sala comercial na planta",
+   "tem_artigo": false
+  },
+  {
+   "n": 227,
+   "chave": "227-cap31-condominio-edilicio-conceito-e-estru",
+   "titulo": "Condomínio edilício: conceito e estrutura",
+   "tem_artigo": true
+  },
+  {
+   "n": 228,
+   "chave": "228-cap31-direitos-e-deveres-dos-condominos",
+   "titulo": "Direitos e deveres dos condôminos",
+   "tem_artigo": false
+  },
+  {
+   "n": 229,
+   "chave": "229-cap31-obras-administracao-e-assembleias",
+   "titulo": "Obras, administração e assembleias do condomínio",
+   "tem_artigo": true
+  },
+  {
+   "n": 230,
+   "chave": "230-cap31-condominio-de-lotes-e-condominio-urb",
+   "titulo": "Condomínio de lotes e condomínio urbano simples",
+   "tem_artigo": false
+  },
+  {
+   "n": 231,
+   "chave": "231-cap31-multipropriedade-arts-1-358-b-a-1-35",
+   "titulo": "Multipropriedade (arts. 1.358-B a 1.358-U)",
+   "tem_artigo": false
+  },
+  {
+   "n": 232,
+   "chave": "232-cap31-incorporacao-imobiliaria-lei-4-591-1",
+   "titulo": "Incorporação imobiliária (Lei 4.591/1964)",
+   "tem_artigo": false
+  },
+  {
+   "n": 233,
+   "chave": "233-cap31-artigos-chave-em-sequencia-lei-seca",
+   "titulo": "Condomínio edilício: artigos-chave em sequência",
+   "tem_artigo": true
+  },
+  {
+   "n": 234,
+   "chave": "234-cap31-ponte-para-outros-ramos",
+   "titulo": "Condomínio e incorporação: pontes para outros ramos",
+   "tem_artigo": false
+  },
+  {
+   "n": 235,
+   "chave": "235-cap32-caso-de-abertura-e-mapa-do-capitulo",
+   "titulo": "Propriedade resolúvel e fiduciária: o caso do carro financiado",
+   "tem_artigo": false
+  },
+  {
+   "n": 236,
+   "chave": "236-cap32-propriedade-resoluvel-arts-1-359-e-1",
+   "titulo": "Propriedade resolúvel (arts. 1.359 e 1.360)",
+   "tem_artigo": true
+  },
+  {
+   "n": 237,
+   "chave": "237-cap32-propriedade-fiduciaria-no-codigo-civ",
+   "titulo": "Propriedade fiduciária no Código Civil (arts. 1.361 a 1.368-B)",
+   "tem_artigo": false
+  },
+  {
+   "n": 238,
+   "chave": "238-cap32-alienacao-fiduciaria-de-coisa-movel",
+   "titulo": "Alienação fiduciária de coisa móvel (Decreto-Lei 911/1969)",
+   "tem_artigo": false
+  },
+  {
+   "n": 239,
+   "chave": "239-cap32-alienacao-fiduciaria-de-coisa-imovel",
+   "titulo": "Alienação fiduciária de coisa imóvel (Lei 9.514/1997)",
+   "tem_artigo": false
+  },
+  {
+   "n": 240,
+   "chave": "240-cap32-marco-legal-das-garantias-lei-14-711",
+   "titulo": "Marco Legal das Garantias (Lei 14.711/2023)",
+   "tem_artigo": false
+  },
+  {
+   "n": 241,
+   "chave": "241-cap32-artigos-chave-em-sequencia-lei-seca",
+   "titulo": "Propriedade resolúvel e fiduciária: artigos-chave",
+   "tem_artigo": false
+  },
+  {
+   "n": 242,
+   "chave": "242-cap32-ponte-para-outros-ramos",
+   "titulo": "Propriedade fiduciária: pontes para empresarial e consumidor",
+   "tem_artigo": true
+  },
+  {
+   "n": 243,
+   "chave": "243-cap33-caso-de-abertura-e-mapa-do-capitulo",
+   "titulo": "Direitos reais sobre coisa alheia: o caso da casa doada com reserva",
+   "tem_artigo": false
+  },
+  {
+   "n": 244,
+   "chave": "244-cap33-superficie-arts-1-369-a-1-377",
+   "titulo": "Superfície (arts. 1.369 a 1.377)",
+   "tem_artigo": true
+  },
+  {
+   "n": 245,
+   "chave": "245-cap33-servidoes-arts-1-378-a-1-389",
+   "titulo": "Servidões (arts. 1.378 a 1.389)",
+   "tem_artigo": true
+  },
+  {
+   "n": 246,
+   "chave": "246-cap33-usufruto-arts-1-390-a-1-411",
+   "titulo": "Usufruto (arts. 1.390 a 1.411)",
+   "tem_artigo": true
+  },
+  {
+   "n": 247,
+   "chave": "247-cap33-uso-e-habitacao-arts-1-412-a-1-416",
+   "titulo": "Uso e habitação (arts. 1.412 a 1.416)",
+   "tem_artigo": false
+  },
+  {
+   "n": 248,
+   "chave": "248-cap33-direito-real-de-laje-arts-1-510-a-a",
+   "titulo": "Direito real de laje (arts. 1.510-A a 1.510-E)",
+   "tem_artigo": false
+  },
+  {
+   "n": 249,
+   "chave": "249-cap33-concessoes-e-direitos-de-regularizac",
+   "titulo": "Concessões e direitos de regularização; artigos-chave",
+   "tem_artigo": true
+  },
+  {
+   "n": 250,
+   "chave": "250-cap33-ponte-para-outros-ramos",
+   "titulo": "Direitos reais sobre coisa alheia: pontes para outros ramos",
+   "tem_artigo": true
+  },
+  {
+   "n": 251,
+   "chave": "251-cap34-caso-de-abertura-e-mapa-do-capitulo",
+   "titulo": "Direitos reais de garantia: o caso da fazenda hipotecada",
+   "tem_artigo": false
+  },
+  {
+   "n": 252,
+   "chave": "252-cap34-disposicoes-gerais-arts-1-419-a-1-43",
+   "titulo": "Garantias reais: disposições gerais (arts. 1.419 a 1.430)",
+   "tem_artigo": false
+  },
+  {
+   "n": 253,
+   "chave": "253-cap34-penhor-arts-1-431-a-1-472",
+   "titulo": "Penhor (arts. 1.431 a 1.472)",
+   "tem_artigo": true
+  },
+  {
+   "n": 254,
+   "chave": "254-cap34-hipoteca-arts-1-473-a-1-505",
+   "titulo": "Hipoteca (arts. 1.473 a 1.505)",
+   "tem_artigo": false
+  },
+  {
+   "n": 255,
+   "chave": "255-cap34-anticrese-arts-1-506-a-1-510",
+   "titulo": "Anticrese (arts. 1.506 a 1.510)",
+   "tem_artigo": true
+  },
+  {
+   "n": 256,
+   "chave": "256-cap34-marco-legal-das-garantias-lei-14-711",
+   "titulo": "Marco Legal das Garantias e as garantias reais (Lei 14.711/2023)",
+   "tem_artigo": false
+  },
+  {
+   "n": 257,
+   "chave": "257-cap34-artigos-chave-em-sequencia-lei-seca",
+   "titulo": "Garantias reais: artigos-chave e pontes para outros ramos",
+   "tem_artigo": true
+  },
+  {
+   "n": 258,
+   "chave": "258-cap36-caso-de-abertura-e-familia-na-consti",
+   "titulo": "Direito de Família na Constituição: o caso da namorada de 17 anos",
+   "tem_artigo": false
+  },
+  {
+   "n": 259,
+   "chave": "259-cap36-natureza-e-caracteristicas-do-casame",
+   "titulo": "Natureza e características do casamento",
+   "tem_artigo": true
+  },
+  {
+   "n": 260,
+   "chave": "260-cap36-capacidade-para-casar",
+   "titulo": "Capacidade para casar",
+   "tem_artigo": true
+  },
+  {
+   "n": 261,
+   "chave": "261-cap36-impedimentos-e-causas-suspensivas",
+   "titulo": "Impedimentos e causas suspensivas do casamento",
+   "tem_artigo": true
+  },
+  {
+   "n": 262,
+   "chave": "262-cap36-habilitacao-celebracao-e-prova",
+   "titulo": "Habilitação, celebração e prova do casamento",
+   "tem_artigo": true
+  },
+  {
+   "n": 263,
+   "chave": "263-cap36-invalidade-do-casamento",
+   "titulo": "Invalidade do casamento",
+   "tem_artigo": true
+  },
+  {
+   "n": 264,
+   "chave": "264-cap36-casamento-putativo-e-atuacao-do-mini",
+   "titulo": "Casamento putativo e atuação do Ministério Público",
+   "tem_artigo": true
+  },
+  {
+   "n": 265,
+   "chave": "265-cap36-artigos-chave-em-sequencia-lei-seca",
+   "titulo": "Casamento: artigos-chave e pontes para outros ramos",
+   "tem_artigo": true
+  },
+  {
+   "n": 266,
+   "chave": "266-cap37-caso-de-abertura-e-eficacia-do-casam",
+   "titulo": "Eficácia do casamento: deveres, direção da família e nome",
+   "tem_artigo": true
+  },
+  {
+   "n": 267,
+   "chave": "267-cap37-termino-da-sociedade-conjugal-e-do-v",
+   "titulo": "Término da sociedade conjugal e do vínculo",
+   "tem_artigo": true
+  },
+  {
+   "n": 268,
+   "chave": "268-cap37-divorcio",
+   "titulo": "Divórcio",
+   "tem_artigo": false
+  },
+  {
+   "n": 269,
+   "chave": "269-cap37-regime-de-bens-regras-gerais-arts-1",
+   "titulo": "Regime de bens: regras gerais (arts. 1.639 a 1.652)",
+   "tem_artigo": false
+  },
+  {
+   "n": 270,
+   "chave": "270-cap37-pacto-antenupcial-arts-1-653-a-1-657",
+   "titulo": "Pacto antenupcial e outorga conjugal",
+   "tem_artigo": true
+  },
+  {
+   "n": 271,
+   "chave": "271-cap37-os-regimes-em-especie",
+   "titulo": "Os regimes de bens em espécie",
+   "tem_artigo": true
+  },
+  {
+   "n": 272,
+   "chave": "272-cap37-partilha-meacao-e-atuacao-do-ministe",
+   "titulo": "Partilha, meação e atuação do Ministério Público",
+   "tem_artigo": true
+  },
+  {
+   "n": 273,
+   "chave": "273-cap37-ponte-para-outros-ramos",
+   "titulo": "Casamento e regime de bens: pontes para outros ramos",
+   "tem_artigo": true
+  },
+  {
+   "n": 274,
+   "chave": "274-cap38-caso-de-abertura-e-uniao-estavel",
+   "titulo": "União estável: o caso de Joana e Paulo em apartamentos separados",
+   "tem_artigo": false
+  },
+  {
+   "n": 275,
+   "chave": "275-cap38-concubinato",
+   "titulo": "Concubinato",
+   "tem_artigo": false
+  },
+  {
+   "n": 276,
+   "chave": "276-cap38-parentesco",
+   "titulo": "Parentesco",
+   "tem_artigo": true
+  },
+  {
+   "n": 277,
+   "chave": "277-cap38-filiacao",
+   "titulo": "Filiação",
+   "tem_artigo": false
+  },
+  {
+   "n": 278,
+   "chave": "278-cap38-reconhecimento-de-filhos",
+   "titulo": "Reconhecimento de filhos",
+   "tem_artigo": true
+  },
+  {
+   "n": 279,
+   "chave": "279-cap38-socioafetividade-e-multiparentalidad",
+   "titulo": "Socioafetividade e multiparentalidade",
+   "tem_artigo": false
+  },
+  {
+   "n": 280,
+   "chave": "280-cap38-reproducao-assistida-e-filiacao-e-ad",
+   "titulo": "Reprodução assistida, filiação e adoção",
+   "tem_artigo": false
+  },
+  {
+   "n": 281,
+   "chave": "281-cap38-atuacao-do-ministerio-publico-e-arti",
+   "titulo": "Filiação e MP: atuação e artigos-chave",
+   "tem_artigo": true
+  },
+  {
+   "n": 282,
+   "chave": "282-cap38-ponte-para-outros-ramos",
+   "titulo": "União estável e filiação: pontes para outros ramos",
+   "tem_artigo": true
+  },
+  {
+   "n": 283,
+   "chave": "283-cap39-caso-de-abertura-e-poder-familiar",
+   "titulo": "Poder familiar: o caso da guarda compartilhada e da mudança de cidade",
+   "tem_artigo": false
+  },
+  {
+   "n": 284,
+   "chave": "284-cap39-guarda-e-convivencia",
+   "titulo": "Guarda e convivência",
+   "tem_artigo": false
+  },
+  {
+   "n": 285,
+   "chave": "285-cap39-alimentos",
+   "titulo": "Alimentos",
+   "tem_artigo": false
+  },
+  {
+   "n": 286,
+   "chave": "286-cap39-tutela",
+   "titulo": "Tutela",
+   "tem_artigo": true
+  },
+  {
+   "n": 287,
+   "chave": "287-cap39-curatela-e-tomada-de-decisao-apoiada",
+   "titulo": "Curatela e tomada de decisão apoiada na família",
+   "tem_artigo": false
+  },
+  {
+   "n": 288,
+   "chave": "288-cap39-artigos-chave-em-sequencia-lei-seca",
+   "titulo": "Poder familiar e alimentos: artigos-chave",
+   "tem_artigo": true
+  },
+  {
+   "n": 289,
+   "chave": "289-cap39-ponte-para-outros-ramos",
+   "titulo": "Direito de Família: pontes para outros ramos",
+   "tem_artigo": true
+  },
+  {
+   "n": 290,
+   "chave": "290-cap40-caso-de-abertura-e-a-pluralidade-das",
+   "titulo": "Pluralidade das entidades familiares: o caso de gestação pela irmã",
+   "tem_artigo": true
+  },
+  {
+   "n": 291,
+   "chave": "291-cap40-uniao-homoafetiva",
+   "titulo": "União homoafetiva: ADI 4277 e ADPF 132",
+   "tem_artigo": false
+  },
+  {
+   "n": 292,
+   "chave": "292-cap40-poliafetividade-e-multiparentalidade",
+   "titulo": "Poliafetividade e multiparentalidade",
+   "tem_artigo": false
+  },
+  {
+   "n": 293,
+   "chave": "293-cap40-reproducao-assistida-e-gestacao-por",
+   "titulo": "Reprodução assistida e gestação por substituição",
+   "tem_artigo": false
+  },
+  {
+   "n": 294,
+   "chave": "294-cap40-prisao-civil-por-alimentos",
+   "titulo": "Prisão civil por alimentos",
+   "tem_artigo": false
+  },
+  {
+   "n": 295,
+   "chave": "295-cap40-alienacao-parental",
+   "titulo": "Alienação parental",
+   "tem_artigo": false
+  },
+  {
+   "n": 296,
+   "chave": "296-cap40-abandono-afetivo",
+   "titulo": "Abandono afetivo",
+   "tem_artigo": false
+  },
+  {
+   "n": 297,
+   "chave": "297-cap40-planejamento-familiar-e-esterilizaca",
+   "titulo": "Planejamento familiar e esterilização voluntária",
+   "tem_artigo": false
+  },
+  {
+   "n": 298,
+   "chave": "298-cap40-a-reforma-do-codigo-civil-pl-4-2025",
+   "titulo": "Reforma do Código Civil (PL 4/2025) e artigos-chave de família",
+   "tem_artigo": false
+  },
+  {
+   "n": 299,
+   "chave": "299-cap40-ponte-para-outros-ramos",
+   "titulo": "Direito de Família: pontes para criança e adolescente e notarial",
+   "tem_artigo": true
+  },
+  {
+   "n": 300,
+   "chave": "300-cap41-caso-de-abertura-e-o-lugar-do-tema-r",
+   "titulo": "Regime, sucessão e planejamento: o caso da engenheira e de Rafael",
+   "tem_artigo": true
+  },
+  {
+   "n": 301,
+   "chave": "301-cap41-liberdade-de-escolha-regime-legal-e",
+   "titulo": "Regime de bens: liberdade de escolha, regime legal e obrigatório",
+   "tem_artigo": false
+  },
+  {
+   "n": 302,
+   "chave": "302-cap41-o-pacto-antenupcial",
+   "titulo": "O pacto antenupcial",
+   "tem_artigo": true
+  },
+  {
+   "n": 303,
+   "chave": "303-cap41-comparacao-dos-regimes-de-bens",
+   "titulo": "Comparação dos regimes de bens",
+   "tem_artigo": true
+  },
+  {
+   "n": 304,
+   "chave": "304-cap41-alteracao-do-regime-de-bens-e-uniao",
+   "titulo": "Alteração do regime de bens, união estável e contrato de convivência",
+   "tem_artigo": false
+  },
+  {
+   "n": 305,
+   "chave": "305-cap41-modelos-didaticos-de-clausulas",
+   "titulo": "Modelos didáticos de cláusulas de regime de bens",
+   "tem_artigo": false
+  },
+  {
+   "n": 306,
+   "chave": "306-cap41-planejamento-patrimonial-pecas-alem",
+   "titulo": "Planejamento patrimonial: peças além do pacto",
+   "tem_artigo": true
+  },
+  {
+   "n": 307,
+   "chave": "307-cap41-ponte-para-outros-ramos",
+   "titulo": "Regime de bens e planejamento: pontes para outros capítulos",
+   "tem_artigo": true
+  },
+  {
+   "n": 308,
+   "chave": "308-cap42-caso-de-abertura-e-abertura-da-suces",
+   "titulo": "Abertura da sucessão e saisine: o caso do viúvo com companheira",
+   "tem_artigo": true
+  },
+  {
+   "n": 309,
+   "chave": "309-cap42-legitimacao-para-suceder-e-administr",
+   "titulo": "Legitimação para suceder e administração provisória da herança",
+   "tem_artigo": true
+  },
+  {
+   "n": 310,
+   "chave": "310-cap42-aceitacao-e-renuncia",
+   "titulo": "Aceitação e renúncia da herança",
+   "tem_artigo": true
+  },
+  {
+   "n": 311,
+   "chave": "311-cap42-exclusao-por-indignidade",
+   "titulo": "Exclusão da sucessão por indignidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 312,
+   "chave": "312-cap42-heranca-jacente-e-vacante",
+   "titulo": "Herança jacente e vacante",
+   "tem_artigo": true
+  },
+  {
+   "n": 313,
+   "chave": "313-cap42-peticao-de-heranca",
+   "titulo": "Petição de herança",
+   "tem_artigo": false
+  },
+  {
+   "n": 314,
+   "chave": "314-cap42-sucessao-legitima-ordem-de-vocacao",
+   "titulo": "Sucessão legítima: a ordem de vocação hereditária",
+   "tem_artigo": true
+  },
+  {
+   "n": 315,
+   "chave": "315-cap42-o-companheiro-temas-498-e-809-do-stf",
+   "titulo": "O companheiro na sucessão: Temas 498 e 809 do STF",
+   "tem_artigo": false
+  },
+  {
+   "n": 316,
+   "chave": "316-cap42-direito-real-de-habitacao-e-direito",
+   "titulo": "Direito real de habitação e direito de representação",
+   "tem_artigo": true
+  },
+  {
+   "n": 317,
+   "chave": "317-cap42-atuacao-do-ministerio-publico-e-pont",
+   "titulo": "Sucessão legítima: atuação do MP e pontes para outros ramos",
+   "tem_artigo": true
+  },
+  {
+   "n": 318,
+   "chave": "318-cap43-caso-de-abertura-e-conceito-caracter",
+   "titulo": "Testamento: conceito, características e capacidade para testar",
+   "tem_artigo": true
+  },
+  {
+   "n": 319,
+   "chave": "319-cap43-formas-ordinarias",
+   "titulo": "Testamentos ordinários: público, cerrado e particular",
+   "tem_artigo": false
+  },
+  {
+   "n": 320,
+   "chave": "320-cap43-formas-especiais-e-codicilo",
+   "titulo": "Testamentos especiais e codicilo",
+   "tem_artigo": true
+  },
+  {
+   "n": 321,
+   "chave": "321-cap43-disposicoes-testamentarias-legitima",
+   "titulo": "Disposições testamentárias, legítima e cláusulas restritivas",
+   "tem_artigo": true
+  },
+  {
+   "n": 322,
+   "chave": "322-cap43-legados",
+   "titulo": "Legados",
+   "tem_artigo": false
+  },
+  {
+   "n": 323,
+   "chave": "323-cap43-direito-de-acrescer-e-substituicoes",
+   "titulo": "Direito de acrescer e substituições",
+   "tem_artigo": false
+  },
+  {
+   "n": 324,
+   "chave": "324-cap43-deserdacao-e-reducao-revogacao-rompi",
+   "titulo": "Deserdação, redução, revogação, rompimento e caducidade do testamento",
+   "tem_artigo": false
+  },
+  {
+   "n": 325,
+   "chave": "325-cap43-testamenteiro-e-cumprimento-do-testa",
+   "titulo": "Testamenteiro e cumprimento do testamento",
+   "tem_artigo": false
+  },
+  {
+   "n": 326,
+   "chave": "326-cap43-ponte-para-outros-ramos",
+   "titulo": "Testamento: pontes para outros capítulos",
+   "tem_artigo": true
+  },
+  {
+   "n": 327,
+   "chave": "327-cap44-caso-de-abertura-e-competencia-prazo",
+   "titulo": "Inventário: competência, prazos e legitimidade",
+   "tem_artigo": true
+  },
+  {
+   "n": 328,
+   "chave": "328-cap44-inventario-judicial-extrajudicial-e",
+   "titulo": "Inventário judicial, extrajudicial e arrolamento",
+   "tem_artigo": true
+  },
+  {
+   "n": 329,
+   "chave": "329-cap44-inventariante",
+   "titulo": "Inventariante: ordem de nomeação",
+   "tem_artigo": true
+  },
+  {
+   "n": 330,
+   "chave": "330-cap44-fases-do-inventario-judicial",
+   "titulo": "Fases do inventário judicial",
+   "tem_artigo": true
+  },
+  {
+   "n": 331,
+   "chave": "331-cap44-colacao",
+   "titulo": "Colação",
+   "tem_artigo": false
+  },
+  {
+   "n": 332,
+   "chave": "332-cap44-sonegados-e-dividas",
+   "titulo": "Sonegados e dívidas do espólio",
+   "tem_artigo": false
+  },
+  {
+   "n": 333,
+   "chave": "333-cap44-partilha-invalidade-e-sobrepartilha",
+   "titulo": "Partilha, invalidade e sobrepartilha",
+   "tem_artigo": false
+  },
+  {
+   "n": 334,
+   "chave": "334-cap44-disposicoes-finais-e-transitorias-do",
+   "titulo": "Disposições finais e transitórias do Código Civil de 2002",
+   "tem_artigo": true
+  },
+  {
+   "n": 335,
+   "chave": "335-cap44-atuacao-do-ministerio-publico-e-pont",
+   "titulo": "Inventário e partilha: atuação do MP e pontes para outros ramos",
+   "tem_artigo": false
+  },
+  {
+   "n": 336,
+   "chave": "336-cap45-caso-de-abertura-e-conceito-objetivo",
+   "titulo": "Planejamento sucessório: o caso de Augusto e seus três filhos",
+   "tem_artigo": true
+  },
+  {
+   "n": 337,
+   "chave": "337-cap45-doacao-em-vida",
+   "titulo": "Doação em vida",
+   "tem_artigo": false
+  },
+  {
+   "n": 338,
+   "chave": "338-cap45-reserva-de-usufruto",
+   "titulo": "Reserva de usufruto",
+   "tem_artigo": true
+  },
+  {
+   "n": 339,
+   "chave": "339-cap45-partilha-em-vida-e-testamento-e-hold",
+   "titulo": "Partilha em vida, testamento e holding familiar",
+   "tem_artigo": true
+  },
+  {
+   "n": 340,
+   "chave": "340-cap45-seguro-de-vida",
+   "titulo": "Seguro de vida no planejamento sucessório",
+   "tem_artigo": false
+  },
+  {
+   "n": 341,
+   "chave": "341-cap45-previdencia-privada-pgbl-e-vgbl",
+   "titulo": "Previdência privada: PGBL e VGBL",
+   "tem_artigo": true
+  },
+  {
+   "n": 342,
+   "chave": "342-cap45-clausulas-restritivas-e-itcmd-no-pla",
+   "titulo": "Cláusulas restritivas e ITCMD no planejamento",
+   "tem_artigo": true
+  },
+  {
+   "n": 343,
+   "chave": "343-cap45-ponte-para-outros-ramos",
+   "titulo": "Planejamento sucessório: pontes para outros ramos",
+   "tem_artigo": true
+  },
+  {
+   "n": 344,
+   "chave": "344-cap46-caso-de-abertura-e-notarios-e-regist",
+   "titulo": "Notários e registradores: o caso das 60 famílias em lotes irregulares",
+   "tem_artigo": false
+  },
+  {
+   "n": 345,
+   "chave": "345-cap46-registro-de-imoveis",
+   "titulo": "Registro de imóveis: registro, averbação e matrícula",
+   "tem_artigo": false
+  },
+  {
+   "n": 346,
+   "chave": "346-cap46-duvida-retificacao-e-nulidade",
+   "titulo": "Dúvida registral, retificação e nulidade do registro",
+   "tem_artigo": true
+  },
+  {
+   "n": 347,
+   "chave": "347-cap46-usucapiao-e-adjudicacao-compulsoria",
+   "titulo": "Usucapião e adjudicação compulsória extrajudiciais; Serp",
+   "tem_artigo": true
+  },
+  {
+   "n": 348,
+   "chave": "348-cap46-registro-civil-de-pessoas-juridicas",
+   "titulo": "Registro civil de pessoas jurídicas e de títulos e documentos",
+   "tem_artigo": true
+  },
+  {
+   "n": 349,
+   "chave": "349-cap46-parcelamento-do-solo-urbano-lei-6-76",
+   "titulo": "Parcelamento do solo urbano (Lei 6.766/1979)",
+   "tem_artigo": true
+  },
+  {
+   "n": 350,
+   "chave": "350-cap46-reurb-regularizacao-fundiaria-urbana",
+   "titulo": "Reurb: regularização fundiária urbana (Lei 13.465/2017)",
+   "tem_artigo": false
+  },
+  {
+   "n": 351,
+   "chave": "351-cap46-propriedade-rural-nocoes-de-funcao-s",
+   "titulo": "Propriedade rural: função social e jurisprudência essencial",
+   "tem_artigo": true
+  },
+  {
+   "n": 352,
+   "chave": "352-cap48-caso-de-abertura-e-a-base-constituci",
+   "titulo": "Direito intertemporal: o caso do seguro e a base constitucional",
+   "tem_artigo": true
+  },
+  {
+   "n": 353,
+   "chave": "353-cap48-o-regime-de-transicao-do-codigo-civi",
+   "titulo": "O regime de transição do Código Civil de 2002",
+   "tem_artigo": true
+  },
+  {
+   "n": 354,
+   "chave": "354-cap48-leis-recentes-que-mexeram-no-codigo",
+   "titulo": "Leis recentes que mudaram o Código: três estudos de vigência",
+   "tem_artigo": false
+  },
+  {
+   "n": 355,
+   "chave": "355-cap48-jurisprudencia-que-cria-intertempora",
+   "titulo": "Jurisprudência que cria o intertemporal por decisão",
+   "tem_artigo": false
+  },
+  {
+   "n": 356,
+   "chave": "356-cap48-a-reforma-do-codigo-civil-o-que-esta",
+   "titulo": "A Reforma do Código Civil: o que está confirmado",
+   "tem_artigo": false
+  },
+  {
+   "n": 357,
+   "chave": "357-cap48-reforma-e-prova-riscos-e-metodo",
+   "titulo": "Reforma do Código Civil e prova: riscos e método",
+   "tem_artigo": false
+  }
+ ]
+}
