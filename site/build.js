@@ -21022,6 +21022,8 @@ const blogLd = {
 // avulsos, e parte deles nem é sobre Brasília. Número no cabeçalho envelhece mal e passa a
 // mentir sozinho a cada série ou artigo que entra; quem conta é o card de cada série, que
 // sabe o próprio tamanho. Decisão do Augusto em 20/09/2026: só anunciar, sem número.
+// Em 23/12/2026 o Augusto pediu o número de volta — por assunto e o total, em destaque. A objeção
+// antiga era número DIGITADO; estes são contados dos cards no build e não envelhecem.
 // ---- hub organizado por assunto ----
 // Cada assunto lista primeiro os cards de série e depois os slugs dos artigos avulsos.
 // Série NOVA precisa entrar em `series`; artigo novo sem assunto cai sozinho em "Outros
@@ -21064,8 +21066,10 @@ const assuntosHub = [
   // Quantos blogs (cards: séries + artigos avulsos) o assunto tem. Contado do próprio HTML dos
   // cards, e não digitado: entra série nova e o número anda sozinho. Pedido do Augusto em 23/12/2026.
   .map(g => ({ ...g, total: (g.cards.join('').match(/<a class="blog-card[ "]/g) || []).length }));
+const totalBlogs = assuntosHub.reduce((n, g) => n + g.total, 0);
 const assuntosHtml = `
   <div class="blog-assuntos">
+    <p class="blog-total"><strong>${totalBlogs}</strong><span><b>${t('blogs publicados', 'blogs published', 'blogs publicados')}</b>${t(`em ${assuntosHub.length} assuntos — escolha o seu`, `across ${assuntosHub.length} topics — pick yours`, `en ${assuntosHub.length} temas — elige el tuyo`)}</span></p>
     <nav class="blog-menu" aria-label="${t('Assuntos do blog', 'Blog topics', 'Temas del blog')}">${assuntosHub.map(g => `<a href="#${g.id}">${g.nome} <span class="blog-menu-n">${g.total}</span></a>`).join('')}</nav>
     ${assuntosHub.map(g => `
     <section class="blog-assunto" id="${g.id}" aria-labelledby="${g.id}-titulo">
@@ -21074,6 +21078,11 @@ const assuntosHtml = `
     </section>`).join('')}
   </div>`;
 const ASSUNTOS_CSS = `
+.blog-total{display:flex;align-items:center;gap:16px;margin:0 0 22px;padding:16px 22px;border:1px solid #e3d6bb;border-left:6px solid #c58a39;border-radius:14px;background:linear-gradient(135deg,#fffdf9,#f7efe0)}
+.blog-total strong{font:700 54px/1 Lora,Georgia,serif;color:#8a5a17;font-variant-numeric:tabular-nums}
+.blog-total span{display:flex;flex-direction:column;gap:2px;font-size:15px;line-height:1.35;color:#5d564c}
+.blog-total b{font:700 21px/1.2 Lora,Georgia,serif;color:var(--petroleo)}
+@media (max-width:520px){.blog-total strong{font-size:44px}.blog-total b{font-size:19px}}
 .blog-menu{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:40px}
 .blog-menu a{padding:9px 16px;border:1px solid #ddd3c0;border-radius:999px;background:#fff;color:var(--petroleo);font-weight:600;font-size:14px;text-decoration:none}
 .blog-menu a:hover{border-color:#c58a39;background:#fffdf9}
