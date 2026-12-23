@@ -1,1 +1,1872 @@
-{}
+{
+ "001-cap01-por-que-um-jurista-precisa-de-nocoes": [
+  [
+   "Como se descobre quem fez uma ofensa na internet?",
+   "A plataforma guarda o registro de acesso, com data, hora e IP. Com o IP, chega-se ao provedor de conexão, que sabe qual cliente usava aquele IP naquele momento. Segundo o post, isso envolve duas ordens judiciais, a dois provedores diferentes."
+  ],
+  [
+   "Por que um jurista precisa entender de tecnologia?",
+   "Porque a lei brasileira parte de distinções técnicas, como as do Marco Civil e da LGPD. Quem confunde os conceitos pode errar o sujeito passivo, o prazo ou o meio de prova."
+  ]
+ ],
+ "002-cap01-registros-dados-cadastrais-e-conteud": [
+  [
+   "Qual a diferença entre dados cadastrais, registros de conexão e conteúdo de mensagens?",
+   "Dados cadastrais são informações como nome, filiação e endereço do titular da conta. Registros são dados como data, hora e IP de conexão ou de uso de uma aplicação, e o conteúdo é o texto de e-mails e mensagens. Segundo o post, a lei trata cada camada de modo diferente quanto à forma de obtenção."
+  ],
+  [
+   "Por que os metadados são protegidos mesmo sem mostrar o conteúdo da conversa?",
+   "Metadados são dados sobre dados, como hora, local, destinatário e tamanho do arquivo, e revelam muito sobre a vida da pessoa mesmo sem o conteúdo. Por isso o legislador protege os registros com ordem judicial, e a LGPD trata metadados que identificam pessoas como dados pessoais."
+  ]
+ ],
+ "003-cap01-seguranca-criptografia-hash-e-contro": [
+  [
+   "Para que serve o hash de um arquivo no direito digital?",
+   "O hash funciona como uma impressão digital matemática do arquivo: se um único bit mudar, o hash muda. Por isso ele serve para provar a integridade e é a base da cadeia de custódia da prova digital."
+  ],
+  [
+   "Na computação em nuvem, quem é responsável pela segurança dos dados?",
+   "O texto fala em segurança compartilhada: o provedor protege a infraestrutura e o cliente protege suas credenciais e configurações. Também se discute quem é controlador e quem é operador dos dados, o que depende de cada contrato."
+  ]
+ ],
+ "004-cap01-algoritmos-aprendizado-de-maquina-e": [
+  [
+   "Todo algoritmo pode ser chamado de inteligência artificial?",
+   "Não. Algoritmo é uma sequência finita de instruções para resolver um problema, e nem todo algoritmo é inteligente: uma calculadora de juros é um exemplo. Já a inteligência artificial reúne técnicas que permitem a sistemas executar tarefas que normalmente exigiriam inteligência humana."
+  ],
+  [
+   "Por que o aprendizado de máquina pode gerar discriminação?",
+   "Porque o sistema aprende padrões a partir de dados, e a qualidade e a representatividade dos dados de treinamento determinam os resultados. Se os dados refletem padrões históricos discriminatórios, o sistema pode reproduzi-los, o que se chama de viés."
+  ]
+ ],
+ "005-cap01-internet-das-coisas-e-outros-termos": [
+  [
+   "O que é a Internet das Coisas e por que ela importa para o direito digital?",
+   "É o conjunto de objetos físicos conectados, como relógios, câmeras, eletrodomésticos e carros, que coletam e transmitem dados. Ela amplia a coleta de dados pessoais, inclusive de saúde e localização, e também a superfície de ataque."
+  ],
+  [
+   "Deep web e dark web são a mesma coisa?",
+   "Não. A deep web é o conteúdo que os buscadores não indexam, como a caixa de e-mail e bases fechadas, em sua maior parte lícito. A dark web é a parcela acessada por ferramentas específicas de anonimato, com mercados ilícitos, mas também uso legítimo de privacidade."
+  ]
+ ],
+ "006-cap02-por-que-estudar-a-historia-e-fase-1": [
+  [
+   "Para que serve conhecer a história das leis digitais?",
+   "Entender a causa de cada norma ajuda a lembrar seu conteúdo. Por exemplo, o Marco Civil protege a liberdade de expressão porque nasceu como reação a propostas de vigilância, e a LGPD surgiu da pressão por padrões internacionais de proteção de dados."
+  ],
+  [
+   "O que caracteriza a primeira fase da regulação digital no Brasil?",
+   "É a fase da informática e das redes, entre os anos 1980 e 2000, ligada à política industrial da informática e não à regulação de condutas na rede. Nela aparecem a Lei 7.232/1984 e a Constituição de 1988, que não cita a internet, mas oferece a base de direitos como liberdade de expressão e sigilo das comunicações."
+  ]
+ ],
+ "007-cap02-fase-2-processo-eletronico-acesso-a": [
+  [
+   "O que foi a segunda fase do direito digital brasileiro?",
+   "Foi a fase de 2006 a 2013, marcada pelo processo eletrônico (Lei 11.419/2006), pela Lei de Acesso à Informação (Lei 12.527/2011) e pelos crimes informáticos (Lei 12.737/2012). Ela antecedeu o Marco Civil da Internet, aprovado em 2014."
+  ],
+  [
+   "O que mudou com a chamada Lei Carolina Dieckmann?",
+   "A Lei 12.737/2012 tipificou delitos informáticos, acrescentando ao Código Penal o art. 154-A, sobre invasão de dispositivo informático. Ela preencheu a lacuna da falta de um tipo específico para o acesso indevido a dispositivos. O apelido é de imprensa e de doutrina, e o texto da lei não o traz."
+  ]
+ ],
+ "009-cap03-o-que-e-direito-digital-e-principios": [
+  [
+   "Existe um código específico para o Direito Digital?",
+   "Não. Segundo o post, o Direito Digital é transversal: uma mesma situação, como o vazamento de dados de uma loja virtual, pode envolver Constituição, LGPD, CDC, Código Civil, Código Penal e Código de Processo Civil."
+  ],
+  [
+   "O Direito Digital é um ramo autônomo do Direito?",
+   "O post explica que há quem defenda a autonomia, mas a posição dominante nos concursos e na prática é a de campo transversal, que aplica as disciplinas tradicionais a um novo ambiente e reúne legislação especial. Ele abrange relações mediadas por tecnologia, como internet, plataformas, dados e contratos eletrônicos."
+  ]
+ ],
+ "010-cap03-governanca-da-internet-e-diretrizes": [
+  [
+   "O que faz o Comitê Gestor da Internet no Brasil (CGI.br)?",
+   "O CGI.br estabelece diretrizes estratégicas sobre o uso e o desenvolvimento da internet no país e orienta a relação entre governo e sociedade em temas como nomes de domínio, endereços IP e o domínio \".br\". Sua composição é multissetorial, com representantes do governo, do setor empresarial, do terceiro setor e da comunidade científica."
+  ],
+  [
+   "O que a Lei 14.129/2021 prevê para o governo digital?",
+   "Ela estabelece princípios, regras e instrumentos para o Governo Digital, como desburocratização, transparência, linguagem clara, dados abertos e solicitação de documentos uma única vez. Também prevê a presunção de boa-fé do usuário, a acessibilidade e o uso de assinaturas eletrônicas."
+  ]
+ ],
+ "011-cap03-acesso-a-informacao-e-transparencia": [
+  [
+   "Preciso explicar o motivo para pedir uma informação a um órgão público?",
+   "Segundo o post, qualquer interessado pode apresentar o pedido sem justificar o motivo. A resposta deve ser imediata, se possível, ou vir em até 20 dias, prorrogáveis por mais 10 com justificativa."
+  ],
+  [
+   "A LGPD acabou com a Lei de Acesso à Informação?",
+   "Não. O post explica que as duas leis convivem: a publicidade continua sendo a regra para a atuação estatal, e a informação pessoal tem acesso restrito. Os pedidos que envolvem dados pessoais são analisados pelos critérios da LAI e pela necessidade e finalidade da LGPD."
+  ]
+ ],
+ "012-cap03-mapa-do-livro-de-onde-vem-cada-capit": [
+  [
+   "Qual lei é a referência para os temas de proteção de dados pessoais?",
+   "Segundo o mapa do post, os dados pessoais têm como lei central a Lei 13.709/2018, tratada nos capítulos 9 a 13 do livro. Já os temas de internet, direitos e deveres se apoiam na Lei 12.965/2014."
+  ],
+  [
+   "O que o STF decidiu sobre o direito ao esquecimento?",
+   "O post registra que, no Tema 786, o STF entendeu que o direito ao esquecimento é incompatível com a Constituição, com análise caso a caso dos excessos. O mesmo quadro lista outras decisões essenciais, como a ADPF 130 e a ADI 4815."
+  ]
+ ],
+ "013-cap04-direitos-fundamentais-e-ambiente-dig": [
+  [
+   "Direitos fundamentais valem só contra o Estado ou também contra empresas na internet?",
+   "Segundo a posição dominante, valem também nas relações entre particulares, o que se chama eficácia horizontal. Na internet isso ganha importância porque muitas vezes quem decide sobre expressão, privacidade e acesso é uma plataforma privada."
+  ],
+  [
+   "Que características do ambiente digital influenciam a análise desses direitos?",
+   "O post destaca três: escala, pois um conteúdo ofensivo alcança milhões de pessoas rapidamente; permanência e busca, já que o publicado pode ser recuperado por anos; e intermediação, porque a rede depende de provedores. Cada caso, porém, depende dos fatos."
+  ]
+ ],
+ "014-cap04-direito-de-resposta": [
+  [
+   "Qual é o prazo para pedir o direito de resposta a um veículo de comunicação?",
+   "Segundo o post, o pedido deve ser feito em 60 dias, prazo decadencial contado de cada divulgação, por correspondência com aviso de recebimento. Se o veículo não divulgar a resposta em 7 dias do recebimento, o ofendido pode ajuizar a ação."
+  ],
+  [
+   "A Lei 13.188/2015 vale para comentários de usuários nas páginas dos veículos?",
+   "Não. A lei exclui de seu alcance os comentários feitos por usuários da internet nas páginas dos veículos. Se ela se estende a perfis pessoais e plataformas é tema debatido, e cada caso depende dos fatos."
+  ]
+ ],
+ "015-cap04-honra-imagem-privacidade-e-intimidad": [
+  [
+   "O que posso fazer se minha imagem for usada sem autorização para fins comerciais?",
+   "O Código Civil (art. 20) permite que a publicação ou utilização da imagem seja proibida a pedido da pessoa, sem prejuízo de indenização, se atingir a honra ou se tiver fins comerciais. A Súmula 403 do STJ diz que a indenização pelo uso não autorizado da imagem com fins econômicos ou comerciais independe de prova do prejuízo. Cada caso depende dos fatos."
+  ],
+  [
+   "Um vazamento de dados ou invasão de conta pode gerar quais consequências?",
+   "Segundo o post, a violação digital da privacidade pode gerar ação para remoção ou cessação, indenização e, quando houver tipo penal, responsabilização criminal, como a invasão de dispositivo informático. Quando há tratamento de dados, a LGPD também pode ser aplicada."
+  ]
+ ],
+ "016-cap04-protecao-de-dados-pessoais-como-dire": [
+  [
+   "A proteção de dados pessoais é um direito fundamental na Constituição?",
+   "Sim. A EC 115/2022 incluiu no art. 5º o inciso LXXIX, que assegura, nos termos da lei, o direito à proteção dos dados pessoais, inclusive nos meios digitais. Com isso, as normas da LGPD passam a ser lidas à luz de um direito fundamental."
+  ],
+  [
+   "O STF reconheceu o direito ao esquecimento?",
+   "No Tema 786, o STF firmou tese de que é incompatível com a Constituição a ideia de um direito ao esquecimento, entendido como poder de impedir a divulgação de fatos verídicos e licitamente obtidos apenas pela passagem do tempo. A tese ressalva que excessos ou abusos devem ser analisados caso a caso, então cada situação depende dos fatos."
+  ]
+ ],
+ "020-cap04-ponderacao-roteiro-de-analise": [
+  [
+   "Como se resolve um conflito entre liberdade de expressão e honra?",
+   "O post sugere um roteiro: identificar os direitos em colisão, avaliar a veracidade e o interesse público, quem é a pessoa envolvida, a forma e o alcance da divulgação e o tempo do fato. Depois se examina a proporcionalidade da medida, caso a caso."
+  ],
+  [
+   "A remoção prévia de um conteúdo é a primeira solução?",
+   "Não. O roteiro indica que se deve preferir a responsabilização posterior, e que a remoção prévia é excepcional e fundamentada. Também se pergunta se há meio menos gravoso, como direito de resposta ou retificação."
+  ]
+ ],
+ "021-cap05-fundamentos-e-principios-arts-1o-a-3": [
+  [
+   "O que a Lei 12.965/2014 estabelece?",
+   "Ela estabelece princípios, garantias, direitos e deveres para o uso da internet no Brasil e determina as diretrizes de atuação da União, dos Estados, do Distrito Federal e dos Municípios. Seu art. 2º traz os fundamentos, a começar pelo respeito à liberdade de expressão."
+  ],
+  [
+   "Quais são alguns princípios do uso da internet previstos no art. 3º?",
+   "Entre eles estão a garantia da liberdade de expressão, a proteção da privacidade e dos dados pessoais, a neutralidade de rede e a preservação da estabilidade e segurança da rede. O rol não exclui outros princípios previstos no ordenamento ou em tratados de que o Brasil seja parte."
+  ]
+ ],
+ "022-cap05-direitos-do-usuario-arts-7o-e-8o": [
+  [
+   "Quais são alguns direitos do usuário de internet previstos no Marco Civil?",
+   "Entre eles estão a inviolabilidade da intimidade e da vida privada, o sigilo das comunicações, a manutenção da qualidade contratada da conexão e informações claras sobre a coleta e o uso de dados. O acesso à internet é considerado essencial ao exercício da cidadania."
+  ],
+  [
+   "O que acontece com cláusulas de contrato que violem a privacidade do usuário?",
+   "O art. 8º determina que são nulas de pleno direito as cláusulas contratuais que violem a garantia de privacidade e de liberdade de expressão nas comunicações, como as que ofendem o sigilo das comunicações privadas pela internet."
+  ]
+ ],
+ "024-cap05-guarda-e-disponibilizacao-de-registr": [
+  [
+   "Quem pode ter acesso aos registros de conexão e de acesso na internet?",
+   "Pela regra do art. 10 do Marco Civil, registros de conexão e de acesso só são disponibilizados mediante ordem judicial. O mesmo vale para o conteúdo de comunicações privadas, nas hipóteses e na forma da lei."
+  ],
+  [
+   "Por quanto tempo os provedores guardam esses registros?",
+   "O administrador de sistema autônomo mantém os registros de conexão por 1 ano, sob sigilo. O provedor de aplicações organizado, profissional e com fins econômicos mantém os registros de acesso por 6 meses. A autoridade pode pedir a guarda por prazo maior, e então tem 60 dias para pedir a autorização judicial de acesso."
+  ]
+ ],
+ "025-cap05-responsabilidade-dos-provedores-arts": [
+  [
+   "Uma plataforma responde por ofensas postadas por usuários?",
+   "Em regra, o provedor de aplicações só responde se, depois de uma ordem judicial específica, não tomar as providências para tornar o conteúdo indisponível no prazo assinalado (Marco Civil, art. 19). O provedor de conexão não responde civilmente por conteúdo gerado por terceiros (art. 18)."
+  ],
+  [
+   "Existe alguma situação em que basta uma notificação, sem ordem judicial?",
+   "Sim. Para nudez e atos sexuais privados, o art. 21 prevê que o provedor responde subsidiariamente se, após notificação do participante ou de seu representante legal, deixar de promover de forma diligente a indisponibilização. A notificação deve permitir identificar o material e verificar a legitimidade de quem pede, sob pena de nulidade."
+  ]
+ ],
+ "028-cap05-aplicacao-territorial-dados-no-exter": [
+  [
+   "Autoridades brasileiras podem pedir dados diretamente a provedores no exterior?",
+   "Segundo o post, na ADC 51 o STF admitiu a requisição direta de dados a provedores no exterior nas hipóteses do art. 11 do Marco Civil. Isso vale, por exemplo, quando a coleta ou o tratamento ocorre no país ou quando a empresa tem representação no Brasil."
+  ],
+  [
+   "O que o STF decidiu sobre os mecanismos de cooperação internacional (MLAT) na ADC 51?",
+   "O Plenário declarou constitucionais os mecanismos formais de cooperação internacional, os MLAT. O pedido da ação foi julgado parcialmente procedente, e a via direta de requisição passou a ser admitida nas hipóteses do art. 11."
+  ]
+ ],
+ "029-cap06-regime-geral-quem-responde-pelo-ilic": [
+  [
+   "Quem responde quando um conteúdo na internet causa dano a alguém?",
+   "O post mostra que depende de quem está envolvido: o autor do conteúdo responde pelas regras de ato ilícito e reparação do Código Civil, o provedor de conexão não responde por conteúdo de terceiros, e o provedor de aplicações segue o Marco Civil. Marketplaces e fornecedores respondem pelo CDC."
+  ],
+  [
+   "O dano moral pode ser indenizado junto com o dano material?",
+   "Sim. O post cita a Súmula 37 do STJ, segundo a qual as indenizações por dano material e dano moral oriundos do mesmo fato são cumuláveis. Cada caso, porém, depende dos fatos."
+  ]
+ ],
+ "030-cap06-provedores-conexao-e-aplicacoes": [
+  [
+   "Qual a diferença entre provedor de conexão e provedor de aplicações quanto à responsabilidade?",
+   "O provedor de conexão, que habilita o terminal à rede, não responde civilmente por conteúdo gerado por terceiros (art. 18). O provedor de aplicações responde, na redação original do art. 19, se descumprir ordem judicial específica, e, no caso de nudez ou atos sexuais privados, após notificação (art. 21)."
+  ],
+  [
+   "O que a ordem judicial deve conter para o provedor ser obrigado a retirar um conteúdo?",
+   "Pelo art. 19, § 1º, a ordem deve identificar de forma clara e específica o conteúdo apontado como infringente, de modo que permita sua localização inequívoca, sob pena de nulidade. Em geral, isso significa indicar a URL."
+  ]
+ ],
+ "032-cap06-lgpd-incidentes-e-dano": [
+  [
+   "Quem deve reparar o dano causado pelo tratamento irregular de dados pessoais?",
+   "O controlador ou o operador que, ao tratar dados, causar dano patrimonial, moral, individual ou coletivo em violação à legislação de proteção de dados é obrigado a repará-lo. Em certos casos eles respondem solidariamente."
+  ],
+  [
+   "Um ataque hacker livra a empresa de responsabilidade?",
+   "Não por si só. Segundo o post, o ataque de terceiro só exclui a responsabilidade se ficar demonstrado que não houve violação ao dever de segurança. Cada caso depende dos fatos."
+  ]
+ ],
+ "033-cap06-funcoes-da-responsabilidade-civil-e": [
+  [
+   "A responsabilidade civil serve só para indenizar?",
+   "Não. Além da função reparatória, que mede a indenização pela extensão do dano, há a função preventiva, pela tutela inibitória, e a punitivo-pedagógica, que entra no arbitramento do dano extrapatrimonial. O post lembra que o Código não prevê pena civil autônoma."
+  ],
+  [
+   "O que é a tutela inibitória e como ela se aplica à internet?",
+   "É a tutela que inibe a prática, a repetição ou a continuação de um ilícito, sendo irrelevante demonstrar dano, culpa ou dolo (CPC, art. 497, parágrafo único). Na internet, é o caminho natural para pedidos de remoção, cessação e proibição de republicação, que podem ser cumulados com indenização."
+  ]
+ ],
+ "034-cap07-conceitos-basicos-para-quem-comeca": [
+  [
+   "Qual a diferença entre provedor de aplicações, de conexão e de hospedagem?",
+   "O provedor de aplicações oferece funcionalidades acessadas pela rede, como redes sociais, buscadores e marketplaces. O de conexão apenas liga o usuário à internet, como a operadora de banda larga, e o de hospedagem aluga espaço em servidores."
+  ],
+  [
+   "O que é notificação extrajudicial e como ela difere da ordem judicial de remoção?",
+   "A notificação extrajudicial é um aviso feito diretamente à plataforma, sem processo, para que ela retire um conteúdo. A ordem judicial de remoção é a decisão que determina ao provedor indisponibilizar o conteúdo, e não se confunde com a ordem de fornecimento de registros, que serve para identificar o autor e produzir prova."
+  ]
+ ],
+ "035-cap07-mapa-das-vias-de-remocao-e-o-regime": [
+  [
+   "Provedor de conexão responde por conteúdo ofensivo publicado por terceiros?",
+   "Não. O art. 18 do Marco Civil dispõe que o provedor de conexão não é responsabilizado civilmente por danos decorrentes de conteúdo gerado por terceiros, pois não hospeda nem organiza o conteúdo. Segundo o post, essa regra não foi alterada pela decisão do STF sobre o art. 19."
+  ],
+  [
+   "Que caminhos existem para pedir a remoção de um conteúdo ilícito na internet?",
+   "O post descreve a via privada (denúncia à plataforma), a extrajudicial (notificação do prejudicado), a judicial e a penal ou investigativa. Na via judicial, a ordem deve identificar de forma clara e específica o conteúdo, na prática a URL, e cada caso depende dos fatos."
+  ]
+ ],
+ "037-cap07-requisitos-de-uma-ordem-de-remocao-v": [
+  [
+   "Uma ordem judicial pode mandar remover qualquer conteúdo ofensivo sobre uma pessoa?",
+   "Não. A ordem precisa ser específica, identificando a URL ou o identificador do conteúdo, e ordens genéricas são nulas. Ela também deve ser fundamentada e proporcional, sem ser mais ampla do que o necessário."
+  ],
+  [
+   "A plataforma pode ser multada se não cumprir a ordem de remoção?",
+   "Pode. O post explica que a multa cominatória (astreintes) serve para forçar o cumprimento, deve ter razoabilidade e o valor é revisável quando desproporcional."
+  ]
+ ],
+ "038-cap07-pornografia-de-vinganca-e-divulgacao": [
+  [
+   "Que vias jurídicas existem quando imagens íntimas são divulgadas sem consentimento?",
+   "Segundo o post, as vias civil e de plataforma, penal e de prova convivem. Pode haver notificação com base no art. 21 do Marco Civil ou medida judicial de urgência, além de responsabilização penal e preservação de provas, como capturas com data e hora. Cada caso depende dos fatos."
+  ],
+  [
+   "Por que o bloqueio total de uma plataforma é visto como medida extrema?",
+   "Porque ele atinge milhões de usuários que nada têm a ver com o descumprimento da ordem. Por isso o juiz dispõe de instrumentos graduais, como multa diária, e o bloqueio fica sujeito ao teste da proporcionalidade."
+  ]
+ ],
+ "039-cap07-moderacao-privada-e-direitos-do-usua": [
+  [
+   "Uma plataforma pode remover conteúdo ou suspender um perfil sem explicar?",
+   "O post indica que cláusulas que permitam suspensão arbitrária e sem motivação podem ser abusivas, e que o Marco Civil (art. 20) impõe a comunicação dos motivos. A tese do STF reforça o dever de explicar, permitir recurso e revisar."
+  ],
+  [
+   "A moderação de conteúdo pode gerar responsabilidade para a plataforma?",
+   "Sim. A remoção de conteúdo lícito é ilícito do provedor, e a responsabilidade pelo excesso de remoção convive com a responsabilidade pelo excesso de omissão. Cada situação depende dos fatos."
+  ]
+ ],
+ "040-cap08-por-que-o-cdc-se-aplica-ao-ambiente": [
+  [
+   "O CDC vale para serviços digitais gratuitos, como redes sociais?",
+   "Segundo o post, sim, porque esses serviços são remunerados de forma indireta, por publicidade e por dados. O CDC fala em serviço mediante remuneração, e a jurisprudência e a doutrina entendem que a remuneração indireta basta."
+  ],
+  [
+   "Por que o consumidor digital é considerado mais vulnerável?",
+   "Porque enfrenta assimetria de informação (algoritmos e perfis), pressão de design e a velocidade da contratação. Essa vulnerabilidade técnica e informacional é a base das regras de informação e de arrependimento."
+  ]
+ ],
+ "041-cap08-informacao-clara-e-atendimento-facil": [
+  [
+   "Que informações uma loja virtual precisa mostrar ao consumidor?",
+   "O Decreto 7.962/2013 (art. 2º) exige, em local de destaque e fácil visualização, nome empresarial, CNPJ ou CPF, endereços físico e eletrônico, características essenciais do produto ou serviço, custos adicionais como frete, condições da oferta e restrições."
+  ],
+  [
+   "Como funciona o direito de arrependimento nas compras pela internet?",
+   "Segundo o post, o fornecedor deve informar de forma clara e ostensiva os meios para exercê-lo, e o consumidor pode usar a mesma ferramenta da contratação. O exercício rescinde os contratos acessórios sem custo, e o fornecedor deve avisar a administradora do cartão para evitar o lançamento ou estornar."
+  ]
+ ],
+ "042-cap08-o-direito-de-arrependimento-cdc-art": [
+  [
+   "Posso desistir de uma compra feita pela internet?",
+   "Sim. O art. 49 do CDC permite desistir no prazo de 7 dias, contados da assinatura ou do recebimento do produto ou serviço, quando a contratação ocorre fora do estabelecimento comercial, como por telefone ou internet. Não é preciso apresentar defeito nem justificativa, e os valores pagos devem ser devolvidos de imediato e atualizados."
+  ],
+  [
+   "Qual a diferença entre direito de arrependimento e vício do produto?",
+   "O arrependimento independe de defeito e tem prazo de 7 dias. O vício exige defeito, que deve ser provado, e o direito de reclamar de vício aparente caduca em 30 dias (não duráveis) ou 90 dias (duráveis)."
+  ]
+ ],
+ "043-cap08-termos-de-uso-politicas-e-contratos": [
+  [
+   "Uma empresa pode mudar os termos de uso sem avisar?",
+   "Segundo o post, a alteração unilateral dos termos exige aviso prévio claro e direito de rejeitar, sob pena de abusividade. Cada situação concreta deve ser analisada com base nos fatos."
+  ],
+  [
+   "Cláusula que isenta a empresa de responsabilidade por perda de dados vale?",
+   "O post afirma que cláusula que isenta o fornecedor de falhas de segurança é nula, por contrariar o art. 51 do CDC e o art. 44 da LGPD. Contratos de adesão também devem ter redação clara, com destaque para as cláusulas que limitam direitos do consumidor."
+  ]
+ ],
+ "044-cap08-plataformas-e-marketplaces-quem-resp": [
+  [
+   "Um marketplace responde por problemas na compra feita por um vendedor da plataforma?",
+   "O CDC adota a responsabilidade solidária entre os que participam da cadeia de fornecimento. Segundo o post, o STJ tem aplicado, em linhas gerais, uma gradação: quem apenas anuncia tende a não responder, e quem intermedeia pagamento, frete, entrega ou garantia, ou se apresenta como vendedor, integra a cadeia e responde solidariamente. Cada caso depende dos fatos."
+  ],
+  [
+   "A tese do STF sobre provedores afasta o CDC nos marketplaces?",
+   "Segundo o post, a tese sobre os Temas 987 e 533 foi anotada pela doutrina como não afastando o CDC. Há sobreposição de regimes, e não substituição."
+  ]
+ ],
+ "045-cap08-publicidade-digital": [
+  [
+   "Influenciador precisa avisar que o conteúdo é publicidade?",
+   "Sim. Pelo princípio da identificação do CDC, o consumidor deve reconhecer a publicidade, e conteúdo patrocinado sem identificação clara, como hashtag ou rótulo de parceria, viola esse princípio. A responsabilidade pode ser solidária entre anunciante, agência e influenciador, conforme a participação."
+  ],
+  [
+   "Anúncios direcionados com base no perfil do usuário são permitidos?",
+   "O uso de perfis para direcionar anúncios é tratamento de dados, sujeito à LGPD, e pode ser abusivo se explorar vulnerabilidades do consumidor. Para crianças, a Lei 15.211/2025 veda a publicidade segmentada baseada em perfilamento."
+  ]
+ ],
+ "046-cap08-padroes-obscuros-dark-patterns": [
+  [
+   "O que são padrões obscuros (dark patterns)?",
+   "São escolhas de design de interface que manipulam o consumidor a agir contra o próprio interesse, como fazer uma compra, ceder dados ou manter uma assinatura. Não há conceito legal único no CDC, e o enquadramento é feito por normas gerais."
+  ],
+  [
+   "Que exemplos de padrões obscuros o post cita?",
+   "Entre eles, a assinatura fácil de contratar e difícil de cancelar, a contagem regressiva falsa, extras já pré-selecionados, o botão de recusa que culpa o usuário e o banner de cookies com recusa escondida. Cada um é analisado à luz do CDC, da LGPD e do Decreto 7.962."
+  ]
+ ],
+ "047-cap08-dados-do-consumidor-e-criancas-no-am": [
+  [
+   "A LGPD e o Código de Defesa do Consumidor se aplicam juntos?",
+   "Sim. O art. 45 da LGPD mantém, nas relações de consumo, as regras de responsabilidade da legislação pertinente, e a responsabilidade do fornecedor pelo tratamento irregular é objetiva pelo CDC (art. 14). A inversão do ônus da prova da LGPD reforça a do CDC."
+  ],
+  [
+   "O que o ECA Digital (Lei 15.211/2025) proíbe em serviços voltados a crianças e adolescentes?",
+   "Segundo o post, a lei veda a autodeclaração como meio de verificação de idade para conteúdo restrito, as caixas de recompensa (loot boxes) em jogos e a publicidade direcionada por perfilamento. Ela se aplica a produtos e serviços direcionados a crianças e adolescentes ou de acesso provável por eles."
+  ]
+ ],
+ "048-cap08-golpes-e-fraudes-digitais": [
+  [
+   "O banco ou a empresa pode ser responsabilizado quando o consumidor cai em um golpe digital?",
+   "Segundo o post, o art. 14, § 1º, do CDC e o art. 44 da LGPD fundamentam a responsabilização quando o golpe é viabilizado por falha de segurança. Ter dados do consumidor em poder do fraudador indica falha de segurança, mas cada caso depende dos fatos e das provas."
+  ],
+  [
+   "O que a empresa pode alegar em sua defesa em casos de fraude?",
+   "A defesa clássica é a culpa exclusiva da vítima ou de terceiro, prevista no CDC (art. 14, § 3º) e na LGPD (art. 43, III). O post destaca que essa alegação exige prova."
+  ]
+ ],
+ "049-cap09-para-quem-comeca-dado-tratamento-e-p": [
+  [
+   "O que é dado pessoal e o que é tratamento de dados?",
+   "Dado pessoal é a informação relacionada a uma pessoa natural identificada ou identificável, como nome, CPF, e-mail e localização. Tratamento é toda operação com dados, como coletar, armazenar, compartilhar ou eliminar."
+  ],
+  [
+   "Por que a lei protege até dados que parecem inofensivos, como nome ou CEP?",
+   "Porque, segundo o post, o dado isolado raramente é íntimo, mas o cruzamento de dados forma perfis que permitem discriminar, manipular, fraudar e vigiar. Por isso a lei foca no controle do titular sobre seus dados, a chamada autodeterminação informativa."
+  ]
+ ],
+ "050-cap09-ambito-de-aplicacao-arts-3o-e-4o": [
+  [
+   "Uma empresa estrangeira precisa seguir a LGPD?",
+   "Pode precisar. A LGPD se aplica independentemente do país da sede do agente, desde que o tratamento ocorra no território nacional, vise à oferta de bens ou serviços ou ao tratamento de dados de pessoas localizadas no Brasil, ou os dados tenham sido coletados aqui."
+  ],
+  [
+   "Em que situações a LGPD não se aplica?",
+   "O art. 4º exclui, por exemplo, o tratamento por pessoa natural para fins exclusivamente particulares e não econômicos, e os fins exclusivamente jornalísticos e artísticos. A palavra exclusivos importa: se a finalidade for mista, a LGPD continua valendo."
+  ]
+ ],
+ "051-cap09-conceitos-centrais-art-5o-e-anonimiz": [
+  [
+   "Qual a diferença entre dado pessoal e dado pessoal sensível?",
+   "Dado pessoal é a informação relacionada a pessoa natural identificada ou identificável. O sensível inclui, por exemplo, origem racial, convicção religiosa, dado de saúde e biometria, e tem regime mais rígido porque seu uso inadequado tem alto potencial de discriminação."
+  ],
+  [
+   "Dado anonimizado é considerado dado pessoal?",
+   "Em regra não: segundo o post, o dado anonimizado não é dado pessoal (art. 12), é aquele cujo titular não pode ser identificado com meios técnicos razoáveis e disponíveis. A exceção ocorre se o processo de anonimização puder ser revertido."
+  ]
+ ],
+ "052-cap09-principios-art-6o-e-bases-legais-art": [
+  [
+   "Ter uma base legal basta para a empresa tratar dados pessoais?",
+   "Não. Os princípios do art. 6º da LGPD são parâmetros de legalidade: mesmo havendo base legal, o tratamento é irregular se violar um princípio. No exemplo do post, a loja pode coletar CPF e endereço para a entrega, mas pedir estado civil sem ligação com a venda viola a necessidade e a finalidade."
+  ],
+  [
+   "Qual a diferença entre os princípios e as bases legais da LGPD?",
+   "Os princípios (art. 6º), como finalidade, adequação e necessidade, valem para todo tratamento. As bases legais (art. 7º), como o consentimento, são as hipóteses em que o tratamento de dados pessoais pode ser realizado."
+  ]
+ ],
+ "053-cap09-dados-sensiveis-art-11": [
+  [
+   "Quando é possível tratar dados pessoais sensíveis?",
+   "O tratamento só pode ocorrer com consentimento específico e destacado, para finalidades específicas, ou, sem consentimento, nas hipóteses indispensáveis listadas no art. 11, II, da LGPD, como cumprimento de obrigação legal, tutela da saúde e proteção da vida. A palavra-chave é indispensável."
+  ],
+  [
+   "Dados comuns podem ser tratados como sensíveis?",
+   "Podem. O post explica que dados que isoladamente não são sensíveis, mas revelam dado sensível, como compras de medicamentos de uso contínuo que revelam doença, podem ser tratados como sensíveis, aplicando-se o art. 11. Cada caso depende dos fatos."
+  ]
+ ],
+ "054-cap09-criancas-e-adolescentes-art-14": [
+  [
+   "Para tratar dados de crianças, é preciso o consentimento dos dois pais?",
+   "Não. O tratamento de dados de crianças exige consentimento específico e em destaque dado por pelo menos um dos pais ou pelo responsável legal, e não se exige o consentimento dos dois. O controlador deve ainda fazer esforços razoáveis para verificar que o consentimento foi dado pelo responsável."
+  ],
+  [
+   "O consentimento dos pais é a única base legal para tratar dados de crianças e adolescentes?",
+   "Não. O Enunciado CD/ANPD 1/2023 admite o tratamento com base em qualquer das hipóteses dos arts. 7º ou 11, desde que observado e prevalecente o melhor interesse da criança ou do adolescente, avaliado no caso concreto."
+  ]
+ ],
+ "055-cap09-termino-do-tratamento-arts-15-e-16-e": [
+  [
+   "Quando termina o tratamento dos meus dados pela empresa?",
+   "O post indica que o tratamento termina quando a finalidade foi alcançada ou os dados deixaram de ser necessários, quando acaba o período de tratamento, quando o titular o comunica, inclusive revogando o consentimento, ou por determinação da autoridade nacional. Depois disso, os dados em regra são eliminados, com algumas exceções de conservação."
+  ],
+  [
+   "Em quanto tempo a empresa deve confirmar se trata meus dados?",
+   "A confirmação de existência de tratamento ou o acesso aos dados devem ser dados imediatamente, em formato simplificado, ou por declaração completa em até 15 dias contados do requerimento. O exercício desses direitos é feito sem custos."
+  ]
+ ],
+ "056-cap09-poder-publico-arts-23-a-30-e-transfe": [
+  [
+   "Como a LGPD trata o uso de dados pessoais pelo poder público?",
+   "O tratamento deve atender à finalidade pública, na persecução do interesse público, para executar competências legais ou atribuições do serviço público. É preciso informar as hipóteses de tratamento, com publicidade, e indicar um encarregado."
+  ],
+  [
+   "Quando a transferência internacional de dados pessoais é permitida?",
+   "O post lista hipóteses como a transferência para países ou organismos com grau de proteção adequado, ou quando o controlador oferece e comprova garantias, como cláusulas-padrão contratuais. Também há casos como a proteção da vida ou quando a autoridade nacional autoriza."
+  ]
+ ],
+ "057-cap09-a-lgpd-na-relacao-de-emprego": [
+  [
+   "Na relação de emprego, quem é o controlador dos dados do trabalhador?",
+   "O empregador é o controlador dos dados de candidatos, empregados e ex-empregados. A empresa externa que processa a folha de pagamento sob instruções dele é operadora."
+  ],
+  [
+   "O consentimento do empregado é uma boa base legal para tratar seus dados?",
+   "O post o descreve como base frágil, porque a subordinação compromete a liberdade exigida. A maior parte dos tratamentos se apoia na execução do contrato e na obrigação legal, e o consentimento fica para tratamentos realmente opcionais."
+  ]
+ ],
+ "058-cap09-9-19-a-caso-pratico-comentado": [
+  [
+   "Uma autorização genérica já marcada nos termos de uso vale como consentimento?",
+   "Segundo o post, não. Essa autorização é nula, pois não há consentimento livre, informado e inequívoco para finalidade determinada, e o ônus de provar o consentimento é do controlador."
+  ],
+  [
+   "Reconhecimento facial e histórico de saúde podem ser tratados com legítimo interesse?",
+   "Não. São dados sensíveis, e o post afirma que não cabe legítimo interesse. É preciso uma hipótese do art. 11 ou consentimento específico e destacado, e cada caso depende dos fatos."
+  ]
+ ],
+ "059-cap10-os-agentes-de-tratamento-e-o-encarre": [
+  [
+   "Qual a diferença entre controlador e operador de dados?",
+   "O controlador decide sobre a finalidade e os meios essenciais do tratamento. O operador trata dados em nome do controlador, segundo as instruções lícitas dele, como um provedor de nuvem ou uma empresa de folha de pagamento."
+  ],
+  [
+   "O que é o registro das operações de tratamento, também chamado de ROPA?",
+   "É o registro que controlador e operador devem manter das operações de tratamento, especialmente quando baseadas no legítimo interesse (art. 37). Funciona como um mapa do tratamento: quais dados, de quem, para quê, com base em qual hipótese, com quem são compartilhados, por quanto tempo e com que medidas de segurança."
+  ]
+ ],
+ "060-cap10-responsabilidade-civil-e-ressarcimen": [
+  [
+   "Quem responde pelos danos causados por tratamento irregular de dados pessoais?",
+   "Segundo o art. 42 da LGPD, o controlador ou o operador que causar dano em razão do tratamento, em violação à legislação, é obrigado a repará-lo. O operador responde solidariamente quando descumpre a lei ou as instruções lícitas do controlador, e os controladores diretamente envolvidos também respondem solidariamente."
+  ],
+  [
+   "O vazamento de dados comuns gera dano moral automaticamente?",
+   "No AREsp 2.130.619/SP, o STJ entendeu que o vazamento de dados pessoais comuns não gera, por si só, dano moral presumido, e o titular deve comprovar o dano efetivo. O post ressalta que a orientação definitiva do STJ deve ser verificada, e cada caso depende dos fatos."
+  ]
+ ],
+ "061-cap10-seguranca-boas-praticas-e-governanca": [
+  [
+   "O que são medidas de segurança exigidas pela LGPD?",
+   "São medidas técnicas e administrativas aptas a proteger os dados pessoais de acessos não autorizados e de destruição, perda ou alteração. O post cita exemplos como criptografia, controle de acesso, política de segurança e treinamento, e diz que devem valer desde a concepção do produto ou serviço."
+  ],
+  [
+   "Em quanto tempo um incidente de segurança deve ser comunicado?",
+   "Pelo regulamento citado no post, a comunicação à ANPD e aos titulares deve ocorrer em três dias úteis, contados do conhecimento de que o incidente afetou dados pessoais, salvo legislação específica. Se faltarem informações, pode haver comunicação preliminar, complementada em 20 dias úteis."
+  ]
+ ],
+ "062-cap10-sancoes-administrativas-art-52": [
+  [
+   "Qual o valor máximo da multa simples da LGPD?",
+   "A multa simples pode chegar a 2% do faturamento da pessoa jurídica de direito privado, grupo ou conglomerado no Brasil no último exercício, excluídos os tributos. O total fica limitado a R$ 50 milhões por infração."
+  ],
+  [
+   "A ANPD pode aplicar logo de início a suspensão do banco de dados?",
+   "Não. Pela regra de gradação do art. 52, § 6º, as sanções de suspensão e de proibição de atividades só se aplicam depois de ter sido imposta ao menos uma das sanções anteriores, como multa ou publicização da infração."
+  ]
+ ],
+ "063-cap10-a-anpd-natureza-estrutura-e-competen": [
+  [
+   "O que é a ANPD e a que órgão ela está vinculada?",
+   "Segundo o post, a ANPD é a Agência Nacional de Proteção de Dados, autarquia de natureza especial vinculada ao Ministério da Justiça e Segurança Pública, com autonomia funcional, técnica, decisória, administrativa e financeira. Tem sede e foro no Distrito Federal."
+  ],
+  [
+   "Como a natureza da ANPD mudou ao longo do tempo?",
+   "Criada pela Lei 13.853/2019 como órgão da administração federal ligado à Presidência, foi transformada em autarquia de natureza especial pela Lei 14.460/2022. Depois, a Lei 15.352/2026 a tornou agência vinculada ao Ministério da Justiça e Segurança Pública."
+  ]
+ ],
+ "064-cap11-metodo-comum-o-roteiro-de-quatro-per": [
+  [
+   "Qual é o roteiro de quatro perguntas para analisar um tratamento de dados?",
+   "Primeiro, se o dado é pessoal, sensível ou de criança ou adolescente. Depois, qual a finalidade específica e qual a base legal adequada. Por fim, qual o risco e quais as salvaguardas, com relatório de impacto se o risco for alto."
+  ],
+  [
+   "Por que dados de saúde exigem mais cuidado?",
+   "Porque são dados sensíveis, e a revelação de uma doença pode gerar discriminação no emprego, no seguro e nas relações pessoais. Além da LGPD, incidem o sigilo profissional, a legislação sobre prontuário e as normas sanitárias."
+  ]
+ ],
+ "065-cap11-educacao": [
+  [
+   "Que dados as escolas tratam e em quais bases legais isso costuma se apoiar?",
+   "Escolas tratam dados de alunos, famílias e profissionais, como matrícula, notas, frequência, saúde, imagens e dados socioeconômicos. Para matrícula e notas, a base provável é a execução de contrato (escola privada) ou política pública e obrigação legal (escola pública). Para a imagem do aluno em redes e material publicitário, a base é o consentimento específico dos responsáveis."
+  ],
+  [
+   "A escola pode usar biometria ou câmeras para controlar os alunos?",
+   "Segundo o post, câmeras em sala e áreas comuns podem se apoiar em legítimo interesse de segurança, com aviso e proporcionalidade, sendo vedadas em banheiros e vestiários. A biometria só é admitida se necessária e proporcional, e a regra de ouro é buscar alternativa não biométrica."
+  ]
+ ],
+ "066-cap11-trabalho-sintese-e-setor-financeiro": [
+  [
+   "Como a LGPD trata o monitoramento de empregados pela empresa?",
+   "O post indica que o monitoramento depende de legítimo interesse documentado, aviso prévio e proporcionalidade, sem vigilância em áreas de intimidade. Dados sensíveis, como saúde, biometria e filiação sindical, só podem ser tratados nas hipóteses do art. 11."
+  ],
+  [
+   "O Cadastro Positivo pode ser aberto sem a minha autorização?",
+   "Segundo o post, o gestor pode abrir o cadastro sem autorização prévia, mas deve comunicar o cadastrado em até 30 dias, sem custo, informando como cancelar. O cadastrado pode cancelar ou reabrir o cadastro sem custo e pedir revisão de decisão tomada exclusivamente por meios automatizados."
+  ]
+ ],
+ "067-cap11-criancas-e-adolescentes": [
+  [
+   "Como a LGPD trata os dados de crianças?",
+   "Segundo o post, o art. 14 exige observar o melhor interesse da criança e o consentimento específico e em destaque de ao menos um dos pais. Também veda condicionar jogos e aplicações a dados além dos estritamente necessários."
+  ],
+  [
+   "O que o ECA Digital exige das redes sociais em relação a menores?",
+   "O post indica que a lei exige verificação de idade confiável, configurações mais protetivas, supervisão parental e canais de denúncia. Para menores de 16 anos, as contas devem ter vínculo com um responsável."
+  ]
+ ],
+ "068-cap11-marketing-publicidade-e-cookies": [
+  [
+   "O consentimento para receber marketing pode vir com a caixa já marcada?",
+   "Não. O consentimento precisa ser livre, informado, inequívoco e específico, e a aceitação obtida por pré-marcação ou por condição abusiva é inválida."
+  ],
+  [
+   "Todo cookie exige consentimento do usuário?",
+   "Não. Os cookies estritamente necessários, como os de sessão, segurança e carrinho de compras, dispensam consentimento, mas exigem informação. Os de análise e de publicidade exigem base legal adequada, que pode ser o consentimento ou o legítimo interesse, conforme o caso e o risco."
+  ]
+ ],
+ "069-cap11-cameras-videomonitoramento-biometria": [
+  [
+   "Câmeras de segurança em condomínios e lojas precisam seguir a LGPD?",
+   "Sim, pois a imagem de pessoa identificável é dado pessoal. O post cita como requisitos práticos placas de aviso claras, finalidade limitada à segurança, campo de visão restrito, proibição em locais de intimidade e prazo de retenção curto e definido."
+  ],
+  [
+   "A biometria é um dado sensível?",
+   "Sim, quando vinculada a uma pessoa natural e usada para identificá-la. Por isso exige base legal própria, como consentimento específico e destacado, e não cabe legítimo interesse. Cada caso depende dos fatos."
+  ]
+ ],
+ "070-cap11-ripd-passo-a-passo": [
+  [
+   "Quando é necessário fazer o relatório de impacto à proteção de dados (RIPD)?",
+   "O post lista indicadores de alto risco, como dados sensíveis, larga escala, crianças e adolescentes, perfilamento, monitoramento sistemático, tecnologias novas e transferência internacional. A ANPD também pode exigir o relatório."
+  ],
+  [
+   "Existe um modelo legal único de RIPD?",
+   "Não. A prática segue etapas como descrever o tratamento, identificar a base legal, mapear riscos, definir medidas de mitigação, avaliar o risco residual e documentar e revisar o relatório periodicamente."
+  ]
+ ],
+ "072-cap12-o-que-a-lei-pede-e-o-que-premia-e-fa": [
+  [
+   "O que a LGPD exige ou valoriza em um programa de conformidade?",
+   "Entre outros pontos, a responsabilização e prestação de contas (art. 6º, X), o registro das operações de tratamento (art. 37), o relatório de impacto quando determinado pela ANPD (art. 38), a indicação do encarregado (art. 41), medidas de segurança (art. 46), a comunicação de incidentes relevantes (art. 48) e as regras de boas práticas e governança (art. 50)."
+  ],
+  [
+   "Ter um programa de conformidade documentado ajuda em caso de problema?",
+   "Segundo o post, quem tem um programa documentado, treinado e testado, e consegue exibir o histórico, tende a receber sanções mais brandas e a reduzir o risco de condenação civil. O dever é de resultado e de prova. Cada caso depende dos fatos."
+  ]
+ ],
+ "073-cap12-fase-0-patrocinio-encarregado-e-gove": [
+  [
+   "Por que o patrocínio da direção é importante em um programa de adequação à LGPD?",
+   "O post afirma que, sem apoio da alta direção, o programa não se sustenta. O patrocínio se formaliza em ata ou ato que institui o programa, define o escopo, designa responsáveis e aprova recursos."
+  ],
+  [
+   "Toda empresa precisa ter um encarregado de dados?",
+   "Segundo o post, agentes de pequeno porte podem, em regra, dispensar o encarregado se mantiverem canal de comunicação com o titular, salvo tratamento de alto risco (Resolução CD/ANPD 2/2022). O encarregado pode ser pessoa natural ou jurídica, e a ANPD não exige certificação específica."
+  ]
+ ],
+ "074-cap12-fase-1-mapeamento-de-dados-e-ropa": [
+  [
+   "Como uma organização começa o mapeamento de dados pessoais?",
+   "O post sugere listar processos e áreas, entrevistar os donos dos processos com um roteiro único e inventariar sistemas, planilhas, nuvens, aplicativos e fornecedores. Depois se desenha o fluxo dos dados e se classificam os dados, a criticidade e o volume."
+  ],
+  [
+   "Para que serve a tabela de retenção?",
+   "Ela define, para cada categoria de dado ou documento, o prazo de guarda, o fundamento e o destino, como eliminação ou anonimização. Sem ela, segundo o post, tende-se a guardar tudo para sempre, o que viola a necessidade e aumenta o dano em vazamentos."
+  ]
+ ],
+ "075-cap12-fase-2-bases-legais-riscos-e-relator": [
+  [
+   "O que se faz na fase 2 de um programa de adequação à LGPD?",
+   "Para cada linha do ROPA, escolhe-se uma base legal por finalidade e justifica-se a escolha, aplica-se o teste de legítimo interesse quando for o caso e classifica-se o risco para o titular. Os tratamentos de alto risco são priorizados para o relatório de impacto, e as decisões são registradas."
+  ],
+  [
+   "Em que consiste o teste de legítimo interesse?",
+   "O modelo do post é um balanceamento em etapas: finalidade, necessidade, balanceamento entre a expectativa do titular e o impacto sobre ele, salvaguardas, conclusão e revisão periódica. A documentação serve de prova da prestação de contas."
+  ]
+ ],
+ "076-cap12-contratos-com-operadores-e-fornecedo": [
+  [
+   "Por que o contrato com o operador de dados é importante?",
+   "O operador deve seguir as instruções lícitas do controlador e responde solidariamente se descumprir a lei ou essas instruções. O controlador também responde perante o titular, e o contrato é a ferramenta de controle e de regresso."
+  ],
+  [
+   "Que cláusulas costumam constar nesse contrato?",
+   "O post lista, entre outras, objeto e papéis, instruções do controlador, confidencialidade, segurança, regras para suboperadores, comunicação de incidentes, apoio aos direitos dos titulares, regras de transferência internacional e eliminação dos dados ao fim do contrato."
+  ]
+ ],
+ "077-cap12-fase-3-continuacao-direitos-do-titul": [
+  [
+   "Como deve ser o canal de atendimento ao titular de dados?",
+   "Deve ser gratuito, acessível e divulgado, por exemplo com formulário no site ou e-mail do encarregado. Cada pedido deve ser registrado, com data, tipo, prazo e resposta."
+  ],
+  [
+   "Por que o treinamento dos colaboradores importa na proteção de dados?",
+   "Porque a cultura de proteção de dados é o que evita o incidente mais comum, o erro humano. O post indica treinamentos periódicos e específicos por público, com registro de presença e avaliação como prova de prestação de contas."
+  ]
+ ],
+ "078-cap12-fase-5-monitoramento-auditoria-e-ind": [
+  [
+   "Que indicadores podem ser usados para acompanhar um programa de conformidade em proteção de dados?",
+   "O post sugere, entre outros, o percentual de tratamentos mapeados no ROPA, o percentual de contratos com operadores com cláusula de proteção de dados, os pedidos de titulares atendidos no prazo, o percentual de colaboradores treinados e os relatórios de impacto concluídos para tratamentos de alto risco."
+  ],
+  [
+   "A adequação à LGPD é igual para pequenas e grandes empresas?",
+   "Não. Segundo o post, o agente de pequeno porte pode ter ROPA simplificado e, em regra, pode dispensar o encarregado mantendo um canal, salvo alto risco. A média empresa busca um programa completo com encarregado, comitê e auditoria anual, e a grande empresa, governança formal e equipe dedicada."
+  ]
+ ],
+ "079-cap12-checklist-de-adequacao-40-itens": [
+  [
+   "Como funciona o checklist de adequação à LGPD com 40 itens?",
+   "O checklist reúne perguntas organizadas em blocos, como governança, mapeamento, bases legais, direitos dos titulares, contratos, segurança e incidentes. A orientação é pontuar cada item como sim, parcial ou não e priorizar os \"não\" nos itens de maior risco, como dados sensíveis, crianças e incidentes."
+  ],
+  [
+   "Quais prazos de incidentes o checklist pede que a empresa observe?",
+   "O checklist pergunta se há registro de incidentes por no mínimo cinco anos e se o prazo de três dias úteis para comunicação é conhecido e operacionalizado. Também pergunta se existe um plano de resposta a incidentes aprovado e testado."
+  ]
+ ],
+ "081-cap13-por-que-estudar-o-gdpr-num-livro-de": [
+  [
+   "Por que um estudante brasileiro deve conhecer o GDPR?",
+   "O post dá três razões: a LGPD foi desenhada sob influência do GDPR e adotou arquitetura parecida, o GDPR pode alcançar empresas brasileiras e o fluxo internacional de dados depende de reconhecimento mútuo. Quem entende o GDPR lê melhor a LGPD."
+  ],
+  [
+   "O GDPR vale para uma loja brasileira que vende para a Europa?",
+   "Segundo o post, o GDPR tem aplicação extraterritorial, e uma loja virtual de São Paulo que vende a clientes em Lisboa pode se submeter às duas leis ao mesmo tempo. A situação concreta de cada empresa depende dos fatos."
+  ]
+ ],
+ "082-cap13-ambito-de-aplicacao-onde-cada-lei-al": [
+  [
+   "O GDPR europeu pode alcançar uma empresa brasileira?",
+   "Sim, em certos casos. O art. 3º, n.º 2, alcança quem, mesmo sem sede na União, oferta bens ou serviços a pessoas na Europa ou monitora o comportamento delas, por exemplo com cookies de perfilamento."
+  ],
+  [
+   "O que a LGPD considera dado coletado no Brasil?",
+   "Considera-se coletado no Brasil o dado cujo titular nele se encontrava no momento da coleta (art. 3º, § 1º)."
+  ]
+ ],
+ "083-cap13-principios-e-bases-legais-seis-no-gd": [
+  [
+   "Quantas bases legais existem no GDPR e na LGPD?",
+   "O GDPR (art. 6º) traz seis hipóteses de tratamento lícito, enquanto a LGPD (art. 7º) traz dez. Ambas incluem, por exemplo, consentimento, execução de contrato, obrigação legal e legítimo interesse."
+  ],
+  [
+   "O que significa accountability na proteção de dados?",
+   "É a responsabilização e prestação de contas: não basta cumprir a lei, é preciso poder demonstrar que se cumpre. A ideia está presente tanto no GDPR quanto na LGPD."
+  ]
+ ],
+ "084-cap13-direitos-dos-titulares": [
+  [
+   "Os direitos do titular de dados são parecidos no GDPR e na LGPD?",
+   "Sim, o post afirma que os direitos são parecidos e os alinha em tabela: acesso, retificação, apagamento, portabilidade e revisão de decisões automatizadas, entre outros. No Brasil, o rol principal está no art. 18 da LGPD."
+  ],
+  [
+   "Qual o prazo para responder aos pedidos do titular?",
+   "O GDPR fixa um mês, prorrogável por até dois meses adicionais, conforme a complexidade e o número de pedidos. A LGPD determina atendimento sem custos, nos prazos previstos em regulamento, e fixa 15 dias para a declaração clara e completa de origem e critérios do tratamento."
+  ]
+ ],
+ "085-cap13-deveres-dos-agentes-de-tratamento": [
+  [
+   "O que significa privacy by design no GDPR?",
+   "É a proteção de dados desde a concepção, prevista no art. 25 do GDPR. Consiste em aplicar medidas como a pseudonimização e a minimização desde o desenho do sistema e, por padrão, tratar apenas os dados necessários a cada finalidade."
+  ],
+  [
+   "Qual o prazo para comunicar um incidente de segurança no Brasil e no GDPR?",
+   "O GDPR (art. 33) pede a comunicação sem demora injustificada e, sempre que possível, até 72 horas após o conhecimento. No Brasil, a Resolução CD/ANPD 15/2024 fixa o prazo de três dias úteis, contados do conhecimento de que o incidente afetou dados pessoais."
+  ]
+ ],
+ "086-cap13-responsabilidade-civil-e-sancoes": [
+  [
+   "Qual é a multa máxima da LGPD comparada à do GDPR?",
+   "Pela LGPD (art. 52), a multa simples é de até 2% do faturamento da pessoa jurídica no Brasil no último exercício, limitada a R$ 50.000.000,00 por infração. No GDPR, o teto maior chega a 20 milhões de euros ou 4% do volume de negócios anual mundial, o que for mais elevado."
+  ],
+  [
+   "A LGPD prevê sanções além da multa?",
+   "Sim. O quadro do post lista advertência, multa diária, publicização da infração, bloqueio e eliminação dos dados, suspensão parcial do banco de dados e do exercício da atividade de tratamento por até 6 meses, prorrogável por igual período, e proibição parcial ou total de atividades."
+  ]
+ ],
+ "087-cap13-autoridades-e-cooperacao-o-balcao-un": [
+  [
+   "O que é o balcão único do GDPR?",
+   "É o mecanismo pelo qual, nos tratamentos transfronteiriços, a autoridade do estabelecimento principal do responsável atua como autoridade principal e interlocutor único dele. Cada autoridade continua competente para casos que digam respeito apenas ao seu Estado-Membro."
+  ],
+  [
+   "Quando o GDPR permite enviar dados para países fora da União Europeia?",
+   "O post descreve três degraus: decisão de adequação da Comissão Europeia, garantias adequadas na falta dela, como regras corporativas vinculativas e cláusulas-tipo, e derrogações para situações específicas, como o consentimento explícito."
+  ]
+ ],
+ "088-cap13-os-casos-schrems-e-a-transferencia-p": [
+  [
+   "O que foram os casos Schrems?",
+   "Foram decisões do TJUE que invalidaram acordos usados para transferir dados da União Europeia aos EUA: a do Safe Harbor, em 2015 (Schrems I), e a do Privacy Shield, em 16 de julho de 2020 (Schrems II)."
+  ],
+  [
+   "Por que a decisão de adequação é considerada frágil?",
+   "Porque ela pode ser anulada pelo tribunal, como ocorreu com o Safe Harbor e o Privacy Shield. Por isso, segundo o post, as empresas prudentes mantêm cláusulas-padrão e mapas de transferências atualizados."
+  ]
+ ],
+ "089-cap13-jurisprudencia-e-decisoes-essenciais": [
+  [
+   "O que decidiu o TJUE nos casos Schrems I e Schrems II?",
+   "No caso Schrems I (2015), o tribunal invalidou a decisão de adequação do Safe Harbor. No Schrems II (2020), invalidou a decisão do Privacy Shield e ressaltou a necessidade de recursos efetivos."
+  ],
+  [
+   "O que o post informa sobre a adequação do Brasil e as cláusulas-padrão?",
+   "O post registra a Decisão de Execução (UE) 2026/179, de 26/1/2026, da Comissão Europeia, sobre a adequação do Brasil, e a Resolução CD/ANPD 19/2024, sobre transferência internacional e cláusulas-padrão."
+  ]
+ ],
+ "090-cap14-o-que-e-contrato-eletronico-e-formac": [
+  [
+   "Contrato feito por clique ou aplicativo é válido?",
+   "Em regra, sim. A validade da declaração de vontade não depende de forma especial, salvo quando a lei exigir (CC, art. 107), e a lei não criou um tipo contratual novo para o meio eletrônico."
+  ],
+  [
+   "O que muda quando o contrato é eletrônico?",
+   "O meio digital muda a prova, por meio de registros, logs e assinatura eletrônica, e o momento e o lugar em que o contrato se forma. A teoria geral dos contratos permanece."
+  ]
+ ],
+ "091-cap14-contratos-de-adesao-termos-de-uso-e": [
+  [
+   "O que é um contrato de adesão e os termos de uso se encaixam nele?",
+   "Pelo CDC (art. 54), contrato de adesão é aquele cujas cláusulas foram aprovadas pela autoridade competente ou estabelecidas unilateralmente pelo fornecedor, sem que o consumidor possa discutir ou modificar substancialmente seu conteúdo. O post afirma que boa parte da economia digital se contrata assim, por meio de termos de uso, políticas de privacidade e licenças."
+  ],
+  [
+   "Uma cláusula abusiva em termos de uso vale para o consumidor?",
+   "O CDC prevê que são nulas de pleno direito, por exemplo, as cláusulas que estabeleçam obrigações iníquas ou abusivas ou que coloquem o consumidor em desvantagem exagerada (art. 51). Os contratos também não obrigam o consumidor se ele não teve oportunidade de conhecer o conteúdo ou se foram redigidos de modo a dificultar a compreensão (art. 46). Cada caso depende dos fatos."
+  ]
+ ],
+ "092-cap14-cadastros-de-consumidores-e-cadastro": [
+  [
+   "Por quanto tempo meu nome pode ficar negativado?",
+   "O art. 43, § 1º, do CDC veda informações negativas referentes a período superior a cinco anos, e a Súmula 323 do STJ admite a manutenção da inscrição por no máximo cinco anos. Cada situação concreta depende dos fatos."
+  ],
+  [
+   "O consumidor pode exigir a correção de informações erradas em cadastros?",
+   "Sim. O art. 43, § 3º, do CDC permite exigir correção imediata quando houver inexatidão, e o arquivista deve comunicar a alteração aos destinatários das informações incorretas em cinco dias úteis. A abertura do cadastro também deve ser comunicada por escrito ao consumidor, quando ele não a solicitou."
+  ]
+ ],
+ "093-cap14-lgpd-nas-relacoes-empresariais-e-de": [
+  [
+   "Uma loja virtual que forma cadastro de clientes precisa seguir a LGPD?",
+   "Sim. Segundo o post, o fornecedor que forma cadastro, analisa crédito, faz marketing direcionado ou vende pela internet é controlador de dados pessoais. Para o comércio, importam bases legais como a execução de contrato, o legítimo interesse e a proteção do crédito."
+  ],
+  [
+   "Vazamento de dados gera dano moral automaticamente?",
+   "O post cita decisão da Segunda Turma do STJ de 2023 segundo a qual o vazamento de dados comuns não gera, por si, dano moral presumido, e o titular precisa provar o prejuízo concreto. A lesão em caso de dados sensíveis pode ser mais facilmente reconhecida, mas cada caso depende dos fatos."
+  ]
+ ],
+ "094-cap14-contratos-inteligentes-e-blockchain": [
+  [
+   "O que é um smart contract?",
+   "É um programa que executa prestações automaticamente quando se verificam condições predefinidas no código, em geral registradas em blockchain. Quando a condição depende de um fato externo, a informação chega por um oráculo."
+  ],
+  [
+   "Um contrato inteligente escapa das regras do direito?",
+   "Não. O post explica que ele não é uma categoria jurídica nova, mas um negócio jurídico celebrado ou executado por meio eletrônico, sujeito a requisitos de validade, boa-fé e, no consumo, ao CDC. A imutabilidade técnica não é imutabilidade jurídica."
+  ]
+ ],
+ "095-cap14-mapa-do-capitulo": [
+  [
+   "Quais temas o mapa do capítulo sobre contratos eletrônicos reúne?",
+   "O mapa organiza a formação dos contratos, a paridade entre as partes, o consumo online, os contratos de adesão, os cadastros de consumidores, a LGPD e os smart contracts, indicando os artigos e normas de cada ponto."
+  ],
+  [
+   "Qual a regra de arrependimento citada para compras online?",
+   "O mapa cita o Decreto 7.962/2013 e o art. 49 do CDC, com o prazo de 7 dias, na parte do consumo online. Cada caso depende dos fatos."
+  ]
+ ],
+ "096-cap15-por-que-o-digital-muda-a-concorrenci": [
+  [
+   "Por que as plataformas digitais complicam o direito da concorrência?",
+   "Porque o direito da concorrência foi construído para mercados em que preço, produção e participação de mercado são fáceis de medir. As plataformas têm características que complicam essa lógica, como efeitos de rede, mercados de múltiplos lados, uso de dados, integração de serviços e serviços gratuitos."
+  ],
+  [
+   "Como medir poder de mercado quando o serviço é gratuito?",
+   "Em mercados com preço zero, o preço perde utilidade como medida. O foco passa à qualidade, à privacidade, à inovação e à atenção do usuário."
+  ]
+ ],
+ "097-cap15-a-lei-12-529-2011-instrumentos-tradi": [
+  [
+   "Uma plataforma estrangeira pode ser alcançada pela lei brasileira de defesa da concorrência?",
+   "Sim. A Lei 12.529/2011 se aplica às práticas cometidas no todo ou em parte no território nacional ou que nele produzam ou possam produzir efeitos. Considera-se domiciliada no Brasil a empresa estrangeira que opere ou tenha no País filial, agência, escritório, agente ou representante."
+  ],
+  [
+   "Quando se presume que uma empresa tem posição dominante?",
+   "Segundo o art. 36, § 2º, presume-se posição dominante quando a empresa ou grupo controla 20% ou mais do mercado relevante, percentual que o CADE pode alterar para setores específicos. O post lembra que a conquista de mercado por maior eficiência, em processo natural, não caracteriza o ilícito de dominar mercado."
+  ]
+ ],
+ "098-cap15-o-limite-da-abordagem-tradicional-e": [
+  [
+   "Por que a lei antitruste tradicional tem dificuldade com os mercados digitais?",
+   "O post aponta três problemas: o tempo, pois o processo pode demorar anos e o mercado já se concentrou; a prova, já que é difícil definir mercado relevante em mercados de preço zero e de múltiplos lados; e a estrutura, com empresas que atuam como intermediárias obrigatórias, os gatekeepers."
+  ],
+  [
+   "O que é regulação ex ante no Digital Markets Act europeu?",
+   "É a fixação de regras de conduta antes, para os poucos agentes de maior poder, com fiscalização contínua. O DMA se aplica a serviços essenciais de plataforma de empresas designadas como controladoras de acesso (gatekeepers), com multa de até 10% do volume de negócios anual mundial total, ou até 20% em caso de reincidência."
+  ]
+ ],
+ "100-cap15-a-tramitacao-no-congresso-dezembro-d": [
+  [
+   "O projeto sobre mercados digitais já virou lei?",
+   "Segundo o post, em dezembro de 2026 o projeto havia sido aprovado pelo Congresso e aguardava a sanção presidencial. Enquanto a lei não for sancionada e publicada, não há norma em vigor, e o direito aplicável continua sendo a Lei 12.529/2011 sem as alterações."
+  ],
+  [
+   "Quanto tempo o Presidente tem para sancionar ou vetar um projeto aprovado?",
+   "O post informa que o prazo constitucional é de quinze dias úteis, contados do recebimento. O silêncio equivale à sanção tácita."
+  ]
+ ],
+ "101-cap15-conexoes-com-os-outros-capitulos-do": [
+  [
+   "Como a concorrência digital se liga à LGPD?",
+   "A portabilidade de dados e a interoperabilidade aparecem nos dois campos, e o uso combinado de dados é ponto de contato entre a ANPD e o CADE."
+  ],
+  [
+   "A responsabilidade das plataformas por conteúdo de terceiros é o mesmo tema da concorrência digital?",
+   "Não. O post diz que a responsabilidade das plataformas trata do conteúdo de terceiros, e não da conduta econômica, e que são regimes distintos."
+  ]
+ ],
+ "102-cap16-visao-geral-tres-perguntas-para-qual": [
+  [
+   "Que três perguntas ajudam a analisar a tributação de uma operação digital?",
+   "Primeiro, qual é o objeto: mercadoria, serviço ou bem imaterial. Segundo, quem é o contribuinte e onde ocorre o fato gerador. Terceiro, qual é a norma aplicável."
+  ],
+  [
+   "Qual a diferença entre ISS, ICMS, IBS e CBS?",
+   "O ISS é o imposto municipal sobre serviços e o ICMS é o estadual sobre circulação de mercadorias e alguns serviços. O IBS é o novo tributo de competência compartilhada entre Estados, DF e Municípios, e a CBS é o novo tributo federal; as novas regras entram gradualmente."
+  ]
+ ],
+ "103-cap16-a-reforma-tributaria-do-consumo-ec-1": [
+  [
+   "O que são o IBS e a CBS?",
+   "São os novos tributos sobre o consumo trazidos pela EC 132/2023. O IBS é instituído por lei complementar (art. 156-A), compartilhado entre Estados, Distrito Federal e Municípios e administrado por um Comitê Gestor. A CBS é a contribuição federal prevista no art. 195, V."
+  ],
+  [
+   "O IBS alcança o comércio digital?",
+   "Segundo o post, embora o texto constitucional não use a palavra digital, a referência a bens imateriais, direitos e serviços, inclusive importados, alcança o comércio digital. A cobrança é feita no destino, e as exportações não são tributadas."
+  ]
+ ],
+ "104-cap16-pagamentos-eletronicos-a-base-legal": [
+  [
+   "O que é um arranjo de pagamento e quem é o instituidor?",
+   "Arranjo de pagamento é o conjunto de regras e procedimentos que disciplina a prestação de determinado serviço de pagamento ao público, aceito por mais de um recebedor. O instituidor é a pessoa jurídica responsável pelo arranjo e, quando for o caso, pelo uso da marca associada a ele, como a bandeira de cartão."
+  ],
+  [
+   "Uma instituição de pagamento é a mesma coisa que um banco?",
+   "Não. A Lei 12.865/2013 diz que as instituições de pagamento não podem exercer atividades privativas de instituições financeiras. O post exemplifica que a carteira digital é instituição de pagamento, enquanto o banco é instituição financeira, e o Banco Central regula, autoriza, supervisiona e sanciona."
+  ]
+ ],
+ "105-cap16-pix": [
+  [
+   "O que é o Mecanismo Especial de Devolução (MED) do Pix?",
+   "É um conjunto de regras e procedimentos que viabiliza a devolução de um Pix em caso de fundada suspeita de fraude ou de falha operacional. Segundo o post, ele abrange golpes e roubo de dispositivos, mas não serve para disputas comerciais, como produto que não chegou ou veio com defeito."
+  ],
+  [
+   "Pagar com Pix elimina o direito de arrependimento?",
+   "Não. O post explica que o Pix é meio de pagamento e não elimina o direito de arrependimento do art. 49 do CDC, que impõe devolução imediata e atualizada. A dificuldade prática é o estorno, que no Pix depende de ordem do fornecedor ou do MED, quando houver fraude."
+  ]
+ ],
+ "106-cap16-open-finance-sistema-financeiro-aber": [
+  [
+   "Como funciona o consentimento no Open Finance?",
+   "Segundo o post, o consentimento deve ser livre, informado, prévio e inequívoco, por meio eletrônico, com finalidades específicas e prazo de validade limitado a doze meses. Ele não pode ser obtido por contrato de adesão genérico, e o cliente pode revogá-lo a qualquer tempo."
+  ],
+  [
+   "Quem responde quando o cliente sofre uma fraude digital, como o golpe do falso atendente?",
+   "O post indica que três regimes se cruzam: o CDC, pelo qual o banco responde objetivamente por falha do serviço, a LGPD, quanto à segurança do tratamento, e as regras do Banco Central. A análise de cada caso depende dos fatos."
+  ]
+ ],
+ "107-cap16-jurisprudencia-e-decisoes-essenciais": [
+  [
+   "O que o STF decidiu sobre a tributação de software?",
+   "Nas ADI 5659 e ADI 1945, de fevereiro de 2021, o STF fixou que incide ISS, e não ICMS, sobre o licenciamento ou a cessão de direito de uso de programas de computador, inclusive por download e nuvem."
+  ],
+  [
+   "Há decisões citadas sobre ISS ou ICMS no streaming?",
+   "Segundo o post, não foram lidas em fonte oficial decisões do STF ou do STJ sobre o tema, e o ponto fica registrado na lista de conferência."
+  ]
+ ],
+ "108-cap17-mapa-da-propriedade-intelectual": [
+  [
+   "Quais são os principais ramos da propriedade intelectual?",
+   "O post apresenta o direito de autor, o programa de computador, a propriedade industrial, os nomes de domínio e proteções específicas, como cultivares. Cada um tem sua lei e seu objeto próprio."
+  ],
+  [
+   "O ambiente digital criou um direito novo de propriedade intelectual?",
+   "Não. O post explica que a lei material é a de sempre; o ambiente digital muda a forma de violação, como a cópia em um clique e o compartilhamento em massa, e a prova, como metadados e logs."
+  ]
+ ],
+ "109-cap17-direito-de-autor-lei-9-610-1998": [
+  [
+   "O direito autoral protege ideias?",
+   "Não. A lei protege a forma de expressão, e não a ideia. O art. 8º lista o que não é protegido como direito autoral, como ideias, métodos, nomes e títulos isolados e textos de leis."
+  ],
+  [
+   "É preciso registrar a obra para ter proteção?",
+   "Não. A proteção independe de registro (art. 18), e o registro é facultativo (art. 19). Provas de autoria na internet, como metadados e carimbo do tempo, são úteis como meio de prova, mas não constituem o direito."
+  ]
+ ],
+ "110-cap17-programa-de-computador-lei-9-609-199": [
+  [
+   "Por quanto tempo um programa de computador é protegido e é preciso registrá-lo?",
+   "A Lei 9.609/1998 prevê proteção de cinquenta anos, contados a partir de 1º de janeiro do ano seguinte ao da publicação ou, na falta dela, da criação. A proteção independe de registro, que é opcional."
+  ],
+  [
+   "De quem são os direitos sobre um programa criado por um empregado?",
+   "Salvo estipulação em contrário, os direitos pertencem ao empregador quando o programa foi desenvolvido durante contrato ou vínculo destinado à pesquisa e desenvolvimento, ou em que a atividade do empregado seja prevista ou decorra da natureza dos encargos. Pertencem ao empregado os programas sem relação com o contrato e sem uso de recursos do empregador. Cada caso depende dos fatos."
+  ]
+ ],
+ "111-cap17-crimes-contra-a-propriedade-intelect": [
+  [
+   "Qual é a pena para quem reproduz obras protegidas sem autorização, com intuito de lucro?",
+   "Pelo art. 184, § 1º, do Código Penal, a reprodução total ou parcial de obra intelectual com intuito de lucro direto ou indireto, sem autorização, tem pena de reclusão de 2 a 4 anos e multa. O caput, que trata de violar direitos de autor de forma geral, prevê detenção de 3 meses a 1 ano, ou multa."
+  ],
+  [
+   "O streaming ilegal pode ser crime?",
+   "Segundo o post, o § 3º do art. 184 alcança a internet: a plataforma que oferece obras sob demanda, sem autorização e com intuito de lucro, é a hipótese central do streaming ilegal. A pena prevista é de reclusão de 2 a 4 anos e multa, e a análise de cada caso depende dos fatos."
+  ]
+ ],
+ "112-cap17-plataformas-compartilhamento-e-respo": [
+  [
+   "O art. 19 do Marco Civil vale para violações de direito autoral?",
+   "Segundo o post, o § 2º do art. 19 diz que a aplicação a infrações de direitos autorais depende de previsão legal específica. Por isso, a notificação e retirada praticada pelas plataformas para conteúdo protegido não decorre do art. 19 e segue a legislação autoral."
+  ],
+  [
+   "O que o STF decidiu sobre o art. 19 no Tema 987?",
+   "O post informa que o STF reconheceu a inconstitucionalidade parcial e progressiva do art. 19, e que a tese final preserva o artigo para os crimes contra a honra, sem prejuízo da remoção por notificação extrajudicial. O tratamento específico dos direitos autorais na tese não foi confirmado no capítulo."
+  ]
+ ],
+ "113-cap17-inteligencia-artificial-e-direito-au": [
+  [
+   "Uma obra criada por inteligência artificial tem autor protegido pela lei?",
+   "A Lei 9.610 define autor como pessoa física criadora. Quem exige intervenção humana criativa nega proteção ao conteúdo produzido só pela máquina, e outros admitem proteção quando há contribuição criativa significativa de quem conduz a ferramenta. Não há lei brasileira específica, e o tema segue em aberto."
+  ],
+  [
+   "Quem responde se a IA gerar algo parecido com uma obra protegida?",
+   "Publicar o resultado em material comercial ou oficial é uma utilização que depende de autorização. Segundo o post, quem usa a ferramenta responde pelo uso, e o fornecedor pode responder conforme o caso."
+  ]
+ ],
+ "114-cap17-propriedade-industrial-o-essencial-p": [
+  [
+   "Direito autoral e propriedade industrial exigem registro?",
+   "O direito autoral independe de registro, enquanto a propriedade industrial depende de registro ou de concessão pelo INPI."
+  ],
+  [
+   "Quais são os prazos de proteção citados no post?",
+   "Para o direito autoral patrimonial, 70 anos após a morte do autor, e 50 anos para software. Na propriedade industrial, a patente dura 20 anos (invenção) ou 15 anos (modelo de utilidade) do depósito, e a marca, 10 anos prorrogáveis."
+  ]
+ ],
+ "115-cap18-o-quadro-dos-sinais-e-dos-bens-imate": [
+  [
+   "Qual a diferença entre marca e nome empresarial?",
+   "A marca distingue produtos e serviços e se registra no INPI. O nome empresarial identifica a empresa no comércio e se registra na Junta Comercial, com proteção estadual."
+  ],
+  [
+   "Por que há conflito entre marcas e domínios?",
+   "Porque a marca registrada protege, em regra, apenas no território nacional e na classe em que foi registrada, enquanto o domínio é global na internet. Esse descompasso é a origem do conflito."
+  ]
+ ],
+ "116-cap18-nomes-de-dominio": [
+  [
+   "Ter uma marca registrada garante o direito sobre o domínio na internet?",
+   "Não automaticamente. O nome de domínio não é marca nem nome empresarial, tem natureza de identificador técnico e, por isso, não confere por si direito sobre a marca, e a marca não confere por si direito automático sobre o domínio. Ele pode, porém, funcionar como sinal distintivo quando identifica atividade econômica."
+  ],
+  [
+   "Como se resolve um conflito sobre um domínio .br?",
+   "Há o procedimento administrativo SACI-Adm, regulamentado pelo NIC.br e administrado quanto ao procedimento pelo Centro de Arbitragem e Mediação da OMPI, aplicável a domínios registrados após 1º de outubro de 2010 e em português. Os procedimentos administrativos não impedem a ação judicial, antes ou depois."
+  ]
+ ],
+ "117-cap18-marca-e-links-patrocinados-o-que-o-s": [
+  [
+   "Comprar a marca do concorrente como palavra-chave em anúncios é permitido?",
+   "O STJ entendeu que contratar links patrocinados é lícito, mas deve respeitar a propriedade intelectual. Em regra, há concorrência desleal quando se compra como palavra-chave a marca ou o nome de outro, os dois atuam no mesmo ramo e há risco às funções identificadora e de investimento da marca."
+  ],
+  [
+   "O Marco Civil protege a plataforma de anúncios nos links patrocinados?",
+   "No REsp 2.096.417, a 3ª Turma do STJ entendeu que a limitação de responsabilidade do art. 19 do Marco Civil não se aplica à comercialização de links patrocinados, porque o provedor tem controle ativo das palavras-chave que comercializa. A ordem judicial, nesse caso, não proíbe a venda do termo a todos os anunciantes."
+  ]
+ ],
+ "118-cap18-patentes-e-programas-de-computador": [
+  [
+   "Por quanto tempo vale uma patente?",
+   "Segundo o post, a patente de invenção vigora por 20 anos e a de modelo de utilidade por 15 anos, contados da data do depósito. Para ser patenteável, a invenção precisa ter novidade, atividade inventiva e aplicação industrial."
+  ],
+  [
+   "Software pode ser patenteado?",
+   "O post explica que a lei exclui os programas de computador em si, e que o software é protegido pelo direito autoral. Uma solução técnica que use software pode, em tese, ser protegida se houver efeito técnico e os requisitos estiverem presentes, conforme as diretrizes do INPI."
+  ]
+ ],
+ "119-cap18-segredo-de-empresa-e-concorrencia-de": [
+  [
+   "O que é segredo de empresa e como ele é protegido?",
+   "É a informação confidencial, de valor econômico por ser secreta, que o titular protege com medidas razoáveis, como fórmulas, algoritmos e código-fonte não divulgado. Ao contrário da patente, não há registro: a proteção dura enquanto o sigilo se mantém."
+  ],
+  [
+   "Divulgar informação confidencial depois de sair da empresa pode ser crime?",
+   "O art. 195, XI, da Lei 9.279 trata de divulgar ou usar sem autorização dados confidenciais a que se teve acesso por relação contratual ou empregatícia, mesmo após o término do contrato. A pena é de detenção de três meses a um ano, ou multa."
+  ]
+ ],
+ "120-cap18-jurisprudencia-e-decisoes-essenciais": [
+  [
+   "O uso da marca de outra empresa como palavra-chave em anúncios é permitido?",
+   "Segundo decisão do STJ citada no post (REsp 1.937.989), usar marca alheia como palavra-chave para desviar clientes é concorrência desleal. Cada caso depende dos fatos."
+  ],
+  [
+   "O art. 19 do Marco Civil protege a plataforma que vende links patrocinados?",
+   "O REsp 2.096.417 (STJ, 2024) entendeu que o art. 19 não afasta a responsabilidade do provedor na venda de links patrocinados, com ordem restrita ao uso da marca em favor de concorrente."
+  ]
+ ],
+ "121-cap19-nocoes-para-quem-comeca-e-classifica": [
+  [
+   "O que é um crime cibernético?",
+   "Para o jurista, não é uma categoria da lei, e sim um rótulo prático. O post os classifica em próprios, em que o sistema ou o dado é o objeto da agressão, e impróprios, em que a rede ou o dispositivo é apenas o meio."
+  ],
+  [
+   "Qual a diferença entre registro de conexão e registro de acesso a aplicação?",
+   "O registro de conexão diz quando e por qual endereço IP um terminal se conectou à internet. O registro de acesso a aplicação diz quando um IP usou um serviço, como um site ou um aplicativo."
+  ]
+ ],
+ "122-cap19-tipos-em-destaque-codigo-penal": [
+  [
+   "O que configura o crime de invasão de dispositivo informático?",
+   "Segundo o art. 154-A, é invadir dispositivo informático alheio, conectado ou não à rede, mediante violação indevida de mecanismo de segurança, para obter, adulterar ou destruir dados sem autorização do titular, ou instalar vulnerabilidades para obter vantagem ilícita. A pena é de reclusão de 1 a 4 anos e multa."
+  ],
+  [
+   "Qual a diferença entre furto mediante fraude eletrônica e estelionato por fraude eletrônica?",
+   "No furto, o agente usa a fraude e toma o bem, sem a colaboração viciada da vítima. No estelionato, a vítima, enganada, entrega dados ou valores. O post indica pena de 4 a 10 anos e multa para o furto e de 4 a 8 anos e multa para o estelionato por fraude eletrônica."
+  ]
+ ],
+ "123-cap19-exploracao-sexual-infantojuvenil-no": [
+  [
+   "O que mudou com a Lei 15.487/2026 sobre crimes de exploração sexual infantojuvenil?",
+   "A lei reescreveu os arts. 240 a 241-E do ECA e adotou a expressão \"conteúdo de violência sexual contra criança ou adolescente\", no lugar de \"pornografia infantil\". Ela também alterou o Código Penal, o CPP, a Lei de Crimes Hediondos e a Lei de Organizações Criminosas."
+  ],
+  [
+   "Conteúdo gerado por inteligência artificial também entra nesses crimes?",
+   "Sim, segundo o post. O art. 241-C trata de simular participação de criança ou adolescente por montagem ou manipulação, inclusive com inteligência artificial, e o art. 241-E define o conteúdo como material real ou fictício, inclusive gerado por IA."
+  ]
+ ],
+ "124-cap19-dados-registros-e-reserva-de-jurisdi": [
+  [
+   "Quanto tempo os provedores guardam registros de conexão e de acesso a aplicações?",
+   "Segundo o post, o administrador de sistema autônomo guarda os registros de conexão por 1 ano, e o provedor de aplicações empresarial guarda os registros de acesso por 6 meses. O acesso a esses registros só ocorre por ordem judicial."
+  ],
+  [
+   "A polícia pode acessar dados cadastrais sem ordem judicial?",
+   "O post indica que em investigação de organização criminosa o delegado e o Ministério Público acessam sem ordem judicial apenas os dados cadastrais, como qualificação, filiação e endereço. Quanto mais íntimo o dado, maior a exigência de controle judicial."
+  ]
+ ],
+ "125-cap19-competencia-nos-crimes-ciberneticos": [
+  [
+   "Onde corre o processo de estelionato por transferência ou depósito?",
+   "Nesses casos o foro é o do domicílio da vítima e, havendo várias vítimas, firma-se pela prevenção (CPP, art. 70, § 4º). É regra de foro, e não de justiça: não desloca a causa para a Justiça Federal."
+  ],
+  [
+   "Todo crime praticado pela internet é julgado pela Justiça Federal?",
+   "Não. O post esclarece que a mera circunstância de o crime ser praticado pela internet não basta para atrair a competência federal. No caso do Tema 393 do STF, exige-se que o material seja acessível transnacionalmente."
+  ]
+ ],
+ "126-cap19-celular-apreendido-tema-977-do-stf-e": [
+  [
+   "A polícia pode acessar os dados de um celular apreendido com o suspeito?",
+   "Segundo a tese do STF no Tema 977, o acesso aos dados exige consentimento expresso e livre do titular ou prévia decisão judicial fundamentada, que demonstre proporcionalidade e delimite o alcance. A mera apreensão do aparelho, porém, não depende de reserva de jurisdição."
+  ],
+  [
+   "Acessar a dark web é crime?",
+   "Segundo o post, acessar não é crime por si só; ilícitas são as condutas ali praticadas. A dark web é a parcela da rede acessível apenas por redes sobrepostas que anonimizam origem e destino."
+  ]
+ ],
+ "127-cap20-por-que-cooperar-nocoes-para-quem-co": [
+  [
+   "Por que a polícia brasileira precisa de cooperação internacional em crimes na internet?",
+   "Porque ela não pode, por si, executar ordem em solo estrangeiro, já que o poder de investigação é territorial. Isso dificulta obter dados em poder de empresas estrangeiras, agir com rapidez, pois registros são apagados por rotina, e garantir a validade da prova colhida no exterior."
+  ],
+  [
+   "O que é a Convenção de Budapeste?",
+   "É a Convenção sobre o Crime Cibernético, firmada em 23 de novembro de 2001 no âmbito do Conselho da Europa e aberta à adesão de outros Estados. No Brasil, foi promulgada pelo Decreto 11.491, de 12 de abril de 2023."
+  ]
+ ],
+ "128-cap20-canais-de-cooperacao-quadro-comparat": [
+  [
+   "Como as autoridades brasileiras obtêm provas ou dados que estão no exterior?",
+   "Por vários canais de cooperação, como a carta rogatória, o auxílio direto, acordos de assistência mútua (como o acordo com os Estados Unidos), a Convenção de Budapeste e a requisição direta ao provedor com base no art. 11 do Marco Civil, validada pelo STF na ADC 51."
+  ],
+  [
+   "Qual a diferença entre carta rogatória e auxílio direto?",
+   "A carta rogatória é um pedido de um juiz a juiz estrangeiro, usado para atos que exigem decisão judicial no exterior, e é lenta. O auxílio direto é feito entre autoridades centrais ou órgãos competentes, sem juízo de delibação no Estado requerido, e é usado em grande parte das medidas probatórias."
+  ]
+ ],
+ "129-cap20-marco-civil-art-11-e-a-adc-51": [
+  [
+   "A lei brasileira se aplica a empresas estrangeiras que atuam no Brasil?",
+   "Sim. O art. 11 do Marco Civil determina o respeito à legislação brasileira quando ao menos um ato de coleta, armazenamento, guarda ou tratamento ocorre em território nacional. O § 2º estende a regra à pessoa jurídica sediada no exterior que ofereça serviço ao público brasileiro ou cujo grupo econômico tenha estabelecimento no Brasil."
+  ],
+  [
+   "Uma empresa com sede no exterior pode recusar ordem judicial brasileira alegando que os dados estão fora do país?",
+   "Segundo o post, não. Na ADC 51, o Plenário do STF decidiu que as autoridades nacionais podem requisitar dados diretamente a provedores no exterior nas hipóteses do Marco Civil, e o MLAT segue disponível, mas não é via obrigatória."
+  ]
+ ],
+ "130-cap20-competencia-no-crime-cibernetico-tra": [
+  [
+   "Todo crime cometido pela internet é julgado pela Justiça Federal?",
+   "Não. O post esclarece que a mera utilização da internet não atrai a competência federal. Ela depende, por exemplo, de lesão a bens ou interesses da União ou de internacionalidade entre conduta e resultado prevista em tratado."
+  ],
+  [
+   "Uma fraude contra um banco privado vai para qual Justiça?",
+   "Segundo o quadro do post, a fraude contra banco privado, com vítima no Brasil, tende a ser da Justiça estadual, com foro do domicílio da vítima nos estelionatos por transferência. Se a fraude lesa a Caixa Econômica Federal ou o INSS, a competência é da Justiça Federal."
+  ]
+ ],
+ "131-cap20-prova-obtida-no-exterior-validade-e": [
+  [
+   "Uma prova obtida no exterior vale no processo brasileiro?",
+   "Documentos recebidos por auxílio direto ou MLAT chegam certificados pela autoridade central e são admitidos como prova documental, sujeitos ao contraditório. A prova digital deve vir com informações de integridade para se submeter à cadeia de custódia."
+  ],
+  [
+   "Por que pedir a preservação rápida dos dados antes do pedido formal?",
+   "Porque, segundo o post, sem a preservação o MLAT chega tarde. A preservação pode ser solicitada pela rede 24/7 ou por requisição ao provedor com atuação no País."
+  ]
+ ],
+ "132-cap21-conceitos-para-quem-comeca": [
+  [
+   "Quais são os atributos protegidos pela segurança da informação?",
+   "Confidencialidade (só quem está autorizado acessa), integridade (dados não são alterados indevidamente) e disponibilidade (sistemas e dados acessíveis quando necessários). Costuma-se acrescentar autenticidade e irretratabilidade."
+  ],
+  [
+   "O que é ransomware e o que é phishing?",
+   "Ransomware é um malware que criptografa os arquivos da vítima e exige pagamento para devolver a chave. Phishing é uma mensagem falsa que induz o usuário a entregar senha, dados ou clicar em arquivo malicioso."
+  ]
+ ],
+ "133-cap21-normas-tecnicas-e-a-lei": [
+  [
+   "Uma norma técnica como a ISO 27001 é lei?",
+   "Não. Ela serve como parâmetro de boas práticas e prova de diligência, mas a certificação não imuniza o agente, pois o dever de segurança vem do art. 46 da LGPD."
+  ],
+  [
+   "O que a LGPD exige em segurança da informação?",
+   "O art. 46 manda os agentes de tratamento adotarem medidas técnicas e administrativas aptas a proteger os dados pessoais, desde a concepção do produto ou serviço. O art. 48 exige que o controlador comunique à ANPD e ao titular o incidente que possa acarretar risco ou dano relevante."
+  ]
+ ],
+ "134-cap21-regulamento-de-comunicacao-de-incide": [
+  [
+   "Em quanto tempo um incidente de segurança com dados pessoais deve ser comunicado?",
+   "A Resolução CD/ANPD 15/2024 fixa o prazo de três dias úteis para comunicar a ANPD e também os titulares, contados do momento em que o controlador toma conhecimento de que o incidente afetou dados pessoais. A comunicação pode ser complementada, de forma fundamentada, em vinte dias úteis."
+  ],
+  [
+   "Todo incidente precisa ser comunicado?",
+   "Não. Segundo o post, só os incidentes que possam acarretar risco ou dano relevante exigem comunicação, como os que envolvem dados sensíveis, de crianças e adolescentes, financeiros ou grande volume. Mesmo os não comunicados devem ser registrados internamente, com análise de risco."
+  ]
+ ],
+ "135-cap21-resposta-a-incidentes-passo-a-passo": [
+  [
+   "Quais são as fases da resposta a um incidente de segurança?",
+   "O post apresenta uma versão didática com preparação, detecção e análise, contenção, erradicação e recuperação, comunicação e lições aprendidas. Nela, é importante preservar evidências, como cópias forenses, logs e hash, porque o incidente será também prova."
+  ],
+  [
+   "Pagar o resgate de um ataque de ransomware resolve a situação perante a LGPD?",
+   "Não. O post diz que a LGPD não proíbe nem autoriza o pagamento, e que o pagamento não elimina o incidente nem a obrigação de comunicar. Nenhum prazo de comunicação é suspenso por negociação com os criminosos."
+  ]
+ ],
+ "136-cap21-politica-nacional-de-ciberseguranca": [
+  [
+   "O que é a Política Nacional de Cibersegurança?",
+   "É uma política instituída pelo Decreto 11.856, de 26 de dezembro de 2023, que também criou o Comitê Nacional de Cibersegurança. Seus objetivos incluem garantir a integridade e a confidencialidade de dados e sistemas, proteger crianças, adolescentes e idosos e combater crimes cibernéticos."
+  ],
+  [
+   "A política cria obrigações diretas para as empresas privadas?",
+   "Não. O post explica que se trata de política de governo, que orienta a administração federal e a coordenação, e não cria deveres diretos para empresas privadas com sanção própria. Os deveres de segurança do setor privado vêm da LGPD, de normas setoriais e de contratos."
+  ]
+ ],
+ "137-cap21-sancoes-e-responsabilizacao-e-gestao": [
+  [
+   "Quais sanções a ANPD pode aplicar com base no art. 52 da LGPD?",
+   "Entre elas estão a advertência com prazo para medidas corretivas, a multa simples de até 2% do faturamento limitada a R$ 50 milhões por infração, a multa diária, a publicização da infração e o bloqueio ou eliminação dos dados."
+  ],
+  [
+   "Além da via administrativa, há outras formas de responsabilização?",
+   "Sim. O post menciona a responsabilidade civil, com reparação de danos individuais e coletivos, e, conforme o caso, a penal. Cada caso depende dos fatos."
+  ]
+ ],
+ "138-cap22-contexto-e-para-quem-comeca": [
+  [
+   "O ECA Digital substitui o Estatuto da Criança e do Adolescente?",
+   "Não. Segundo o post, ele complementa o Estatuto para o ambiente digital, impondo obrigações específicas a quem desenvolve, oferece ou distribui produtos e serviços de tecnologia."
+  ],
+  [
+   "Desde quando o ECA Digital está em vigor?",
+   "A Lei 15.352/2026 incluiu o art. 41-A, fixando a vigência em 17 de março de 2026. Fatos anteriores a essa data não são alcançados pelas obrigações."
+  ]
+ ],
+ "139-cap22-ambito-de-aplicacao-arts-1o-e-2o": [
+  [
+   "Um serviço digital que se declara para adultos escapa do ECA Digital?",
+   "Não necessariamente. O post explica que, se o serviço é facilmente acessível e provável de ser usado por menores, as obrigações incidem, pois os critérios de acesso provável são a probabilidade de uso, a facilidade de acesso e o risco significativo para a criança ou o adolescente."
+  ],
+  [
+   "A lei vale para empresas estrangeiras?",
+   "Sim. Segundo o post, a lei vale independentemente da localização do fornecedor."
+  ]
+ ],
+ "140-cap22-principios-e-deveres-gerais-arts-3o": [
+  [
+   "Quais são os princípios do ECA Digital?",
+   "O art. 3º traz a proteção prioritária, o melhor interesse da criança e do adolescente e o nível elevado de privacidade, proteção de dados e segurança. O art. 4º traz nove fundamentos, entre eles a proteção integral, a prevalência absoluta do interesse da criança e a proteção contra exploração comercial."
+  ],
+  [
+   "O que significa privacidade por padrão nos serviços para crianças e adolescentes?",
+   "Significa que a configuração padrão deve ser a mais protetiva quanto à privacidade. Se houver configuração menos protetiva, o fornecedor deve informar de modo claro (art. 7º, § 1º)."
+  ]
+ ],
+ "141-cap22-idade-verificacao-afericao-e-consent": [
+  [
+   "Basta o usuário declarar que é maior de idade para acessar conteúdo impróprio para menores?",
+   "Não. Segundo o art. 9º, § 1º, os serviços com conteúdo impróprio para menores devem adotar mecanismos confiáveis de verificação de idade a cada acesso, vedada a autodeclaração. Provedores de conteúdo pornográfico devem ainda impedir a criação de contas por menores."
+  ],
+  [
+   "Qual o papel das lojas de aplicativos e dos sistemas operacionais na verificação de idade?",
+   "Pelo art. 12, eles devem aferir a faixa etária do usuário e fornecer o sinal de idade aos aplicativos por uma API segura, com minimização de dados. O download por menores fica condicionado ao consentimento parental, e todos os agentes da cadeia respondem solidariamente pela proteção integral."
+  ]
+ ],
+ "142-cap22-informacao-e-supervisao-parental-art": [
+  [
+   "Que ferramentas de supervisão os pais devem ter nos produtos digitais para crianças?",
+   "Segundo o post, devem existir ferramentas de supervisão parental acessíveis e informadas, com aviso visível quando ativas, e funções para limitar e monitorar o tempo de uso. Os pais também podem gerenciar configurações de privacidade e restringir compras."
+  ],
+  [
+   "O ECA Digital proíbe adolescentes de ter perfil em redes sociais?",
+   "Não. O post esclarece que a lei não proíbe o perfil, mas exige que contas de usuários de até 16 anos sejam vinculadas a um responsável e que haja proteção reforçada."
+  ]
+ ],
+ "143-cap22-violacoes-graves-notificacao-remocao": [
+  [
+   "O fornecedor precisa de ordem judicial para remover conteúdo que viole direitos de crianças e adolescentes?",
+   "Não. Pelo art. 29, o fornecedor deve retirar o conteúdo assim que comunicado pela vítima, seus representantes, pelo Ministério Público ou por entidades de defesa, independentemente de ordem judicial. A notificação deve identificar tecnicamente o conteúdo e o autor, sendo vedada a denúncia anônima."
+  ],
+  [
+   "Quem teve o conteúdo retirado tem algum direito?",
+   "Sim. Pelo art. 30, o usuário tem direito a ser notificado da retirada, a saber o motivo e se a análise foi humana ou automatizada, e a recorrer, com acesso fácil ao recurso e prazos definidos."
+  ]
+ ],
+ "144-cap22-autoridade-modulacao-e-fiscalizacao": [
+  [
+   "Quem fiscaliza o cumprimento do ECA Digital?",
+   "O art. 34 atribui a fiscalização a uma autoridade administrativa autônoma, e o Decreto 12.622/2025 designou a ANPD para essa função. A ANPD é autarquia de natureza especial vinculada ao Ministério da Justiça e Segurança Pública."
+  ],
+  [
+   "Existem limites para a regulamentação do ECA Digital?",
+   "Sim. O art. 34, § 1º, veda regulamentação que autorize vigilância massiva, genérica ou indiscriminada, e o § 2º manda adotar abordagem responsiva, com tratamento proporcional ao risco e ao modelo de negócio."
+  ]
+ ],
+ "145-cap22-sancoes-art-35-e-destinacao-das-mult": [
+  [
+   "Quais são as sanções previstas no ECA Digital?",
+   "Advertência, com prazo de até 30 dias para medidas corretivas, multa simples, suspensão temporária das atividades e proibição do exercício das atividades. As duas últimas são aplicadas pelo Poder Judiciário."
+  ],
+  [
+   "Qual o valor máximo da multa?",
+   "A multa simples pode chegar a 10% do faturamento do grupo econômico no Brasil no último exercício, com teto de R$ 50 milhões por infração. Para quem não tem faturamento, vai de R$ 10,00 a R$ 1.000,00 por usuário cadastrado. Os valores das multas vão ao Fundo Nacional para a Criança e o Adolescente por cinco anos."
+  ]
+ ],
+ "146-cap23-para-quem-comeca-o-que-e-ia-e-concei": [
+  [
+   "Qual a diferença entre um algoritmo comum e o aprendizado de máquina?",
+   "Algoritmos determinísticos seguem regras escritas por humanos, com resultado previsível e explicável. No aprendizado de máquina o sistema aprende padrões a partir de dados de treinamento e produz resultados probabilísticos, e muitas vezes o caminho até o resultado é opaco, o que gera o problema da caixa-preta."
+  ],
+  [
+   "O que são alucinações da inteligência artificial generativa?",
+   "São textos fluentes e plausíveis, mas falsos, como jurisprudência inexistente. Segundo o post, isso ocorre porque o modelo compõe a continuação mais provável, e a saída é a mais provável segundo o aprendizado, não uma verdade conferida."
+  ]
+ ],
+ "147-cap23-os-problemas-da-ia-vies-transparenci": [
+  [
+   "Quem responde quando um sistema de inteligência artificial toma uma decisão errada?",
+   "Segundo o post, a decisão é de quem emprega o sistema, e não \"da máquina\": não existe responsabilidade da IA, e sim de pessoas naturais e jurídicas, como desenvolvedor, fornecedor, operador e usuário profissional, conforme o regime aplicável."
+  ],
+  [
+   "Como a IA pode reproduzir discriminação?",
+   "O sistema pode reproduzir discriminações presentes nos dados, inclusive por variáveis indiretas (proxies), como CEP ou nome. Um modelo de crédito treinado com dados históricos de exclusão tende a excluir de novo."
+  ]
+ ],
+ "148-cap23-responsabilidade-e-prova": [
+  [
+   "Quem responde por uma decisão judicial apoiada em inteligência artificial?",
+   "Segundo o post, no Judiciário o magistrado responde pela decisão, e o tribunal desenvolvedor ou contratante responde pela avaliação de risco, pela governança e pelas medidas corretivas. O uso em desacordo com a resolução tem consequências disciplinares."
+  ],
+  [
+   "Por que a explicabilidade importa quando a IA é usada em decisões?",
+   "Porque, sem explicabilidade e possibilidade de contestação, o jurisdicionado não consegue impugnar o resultado, e a motivação da decisão fica comprometida. O post acrescenta que o juiz pode determinar a exibição de informações sobre o sistema, sob segredo, quando o segredo empresarial for oposto."
+  ]
+ ],
+ "151-cap24-direito-a-explicacao-e-a-revisao-lgp": [
+  [
+   "O que o art. 20 da LGPD garante ao titular?",
+   "Garante o direito à revisão de decisões tomadas unicamente com base em tratamento automatizado e o direito a informações claras e adequadas sobre os critérios e procedimentos, resguardados os segredos comercial e industrial."
+  ],
+  [
+   "Tenho direito a conhecer o código-fonte do algoritmo que decidiu sobre mim?",
+   "Não. Segundo o post, há direito a informações sobre critérios e procedimentos, e não ao código-fonte. Se a informação for negada com base no segredo empresarial, a ANPD pode auditar."
+  ]
+ ],
+ "152-cap24-deepfakes-conceito-e-quadro-juridico": [
+  [
+   "O que é deepfake?",
+   "É conteúdo sintético, como imagem, voz ou vídeo, gerado ou alterado por IA para parecer real, em regra reproduzindo a imagem ou a voz de uma pessoa. Há usos legítimos, como arte e sátira, mas também riscos como fraude e difamação."
+  ],
+  [
+   "Que normas brasileiras podem se aplicar a deepfakes?",
+   "Dependendo do contexto, o post cita o ECA (arts. 241-C e 241-E), o Código Penal (art. 218-C e art. 171, § 2º-A), o Código Civil, a LGPD e, nas eleições, a Resolução TSE 23.610/2019. Cada caso depende dos fatos."
+  ]
+ ],
+ "155-cap25-para-quem-comeca-identidade-autentic": [
+  [
+   "Qual a diferença entre identificação e autenticação?",
+   "Identificação é dizer quem se é, como informar CPF, nome ou e-mail. Autenticação é provar que se é quem se diz ser, por algo que a pessoa sabe (senha), tem (token ou celular) ou é (biometria)."
+  ],
+  [
+   "Um simples clique em li e aceito vale como assinatura eletrônica?",
+   "O post diz que esse tipo de assinatura tem confiança baixa, mas que o Direito não proíbe seu uso: apenas calibra em que situações cada nível é aceito. Um contrato assinado com certificado emitido na cadeia oficial tem confiança alta."
+  ]
+ ],
+ "156-cap25-a-lei-14-063-2020-objeto-e-ambito": [
+  [
+   "A Lei 14.063/2020 regula todas as assinaturas eletrônicas?",
+   "Não. O post explica que ela não é o código geral das assinaturas eletrônicas: trata do uso de assinaturas em interações com entes públicos, em atos de pessoas jurídicas e em questões de saúde, além das licenças de software desenvolvido por entes públicos."
+  ],
+  [
+   "Em que situações o capítulo das assinaturas da lei não se aplica?",
+   "O art. 2º, parágrafo único, exclui os processos judiciais, a interação entre pessoas naturais ou entre pessoas jurídicas de direito privado, as interações em que o anonimato é permitido ou a identificação é dispensada, os sistemas de ouvidoria e os programas de proteção a vítimas e testemunhas ameaçadas."
+  ]
+ ],
+ "157-cap25-conceitos-do-art-3o-e-os-tres-tipos": [
+  [
+   "Quais são os três tipos de assinatura eletrônica da Lei 14.063/2020?",
+   "O art. 4º classifica as assinaturas em simples, avançada e qualificada, conforme o nível de confiança sobre a identidade e a manifestação de vontade do titular. A simples tem confiança menor, a avançada é intermediária e a qualificada, que usa certificado digital ICP-Brasil, é a de maior confiança."
+  ],
+  [
+   "A assinatura eletrônica avançada exige certificado ICP-Brasil?",
+   "Não. O post destaca que a avançada pode usar certificados não emitidos pela ICP-Brasil ou outros meios de comprovação de autoria e integridade, desde que admitidos pelas partes. Ela é associada ao signatário de modo unívoco, usa dados sob seu controle exclusivo e torna detectável qualquer alteração posterior."
+  ]
+ ],
+ "158-cap25-nivel-minimo-exigido-nas-interacoes": [
+  [
+   "Quais são os níveis de assinatura eletrônica nas interações com o poder público?",
+   "O post apresenta três níveis: simples, para interações de menor impacto sem informações sigilosas, avançada, que inclui, por exemplo, o registro de atos perante as juntas comerciais, e qualificada, admitida em qualquer interação eletrônica com ente público. Quanto maior o impacto e o sigilo do ato, maior o nível."
+  ],
+  [
+   "Quando a assinatura qualificada é obrigatória?",
+   "Segundo o post, ela é obrigatória, entre outros casos, para atos de chefes de Poder e Ministros de Estado, notas fiscais eletrônicas e atos de transferência e registro de bens imóveis. Para notas fiscais, é facultativa para pessoas físicas e MEI."
+  ]
+ ],
+ "159-cap25-outras-regras-da-lei-14-063-2020": [
+  [
+   "Uma ata de assembleia assinada eletronicamente é aceita pelo poder público?",
+   "Sim. O art. 8º determina que as assinaturas qualificadas em atas de assembleias, convenções e reuniões das pessoas jurídicas de direito privado do art. 44 do Código Civil sejam aceitas pelas pessoas jurídicas de direito público e pela administração pública direta e indireta dos três Poderes."
+  ],
+  [
+   "Receitas médicas eletrônicas exigem que tipo de assinatura?",
+   "As receitas de medicamentos sujeitos a controle especial e os atestados médicos em meio eletrônico, previstos em ato do Ministério da Saúde, só são válidos com assinatura qualificada do profissional de saúde (art. 13). Os demais documentos valem com assinatura avançada ou qualificada (art. 14)."
+  ]
+ ],
+ "160-cap25-icp-brasil-e-mp-2-200-2-2001": [
+  [
+   "Para que serve a ICP-Brasil?",
+   "Foi instituída pela MP 2.200-2/2001 para garantir a autenticidade, a integridade e a validade jurídica de documentos em forma eletrônica. Sua estrutura inclui a AC Raiz, as Autoridades Certificadoras e as Autoridades de Registro."
+  ],
+  [
+   "Quem é responsável pela chave privada de assinatura?",
+   "A chave privada fica sob exclusivo controle, uso e conhecimento do titular. Perder o controle dela, como emprestar o token e a senha a um funcionário, é matéria de responsabilidade do titular."
+  ]
+ ],
+ "161-cap25-identidade-digital-e-autenticacao-do": [
+  [
+   "O que é o gov.br?",
+   "É a plataforma de autenticação e de acesso a serviços públicos do Executivo federal. O Decreto 12.069/2024 a reconhece como infraestrutura pública digital de identificação civil e prevê a identificação única nacional, associada à Carteira de Identidade Nacional."
+  ],
+  [
+   "Por que a biometria exige cuidado especial?",
+   "Porque o dado biométrico é dado pessoal sensível e, ao contrário da senha, não se troca em caso de vazamento. Por isso a Lei 14.063 exige que haja forma de revogar ou cancelar o meio utilizado, e a segurança deve ser reforçada desde a concepção."
+  ]
+ ],
+ "162-cap25-documento-eletronico-e-prova": [
+  [
+   "Um contrato feito por meio eletrônico é válido?",
+   "Segundo o art. 107 do Código Civil, a validade da declaração de vontade não depende de forma especial, salvo quando a lei expressamente exigir. O post indica que essa é a base da liberdade de contratar por meio eletrônico."
+  ],
+  [
+   "O registro em blockchain prova que o conteúdo é verdadeiro?",
+   "Não. O blockchain garante integridade e anterioridade, isto é, que o conteúdo existia naquele momento e não foi alterado, mas não garante que seja verdadeiro nem que tenha sido inserido por quem se diz autor. É meio de prova atípico, com valoração livre e motivada pelo juiz."
+  ]
+ ],
+ "163-cap25-mapa-do-capitulo-e-jurisprudencia-e": [
+  [
+   "Uma assinatura eletrônica feita fora da ICP-Brasil tem validade?",
+   "Segundo o post, a assinatura fora da ICP-Brasil vale, mas a parte que a invoca assume o risco de ter de provar autoria e integridade se houver impugnação. Os tribunais aplicam, caso a caso, o art. 10, § 2º, da MP 2.200-2/2001 para admitir assinaturas em plataformas privadas."
+  ],
+  [
+   "Existe súmula vinculante sobre assinatura eletrônica?",
+   "O post afirma que, neste tema, o núcleo é legal e que não há súmula vinculante nem tema de repercussão geral que o capítulo possa citar com segurança. Os níveis de assinatura exigidos pelos Poderes são fixados por atos administrativos próprios e devem ser consultados em cada caso."
+  ]
+ ],
+ "164-cap26-para-quem-comeca-conceitos-tecnicos": [
+  [
+   "O que é blockchain, em linguagem simples?",
+   "É um livro-razão digital compartilhado, mantido por várias máquinas, em que as transações são agrupadas em blocos. Cada bloco carrega o hash do anterior, de modo que alterar um bloco antigo obrigaria a refazer todos os seguintes."
+  ],
+  [
+   "Um contrato inteligente é um novo tipo de contrato?",
+   "Não. Segundo o post, o contrato inteligente é um programa que executa automaticamente cláusulas quando condições são cumpridas, mas juridicamente aplicam-se as regras gerais de contratos e, havendo consumo, o CDC."
+  ]
+ ],
+ "166-cap26-ambito-da-lei-e-a-fronteira-com-a-cv": [
+  [
+   "A Lei 14.478/2022 vale para todo token e criptoativo?",
+   "Não. A lei não se aplica aos ativos representativos de valores mobiliários sujeitos à Lei 6.385/1976 e não altera a competência da CVM."
+  ],
+  [
+   "Como saber se um token é valor mobiliário?",
+   "O Parecer de Orientação CVM 40 orienta que a análise é caso a caso, pela substância (função econômica) e não pelo rótulo. Segundo o post, uma criptomoeda pura, usada como meio de pagamento ou reserva de valor, em regra não é valor mobiliário."
+  ]
+ ],
+ "167-cap26-a-prestadora-de-servicos-de-ativos-v": [
+  [
+   "O que é uma prestadora de serviços de ativos virtuais?",
+   "É a pessoa jurídica que executa, em nome de terceiros, ao menos um serviço como troca de ativos virtuais por moeda ou entre si, transferência, custódia ou administração de ativos virtuais."
+  ],
+  [
+   "Essas empresas precisam de autorização para funcionar?",
+   "Sim. Pelo art. 2º, só funcionam no País mediante prévia autorização de órgão ou entidade da Administração Pública federal. As prestadoras em atividade têm prazo de adequação definido pelo regulador, não inferior a seis meses."
+  ]
+ ],
+ "168-cap26-o-regulador-decreto-11-563-2023-e-no": [
+  [
+   "Quem regula os serviços de ativos virtuais no Brasil?",
+   "O Decreto 11.563/2023 atribuiu ao Banco Central regular a prestação desses serviços e regular, autorizar e supervisionar as prestadoras. As competências da CVM ficam preservadas."
+  ],
+  [
+   "O que o Banco Central publicou em novembro de 2025 sobre o tema?",
+   "Três resoluções, de números 519, 520 e 521, que segundo o comunicado oficial entraram em vigor em 2 de fevereiro de 2026. Elas tratam dos serviços de ativos virtuais e das sociedades prestadoras, das regras de autorização de funcionamento e das operações de câmbio com ativos virtuais."
+  ]
+ ],
+ "169-cap26-consequencias-penais-e-de-prevencao": [
+  [
+   "O que a Lei 14.478 criou de novo no Código Penal sobre ativos virtuais?",
+   "Criou o art. 171-A, que pune organizar, gerir, ofertar ou distribuir carteiras ou intermediar operações com ativos virtuais, valores mobiliários ou outros ativos financeiros, com o fim de obter vantagem ilícita, em prejuízo alheio, induzindo ou mantendo alguém em erro por meio fraudulento. A pena é de reclusão de 4 a 8 anos e multa."
+  ],
+  [
+   "Possuir criptoativos já é crime pelo art. 171-A?",
+   "Não. O post esclarece que o crime é de fraude na intermediação ou gestão, e não simples posse de criptoativo, e exige o fim de vantagem ilícita, o prejuízo alheio e o erro induzido ou mantido por meio fraudulento. Cada caso depende dos fatos."
+  ]
+ ],
+ "171-cap26-apreensao-custodia-e-liquidacao-de-a": [
+  [
+   "Basta apreender o celular para apreender criptomoedas do investigado?",
+   "Não. O post explica que apreender o celular ou a \"carteira fria\" sem transferir o ativo não garante a apreensão efetiva, pois quem tiver a frase de recuperação pode movimentar os fundos de outro dispositivo. Quando as chaves estão fora de prestadora, é preciso transferir imediatamente o ativo para endereço controlado pelo Estado, sempre por determinação judicial."
+  ],
+  [
+   "Criptoativos podem ser penhorados para pagar dívidas?",
+   "Segundo o post, os criptoativos são bens com valor econômico e integram o patrimônio do devedor, respondendo, em regra, pelas suas dívidas. A efetividade depende da cooperação das exchanges, por ofício, ou do acesso às chaves privadas."
+  ]
+ ],
+ "172-cap26-mapa-do-capitulo-e-jurisprudencia-e": [
+  [
+   "Um criptoativo é sempre um valor mobiliário?",
+   "Não. De acordo com o Parecer de Orientação CVM 40, citado no post, o enquadramento de criptoativos como valor mobiliário se faz caso a caso, pela substância. A oferta pública de criptoativos que sejam valores mobiliários depende de registro prévio."
+  ],
+  [
+   "Que lei trata das prestadoras de serviços de ativos virtuais?",
+   "O post indica a Lei 14.478/2022, que trata do ativo virtual e da prestadora de serviços, pessoa jurídica que atua em nome de terceiros e depende de autorização prévia. O Banco Central é o regulador, nos termos do Decreto 11.563/2023, com a ressalva da CVM."
+  ]
+ ],
+ "173-cap27-metaverso": [
+  [
+   "O que é o metaverso?",
+   "É um termo guarda-chuva para ambientes digitais imersivos, persistentes e interativos, em que pessoas, representadas por avatares, convivem, trabalham, jogam, consomem e celebram negócios."
+  ],
+  [
+   "Existe uma lei específica sobre o metaverso no Brasil?",
+   "Não. O ordenamento brasileiro não tem lei específica, e a solução é por qualificação e analogia, em camadas. Por exemplo, o contrato com a plataforma e a compra de bens virtuais seguem o CC e o CDC, e os dados coletados seguem a LGPD."
+  ]
+ ],
+ "174-cap27-nfts": [
+  [
+   "Quem compra um NFT adquire os direitos autorais da obra?",
+   "Em regra não. O NFT normalmente contém um registro com link ou hash que aponta para a obra, e o comprador adquire o token e os direitos que o contrato lhe conferir, não os direitos autorais."
+  ],
+  [
+   "Existe lei brasileira que defina o NFT?",
+   "Não há norma brasileira que defina o NFT. O enquadramento é feito caso a caso, por substância, conforme os direitos que o token confere."
+  ]
+ ],
+ "175-cap27-internet-das-coisas-iot": [
+  [
+   "O que é a internet das coisas?",
+   "É a rede de objetos físicos dotados de sensores, software e conexão, que coletam e trocam dados, como relógios, câmeras, carros e eletrodomésticos."
+  ],
+  [
+   "O que a internet das coisas muda para o Direito?",
+   "Muda o volume e a invisibilidade da coleta: o objeto faz parte do cotidiano e o titular nem sempre percebe que está sendo monitorado. O Plano Nacional de Internet das Coisas foi instituído pelo Decreto 9.854/2019."
+  ]
+ ],
+ "176-cap27-big-data-e-analise-de-dados": [
+  [
+   "Por que o big data entra em tensão com a LGPD?",
+   "A lógica do big data é coletar tudo e descobrir depois para que serve, enquanto a LGPD exige finalidade legítima, específica e informada, necessidade, transparência e não discriminação (art. 6º). O uso para finalidade diversa da informada exige nova base legal ou compatibilidade com a finalidade original."
+  ],
+  [
+   "O que posso fazer se uma decisão sobre mim for tomada só por algoritmo?",
+   "Pelo art. 20 da LGPD, o titular pode pedir revisão por pessoa natural de decisões tomadas unicamente com base em tratamento automatizado, inclusive as que definem perfil pessoal, profissional, de consumo e de crédito. O controlador deve prestar informações claras sobre critérios e procedimentos, observados os segredos comercial e industrial."
+  ]
+ ],
+ "177-cap27-computacao-em-nuvem": [
+  [
+   "Qual a diferença entre IaaS, PaaS e SaaS?",
+   "No IaaS o cliente contrata máquinas virtuais, armazenamento e redes. No PaaS contrata um ambiente para desenvolver e executar aplicações, e no SaaS contrata um software pronto, pago por assinatura, como e-mail corporativo ou sistema de gestão."
+  ],
+  [
+   "Armazenar dados na nuvem, fora do Brasil, é permitido?",
+   "O post explica que a transferência internacional de dados só é permitida nas hipóteses do art. 33 da LGPD, como países com grau de proteção adequado ou garantias por cláusulas contratuais específicas. A lei brasileira se aplica quando um ato de coleta, armazenamento ou tratamento ocorre no território nacional, ainda que o provedor seja estrangeiro."
+  ]
+ ],
+ "178-cap27-mapa-do-capitulo-e-atos-infralegais": [
+  [
+   "Existe uma lei única para metaverso, NFT e outras tecnologias emergentes?",
+   "Segundo o post, não: o capítulo trata de tecnologias emergentes sem lei única. No metaverso, por exemplo, aplicam-se o CDC, a LGPD, o Marco Civil, o Código Civil e o ECA."
+  ],
+  [
+   "Comprar um NFT transfere o direito autoral da obra?",
+   "Não. O post resume que o token não é a obra e que o direito autoral não se transfere sozinho. Dependendo do caso, o NFT pode ser um bem digital, um ativo virtual ou um valor mobiliário."
+  ]
+ ],
+ "179-cap28-para-quem-comeca-o-que-mudou-e-a-lei": [
+  [
+   "O que muda do processo em papel para o processo eletrônico?",
+   "No eletrônico, quem peticiona, junta documentos e recebe intimações é o próprio usuário, por sistema, como o PJe. A tempestividade passa a ser medida pelo relógio do sistema, e a comunicação dos atos segue regras próprias de marco inicial do prazo."
+  ],
+  [
+   "A Lei 11.419/2006 vale para quais tipos de processo?",
+   "O art. 1º admite o meio eletrônico na tramitação de processos judiciais, na comunicação de atos e na transmissão de peças. Aplica-se aos processos civil, penal e trabalhista, bem como aos juizados especiais, em qualquer grau de jurisdição."
+  ]
+ ],
+ "180-cap28-cpc-e-atos-processuais-digitais": [
+  [
+   "O Código de Processo Civil permite atos processuais digitais?",
+   "Sim. O art. 193 prevê que os atos podem ser total ou parcialmente digitais, produzidos, comunicados, armazenados e validados por meio eletrônico."
+  ],
+  [
+   "Até que horas se pode praticar um ato eletrônico no último dia do prazo?",
+   "Segundo o art. 213, a prática eletrônica vai até as 24h do último dia do prazo, no horário do juízo. Cada caso depende dos fatos."
+  ]
+ ],
+ "181-cap28-juizo-100-digital-res-cnj-345-2020": [
+  [
+   "O que é o Juízo 100% Digital?",
+   "É o modelo em que todos os atos processuais são praticados exclusivamente por meio eletrônico e remoto, pela internet. A adoção do modelo não altera a competência."
+  ],
+  [
+   "A parte é obrigada a aderir ao Juízo 100% Digital?",
+   "Não. A escolha é facultativa e exercida pela parte demandante na distribuição, e a parte demandada pode se opor. A parte também pode se retratar uma única vez, até a sentença."
+  ]
+ ],
+ "182-cap28-audiencias-por-videoconferencia-e-te": [
+  [
+   "Qual a diferença entre audiência por videoconferência e telepresencial?",
+   "Videoconferência é a comunicação a distância feita a partir de ambientes de unidades judiciárias. A audiência telepresencial é realizada a partir de ambiente físico externo às unidades judiciárias, a pedido da parte, cabendo ao juiz decidir pela conveniência do modo presencial."
+  ],
+  [
+   "O que é o Núcleo de Justiça 4.0 e o autor é obrigado a escolhê-lo?",
+   "É uma unidade especializada por matéria, sem sede física, que tramita em regra processos no Juízo 100% Digital. A escolha pelo autor é facultativa e irretratável, e o réu pode se opor até a primeira manifestação, caso em que o processo é redistribuído ao juízo físico competente."
+  ]
+ ],
+ "183-cap28-portal-de-servicos-djen-domicilio-ju": [
+  [
+   "O que é o DJEN e como ele afeta a contagem de prazos?",
+   "O Diário de Justiça Eletrônico Nacional é a plataforma de editais do CNJ e o instrumento de publicação dos atos judiciais, substituindo os demais diários, salvo quando a lei exigir intimação ou vista pessoal. Nos casos sem intimação pessoal, o prazo conta da publicação no DJEN."
+  ],
+  [
+   "Se o sistema judicial ficar fora do ar no último dia do prazo, o prazo é prorrogado?",
+   "Depende da faixa horária e da duração: indisponibilidade superior a 60 minutos entre 6h e 23h, ou de qualquer duração entre 23h e 24h, prorroga o prazo para o dia útil seguinte. Entre 0h e 6h, em feriados e em fins de semana, não há prorrogação, e falhas de equipamento ou de conexão do próprio usuário não contam como indisponibilidade."
+  ]
+ ],
+ "184-cap28-plataformas-do-judiciario-e-estrateg": [
+  [
+   "O que é a PDPJ-Br?",
+   "Segundo o post, é a plataforma de governança compartilhada do Judiciário, em nuvem, com microsserviços e interoperabilidade, que prioriza o PJe e veda a contratação de novos sistemas privados que gerem dependência. Faz parte de um ecossistema que inclui também o DataJud."
+  ],
+  [
+   "A inteligência artificial pode decidir processos no lugar do juiz?",
+   "Não. O post explica que a IA é auxiliar e que a decisão continua sendo do magistrado. A Res. CNJ 615/2025 prevê a identificação dos modelos de IA, informação clara sobre o caráter consultivo da ferramenta e supervisão humana."
+  ]
+ ],
+ "185-cap28-jurisprudencia-e-atos-de-referencia": [
+  [
+   "Existe súmula ou tema de repercussão geral sobre processo eletrônico?",
+   "Segundo o post, não há súmula ou tema de repercussão geral que o capítulo possa citar com segurança. A matéria se resolve na lei e nas resoluções do CNJ."
+  ],
+  [
+   "Como os tribunais resolvem divergências práticas, como a tempestividade do protocolo?",
+   "Os tribunais aplicam o texto dos arts. 3º e 5º da Lei 11.419/2006 e do CPC. As resoluções do CNJ devem ser lidas na redação consolidada."
+  ]
+ ],
+ "186-cap29-para-quem-comeca-o-que-e-governo-dig": [
+  [
+   "O que muda do governo informatizado para o governo digital?",
+   "No governo digital o serviço é redesenhado: o cidadão se identifica uma vez, o Estado reaproveita os dados que já possui, os sistemas conversam entre si, os serviços funcionam no celular e os dados públicos são abertos."
+  ],
+  [
+   "O que são interoperabilidade e dados abertos?",
+   "Interoperabilidade é a capacidade de sistemas diferentes trocarem dados de modo padronizado e seguro. Dados abertos são dados públicos em formato aberto e legível por máquina, respeitada a proteção de dados pessoais."
+  ]
+ ],
+ "187-cap29-a-estrategia-de-governo-digital-decr": [
+  [
+   "O que é a Estratégia Nacional de Governo Digital?",
+   "É a estratégia instituída pelo Decreto 12.069, de 21 de junho de 2024, para o período de 2024 a 2027. Seu objetivo geral é um Estado mais inclusivo, eficaz, proativo, participativo e sustentável."
+  ],
+  [
+   "O que é a Rede Gov.br?",
+   "É uma rede colaborativa da União, dos estados, do Distrito Federal e dos municípios, voltada à cooperação e ao intercâmbio de iniciativas. Integram-na a Secretaria de Governo Digital, um colegiado e os entes federativos que aderirem voluntariamente."
+  ]
+ ],
+ "188-cap29-o-gov-br-e-a-identidade-digital-do-c": [
+  [
+   "O que é o gov.br do ponto de vista jurídico?",
+   "É a plataforma de identificação e autenticação e de acesso a serviços públicos digitais do Executivo federal. Pelo Decreto 12.069/2024, a plataforma e o Serviço de Identificação do Cidadão são infraestruturas públicas digitais de identificação civil. Os dados cadastrais e biométricos coletados são dados pessoais, e os biométricos são sensíveis."
+  ],
+  [
+   "Qualquer pessoa pode pedir informações a órgãos públicos pela Lei de Acesso à Informação?",
+   "Sim. Segundo o post, na transparência passiva qualquer pessoa pode pedir informação, por qualquer meio legítimo, sem precisar justificar o motivo. Pela LAI, a publicidade é a regra e o sigilo, a exceção, e os órgãos também devem divulgar informações de interesse coletivo independentemente de pedido (transparência ativa)."
+  ]
+ ],
+ "189-cap29-lgpd-e-tratamento-de-dados-pelo-pode": [
+  [
+   "O poder público precisa do consentimento do titular para tratar dados?",
+   "Segundo o post, o poder público não precisa do consentimento para a maior parte dos tratamentos que realiza para executar políticas públicas. Continua sujeito aos princípios da LGPD, como finalidade, adequação, necessidade e transparência, e à publicidade das hipóteses de tratamento."
+  ],
+  [
+   "Órgãos públicos podem repassar dados pessoais a empresas privadas?",
+   "Em regra, não. O art. 26, § 1º, da LGPD proíbe repassar dados a entidades privadas, salvo hipóteses específicas, como execução descentralizada de atividade pública, dados publicamente acessíveis, previsão legal ou contrato e prevenção de fraudes."
+  ]
+ ],
+ "190-cap29-contratacoes-publicas-de-tecnologia": [
+  [
+   "Que lei rege a contratação de software e nuvem pela Administração Pública?",
+   "O post indica a Lei 14.133/2021, que abrange as contratações de tecnologia da informação e de comunicação. Ela prevê, por exemplo, o julgamento por técnica e preço e o diálogo competitivo para soluções complexas."
+  ],
+  [
+   "Que cuidados os contratos públicos de TI devem ter com dados pessoais?",
+   "Segundo o post, devem conter cláusulas de proteção de dados, definição do papel de operador, segurança, tratamento de incidentes, regras sobre subcontratação, localização e transferência internacional dos dados e devolução ou eliminação ao fim do contrato."
+  ]
+ ],
+ "191-cap29-responsabilidade-e-controle-o-que-o": [
+  [
+   "Que ferramentas de gestão o gestor público deve ter no governo digital?",
+   "O post lista, entre outras, o Comitê de Governança Digital, o Plano de Transformação Digital, o encarregado de dados, a transparência ativa e passiva, a gestão de riscos, controle e auditoria, e a Carta de Serviços."
+  ],
+  [
+   "Qual o papel do encarregado de dados no setor público?",
+   "Segundo o quadro do post, o encarregado é o canal de comunicação com o titular e com a ANPD."
+  ]
+ ],
+ "192-cap29-jurisprudencia-e-atos-de-referencia": [
+  [
+   "Quais são os atos de referência sobre governo digital?",
+   "O post cita a Lei 14.129/2021, os Decretos 12.069/2024 e 12.198/2024, a Lei de Acesso à Informação e a LGPD."
+  ],
+  [
+   "Existe súmula ou tema de repercussão geral sobre governo digital?",
+   "Segundo o post, não há súmula ou tema de repercussão geral que o capítulo possa citar com segurança sobre o assunto."
+  ]
+ ],
+ "193-cap30-por-que-o-direito-digital-precisa-co": [
+  [
+   "Por que o Direito Digital se liga à Justiça Eleitoral?",
+   "Porque a eleição acontece em redes sociais, aplicativos de mensagem e plataformas de vídeo. Isso envolve a responsabilidade de plataformas, a proteção de dados, a inteligência artificial e a prova digital."
+  ],
+  [
+   "Onde ficam as regras de propaganda eleitoral na internet?",
+   "A Lei das Eleições (Lei 9.504/1997) dá o arcabouço, mas boa parte do detalhe técnico está em resolução do TSE, revista a cada ciclo. Por isso o post recomenda ler a versão compilada da Res. TSE 23.610/2019 para a eleição em questão."
+  ]
+ ],
+ "194-cap30-a-propaganda-na-internet-na-lei-das": [
+  [
+   "O eleitor comum pode fazer campanha pela internet?",
+   "Pode. O post explica que o eleitor comum pode dizer o que pensa, compartilhar e fazer campanha espontânea, desde que não contrate impulsionamento. A propaganda eleitoral na internet é permitida após 15 de agosto do ano da eleição."
+  ],
+  [
+   "O que é impulsionamento e quem pode contratá-lo?",
+   "É a contratação, junto ao provedor de aplicação, de divulgação paga de conteúdo para ampliar seu alcance, e é a única exceção à proibição de propaganda paga na internet. Deve ter identificação inequívoca de que o conteúdo é impulsionado e só pode ser contratado por partidos, coligações, candidatos e seus representantes."
+  ]
+ ],
+ "195-cap30-controle-do-conteudo-remocao-respost": [
+  [
+   "A Justiça Eleitoral pode mandar remover conteúdo da internet durante a campanha?",
+   "Sim. A Justiça Eleitoral pode determinar a retirada de conteúdo irregular, a pedido de partido, coligação, candidato ou do Ministério Público Eleitoral, em representação no rito do art. 96 da Lei das Eleições. O post ressalta que isso não é censura prévia, pois incide sobre conteúdo já publicado e comprovadamente irregular, após análise judicial."
+  ],
+  [
+   "Qual o prazo para pedir direito de resposta em propaganda eleitoral na internet?",
+   "Na internet, o pedido pode ser feito a qualquer tempo, enquanto o conteúdo estiver no ar, ou em até 72 horas após a retirada (art. 58, § 1º, IV). O direito surge quando houver calúnia, difamação, injúria ou afirmação sabidamente inverídica."
+  ]
+ ],
+ "196-cap30-inteligencia-artificial-conteudo-sin": [
+  [
+   "Propaganda eleitoral feita com inteligência artificial precisa de aviso?",
+   "Sim. Segundo o post, quem produz a propaganda deve declarar, de forma explícita e acessível, o uso de IA para criar, alterar ou manipular imagem, voz ou outro conteúdo. Os provedores que vendem impulsionamento político devem oferecer campo próprio para essa declaração."
+  ],
+  [
+   "O que acontece com deepfakes durante a campanha eleitoral?",
+   "O post informa que o conteúdo fabricado ou manipulado para difundir fato notoriamente inverídico com potencial de desequilibrar o pleito segue proibido. Além disso, há uma janela de silêncio, de 72 horas antes até 24 horas depois da votação, para conteúdos sintéticos novos com imagem ou voz de candidatos ou pessoas públicas."
+  ]
+ ],
+ "197-cap30-desinformacao-honra-e-liberdade-de-e": [
+  [
+   "Desinformação é crime?",
+   "O post explica que desinformação é um fenômeno social, e não um tipo jurídico, e depende do enquadramento em um ilícito concreto. A divulgação de fato sabidamente inverídico é crime eleitoral que exige dolo, ou seja, saber que é falso, e capacidade de influir no eleitorado."
+  ],
+  [
+   "Sátira e crítica a candidatos são proibidas?",
+   "Em regra, não. Satirizar, criticar a gestão ou exagerar numa charge é protegido, porque juízo de valor não se enquadra como fato falso. O ilícito está na invenção de fato concreto, falso e capaz de influenciar o voto, com ciência da falsidade."
+  ]
+ ],
+ "198-cap30-protecao-de-dados-e-campanha-e-prova": [
+  [
+   "A LGPD vale para candidatos e partidos?",
+   "Sim. Ela se aplica ao tratamento de dados pessoais por qualquer pessoa, inclusive candidatos, partidos e agências. Opinião política é dado sensível, e não existe base legal eleitoral autônoma."
+  ],
+  [
+   "Como preservar prova de conteúdo digital em disputa eleitoral?",
+   "O post sugere captura de tela com URL, data e hora, preferencialmente com ata notarial ou ferramenta de certificação, porque o conteúdo digital é efêmero e o que não é preservado desaparece."
+  ]
+ ],
+ "199-cap31-por-que-um-capitulo-sobre-trabalho-n": [
+  [
+   "Como a tecnologia mudou o trabalho segundo o post?",
+   "Alterou o onde (casa, coworking, nuvem), o quando (conectividade permanente), o como (algoritmos que distribuem tarefas) e o quem (plataformas que organizam o trabalho sem sala nem relógio de ponto)."
+  ],
+  [
+   "O Direito do Trabalho tem instrumentos para esses casos?",
+   "Sim, responde com instrumentos antigos, como subordinação, pessoalidade e onerosidade, e com normas novas. O Direito Digital contribui com a proteção de dados, a responsabilidade por incidentes e o regime de decisões automatizadas."
+  ]
+ ],
+ "200-cap31-trabalho-a-distancia-e-subordinacao": [
+  [
+   "Trabalhar de casa afasta o vínculo de emprego?",
+   "Não. O art. 6º da CLT afirma que não se distingue entre o trabalho no estabelecimento, no domicílio do empregado e a distância, desde que presentes os pressupostos da relação de emprego. Mas o artigo não cria vínculo automático: ainda são necessários os requisitos clássicos, como pessoalidade, não eventualidade, onerosidade e subordinação."
+  ],
+  [
+   "O teletrabalhador tem controle de jornada e direito a horas extras?",
+   "Depende da forma de contratação. Segundo o art. 62, III, da CLT, ficam fora do controle de jornada os empregados em teletrabalho que prestem serviço por produção ou tarefa. Nos demais casos, por jornada, aplicam-se as regras de duração do trabalho e horas extras. Cada caso depende dos fatos."
+  ]
+ ],
+ "201-cap31-conectividade-sobreaviso-e-desconexa": [
+  [
+   "Ter celular da empresa gera direito a sobreaviso?",
+   "Não por si só. Segundo a Súmula 428 do TST, o uso de instrumentos telemáticos fornecidos pela empresa não caracteriza sobreaviso. Considera-se em sobreaviso o empregado que, à distância e sob controle patronal, permanece em plantão ou equivalente, aguardando o chamado durante o descanso."
+  ],
+  [
+   "Existe lei que garanta o direito à desconexão do trabalho?",
+   "O post afirma que o tema não tem, até a data de referência, previsão legal geral confirmada com número de artigo nas fontes lidas. A base é constitucional e consolidada em decisões, e mensagens fora do expediente, de forma habitual e exigente, podem ensejar horas extras, sobreaviso ou, em casos graves, dano moral, conforme o caso concreto."
+  ]
+ ],
+ "202-cap31-poder-diretivo-monitoramento-e-priva": [
+  [
+   "O empregador pode monitorar o e-mail corporativo do empregado?",
+   "Em geral, segundo o post, pode, se houver política clara, para fins de segurança e fiscalização do trabalho. Isso não autoriza abrir comunicações pessoais em contas privadas, e cada caso depende dos fatos."
+  ],
+  [
+   "Que critérios tornam lícito o monitoramento no trabalho?",
+   "O post lista finalidade legítima e informada, necessidade, proporcionalidade, transparência com política escrita, segurança dos dados coletados e minimização. Câmeras, por exemplo, admitem-se para segurança, com aviso, e jamais em locais íntimos como banheiros e vestiários."
+  ]
+ ],
+ "203-cap31-lgpd-na-relacao-de-emprego": [
+  [
+   "Na relação de emprego, quem é controlador, operador e titular na LGPD?",
+   "O empregador é o controlador dos dados dos empregados e candidatos, os fornecedores de folha, ponto e plano de saúde são operadores, e o empregado é o titular. O encarregado é o canal de comunicação."
+  ],
+  [
+   "O consentimento do empregado é uma boa base legal para tratar seus dados?",
+   "O post aponta que o consentimento na relação de emprego é frágil, porque o empregado dificilmente pode dizer não ao empregador, o que levanta dúvida sobre se é livre. Por isso a prática recomenda bases alternativas quando existirem."
+  ]
+ ],
+ "204-cap31-trabalho-por-plataformas-digitais": [
+  [
+   "Motorista de aplicativo tem vínculo de emprego?",
+   "O post mostra que há três posições: vínculo de emprego, autonomia ou um regime intermediário com direitos mínimos. O tema é discutido no STF no Tema 1291, e cada caso depende dos fatos."
+  ],
+  [
+   "Que argumentos sustentam o vínculo e a autonomia?",
+   "Pelo vínculo, apontam-se o controle algorítmico, a direção do preço, as penalidades e a dependência econômica. Pela autonomia, a liberdade de aceitar corridas, a escolha de horários e o uso de veículo próprio."
+  ]
+ ],
+ "205-cap31-inteligencia-artificial-e-gestao-de": [
+  [
+   "Quais os riscos de algoritmos que selecionam currículos e medem produtividade?",
+   "O post aponta o viés discriminatório, a opacidade e a vigilância excessiva. A resposta jurídica passa por transparência e revisão humana (LGPD, art. 20) e pela vedação à discriminação em contratação e dispensa."
+  ],
+  [
+   "Existe lei geral sobre a proteção do trabalhador diante da automação?",
+   "A Constituição prevê proteção em face da automação, na forma da lei, mas o post informa que o dispositivo está sem regulamentação geral confirmada nas fontes lidas. Cada caso depende dos fatos."
+  ]
+ ]
+}
