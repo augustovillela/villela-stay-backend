@@ -5730,7 +5730,7 @@ ${cgApoio.map(d => `- [${d.titulo} (material de apoio)](${SITE_URL}/chatgpt/apoi
 <div class="cap">
   <section class="cap-hub-hero">
     <h1>O Locador Inteligente <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">na era da Inteligência Artificial · Claude AI na Prática para Hospedagens</span></h1>
-    <p>${esc(lcGrade.subtitulo)}. São ${lcTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo e perguntas frequentes; o método inteiro está no livro e no curso, e o sistema que põe isso em prática é o Villela Stay Manager.</p>
+    <p>${lcGrade.subtitulo ? `${esc(lcGrade.subtitulo)}. ` : ''}São ${lcTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo e perguntas frequentes; o método inteiro está no livro e no curso, e o sistema que põe isso em prática é o Villela Stay Manager.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>O Locador Inteligente</span></nav>
   <div class="cap-faixa">${lcAnuncio('livro')}${lcAnuncio('curso')}</div>
@@ -5994,7 +5994,7 @@ ${lcArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
 <div class="cap">
   <section class="cap-hub-hero">
     <h1>Conexões de Sucesso <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Formação para o Mundo Real</span></h1>
-    <p>${esc(csGrade.subtitulo)}. São ${csTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo e perguntas frequentes e fecha com uma missão; o método inteiro está no livro e no curso.</p>
+    <p>${csGrade.subtitulo ? `${esc(csGrade.subtitulo)}. ` : ''}São ${csTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo e perguntas frequentes e fecha com uma missão; o método inteiro está no livro e no curso.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Conexões de Sucesso</span></nav>
   <div class="cap-faixa">${csAnuncio('livro')}${csAnuncio('curso')}</div>
@@ -6261,7 +6261,7 @@ ${csArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
 <div class="cap">
   <section class="cap-hub-hero">
     <h1>A Segunda Onda da IA <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Do usuário ao arquiteto</span></h1>
-    <p>${esc(soGrade.subtitulo)}. São ${soTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <p>${soGrade.subtitulo ? `${esc(soGrade.subtitulo)}. ` : ''}São ${soTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>A Segunda Onda da IA</span></nav>
   <div class="cap-faixa">${soAnuncio('livro')}${soAnuncio('curso')}</div>
@@ -6785,8 +6785,8 @@ ${gaArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       `
 <div class="cap">
   <section class="cap-hub-hero">
-    <h1>Direito Civil <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(clGrade.subtitulo)}. São ${clTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <h1>Direito Civil</h1>
+    <p>${clGrade.subtitulo ? `${esc(clGrade.subtitulo)}. ` : ''}São ${clTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Direito Civil</span></nav>
   <div class="cap-faixa">${clAnuncio('livro')}${clAnuncio('curso')}</div>
@@ -7043,8 +7043,8 @@ ${clArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       `
 <div class="cap">
   <section class="cap-hub-hero">
-    <h1>Direito Processual Civil <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(pcGrade.subtitulo)}. São ${pcTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <h1>Direito Processual Civil</h1>
+    <p>${pcGrade.subtitulo ? `${esc(pcGrade.subtitulo)}. ` : ''}São ${pcTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Direito Processual Civil</span></nav>
   <div class="cap-faixa">${pcAnuncio('livro')}${pcAnuncio('curso')}</div>
@@ -7301,8 +7301,8 @@ ${pcArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       `
 <div class="cap">
   <section class="cap-hub-hero">
-    <h1>Direito Constitucional <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(cnGrade.subtitulo)}. São ${cnTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <h1>Direito Constitucional</h1>
+    <p>${cnGrade.subtitulo ? `${esc(cnGrade.subtitulo)}. ` : ''}São ${cnTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Direito Constitucional</span></nav>
   <div class="cap-faixa">${cnAnuncio('livro')}${cnAnuncio('curso')}</div>
@@ -7559,8 +7559,8 @@ ${cnArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       `
 <div class="cap">
   <section class="cap-hub-hero">
-    <h1>Direito Administrativo <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(dvGrade.subtitulo)}. São ${dvTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <h1>Direito Administrativo</h1>
+    <p>${dvGrade.subtitulo ? `${esc(dvGrade.subtitulo)}. ` : ''}São ${dvTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Direito Administrativo</span></nav>
   <div class="cap-faixa">${dvAnuncio('livro')}${dvAnuncio('curso')}</div>
@@ -7817,8 +7817,8 @@ ${dvArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       `
 <div class="cap">
   <section class="cap-hub-hero">
-    <h1>Direito Penal <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(crGrade.subtitulo)}. São ${crTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <h1>Direito Penal</h1>
+    <p>${crGrade.subtitulo ? `${esc(crGrade.subtitulo)}. ` : ''}São ${crTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Direito Penal</span></nav>
   <div class="cap-faixa">${crAnuncio('livro')}${crAnuncio('curso')}</div>
@@ -8075,8 +8075,8 @@ ${crArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       `
 <div class="cap">
   <section class="cap-hub-hero">
-    <h1>Direito Empresarial <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(epGrade.subtitulo)}. São ${epTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <h1>Direito Empresarial</h1>
+    <p>${epGrade.subtitulo ? `${esc(epGrade.subtitulo)}. ` : ''}São ${epTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Direito Empresarial</span></nav>
   <div class="cap-faixa">${epAnuncio('livro')}${epAnuncio('curso')}</div>
@@ -8333,8 +8333,8 @@ ${epArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       `
 <div class="cap">
   <section class="cap-hub-hero">
-    <h1>Direito do Trabalho <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(trGrade.subtitulo)}. São ${trTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <h1>Direito do Trabalho</h1>
+    <p>${trGrade.subtitulo ? `${esc(trGrade.subtitulo)}. ` : ''}São ${trTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Direito do Trabalho</span></nav>
   <div class="cap-faixa">${trAnuncio('livro')}${trAnuncio('curso')}</div>
@@ -8591,8 +8591,8 @@ ${trArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       `
 <div class="cap">
   <section class="cap-hub-hero">
-    <h1>Direito Processual Penal <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(ppGrade.subtitulo)}. São ${ppTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <h1>Direito Processual Penal</h1>
+    <p>${ppGrade.subtitulo ? `${esc(ppGrade.subtitulo)}. ` : ''}São ${ppTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Direito Processual Penal</span></nav>
   <div class="cap-faixa">${ppAnuncio('livro')}${ppAnuncio('curso')}</div>
@@ -8849,8 +8849,8 @@ ${ppArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       `
 <div class="cap">
   <section class="cap-hub-hero">
-    <h1>Direito Financeiro <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(dfGrade.subtitulo)}. São ${dfTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <h1>Direito Financeiro</h1>
+    <p>${dfGrade.subtitulo ? `${esc(dfGrade.subtitulo)}. ` : ''}São ${dfTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Direito Financeiro</span></nav>
   <div class="cap-faixa">${dfAnuncio('livro')}${dfAnuncio('curso')}</div>
@@ -9107,8 +9107,8 @@ ${dfArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       `
 <div class="cap">
   <section class="cap-hub-hero">
-    <h1>Direito Internacional <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(ciGrade.subtitulo)}. São ${ciTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <h1>Direito Internacional</h1>
+    <p>${ciGrade.subtitulo ? `${esc(ciGrade.subtitulo)}. ` : ''}São ${ciTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Direito Internacional</span></nav>
   <div class="cap-faixa">${ciAnuncio('livro')}${ciAnuncio('curso')}</div>
@@ -9365,8 +9365,8 @@ ${ciArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       `
 <div class="cap">
   <section class="cap-hub-hero">
-    <h1>Direito Tributário <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(tbGrade.subtitulo)}. São ${tbTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <h1>Direito Tributário</h1>
+    <p>${tbGrade.subtitulo ? `${esc(tbGrade.subtitulo)}. ` : ''}São ${tbTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Direito Tributário</span></nav>
   <div class="cap-faixa">${tbAnuncio('livro')}${tbAnuncio('curso')}</div>
@@ -9623,8 +9623,8 @@ ${tbArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       `
 <div class="cap">
   <section class="cap-hub-hero">
-    <h1>Direito Ambiental <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(amGrade.subtitulo)}. São ${amTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <h1>Direito Ambiental</h1>
+    <p>${amGrade.subtitulo ? `${esc(amGrade.subtitulo)}. ` : ''}São ${amTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Direito Ambiental</span></nav>
   <div class="cap-faixa">${amAnuncio('livro')}${amAnuncio('curso')}</div>
@@ -9881,8 +9881,8 @@ ${amArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       `
 <div class="cap">
   <section class="cap-hub-hero">
-    <h1>Direito Penal Militar <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(pmGrade.subtitulo)}. São ${pmTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <h1>Direito Penal Militar</h1>
+    <p>${pmGrade.subtitulo ? `${esc(pmGrade.subtitulo)}. ` : ''}São ${pmTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Direito Penal Militar</span></nav>
   <div class="cap-faixa">${pmAnuncio('livro')}${pmAnuncio('curso')}</div>
@@ -10139,8 +10139,8 @@ ${pmArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       `
 <div class="cap">
   <section class="cap-hub-hero">
-    <h1>Direito Previdenciário <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(pvGrade.subtitulo)}. São ${pvTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <h1>Direito Previdenciário</h1>
+    <p>${pvGrade.subtitulo ? `${esc(pvGrade.subtitulo)}. ` : ''}São ${pvTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Direito Previdenciário</span></nav>
   <div class="cap-faixa">${pvAnuncio('livro')}${pvAnuncio('curso')}</div>
@@ -10397,8 +10397,8 @@ ${pvArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       `
 <div class="cap">
   <section class="cap-hub-hero">
-    <h1>Direito Processual do Trabalho <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(ptGrade.subtitulo)}. São ${ptTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <h1>Direito Processual do Trabalho</h1>
+    <p>${ptGrade.subtitulo ? `${esc(ptGrade.subtitulo)}. ` : ''}São ${ptTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Direito Processual do Trabalho</span></nav>
   <div class="cap-faixa">${ptAnuncio('livro')}${ptAnuncio('curso')}</div>
@@ -10655,8 +10655,8 @@ ${ptArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       `
 <div class="cap">
   <section class="cap-hub-hero">
-    <h1>Direito Digital <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(ddGrade.subtitulo)}. São ${ddTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <h1>Direito Digital</h1>
+    <p>${ddGrade.subtitulo ? `${esc(ddGrade.subtitulo)}. ` : ''}São ${ddTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Direito Digital</span></nav>
   <div class="cap-faixa">${ddAnuncio('livro')}${ddAnuncio('curso')}</div>
@@ -10913,8 +10913,8 @@ ${ddArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       `
 <div class="cap">
   <section class="cap-hub-hero">
-    <h1>Direito da Saúde <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(saGrade.subtitulo)}. São ${saTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <h1>Direito da Saúde</h1>
+    <p>${saGrade.subtitulo ? `${esc(saGrade.subtitulo)}. ` : ''}São ${saTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Direito da Saúde</span></nav>
   <div class="cap-faixa">${saAnuncio('livro')}${saAnuncio('curso')}</div>
@@ -11171,8 +11171,8 @@ ${saArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       `
 <div class="cap">
   <section class="cap-hub-hero">
-    <h1>Direito do Consumidor <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(coGrade.subtitulo)}. São ${coTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <h1>Direito do Consumidor</h1>
+    <p>${coGrade.subtitulo ? `${esc(coGrade.subtitulo)}. ` : ''}São ${coTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Direito do Consumidor</span></nav>
   <div class="cap-faixa">${coAnuncio('livro')}${coAnuncio('curso')}</div>
@@ -11429,8 +11429,8 @@ ${coArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       `
 <div class="cap">
   <section class="cap-hub-hero">
-    <h1>Direito Urbanístico e Imobiliário <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(urGrade.subtitulo)}. São ${urTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <h1>Direito Urbanístico e Imobiliário</h1>
+    <p>${urGrade.subtitulo ? `${esc(urGrade.subtitulo)}. ` : ''}São ${urTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Direito Urbanístico e Imobiliário</span></nav>
   <div class="cap-faixa">${urAnuncio('livro')}${urAnuncio('curso')}</div>
@@ -11687,8 +11687,8 @@ ${urArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       `
 <div class="cap">
   <section class="cap-hub-hero">
-    <h1>Formas Consensuais <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(fcGrade.subtitulo)}. São ${fcTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <h1>Formas Consensuais</h1>
+    <p>${fcGrade.subtitulo ? `${esc(fcGrade.subtitulo)}. ` : ''}São ${fcTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Formas Consensuais</span></nav>
   <div class="cap-faixa">${fcAnuncio('livro')}${fcAnuncio('curso')}</div>
@@ -11945,8 +11945,8 @@ ${fcArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       `
 <div class="cap">
   <section class="cap-hub-hero">
-    <h1>ECA <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(ecGrade.subtitulo)}. São ${ecTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <h1>ECA</h1>
+    <p>${ecGrade.subtitulo ? `${esc(ecGrade.subtitulo)}. ` : ''}São ${ecTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>ECA</span></nav>
   <div class="cap-faixa">${ecAnuncio('livro')}${ecAnuncio('curso')}</div>
@@ -12203,8 +12203,8 @@ ${ecArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       `
 <div class="cap">
   <section class="cap-hub-hero">
-    <h1>Direito Institucional <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(djGrade.subtitulo)}. São ${djTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <h1>Direito Institucional</h1>
+    <p>${djGrade.subtitulo ? `${esc(djGrade.subtitulo)}. ` : ''}São ${djTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Direito Institucional</span></nav>
   <div class="cap-faixa">${djAnuncio('livro')}${djAnuncio('curso')}</div>
@@ -12461,8 +12461,8 @@ ${djArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       `
 <div class="cap">
   <section class="cap-hub-hero">
-    <h1>Direito Econômico <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(dmGrade.subtitulo)}. São ${dmTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <h1>Direito Econômico</h1>
+    <p>${dmGrade.subtitulo ? `${esc(dmGrade.subtitulo)}. ` : ''}São ${dmTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Direito Econômico</span></nav>
   <div class="cap-faixa">${dmAnuncio('livro')}${dmAnuncio('curso')}</div>
@@ -12719,8 +12719,8 @@ ${dmArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       `
 <div class="cap">
   <section class="cap-hub-hero">
-    <h1>Direito Notarial e Registral <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(dnGrade.subtitulo)}. São ${dnTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <h1>Direito Notarial e Registral</h1>
+    <p>${dnGrade.subtitulo ? `${esc(dnGrade.subtitulo)}. ` : ''}São ${dnTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Direito Notarial e Registral</span></nav>
   <div class="cap-faixa">${dnAnuncio('livro')}${dnAnuncio('curso')}</div>
@@ -12977,8 +12977,8 @@ ${dnArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       `
 <div class="cap">
   <section class="cap-hub-hero">
-    <h1>Direitos Humanos <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(dhGrade.subtitulo)}. São ${dhTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <h1>Direitos Humanos</h1>
+    <p>${dhGrade.subtitulo ? `${esc(dhGrade.subtitulo)}. ` : ''}São ${dhTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Direitos Humanos</span></nav>
   <div class="cap-faixa">${dhAnuncio('livro')}${dhAnuncio('curso')}</div>
@@ -13235,8 +13235,8 @@ ${dhArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       `
 <div class="cap">
   <section class="cap-hub-hero">
-    <h1>Teoria do Direito <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(dtGrade.subtitulo)}. São ${dtTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <h1>Teoria do Direito</h1>
+    <p>${dtGrade.subtitulo ? `${esc(dtGrade.subtitulo)}. ` : ''}São ${dtTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Teoria do Direito</span></nav>
   <div class="cap-faixa">${dtAnuncio('livro')}${dtAnuncio('curso')}</div>
@@ -13493,8 +13493,8 @@ ${dtArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       `
 <div class="cap">
   <section class="cap-hub-hero">
-    <h1>Direito Eleitoral <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(dlGrade.subtitulo)}. São ${dlTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <h1>Direito Eleitoral</h1>
+    <p>${dlGrade.subtitulo ? `${esc(dlGrade.subtitulo)}. ` : ''}São ${dlTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Direito Eleitoral</span></nav>
   <div class="cap-faixa">${dlAnuncio('livro')}${dlAnuncio('curso')}</div>
@@ -13751,8 +13751,8 @@ ${dlArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       `
 <div class="cap">
   <section class="cap-hub-hero">
-    <h1>Direito Agrário <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(dgGrade.subtitulo)}. São ${dgTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <h1>Direito Agrário</h1>
+    <p>${dgGrade.subtitulo ? `${esc(dgGrade.subtitulo)}. ` : ''}São ${dgTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Direito Agrário</span></nav>
   <div class="cap-faixa">${dgAnuncio('livro')}${dgAnuncio('curso')}</div>
@@ -14009,8 +14009,8 @@ ${dgArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       `
 <div class="cap">
   <section class="cap-hub-hero">
-    <h1>Direito Esportivo <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(dxGrade.subtitulo)}. São ${dxTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <h1>Direito Esportivo</h1>
+    <p>${dxGrade.subtitulo ? `${esc(dxGrade.subtitulo)}. ` : ''}São ${dxTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Direito Esportivo</span></nav>
   <div class="cap-faixa">${dxAnuncio('livro')}${dxAnuncio('curso')}</div>
@@ -14267,8 +14267,8 @@ ${dxArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
       `
 <div class="cap">
   <section class="cap-hub-hero">
-    <h1>Direito Portuário e Marítimo <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(dpGrade.subtitulo)}. São ${dpTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <h1>Direito Portuário e Marítimo</h1>
+    <p>${dpGrade.subtitulo ? `${esc(dpGrade.subtitulo)}. ` : ''}São ${dpTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Direito Portuário e Marítimo</span></nav>
   <div class="cap-faixa">${dpAnuncio('livro')}${dpAnuncio('curso')}</div>
@@ -14489,7 +14489,7 @@ ${dpArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
 <div class="cap">
   <section class="cap-hub-hero">
     <h1>Grok AI na Prática <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Pesquisa, criação e agentes, com método</span></h1>
-    <p>${esc(gkGrade.subtitulo)}. São ${gkTotal} artigos, um para cada aula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje. Série independente, sem vínculo com a empresa responsável pelo Grok.</p>
+    <p>${gkGrade.subtitulo ? `${esc(gkGrade.subtitulo)}. ` : ''}São ${gkTotal} artigos, um para cada aula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje. Série independente, sem vínculo com a empresa responsável pelo Grok.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Grok AI na Prática</span></nav>
   <div class="cap-faixa">${gkAnuncio()}</div>
@@ -14710,7 +14710,7 @@ ${gkArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
 <div class="cap">
   <section class="cap-hub-hero">
     <h1>Inteligência Artificial Agêntica na Prática <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Delegar, controlar e comprovar</span></h1>
-    <p>${esc(agGrade.subtitulo)}. São ${agTotal} artigos, um para cada aula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje. Série independente, sem vínculo com as empresas das ferramentas citadas.</p>
+    <p>${agGrade.subtitulo ? `${esc(agGrade.subtitulo)}. ` : ''}São ${agTotal} artigos, um para cada aula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje. Série independente, sem vínculo com as empresas das ferramentas citadas.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Inteligência Artificial Agêntica na Prática</span></nav>
   <div class="cap-faixa">${agAnuncio()}</div>
@@ -14985,7 +14985,7 @@ ${agArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
 <div class="cap">
   <section class="cap-hub-hero">
     <h1>O Homem Contemporâneo <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Mente, corpo, valores, dinheiro e trabalho</span></h1>
-    <p>${esc(hoGrade.subtitulo)}. São ${hoTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <p>${hoGrade.subtitulo ? `${esc(hoGrade.subtitulo)}. ` : ''}São ${hoTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>O Homem Contemporâneo</span></nav>
   <div class="cap-faixa">${hoAnuncio('curso')}</div>
