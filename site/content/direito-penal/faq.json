@@ -1,1 +1,1622 @@
-{}
+{
+ "001-cap01-caso-de-abertura-e-o-que-e-direito-p": [
+  [
+   "Qual a diferença entre o Direito Penal em sentido formal e em sentido material?",
+   "Em sentido formal, é o conjunto de normas que definem crimes e contravenções e fixam suas penas ou medidas de segurança. Em sentido material, é o instrumento de controle social que escolhe as condutas mais graves contra os bens jurídicos mais relevantes e lhes aplica a resposta mais severa."
+  ],
+  [
+   "O que significa dizer que o Direito Penal é a última razão (ultima ratio)?",
+   "Significa que ele é subsidiário: só deve atuar quando os outros ramos do direito, como o civil, o administrativo e o trabalhista, se mostram insuficientes. Por isso, por exemplo, uma dívida comum não é crime. Cada caso, porém, depende dos fatos."
+  ]
+ ],
+ "002-cap01-as-ciencias-penais-e-escolas-penais": [
+  [
+   "Qual é a diferença entre dogmática penal e criminologia?",
+   "A dogmática penal interpreta e sistematiza o direito positivo, ou seja, o que a lei diz e como aplicá-la. A criminologia é uma ciência empírica, do \"ser\", que estuda o crime, o criminoso, a vítima e o controle social."
+  ],
+  [
+   "O que são as escolas penais e por que elas importam?",
+   "São conjuntos de ideias sobre o crime, o criminoso e a pena, e cada uma responde a uma época. Da Escola Clássica herdamos, por exemplo, a legalidade, a proporcionalidade e a humanização das penas, e da Escola Positiva vem a medida de segurança."
+  ]
+ ],
+ "003-cap01-as-fases-da-dogmatica-onde-moram-o-d": [
+  [
+   "Qual é a questão central que diferencia as fases da dogmática penal?",
+   "A pergunta decisiva é onde ficam o dolo e a culpa na estrutura do crime, e cada fase responde de um modo. No positivismo naturalista eles ficam na culpabilidade; no finalismo migram para o tipo."
+  ],
+  [
+   "O que muda com o finalismo de Welzel em relação ao sistema causal?",
+   "No finalismo, a ação é atividade final, e por isso o dolo natural e a culpa passam para o tipo, enquanto a culpabilidade fica normativa pura. O post diz que a Parte Geral de 1984 segue essa estrutura."
+  ]
+ ],
+ "004-cap01-bem-juridico-penal": [
+  [
+   "O que é bem jurídico e para que ele serve no Direito Penal?",
+   "Bem jurídico é o valor ou interesse essencial à convivência social, reconhecido a partir da Constituição, que a norma penal protege. Ele serve para limitar o legislador, orientar a leitura do tipo penal, organizar a Parte Especial do Código e influenciar a intensidade da pena."
+  ],
+  [
+   "Qual a diferença entre descriminalizar e despenalizar?",
+   "Descriminalizar é retirar o caráter criminoso da conduta, como ocorreu com a revogação do crime de adultério. Despenalizar é manter o crime e abrandar a resposta, sem pena privativa de liberdade, como no porte de droga para consumo pessoal, que prevê advertência, prestação de serviços e medida educativa."
+  ]
+ ],
+ "005-cap01-criminologia-e-politica-criminal": [
+  [
+   "O que a criminologia etiológica procura responder?",
+   "Ela pergunta por que as pessoas delinquem e parte da ideia de que há consenso sobre o que é crime. Suas teorias são biológicas (como Lombroso, Ferri e Garofalo), psicológicas e sociológicas."
+  ],
+  [
+   "Quem é psicopata fica sempre isento de pena?",
+   "Não. O post explica que psicopatia, por si só, não equivale a doença mental que isente de pena. O art. 26 do Código Penal exige que o agente seja inteiramente incapaz de entender o caráter ilícito do fato ou de se determinar conforme esse entendimento; se a capacidade estiver só reduzida, o juiz pode diminuir a pena."
+  ]
+ ],
+ "007-cap01-principios-penais": [
+  [
+   "O que significa dizer que só lei em sentido estrito pode criar um crime?",
+   "É a chamada reserva legal, parte do princípio da legalidade: só lei em sentido estrito, de competência privativa da União, cria crime e comina pena. Além disso, a lei deve existir antes do fato, o que é a anterioridade."
+  ],
+  [
+   "A lei penal mais benéfica pode ser aplicada a fatos antigos?",
+   "Segundo o post, a lei mais grave não retroage, mas a mais benéfica retroage, inclusive depois do trânsito em julgado. Cada caso depende dos fatos e da lei envolvida."
+  ]
+ ],
+ "008-cap01-coculpabilidade-e-como-o-ministerio": [
+  [
+   "O que é a coculpabilidade?",
+   "É a ideia, associada a Zaffaroni, de que o Estado e a sociedade respondem em parte pela desigualdade e pela falta de oportunidades que antecedem o crime, o que deveria repercutir na reprovação do autor. Não é um conceito previsto em lei, mas busca apoio nos objetivos do art. 3º da Constituição."
+  ],
+  [
+   "De que formas a coculpabilidade pode ser usada em um processo?",
+   "Pode entrar como circunstância judicial do art. 59, como atenuante inominada do art. 66 do Código Penal ou, em hipótese extrema e provada, como causa supralegal de exclusão da culpabilidade. É preciso provar a ligação entre a circunstância e o crime, pois a vulnerabilidade social abstrata não basta."
+  ]
+ ],
+ "010-cap02-caso-de-abertura-e-politica-criminal": [
+  [
+   "O que é política criminal?",
+   "É o conjunto de decisões do Estado sobre o fenômeno do crime: o que criminalizar, quanto punir, como investigar e processar, como executar a pena e como prevenir. Ela se alimenta de dados da criminologia e se traduz em normas pela dogmática."
+  ],
+  [
+   "Quem faz política criminal, só o legislador?",
+   "Não. O texto aponta três níveis: o legislativo, em que a lei define crimes e penas; o judicial, em que a jurisprudência escolhe interpretações; e o administrativo e de segurança pública, que envolve polícia, ministério público e administração penitenciária."
+  ]
+ ],
+ "011-cap02-o-garantismo-penal-luigi-ferrajoli": [
+  [
+   "Garantismo penal significa ser a favor do réu?",
+   "Não. Segundo o post, garantismo é um modelo que exige que o poder de punir se legitime por regras e provas, com limites tanto ao legislador quanto ao juiz."
+  ],
+  [
+   "Qual é a obra de referência do garantismo e o que ela sintetiza?",
+   "A obra de referência de Ferrajoli é Direito e Razão. Nela o modelo é sintetizado em dez axiomas, como não há pena sem crime, não há crime sem lei e não há acusação sem prova."
+  ]
+ ],
+ "012-cap02-direito-penal-minimo-e-minimalismo-e": [
+  [
+   "O que defende o direito penal mínimo?",
+   "O direito penal mínimo sustenta que a pena só se justifica se for estritamente necessária e o menos aflitiva possível. Na vertente reformista, o Direito Penal permanece, mas com menos tipos, menos penas e menos uso da prisão, além de mais garantias."
+  ],
+  [
+   "Em que o abolicionismo penal se diferencia do minimalismo?",
+   "O minimalista mantém o Direito Penal reduzido, enquanto o abolicionista busca superá-lo, total ou parcialmente, conforme a vertente. No Brasil, o abolicionismo é teoria de estudo, sem acolhida legislativa direta."
+  ]
+ ],
+ "013-cap02-criminologia-critica-e-realismo-marg": [
+  [
+   "O que defende a criminologia crítica sobre o sistema penal?",
+   "Ela liga o sistema penal às relações de poder e às desigualdades de classe, raça e gênero. Para ela, o sistema seleciona pessoas por sua posição social, e não apenas por seus atos."
+  ],
+  [
+   "O que significa o estado de coisas inconstitucional do sistema carcerário?",
+   "É o reconhecimento, pelo STF na ADPF 347, de uma violação massiva e persistente de direitos fundamentais dos presos, que exige ação coordenada dos Poderes. No mérito, o STF determinou que a União elaborasse um plano nacional para enfrentar o quadro."
+  ]
+ ],
+ "014-cap02-direito-penal-do-inimigo-gunther-jak": [
+  [
+   "Qual a diferença entre direito penal do cidadão e direito penal do inimigo, para Jakobs?",
+   "O primeiro reage ao fato culpável de quem, em geral, respeita a norma e é um direito penal de garantias. O segundo trata como fonte de perigo quem se afasta de modo duradouro e grave do Direito, com punição antecipada e garantias relativizadas."
+  ],
+  [
+   "O Brasil adota o direito penal do inimigo?",
+   "Não como sistema: a Constituição e o Código Penal adotam o direito penal do fato. Isso não impede que a legislação tenha traços dele, como a antecipação da tutela em temas como organização criminosa e terrorismo."
+  ]
+ ],
+ "017-cap02-posicao-prevalente": [
+  [
+   "Qual modelo de direito penal prevalece na Constituição e no STF?",
+   "Prevalece o modelo de limites ao poder punitivo, com legalidade, culpabilidade, proporcionalidade e humanidade, aliado a mandados de criminalização. O garantismo é o discurso de referência, equilibrado pela proibição de proteção deficiente."
+  ],
+  [
+   "O Brasil adota o direito penal do inimigo?",
+   "Segundo o post, não: a resposta segura é que se adota o direito penal do fato, com intervenção mínima e garantias constitucionais. A doutrina majoritária rejeita o direito penal do inimigo como sistema, embora reconheça alguns traços dele na legislação."
+  ]
+ ],
+ "018-cap03-caso-de-abertura-e-estrutura-e-class": [
+  [
+   "Se a pena do crime aumenta depois do fato, qual pena o juiz aplica?",
+   "No caso de abertura, a resposta depende de dois pontos: o momento em que o fato foi praticado e a natureza da mudança, se mais grave ou mais benéfica. O capítulo oferece o roteiro para analisar essas situações, e cada caso depende dos fatos."
+  ],
+  [
+   "Como é a estrutura de uma norma penal que define um crime?",
+   "O tipo incriminador tem dois preceitos: o primário, que descreve a conduta, como \"matar alguém\", e o secundário, que traz a pena cominada. Além das normas incriminadoras, existem as permissivas e as explicativas ou complementares."
+  ]
+ ],
+ "019-cap03-interpretacao-da-lei-penal": [
+  [
+   "Qual a diferença entre interpretação analógica e analogia no Direito Penal?",
+   "Na interpretação analógica a própria lei traz exemplos e uma fórmula genérica final, que o juiz preenche com casos semelhantes. Na analogia não existe norma para o caso, e o juiz aplica a de caso semelhante."
+  ],
+  [
+   "A analogia pode ser usada contra o réu?",
+   "Segundo o post, em Direito Penal só se admite a analogia a favor do réu, pois a analogia contra o réu viola a reserva legal."
+  ]
+ ],
+ "020-cap03-norma-penal-em-branco-e-conflito-apa": [
+  [
+   "O que é uma norma penal em branco?",
+   "É a norma cujo preceito primário é incompleto e precisa ser completado por outra norma. Quando o complemento vem de lei, ela é homogênea; quando vem de ato infralegal, como uma portaria, é heterogênea."
+  ],
+  [
+   "Como se resolve o conflito aparente de normas penais?",
+   "Quando um só fato parece caber em várias normas, mas só uma incide, usam-se critérios como especialidade, subsidiariedade, consunção e alternatividade. Por exemplo, o infanticídio é especial em relação ao homicídio, e quem pratica vários verbos do art. 33 da Lei de Drogas sobre a mesma droga comete um só tráfico."
+  ]
+ ],
+ "022-cap03-lei-penal-no-espaco": [
+  [
+   "Um avião ou navio brasileiro no exterior é considerado território nacional?",
+   "Depende do caso. Embarcações e aeronaves brasileiras públicas ou a serviço do governo contam como território nacional onde quer que estejam; as mercantes ou privadas contam quando estão em alto-mar ou no espaço aéreo correspondente."
+  ],
+  [
+   "Como se define o lugar do crime quando a conduta ocorre num país e o resultado em outro?",
+   "O art. 6º adota a teoria da ubiquidade: considera-se praticado o crime onde ocorreu a ação ou omissão, no todo ou em parte, e também onde se produziu ou deveria produzir-se o resultado. Isso não se confunde com a competência interna, que segue regras próprias do CPP."
+  ]
+ ],
+ "025-cap04-caso-de-abertura-e-tipo-penal-concei": [
+  [
+   "O que é tipo penal e qual a diferença para tipicidade?",
+   "Tipo penal é o modelo legal de conduta proibida, descrito pelo legislador com a pena cominada. Tipicidade é a correspondência entre o fato concreto e esse modelo, e o ato de enquadrar o fato no tipo é a adequação típica."
+  ],
+  [
+   "O que é adequação típica mediata?",
+   "É quando o fato só se enquadra no tipo com o auxílio de uma norma de extensão, como a que prevê a tentativa, o concurso de pessoas ou a omissão imprópria. Sem essa norma, a conduta seria atípica."
+  ]
+ ],
+ "026-cap04-elementos-do-tipo": [
+  [
+   "Qual a diferença entre elementos descritivos e normativos do tipo penal?",
+   "Os descritivos são percebidos pelos sentidos ou por simples constatação, como matar, alguém ou coisa móvel, e não exigem juízo de valor. Os normativos exigem uma valoração jurídica ou cultural para serem compreendidos, como coisa alheia ou funcionário público."
+  ],
+  [
+   "O que são os elementos subjetivos especiais do tipo?",
+   "São finalidades ou intenções exigidas além do dolo, antes chamadas de dolo específico. Exemplos são a expressão para si ou para outrem no furto e o fim de obter vantagem na extorsão mediante sequestro; a falta da finalidade pode levar à atipicidade ou à desclassificação."
+  ]
+ ],
+ "027-cap04-classificacao-dos-tipos-penais-e-tip": [
+  [
+   "Qual a diferença entre tipo fundamental e tipo derivado?",
+   "O tipo fundamental ou básico é o modelo simples, como o art. 155, caput. Os tipos derivados acrescentam elementos ao fundamental, formando versões qualificadas ou privilegiadas."
+  ],
+  [
+   "Quando um crime é comum, próprio ou de mão própria?",
+   "Nos crimes comuns qualquer pessoa pode praticar a conduta. Nos próprios é exigida uma qualidade especial do autor, como ser funcionário público, e nos de mão própria só o próprio agente pode executar a conduta."
+  ]
+ ],
+ "028-cap04-adequacao-social-e-principio-da-insi": [
+  [
+   "A adequação social revoga um crime que a sociedade aceita?",
+   "Não. O post explica que o costume não revoga lei, de modo que a adequação social serve apenas como critério de interpretação do tipo, e não como exclusão automática."
+  ],
+  [
+   "O que a insignificância exclui e quais vetores o STF exige?",
+   "A insignificância exclui a tipicidade material. A orientação citada do STF exige, cumulativamente, mínima ofensividade, nenhuma periculosidade social, reduzidíssimo grau de reprovabilidade e inexpressividade da lesão, e o baixo valor do bem é só um indicador."
+  ]
+ ],
+ "029-cap04-bagatela-impropria-irrelevancia-pena": [
+  [
+   "O que é a bagatela imprópria e como ela difere da insignificância?",
+   "Na bagatela imprópria o fato continua sendo crime, mas a pena se mostra desnecessária por circunstâncias posteriores ou do contexto, como a reparação do dano. Na insignificância, o fato já é inexpressivo desde a conduta e fica sem tipicidade material, levando à absolvição."
+  ],
+  [
+   "O que são crimes de perigo abstrato e eles são constitucionais?",
+   "Nos crimes de perigo abstrato, o legislador presume o perigo pela própria conduta, bastando a conduta para a consumação. O texto aponta três posições: inconstitucionalidade, constitucionalidade condicionada e constitucionalidade plena, e a jurisprudência examina a questão com análise de proporcionalidade."
+  ]
+ ],
+ "031-cap05-caso-de-abertura-e-onde-estamos-na-t": [
+  [
+   "Que questões o caso do andaime e do operário Jair propõe analisar?",
+   "O caso leva a perguntar quem deu causa à morte: a engenheira que não embargou o serviço, o operário que não usou o cinto ou o hospital que errou na transfusão. Para isso, o capítulo usa a posição de garante, a causalidade da omissão, a concorrência da vítima, a causa superveniente e a imputação objetiva."
+  ],
+  [
+   "O que o capítulo 5 estuda dentro da teoria do crime?",
+   "Ele inicia o estudo da estrutura analítica do crime e percorre o fato típico em seus elementos objetivos: conceito de crime, sujeitos, classificação, conduta, resultado, nexo causal, imputação objetiva e omissão. O lado subjetivo (dolo, culpa e erro) fica para o capítulo 6."
+  ]
+ ],
+ "032-cap05-conceitos-de-crime": [
+  [
+   "Quais são as formas clássicas de definir crime?",
+   "O post apresenta o conceito formal, que vê crime como a conduta proibida por lei sob ameaça de pena, o material, que o vê como lesão ou perigo a um bem jurídico relevante, e o analítico, que decompõe o crime em elementos."
+  ],
+  [
+   "Na teoria tripartida, quais são os elementos do crime?",
+   "São o fato típico, a ilicitude e a culpabilidade. O post informa que essa teoria é a majoritária e que a punibilidade não é elemento do crime nas teorias majoritárias, mas sua consequência jurídica."
+  ]
+ ],
+ "033-cap05-sujeitos-e-objetos-do-crime": [
+  [
+   "Quem pode ser sujeito ativo de um crime e a pessoa jurídica pode ser punida?",
+   "Em regra, é a pessoa humana que pratica a conduta típica ou concorre para ela. A pessoa jurídica responde penalmente, no direito brasileiro, apenas por crimes ambientais, com base no art. 225, § 3º, da Constituição e na Lei 9.605/1998."
+  ],
+  [
+   "Qual a diferença entre objeto material e objeto jurídico do crime?",
+   "O objeto material é a pessoa ou a coisa sobre a qual recai a conduta, como o corpo da vítima ou a coisa subtraída. O objeto jurídico é o bem ou interesse que a norma protege, como a vida, o patrimônio ou a fé pública."
+  ]
+ ],
+ "034-cap05-classificacao-dos-crimes": [
+  [
+   "Por que estudar a classificação dos crimes?",
+   "Porque cada classificação define como o crime se consuma, se admite tentativa, como se dá o concurso de pessoas, qual a prova exigida e qual a lei aplicável no tempo. Não é mera questão de rotulagem."
+  ],
+  [
+   "Qual a diferença entre crime material, formal e de mera conduta?",
+   "No crime material o tipo exige o resultado para a consumação, como no homicídio. No formal a consumação ocorre com a conduta, antes do resultado, como na extorsão, e no de mera conduta o tipo não descreve resultado naturalístico, como na violação de domicílio."
+  ]
+ ],
+ "035-cap05-conduta-e-as-teorias-da-acao": [
+  [
+   "O que é conduta para o Direito Penal e por que ela importa?",
+   "Conduta é o comportamento humano, voluntário e consciente, dirigido a um fim. Em qualquer teoria, sem conduta voluntária não há fato típico."
+  ],
+  [
+   "Quais situações excluem a conduta?",
+   "Excluem a conduta a coação física irresistível, os atos reflexos e os estados de inconsciência, como sonambulismo, desmaio, hipnose e sono. Já a coação moral irresistível deixa a conduta existir, mas afasta a culpabilidade."
+  ]
+ ],
+ "036-cap05-resultado-e-nexo-de-causalidade-art": [
+  [
+   "Como se descobre se uma conduta foi causa do resultado?",
+   "O Código adotou a teoria da equivalência dos antecedentes, com o teste da eliminação hipotética: suprime-se mentalmente a conduta e, se o resultado desaparecer, ela é causa. Para evitar o regresso ao infinito, exige-se também dolo ou culpa do agente."
+  ],
+  [
+   "O que são concausas e quando uma causa superveniente afasta a responsabilidade?",
+   "Concausa é a causa que concorre com a conduta do agente para o resultado, podendo ser absoluta ou relativamente independente. Pelo art. 13, § 1º, a causa superveniente relativamente independente exclui a imputação quando, por si só, produziu o resultado, mas o agente responde pelos fatos anteriores que praticou."
+  ]
+ ],
+ "037-cap05-imputacao-objetiva": [
+  [
+   "Para que serve a teoria da imputação objetiva?",
+   "Ela propõe que a causalidade é necessária, mas não suficiente para atribuir um resultado ao agente. É preciso um juízo normativo, feito no tipo objetivo, sobre se o resultado é mesmo obra dele."
+  ],
+  [
+   "Quando não há imputação do resultado ao agente?",
+   "Por exemplo, quando ele permanece no risco permitido ou diminui o risco, quando o resultado concretiza outro risco, ou quando decorre de autocolocação consciente da vítima em perigo. Cada caso depende dos fatos concretos."
+  ]
+ ],
+ "038-cap05-crimes-omissivos": [
+  [
+   "Qual a diferença entre crime omissivo próprio e impróprio?",
+   "No omissivo próprio, o tipo descreve um não fazer e o dever de agir está na própria lei, como na omissão de socorro. No impróprio, o tipo é de resultado e responde quem tinha o dever jurídico de evitá-lo e podia fazê-lo."
+  ],
+  [
+   "Quem pode responder por omissão imprópria?",
+   "Somente quem está na posição de garante, ou seja, quem tem o dever de agir por lei, por ter assumido a responsabilidade ou por ter criado o risco com seu comportamento anterior. Além disso, é preciso que a pessoa pudesse agir naquele momento."
+  ]
+ ],
+ "039-cap05-dirigente-de-pessoa-juridica-omissao": [
+  [
+   "O diretor de uma empresa responde automaticamente pelo crime ambiental cometido nela?",
+   "Não. A Lei 9.605/1998 exige que o dirigente saiba da conduta criminosa de outra pessoa e deixe de impedi-la quando podia agir para evitá-la. O cargo, sozinho, não basta, pois isso seria responsabilidade penal objetiva, que é vedada."
+  ],
+  [
+   "Por que a denúncia precisa descrever a conduta de cada acusado nos crimes societários?",
+   "Porque a lei pune quem concorre para o crime na medida de sua culpabilidade, e não por simplesmente ser sócio. O Ministério Público deve descrever a conduta individual de cada acusado, sob pena de inépcia, e a mera menção ao contrato social sem ligar o acusado ao fato não é aceita."
+  ]
+ ],
+ "041-cap06-o-dolo-art-18-i": [
+  [
+   "Quando o crime é considerado doloso?",
+   "Quando o agente quis o resultado ou assumiu o risco de produzi-lo. O dolo tem um componente cognitivo, a consciência dos elementos do tipo, e um volitivo, a vontade de realizá-los ou a aceitação do risco."
+  ],
+  [
+   "O que é dolo eventual?",
+   "É quando o agente prevê o resultado como possível e o aceita, como em \"seja como for, prossigo\". O texto o distingue da culpa consciente, que ocorreria se bastasse apenas a previsão do resultado."
+  ]
+ ],
+ "042-cap06-a-culpa-art-18-ii-e-paragrafo-unico": [
+  [
+   "Quando uma pessoa pode ser punida por crime culposo?",
+   "A punição da culpa é restritiva: só nos casos expressos em lei. Por isso, segundo o post, não há furto, dano ou apropriação indébita culposos."
+  ],
+  [
+   "Qual a diferença entre imprudência, negligência e imperícia?",
+   "Imprudência é agir sem a cautela devida, negligência é deixar de adotar a cautela devida e imperícia é a falta de aptidão técnica no exercício de arte, ofício ou profissão. Cada caso depende dos fatos."
+  ]
+ ],
+ "043-cap06-dolo-eventual-culpa-consciente": [
+  [
+   "Qual a diferença entre dolo eventual e culpa consciente?",
+   "Nos dois casos o agente prevê o resultado, mas no dolo eventual ele aceita que ocorra, e na culpa consciente ele rejeita e confia que não vai acontecer. Por isso o dolo eventual leva à pena do crime doloso, e a culpa consciente, à do crime culposo, se previsto."
+  ],
+  [
+   "A embriaguez ao volante significa automaticamente dolo eventual?",
+   "Segundo o texto, a embriaguez não presume o dolo, e o dolo eventual é inferido de circunstâncias objetivas provadas, nenhuma delas suficiente isoladamente. Havendo dolo eventual, o crime é homicídio doloso, de competência do Júri; sem ele, aplicam-se as figuras culposas do Código de Trânsito. Cada caso depende dos fatos e da prova."
+  ]
+ ],
+ "044-cap06-crime-qualificado-pelo-resultado-e-p": [
+  [
+   "O que é crime preterdoloso?",
+   "É aquele em que o agente quis menos do que ocorreu: há dolo quanto ao fato inicial e culpa quanto ao resultado mais grave. O exemplo do post é o soco que derruba a vítima, que bate a cabeça e morre."
+  ],
+  [
+   "Qual a diferença entre erro de tipo inevitável e evitável?",
+   "No erro de tipo, o agente não sabe o que faz. Se o erro é inevitável, exclui dolo e culpa e o fato é atípico; se é evitável, exclui o dolo, mas permite punição por culpa, se houver tipo culposo."
+  ]
+ ],
+ "045-cap06-descriminantes-putativas-art-20-1o": [
+  [
+   "O que acontece com quem age por engano achando que estava em legítima defesa?",
+   "Se o erro foi plenamente justificado pelas circunstâncias, o agente é isento de pena. Se o erro era evitável, ele pode responder por crime culposo, caso esse crime esteja previsto."
+  ],
+  [
+   "O que é erro de tipo permissivo?",
+   "É o erro sobre os pressupostos de fato de uma causa de justificação, como achar que há uma agressão que na verdade não existe. O post dá o exemplo do segurança que reage ao ver um isqueiro e acha que é uma arma."
+  ]
+ ],
+ "046-cap06-erro-determinado-por-terceiro-erro-s": [
+  [
+   "Quando alguém é enganado e comete um crime por erro, quem responde por ele?",
+   "No erro provocado por terceiro, responde pelo crime o terceiro que determinou o erro, chamado de autor mediato. O executor enganado só responde se tiver agido com culpa, isto é, se o erro era evitável."
+  ],
+  [
+   "Qual a diferença entre erro sobre a pessoa e aberratio ictus?",
+   "No erro sobre a pessoa, o agente confunde a vítima e atinge quem pensava ser o alvo. Na aberratio ictus, ele mira a pessoa certa, mas erra o golpe e atinge outra. Em ambos os casos considera-se a pessoa que se pretendia atingir, e, se as duas forem atingidas, aplica-se o concurso formal."
+  ]
+ ],
+ "047-cap06-erro-de-proibicao-art-21": [
+  [
+   "Desconhecer a lei livra alguém da pena?",
+   "Não, o desconhecimento da lei é inescusável e serve apenas como atenuante. O que pode isentar de pena é o erro sobre a ilicitude do fato, quando inevitável."
+  ],
+  [
+   "O que é erro de proibição e qual o seu efeito?",
+   "É quando o agente sabe o que faz, mas supõe que a conduta é permitida. Se o erro era inevitável, isenta de pena, e se era evitável, a pena pode ser diminuída de um sexto a um terço, conforme as circunstâncias de cada caso."
+  ]
+ ],
+ "048-cap07-caso-de-abertura-e-tipicidade-e-ilic": [
+  [
+   "Qual é a relação entre tipicidade e ilicitude segundo a teoria majoritária?",
+   "Pela teoria indiciária, o fato típico é indício de ilicitude, uma presunção relativa que cede diante da prova de uma causa de justificação. Havendo fundada dúvida sobre a justificante, o juiz absolve."
+  ],
+  [
+   "O que o caso do vigilante Rogério pergunta?",
+   "O caso pergunta se o primeiro disparo está amparado pela legítima defesa, se o segundo também está e, se não, que tipo de excesso houve. Pergunta ainda se a dependência química afeta a culpabilidade, e a solução depende dos fatos."
+  ]
+ ],
+ "049-cap07-causas-de-exclusao-da-ilicitude-art": [
+  [
+   "Quais são as causas que excluem a ilicitude do fato?",
+   "O Código prevê o estado de necessidade, a legítima defesa, o estrito cumprimento de dever legal e o exercício regular de direito. Quem age amparado por elas não comete crime, mas responde pelo excesso, doloso ou culposo."
+  ],
+  [
+   "Em que consiste o estado de necessidade e quem não pode alegá-lo?",
+   "É a situação de quem pratica o fato para salvar de perigo atual, que não provocou por sua vontade nem podia evitar de outro modo, direito próprio ou alheio cujo sacrifício não era razoável exigir. Não pode alegá-lo quem tinha o dever legal de enfrentar o perigo, como bombeiro, policial ou salva-vidas profissional."
+  ]
+ ],
+ "050-cap07-excesso-art-23-paragrafo-unico-e-col": [
+  [
+   "O que é excesso nas causas de justificação?",
+   "Segundo o art. 23, parágrafo único, o agente responde pelo excesso doloso ou culposo. O excesso pode ser intensivo, quando a reação é desproporcional durante a agressão, ou extensivo, quando continua depois de cessada a agressão."
+  ],
+  [
+   "O que é o excesso exculpante?",
+   "É a situação em que medo, susto ou perturbação de ânimo tornam inexigível conduta diversa. O post explica que não está previsto em lei e é construção da doutrina e da jurisprudência, e que o excesso doloso não pode ser tratado como exculpante."
+  ]
+ ],
+ "051-cap07-culpabilidade-teorias-e-principio-e": [
+  [
+   "Qual teoria da culpabilidade o Código Penal adota?",
+   "Segundo o post, desde 1984 o Código Penal adota a teoria normativa pura, em que dolo e culpa migram para o tipo. Os elementos da culpabilidade passam a ser a imputabilidade, a potencial consciência da ilicitude e a exigibilidade de conduta diversa."
+  ],
+  [
+   "Ter uma doença mental isenta automaticamente de pena?",
+   "Não. O critério é biopsicológico: além da causa biológica, o agente precisa ser inteiramente incapaz de entender o caráter ilícito do fato ou de se determinar, ao tempo da ação. Isso é apurado em perícia, e cada caso depende dos fatos."
+  ]
+ ],
+ "052-cap07-emocao-paixao-e-embriaguez-art-28": [
+  [
+   "A embriaguez ou uma forte emoção isentam alguém de pena?",
+   "Em regra, não: a emoção, a paixão e a embriaguez voluntária ou culposa não excluem a imputabilidade penal. A emoção pode, porém, atenuar a pena ou privilegiar o homicídio em certas situações previstas em lei."
+  ],
+  [
+   "Que tipo de embriaguez pode isentar ou reduzir a pena?",
+   "A embriaguez acidental, causada por caso fortuito ou força maior. Se for completa e a pessoa era inteiramente incapaz, há isenção de pena; se for incompleta, a pena pode ser reduzida de um a dois terços. Cada caso depende dos fatos."
+  ]
+ ],
+ "053-cap07-dependencia-quimica-e-efeito-de-drog": [
+  [
+   "A dependência de drogas pode isentar alguém de pena?",
+   "Sim, é isento de pena quem, em razão da dependência, era ao tempo da ação inteiramente incapaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento. A norma vale para qualquer infração, não só as da Lei de Drogas, e a condição é reconhecida por perícia."
+  ],
+  [
+   "E se a capacidade era apenas reduzida?",
+   "Nesse caso as penas podem ser reduzidas de um terço a dois terços, segundo o art. 46 da Lei 11.343/2006. O texto destaca que essa fração difere da do Código Penal, que é de um a dois terços."
+  ]
+ ],
+ "054-cap08-caso-de-abertura-e-o-que-este-capitu": [
+  [
+   "O que é o iter criminis?",
+   "É o caminho do crime, da cogitação à consumação. A cogitação é impunível, e a preparação, em regra, também, salvo quando a lei a transforma em crime autônomo."
+  ],
+  [
+   "Que institutos o capítulo percorre além das fases do crime?",
+   "Trata de tentativa, desistência voluntária, arrependimento eficaz, arrependimento posterior, crime impossível e flagrante preparado. Depois trata do concurso de pessoas, como coautoria e participação."
+  ]
+ ],
+ "055-cap08-tentativa-art-14-ii-e-paragrafo-unic": [
+  [
+   "Quando se diz que o crime foi apenas tentado?",
+   "O crime é tentado quando, iniciada a execução, ele não se consuma por circunstâncias alheias à vontade do agente, e o agente tinha o dolo de consumar. Em regra, a pena é a do crime consumado diminuída de um a dois terços."
+  ],
+  [
+   "Como o juiz escolhe a fração de redução da pena na tentativa?",
+   "A fração depende do caminho do crime percorrido, isto é, da proximidade da consumação: quanto mais perto do resultado, menor a redução, e quanto mais longe, maior. As circunstâncias do art. 59 não servem para escolher a fração, pois já foram consideradas na pena-base."
+  ]
+ ],
+ "056-cap08-desistencia-voluntaria-e-arrependime": [
+  [
+   "Qual a diferença entre desistência voluntária e arrependimento eficaz?",
+   "Na desistência voluntária, o agente para de agir durante a execução, embora pudesse continuar. No arrependimento eficaz, depois de esgotados os atos executórios, ele age para impedir que o resultado ocorra. Em ambos, só responde pelos atos já praticados."
+  ],
+  [
+   "Desistir por causa da chegada da polícia conta como desistência voluntária?",
+   "Não. O post explica que basta que a decisão seja livre, mas não vale a desistência provocada por obstáculo externo concreto, como alarme, chegada da polícia ou reação da vítima."
+  ]
+ ],
+ "057-cap08-arrependimento-posterior-art-16": [
+  [
+   "Reparar o dano reduz a pena?",
+   "Nos crimes sem violência ou grave ameaça à pessoa, a pena é reduzida de um a dois terços se o dano for reparado ou a coisa restituída, por ato voluntário, até o recebimento da denúncia ou da queixa. A reparação deve ser integral, em regra."
+  ],
+  [
+   "Qual a diferença entre arrependimento eficaz e arrependimento posterior?",
+   "O arrependimento eficaz impede o resultado. No arrependimento posterior, o crime já se consumou e o agente repara o dano, o que funciona como causa de diminuição de pena."
+  ]
+ ],
+ "058-cap08-crime-impossivel-delito-putativo-e-f": [
+  [
+   "Quando a tentativa não é punida por ser crime impossível?",
+   "Quando, por ineficácia absoluta do meio ou absoluta impropriedade do objeto, é impossível consumar o crime, como usar açúcar em vez de veneno ou tentar matar quem já morreu. Se a ineficácia for apenas relativa, a tentativa continua punível."
+  ],
+  [
+   "Qual a diferença entre flagrante preparado e flagrante esperado?",
+   "No preparado, o agente provocador induz o autor a praticar o crime e ao mesmo tempo impede a consumação, o que gera crime impossível, conforme a Súmula 145 do STF. No esperado, a polícia apenas aguarda um crime que o autor já decidira cometer, e a prisão é válida."
+  ]
+ ],
+ "059-cap08-concurso-de-pessoas-teorias-e-sistem": [
+  [
+   "O que diz a teoria monista sobre o concurso de pessoas?",
+   "Pela teoria monista, todos os que concorrem para o mesmo fato respondem pelo mesmo crime. O Código Penal a adotou como regra, em versão temperada, em que a pena é individualizada na medida da culpabilidade de cada um."
+  ],
+  [
+   "Quais são os requisitos do concurso de pessoas?",
+   "São quatro: pluralidade de agentes e de condutas, relevância causal de cada contribuição, liame subjetivo e identidade de infração penal. O liame subjetivo dispensa ajuste prévio, bastando a adesão à vontade do outro."
+  ]
+ ],
+ "060-cap08-autoria-e-coautoria": [
+  [
+   "Quem é considerado autor de um crime?",
+   "Pelo critério objetivo-formal, autor é quem realiza o verbo do tipo. Pela teoria do domínio do fato, é quem domina o se e o como da realização típica."
+  ],
+  [
+   "Ser sócio ou diretor basta para ser condenado pela teoria do domínio do fato?",
+   "Não. O post afirma que a teoria não cria responsabilidade objetiva e que a condição de sócio, diretor ou gerente não basta, sendo preciso descrever e provar o vínculo do acusado com o fato."
+  ]
+ ],
+ "061-cap08-participacao": [
+  [
+   "Quem é o partícipe e de que formas ele pode contribuir para o crime?",
+   "Partícipe é quem concorre para o crime sem dominar o fato. A participação pode ser moral, por induzimento ou instigação, ou material, por auxílio, como o fornecimento de meios, informações ou apoio."
+  ],
+  [
+   "O que acontece se um dos envolvidos quis participar de crime menos grave?",
+   "Pela cooperação dolosamente distinta, ele responde pela pena do crime menos grave que quis praticar. Essa pena é aumentada até a metade se o resultado mais grave era previsível. Cada caso depende dos fatos."
+  ]
+ ],
+ "063-cap09-caso-de-abertura-e-unidade-e-plurali": [
+  [
+   "O que se deve verificar antes de falar em concurso de crimes?",
+   "É preciso descartar situações em que há crime único ou em que apenas uma norma incide, como o conflito aparente de normas, o tipo misto alternativo e a progressão criminosa. Só havendo pluralidade de crimes do mesmo agente é que se fala em concurso."
+  ],
+  [
+   "Que temas o caso de Henrique e do despejo de resíduos ilustra?",
+   "O atropelamento de várias pessoas com uma só manobra remete ao concurso formal. Os furtos repetidos remetem ao crime continuado, e o despejo de resíduo por ordem do conselho de administração abre a discussão sobre a responsabilidade penal da pessoa jurídica."
+  ]
+ ],
+ "064-cap09-concurso-material-art-69-e-concurso": [
+  [
+   "O que é concurso material de crimes?",
+   "Ocorre quando o agente, por mais de uma ação ou omissão, pratica dois ou mais crimes, idênticos ou não. As penas privativas de liberdade são somadas, depois de o juiz dosar a pena de cada crime separadamente."
+  ],
+  [
+   "Qual a diferença entre concurso material e concurso formal?",
+   "No material há mais de uma conduta; no formal, uma só ação ou omissão produz dois ou mais crimes. No concurso formal próprio aplica-se a mais grave das penas, aumentada de um sexto até a metade, em vez de somar."
+  ]
+ ],
+ "068-cap09-responsabilidade-penal-da-pessoa-jur": [
+  [
+   "Uma empresa pode responder criminalmente no Brasil?",
+   "Sim, mas somente nos crimes ambientais, com base no art. 225, § 3º, da Constituição e na Lei 9.605/1998, e essa é a posição aceita pelo STF e pelo STJ. Fora do meio ambiente, a pessoa jurídica não é ré em ação penal."
+  ],
+  [
+   "A Lei Anticorrupção cria responsabilidade penal para a empresa?",
+   "Não. A Lei 12.846/2013 responsabiliza a pessoa jurídica de forma objetiva, mas nos âmbitos administrativo e civil, e não no penal. Confundir as duas é um erro comum em provas."
+  ]
+ ],
+ "069-cap09-requisitos-e-dupla-imputacao-lei-9-6": [
+  [
+   "Quando uma empresa pode responder penalmente por crime ambiental?",
+   "Segundo o art. 3º da Lei 9.605/1998, quando a infração é cometida por decisão do representante legal ou contratual, ou do órgão colegiado, no interesse ou benefício da entidade. São dois requisitos: a origem da decisão e o interesse ou benefício da empresa."
+  ],
+  [
+   "Para denunciar a empresa é preciso denunciar também a pessoa física?",
+   "Não. O STF, no RE 548.181, afastou a exigência da chamada dupla imputação, e o STJ acompanhou. Identificar os agentes internos continua relevante, mas não é condição da denúncia."
+  ]
+ ],
+ "070-cap09-o-dirigente-decisao-omissao-e-cargo": [
+  [
+   "O dirigente de uma empresa responde pelo crime só por ocupar o cargo?",
+   "Não. O cargo, sozinho, não basta, pois seria responsabilidade penal objetiva. O dirigente responde como autor ou partícipe se decidiu, ordenou ou executou a conduta."
+  ],
+  [
+   "Quais são os requisitos do dever de garante do art. 2º da Lei 9.605/1998?",
+   "São três, cumulativos: conhecimento da conduta criminosa de outrem, poder de agir para evitá-la e omissão dolosa, isto é, não ter impedido. Cada caso depende dos fatos."
+  ]
+ ],
+ "071-cap09-penas-da-pessoa-juridica-arts-21-a-2": [
+  [
+   "Quais penas podem ser aplicadas a uma empresa por crime ambiental?",
+   "As penas são multa, restritivas de direitos e prestação de serviços à comunidade, aplicadas isolada, cumulativa ou alternativamente. As restritivas incluem suspensão de atividades, interdição de estabelecimento e proibição de contratar com o Poder Público por até dez anos."
+  ],
+  [
+   "O que é a liquidação forçada da pessoa jurídica?",
+   "É a medida decretada quando a empresa foi constituída ou utilizada, preponderantemente, para permitir, facilitar ou ocultar a prática de crime definido na lei. Nesse caso, o patrimônio é considerado instrumento do crime e perdido em favor do Fundo Penitenciário Nacional."
+  ]
+ ],
+ "072-cap09-crime-e-contravencao-nocoes-compleme": [
+  [
+   "Qual a diferença entre crime e contravenção?",
+   "No direito brasileiro, a diferença é de grau, e não de natureza, e se identifica pela pena cominada. Ambas são espécies de infração penal."
+  ],
+  [
+   "A tentativa de contravenção é punida?",
+   "Não, segundo o post, a tentativa de contravenção não é punível. A prisão simples, pena das contravenções, é cumprida sem rigor penitenciário, em regime semiaberto ou aberto, e não excede cinco anos."
+  ]
+ ],
+ "073-cap10-caso-de-abertura-e-por-que-estudar-a": [
+  [
+   "Qual a diferença entre causalismo, finalismo e funcionalismo?",
+   "No causalismo, o tipo é objetivo e o elemento psicológico fica para a culpabilidade. No finalismo, a conduta é dirigida a um fim e dolo e culpa integram o tipo. No funcionalismo, a imputação depende da criação de um risco proibido que se realiza no resultado."
+  ],
+  [
+   "Por que importa saber qual escola se adota na teoria do crime?",
+   "Porque as respostas a perguntas de prova, como em que momento se examina o dolo, dependem da escola adotada. O post diz que o importante é entender onde cada elemento é colocado e o conteúdo de cada categoria."
+  ]
+ ],
+ "074-cap10-causalismo-naturalista-liszt-e-belin": [
+  [
+   "O que defende o causalismo naturalista de Liszt e Beling?",
+   "Defende que o Direito Penal deve ser científico, como as ciências naturais. A ação é um movimento corporal voluntário que causa uma modificação no mundo exterior, sem importar a finalidade do agente, e dolo e culpa ficam na culpabilidade."
+  ],
+  [
+   "O que o neokantismo mudou em relação ao causalismo naturalista?",
+   "Passou a ver o Direito Penal como ciência cultural, que trabalha com valores. Com isso, reconheceu elementos normativos e subjetivos especiais no tipo e fez da culpabilidade um juízo de reprovação, que inclui a exigibilidade de conduta diversa."
+  ]
+ ],
+ "075-cap10-finalismo-welzel": [
+  [
+   "Qual é a ideia central do finalismo de Welzel?",
+   "Para Welzel, a ação humana é exercício de atividade final: o homem antecipa mentalmente fins, escolhe meios e conduz o processo causal. Por isso a ação é \"vidente\", e não \"cega\" como no causalismo."
+  ],
+  [
+   "O que muda no sistema penal com o finalismo?",
+   "O dolo passa a integrar a ação e, portanto, o tipo, e a consciência da ilicitude vai para a culpabilidade, como potencial consciência da ilicitude. O erro sobre elementos do tipo exclui o dolo, e o erro sobre a ilicitude atinge a culpabilidade."
+  ]
+ ],
+ "076-cap10-funcionalismo-roxin-e-jakobs": [
+  [
+   "O que é funcionalismo no Direito Penal?",
+   "O funcionalismo não discute a natureza da ação, mas a função que o sistema do crime deve cumprir, trazendo a política criminal para ao lado da dogmática."
+  ],
+  [
+   "Qual a diferença entre o funcionalismo de Roxin e o de Jakobs?",
+   "Para Roxin, as categorias do crime se constroem a partir das finalidades político-criminais, como proteção de bens jurídicos e prevenção. Para Jakobs, o Direito Penal protege a vigência da norma, e a pena reafirma essa vigência."
+  ]
+ ],
+ "077-cap10-o-que-o-brasil-adota": [
+  [
+   "Qual estrutura do crime o Código Penal brasileiro adotou?",
+   "A reforma da Parte Geral de 1984 incorporou a estrutura finalista, na qual dolo e culpa integram a conduta típica e não a culpabilidade. O erro sobre elemento do tipo exclui o dolo, e o erro sobre a ilicitude é tratado na culpabilidade."
+  ],
+  [
+   "A imputação objetiva está prevista no Código Penal?",
+   "A teoria da imputação objetiva não está no texto do Código, mas é aceita em parte da doutrina e da jurisprudência como filtro do nexo causal. O art. 13, § 1º, é muitas vezes lido como porta de entrada dessas ideias."
+  ]
+ ],
+ "078-cap10-concepcoes-de-crime-tripartida-bipar": [
+  [
+   "O que diz a teoria tripartida do crime?",
+   "Para ela, o crime é fato típico, ilícito e culpável. A culpabilidade é elemento do crime, de modo que, sem ela, não há crime e o agente é absolvido."
+  ],
+  [
+   "Como a teoria bipartida trata a culpabilidade?",
+   "Ela entende que o crime é fato típico e ilícito, e que a culpabilidade é pressuposto da pena, não elemento do crime. Um dos argumentos é que o Código usa a expressão \"isento de pena\", e não \"não há crime\", para os casos de culpabilidade."
+  ]
+ ],
+ "079-cap10-roteiro-de-resolucao-de-questao": [
+  [
+   "Qual a ordem para resolver uma questão de teoria do crime?",
+   "O roteiro é sequencial: primeiro se delimita o fato, depois se analisa o fato típico e em seguida a ilicitude. Só se passa ao degrau seguinte se o anterior estiver preenchido."
+  ],
+  [
+   "O que acontece se o fato for atípico na análise?",
+   "Se o fato é atípico, o raciocínio termina ali e a resposta é que não há crime, fundamentada no ponto que falhou. A análise de cada caso depende dos fatos."
+  ]
+ ],
+ "080-cap10-casos-integrados-comentados": [
+  [
+   "Uma enfermeira que aplica a dose errada indicada no prontuário responde pela morte do paciente?",
+   "Depende da previsibilidade do erro. Pelo princípio da confiança, ela pode confiar no prontuário; se o erro era perceptível para uma enfermeira diligente, há homicídio culposo, e se não era, o fato é atípico para ela. Cada caso depende dos fatos."
+  ],
+  [
+   "O que acontece quando alguém mata supondo, por erro, estar sendo agredido?",
+   "Trata-se de legítima defesa putativa. Se o erro era plenamente justificado pelas circunstâncias, afasta-se o dolo e há isenção de pena; se era evitável, afasta-se o dolo, mas pode haver responsabilidade por homicídio culposo, se previsto o crime culposo."
+  ]
+ ],
+ "081-cap11-caso-de-abertura-e-conceito-principi": [
+  [
+   "O que é pena e como ela se diferencia da medida de segurança?",
+   "A pena é a sanção penal imposta pelo Estado, em processo regular, ao culpado por uma infração penal, e consiste na privação ou restrição de um bem jurídico. A medida de segurança, ao lado dela, funda-se na periculosidade do inimputável ou semi-imputável."
+  ],
+  [
+   "A pena pode passar da pessoa do condenado para os herdeiros?",
+   "Pelo princípio da pessoalidade, nenhuma pena passa da pessoa do condenado. Podem passar aos sucessores, até o limite do patrimônio transferido, a obrigação de reparar o dano e a decretação de perdimento de bens."
+  ]
+ ],
+ "082-cap11-especies-de-pena-art-32": [
+  [
+   "Quais são as espécies de pena previstas no Código Penal?",
+   "As penas são privativas de liberdade, restritivas de direitos e de multa. A Constituição permite ainda, entre outras, a perda de bens e a prestação social alternativa."
+  ],
+  [
+   "Qual a diferença entre reclusão e detenção quanto ao regime inicial?",
+   "A reclusão pode ser cumprida em regime fechado, semiaberto ou aberto. A detenção é cumprida em semiaberto ou aberto, mas pode regredir ao fechado se necessário."
+  ]
+ ],
+ "084-cap11-direitos-e-trabalho-do-preso": [
+  [
+   "O preso tem direito a trabalho remunerado?",
+   "Sim, o trabalho do preso é sempre remunerado, e ele tem os benefícios da Previdência Social. A jornada não pode ser inferior a seis nem superior a oito horas, com descanso aos domingos e feriados, e o trabalho forçado é proibido pela Constituição."
+  ],
+  [
+   "O que é a detração penal?",
+   "É o cômputo, na pena privativa de liberdade e na medida de segurança, do tempo de prisão provisória, de prisão administrativa e de internação em hospital de custódia ou estabelecimento adequado. Em regra, é feita pelo juiz da execução, mas o juiz da condenação deve considerá-la para o regime inicial."
+  ]
+ ],
+ "085-cap11-penas-restritivas-de-direitos-arts-4": [
+  [
+   "Quais são as penas restritivas de direitos?",
+   "O art. 43 prevê a prestação pecuniária, a perda de bens e valores, a prestação de serviços à comunidade ou a entidades públicas, a interdição temporária de direitos e a limitação de fim de semana."
+  ],
+  [
+   "Quando a pena de prisão pode ser substituída por restritiva de direitos?",
+   "Em regra, quando a pena aplicada não passa de quatro anos e o crime não foi cometido com violência ou grave ameaça, ou quando o crime é culposo, desde que o réu não seja reincidente em crime doloso e as circunstâncias indiquem que a substituição basta. A análise depende de cada caso."
+  ]
+ ],
+ "086-cap11-pena-de-multa-arts-49-a-52-e-58": [
+  [
+   "Como é calculada a pena de multa?",
+   "É calculada em dias-multa: o número de dias vai de 10 a 360, e o valor do dia-multa fica entre um trigésimo do maior salário mínimo mensal vigente ao tempo do fato e cinco vezes esse salário. O juiz atende principalmente à situação econômica do réu."
+  ],
+  [
+   "A multa pode ser parcelada, e o que acontece se não for paga?",
+   "Segundo o post, a multa deve ser paga em dez dias após o trânsito em julgado, mas o juiz pode permitir o pagamento em parcelas mensais. Transitada em julgado a sentença, ela é executada como dívida de valor perante o juiz da execução penal."
+  ]
+ ],
+ "087-cap11-sistema-federal-rdd-e-regras-interna": [
+  [
+   "A inclusão em presídio federal de segurança máxima é uma punição disciplinar?",
+   "Não. Segundo o post, ela atende ao interesse da segurança pública ou do próprio preso, não é sanção disciplinar e dura até três anos, renovável por períodos iguais se persistirem os motivos."
+  ],
+  [
+   "Como funciona o Regime Disciplinar Diferenciado (RDD)?",
+   "É um regime de até dois anos, com cela individual, visitas quinzenais de duas pessoas, sem contato físico, e saída da cela por duas horas diárias para banho de sol. Exige decisão prévia e fundamentada do juiz competente, com manifestação do Ministério Público e da defesa."
+  ]
+ ],
+ "088-cap11-saidas-temporarias-nocao": [
+  [
+   "O que mudou na saída temporária com a Lei 14.843/2024?",
+   "A lei, de 11 de abril de 2024, restringiu o art. 122 da LEP e revogou as hipóteses de visita à família e de atividades de retorno ao convívio social. Permaneceu a de frequência a curso supletivo profissionalizante, de instrução de segundo grau ou superior, na comarca do juízo da execução."
+  ],
+  [
+   "Condenado por crime hediondo pode ter saída temporária?",
+   "Pelo texto, os condenados por crimes hediondos ou com violência ou grave ameaça à pessoa não têm direito à saída temporária. A aplicação da nova regra a condenados por fatos anteriores é matéria de controvérsia, então cada caso depende dos fatos."
+  ]
+ ],
+ "089-cap12-caso-de-abertura-e-individualizacao": [
+  [
+   "Em quantos momentos acontece a individualização da pena?",
+   "Em três: o legislativo, quando a lei fixa o mínimo e o máximo; o judicial, na sentença, pela dosimetria; e o executório, na execução, regida pela LEP."
+  ],
+  [
+   "O que o juiz deve considerar ao fixar a pena na sentença?",
+   "O art. 59 manda atender à culpabilidade, aos antecedentes, à conduta social, à personalidade, aos motivos, às circunstâncias e consequências do crime e ao comportamento da vítima. Com isso se estabelecem as penas aplicáveis, a quantidade, o regime inicial e a possível substituição."
+  ]
+ ],
+ "090-cap12-primeira-fase-a-pena-base-e-as-oito": [
+  [
+   "Como o juiz fixa a pena-base na primeira fase da dosimetria?",
+   "Ele examina cada circunstância judicial à luz de dados concretos dos autos e define se é favorável, neutra ou desfavorável, e só a desfavorável aumenta a pena-base. Circunstância sem dado concreto é neutra, e a sentença deve apontar o fato e a prova, sem apenas adjetivar."
+  ],
+  [
+   "Inquéritos e processos em andamento podem aumentar a pena-base?",
+   "Não, pois só condenação definitiva que não configure reincidência pode ser considerada como maus antecedentes. O texto cita a Súmula 444 do STJ, segundo a qual inquéritos e ações penais em curso não agravam a pena-base."
+  ]
+ ],
+ "092-cap12-terceira-fase-causas-de-diminuicao-e": [
+  [
+   "O que ocorre na terceira fase da dosimetria da pena?",
+   "Nela incidem as majorantes e minorantes, da Parte Geral e da Parte Especial. Em regra, elas incidem sobre a pena da segunda fase e podem ultrapassar o máximo ou ficar abaixo do mínimo."
+  ],
+  [
+   "Como se aplica a redução da tentativa?",
+   "A redução é de um a dois terços e é inversamente proporcional ao percurso do iter criminis: quanto mais perto da consumação, menor a redução."
+  ]
+ ],
+ "093-cap12-a-pena-de-multa-na-dosimetria-e-fech": [
+  [
+   "Como o juiz fixa o regime inicial de cumprimento da pena?",
+   "Pelo art. 33, a pena superior a oito anos começa no regime fechado; para não reincidente, de quatro a oito anos, no semiaberto e até quatro anos, no aberto. A gravidade abstrata do crime não basta para agravar o regime."
+  ],
+  [
+   "Os efeitos da condenação do art. 92 são automáticos?",
+   "Não. O post explica que eles devem ser declarados motivadamente na sentença. Entre eles estão a perda de cargo, função pública ou mandato e a inabilitação para dirigir."
+  ]
+ ],
+ "095-cap12-a-pena-na-otica-do-ministerio-public": [
+  [
+   "Como o Ministério Público participa da dosimetria da pena?",
+   "A denúncia não pede um número de pena, mas descreve as circunstâncias que servirão à dosimetria. Nas alegações finais, o promotor aponta o fato e a prova de cada circunstância negativa, as agravantes, as majorantes e fundamenta o regime mais gravoso."
+  ],
+  [
+   "O que a defesa pode fazer na dosimetria da pena?",
+   "Pode afastar circunstâncias sem dado concreto, compensar confissão e reincidência, pedir atenuantes e minorantes e buscar regime menos gravoso e substituição da pena. No recurso exclusivo da defesa, vale a proibição de piorar a situação do réu (reformatio in pejus)."
+  ]
+ ],
+ "097-cap13-suspensao-condicional-da-pena-sursis": [
+  [
+   "O que é o sursis?",
+   "É a suspensão da execução da pena privativa de liberdade: o condenado não vai para a prisão e fica, por um período de prova, sujeito a observação e condições. Se não houver revogação, ao fim do período a pena é considerada extinta."
+  ],
+  [
+   "Quais são os requisitos básicos para o sursis?",
+   "A pena privativa de liberdade não pode ser superior a 2 anos, e a suspensão vale por 2 a 4 anos. O condenado não pode ser reincidente em crime doloso, as circunstâncias do art. 59 devem autorizar a concessão e não pode ser indicada ou cabível a substituição por restritivas de direitos."
+  ]
+ ],
+ "100-cap13-reabilitacao-criminal": [
+  [
+   "O que a reabilitação criminal garante ao condenado?",
+   "Ela assegura o sigilo dos registros sobre o processo e a condenação. Segundo o post, não apaga a condenação para todos os fins."
+  ],
+  [
+   "Quais são os requisitos para pedir a reabilitação?",
+   "O pedido pode ser feito após 2 anos da extinção ou do fim da execução da pena, desde que haja domicílio no País, bom comportamento público e privado e reparação do dano ou prova da impossibilidade de fazê-lo. Cada caso depende dos fatos."
+  ]
+ ],
+ "102-cap14-caso-de-abertura-e-o-mapa-do-capitul": [
+  [
+   "O que é punibilidade e do que trata este capítulo?",
+   "Punibilidade é a possibilidade jurídica de impor e executar a pena e, pela concepção majoritária, não integra o crime, mas é consequência dele. O capítulo trata de quem promove a ação penal, das causas de extinção da punibilidade, da prescrição, da decadência e dos institutos despenalizadores da Lei 9.099/1995."
+  ],
+  [
+   "Quem comete crime patrimonial contra um parente pode ficar isento de pena?",
+   "Pelo texto, é isento de pena quem comete crime patrimonial em prejuízo do cônjuge, na constância da sociedade conjugal, ou de ascendente ou descendente. Essa regra não se aplica ao roubo, à extorsão e, em geral, a casos com grave ameaça ou violência à pessoa. Cada caso depende dos fatos."
+  ]
+ ],
+ "104-cap14-extincao-da-punibilidade": [
+  [
+   "O rol de causas de extinção da punibilidade do art. 107 é completo?",
+   "Não. O post explica que o rol é exemplificativo e há causas fora do Código Penal, como o cumprimento do acordo de não persecução, o pagamento do tributo em certos crimes e a transação penal cumprida."
+  ],
+  [
+   "A morte do condenado impede a cobrança dos efeitos civis da condenação?",
+   "A morte do agente extingue a punibilidade, e a pena não passa para os herdeiros. Os efeitos civis da condenação, porém, são suportados pelo patrimônio transferido aos herdeiros, nos limites da herança."
+  ]
+ ],
+ "105-cap14-prescricao": [
+  [
+   "O que é prescrição penal?",
+   "É a perda, pelo decurso do tempo, do poder de punir ou de executar a pena imposta. É matéria de ordem pública, que pode ser reconhecida de ofício em qualquer fase."
+  ],
+  [
+   "Algum crime é imprescritível?",
+   "Segundo o post, a Constituição declara imprescritíveis apenas o racismo e a ação de grupos armados contra a ordem constitucional e o Estado Democrático. Nada mais é imprescritível, nem mesmo o crime hediondo."
+  ]
+ ],
+ "106-cap14-institutos-despenalizadores-da-lei-9": [
+  [
+   "Quais infrações são processadas nos Juizados Especiais Criminais?",
+   "As infrações de menor potencial ofensivo, que são as contravenções penais e os crimes cuja pena máxima não seja superior a 2 anos, com ou sem multa. O procedimento busca oralidade, simplicidade e, sempre que possível, a reparação dos danos à vítima."
+  ],
+  [
+   "O que é a transação penal e quais são seus efeitos?",
+   "É a proposta do Ministério Público de aplicação imediata de pena restritiva de direitos ou multa. A sentença que a homologa não gera reincidência e é registrada apenas para impedir novo benefício no prazo de 5 anos. A aceitação depende do autor e de seu defensor."
+  ]
+ ],
+ "107-cap14-extincao-da-punibilidade-pelo-pagame": [
+  [
+   "O parcelamento de tributos afeta a persecução penal?",
+   "Pelo art. 9º da Lei 10.684/2003, durante o período em que a pessoa jurídica relacionada com o agente estiver em regime de parcelamento, fica suspensa a pretensão punitiva nos crimes ali indicados. Nesse período a prescrição criminal não corre."
+  ],
+  [
+   "O pagamento do tributo extingue a punibilidade?",
+   "Sim, o § 2º prevê a extinção quando a pessoa jurídica relacionada com o agente efetua o pagamento integral dos débitos oriundos de tributos e contribuições sociais, inclusive acessórios. O benefício não se aplica ao agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadin."
+  ]
+ ],
+ "109-cap15-trabalho-estabelecimentos-e-identifi": [
+  [
+   "O trabalho é obrigatório para quem cumpre pena?",
+   "A LEP o trata como obrigatório para o condenado à pena privativa de liberdade, na medida de suas aptidões e capacidade. O preso provisório não é obrigado a trabalhar."
+  ],
+  [
+   "Para que servem os diferentes estabelecimentos penais?",
+   "A penitenciária é para o regime fechado, a colônia agrícola ou industrial para o semiaberto e a casa do albergado para o aberto. O hospital de custódia atende inimputáveis e semi-imputáveis, e a cadeia pública, os presos provisórios."
+  ]
+ ],
+ "113-cap15-permissao-de-saida-e-saida-temporari": [
+  [
+   "Qual a diferença entre permissão de saída e saída temporária?",
+   "A permissão de saída vale para presos de regime fechado, semiaberto e provisórios, com escolta, em caso de falecimento ou doença grave de familiar ou de necessidade de tratamento médico. A saída temporária é benefício do condenado em regime semiaberto, sem vigilância direta."
+  ],
+  [
+   "Quais são os requisitos da saída temporária segundo o texto?",
+   "O art. 123 exige comportamento adequado, cumprimento mínimo de um sexto da pena se o condenado for primário e um quarto se for reincidente, e compatibilidade do benefício com os objetivos da pena. Quem cumpre pena por crime hediondo ou por crime com violência ou grave ameaça contra pessoa não tem direito à saída temporária."
+  ]
+ ],
+ "114-cap15-livramento-condicional-na-lep": [
+  [
+   "Quem concede o livramento condicional e como é o procedimento?",
+   "O juiz da execução concede, presentes os requisitos do art. 83 do CP e ouvidos o Ministério Público e o Conselho Penitenciário. A concessão se faz em cerimônia solene, com leitura da sentença e advertência sobre as condições."
+  ],
+  [
+   "Quais são as condições obrigatórias do livramento condicional?",
+   "O liberado deve obter ocupação lícita em prazo razoável, se for apto para o trabalho, comunicar periodicamente sua ocupação ao juiz e não mudar de comarca sem autorização prévia. Também podem ser impostas condições facultativas, como a monitoração eletrônica."
+  ]
+ ],
+ "115-cap16-caso-de-abertura-e-a-justica-penal-c": [
+  [
+   "O que é justiça penal consensual?",
+   "É o conjunto de formas em que o Ministério Público pode propor um benefício ao investigado, se presentes os requisitos, em vez de seguir direto para a denúncia e o processo. Exemplos citados são a transação penal, a suspensão condicional do processo e o ANPP."
+  ],
+  [
+   "Quais são as críticas à justiça penal consensual?",
+   "A doutrina aponta o risco de coerção, a confissão exigida no ANPP sem o devido processo, a desigualdade entre quem tem boa defesa e quem não tem, e a punição sem processo. A resposta legal é o controle judicial, a defesa técnica obrigatória e a voluntariedade."
+  ]
+ ],
+ "116-cap16-transacao-penal": [
+  [
+   "Quem pode propor e quem precisa aceitar a transação penal?",
+   "A proposta é do Ministério Público, de pena restritiva de direitos ou multa. Ela precisa ser aceita pelo autor e por seu defensor e depois submetida ao juiz."
+  ],
+  [
+   "A transação penal vale nos casos de violência doméstica contra a mulher?",
+   "Não. A Súmula 536 do STJ afasta a transação penal e a suspensão condicional do processo nos delitos sujeitos ao rito da Lei Maria da Penha. Cada caso depende dos fatos."
+  ]
+ ],
+ "117-cap16-suspensao-condicional-do-processo-su": [
+  [
+   "Quais são os requisitos da suspensão condicional do processo?",
+   "Entre os objetivos, o crime deve ter pena mínima igual ou inferior a 1 ano e a denúncia deve ter sido oferecida, com a proposta feita pelo Ministério Público. O acusado não pode ser processado nem condenado por outro crime, e a proposta precisa ser aceita por ele e por seu defensor."
+  ],
+  [
+   "Por quanto tempo dura a suspensão e o que acontece ao final?",
+   "O período é de 2 a 4 anos, com condições como reparação do dano e comparecimento mensal a juízo. Expirado o prazo sem revogação, extingue-se a punibilidade, e a prescrição não corre durante a suspensão."
+  ]
+ ],
+ "120-cap16-fronteira-com-o-processo-penal-e-com": [
+  [
+   "O que este livro trata sobre os institutos consensuais?",
+   "Trata do direito penal material dos institutos consensuais: requisitos, vedações e efeitos sobre a punibilidade, a pena, a reincidência e a prescrição."
+  ],
+  [
+   "Onde ficam os temas de procedimento, como audiências e recursos?",
+   "Ficam no livro de Processo Penal, assim como a homologação judicial e as nulidades. A teoria geral dos acordos fica no livro de Formas Consensuais, e o post recomenda consultar ambos."
+  ]
+ ],
+ "124-cap17-induzimento-instigacao-ou-auxilio-a": [
+  [
+   "Qual conduta o art. 122 do Código Penal pune?",
+   "Pune quem induz, instiga ou presta auxílio material para que alguém se suicide ou se automutile, e o suicídio em si não é crime. O tipo foi reescrito pela Lei 13.968/2019 para incluir também a automutilação."
+  ],
+  [
+   "Quando a conduta deixa de ser participação em suicídio e vira homicídio?",
+   "Se a vítima não tem discernimento ou capacidade de resistência, o agente não participa do suicídio, mas mata, e responde por homicídio. O texto também diz que o sobrevivente de um pacto de morte que executa a morte do outro responde por homicídio."
+  ]
+ ],
+ "125-cap17-infanticidio-e-aborto-arts-123-a-128": [
+  [
+   "Quem pode praticar infanticídio?",
+   "Apenas a mãe, pois é crime próprio, e desde que esteja em estado puerperal, durante o parto ou logo após. A pena é de detenção, de 2 a 6 anos."
+  ],
+  [
+   "Qual a diferença entre aborto, infanticídio e homicídio?",
+   "Antes do início do parto, a interrupção da gravidez é aborto. Durante ou logo após o parto, em estado puerperal, é infanticídio; depois do puerpério, é homicídio."
+  ]
+ ],
+ "127-cap17-periclitacao-da-vida-e-da-saude-arts": [
+  [
+   "O que são crimes de perigo?",
+   "São os que punem a conduta que expõe o bem jurídico a risco, sem exigir dano. Nos de perigo concreto o perigo deve ser provado; nos de perigo abstrato ele é presumido."
+  ],
+  [
+   "Qual a pena da omissão de socorro?",
+   "O post indica detenção de 1 a 6 meses, ou multa. O crime consiste em deixar de prestar assistência, quando possível sem risco pessoal, a criança abandonada ou extraviada ou a pessoa inválida ou ferida em grave e iminente perigo, ou não pedir o socorro da autoridade pública."
+  ]
+ ],
+ "128-cap17-crimes-da-lei-de-transplantes-lei-9": [
+  [
+   "Comprar ou vender órgãos é crime?",
+   "Sim. O art. 15 da Lei de Transplantes pune comprar ou vender tecidos, órgãos ou partes do corpo humano com reclusão de 3 a 8 anos e multa, e o parágrafo único alcança quem promove, intermedeia, facilita ou obtém vantagem com isso."
+  ],
+  [
+   "Qual a pena para quem remove órgãos em desacordo com a lei?",
+   "O art. 14 prevê reclusão de 2 a 6 anos e multa, e a pena aumenta nas hipóteses dos parágrafos, como a remoção com paga ou promessa de recompensa ou quando há lesão grave ou morte da pessoa viva. A remoção também pode concorrer com o crime de tráfico de pessoas para remoção de órgãos."
+  ]
+ ],
+ "131-cap18-crimes-contra-a-inviolabilidade-do-d": [
+  [
+   "O que protege o crime de violação de domicílio?",
+   "Protege a tranquilidade doméstica, isto é, a liberdade de dispor da casa, e não a posse ou a propriedade. Por isso até o proprietário pode cometê-lo contra o morador."
+  ],
+  [
+   "O que conta como casa para esse crime?",
+   "Pelo § 4º do art. 150, é qualquer compartimento habitado, o aposento ocupado de habitação coletiva e o compartimento não aberto ao público onde alguém exerce profissão ou atividade, como consultório ou escritório. Hospedaria aberta e casa de jogo, por exemplo, não são consideradas casa."
+  ]
+ ],
+ "133-cap19-caso-de-abertura-e-visao-geral-e-met": [
+  [
+   "Quais são os eixos para estudar os crimes contra o patrimônio?",
+   "O post aponta três: o conceito e o critério, ou seja, o que o agente fez com a coisa; o momento da consumação; e a ação penal com os possíveis benefícios."
+  ],
+  [
+   "Quando se consumam o furto, o roubo e a extorsão?",
+   "Furto e roubo consumam-se com a posse de fato da coisa, mesmo breve e sem posse mansa e pacífica. A extorsão consuma-se com o constrangimento, independentemente da vantagem."
+  ]
+ ],
+ "137-cap19-usurpacao-e-dano-arts-161-a-167": [
+  [
+   "O que configura o crime de dano e ele admite forma culposa?",
+   "O dano consiste em destruir, inutilizar ou deteriorar coisa alheia, e exige dolo de dano, pois o agente não quer apossar-se, só destruir. Não existe dano culposo, e o dano a coisa própria é atípico, salvo exceções."
+  ],
+  [
+   "Como se processa o crime de dano?",
+   "O dano simples, o dano qualificado por motivo egoístico ou prejuízo considerável e a introdução de animais em propriedade alheia só se processam mediante queixa. O dano qualificado pelas demais hipóteses é de ação pública."
+  ]
+ ],
+ "138-cap19-apropriacao-indebita-e-crimes-afins": [
+  [
+   "O que caracteriza a apropriação indébita?",
+   "O agente tem a posse ou a detenção lícita da coisa alheia móvel e inverte o título da posse, por exemplo negando a restituição, vendendo ou consumindo. O dolo surge depois de o agente receber a coisa."
+  ],
+  [
+   "Como distinguir apropriação indébita, furto e estelionato?",
+   "No furto, o agente subtrai sem posse prévia. Na apropriação indébita, tem a posse lícita e se apropria; no estelionato, o dolo é anterior à entrega e há fraude. A distinção entre os dois últimos está no momento do dolo."
+  ]
+ ],
+ "143-cap20-crimes-contra-a-liberdade-sexual-art": [
+  [
+   "Quem pode ser autor ou vítima de estupro?",
+   "Qualquer pessoa, homem ou mulher, pois o crime é comum. O post acrescenta que o cônjuge ou companheiro também pode ser autor e vítima e que o chamado débito conjugal não é excludente."
+  ],
+  [
+   "A ausência de lesões afasta o crime de estupro?",
+   "Não. O post diz que a ausência de lesões não afasta o crime e que a palavra da vítima tem especial relevo probatório, sobretudo quando o crime ocorre às escondidas e é corroborada por outros elementos."
+  ]
+ ],
+ "145-cap20-disposicoes-gerais-do-titulo-vi-arts": [
+  [
+   "Como é a ação penal nos crimes sexuais dos Capítulos I e II do Título VI?",
+   "É pública incondicionada, conforme a Lei 13.718/2018, ou seja, não depende de representação da vítima. Antes, a regra era de ação condicionada à representação, e para fatos antigos aplica-se a regra processual da época."
+  ],
+  [
+   "Que situações aumentam a pena nos crimes sexuais?",
+   "O art. 226 prevê aumentos, por exemplo, de metade se o agente é ascendente, padrasto, tio, cônjuge ou tem autoridade sobre a vítima. O art. 234-A prevê aumentos se resulta gravidez ou se há transmissão de doença sexualmente transmissível, ou vítima idosa ou com deficiência."
+  ]
+ ],
+ "146-cap20-lenocinio-e-trafico-arts-227-a-230": [
+  [
+   "Exercer a prostituição é crime?",
+   "Segundo o texto, o exercício da prostituição não é crime. O que se pune é quem a explora, intermedeia ou dela se aproveita."
+  ],
+  [
+   "O que é rufianismo?",
+   "É tirar proveito da prostituição alheia, participando diretamente de seus lucros ou fazendo-se sustentar por quem a exerça, previsto no art. 230. A pena-base é reclusão de 1 a 4 anos e multa, com formas mais graves em hipóteses como vítima maior de 14 e menor de 18 anos ou emprego de violência."
+  ]
+ ],
+ "147-cap20-crimes-contra-o-sentimento-religioso": [
+  [
+   "O que é o crime de ultraje a culto do art. 208?",
+   "É escarnecer publicamente de alguém por motivo de crença ou função religiosa, impedir ou perturbar cerimônia ou prática de culto, ou vilipendiar ato ou objeto de culto. A pena é detenção de 1 mês a 1 ano, ou multa."
+  ],
+  [
+   "Criticar ideias religiosas é crime?",
+   "O post diz que a fronteira entre a crítica a ideias religiosas, protegida pela liberdade de expressão, e o escárnio dirigido à pessoa é o ponto de provas. Cada caso depende dos fatos."
+  ]
+ ],
+ "148-cap20-crimes-contra-a-familia-arts-235-a-2": [
+  [
+   "O que é o crime de bigamia?",
+   "Bigamia é contrair novo casamento sendo casado, com pena de reclusão de 2 a 6 anos. O crime pressupõe casamento válido, e a união estável e o concubinato não bastam como casamento para o tipo."
+  ],
+  [
+   "O que é a chamada adoção à brasileira e há pena para ela?",
+   "É o caso de quem registra como seu o filho de outrem, enquadrado no art. 242. Se praticado por motivo de reconhecida nobreza, a pena é de detenção de 1 a 2 anos, e o juiz pode deixar de aplicá-la por perdão judicial, que é facultativo."
+  ]
+ ],
+ "149-cap21-caso-de-abertura-e-o-mapa-do-capitul": [
+  [
+   "Qual o bem jurídico protegido nos crimes deste capítulo?",
+   "Os bens são coletivos: a incolumidade, a saúde e a paz de todos. Por isso o sujeito passivo é indeterminado nos crimes de perigo comum, que atingem número indeterminado de pessoas ou bens."
+  ],
+  [
+   "Que perguntas o caso do depósito de combustível propõe?",
+   "Ele pergunta se o fogo expôs a perigo pessoas indeterminadas, qual o dolo (de perigo ou de dano), se a queimadura grave muda a pena e se o grupo que combinou os roubos cometeu algum crime antes de qualquer assalto. A resolução está no caso prático comentado do capítulo."
+  ]
+ ],
+ "150-cap21-crimes-de-perigo-comum-arts-250-a-25": [
+  [
+   "Qualquer fogo caracteriza o crime de incêndio do Código Penal?",
+   "Não. O crime exige perigo comum concreto a vida, integridade física ou patrimônio de outrem. O fogo em local ermo, sem pessoas nem bens alheios ameaçados, não é incêndio do Código Penal."
+  ],
+  [
+   "A perícia é necessária no crime de incêndio?",
+   "Sim. O incêndio deixa vestígios, e o post afirma que a perícia é indispensável, conforme o art. 173 do CPP."
+  ]
+ ],
+ "152-cap21-crimes-contra-a-saude-publica-arts-2": [
+  [
+   "O que caracteriza o crime de epidemia?",
+   "É causar epidemia mediante propagação de germes patogênicos, ou seja, um surto que atinge número indeterminado de pessoas; a mera exposição ao germe não basta. A pena é de reclusão de 10 a 15 anos, aplicada em dobro se resulta morte."
+  ],
+  [
+   "Descumprir uma determinação sanitária é epidemia?",
+   "Não. Segundo o post, o descumprimento de medida sanitária preventiva é o crime do art. 268, punido com detenção de 1 mês a 1 ano e multa. Transmitir doença a uma pessoa determinada também não é epidemia, e cada caso depende dos fatos."
+  ]
+ ],
+ "153-cap21-crimes-contra-a-paz-publica-arts-286": [
+  [
+   "Qual é a diferença entre incitação ao crime e apologia de crime?",
+   "A incitação, do art. 286, é estimular publicamente a prática de crime futuro. A apologia, do art. 287, é elogiar publicamente fato criminoso já ocorrido ou seu autor, e ambas têm pena de detenção de 3 a 6 meses, ou multa."
+  ],
+  [
+   "Defender que uma conduta deixe de ser crime é apologia?",
+   "Segundo o texto, não: a defesa pública de que determinada conduta deveria deixar de ser crime não é apologia de crime. O STF reconheceu isso ao julgar a chamada \"Marcha da Maconha\"."
+  ]
+ ],
+ "154-cap22-caso-de-abertura-e-o-mapa-do-capitul": [
+  [
+   "Que crimes o capítulo sobre fé pública reúne?",
+   "O Título X trata dos crimes contra a fé pública, como moeda falsa, papéis públicos, falsidade documental, falsa identidade, adulteração de sinal identificador de veículo e fraude em certames."
+  ],
+  [
+   "O que as bancas costumam cobrar nesse tema?",
+   "Segundo o post, sobretudo quatro coisas: as penas, a potencialidade lesiva, as súmulas de competência e de absorção e a ação penal."
+  ]
+ ],
+ "155-cap22-moeda-falsa-e-crimes-assimilados-art": [
+  [
+   "O que é crime de moeda falsa e qual a pena?",
+   "É falsificar, fabricando ou alterando, moeda metálica ou papel-moeda de curso legal no país ou no estrangeiro, com pena de reclusão de 3 a 12 anos e multa. Também incide no tipo quem guarda, vende ou põe em circulação moeda falsa ciente da falsidade."
+  ],
+  [
+   "Se a nota falsa é grosseira, o crime continua sendo moeda falsa?",
+   "Não: se a cédula é grosseiramente falsificada, perceptível a olho nu, não ofende a fé pública na moeda, e o fato, havendo engano e prejuízo, é estelionato, de competência da Justiça Estadual (Súmula 73 do STJ). Se a falsificação é de boa qualidade, o crime é o do art. 289, de competência da Justiça Federal."
+  ]
+ ],
+ "156-cap22-papeis-publicos-selos-e-sinais-arts": [
+  [
+   "O que o art. 293 do Código Penal pune?",
+   "Pune a falsificação, fabricando ou alterando, de itens como selo de controle tributário, papel selado, papel de crédito público, vale postal e documentos de arrecadação de rendas públicas. A pena é de reclusão de 2 a 8 anos e multa."
+  ],
+  [
+   "Quem usa ou vende papel ou selo falsificado também responde?",
+   "Sim. O § 1º alcança quem usa, guarda, possui ou detém os papéis falsificados, e também quem comercializa ou utiliza selo falsificado de controle tributário ou produto com selo falsificado ou sem o selo obrigatório, em atividade comercial ou industrial."
+  ]
+ ],
+ "157-cap22-falsidade-documental-arts-297-a-305": [
+  [
+   "Qual a diferença entre falso material e falso ideológico?",
+   "No falso material o vício está na forma, pois o documento é fabricado ou alterado. No falso ideológico a forma é autêntica, mas o conteúdo mente ou omite, e exige o fim de prejudicar direito, criar obrigação ou alterar a verdade sobre fato relevante."
+  ],
+  [
+   "Falsificação grosseira é crime de falso?",
+   "Segundo o post, o falso precisa ter potencialidade lesiva, e a falsificação grosseira, perceptível sem exame, é atípica como falso. Além disso, todos esses tipos são dolosos, e não existe falsidade culposa."
+  ]
+ ],
+ "158-cap22-absorcao-e-competencia-as-sumulas": [
+  [
+   "Quando o crime de falso é absorvido pelo estelionato?",
+   "Segundo a Súmula 17 do STJ, quando o falso se exaure no estelionato, sem mais potencialidade lesiva, ele é absorvido. O teste é a vida útil do documento: se ele continuou apto a enganar outras pessoas, há concurso de crimes."
+  ],
+  [
+   "Atribuir-se falsa identidade para se defender é crime?",
+   "Sim, segundo a Súmula 522 do STJ, a conduta de atribuir-se falsa identidade perante autoridade policial é típica, ainda que em situação de alegada autodefesa."
+  ]
+ ],
+ "159-cap22-falsa-identidade-e-outras-fraudes-ar": [
+  [
+   "O que é o crime de falsa identidade?",
+   "É atribuir-se ou atribuir a terceiro falsa identidade para obter vantagem, em proveito próprio ou alheio, ou para causar dano a outrem. Consuma-se com a atribuição, ainda que a vantagem não seja obtida, e a pena é detenção de 3 meses a 1 ano, ou multa."
+  ],
+  [
+   "O direito ao silêncio permite mentir sobre a identidade à polícia?",
+   "Não. A Súmula 522 do STJ afasta a tese da autodefesa: o agente pode calar sobre os fatos, mas não pode se atribuir outra identidade. Cada caso, porém, depende dos fatos."
+  ]
+ ],
+ "160-cap22-crimes-contra-a-propriedade-intelect": [
+  [
+   "Qual é a pena da violação de direito autoral do art. 184?",
+   "No caput, a pena é detenção de 3 meses a 1 ano, ou multa. Nos parágrafos 1º a 3º, com intuito de lucro direto ou indireto, a pena é reclusão de 2 a 4 anos e multa."
+  ],
+  [
+   "Copiar uma obra para uso privado é crime?",
+   "Segundo o post, o § 4º afasta os parágrafos 1º, 2º e 3º para a cópia de obra em um só exemplar, para uso privado do copista, sem intuito de lucro direto ou indireto. Cada caso depende dos fatos."
+  ]
+ ],
+ "161-cap22-crimes-contra-a-propriedade-industri": [
+  [
+   "Quais condutas a lei de propriedade industrial trata como crime?",
+   "A Lei 9.279/1996 pune, por exemplo, fabricar produto patenteado sem autorização, reproduzir ou imitar marca registrada e fabricar produto que incorpore desenho industrial registrado. O texto também lista condutas de venda, importação e estoque de produtos com violação desses direitos."
+  ],
+  [
+   "Essas infrações têm penas altas?",
+   "Segundo o texto, quase todas têm detenção curta, alternativa à multa, e são infrações de menor potencial ofensivo. Por exemplo, fabricar produto patenteado sem autorização tem detenção de 3 meses a 1 ano, ou multa."
+  ]
+ ],
+ "162-cap22-crimes-contra-a-organizacao-do-traba": [
+  [
+   "Quem julga os crimes contra a organização do trabalho?",
+   "A Justiça do Trabalho não julga crimes. Segundo o post, o STF, na ADI 3684, deferiu liminar excluindo a competência penal da Justiça Trabalhista; o juiz do trabalho que constatar crime de ação pública remete as peças ao Ministério Público."
+  ],
+  [
+   "O que são os crimes de constrangimento dos arts. 197 a 199?",
+   "São crimes que exigem violência ou grave ameaça, com pena de detenção e multa, além da pena da violência. Tratam, por exemplo, do atentado contra a liberdade de trabalho, contra a liberdade de contrato de trabalho e contra a liberdade de associação."
+  ]
+ ],
+ "163-cap23-caso-de-abertura-e-o-mapa-do-capitul": [
+  [
+   "Como o Título XI do Código Penal é organizado?",
+   "Ele se divide em capítulos, entre eles os crimes praticados por funcionário público contra a administração em geral, os praticados por particular, os crimes em licitações e contratos, os contra a administração da justiça e os contra as finanças públicas."
+  ],
+  [
+   "Qual a ação penal nos crimes contra a administração pública?",
+   "Em todo o título a ação penal é pública incondicionada, com a exceção do art. 345, parágrafo único, segundo o post."
+  ]
+ ],
+ "164-cap23-funcionario-publico-para-efeitos-pen": [
+  [
+   "Quem é considerado funcionário público para fins penais?",
+   "Quem exerce cargo, emprego ou função pública, ainda que transitoriamente ou sem remuneração, como o servidor, o contratado temporário, o estagiário de órgão público, o jurado e o mesário. A lei equipara também quem trabalha em entidade paraestatal ou em empresa contratada para atividade típica da Administração."
+  ],
+  [
+   "Um particular pode responder por crime que só funcionário público pratica?",
+   "Sim. A condição de funcionário é elementar do crime e se comunica ao particular que concorre conhecendo essa condição, podendo ele responder, por exemplo, por peculato ou concussão. Cada caso depende dos fatos."
+  ]
+ ],
+ "165-cap23-peculato-e-crimes-sobre-sistemas-e-d": [
+  [
+   "O que é peculato?",
+   "É o crime em que o funcionário público se apropria de dinheiro, valor ou outro bem móvel, público ou particular, de que tem a posse em razão do cargo, ou o desvia, em proveito próprio ou alheio. A pena é reclusão de 2 a 12 anos e multa."
+  ],
+  [
+   "Um particular pode responder por peculato?",
+   "O peculato é crime próprio de funcionário público, mas admite o concurso do particular, nos termos do art. 30. O texto também prevê o peculato culposo, que pressupõe um crime doloso de outra pessoa."
+  ]
+ ],
+ "166-cap23-concussao-excesso-de-exacao-e-corrup": [
+  [
+   "Qual a diferença entre concussão e corrupção passiva?",
+   "Na concussão o funcionário exige a vantagem indevida e a vítima cede por temor. Na corrupção passiva ele solicita ou recebe a vantagem, ou aceita promessa dela."
+  ],
+  [
+   "Qual a pena da concussão e da corrupção passiva?",
+   "Ambas têm reclusão de 2 a 12 anos e multa, conforme as redações indicadas no post."
+  ]
+ ],
+ "167-cap23-infracoes-de-dever-e-outros-crimes-f": [
+  [
+   "O que é prevaricação?",
+   "É retardar ou deixar de praticar, indevidamente, ato de ofício, ou praticá-lo contra disposição expressa de lei, para satisfazer interesse ou sentimento pessoal. A pena é detenção de 3 meses a 1 ano e multa, e o fim específico a distingue da corrupção, que exige vantagem."
+  ],
+  [
+   "O que é violência arbitrária e quem é o autor desse crime?",
+   "É praticar violência no exercício de função ou a pretexto de exercê-la, com detenção de 6 meses a 3 anos, além da pena correspondente à violência. Aqui o funcionário é o autor, ao contrário dos arts. 329 a 331, em que ele é a vítima."
+  ]
+ ],
+ "168-cap23-crimes-de-particular-contra-a-admini": [
+  [
+   "Qual a diferença entre resistência e desobediência?",
+   "A resistência exige oposição à execução de ato legal mediante violência ou ameaça a funcionário competente. A desobediência é descumprir ordem legal de funcionário público, sem violência nem ameaça, e tem pena menor."
+  ],
+  [
+   "O crime de desacato continua valendo?",
+   "Segundo o post, na ADPF 496 o STF fixou a tese de que a norma do art. 331 do Código Penal foi recepcionada pela Constituição de 1988. Esse artigo pune desacatar funcionário público no exercício da função ou em razão dela."
+  ]
+ ],
+ "169-cap23-corrupcao-em-transacao-comercial-int": [
+  [
+   "O que é corrupção em transação comercial internacional?",
+   "O art. 337-B pune prometer, oferecer ou dar vantagem indevida a funcionário público estrangeiro para que pratique, omita ou retarde ato de ofício ligado a transação comercial internacional. A pena é de reclusão de 1 a 8 anos e multa."
+  ],
+  [
+   "Os crimes de licitações ainda estão na Lei 8.666?",
+   "Não. A Lei 14.133/2021 criou o Capítulo II-B do Título XI do Código Penal, e os arts. 89 a 108 da Lei 8.666/1993 foram revogados em 1º de abril de 2021. Para fatos anteriores, segue a lei da época, por ser a lei posterior mais grave."
+  ]
+ ],
+ "170-cap23-crimes-contra-a-administracao-da-jus": [
+  [
+   "O que é denunciação caluniosa?",
+   "É dar causa à instauração de inquérito, processo ou procedimento contra alguém, imputando-lhe crime, infração ético-disciplinar ou ato ímprobo de que se sabe inocente. A pena é de reclusão de 2 a 8 anos e multa, e exige que o autor saiba da inocência."
+  ],
+  [
+   "Descumprir medida protetiva de urgência é crime?",
+   "Sim. O art. 338-A, incluído pela Lei 15.280/2025, pune o descumprimento de decisão judicial que defere medidas protetivas de urgência com reclusão de 2 a 5 anos e multa. O post indica que o alcance exato dessas medidas não se conclui da fonte consultada."
+  ]
+ ],
+ "171-cap23-crimes-contra-as-financas-publicas-a": [
+  [
+   "Quem pode cometer os crimes contra as finanças públicas?",
+   "Os autores típicos são os gestores, como prefeito, governador, presidente de poder e ordenador de despesa. Todos esses crimes são dolosos."
+  ],
+  [
+   "De onde vêm esses crimes e do que tratam?",
+   "O capítulo foi introduzido pela Lei 10.028/2000, como complemento da Lei de Responsabilidade Fiscal. Os tipos tratam, por exemplo, de operação de crédito sem autorização legislativa, despesa não autorizada por lei e aumento de despesa com pessoal nos 180 dias finais do mandato."
+  ]
+ ],
+ "172-cap23-improbidade-e-crime-relacao-entre-as": [
+  [
+   "Improbidade administrativa é crime?",
+   "Não. Segundo o post, a improbidade é um sistema próprio de responsabilização, e a Constituição ressalva a ação penal cabível."
+  ],
+  [
+   "O que mudou com a Lei 14.230/2021?",
+   "Ela reescreveu a Lei de Improbidade: só são atos de improbidade as condutas dolosas tipificadas nos arts. 9º, 10 e 11, e as sanções só são executadas após o trânsito em julgado. A ação prescreve em 8 anos."
+  ]
+ ],
+ "174-cap24-caso-de-abertura-e-o-mapa-do-capitul": [
+  [
+   "O que a Lei 14.197/2021 mudou no Código Penal?",
+   "Ela acrescentou o Título XII (arts. 359-I a 359-U) e revogou a Lei de Segurança Nacional e o art. 39 da Lei das Contravenções Penais. Também alterou o art. 141, II, e o art. 286, parágrafo único, do Código Penal."
+  ],
+  [
+   "Que leis tratam do abuso de autoridade e dos crimes de responsabilidade?",
+   "A Lei 13.869/2019 disciplina o abuso de autoridade e revogou a Lei 4.898/1965. Os crimes de responsabilidade estão na Lei 1.079/1950, para Presidente, Ministros e governadores, e no Decreto-Lei 201/1967, para prefeitos e vereadores."
+  ]
+ ],
+ "176-cap24-abuso-de-autoridade-parte-geral-lei": [
+  [
+   "Quem pode ser sujeito ativo do crime de abuso de autoridade?",
+   "É o agente público, servidor ou não, da administração direta, indireta ou fundacional de qualquer dos Poderes e entes federativos. O rol é exemplificativo e alcança, segundo o post, o defensor público, o delegado, o juiz e o promotor."
+  ],
+  [
+   "O que mudou em relação à lei antiga de abuso de autoridade?",
+   "O post destaca quatro diferenças: tipos fechados em vez de fórmulas genéricas, penas mais altas, exigência expressa de dolo específico e ação penal incondicionada. A nova lei revogou a Lei 4.898/1965."
+  ]
+ ],
+ "177-cap24-abuso-de-autoridade-prisao-interroga": [
+  [
+   "Que condutas ligadas à prisão podem configurar abuso de autoridade?",
+   "O post cita, por exemplo, decretar privação de liberdade em manifesta desconformidade com a lei, não comunicar a prisão em flagrante ao juiz no prazo legal e impedir a entrevista reservada do preso com seu advogado."
+  ],
+  [
+   "O juiz também pode responder por abuso de autoridade?",
+   "O post indica que o parágrafo único do art. 9º alcança o juiz que, em prazo razoável, deixa de relaxar prisão manifestamente ilegal ou de conceder liberdade provisória ou habeas corpus manifestamente cabíveis. Cada caso depende dos fatos."
+  ]
+ ],
+ "178-cap24-abuso-de-autoridade-persecucao-acess": [
+  [
+   "Negar acesso do advogado ao inquérito é abuso de autoridade?",
+   "Pode ser. O art. 32 pune negar ao interessado, ao defensor ou ao advogado acesso aos autos de investigação, ou impedir a obtenção de cópias, com detenção de 6 meses a 2 anos e multa. Ressalvam-se as peças de diligências em curso cujo sigilo seja imprescindível."
+  ],
+  [
+   "Instaurar investigação sem indício de crime configura abuso de autoridade?",
+   "Sim, o art. 27 pune requisitar ou instaurar procedimento investigatório à falta de qualquer indício de crime, ilícito funcional ou infração administrativa, com detenção de 6 meses a 2 anos e multa. Não há crime em sindicância ou investigação preliminar sumária devidamente justificada."
+  ]
+ ],
+ "179-cap24-crimes-de-responsabilidade-lei-1-079": [
+  [
+   "Crime de responsabilidade da Lei 1.079/1950 é crime comum?",
+   "Não, são infrações político-administrativas, sancionadas com perda do cargo e inabilitação até cinco anos para qualquer função pública, sem pena privativa de liberdade. Isso não exclui o processo por crime comum na justiça ordinária."
+  ],
+  [
+   "Quem pode criar crimes de responsabilidade?",
+   "A definição desses crimes e das normas de processo e julgamento é de competência legislativa privativa da União, como afirma a Súmula Vinculante 46 do STF. Por isso foram invalidadas normas de Constituições estaduais e de leis locais que criavam crimes de responsabilidade."
+  ]
+ ],
+ "180-cap24-crimes-de-prefeitos-e-vereadores-dec": [
+  [
+   "Que dois regimes o decreto-lei sobre crimes de prefeitos contém?",
+   "Contém os crimes comuns funcionais do art. 1º, julgados pelo Poder Judiciário independentemente da Câmara dos Vereadores, e as infrações político-administrativas do art. 4º."
+  ],
+  [
+   "Quais são as penas dos crimes do art. 1º?",
+   "Os crimes dos incisos I e II têm reclusão de 2 a 12 anos, e os demais têm detenção de 3 meses a 3 anos. O preceito não prevê multa."
+  ]
+ ],
+ "181-cap24-uso-da-forca-e-armas-de-fogo": [
+  [
+   "O que diz a lei sobre o uso de arma de fogo pela polícia?",
+   "A Lei 13.060/2014 manda priorizar instrumentos de menor potencial ofensivo e obedecer à legalidade, necessidade, razoabilidade e proporcionalidade. Ela veda o uso de arma de fogo contra pessoa em fuga desarmada ou que não represente risco imediato, e contra veículo que desrespeite bloqueio, salvo risco de morte ou lesão."
+  ],
+  [
+   "Quando o uso de algemas é permitido?",
+   "Pela Súmula Vinculante 11 do STF, só é lícito em casos de resistência, fundado receio de fuga ou perigo à integridade física, com justificativa escrita. A falta de justificativa pode gerar responsabilidade disciplinar, civil e penal e a nulidade da prisão ou do ato processual."
+  ]
+ ],
+ "182-cap25-caso-de-abertura-e-conceitos-e-panor": [
+  [
+   "O que são crimes cibernéticos próprios e impróprios?",
+   "Nos próprios, o sistema informático é o objeto da proteção, como na invasão de dispositivo (art. 154-A). Nos impróprios, o computador é só o meio e o bem jurídico é tradicional, como na calúnia, difamação e injúria pela internet ou no estelionato por aplicativo."
+  ],
+  [
+   "Que situações o caso de Helena reúne?",
+   "O caso junta um golpe do falso pedido de Pix, a cessão de conta bancária, a invasão do celular com ameaça usando fotos íntimas e uma montagem de nudez criada por inteligência artificial. A partir dele, o capítulo discute os tipos penais aplicáveis e onde o processo deve tramitar."
+  ]
+ ],
+ "183-cap25-invasao-de-dispositivo-informatico-c": [
+  [
+   "O que é o crime de invasão de dispositivo informático?",
+   "É invadir dispositivo informático de uso alheio, conectado ou não à rede, para obter, adulterar ou destruir dados sem autorização, ou para instalar vulnerabilidades e obter vantagem ilícita. A pena do caput é reclusão de um a quatro anos e multa."
+  ],
+  [
+   "Quando a ação penal é condicionada à representação nesse crime?",
+   "Em regra a ação é pública condicionada à representação. A exceção é quando o crime é praticado contra a administração pública direta ou indireta de qualquer dos Poderes ou contra concessionárias de serviço público."
+  ]
+ ],
+ "189-cap26-caso-de-abertura-e-o-eixo-constituci": [
+  [
+   "O que a Constituição diz sobre crimes hediondos e equiparados?",
+   "O art. 5º, XLIII, manda considerar inafiançáveis e insuscetíveis de graça ou anistia a tortura, o tráfico de drogas, o terrorismo e os crimes hediondos, e faz responder os mandantes, os executores e quem, podendo evitá-los, se omitir. Tortura, tráfico e terrorismo são equiparados aos hediondos."
+  ],
+  [
+   "Como o Brasil define quais crimes são hediondos?",
+   "Adotou o sistema legal: a Lei 8.072/1990 enumera os crimes hediondos. Por isso o rol é taxativo, e o juiz não pode declarar hediondo um crime que a lei não nomeou."
+  ]
+ ],
+ "192-cap26-genocidio-lei-2-889-1956": [
+  [
+   "O que caracteriza o crime de genocídio?",
+   "É a prática de uma das condutas do art. 1º, como matar membros do grupo, com a intenção de destruir, no todo ou em parte, grupo nacional, étnico, racial ou religioso, como tal. Sem essa intenção, a morte de várias pessoas do mesmo grupo é homicídio, e não genocídio."
+  ],
+  [
+   "A tentativa de genocídio tem pena reduzida como nos outros crimes?",
+   "Não. O art. 5º pune a tentativa com dois terços das penas, o que o texto apresenta como exceção à regra geral do art. 14, parágrafo único, do Código Penal."
+  ]
+ ],
+ "193-cap26-terrorismo-lei-13-260-2016": [
+  [
+   "Como a Lei 13.260/2016 define terrorismo?",
+   "O terrorismo é a prática dos atos do § 1º por razões de xenofobia, discriminação ou preconceito de raça, cor, etnia e religião, com a finalidade de provocar terror social ou generalizado. O Brasil não adotou um conceito político."
+  ],
+  [
+   "Qual a pena prevista para o terrorismo?",
+   "A pena é reclusão de doze a trinta anos, além das sanções correspondentes à ameaça ou à violência."
+  ]
+ ],
+ "195-cap26-convencoes-internacionais-e-crime-tr": [
+  [
+   "Quais convenções internacionais tratam de crime organizado e corrupção?",
+   "O texto cita a Convenção de Viena (1988), sobre tráfico de entorpecentes, a Convenção de Palermo (2000), sobre crime organizado transnacional, e a Convenção de Mérida (2003), sobre corrupção e recuperação de ativos. As três foram promulgadas no Brasil por decretos."
+  ],
+  [
+   "Quando um crime previsto em convenção internacional é de competência da Justiça Federal?",
+   "Pelo art. 109, V, da Constituição, quando a execução começou no País e o resultado tenha ou devesse ter ocorrido no estrangeiro, ou o contrário. A transnacionalidade é a chave, pois sem ela a organização criminosa é, em regra, de competência estadual."
+  ]
+ ],
+ "198-cap27-trafico-e-figuras-equiparadas-arts-3": [
+  [
+   "O que caracteriza o crime de tráfico do art. 33?",
+   "É um tipo misto alternativo com 18 verbos, como importar, vender, guardar, transportar e fornecer drogas sem autorização, ainda que gratuitamente. Não exige fim de lucro, e a pena é de reclusão de 5 a 15 anos e multa."
+  ],
+  [
+   "Quem pratica vários verbos do art. 33 com a mesma droga responde por vários crimes?",
+   "Não. Se o agente pratica vários verbos sobre a mesma droga no mesmo contexto, responde por crime único, pelo princípio da alternatividade. Já a finalidade de consumo pessoal afasta o tráfico e leva ao art. 28."
+  ]
+ ],
+ "200-cap27-procedimento-arts-48-a-64": [
+  [
+   "Qual o prazo do inquérito nos crimes da lei de drogas?",
+   "Segundo o post, é de 30 dias se o indiciado estiver preso e de 90 dias se estiver solto, duplicáveis pelo juiz, ouvido o Ministério Público."
+  ],
+  [
+   "Para oferecer a denúncia basta o laudo de constatação da droga?",
+   "Para a lavratura do auto de prisão em flagrante e o oferecimento da denúncia basta o laudo de constatação da natureza e da quantidade da droga. A materialidade definitiva exige o laudo toxicológico definitivo."
+  ]
+ ],
+ "201-cap27-competencia-e-trafico-transnacional": [
+  [
+   "Quem julga o tráfico de drogas, a Justiça Estadual ou a Federal?",
+   "Em regra, a Justiça Estadual. A Justiça Federal julga os crimes dos arts. 33 a 37 da Lei 11.343 quando fica caracterizado o tráfico transnacional, conforme o art. 70 da lei."
+  ],
+  [
+   "O tráfico entre estados é de competência federal?",
+   "Não. Segundo o post, o tráfico interestadual, ainda que com a majorante do art. 40, V, é da Justiça Estadual."
+  ]
+ ],
+ "203-cap28-atendimento-afastamento-do-agressor": [
+  [
+   "O que a polícia deve fazer ao saber de violência doméstica?",
+   "A autoridade policial que tomar conhecimento adota de imediato as providências cabíveis, inclusive no descumprimento de medida protetiva. Entre os procedimentos estão o registro, a oitiva, os exames e a remessa do pedido de medidas protetivas ao juiz no prazo de 48 horas."
+  ],
+  [
+   "O agressor pode ser afastado do lar imediatamente?",
+   "Sim, se houver risco atual ou iminente à vida ou à integridade da mulher ou de seus dependentes, o agressor será imediatamente afastado, por determinação do juiz ou, em certos casos, do delegado de polícia ou do policial. Nesses últimos casos o juiz é comunicado em até 24 horas e decide sobre a manutenção ou revogação da medida."
+  ]
+ ],
+ "205-cap28-processo-acao-penal-retratacao-e-dec": [
+  [
+   "Quem julga os casos de violência doméstica e familiar contra a mulher?",
+   "Os Juizados de Violência Doméstica e Familiar contra a Mulher têm competência cível e criminal. Enquanto não estruturados, as varas criminais acumulam essas competências."
+  ],
+  [
+   "A lesão corporal em violência doméstica depende de representação da vítima?",
+   "Segundo o post, não: a ação penal é pública incondicionada, ainda que a lesão seja leve, conforme decidiu o STF na ADI 4.424. Cada caso depende dos fatos."
+  ]
+ ],
+ "207-cap28-lei-henry-borel-lei-14-344-2022-e-le": [
+  [
+   "O que é a Lei Henry Borel?",
+   "A Lei 14.344/2022 cria mecanismos de prevenção e enfrentamento da violência doméstica e familiar contra a criança e o adolescente. Considera-se violência qualquer ação ou omissão que cause morte, lesão, sofrimento ou dano patrimonial no âmbito do domicílio, da família ou de relação doméstica."
+  ],
+  [
+   "Que crimes a própria lei criou?",
+   "Ela criou o descumprimento de medida protetiva de urgência, com detenção de três meses a dois anos, e a omissão de notificação da violência à autoridade pública, com detenção de seis meses a três anos e aumentos de pena em certas hipóteses. Cada caso depende dos fatos."
+  ]
+ ],
+ "209-cap28-estatuto-da-pessoa-idosa-lei-10-741": [
+  [
+   "A ação penal nos crimes do Estatuto da Pessoa Idosa é pública ou privada?",
+   "É pública incondicionada, e não se aplicam os arts. 181 e 182 do CP, que tratam das imunidades nos crimes patrimoniais entre parentes."
+  ],
+  [
+   "A Lei 9.099/1995 se aplica aos crimes do Estatuto da Pessoa Idosa?",
+   "Segundo o post, a Lei 15.163/2025 acrescentou parágrafo único ao art. 94 determinando que a Lei 9.099/1995 não se aplica aos crimes do Estatuto nem aos crimes com violência contra a pessoa idosa, qualquer que seja a pena."
+  ]
+ ],
+ "210-cap28-estatuto-da-pessoa-com-deficiencia-l": [
+  [
+   "Que condutas o Estatuto da Pessoa com Deficiência pune como crime?",
+   "O post cita a discriminação em razão da deficiência (art. 88), a apropriação ou desvio de bens e rendimentos (art. 89), o abandono em hospitais e abrigos (art. 90) e a retenção de cartão ou documentos para obter vantagem indevida (art. 91)."
+  ],
+  [
+   "A pessoa com deficiência tem prioridade no processo?",
+   "Sim. O post afirma que ela tem direito a prioridade de tramitação e acessibilidade processual. Os crimes do Estatuto seguem as regras gerais do Código Penal e do CPP."
+  ]
+ ],
+ "211-cap28-atuacao-da-autoridade-policial-e-do": [
+  [
+   "O que o delegado de polícia faz em casos de violência doméstica?",
+   "Entre outras medidas, aplica o protocolo de atendimento especializado e o Formulário Nacional de Avaliação de Risco, pede medidas protetivas em 48 horas, requisita exames e pode prender em flagrante quem descumpre a medida, sem fiança policial."
+  ],
+  [
+   "Qual o papel do Ministério Público e da Defensoria nesses casos?",
+   "O Ministério Público atua na ação penal pública incondicionada na maior parte dos crimes, fiscaliza estabelecimentos de atendimento e participa das audiências, sendo vedado o ANPP. A Defensoria Pública dá assistência jurídica à ofendida e ao acusado hipossuficiente."
+  ]
+ ],
+ "212-cap29-caso-de-abertura-e-o-mapa-do-capitul": [
+  [
+   "O que é norma penal em branco?",
+   "É quando o tipo depende de outra norma para ficar completo. O texto cita, como exemplos, a classificação de armas no Estatuto do Desarmamento e o limite de velocidade e o teor de álcool no CTB."
+  ],
+  [
+   "Como se relacionam a lei geral e as leis penais especiais?",
+   "A Lei das Contravenções Penais manda aplicar às contravenções as regras gerais do Código Penal, sempre que ela mesma não disponha de modo diverso, e o CTB faz o mesmo com os seus crimes. Por isso cada lei especial deve ser lida com atenção a essa relação."
+  ]
+ ],
+ "214-cap29-crimes-de-transito-ctb-arts-291-a-31": [
+  [
+   "Quais normas se aplicam aos crimes cometidos na direção de veículos automotores?",
+   "Pelo art. 291, aplicam-se as normas gerais do Código Penal e do Código de Processo Penal, se o capítulo não dispuser de modo diverso, e a Lei 9.099/1995, no que couber."
+  ],
+  [
+   "Quando a lesão corporal culposa no trânsito não admite os benefícios da Lei 9.099?",
+   "Quando o agente está sob influência de álcool ou outra substância psicoativa que determine dependência, participa de corrida ou competição não autorizada, ou está em velocidade superior à máxima da via em 50 km/h. Nesses casos exige-se inquérito policial."
+  ]
+ ],
+ "216-cap29-leis-esparsas": [
+  [
+   "Quais crimes a Lei de Economia Popular prevê?",
+   "A Lei 1.521/1951 pune, entre outros, a especulação fraudulenta, o cartel, o açambarcamento e a usura. As penas são de detenção, de seis meses a dois anos nos casos do art. 2º e do art. 4º, e de dois a dez anos nos crimes mais graves do art. 3º, sempre com multa."
+  ],
+  [
+   "Quem já tem documento de identificação pode ser submetido à identificação criminal?",
+   "Em regra não, mas a lei prevê exceções, como documento com rasura ou indício de falsificação, documentos conflitantes ou identificação essencial às investigações por despacho do juiz. A identificação inclui o processo datiloscópico e o fotográfico."
+  ]
+ ],
+ "217-cap30-caso-de-abertura-e-o-mapa-do-capitul": [
+  [
+   "Quais áreas de crimes o capítulo 30 reúne?",
+   "O mapa do capítulo cobre a ordem tributária (Lei 8.137/1990), a ordem econômica, o sistema financeiro (Lei 7.492/1986) e outras áreas, cada uma com seu bem jurídico e sua competência usual."
+  ],
+  [
+   "Que perguntas o caso da Rede Sol Nascente levanta?",
+   "Pergunta quantas leis foram violadas, quais crimes podem ser atribuídos aos irmãos, ao gerente e à pessoa jurídica, quem julga e se o pagamento do ICMS depois da denúncia extinguiria a punibilidade. A resolução está no caso prático do capítulo."
+  ]
+ ],
+ "218-cap30-crimes-contra-a-ordem-tributaria-lei": [
+  [
+   "Pode haver ação penal por sonegação enquanto o tributo é discutido na via administrativa?",
+   "Para os crimes materiais do art. 1º, I a IV, a Súmula Vinculante 24 do STF diz que não há crime antes do lançamento definitivo do tributo. Enquanto o crédito está em discussão administrativa, não há justa causa para a ação penal, embora o inquérito possa prosseguir para algumas diligências."
+  ],
+  [
+   "A Súmula Vinculante 24 vale para todos os incisos do art. 1º?",
+   "Não. O post informa que o inciso V é crime formal e que, conforme decisão da Sexta Turma do STJ, a súmula não se aplica a ele."
+  ]
+ ],
+ "219-cap30-crimes-contra-o-sistema-financeiro-n": [
+  [
+   "O que é considerado instituição financeira para a lei dos crimes contra o sistema financeiro?",
+   "É a pessoa jurídica, pública ou privada, que tenha como atividade principal ou acessória a captação, intermediação ou aplicação de recursos de terceiros, ou a administração de valores mobiliários. A lei equipara a ela quem capta seguros, câmbio, consórcio ou poupança, inclusive pessoa natural, ainda que de forma eventual."
+  ],
+  [
+   "Quem responde pelos crimes e há redução de pena para quem colabora?",
+   "Respondem o controlador e os administradores da instituição, como diretores e gerentes, além do interventor, do liquidante e do síndico. O coautor ou partícipe que, por confissão espontânea, revelar toda a trama delituosa tem a pena reduzida de um a dois terços."
+  ]
+ ],
+ "221-cap30-crimes-falimentares-lei-11-101-2005": [
+  [
+   "A sentença de falência é necessária para punir crimes falimentares?",
+   "Sim, o art. 180 trata a sentença que decreta a falência, concede a recuperação judicial ou a extrajudicial como condição objetiva de punibilidade. A conduta fraudulenta anterior à sentença só é punível se houver a sentença."
+  ],
+  [
+   "Quem julga os crimes falimentares e como é a ação penal?",
+   "É competente o juiz criminal da jurisdição onde foi decretada a falência ou concedida a recuperação, e não o juízo da falência. A ação penal é pública incondicionada, admitida a ação privada subsidiária se o Ministério Público não oferecer a denúncia no prazo."
+  ]
+ ],
+ "223-cap30-crimes-contra-as-relacoes-de-consumo": [
+  [
+   "Que condutas o Código de Defesa do Consumidor define como crime?",
+   "O art. 61 abre o capítulo dizendo que as condutas dos arts. 62 a 74 são crimes contra as relações de consumo, sem prejuízo do Código Penal e das leis especiais. O rol não é exaustivo."
+  ],
+  [
+   "Publicidade enganosa é crime?",
+   "Sim. O art. 67 prevê detenção de 3 meses a 1 ano, e multa, para a publicidade enganosa ou abusiva. Cada caso depende dos fatos."
+  ]
+ ],
+ "224-cap31-caso-de-abertura-e-crimes-militares": [
+  [
+   "Qual é a fonte principal do Direito Penal Militar?",
+   "É o Decreto-Lei 1.001/1969, o Código Penal Militar, com legislação processual própria. Os princípios gerais são os mesmos do direito penal comum, como a legalidade e a retroatividade da lei mais benigna."
+  ],
+  [
+   "Como se define o que é crime militar em tempo de paz?",
+   "O Código adota o critério ratione legis: é crime militar o que a lei assim define, e o que decide é o art. 9º do CPM. Por exemplo, o inciso I abrange os crimes do Código quando definidos de modo diverso na lei penal comum ou nela não previstos, qualquer que seja o agente, salvo disposição em contrário."
+  ]
+ ],
+ "225-cap31-crimes-eleitorais": [
+  [
+   "Onde estão previstos os crimes eleitorais e quem os julga?",
+   "Estão no Código Eleitoral (Lei 4.737/1965), na Lei 9.504/1997 e em outras leis. Em regra, são de ação penal pública incondicionada e de competência do juiz eleitoral, ressalvada a competência originária dos tribunais."
+  ],
+  [
+   "Quem pode comunicar um crime eleitoral?",
+   "Qualquer cidadão que tenha conhecimento de infração penal eleitoral deve comunicá-la ao juiz da zona (art. 356). O Ministério Público deve oferecer denúncia em 10 dias (art. 357)."
+  ]
+ ],
+ "226-cap31-crimes-contra-a-ordem-economica": [
+  [
+   "O que é o crime de cartel?",
+   "É o previsto no art. 4º, II, da Lei 8.137/1990: formar acordo ou aliança entre ofertantes para fixar artificialmente preços ou quantidades, controlar regionalmente o mercado ou controlar a rede de distribuição, em detrimento da concorrência. A pena é reclusão de 2 a 5 anos e multa."
+  ],
+  [
+   "O cartel exige que o mercado seja efetivamente prejudicado?",
+   "Não. O post explica que é crime formal, consumado com a formação do acordo, independentemente do efeito sobre o mercado. A pessoa jurídica não responde criminalmente por essa lei, e sim administrativamente perante o CADE."
+  ]
+ ]
+}
