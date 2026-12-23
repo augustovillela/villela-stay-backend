@@ -1,1 +1,1792 @@
-{}
+{
+ "001-cap01-caso-de-abertura-e-por-que-estudar-a": [
+  [
+   "Qual a utilidade prática de conhecer a história do Direito Administrativo?",
+   "Cada instituto tem uma razão de ser, e entender a origem ajuda a responder questões sem decorar. O post também afirma que temas recentes, como consensualidade e arbitragem pública, só fazem sentido quando se vê que o Estado passou de um modelo imperativo para um modelo também negocial."
+  ],
+  [
+   "O que mudou em relação ao poder do Estado antes do Direito Administrativo?",
+   "Nas monarquias absolutas o soberano concentrava as funções de editar normas, aplicar a lei e julgar, sem separar o patrimônio do rei do patrimônio do Estado. Hoje há legalidade, controle jurisdicional, publicidade e participação, conquistas históricas que limitam a atuação do governante."
+  ]
+ ],
+ "002-cap01-as-revolucoes-liberais-e-o-estado-de": [
+  [
+   "Quais ideias das revoluções liberais formam a base do Direito Administrativo?",
+   "As revoluções inglesa, americana e francesa trouxeram três ideias: legalidade, separação de poderes e direitos individuais. Delas nasce o Estado de direito, em que a Administração precisa obedecer à lei."
+  ],
+  [
+   "O que é o contencioso administrativo criado na França?",
+   "Na França, os juízes comuns foram proibidos de interferir nos atos da Administração, e foram criados órgãos de julgamento ligados a ela, como o Conselho de Estado. Esse modelo é chamado de dualidade de jurisdição: ao lado da jurisdição comum, existe uma jurisdição administrativa."
+  ]
+ ],
+ "003-cap01-o-direito-administrativo-brasileiro": [
+  [
+   "O Brasil já teve uma Justiça administrativa com decisão definitiva?",
+   "Não. O Império manteve por algum tempo um Conselho de Estado de caráter consultivo, mas desde a Constituição republicana de 1891 o Brasil adota a jurisdição una, sem jurisdição administrativa com poder de decisão definitiva. Por isso o Judiciário controla a legalidade dos atos do Executivo."
+  ],
+  [
+   "Por que se diz que o Direito Administrativo brasileiro é disperso?",
+   "Porque não existe um Código Administrativo. As regras estão em várias leis (processo, licitações, servidores, improbidade, concessões), editadas por cada ente federativo, além de decretos e regulamentos. A doutrina chama isso de dispersão."
+  ]
+ ],
+ "004-cap01-estado-social-e-crescimento-da-admin": [
+  [
+   "O que mudou no Direito Administrativo com o surgimento do Estado social?",
+   "Com o Estado social, o Estado passou a prestar serviços como educação, saúde e transporte e a intervir na economia. Assim, o Direito Administrativo deixou de ser apenas um ramo de limitação do poder e virou também um ramo de prestação."
+  ],
+  [
+   "O que a reforma gerencial e a Emenda Constitucional 19/1998 trouxeram para a Administração?",
+   "A ideia foi trocar o foco no cumprimento de ritos pelo foco em resultados e metas. A emenda incluiu a eficiência entre os princípios do art. 37, criou o contrato de gestão e previu a participação do usuário e a avaliação periódica dos serviços."
+  ]
+ ],
+ "005-cap01-o-estado-regulador-e-a-administracao": [
+  [
+   "O que muda quando o Estado deixa de executar e passa a regular a economia?",
+   "Nessa fase o Estado define regras, fiscaliza e arbitra conflitos, enquanto a iniciativa privada executa muitos serviços, por concessão, permissão ou autorização. Agências reguladoras, autarquias de regime especial, são um elemento típico desse modelo."
+  ],
+  [
+   "A Administração pode resolver conflitos por acordo?",
+   "Sim, dentro da lei e quando isso melhora o resultado para o interesse público. O ordenamento incorporou instrumentos como arbitragem, mediação, acordos de leniência e compromissos previstos na LINDB, mas o acordo só é possível porque a lei o autoriza e não revoga a indisponibilidade do interesse público."
+  ]
+ ],
+ "006-cap01-seguranca-juridica-e-consequencialis": [
+  [
+   "O que a LINDB exige de quem decide com base em valores jurídicos abstratos?",
+   "O texto explica que a decisão, nas esferas administrativa, controladora e judicial, não pode se basear apenas em valores abstratos sem considerar as consequências práticas. É preciso motivar a necessidade e a adequação da medida diante das alternativas."
+  ],
+  [
+   "A tecnologia, como algoritmos e inteligência artificial, afasta o dever de motivar as decisões da Administração?",
+   "Não. Segundo o post, toda inovação tecnológica precisa respeitar os princípios clássicos, como legalidade, motivação, publicidade, impessoalidade e devido processo. Um algoritmo que decide benefício ou sanção não escapa do dever de motivar."
+  ]
+ ],
+ "007-cap01-doutrina-divergente-caixa-e-glossari": [
+  [
+   "Quando nasceu o Direito Administrativo, segundo a doutrina?",
+   "Uma corrente, a que prevalece nas provas, data o nascimento do ramo na Revolução e na jurisprudência do Conselho de Estado francês, quando o Estado passou a se submeter a regras e limites. Outra corrente, minoritária, sustenta que já havia regras administrativas no direito romano e no Antigo Regime."
+  ],
+  [
+   "A supremacia do interesse público ainda vale?",
+   "A doutrina clássica trata a supremacia e a indisponibilidade do interesse público como pilares do regime. Há autores que defendem a ponderação e negam prevalência abstrata do interesse público sobre direitos fundamentais, mas em provas e tribunais a supremacia segue cobrada no formato clássico, com foco no interesse primário, o da coletividade."
+  ]
+ ],
+ "008-cap02-caso-de-abertura-e-conceito-objeto-e": [
+  [
+   "O que o Direito Administrativo estuda?",
+   "É o ramo do direito público que disciplina a função administrativa e as pessoas, os órgãos e os agentes que a exercem. Por isso, vale para qualquer Poder quando ele exerce função administrativa, como ao fazer licitação ou nomear servidor."
+  ],
+  [
+   "Só o Poder Executivo pratica atos administrativos?",
+   "Não. Cada Poder tem uma função típica e exerce as demais de forma atípica, de modo que um tribunal que licita ou aplica penalidade disciplinar pratica ato administrativo e se submete ao mesmo regime."
+  ]
+ ],
+ "010-cap02-principios-expressos-no-art-37-da-co": [
+  [
+   "Quais são os princípios que a Administração Pública deve obedecer segundo o art. 37?",
+   "O caput do art. 37 manda a administração direta e indireta de qualquer dos Poderes e entes obedecer à legalidade, impessoalidade, moralidade, publicidade e eficiência, lembrados pela sigla LIMPE. Eles se aplicam também às empresas estatais."
+  ],
+  [
+   "A nomeação de parentes de uma autoridade para cargos de confiança é permitida?",
+   "Em regra não: a súmula vinculante sobre nepotismo veda a nomeação de cônjuge, companheiro ou parentes até o terceiro grau para cargo em comissão, de confiança ou função gratificada, inclusive no chamado nepotismo cruzado. O STF afasta, em regra, a incidência sobre cargos de natureza política, e cada caso depende dos fatos."
+  ]
+ ],
+ "012-cap02-principios-implicitos-e-reconhecidos": [
+  [
+   "A Administração pode desfazer os próprios atos sem ir à Justiça?",
+   "Sim. Pela autotutela, a Administração deve anular atos com vício de legalidade e pode revogá-los por conveniência ou oportunidade, respeitados os direitos adquiridos e ressalvada a apreciação judicial. Há limites, como o contraditório prévio quando o ato já produziu efeitos e o prazo de cinco anos para anular atos favoráveis, salvo má-fé."
+  ],
+  [
+   "Uma estatal pode demitir um empregado concursado sem explicar o motivo?",
+   "Segundo o post, não: o STF fixou que empresas públicas e sociedades de economia mista devem motivar, em ato formal, a dispensa de empregados concursados. Não é preciso processo administrativo nem enquadrar o caso como justa causa, e a motivação deve ser um fundamento razoável."
+  ]
+ ],
+ "013-cap02-como-usar-os-principios-na-pratica-e": [
+  [
+   "O que acontece com um ato que viola um princípio, mesmo sem violar uma regra específica?",
+   "O princípio é norma de aplicação direta, então o ato que o viola é ilegal e sujeito a controle. A violação de princípio serve, por si só, de fundamento para anular o ato."
+  ],
+  [
+   "O que prevalece nas provas sobre a supremacia do interesse público?",
+   "Segundo o post, prevalece a corrente clássica, que vê a supremacia como princípio geral implícito, com a distinção entre interesse primário e secundário. A corrente da ponderação sustenta que a solução depende do caso concreto, e os tribunais aplicam a ponderação sem rejeitar a supremacia."
+  ]
+ ],
+ "014-cap03-caso-de-abertura-e-estado-governo-e": [
+  [
+   "Qual é a diferença entre Estado, governo e Administração Pública?",
+   "O Estado é a pessoa jurídica de direito público, soberana, que reúne povo, território e governo. O governo exerce a função política, de comando e direção, e a Administração Pública é o aparato que executa de forma concreta e infralegal as decisões políticas e legais."
+  ],
+  [
+   "Por que se diz que o Legislativo também administra?",
+   "Porque, como no caso da Mesa da Assembleia que licita, nomeia servidor e instaura processo disciplinar, o Legislativo também pratica atos administrativos para o seu funcionamento. Em cada situação, é preciso identificar se o ato é administrativo ou político."
+  ]
+ ],
+ "015-cap03-separacao-de-poderes-e-funcoes-do-es": [
+  [
+   "Por que se fala em separação de funções e não de poderes?",
+   "Porque o poder estatal é uno e indivisível; o que se divide são as funções. A Constituição prevê Poderes independentes e harmônicos, e a doutrina prefere a expressão separação de funções."
+  ],
+  [
+   "Um tribunal ou o Legislativo também seguem regras de Direito Administrativo?",
+   "Sim, pois o regime jurídico é o da função e não o do Poder. Um tribunal que faz licitação segue as normas de licitação, e o Legislativo que demite servidor observa as regras do processo disciplinar, por isso o Direito Administrativo não é apenas o direito do Poder Executivo."
+  ]
+ ],
+ "016-cap03-a-funcao-administrativa-no-interior": [
+  [
+   "Por que a Lei 9.784/1999 vale para o Legislativo e o Judiciário da União?",
+   "Porque o critério é funcional: a lei alcança esses órgãos quando eles desempenham função administrativa, como em concursos, licitações e gestão de pessoal. O que diferencia os atos é o objeto, e não o Poder que os pratica."
+  ],
+  [
+   "Uma norma federal vale para estados e municípios?",
+   "Depende de ser norma geral ou norma de organização da União. Cada ente federativo é autônomo e organiza a sua própria Administração, de modo que normas de organização federal, como o estatuto dos servidores federais, valem só para a União."
+  ]
+ ],
+ "017-cap03-funcao-de-estado-funcao-de-governo-e": [
+  [
+   "Qual a diferença entre função de Estado e função de governo?",
+   "Parte da doutrina propõe que a função de Estado é permanente, ligada à soberania e à continuidade (como diplomacia, defesa e tributação), enquanto a função de governo é política e transitória. A função de Administração seria a de execução."
+  ],
+  [
+   "Quais critérios se usam para interpretar o Direito Administrativo?",
+   "Os critérios usuais são o literal, o sistemático, o teleológico, o histórico e a interpretação conforme a Constituição. A interpretação tem limites: não pode criar poderes que a lei não deu nem ampliar sanções por analogia."
+  ]
+ ],
+ "018-cap03-doutrina-divergente-caixa": [
+  [
+   "Algum ato do governo fica fora do controle do Judiciário no Brasil?",
+   "Não. O post explica que, no Brasil, nenhum ato escapa do controle de legalidade e constitucionalidade, embora o mérito político tenha ampla margem. Isso difere da teoria francesa dos atos de governo, que os deixava imunes ao controle."
+  ],
+  [
+   "Função política e função administrativa são a mesma coisa?",
+   "Há divergência na doutrina: alguns as separam, outros as tratam como espécies da função executiva. Para as provas, prevalece a distinção, de modo que atos de governo, como sancionar e vetar, não são atos administrativos."
+  ]
+ ],
+ "019-cap04-caso-de-abertura": [
+  [
+   "Qual a diferença entre descentralização e desconcentração?",
+   "Na descentralização a competência vai para outra pessoa, física ou jurídica, sem hierarquia, apenas com controle finalístico. Na desconcentração a competência é distribuída entre órgãos da mesma pessoa jurídica, ligados por hierarquia."
+  ],
+  [
+   "De que formas pode ocorrer a descentralização?",
+   "Por outorga, quando a lei cria ou autoriza criar uma entidade e lhe transfere a titularidade ou a execução do serviço, origem da Administração indireta. Ou por delegação, quando só a execução é transferida, por contrato ou ato, a quem não integra a Administração, que continua titular do serviço."
+  ]
+ ],
+ "021-cap04-administracao-direta-e-indireta-o-qu": [
+  [
+   "O que forma a Administração direta e a Administração indireta?",
+   "A Administração direta é o conjunto de órgãos dos entes políticos (União, Estados, DF e Municípios). A indireta reúne entidades com personalidade jurídica própria vinculadas ao ente que as criou: autarquias, empresas públicas, sociedades de economia mista e fundações públicas."
+  ],
+  [
+   "Como são criadas as autarquias e as empresas estatais?",
+   "Segundo o post, a autarquia é criada por lei específica, enquanto empresa pública, sociedade de economia mista e fundação têm a criação autorizada por lei específica. A personalidade das empresas e fundações nasce com o registro dos atos constitutivos."
+  ]
+ ],
+ "022-cap04-autarquias": [
+  [
+   "O que é uma autarquia?",
+   "É um serviço autônomo criado por lei, com personalidade jurídica, patrimônio e receita próprios, para executar atividades típicas da Administração Pública que exijam gestão administrativa e financeira descentralizada. Seus atos e contratos são administrativos e exigem licitação."
+  ],
+  [
+   "Os bens e as dívidas de uma autarquia seguem o mesmo regime dos de uma empresa privada?",
+   "Não. Os bens da autarquia são públicos, com impenhorabilidade e imprescritibilidade, e a execução contra ela se faz por precatório ou requisição de pequeno valor. A responsabilidade civil é objetiva e o pessoal ingressa por concurso."
+  ]
+ ],
+ "025-cap04-hierarquia-supervisao-e-reforma-admi": [
+  [
+   "Qual a diferença entre hierarquia e supervisão na Administração?",
+   "Hierarquia é o vínculo de subordinação dentro da mesma pessoa jurídica, com ordens, fiscalização, revisão, delegação e avocação. Supervisão, ou tutela, é o controle externo e finalístico da Administração direta sobre a indireta, e só ocorre nos limites da lei."
+  ],
+  [
+   "As fundações públicas são sempre de direito público?",
+   "Há divergência: uma corrente diz que toda fundação instituída pelo Poder Público é de direito público, e outra admite fundação de direito privado. O texto informa que o STF e as provas admitem as duas espécies, definidas pelo estatuto e pela atividade."
+  ]
+ ],
+ "026-cap05-caso-de-abertura-e-o-mapa-do-capitul": [
+  [
+   "O que é o terceiro setor?",
+   "É o conjunto das entidades privadas que não visam lucro e atuam em atividades de interesse social, como associações, fundações privadas e cooperativas sociais. Elas só interessam ao Direito Administrativo quando recebem fomento ou executam atividades em parceria com o Estado."
+  ],
+  [
+   "O que é fomento na Administração Pública?",
+   "É a atividade administrativa de incentivo, em que o Estado induz o particular a executar atividades de interesse público, oferecendo recursos, bens, pessoal, isenções ou financiamentos. Não se confunde com terceirizar um serviço público por contrato nem com delegá-lo por concessão."
+  ]
+ ],
+ "027-cap05-entes-de-cooperacao-e-sistema-s": [
+  [
+   "Sesi, Senai, Sesc e Sebrae fazem parte da Administração Pública?",
+   "Não. Os serviços sociais autônomos são pessoas jurídicas de direito privado, criadas com autorização legal, que não integram a Administração. Como administram recursos de origem pública, submetem-se ao controle do Tribunal de Contas."
+  ],
+  [
+   "O serviço voluntário gera vínculo de emprego com a entidade?",
+   "Não. O serviço voluntário é atividade não remunerada, prestada por pessoa física a entidade pública ou instituição privada sem fins lucrativos, e não gera vínculo empregatício nem obrigação trabalhista ou previdenciária. Ele exige termo de adesão."
+  ]
+ ],
+ "028-cap05-organizacoes-sociais-lei-9-637-1998": [
+  [
+   "O que é uma organização social (OS)?",
+   "É um título jurídico que o Poder Público atribui a uma pessoa jurídica de direito privado sem fins lucrativos, com atividades ligadas a áreas como ensino, pesquisa, meio ambiente, cultura e saúde. Não é uma nova espécie de pessoa jurídica, mas uma associação ou fundação privada que recebe uma qualificação."
+  ],
+  [
+   "Quem preenche os requisitos tem direito de ser qualificado como OS?",
+   "Não, porque a aprovação depende de conveniência e oportunidade, e a qualificação é ato discricionário. Mesmo assim, a discricionariedade não autoriza escolhas pessoais: o procedimento deve ser público, objetivo e impessoal."
+  ]
+ ],
+ "029-cap05-oscip-lei-9-790-1999": [
+  [
+   "O que é uma OSCIP e quem pode obter essa qualificação?",
+   "OSCIP é um título conferido a pessoa jurídica de direito privado sem fins lucrativos, constituída e em funcionamento regular há, no mínimo, três anos, cujos objetivos e estatuto atendam aos requisitos da lei. Algumas entidades, como sociedades comerciais e sindicatos, não podem ser qualificadas."
+  ],
+  [
+   "Qual é a diferença entre a qualificação como OSCIP e como OS?",
+   "O post destaca que a qualificação como OSCIP é ato vinculado ao cumprimento dos requisitos legais. Cumpridos os requisitos, a entidade tem direito ao título."
+  ]
+ ],
+ "030-cap05-marco-regulatorio-das-organizacoes-d": [
+  [
+   "O que é o marco regulatório das organizações da sociedade civil?",
+   "É a Lei 13.019/2014, que traz normas gerais para parcerias entre a Administração Pública e as organizações da sociedade civil, em cooperação para finalidades de interesse público e recíproco, com atividades definidas em planos de trabalho. Por ser norma geral, vale para União, Estados, DF e Municípios."
+  ],
+  [
+   "Quais instrumentos essa lei usa nas parcerias?",
+   "O post destaca os instrumentos do termo de colaboração e do termo de fomento, entre outros. No termo de colaboração, o plano de trabalho é de iniciativa da Administração; no de fomento, é proposto pelas organizações da sociedade civil, ambos com transferência de recursos financeiros."
+  ]
+ ],
+ "032-cap06-caso-de-abertura-e-o-mapa-do-capitul": [
+  [
+   "Quais temas o capítulo sobre o Estado regulador e executor reúne?",
+   "O capítulo trata das agências reguladoras, das agências executivas, das estatais, da desestatização e das entidades que fiscalizam as profissões, como os conselhos e a OAB. O foco é o regime administrativo desses entes."
+  ],
+  [
+   "As regras federais sobre estatais valem para um estado?",
+   "A regra federal serve de modelo, mas o estado só fica vinculado quando a norma for geral e nacional, como a Lei 13.303/2016, ou quando a sua lei própria a reproduzir. Cada situação deve ser analisada conforme a lei aplicável."
+  ]
+ ],
+ "033-cap06-ordem-economica-e-formas-de-interven": [
+  [
+   "De que formas o Estado pode intervir na economia?",
+   "O texto distingue a intervenção direta, em que o Estado atua como agente econômico (explorando atividade econômica nos casos admitidos ou exercendo monopólio), e a indireta, em que atua como agente normativo e regulador por meio de fiscalização, incentivo e planejamento."
+  ],
+  [
+   "Qual a diferença entre serviço público e atividade econômica?",
+   "O serviço público é titularizado pelo Estado, que o presta diretamente ou por concessão ou permissão, sempre mediante licitação. A atividade econômica em sentido estrito é livre à iniciativa privada, como a venda de combustível nos postos, que é regulada pela agência do setor."
+  ]
+ ],
+ "035-cap06-agencias-executivas": [
+  [
+   "Agência executiva é um tipo de entidade pública?",
+   "Não, é uma qualificação. O Poder Executivo pode qualificar como agência executiva uma autarquia ou fundação que tenha plano estratégico de reestruturação em andamento e contrato de gestão com o ministério supervisor. A qualificação é feita por ato do Presidente da República."
+  ],
+  [
+   "Qual a diferença entre agência executiva e agência reguladora?",
+   "A agência reguladora é uma autarquia de regime especial, permanente, que regula um setor e tem dirigentes com mandato fixo. A agência executiva é uma qualificação transitória, ligada ao contrato de gestão, dada a autarquia ou fundação que já existe para executar com mais autonomia de gestão."
+  ]
+ ],
+ "036-cap06-empresas-estatais-lei-13-303-2016": [
+  [
+   "A quem se aplica a Lei 13.303/2016?",
+   "Ela é lei nacional e abrange as empresas públicas e sociedades de economia mista, e suas subsidiárias, da União, dos Estados, do Distrito Federal e dos Municípios que explorem atividade econômica de produção ou comercialização de bens ou de prestação de serviços."
+  ],
+  [
+   "Qual a diferença entre empresa pública e sociedade de economia mista?",
+   "A empresa pública é entidade de direito privado com capital social integralmente detido pelo ente público. A sociedade de economia mista tem a forma de sociedade anônima, e a maioria das ações com direito a voto pertence ao ente político ou a entidade da Administração indireta."
+  ]
+ ],
+ "037-cap06-desestatizacao-e-entes-de-regulacao": [
+  [
+   "O que significa desestatização?",
+   "É o gênero que designa a transferência ao setor privado de atividades, ativos ou participações do Estado. Inclui a privatização, a concessão e a permissão de serviços públicos e o arrendamento de bens."
+  ],
+  [
+   "Os conselhos de fiscalização profissional podem ser transformados em entidades privadas?",
+   "Segundo o post, o STF, na ADI 1717, declarou inconstitucionais os trechos que pretendiam fazer isso, porque a fiscalização das profissões envolve poder de polícia, de tributar e de punir, típico de Estado. Por isso, os conselhos têm natureza autárquica."
+  ]
+ ],
+ "038-cap06-liberdade-economica-diante-dos-atos": [
+  [
+   "O que é a aprovação tácita prevista na lei de liberdade econômica?",
+   "É a regra pela qual, apresentados todos os elementos do pedido, o silêncio da autoridade depois do prazo faz o ato ser tacitamente aprovado, salvo as hipóteses vedadas, como questões tributárias e atividades de impacto ambiental significativo. Cada caso depende dos fatos e da lei aplicável."
+  ],
+  [
+   "A aprovação tácita vale para Estados e Municípios?",
+   "Em regra não. O post explica que o art. 3º, IX, não se aplica a Estados, DF e Municípios, salvo se o ato de liberação derivar de lei ordinária federal ou delegada, ou se o ente optar por se vincular por instrumento válido e próprio."
+  ]
+ ],
+ "041-cap07-motivo-motivacao-e-teoria-dos-motivo": [
+  [
+   "Motivo e motivação são a mesma coisa?",
+   "Não. O motivo é o pressuposto de fato e de direito do ato, enquanto a motivação é a exposição escrita desse motivo e das razões da decisão. Um ato pode ter motivo e não ter motivação, e nesse caso o vício é de forma."
+  ],
+  [
+   "Quando o ato administrativo precisa ser motivado?",
+   "O art. 50 da Lei 9.784/1999 exige motivação, entre outros casos, quando o ato nega, limita ou afeta direitos, impõe sanções, decide recursos ou anula, revoga ou convalida outro ato. A motivação deve ser explícita, clara e congruente."
+  ]
+ ],
+ "042-cap07-atributos-do-ato-administrativo-e-cl": [
+  [
+   "O que significa a presunção de legitimidade do ato administrativo?",
+   "Significa que o ato se presume conforme a lei e verdadeiros os fatos que declara. A presunção é relativa: cede à prova em contrário, mas inverte o ônus da prova para quem impugna o ato e permite que ele produza efeitos de imediato."
+  ],
+  [
+   "Qual a diferença entre ato complexo e ato composto?",
+   "No ato complexo há um só ato, resultante da fusão de vontades de órgãos diferentes. No ato composto há dois atos, um principal e outro acessório que o verifica, como uma autorização que depende de visto."
+  ]
+ ],
+ "043-cap07-vinculacao-discricionariedade-e-meri": [
+  [
+   "O juiz pode rever uma decisão discricionária da Administração?",
+   "O Judiciário não substitui o juízo de mérito da Administração, mas controla competência, forma, finalidade, motivos, razoabilidade e proporcionalidade. Ou seja, a discricionariedade não é arbítrio e tem limites legais."
+  ],
+  [
+   "O Judiciário pode reavaliar as questões e as notas de um concurso público?",
+   "Em regra, não. O STF fixou que o Judiciário não substitui a banca examinadora na avaliação do conteúdo das questões e dos critérios de correção, ressalvadas a ilegalidade e a inconstitucionalidade, como a cobrança de matéria fora do edital. Cada caso depende dos fatos."
+  ]
+ ],
+ "044-cap07-vicios-do-ato-e-a-lei-de-acao-popula": [
+  [
+   "Quem pode propor uma ação popular?",
+   "Qualquer cidadão é parte legítima para pedir a anulação ou a declaração de nulidade de atos lesivos ao patrimônio público e de entidades ligadas ao poder público, nos termos da Lei 4.717/1965. A base constitucional é o art. 5º, LXXIII."
+  ],
+  [
+   "Quais vícios tornam nulo o ato lesivo na ação popular?",
+   "São nulos os atos lesivos nos casos de incompetência, vício de forma, ilegalidade do objeto, inexistência dos motivos e desvio de finalidade. Os atos lesivos com vícios fora dessa lista são anuláveis."
+  ]
+ ],
+ "045-cap08-caso-de-abertura-e-por-que-classific": [
+  [
+   "Por que é importante classificar os atos administrativos em espécie?",
+   "Porque cada nome de ato revela seu conteúdo, seus efeitos e seu regime de desfazimento. Quem pede uma licença e quem pede uma autorização, por exemplo, têm direitos muito diferentes."
+  ],
+  [
+   "Quais são os cinco grupos de atos administrativos adotados no capítulo?",
+   "Seguindo a classificação de Hely Lopes Meirelles, os grupos são atos normativos, ordinatórios, negociais, enunciativos e punitivos. Cada caso concreto, porém, depende dos fatos e do que a lei dispõe."
+  ]
+ ],
+ "046-cap08-atos-negociais": [
+  [
+   "O que são atos administrativos negociais?",
+   "São atos em que a declaração de vontade da Administração coincide com o interesse do particular, que pede ou aceita o ato para exercer uma atividade ou fruir um direito. Apesar do nome, não são contratos: continuam sendo atos unilaterais."
+  ],
+  [
+   "Qual a diferença entre licença e autorização?",
+   "A licença é ato vinculado e definitivo: cumpridos os requisitos legais, a autoridade deve concedê-la, como na licença para construir. A autorização é discricionária e precária, concedida no interesse predominantemente do particular, de modo que atender aos requisitos não garante, por si só, o direito a ela."
+  ]
+ ],
+ "047-cap08-atos-enunciativos-e-o-parecer": [
+  [
+   "O que são atos enunciativos?",
+   "São os atos que certificam ou atestam fatos, ou emitem opinião, sem manifestar vontade administrativa que produza por si efeitos externos novos. São exemplos a certidão, o atestado, a apostila e o parecer."
+  ],
+  [
+   "O parecer obriga a autoridade a decidir de certa forma?",
+   "Em regra, não: o parecer é opinião, e a autoridade que diverge deve motivar. A exceção é o parecer vinculante, em que a lei exige a observância da conclusão. O parecerista só responde pessoalmente por dolo ou erro grosseiro, segundo a LINDB."
+  ]
+ ],
+ "051-cap09-caso-de-abertura-e-formas-de-extinca": [
+  [
+   "Quais são as formas de retirada do ato administrativo?",
+   "A doutrina brasileira costuma classificar a retirada em cinco espécies: anulação, revogação, cassação, caducidade e contraposição. Cada uma tem fundamento, efeitos e agente próprios, como mostra o quadro comparativo do post."
+  ],
+  [
+   "Qual a diferença entre anulação e revogação?",
+   "A anulação se funda em ilegalidade, recai sobre ato ilegal e em regra tem efeitos retroativos, podendo ser feita pela Administração e pelo Judiciário. A revogação se funda em conveniência ou oportunidade, recai sobre ato válido e vale para o futuro, respeitados direitos adquiridos."
+  ]
+ ],
+ "052-cap09-anulacao-e-autotutela": [
+  [
+   "Qual a diferença entre anular e revogar um ato administrativo?",
+   "Anular é dever da Administração quando o ato tem vício de legalidade, e a anulação retroage à origem do ato. Revogar é uma faculdade, exercida por conveniência ou oportunidade, sempre respeitados os direitos adquiridos."
+  ],
+  [
+   "A anulação de um ato ilegal sempre apaga todos os seus efeitos?",
+   "Não necessariamente. A LINDB exige que a decisão que invalida um ato considere as consequências práticas, indique as consequências jurídicas e administrativas e evite ônus excessivos aos afetados. Também se levam em conta as orientações gerais da época do ato."
+  ]
+ ],
+ "054-cap09-convalidacao": [
+  [
+   "O que é convalidar um ato administrativo e quando isso é possível?",
+   "Convalidar é corrigir retroativamente o defeito de um ato, aproveitando-o. Os requisitos são defeito sanável, ausência de lesão ao interesse público, ausência de prejuízo a terceiros e decisão motivada da autoridade competente."
+  ],
+  [
+   "Quais são as formas de convalidação?",
+   "O post trata de três: a ratificação, em que a autoridade competente confirma o ato e supre o vício; a reforma, em que se conserva a parte válida e se retira a viciada; e a conversão, em que o ato viciado é aproveitado como outro cujos requisitos ele preenche."
+  ]
+ ],
+ "056-cap09-abuso-de-poder-excesso-e-desvio": [
+  [
+   "Qual é a diferença entre excesso de poder e desvio de poder?",
+   "No excesso de poder, o agente extrapola os limites da sua competência. No desvio de poder, ele é competente, mas pratica o ato visando a fim diverso do previsto na regra de competência."
+  ],
+  [
+   "Quais instrumentos podem ser usados contra o abuso de poder?",
+   "O post cita o mandado de segurança, com prazo de 120 dias contados da ciência do ato, e a ação popular. Menciona ainda a ação civil pública e a ação de improbidade, quando o desvio configura dano ao patrimônio ou ato ímprobo."
+  ]
+ ],
+ "057-cap09-silencio-administrativo-e-controle-d": [
+  [
+   "O que acontece se a Administração não responde ao meu pedido?",
+   "Na regra geral, o silêncio não é decisão: não defere nem indefere, e constitui omissão que pode ser controlada. A Administração tem o dever de decidir, e o post indica a possibilidade de mandado de segurança contra a omissão ou ação de obrigação de fazer. Cada caso depende dos fatos."
+  ],
+  [
+   "Existe silêncio que vale como aprovação?",
+   "Apenas quando a lei assim determina. O exemplo atual é a lei de liberdade econômica, que prevê aprovação tácita em atos de liberação de atividade econômica, com exceções e com limitação federativa, e não há regra geral de indeferimento tácito."
+  ]
+ ],
+ "058-cap10-caso-de-abertura-e-poder-dever-e-a-l": [
+  [
+   "O que significa dizer que o poder administrativo é um poder-dever?",
+   "Significa que o poder não é privilégio do agente, e sim a capacidade de agir que a lei concede para atingir uma finalidade pública. Por isso o agente não pode renunciar a ele, deve exercê-lo quando presentes os pressupostos e deve respeitar a finalidade."
+  ],
+  [
+   "Quais são os poderes administrativos clássicos cobrados em provas?",
+   "Segundo o texto, os editais e as provas costumam cobrar os quatro poderes clássicos: hierárquico, disciplinar, regulamentar (ou normativo) e de polícia. Vinculação e discricionariedade são vistas como modos de exercício da competência, e não como poderes autônomos."
+  ]
+ ],
+ "059-cap10-poder-hierarquico": [
+  [
+   "O que é o poder hierárquico?",
+   "É o poder de distribuir e escalonar funções, ordenar e rever a atuação dos agentes, estabelecendo subordinação entre órgãos e agentes de uma mesma pessoa jurídica. Dele decorrem, por exemplo, dar ordens, fiscalizar, rever atos, delegar e avocar competências."
+  ],
+  [
+   "Existe hierarquia entre o ente político e suas autarquias ou entre os Poderes?",
+   "Não. Entre pessoas jurídicas distintas a relação é de vinculação, com controle finalístico nos limites da lei, e entre os Poderes não há hierarquia, pois são independentes e harmônicos."
+  ]
+ ],
+ "064-cap10-prescricao-da-acao-punitiva-da-admin": [
+  [
+   "Em quanto tempo prescreve a ação punitiva da Administração Pública Federal?",
+   "Prescreve em cinco anos, contados da data da prática do ato ou, em infração permanente ou continuada, do dia em que ela cessou. Se o fato também for crime, a prescrição segue o prazo da lei penal."
+  ],
+  [
+   "O que é prescrição intercorrente em processo administrativo?",
+   "É a prescrição que ocorre quando o procedimento fica paralisado por mais de três anos, pendente de julgamento ou despacho. Os autos são arquivados, sem prejuízo da apuração da responsabilidade funcional pela paralisação. Para estados e municípios, o post informa que a solução depende de lei local."
+  ]
+ ],
+ "065-cap10-doutrina-divergente-caixa": [
+  [
+   "O poder de polícia é um poder ou uma função administrativa?",
+   "Há divergência: a corrente tradicional o trata como um dos poderes administrativos, e a corrente moderna prefere falar em função administrativa de ordenação, ligada à finalidade pública. Segundo o post, nas provas prevalece a classificação tradicional, com o conceito do art. 78 do CTN."
+  ],
+  [
+   "Um decreto autônomo pode revogar lei anterior sobre a mesma matéria?",
+   "A corrente majoritária entende que não, quando a matéria é reservada à lei. O post informa que, depois da EC 32/2001, a doutrina clássica aceita o decreto autônomo nas hipóteses do art. 84, VI."
+  ]
+ ],
+ "068-cap11-independencia-das-esferas-e-ne-bis-i": [
+  [
+   "Um mesmo fato pode gerar punições civil, penal e administrativa ao mesmo tempo?",
+   "Sim. As esferas são relativamente independentes e, em regra, as decisões não se comunicam. Há exceções, como a absolvição criminal por inexistência do fato ou por negativa de autoria, que repercute nas outras esferas."
+  ],
+  [
+   "O que significa o princípio ne bis in idem?",
+   "Significa que é proibida a dupla punição da mesma pessoa pelo mesmo fato e com o mesmo fundamento. Se as naturezas e os bens jurídicos forem distintos, a cumulação é admitida, mas cada caso depende dos fatos."
+  ]
+ ],
+ "069-cap11-dosimetria": [
+  [
+   "O que é dosimetria da sanção administrativa?",
+   "É a adequação da sanção ao caso concreto, feita com base em critérios que a lei fornece. Entre eles aparecem a natureza e a gravidade da infração, os danos, as agravantes e atenuantes e, em alguns regimes, a existência de programa de integridade."
+  ],
+  [
+   "Sanções administrativas podem ser aplicadas em conjunto?",
+   "Sim, quando a lei permite. A Lei 14.133/2021 permite combinar multa com advertência, impedimento e inidoneidade, e a Lei Anticorrupção prevê aplicação isolada ou cumulativa. Em ambas, as sanções não afastam a reparação integral do dano."
+  ]
+ ],
+ "071-cap11-publicidade-e-cadastros": [
+  [
+   "O que a Lei 14.133/2021 exige dos entes sobre as sanções aplicadas?",
+   "O art. 161 impõe a todos os entes federativos o dever de informar, em quinze dias úteis, as sanções aplicadas aos cadastros nacionais de empresas inidôneas e punidas. Isso dá transparência ao sistema e fortalece a eficácia nacional da inidoneidade."
+  ],
+  [
+   "A publicação da decisão é só uma questão de transparência?",
+   "Na Lei Anticorrupção, não: a publicação extraordinária da decisão é uma sanção, e não mera publicidade."
+  ]
+ ],
+ "072-cap12-caso-de-abertura-e-garantia-constitu": [
+  [
+   "Quais garantias a Constituição assegura no processo administrativo?",
+   "A Constituição assegura o devido processo legal, o contraditório e a ampla defesa aos litigantes em processo administrativo e aos acusados em geral, além da razoável duração do processo com meios que garantam a celeridade de sua tramitação."
+  ],
+  [
+   "A Lei 9.784/1999 vale para todos os processos administrativos?",
+   "Ela estabelece normas básicas para o processo na Administração Federal direta e indireta. Os processos específicos continuam regidos por lei própria, e a Lei 9.784 se aplica só subsidiariamente, no que couber e no que faltar."
+  ]
+ ],
+ "073-cap12-principios-e-criterios": [
+  [
+   "Quais princípios a Administração deve seguir no processo administrativo federal?",
+   "O art. 2º cita, entre outros, legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência. A lei também lista critérios, como atuação conforme a lei e o Direito e adequação entre meios e fins."
+  ],
+  [
+   "O que significam verdade material e oficialidade no processo administrativo?",
+   "Pela verdade material, a Administração busca a verdade dos fatos e não se contenta com a verdade formal trazida pelas partes, por isso instrui de ofício. Pela oficialidade, ela impulsiona o processo até o fim, independentemente de provocação."
+  ]
+ ],
+ "074-cap12-direitos-e-deveres-do-administrado-e": [
+  [
+   "Quais são os direitos do administrado no processo administrativo?",
+   "Entre eles estão ser tratado com respeito, ter ciência da tramitação, ter vista dos autos e obter cópias, apresentar alegações e documentos antes da decisão e fazer-se assistir por advogado, de forma facultativa, salvo quando a lei exigir representação."
+  ],
+  [
+   "Como se inicia um processo administrativo e o que o requerimento deve conter?",
+   "O processo pode começar de ofício ou a pedido do interessado. O requerimento deve ser escrito, salvo quando se admitir pedido oral, e trazer elementos como a autoridade a que se dirige, a identificação do interessado, o pedido com seus fundamentos, a data e a assinatura."
+  ]
+ ],
+ "075-cap12-impedimento-e-suspeicao-e-forma-temp": [
+  [
+   "Qual é a diferença entre impedimento e suspeição no processo administrativo?",
+   "O impedimento é objetivo e opera de pleno direito, enquanto a suspeição é subjetiva e precisa ser arguida. O agente impedido deve comunicar o fato e se abster de atuar, e a omissão é falta grave."
+  ],
+  [
+   "Qual é o prazo para praticar os atos do processo quando não há disposição específica?",
+   "Segundo o post, o prazo é de cinco dias, salvo motivo de força maior, podendo ser dilatado até o dobro mediante justificação comprovada. Os prazos começam a correr da data da cientificação oficial."
+  ]
+ ],
+ "076-cap12-instrucao": [
+  [
+   "Para que serve a instrução no processo administrativo?",
+   "Serve para averiguar e comprovar os dados necessários à decisão, e pode ocorrer de ofício ou por impulso do órgão responsável, sem prejuízo do direito dos interessados de propor provas. Provas obtidas por meios ilícitos são inadmissíveis."
+  ],
+  [
+   "A autoridade é obrigada a abrir consulta ou audiência pública?",
+   "Em regra, são faculdades da autoridade, pois a lei diz que ela poderá abrir. Se negar, a recusa deve ser motivada, e em matérias ambientais outras leis podem tornar a audiência obrigatória."
+  ]
+ ],
+ "079-cap12-revisao-prazos-sancoes-e-processos-c": [
+  [
+   "Um processo administrativo que aplicou sanção pode ser revisto?",
+   "Sim, a qualquer tempo, a pedido ou de ofício, quando surgirem fatos novos ou circunstâncias relevantes que justifiquem a inadequação da sanção. Da revisão não pode resultar agravamento da sanção."
+  ],
+  [
+   "Como funcionam os prazos e as fases do processo disciplinar federal?",
+   "Os prazos começam da cientificação oficial e se contam excluindo o dia do começo e incluindo o do vencimento. O processo disciplinar federal passa por instauração, inquérito e julgamento, com comissão de três servidores estáveis. Prazos de outros entes podem variar."
+  ]
+ ],
+ "080-cap12-coisa-julgada-administrativa-e-doutr": [
+  [
+   "O que é coisa julgada administrativa?",
+   "É o efeito da decisão administrativa definitiva, que vincula a própria Administração. Ela não pode reabrir a questão senão nas hipóteses legais, como revisão, anulação nos prazos e fatos novos."
+  ],
+  [
+   "A decisão administrativa definitiva impede o interessado de recorrer à Justiça?",
+   "Não, porque a coisa julgada administrativa não equivale à coisa julgada material do processo judicial. O interessado pode levar ao Judiciário a legalidade da decisão, e o Judiciário a reexamina sem substituir o mérito administrativo, salvo ilegalidade."
+  ]
+ ],
+ "081-cap13-caso-de-abertura-e-base-constitucion": [
+  [
+   "Um prefeito pode criar por decreto uma nova modalidade de licitação?",
+   "Não. No caso de abertura do post, a procuradoria apontou que decreto municipal não cria modalidade e que a lei veda a combinação das existentes. A Lei 14.133 funciona como um sistema, e cada decisão do gestor precisa caber no desenho legal."
+  ],
+  [
+   "Licitar é obrigatório ou é exceção?",
+   "A licitação é a regra, conforme o art. 37, XXI, da Constituição, e a contratação direta é a exceção, de interpretação estrita. A União edita as normas gerais, e cada ente pode editar normas específicas sem contrariá-las."
+  ]
+ ],
+ "082-cap13-ambito-de-aplicacao-arts-1o-a-4o-176": [
+  [
+   "As empresas estatais se submetem à Lei 14.133?",
+   "Em regra não: as empresas públicas, sociedades de economia mista e suas subsidiárias são regidas pela Lei 13.303/2016. Porém, os crimes em licitações e contratos, inseridos no Código Penal, também valem para as licitações e contratos das estatais."
+  ],
+  [
+   "Que tipos de contratação a Lei 14.133 abrange?",
+   "Segundo o post, ela se aplica, por exemplo, à alienação de bens, compras, locação, concessão e permissão de uso de bens públicos, prestação de serviços, obras e serviços de engenharia e contratações de tecnologia da informação e comunicação. Ficam de fora, entre outras, as operações de crédito e a gestão da dívida pública."
+  ]
+ ],
+ "083-cap13-principios-e-objetivos-arts-5o-11-a": [
+  [
+   "Quais princípios da licitação o post explica com mais destaque?",
+   "Planejamento, segregação de funções, vinculação ao edital e julgamento objetivo. O edital é a lei do certame e os critérios de julgamento devem ser claros e fixados antes da abertura das propostas."
+  ],
+  [
+   "O que é o formalismo moderado nas licitações?",
+   "É a regra de que o desatendimento de exigências meramente formais, que não comprometam a avaliação da qualificação do licitante nem a compreensão da proposta, não leva ao afastamento dele nem à invalidação do processo."
+  ]
+ ],
+ "085-cap13-agentes-da-licitacao-arts-7o-a-10-e": [
+  [
+   "Quem conduz uma licitação pela nova lei?",
+   "Em regra, o agente de contratação, auxiliado por equipe de apoio, e no pregão ele se chama pregoeiro. Em licitações de bens ou serviços especiais, pode haver comissão de contratação com no mínimo três membros."
+  ],
+  [
+   "Há impedimentos para ser agente da licitação?",
+   "Sim. Os agentes designados não podem ser cônjuges ou companheiros de licitantes ou contratados habituais, nem ter com eles parentesco até o terceiro grau ou vínculo técnico, comercial, econômico, financeiro, trabalhista ou civil."
+  ]
+ ],
+ "086-cap13-as-fases-do-processo-art-17-e-fase-p": [
+  [
+   "Quais são as fases do processo de licitação na Lei 14.133/2021?",
+   "Pela ordem, o art. 17 prevê a fase preparatória, a divulgação do edital, as propostas e lances, o julgamento, a habilitação, a recursal e a homologação. Em regra o julgamento vem antes da habilitação."
+  ],
+  [
+   "A habilitação pode vir antes do julgamento?",
+   "Sim, mas só por ato motivado, com explicitação dos benefícios, e desde que haja previsão expressa no edital. A forma do processo é preferencialmente eletrônica."
+  ]
+ ],
+ "087-cap13-modalidades-arts-28-a-32": [
+  [
+   "Quais são as modalidades de licitação na Lei 14.133/2021?",
+   "São cinco: pregão, concorrência, concurso, leilão e diálogo competitivo, em rol fechado (art. 28). Tomada de preços e convite deixaram de existir, e a lei veda criar outras modalidades ou combinar as existentes."
+  ],
+  [
+   "O que define a modalidade de licitação: o valor ou o objeto?",
+   "O objeto. Essa é a grande mudança em relação à Lei 8.666/1993, em que o valor estimado definia entre convite, tomada de preços e concorrência."
+  ]
+ ],
+ "089-cap13-compras-obras-servicos-locacao-e-lic": [
+  [
+   "Na compra pública, a Administração pode indicar uma marca específica?",
+   "Só excepcionalmente. O post informa que a indicação de marca ou modelo exige justificativa formal. Também se considera o parcelamento quando for tecnicamente viável e economicamente vantajoso."
+  ],
+  [
+   "Quais são os regimes de execução indireta de obras e serviços de engenharia?",
+   "O art. 46 lista sete: empreitada por preço unitário, por preço global, empreitada integral, tarefa, contratação integrada, contratação semi-integrada e fornecimento e prestação de serviço associado. Eles diferem, por exemplo, em quem faz o projeto básico."
+  ]
+ ],
+ "090-cap13-tratamento-favorecido-a-me-e-epp-lc": [
+  [
+   "Como funciona o desempate em favor de ME e EPP nas licitações?",
+   "Há empate ficto quando a proposta da ME ou EPP é igual ou até 10% superior à melhor, e até 5% no pregão. Nesse caso, a ME ou EPP mais bem classificada pode oferecer proposta inferior e assumir o objeto."
+  ],
+  [
+   "Qual o limite para licitação exclusiva para ME e EPP e o que muda em 2027?",
+   "Em dezembro de 2026 vale o limite de R$ 80.000,00 por item. A LC 238/2026 altera a regra, com efeitos a partir de 1º de janeiro de 2027, e prevê também licitação facultativa exclusiva para MEI em itens de valor menor."
+  ]
+ ],
+ "091-cap13-doutrina-divergente-caixa": [
+  [
+   "O pregão é obrigatório sempre que o objeto for comum?",
+   "O post explica que há divergência. Uma corrente entende que sim, e outra admite, em casos excepcionais e motivados, a concorrência para objeto comum. Nas provas, prevalece a primeira leitura: comum, pregão; especial, concorrência."
+  ],
+  [
+   "O pregão pode ser usado em obras de engenharia?",
+   "Segundo o post, para engenharia o pregão só serve a serviços comuns."
+  ]
+ ],
+ "092-cap14-caso-de-abertura-e-do-edital-a-abert": [
+  [
+   "Onde o edital da licitação deve ser divulgado?",
+   "O inteiro teor do edital e dos anexos deve ser divulgado e mantido no Portal Nacional de Contratações Públicas (PNCP). Além disso, o texto prevê a publicação de extrato no diário oficial do ente."
+  ],
+  [
+   "Antes de divulgar o edital, a licitação passa por algum controle jurídico?",
+   "Sim. Ao fim da fase preparatória, o processo segue ao órgão de assessoramento jurídico, que faz o controle prévio de legalidade em parecer de linguagem simples. A análise pode ser dispensada nas hipóteses definidas por ato da autoridade jurídica máxima."
+  ]
+ ],
+ "093-cap14-julgamento-desclassificacao-desempat": [
+  [
+   "Quando uma proposta é desclassificada na licitação?",
+   "O art. 59 prevê a desclassificação, entre outros casos, de propostas com vícios insanáveis, que não obedeçam às especificações do edital ou que tenham preços inexequíveis ou acima do orçamento estimado. Em obras e serviços de engenharia há regras específicas de inexequibilidade."
+  ],
+  [
+   "Como se resolve um empate entre propostas?",
+   "O art. 60 aplica, nesta ordem, a disputa final, a avaliação do desempenho contratual prévio, as ações de equidade entre homens e mulheres e o programa de integridade. Persistindo o empate, há preferências sucessivas previstas na lei."
+  ]
+ ],
+ "094-cap14-habilitacao-arts-62-a-70": [
+  [
+   "O que é a habilitação na licitação?",
+   "É a fase em que se verifica o conjunto de informações e documentos necessários e suficientes para demonstrar a capacidade do licitante de realizar o objeto. Ela se divide em habilitação jurídica, técnica, fiscal, social e trabalhista, e econômico-financeira, conforme as condições do edital."
+  ],
+  [
+   "Depois de entregues os documentos, o licitante pode trocá-los ou apresentar novos?",
+   "Em regra não. Só se admite diligência para complementar informações sobre documentos já apresentados ou para atualizar documentos cuja validade expirou após o recebimento das propostas. A comissão também pode sanar erros ou falhas que não alterem a substância dos documentos."
+  ]
+ ],
+ "095-cap14-recursos-encerramento-e-invalidacao": [
+  [
+   "Qual o prazo para recorrer do julgamento das propostas ou da habilitação em uma licitação?",
+   "O recurso deve ser interposto em três dias úteis, contados da intimação ou da lavratura da ata. A intenção de recorrer deve ser manifestada imediatamente, sob pena de preclusão, e o recurso tem efeito suspensivo."
+  ],
+  [
+   "O que a autoridade pode fazer ao final da licitação, depois dos recursos?",
+   "Encerrados o julgamento, a habilitação e os recursos, a autoridade superior pode determinar o retorno dos autos para saneamento, revogar por conveniência e oportunidade, anular diante de ilegalidade insanável, ou adjudicar e homologar."
+  ]
+ ],
+ "097-cap14-procedimentos-auxiliares-arts-78-a-8": [
+  [
+   "Quais são os procedimentos auxiliares das licitações?",
+   "São o credenciamento, a pré-qualificação, o procedimento de manifestação de interesse, o sistema de registro de preços e o registro cadastral. Eles obedecem a critérios definidos em regulamento."
+  ],
+  [
+   "Quem participa do procedimento de manifestação de interesse (PMI) tem preferência na licitação?",
+   "Não. Quem realiza os estudos não tem direito de preferência no certame, a Administração não fica obrigada a licitar, e a remuneração é paga somente pelo vencedor da licitação, sem cobrança ao poder público."
+  ]
+ ],
+ "098-cap14-controle-das-contratacoes-arts-169-a": [
+  [
+   "O que são as três linhas de defesa no controle das contratações?",
+   "A primeira é formada por servidores, agentes de licitação e autoridades da governança. A segunda, pelo assessoramento jurídico e pelo controle interno do órgão, e a terceira, pelo órgão central de controle interno e pelo tribunal de contas."
+  ],
+  [
+   "Como os órgãos de controle devem agir diante de falhas nas contratações?",
+   "Diante de simples impropriedade formal, adotam medidas de saneamento e de mitigação de riscos. Diante de irregularidade com dano, apuram as infrações com individualização das condutas e remetem cópias ao Ministério Público."
+  ]
+ ],
+ "099-cap14-crimes-em-licitacoes-e-contratos-cp": [
+  [
+   "Quais são os crimes em licitações e contratos?",
+   "A Lei 14.133 inseriu no Código Penal o Capítulo II-B, com crimes como contratação direta ilegal, frustração do caráter competitivo, fraude em licitação ou contrato, perturbação do processo licitatório e violação de sigilo. Cada crime tem sua própria pena, e a multa não pode ser inferior a 2% do valor do contrato."
+  ],
+  [
+   "O crime de fraude à licitação exige prejuízo comprovado?",
+   "Pela Súmula 645 do STJ, o crime de fraude à licitação é formal e se consuma sem comprovação de prejuízo ou vantagem. O post ressalta que ela foi editada para a lei antiga e que sua transposição para o novo tipo é debatida."
+  ]
+ ],
+ "100-cap14-doutrina-divergente-caixa": [
+  [
+   "A inexigibilidade do art. 74, III exige que o serviço seja singular?",
+   "A Lei 14.133 manteve a notória especialização, mas não repete o termo singular, e há divergência: uma corrente diz que a singularidade deixou de ser requisito, outra que ela decorre da inviabilidade de competição. Serviços corriqueiros seguem exigindo licitação."
+  ],
+  [
+   "Na habilitação, o licitante pode juntar documento que não apresentou?",
+   "Há divergência na doutrina. Prevalece o equilíbrio: aceita-se o saneamento de falha que não altere a substância e a atualização de documento vencido, mas não a inclusão de documento que não existia à época."
+  ]
+ ],
+ "102-cap15-garantias-arts-96-a-102-e-alocacao-d": [
+  [
+   "Que tipos de garantia o contratado pode oferecer à Administração?",
+   "A garantia é exigida a critério da autoridade, com previsão no edital, e o contratado escolhe a modalidade: caução em dinheiro ou títulos da dívida pública, seguro-garantia, fiança bancária ou título de capitalização custeado por pagamento único com resgate integral."
+  ],
+  [
+   "Para que serve a matriz de alocação de riscos no contrato?",
+   "Ela identifica os riscos previsíveis e os divide entre contratante e contratado, ou os deixa compartilhados. A matriz define o equilíbrio econômico-financeiro inicial e deve ser observada na solução de pedidos de reequilíbrio."
+  ]
+ ],
+ "103-cap15-prerrogativas-da-administracao-art-1": [
+  [
+   "Quais prerrogativas a Administração tem nos contratos administrativos?",
+   "Pelo art. 104, ela pode modificar e extinguir o contrato unilateralmente, fiscalizar, aplicar sanções por inexecução e ocupar provisoriamente bens e serviços ligados ao objeto em certos casos. As cláusulas econômico-financeiras não podem ser alteradas sem concordância do contratado."
+  ],
+  [
+   "Qual a duração máxima de um contrato de serviço contínuo?",
+   "O art. 106 prevê duração de até cinco anos para serviços e fornecimentos contínuos, desde que se ateste a maior vantagem econômica. Na prorrogação, a vigência máxima é decenal, e existem outros prazos para hipóteses específicas."
+  ]
+ ],
+ "105-cap15-alteracao-do-contrato-e-dos-precos-a": [
+  [
+   "Até quanto a Administração pode alterar unilateralmente um contrato?",
+   "O contratado é obrigado a aceitar acréscimos ou supressões de até 25% do valor inicial atualizado do contrato e, em reforma de edifício ou equipamento, acréscimos de até 50%. As alterações unilaterais não podem transfigurar o objeto."
+  ],
+  [
+   "O que ocorre com o equilíbrio do contrato quando a alteração muda os encargos do contratado?",
+   "Se a alteração aumentar ou diminuir os encargos, a Administração restabelece o equilíbrio no mesmo termo aditivo. Cada contrato deve ser analisado conforme suas cláusulas e os fatos."
+  ]
+ ],
+ "106-cap15-extincao-do-contrato-arts-137-a-139": [
+  [
+   "Em quais situações o contrato administrativo pode ser extinto?",
+   "O post lista motivos como inadimplemento ou cumprimento irregular, falência do contratado, caso fortuito ou força maior e razões de interesse público justificadas pela autoridade máxima. A extinção deve ser motivada nos autos, com contraditório e ampla defesa."
+  ],
+  [
+   "O contratado pode pedir a extinção do contrato?",
+   "Sim, em hipóteses como suspensão da execução por ordem escrita por mais de 3 meses ou atraso de pagamentos por mais de 2 meses. O post lembra que cada situação depende de seus requisitos e fatos."
+  ]
+ ],
+ "107-cap15-recebimento-do-objeto-pagamentos-e-n": [
+  [
+   "Como funciona o recebimento do objeto de um contrato público?",
+   "Em obras e serviços há recebimento provisório pelo fiscal e definitivo por servidor ou comissão designada, ambos mediante termo. O objeto pode ser rejeitado, no todo ou em parte, se estiver em desacordo, e em obras o contratado responde por no mínimo 5 anos pela solidez e segurança."
+  ],
+  [
+   "A Administração pode pagar fora da ordem cronológica?",
+   "Só em hipóteses excepcionais previstas em lei, como emergência ou calamidade e certos pagamentos com risco de descontinuidade, com justificativa prévia e comunicação aos controles. A inobservância sem motivo gera apuração de responsabilidade."
+  ]
+ ],
+ "108-cap15-sancoes-administrativas-arts-155-a-1": [
+  [
+   "Quais são as sanções previstas na Lei 14.133/2021 para quem comete infrações?",
+   "O art. 156 prevê advertência, multa, impedimento de licitar e contratar e declaração de inidoneidade. A multa vai de 0,5% a 30% do valor do contrato, o impedimento dura até 3 anos e a inidoneidade, de 3 a 6 anos."
+  ],
+  [
+   "Em quanto tempo prescreve a sanção por infração em licitação?",
+   "A prescrição é de 5 anos, contados da ciência da infração pela Administração, e é interrompida pela instauração do processo de responsabilização. A aplicação concreta depende dos fatos de cada caso."
+  ]
+ ],
+ "111-cap16-caso-de-abertura-e-do-planejamento-a": [
+  [
+   "Onde começa a gestão de um contrato administrativo?",
+   "Começa no planejamento. O termo de referência traz os elementos que caracterizam a contratação, entre eles o modelo de execução e o modelo de gestão do contrato, e a lei exige que o contrato contenha o modelo de gestão."
+  ],
+  [
+   "Qual o papel do fiscal do contrato?",
+   "Ele acompanha e fiscaliza a execução, registra ocorrências, determina a regularização e informa os superiores. Pode ser apoiado por terceiros, que dão informações sem exercer a atribuição própria do fiscal."
+  ]
+ ],
+ "112-cap16-obras-e-servicos-de-engenharia": [
+  [
+   "Quem responde por falha no projeto de uma obra pública?",
+   "Depende do regime. Nos regimes de preço unitário, global, integral e tarefa, em regra a Administração responde pelo projeto básico que forneceu, e o responsável técnico responde por falhas. Na contratação integrada, o contratado responde pelos projetos básico e executivo."
+  ],
+  [
+   "Um contrato de obra pode ter seu valor aumentado por aditivo?",
+   "Sim, dentro de limites: o contratado aceita acréscimos ou supressões de até 25% do valor inicial atualizado, e de até 50% nos acréscimos em reforma de edifício ou equipamento. Na contratação integrada e na semi-integrada, a alteração de valor é vedada, salvo as hipóteses do art. 133."
+  ]
+ ],
+ "113-cap16-contratacoes-de-tecnologia-da-inform": [
+  [
+   "De quem ficam os direitos patrimoniais sobre software contratado pela Administração?",
+   "Nos serviços técnicos especializados que incluam software e documentação técnica associada, o autor cede à Administração todos os direitos patrimoniais, que podem ser usados e alterados livremente por ela. A cessão pode ser dispensada em pesquisa e desenvolvimento."
+  ],
+  [
+   "Por quanto tempo pode durar um contrato de operação de sistemas de TI?",
+   "O contrato que preveja operação continuada de sistemas estruturantes de TI pode ter vigência máxima de 15 anos. No fornecimento com serviço associado, soma-se o fornecimento inicial a até cinco anos de operação e manutenção."
+  ]
+ ],
+ "115-cap16-matriz-de-riscos-na-pratica": [
+  [
+   "Para que serve a matriz de riscos no contrato administrativo?",
+   "Ela define o equilíbrio inicial do contrato e deve ser observada nos pedidos de reequilíbrio. Nela se identificam os riscos previsíveis e se decide quem os assume, conforme a natureza do risco, quem se beneficia e quem melhor o gerencia."
+  ],
+  [
+   "Quando deve ser feito o pedido de reequilíbrio econômico-financeiro?",
+   "Durante a vigência do contrato e antes de eventual prorrogação, com prova do nexo causal e do impacto econômico. Se a matriz atribui o risco ao contratado, o pedido pode ser negado, mas depende do caso concreto."
+  ]
+ ],
+ "116-cap16-fiscalizacao-metodo-e-prova-e-modelo": [
+  [
+   "Por que se diz que a fiscalização do contrato é produção de prova?",
+   "Porque o fiscal deve registrar todas as ocorrências em registro próprio e determinar por escrito as correções, com prazo. Esses registros demonstram como o contrato foi acompanhado e as providências adotadas."
+  ],
+  [
+   "O fiscal do contrato responde pessoalmente por falhas?",
+   "O agente responde por dolo ou erro grosseiro, conforme o regime geral de responsabilização do agente público. A boa prática é demonstrar que agiu com os meios que tinha e pediu os que lhe faltavam; cada caso depende dos fatos."
+  ]
+ ],
+ "118-cap17-caso-de-abertura-e-conceito-de-servi": [
+  [
+   "O que é serviço público?",
+   "Não existe definição legal única, e a doutrina combina os critérios subjetivo, material e formal. O critério mais seguro é o jurídico-positivo: é serviço público o que a Constituição ou a lei assim qualificam, e não o que apenas parece essencial."
+  ],
+  [
+   "O que diz o art. 175 da Constituição sobre a prestação de serviços públicos?",
+   "Diz que cabe ao Poder Público prestar os serviços públicos, na forma da lei, diretamente ou sob regime de concessão ou permissão, sempre por licitação."
+  ]
+ ],
+ "119-cap17-titularidade-e-competencia": [
+  [
+   "Quem tem competência para legislar sobre normas gerais de licitação e contratação?",
+   "A União, de forma privativa (art. 22, XXVII). Por isso a Lei 14.133/2021 e a Lei 8.987/1995 valem para todos os entes, e Estados, Municípios e o Distrito Federal podem editar normas suplementares."
+  ],
+  [
+   "Quem é titular do serviço de saneamento em região metropolitana?",
+   "Segundo o post, o STF reconheceu o interesse comum do saneamento em regiões metropolitanas e afirmou que o poder concedente não se fraciona entre os Municípios nem se transfere ao Estado. A gestão é compartilhada, em estrutura colegiada em que nenhum ente detém sozinho a maioria."
+  ]
+ ],
+ "120-cap17-classificacao-dos-servicos": [
+  [
+   "Qual a diferença entre serviço público uti singuli e uti universi?",
+   "No uti singuli, o usuário é determinável e a fruição é mensurável, como energia e água, e se remunera por taxa ou tarifa. No uti universi, a fruição é indivisível e os beneficiários são indeterminados, como segurança pública, e se custeia por impostos ou contribuição."
+  ],
+  [
+   "Pode haver taxa de iluminação pública?",
+   "Não. A iluminação pública é serviço uti universi, e a Súmula Vinculante 41 do STF veda a cobrança de taxa para custeá-la. A saída prevista é a contribuição que Municípios e o Distrito Federal podem instituir, nos termos do art. 149-A da Constituição."
+  ]
+ ],
+ "121-cap17-principios-e-servico-adequado": [
+  [
+   "O que é serviço adequado segundo a Lei 8.987/1995?",
+   "É o que satisfaz as condições de regularidade, continuidade, eficiência, segurança, atualidade, generalidade, cortesia na prestação e modicidade das tarifas. Toda concessão ou permissão pressupõe a prestação de serviço adequado."
+  ],
+  [
+   "Qual a diferença entre a lista de princípios da Lei 8.987/1995 e a da Lei 13.460/2017?",
+   "A Lei 13.460/2017 inclui efetividade e transparência, enquanto eficiência e modicidade das tarifas aparecem na Lei 8.987/1995. O post alerta que as bancas costumam explorar essa troca."
+  ]
+ ],
+ "122-cap17-a-continuidade-e-as-interrupcoes-lic": [
+  [
+   "Em que casos a interrupção do serviço público não é considerada descontinuidade?",
+   "Em situação de emergência ou, após prévio aviso, por razões de ordem técnica ou de segurança das instalações e por inadimplemento do usuário, considerado o interesse da coletividade."
+  ],
+  [
+   "O corte do serviço por falta de pagamento pode começar em qualquer dia?",
+   "Não. Segundo o post, a interrupção por inadimplemento não pode iniciar-se na sexta-feira, no sábado ou no domingo, nem em feriado ou no dia anterior a feriado."
+  ]
+ ],
+ "123-cap17-direitos-dos-usuarios": [
+  [
+   "Que direitos têm os usuários de serviços públicos?",
+   "A Constituição manda a lei disciplinar a participação do usuário, incluindo reclamações, avaliação da qualidade do serviço e acesso a registros administrativos. A Lei 8.987/1995 garante, por exemplo, receber serviço adequado e informações para a defesa de interesses."
+  ],
+  [
+   "O que é a Lei 13.460/2017?",
+   "É o código de defesa do usuário, que estabelece normas básicas de participação, proteção e defesa dos direitos do usuário de serviços públicos prestados direta ou indiretamente pela administração pública. Não afasta as normas específicas de serviços regulados nem o CDC, quando houver relação de consumo."
+  ]
+ ],
+ "124-cap17-responsabilidade-do-prestador-e-pres": [
+  [
+   "A empresa que presta serviço público responde por danos que causar?",
+   "Sim. A responsabilidade das pessoas jurídicas de direito público e das de direito privado prestadoras de serviço público é objetiva, segundo o art. 37, § 6º da Constituição. A concessionária responde por prejuízos ao poder concedente, aos usuários e a terceiros."
+  ],
+  [
+   "Qual a diferença entre outorga e delegação do serviço público?",
+   "Na outorga, a lei cria ou autoriza uma entidade da Administração indireta e lhe atribui o serviço. Na delegação, a execução passa a um particular, por contrato ou ato, e o Estado mantém a titularidade, a regulamentação e a fiscalização."
+  ]
+ ],
+ "125-cap17-greve-nos-servicos-essenciais": [
+  [
+   "Como a greve nos serviços essenciais é tratada pela lei?",
+   "Nesses serviços, sindicatos, empregadores e trabalhadores ficam obrigados, de comum acordo, a garantir durante a greve os serviços indispensáveis às necessidades inadiáveis da comunidade. São as que, se não atendidas, colocam em perigo iminente a sobrevivência, a saúde ou a segurança da população."
+  ],
+  [
+   "O que caracteriza abuso do direito de greve?",
+   "Constitui abuso a inobservância das normas da lei e a manutenção da paralisação após a celebração de acordo, convenção ou decisão da Justiça do Trabalho (art. 14)."
+  ]
+ ],
+ "126-cap17-doutrina-divergente": [
+  [
+   "O que é serviço público, segundo a doutrina?",
+   "Há três correntes: a subjetiva, que o vê como toda atividade do Estado; a material, que exige utilidade ou comodidade fruível; e a formal, que olha o regime de direito público. Nas provas, a maioria usa o conceito material-formal e o art. 175 da Constituição."
+  ],
+  [
+   "O corte do serviço essencial por falta de pagamento é permitido?",
+   "Há quem sustente que viola a dignidade humana e o CDC, mas a lei e a jurisprudência dominante admitem o corte, após aviso prévio, com vedações de dia e de pessoas e unidades essenciais. Em resumo, é lícito com limites, e cada caso depende dos fatos."
+  ]
+ ],
+ "127-cap18-caso-de-abertura-e-figuras-da-delega": [
+  [
+   "O que é uma concessão de serviço público?",
+   "É a delegação da prestação do serviço pelo poder concedente, mediante licitação na modalidade concorrência ou diálogo competitivo, a pessoa jurídica ou consórcio que demonstre capacidade, por sua conta e risco e por prazo determinado."
+  ],
+  [
+   "Qual a diferença entre concessão e permissão?",
+   "A permissão é a delegação a título precário, mediante licitação, a pessoa física ou jurídica, formalizada por contrato de adesão e revogável unilateralmente pelo poder concedente. A concessão é formalizada em contrato e tem prazo determinado."
+  ]
+ ],
+ "128-cap18-licitacao-da-concessao-e-contrato-ta": [
+  [
+   "A concessão de serviço público precisa de licitação?",
+   "Sim. Toda concessão, precedida ou não de obra, será objeto de prévia licitação, observados princípios como legalidade, moralidade, publicidade, igualdade, julgamento objetivo e vinculação ao instrumento convocatório."
+  ],
+  [
+   "Como a tarifa é definida na concessão?",
+   "A tarifa é fixada pelo preço da proposta vencedora da licitação e preservada pelas regras de revisão previstas na lei, no edital e no contrato."
+  ]
+ ],
+ "129-cap18-subconcessao-transferencia-financiad": [
+  [
+   "Qual a diferença entre subconcessão e transferência da concessão?",
+   "A subconcessão exige autorização expressa do poder concedente e concorrência, e o subconcessionário assume os direitos e obrigações da subconcedente. Já a transferência da concessão, feita com anuência do poder concedente, mantém o contrato original e não cria nova relação contratual."
+  ],
+  [
+   "O que é a intervenção na concessão?",
+   "É medida cautelar de gestão, e não sanção nem extinção, feita por decreto para assegurar a adequação do serviço e o cumprimento das normas. Em trinta dias deve ser instaurado procedimento com ampla defesa, concluído em até cento e oitenta dias, sob pena de invalidade."
+  ]
+ ],
+ "130-cap18-extincao-da-concessao": [
+  [
+   "De que formas uma concessão de serviço público pode acabar?",
+   "O art. 35 lista o advento do termo contratual, a encampação, a caducidade, a rescisão, a anulação e a falência ou extinção da concessionária, além do falecimento ou incapacidade do titular de empresa individual."
+  ],
+  [
+   "O que acontece com os bens quando a concessão se extingue?",
+   "Retornam ao poder concedente os bens reversíveis, direitos e privilégios transferidos ao concessionário, e o poder concedente assume o serviço. A indenização varia conforme a forma de extinção."
+  ]
+ ],
+ "131-cap18-prorrogacao-e-relicitacao-e-remissoe": [
+  [
+   "O que é a relicitação de um contrato de parceria?",
+   "Pela Lei 13.448/2017, é a extinção amigável do contrato e um novo ajuste por licitação, nos setores rodoviário, ferroviário e aeroportuário federais. O contratado adere de modo irrevogável e fica impedido, com acionistas de maior participação, de disputar o novo certame."
+  ],
+  [
+   "A lei de relicitação vale para Estados e Municípios?",
+   "Não diretamente. Ela é federal e vale para empreendimentos federais. Estados, Distrito Federal e Municípios devem observar a Lei 8.987/1995 e suas leis locais, que podem prever mecanismos semelhantes."
+  ]
+ ],
+ "133-cap18-doutrina-divergente": [
+  [
+   "A permissão de serviço público é ato unilateral ou contrato?",
+   "Parte da doutrina clássica a vê como ato unilateral, precário e discricionário. Já a Lei 8.987/1995 a formaliza por contrato de adesão, e nas provas vale a letra da lei, sendo pacíficas a precariedade e a revogabilidade unilateral."
+  ],
+  [
+   "Se cair a demanda, o concessionário tem direito a reequilíbrio do contrato?",
+   "Pela posição dominante nas provas, a demanda ordinária é risco do concessionário. Porém, um fato extraordinário e a alocação de riscos prevista no contrato podem dar direito à recomposição. Cada caso depende do contrato e dos fatos."
+  ]
+ ],
+ "134-cap19-caso-de-abertura-e-o-mapa-das-funcoe": [
+  [
+   "Quais são as funções administrativas apresentadas pela doutrina?",
+   "O post apresenta quatro: serviço público, polícia administrativa, fomento e intervenção na economia. Elas se distinguem pela forma como o Estado se relaciona com o particular."
+  ],
+  [
+   "O que caracteriza o fomento?",
+   "No fomento o Estado incentiva, sem impor, a atividade privada de interesse público, por exemplo com subvenção, crédito subsidiado ou isenção de incentivo. Ele depende de lei, de critérios objetivos de seleção e de prestação de contas."
+  ]
+ ],
+ "137-cap19-fomento": [
+  [
+   "O que é fomento na atividade administrativa?",
+   "É a atividade de incentivo, sem coerção, à iniciativa privada de interesse público, em que o Estado oferece benefício, como dinheiro, vantagem fiscal ou crédito. Ele não presta a atividade, como no serviço público, nem restringe, como na polícia."
+  ],
+  [
+   "Quais são os instrumentos de parceria com organizações da sociedade civil?",
+   "O post cita o termo de colaboração, o termo de fomento e o acordo de cooperação. A regra geral é a seleção por chamamento público, e a prestação de contas é obrigatória."
+  ]
+ ],
+ "138-cap19-atividade-economica-do-estado": [
+  [
+   "Quando o Estado pode explorar diretamente atividade econômica?",
+   "Apenas em caso de imperativo de segurança nacional ou de relevante interesse coletivo, conforme definidos em lei. Fora isso, a Constituição adota a livre iniciativa como fundamento da ordem econômica."
+  ],
+  [
+   "O que a Lei 13.303/2016 regula?",
+   "Regula o estatuto jurídico da empresa pública, da sociedade de economia mista e de suas subsidiárias, em todos os entes da federação. A criação dessas empresas depende de autorização legal que indique o relevante interesse coletivo ou o imperativo de segurança nacional."
+  ]
+ ],
+ "140-cap20-caso-de-abertura-e-conceito-e-especi": [
+  [
+   "Quem é considerado agente público?",
+   "O conceito é amplíssimo: abrange o agente político, o servidor público e todo aquele que exerce, ainda que transitoriamente ou sem remuneração, cargo, emprego ou função nas entidades da lei, como define a Lei de Improbidade."
+  ],
+  [
+   "Quais são as principais espécies de agentes públicos?",
+   "O texto apresenta, entre outras, os agentes políticos, os servidores estatutários, que ocupam cargo público e se submetem a estatuto, e os empregados públicos, que ocupam emprego público sob regime da CLT com derrogações constitucionais."
+  ]
+ ],
+ "141-cap20-regime-juridico-regime-unico-ec-19-1": [
+  [
+   "O que o STF decidiu na ADI 2135 sobre o regime jurídico dos servidores?",
+   "Em 6 de novembro de 2024, por maioria, o STF reconheceu a constitucionalidade formal da EC 19/1998 e afastou a cautelar de 2007, que mantinha o regime único. Os efeitos são prospectivos, e os entes podem prever por lei a admissão pelos regimes estatutário e celetista."
+  ],
+  [
+   "Os servidores estatutários atuais podem ser transformados em celetistas?",
+   "Não. A decisão veda a mudança de regime dos atuais servidores, que permanecem estatutários, pois os efeitos são prospectivos e não há transformação automática."
+  ]
+ ],
+ "147-cap20-empresas-estatais-dispensa-motivada": [
+  [
+   "Empresas públicas e sociedades de economia mista precisam justificar a demissão de concursados?",
+   "Sim. No Tema 1022, o STF fixou que essas empresas têm o dever de motivar, em ato formal, a dispensa de empregados concursados. Não é necessário processo administrativo nem justa causa, mas o motivo deve ser razoável e verdadeiro."
+  ],
+  [
+   "O empregado de estatal tem estabilidade depois dessa decisão do STF?",
+   "Não. Segundo o post, a tese não cria estabilidade. Ela exige apenas que a dispensa seja motivada, com base nos princípios da impessoalidade e da isonomia que regem o acesso por concurso."
+  ]
+ ],
+ "148-cap20-emprego-publico-federal-lei-9-962-20": [
+  [
+   "Qual regime rege o emprego público federal da Lei 9.962/2000?",
+   "A relação de trabalho é regida pela CLT, no que a lei não dispuser em contrário, e a contratação deve ser precedida de concurso público. É vedado submeter cargos em comissão a esse regime."
+  ],
+  [
+   "Quando a Administração pode rescindir unilateralmente o contrato do empregado público?",
+   "A lei prevê quatro hipóteses: falta grave, acumulação ilegal de cargos, necessidade de redução de quadro por excesso de despesa e insuficiência de desempenho apurada em procedimento com garantias. A lei vale para a União; Estados, DF e Municípios precisam de lei própria."
+  ]
+ ],
+ "149-cap20-contratacao-temporaria-cf-art-37-ix": [
+  [
+   "Quando a Administração pode fazer contratação temporária sem concurso?",
+   "Para atender a necessidade temporária de excepcional interesse público, nas hipóteses previstas em lei, que são taxativas. O recrutamento se faz por processo seletivo simplificado, com ampla divulgação, dispensando concurso."
+  ],
+  [
+   "O que o contratado temporário não pode fazer?",
+   "Segundo o post, não pode receber atribuições não previstas no contrato nem ser designado para cargo em comissão ou função de confiança. Também não pode ser contratado de novo antes do prazo legal, e servidores públicos não podem ser contratados nessa modalidade."
+  ]
+ ],
+ "151-cap20-doutrina-divergente": [
+  [
+   "Quem são os agentes políticos?",
+   "Pela corrente restrita, a mais aceita em provas, são só os chefes do Executivo, seus auxiliares diretos e os parlamentares. A corrente ampla inclui também magistrados, membros do Ministério Público e de tribunais de contas, e a distinção importa para responsabilidade, sanções e foro."
+  ],
+  [
+   "Depois da ADI 2135, o regime jurídico único deixou de ser obrigatório?",
+   "Há divergência. Parte da doutrina entende que sim e que os entes podem adotar regimes múltiplos, enquanto outra sustenta que a vedação de transmudação e a necessidade de lei local mantêm o estatutário como regra. Para concursos, vale que o emprego público é possível por lei do ente, mas não a transformação automática de estatutários."
+  ]
+ ],
+ "152-cap21-caso-de-abertura-e-o-mapa-do-capitul": [
+  [
+   "Quais assuntos da Lei 8.112 o capítulo cobre?",
+   "Cobre os Títulos I a III: disposições preliminares, provimento, vacância, remoção, redistribuição e substituição, além de direitos e vantagens. Deveres, proibições, penalidades e processo disciplinar ficam para outro capítulo."
+  ],
+  [
+   "Os prazos da Lei 8.112 valem para todos os servidores públicos do país?",
+   "Não. A Constituição fixa o núcleo comum, mas cada ente edita o seu estatuto, e por isso os números mudam de um estatuto para outro. Cada caso depende do estatuto aplicável."
+  ]
+ ],
+ "153-cap21-conceitos-e-requisitos-de-investidur": [
+  [
+   "Qual a diferença entre cargo efetivo e cargo em comissão?",
+   "Ambos são criados por lei. O cargo efetivo é de provimento por concurso e voltado à permanência, enquanto o cargo em comissão é de livre nomeação e exoneração, para direção, chefia e assessoramento."
+  ],
+  [
+   "Quais são os requisitos básicos para tomar posse em cargo público federal?",
+   "São nacionalidade brasileira, gozo dos direitos políticos, quitação com as obrigações militares e eleitorais, nível de escolaridade exigido, idade mínima de dezoito anos e aptidão física e mental. Outros requisitos só podem ser exigidos por lei."
+  ]
+ ],
+ "154-cap21-provimento-investidura-posse-e-exerc": [
+  [
+   "Qual a diferença entre nomeação e investidura em cargo público?",
+   "A nomeação é uma forma de provimento, ou seja, o ato da autoridade que preenche o cargo. A investidura, que é a incorporação do cidadão ao cargo, só se aperfeiçoa com a posse. Por isso se diz que nomeação não investe."
+  ],
+  [
+   "Qual o prazo para tomar posse e quanto tempo vale o concurso?",
+   "A posse deve ocorrer em 30 dias contados da publicação do ato de provimento, com prévia inspeção médica oficial. O concurso tem validade de até dois anos, prorrogável uma única vez por igual período."
+  ]
+ ],
+ "156-cap21-readaptacao-reversao-reintegracao-re": [
+  [
+   "Qual a diferença entre readaptação e reversão?",
+   "A readaptação é a investidura do servidor em atividade em cargo compatível com limitação física ou mental, com equivalência de vencimentos. A reversão é o retorno à atividade do servidor aposentado, por cessação dos motivos da invalidez ou no interesse da administração."
+  ],
+  [
+   "Em que consiste a reintegração?",
+   "É o retorno do servidor estável demitido, em razão da invalidação da demissão, com ressarcimento de todas as vantagens. Não se confunde com a recondução, em que o servidor estável volta ao cargo de origem."
+  ]
+ ],
+ "157-cap21-vacancia-remocao-redistribuicao-e-su": [
+  [
+   "Qual é a diferença entre remoção e redistribuição?",
+   "Na remoção, desloca-se o servidor, no mesmo quadro, com ou sem mudança de sede. Na redistribuição, desloca-se o cargo, ocupado ou vago, para outro órgão ou entidade do mesmo Poder, com prévia apreciação do órgão central do Sipec."
+  ],
+  [
+   "Exoneração e demissão são a mesma coisa?",
+   "Não. O post esclarece que exoneração não é pena, enquanto a demissão é pena. A exoneração de cargo efetivo ocorre a pedido ou, de ofício, apenas em duas hipóteses previstas no texto."
+  ]
+ ],
+ "158-cap21-vencimento-remuneracao-indenizacoes": [
+  [
+   "Qual a diferença entre vencimento e remuneração do servidor?",
+   "Vencimento é a retribuição pelo exercício do cargo, com valor fixado em lei. Remuneração é o vencimento do cargo efetivo somado às vantagens pecuniárias permanentes previstas em lei."
+  ],
+  [
+   "O salário do servidor pode ser penhorado?",
+   "Em regra não: vencimento, remuneração e provento não podem ser penhorados, arrestados ou sequestrados, exceto para pagamento de alimentos resultante de decisão judicial. Descontos também só ocorrem por imposição legal ou mandado judicial."
+  ]
+ ],
+ "159-cap21-ferias-e-licencas": [
+  [
+   "Quantos dias de férias tem o servidor federal e elas podem ser parceladas?",
+   "O servidor tem trinta dias de férias, que podem ser parceladas em até três etapas, a pedido do servidor e no interesse da administração. O primeiro período aquisitivo exige doze meses de exercício."
+  ],
+  [
+   "Em que situações as férias podem ser interrompidas?",
+   "Somente por calamidade pública, comoção interna, convocação para júri, serviço militar ou eleitoral, ou necessidade do serviço declarada pela autoridade máxima do órgão. O rol é taxativo, e a mera conveniência da chefia imediata não basta."
+  ]
+ ],
+ "160-cap21-afastamentos-concessoes-e-tempo-de-s": [
+  [
+   "O que acontece com o servidor federal que é eleito para mandato eletivo?",
+   "Depende do mandato. No federal, estadual ou distrital, ele se afasta do cargo. No de prefeito, afasta-se com opção pela remuneração. No de vereador, se houver compatibilidade de horário acumula as vantagens, e se não houver afasta-se com opção pela remuneração."
+  ],
+  [
+   "Quais ausências o servidor pode ter sem prejuízo da remuneração?",
+   "As concessões incluem um dia para doação de sangue, até dois dias para alistamento ou recadastramento eleitoral e oito dias consecutivos por casamento ou por falecimento de certos familiares. Cada caso depende dos requisitos da lei."
+  ]
+ ],
+ "161-cap21-direito-de-peticao": [
+  [
+   "Qual o prazo para o servidor pedir reconsideração ou recorrer de uma decisão?",
+   "O prazo é de 30 dias, contados da publicação ou da ciência da decisão. O pedido de reconsideração vai à autoridade que expediu o ato e não pode ser renovado, e o recurso segue em escala ascendente."
+  ],
+  [
+   "Em quanto tempo prescreve o direito do servidor de requerer?",
+   "Prescreve em cinco anos quanto a demissão, cassação de aposentadoria ou disponibilidade, e a atos que afetem interesse patrimonial e créditos de relações de trabalho. Nos demais casos, o prazo é de cento e vinte dias, e os prazos são fatais, salvo força maior."
+  ]
+ ],
+ "164-cap22-deveres-e-proibicoes-arts-116-e-117": [
+  [
+   "O servidor deve cumprir qualquer ordem do superior?",
+   "Não. Ele deve cumprir as ordens superiores, exceto quando manifestamente ilegais. O servidor que cumpre ordem manifestamente ilegal responde junto com quem a deu."
+  ],
+  [
+   "Quantos são os deveres e as proibições do servidor federal?",
+   "Segundo o post, os deveres do art. 116 são doze e as proibições do art. 117 somam dezenove incisos. Entre as proibições estão ausentar-se do serviço sem autorização e valer-se do cargo para obter proveito pessoal."
+  ]
+ ],
+ "165-cap22-responsabilidades-civil-penal-e-admi": [
+  [
+   "O servidor pode responder civil, penal e administrativamente pelo mesmo fato?",
+   "Sim. As sanções civis, penais e administrativas podem se cumular, pois são independentes entre si. A exceção é a absolvição criminal que negue a existência do fato ou sua autoria, que afasta a responsabilidade administrativa."
+  ],
+  [
+   "A absolvição por falta de provas impede a punição administrativa?",
+   "Segundo o post, não. A absolvição por insuficiência de provas, por atipicidade penal ou por extinção da punibilidade não impede a punição administrativa, porque a falta disciplinar tem tipo e padrão probatório próprios. Cada caso depende dos fatos."
+  ]
+ ],
+ "166-cap22-penalidades-arts-127-a-142": [
+  [
+   "Quais são as penalidades disciplinares do servidor?",
+   "O art. 127 lista seis: advertência, suspensão, demissão, cassação de aposentadoria ou disponibilidade, destituição de cargo em comissão e destituição de função comissionada. Na aplicação, consideram-se a natureza e a gravidade da infração, os danos, as circunstâncias e os antecedentes."
+  ],
+  [
+   "O registro de advertência ou suspensão fica para sempre?",
+   "Não. Os registros de advertência e de suspensão são cancelados após três e cinco anos de efetivo exercício, respectivamente, se o servidor não cometer nova infração, e o cancelamento não tem efeito retroativo."
+  ]
+ ],
+ "167-cap22-prescricao-da-acao-disciplinar-art-1": [
+  [
+   "Em quanto tempo prescreve a ação disciplinar?",
+   "A ação disciplinar prescreve em cinco anos para infrações puníveis com demissão, cassação de aposentadoria ou disponibilidade e destituição de cargo em comissão. Para a suspensão o prazo é de dois anos e, para a advertência, de cento e oitenta dias."
+  ],
+  [
+   "A abertura de processo disciplinar interrompe a prescrição?",
+   "Sim. A abertura de sindicância ou a instauração de PAD interrompe a prescrição até a decisão final, e depois o prazo recomeça por inteiro. O prazo conta da data em que o fato se tornou conhecido, e a jurisprudência do STJ exige que seja da autoridade competente para instaurar o processo."
+  ]
+ ],
+ "168-cap22-processo-administrativo-disciplinar": [
+  [
+   "Quando a Administração é obrigada a apurar uma irregularidade?",
+   "A autoridade que tiver ciência de irregularidade no serviço público é obrigada a promover a apuração imediata, por sindicância ou processo administrativo disciplinar, assegurada ao acusado ampla defesa."
+  ],
+  [
+   "Quando o processo administrativo disciplinar é obrigatório?",
+   "Quando a infração for punível com suspensão por mais de 30 dias, demissão, cassação de aposentadoria ou disponibilidade, ou destituição de cargo em comissão. A sindicância, por sua vez, nunca resulta em demissão."
+  ]
+ ],
+ "170-cap22-correicao-e-parecer-juridico-e-regim": [
+  [
+   "O autor de um parecer jurídico pode ser responsabilizado pela decisão tomada?",
+   "Segundo o post, o STF firmou que o parecerista só responde por culpa ou erro grosseiro quando o parecer é meramente opinativo. A LINDB, no art. 28, restringe a responsabilidade do agente por opiniões técnicas aos casos de dolo ou erro grosseiro."
+  ],
+  [
+   "O gestor é obrigado a seguir o parecer jurídico?",
+   "Depende do tipo. Os pareceres facultativos não vinculam, os obrigatórios devem ser ouvidos, mas a decisão é da autoridade, que deve motivar se divergir, e os vinculantes obrigam."
+  ]
+ ],
+ "171-cap22-doutrina-divergente-em-caixa": [
+  [
+   "O Judiciário pode rever uma pena disciplinar aplicada ao servidor?",
+   "A corrente tradicional diz que o Judiciário examina só a legalidade do processo, sem rever o mérito da pena. Os tribunais superiores reconhecem o controle de proporcionalidade em casos de flagrante ilegalidade ou desproporção manifesta, mas rejeitam a revaloração das provas."
+  ],
+  [
+   "O que diz a Súmula 650 do STJ sobre a pena de demissão?",
+   "Segundo o post, a pena de demissão é vinculada, mas a existência da hipótese de fato é controlável pelo Judiciário. Cada caso depende dos fatos."
+  ]
+ ],
+ "172-cap23-caso-de-abertura-e-o-mapa-do-capitul": [
+  [
+   "A quem se aplica o regime de servidores tratado neste capítulo?",
+   "Aos servidores civis da administração direta, autárquica e fundacional do Distrito Federal e dos órgãos relativamente autônomos, nos termos do art. 1º da LC 840/2011."
+  ],
+  [
+   "Como raciocinar diante do estatuto de servidores de um Estado ou Município desconhecido?",
+   "O post sugere três perguntas, nessa ordem: o que diz a Constituição, se existe norma nacional vinculante e o que diz o estatuto local. Isso porque cada ente edita o regime jurídico de seus servidores."
+  ]
+ ],
+ "174-cap23-nepotismo-quatro-camadas": [
+  [
+   "O que é nepotismo na Administração Pública?",
+   "É a nomeação ou designação de parentes de autoridades para cargos de confiança. A vedação decorre diretamente dos princípios do art. 37 da Constituição, como impessoalidade e moralidade, e dispensa lei formal."
+  ],
+  [
+   "Parente que já é servidor efetivo pode ficar subordinado ao familiar nomeado?",
+   "Pela LC 840/2011 do DF, há exceções à vedação, como a do servidor efetivo com compatibilidade de escolaridade e atribuições. Mesmo assim, é vedada a manutenção do familiar sob subordinação hierárquica mediata ou imediata."
+  ]
+ ],
+ "175-cap23-reingresso-vacancia-mobilidade-e-acu": [
+  [
+   "Qual a diferença entre remoção e redistribuição?",
+   "A remoção é o deslocamento do servidor, no mesmo órgão e na mesma carreira, de uma localidade para outra. A redistribuição é o deslocamento do cargo, ocupado ou vago, para outro órgão do mesmo Poder."
+  ],
+  [
+   "O servidor pode acumular cargos públicos?",
+   "A regra é a proibição da acumulação remunerada, com exceções havendo compatibilidade de horários, como dois cargos de professor ou dois cargos privativos de profissionais de saúde. Detectada acumulação ilegal, o servidor é notificado para optar em dez dias."
+  ]
+ ],
+ "176-cap23-jornada-remuneracao-reposicao-ao-era": [
+  [
+   "Qual a jornada de trabalho e o que configura abandono de cargo no estatuto distrital descrito no post?",
+   "A jornada é de 30 horas semanais, ampliáveis a 40 com anuência, e os ocupantes de cargo em comissão cumprem 40. Mais de 30 faltas consecutivas configuram abandono, e mais de 60 interpoladas em 12 meses configuram inassiduidade habitual."
+  ],
+  [
+   "O servidor precisa devolver valores pagos a mais pela Administração?",
+   "Em geral, as reposições são comunicadas ao servidor para pagamento em dez dias, e o pagamento ilegal não o aproveita, ainda que sem culpa. A jurisprudência do STJ distingue erro de interpretação da lei, com boa-fé do servidor e sem devolução, de erro operacional ou de cálculo, em que há devolução, salvo boa-fé objetiva. Cada caso depende dos fatos."
+  ]
+ ],
+ "177-cap23-responsabilidades-e-regime-disciplin": [
+  [
+   "O servidor pode responder nas esferas penal, civil e administrativa pelo mesmo fato?",
+   "Sim. As responsabilidades são independentes e cumuláveis. Porém, a absolvição penal que negue o fato ou a autoria afasta a responsabilidade administrativa."
+  ],
+  [
+   "Como o estatuto distrital classifica as infrações disciplinares?",
+   "Ele classifica as infrações pela gravidade em leves, médias e graves, e subdivide as médias e as graves em grupos I e II. As leves têm como sanção típica a advertência, e as médias do grupo I, a suspensão de até 30 dias."
+  ]
+ ],
+ "178-cap23-apuracao-e-processo-disciplinar-arts": [
+  [
+   "Qual a diferença entre sindicância e processo disciplinar?",
+   "A sindicância é procedimento investigativo, para identificar autoria ou apurar materialidade, com prazo de 30 dias prorrogáveis. O processo disciplinar tem prazo de 60 dias prorrogáveis, e a sindicância é apensada como peça informativa."
+  ],
+  [
+   "Quem compõe a comissão do processo disciplinar?",
+   "A comissão é formada por três servidores estáveis, de escolaridade igual ou superior à do acusado. Há impedimentos, como ser parente do acusado, ter representado contra ele ou litigar com ele."
+  ]
+ ],
+ "180-cap23-doutrina-divergente-em-caixa": [
+  [
+   "O Distrito Federal é um ente híbrido?",
+   "O post diz que parte da doutrina o chama de ente híbrido e outra o vê como ente sui generis. O entendimento prevalecente é que o DF é ente federativo autônomo, com competências estaduais e municipais cumuladas, mas com limitações."
+  ],
+  [
+   "A exceção ao nepotismo para servidor efetivo permite que ele fique subordinado ao parente?",
+   "Segundo o estatuto distrital, citado no post, não: a exceção ao nepotismo não alcança a subordinação. Há quem defenda o contrário, mas o post indica esse entendimento para provas do DF."
+  ]
+ ],
+ "183-cap24-calculo-e-transicoes-ec-103-2019-a-u": [
+  [
+   "Como é calculado o valor da aposentadoria do servidor após a EC 103/2019?",
+   "Parte da média aritmética simples dos salários de contribuição e remunerações atualizados desde julho de 1994, ou desde o início da contribuição, se posterior. O valor é de 60% da média, mais 2 pontos percentuais por ano que exceder 20 anos de contribuição, nos casos listados na emenda."
+  ],
+  [
+   "Quais os requisitos da regra geral federal de aposentadoria voluntária?",
+   "O servidor federal precisa de 62 anos (mulher) ou 65 (homem), 25 anos de contribuição, 10 anos de efetivo exercício no serviço público e 5 anos no cargo. Há requisitos especiais para policiais, exposição a agentes nocivos e professores, e cada caso depende dos fatos."
+  ]
+ ],
+ "185-cap24-pensao-por-morte-e-acumulacoes-no-re": [
+  [
+   "Como é calculada a pensão por morte pela EC 103?",
+   "Corresponde a uma cota familiar de 50% do valor da aposentadoria, mais 10 pontos percentuais por dependente, até o máximo de 100%. As cotas cessam com a perda da qualidade de dependente e não são reversíveis aos demais."
+  ],
+  [
+   "É possível acumular mais de uma pensão por morte?",
+   "A regra veda a acumulação de mais de uma pensão deixada por cônjuge ou companheiro no mesmo regime, com ressalvas. Quando a acumulação é admitida, assegura-se o benefício mais vantajoso mais uma parte dos demais, por faixas. Cada caso depende dos fatos e da data do direito."
+  ]
+ ],
+ "186-cap24-previdencia-complementar-do-servidor": [
+  [
+   "Quem entra automaticamente no regime de previdência complementar do servidor federal?",
+   "Os servidores admitidos depois do início do regime, com remuneração acima do teto do RGPS, são inscritos automaticamente no plano. Eles podem pedir o cancelamento a qualquer tempo, e se pedirem em até 90 dias da inscrição há restituição integral das contribuições, corrigida."
+  ],
+  [
+   "O que é o benefício especial para quem optou pelo regime complementar?",
+   "É um benefício calculado sobre as contribuições feitas ao regime próprio, garantido a quem fez a opção e pago pela União. Corresponde à diferença entre a média das maiores remunerações atualizadas e o teto do RGPS, multiplicada por um fator de conversão."
+  ]
+ ],
+ "187-cap24-os-militares-inatividade-soldo-e-pen": [
+  [
+   "Militar se aposenta?",
+   "Não. O militar passa à inatividade, que pode ser por reserva remunerada, a pedido ou de ofício, ou por reforma. A reforma é sempre de ofício."
+  ],
+  [
+   "Quanto tempo de serviço é exigido para a reserva remunerada a pedido?",
+   "Para o militar de carreira, o post indica no mínimo 35 anos de serviço, dos quais 30 anos de atividade de natureza militar para oficiais formados nas escolas listadas e praças, ou 25 anos para os demais oficiais. Os militares estaduais têm inatividade regida por lei do respectivo ente."
+  ]
+ ],
+ "188-cap24-comparacao-com-o-rgps-e-doutrina-div": [
+  [
+   "Em que o regime próprio (RPPS) difere do regime geral (RGPS)?",
+   "O RPPS limita-se, em regra, às aposentadorias e à pensão por morte, enquanto o RGPS cobre também benefícios como desemprego involuntário, salário-família e auxílio-reclusão. Integralidade e paridade existem só como transição para quem ingressou até 2003."
+  ],
+  [
+   "Quem reunia os requisitos antes da EC 103/2019 mantém as regras antigas?",
+   "O post informa que a emenda ressalvou expressamente o direito dos que reuniam os requisitos até a data de sua entrada em vigor. Há divergência doutrinária sobre o direito adquirido, e cada caso depende dos fatos."
+  ]
+ ],
+ "189-cap25-caso-de-abertura-e-mapa-do-capitulo": [
+  [
+   "O que é a responsabilidade civil do Estado?",
+   "É a obrigação de reparar o dano que a atuação, ou a omissão, de seus agentes causa a terceiros."
+  ],
+  [
+   "Quais temas o capítulo aborda para estudar o assunto?",
+   "O capítulo se divide em seis blocos: a evolução histórica e as teorias, o art. 37, § 6º, da Constituição, a diferença entre ação e omissão, a ação de reparação e o regresso, a responsabilidade por atos legislativos, judiciais e do Ministério Público, e a prescrição."
+  ]
+ ],
+ "190-cap25-evolucao-e-teorias": [
+  [
+   "Como evoluiu a responsabilidade do Estado por danos?",
+   "Passou da irresponsabilidade, em que o rei não errava, para as teorias civilistas, que exigiam culpa do agente, e depois para as teorias publicistas, com a culpa do serviço e a teoria do risco. A ideia central é dividir entre todos o prejuízo causado pela atividade estatal."
+  ],
+  [
+   "Qual a diferença entre risco administrativo e risco integral?",
+   "No risco administrativo, o Estado responde sem culpa, mas pode afastar ou reduzir o dever de indenizar se provar culpa exclusiva da vítima, fato exclusivo de terceiro, caso fortuito ou força maior. No risco integral, indeniza mesmo diante dessas causas, e é excepcional."
+  ]
+ ],
+ "191-cap25-o-art-37-6o-da-constituicao": [
+  [
+   "Quem responde pelos danos causados por agentes públicos segundo o art. 37, § 6º?",
+   "Respondem as pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos, pelos danos que seus agentes, nessa qualidade, causarem a terceiros. Fica assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa."
+  ],
+  [
+   "O dano causado a quem não usa o serviço também gera responsabilidade?",
+   "Sim. Em tema de repercussão geral, o STF fixou que a responsabilidade das prestadoras privadas de serviço público é objetiva perante usuários e não usuários, como o ciclista atingido por ônibus de concessionária. O dano precisa ter relação com a função do agente."
+  ]
+ ],
+ "192-cap25-acao-e-omissao": [
+  [
+   "O Estado responde por danos causados por uma ação de seus agentes?",
+   "Sim. Quando o dano decorre de conduta comissiva, aplica-se a responsabilidade objetiva do risco administrativo: a vítima prova o fato, o dano e o nexo, e o Estado, para escapar, precisa provar uma excludente."
+  ],
+  [
+   "O Estado responde por danos causados por omissão?",
+   "Há divergência. A corrente tradicional vê responsabilidade subjetiva, por culpa do serviço, e o STF reconhece responsabilidade objetiva quando há dever jurídico específico de agir. Na omissão genérica depende de falha do serviço, e o nexo causal deve ser direto e imediato."
+  ]
+ ],
+ "195-cap25-prescricao": [
+  [
+   "Em quanto tempo prescreve o direito de pedir indenização contra o Estado?",
+   "Prescreve em cinco anos o direito de obter indenização por danos causados por agentes de pessoas jurídicas de direito público e de privadas prestadoras de serviços públicos. O prazo é contado da data do ato ou fato de que se originou a dívida."
+  ],
+  [
+   "A prescrição contra a Fazenda pode ser interrompida mais de uma vez?",
+   "Não, somente uma vez. Depois da interrupção, ela recomeça a correr pela metade do prazo, e a Súmula 383 do STF ajusta isso para que o prazo final não fique abaixo do prazo original em certos casos. Isso difere do Código Civil, em que o prazo recomeça por inteiro."
+  ]
+ ],
+ "196-cap26-caso-de-abertura-e-mapa-do-capitulo": [
+  [
+   "Quais assuntos o estudo dos bens públicos abrange?",
+   "O capítulo tem sete blocos: conceito, classificação, regime jurídico, afetação e desafetação, alienação, uso privativo e bens em espécie, como os da União, águas e terras devolutas."
+  ],
+  [
+   "Onde se estudam usucapião e desapropriação, que tocam o tema dos bens públicos?",
+   "O post informa que usucapião e regularização fundiária urbana se aprofundam no livro de Direito Urbanístico e Imobiliário. A desapropriação, forma de aquisição de bens pelo Estado, está no capítulo 27 do livro de Direito Administrativo."
+  ]
+ ],
+ "197-cap26-conceito": [
+  [
+   "Quando um bem é considerado público pelo Código Civil?",
+   "Pelo critério da titularidade, são públicos os bens do domínio nacional pertencentes a pessoas jurídicas de direito público interno. Os bens de empresas públicas e sociedades de economia mista são, por esse critério, privados."
+  ],
+  [
+   "Bens de estatais que prestam serviço público podem ser penhorados?",
+   "O post explica que, pelo critério da destinação, bens afetados à prestação de serviço público podem ter impenhorabilidade, em nome da continuidade do serviço. Isso depende da situação da estatal e do caso concreto."
+  ]
+ ],
+ "198-cap26-classificacao-e-regime-juridico": [
+  [
+   "Como os bens públicos são classificados quanto à destinação?",
+   "Em bens de uso comum do povo, como ruas e praças, de uso especial, como escolas e hospitais, e dominicais, como terrenos vagos e prédios desocupados. Os dois primeiros são afetados a uma finalidade pública, e os dominicais não."
+  ],
+  [
+   "Bens públicos podem ser vendidos?",
+   "A alienação é condicionada. Bens de uso comum e de uso especial são inalienáveis enquanto mantiverem essa qualificação, e para alienar um deles é preciso desafetá-lo. Os dominicais podem ser alienados observadas as exigências da lei."
+  ]
+ ],
+ "199-cap26-afetacao-e-desafetacao-e-alienacao-d": [
+  [
+   "O que significam afetação e desafetação de um bem público?",
+   "Afetar é destinar o bem a uma finalidade pública, e desafetar é retirar essa destinação. Bens de uso comum e de uso especial são afetados, e os dominicais não. A desafetação deve ser formal e precede a alienação do bem afetado."
+  ],
+  [
+   "Como a Administração pode vender um imóvel público?",
+   "A alienação exige interesse público justificado e avaliação prévia. Para imóveis, a Lei 14.133/2021 exige autorização legislativa e licitação na modalidade leilão, com hipóteses de licitação dispensada previstas no art. 76."
+  ]
+ ],
+ "200-cap26-uso-privativo-de-bens-publicos": [
+  [
+   "Qual a diferença entre autorização e permissão de uso de bem público?",
+   "Ambas são atos unilaterais, discricionários e precários. A autorização atende principalmente ao interesse do particular e em regra dispensa licitação, como o uso de rua para uma festa. A permissão tem interesse público com benefício ao particular e exige licitação, como a banca de jornal."
+  ],
+  [
+   "O que é a concessão de uso de bem público?",
+   "É um contrato administrativo, com prazo determinado, para uso mais estável do bem, como um restaurante em prédio público. O concessionário tem direitos, e a extinção antecipada sem culpa dele gera indenização."
+  ]
+ ],
+ "201-cap26-bens-em-especie": [
+  [
+   "Quais são os bens da União previstos na Constituição?",
+   "O art. 20 inclui, por exemplo, as praias marítimas, o mar territorial, os terrenos de marinha e seus acrescidos, os potenciais de energia hidráulica, os recursos minerais e as terras tradicionalmente ocupadas pelos índios."
+  ],
+  [
+   "Existe água de domínio particular?",
+   "Não. A regra é que não há água de domínio particular: ela pertence à União ou aos Estados e ao Distrito Federal, conforme o caso."
+  ]
+ ],
+ "202-cap27-caso-de-abertura-e-funcao-social-da": [
+  [
+   "Quem pode legislar sobre desapropriação e quem pode desapropriar?",
+   "Apenas a União legisla sobre desapropriação, mas todos os entes desapropriam, nos termos da lei federal. A proteção do patrimônio histórico e cultural é competência legislativa concorrente e material comum."
+  ],
+  [
+   "A propriedade é um direito absoluto?",
+   "Não. É direito fundamental, mas a Constituição exige que atenda a sua função social, e o Código Civil manda exercê-lo em consonância com suas finalidades econômicas e sociais."
+  ]
+ ],
+ "203-cap27-intervencao-restritiva": [
+  [
+   "Qual é a diferença entre limitação administrativa e servidão administrativa?",
+   "A limitação é geral e abstrata, atinge todos os imóveis em igual situação e, em regra, não indeniza. A servidão recai sobre imóvel determinado, gera direito real em favor do poder público e indeniza."
+  ],
+  [
+   "Quais são as espécies de tombamento?",
+   "O post cita três: de ofício, para bens públicos, voluntário, a pedido do dono ou com sua anuência escrita, e compulsório, quando o dono se recusa, com direito de impugnação."
+  ]
+ ],
+ "204-cap27-desapropriacao-conceito-especies-e-t": [
+  [
+   "O que é desapropriação?",
+   "É o procedimento pelo qual o poder público, fundado em necessidade ou utilidade pública ou em interesse social, retira a propriedade de alguém e a incorpora ao seu patrimônio, mediante justa e prévia indenização em dinheiro, salvo ressalvas constitucionais. É forma originária de aquisição e ato lícito."
+  ],
+  [
+   "A indenização é sempre em dinheiro?",
+   "Não. Há ressalvas constitucionais, como a desapropriação urbanística sancionatória, paga em títulos da dívida pública, e a rural para reforma agrária, paga em títulos da dívida agrária. Na expropriação confiscatória não há indenização."
+  ]
+ ],
+ "205-cap27-fase-declaratoria": [
+  [
+   "Como começa uma desapropriação?",
+   "Pela declaração de utilidade pública, feita por decreto do chefe do Executivo. O decreto autoriza o ingresso das autoridades nas áreas para inspeções e fixa o estado do bem."
+  ],
+  [
+   "Existe prazo para efetivar a desapropriação depois do decreto?",
+   "Sim. A desapropriação deve se efetivar, por acordo ou ação, em cinco anos da expedição do decreto, sob pena de caducidade, e o mesmo bem só poderá ser objeto de nova declaração após um ano."
+  ]
+ ],
+ "206-cap27-fase-executoria": [
+  [
+   "O que acontece antes de a desapropriação chegar à Justiça?",
+   "O poder público deve notificar o proprietário e apresentar oferta de indenização, com cópia do decreto, descrição do bem, valor ofertado e prazo de quinze dias para aceitar ou rejeitar. O silêncio é considerado rejeição, e, rejeitada a oferta, segue o rito judicial."
+  ],
+  [
+   "O que o proprietário pode discutir na contestação da ação de desapropriação?",
+   "A contestação só pode tratar de vício do processo judicial ou de impugnação do preço. Qualquer outra questão deve ser decidida em ação direta."
+  ]
+ ],
+ "207-cap27-indenizacao-e-consectarios": [
+  [
+   "O que a indenização na desapropriação inclui?",
+   "Compreende o valor do bem, as benfeitorias, os lucros cessantes comprovados e os juros. A valorização específica do remanescente do expropriado é abatida da indenização, e a valorização geral deve ser captada por contribuição de melhoria."
+  ],
+  [
+   "Como é pago o valor da indenização na desapropriação?",
+   "Em regra, o pagamento é feito por depósito judicial do valor do preço fixado na sentença. Os juros moratórios são de até 6% ao ano, e há correção monetária até o efetivo pagamento."
+  ]
+ ],
+ "208-cap27-retrocessao-desapropriacao-indireta": [
+  [
+   "O que é retrocessão na desapropriação?",
+   "É a devolução do bem ao ex-proprietário quando ele, desapropriado, não recebe a destinação prevista. A natureza do direito é controvertida: direito real ou direito pessoal. Se o poder público dá ao bem outra finalidade pública, não há retrocessão."
+  ],
+  [
+   "O que é desapropriação indireta?",
+   "É o apossamento do imóvel pelo Estado sem processo e sem indenização, um esbulho que o direito converte em indenização. Cada caso depende dos fatos."
+  ]
+ ],
+ "209-cap27-desapropriacao-urbanistica-sancionat": [
+  [
+   "Como funciona a desapropriação urbanística sancionatória?",
+   "É a terceira etapa de uma sequência constitucional aplicada a imóvel urbano não edificado, subutilizado ou não utilizado em área do plano diretor. Antes dela vêm o parcelamento ou edificação compulsórios e o IPTU progressivo no tempo."
+  ],
+  [
+   "Como é paga a indenização nessa desapropriação?",
+   "Com títulos da dívida pública, de emissão previamente aprovada pelo Senado e resgatados em até dez anos. O valor reflete a base de cálculo do IPTU e não computa lucros cessantes nem juros compensatórios."
+  ]
+ ],
+ "210-cap27-desapropriacao-para-reforma-agraria": [
+  [
+   "Quem pode desapropriar imóvel rural para reforma agrária?",
+   "Compete à União desapropriar, por interesse social, o imóvel rural que não cumpre sua função social, com indenização em títulos da dívida agrária. As benfeitorias úteis e necessárias são indenizadas em dinheiro."
+  ],
+  [
+   "Quais imóveis rurais não podem ser desapropriados para esse fim?",
+   "A pequena e a média propriedade rural, desde que o proprietário não possua outra, e a propriedade produtiva. Cada caso depende dos fatos."
+  ]
+ ],
+ "211-cap27-aspectos-processuais-da-intervencao": [
+  [
+   "Pode haver liminar possessória contra o poder público sem ouvi-lo?",
+   "Não. Contra pessoa jurídica de direito público não se concede liminar de manutenção ou reintegração de posse sem prévia audiência de seu representante judicial, conforme o art. 562, parágrafo único, do CPC."
+  ],
+  [
+   "O Código de Processo Civil revogou os procedimentos especiais não codificados?",
+   "Não. Eles continuam em vigor, com aplicação supletiva do CPC, e o Decreto-Lei 3.365 é dado como exemplo."
+  ]
+ ],
+ "212-cap28-caso-de-abertura-e-mapa-do-capitulo": [
+  [
+   "O que o caso do secretário de obras Rui ilustra?",
+   "Ele ilustra a discussão sobre improbidade: Rui contratou diretamente, sem licitação, a recuperação de uma ponte por urgência, e o caso questiona se basta a ilegalidade da contratação, se o sobrepreço de 5% configura perda patrimonial e se o parecer jurídico ajuda. A solução fica para o caso prático do capítulo."
+  ],
+  [
+   "Onde o livro trata da Lei Anticorrupção e do acordo de não persecução cível?",
+   "No capítulo 29, que aborda a Lei Anticorrupção, o acordo de leniência e o acordo de não persecução cível em seus aspectos de integridade. A responsabilidade civil do Estado e o regresso ficam no capítulo 25."
+  ]
+ ],
+ "213-cap28-matriz-constitucional-e-natureza": [
+  [
+   "Improbidade administrativa é crime?",
+   "Não. É um ilícito de natureza civil-política, apurado em ação de caráter sancionatório. A Constituição prevê suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e ressarcimento ao erário, sem prejuízo da ação penal cabível."
+  ],
+  [
+   "Todo erro ou má gestão de um administrador é improbidade?",
+   "Não. Segundo o post, improbidade é ilegalidade qualificada pela desonestidade do agente. O gestor inábil, que erra ou adota solução juridicamente discutível sem má-fé, não comete improbidade, mas pode responder por ilegalidade por outros meios. Cada caso depende dos fatos."
+  ]
+ ],
+ "216-cap28-tipologia": [
+  [
+   "Quais são os três tipos de improbidade administrativa tratados no post?",
+   "São o enriquecimento ilícito (art. 9º), a lesão ao erário (art. 10) e a violação de princípios (art. 11). Em todos, o post destaca a exigência de ação ou omissão dolosa."
+  ],
+  [
+   "A mera inobservância de formalidades gera ressarcimento por lesão ao erário?",
+   "Não. A perda patrimonial efetiva é elemento do tipo, e a mera inobservância de formalidades legais, sem perda patrimonial efetiva, não enseja o ressarcimento."
+  ]
+ ],
+ "217-cap28-sancoes-art-12": [
+  [
+   "As sanções da improbidade podem ser aplicadas em conjunto?",
+   "Sim. O post diz que elas podem ser aplicadas isolada ou cumulativamente, de acordo com a gravidade do fato, independentemente do ressarcimento do dano e de outras sanções previstas em legislação específica."
+  ],
+  [
+   "Quando as sanções de improbidade começam a ser executadas?",
+   "Somente depois do trânsito em julgado da sentença condenatória, segundo o post. Não há execução provisória."
+  ]
+ ],
+ "218-cap28-legitimidade-rito-e-indisponibilidad": [
+  [
+   "Quem pode propor a ação de improbidade administrativa?",
+   "O post informa que o art. 17, na redação da Lei 14.230/2021, atribui a propositura ao Ministério Público. A pessoa jurídica interessada tem legitimidade ordinária, e a Defensoria Pública não figura entre os legitimados, atuando na defesa do requerido."
+  ],
+  [
+   "A indisponibilidade de bens é automática na ação de improbidade?",
+   "Não. A lei exige a demonstração, no caso concreto, de perigo de dano irreparável ou de risco ao resultado útil do processo, e a medida se limita aos bens que assegurem o ressarcimento integral do dano, sem alcançar a multa civil."
+  ]
+ ],
+ "221-cap28-defesa-e-recursos": [
+  [
+   "Como o réu pode se defender em ação de improbidade?",
+   "O texto sugere uma contestação de 30 dias, com preliminares como inépcia da inicial e prescrição, e mérito como ausência de dolo e de perda patrimonial efetiva. Cada caso depende dos fatos e das provas."
+  ],
+  [
+   "Quando as sanções por improbidade são executadas?",
+   "Somente após o trânsito em julgado. Contra a sentença cabe apelação, e das decisões interlocutórias, agravo de instrumento. Também pode ser celebrado acordo de não persecução cível."
+  ]
+ ],
+ "223-cap29-lei-anticorrupcao-objeto-sujeitos-e": [
+  [
+   "O que significa responsabilidade objetiva na Lei Anticorrupção?",
+   "Significa que não se exige prova de dolo ou culpa da pessoa jurídica: basta demonstrar o ato lesivo, o nexo com a empresa e o interesse ou benefício. É diferente da responsabilidade penal e da improbidade do agente, que dependem de dolo."
+  ],
+  [
+   "A empresa responde mesmo que o dirigente também seja responsabilizado?",
+   "Sim, os dois planos são independentes. A pessoa jurídica responde sem depender da responsabilização individual, e dirigentes, administradores e demais autores respondem na medida de sua culpabilidade. Cada caso depende dos fatos."
+  ]
+ ],
+ "224-cap29-atos-lesivos-art-5o": [
+  [
+   "Quem oferece vantagem indevida a um agente público comete ato lesivo mesmo se ele recusar?",
+   "Sim. No inciso I, os verbos prometer, oferecer ou dar bastam, e a lei não exige resultado nem aceitação. Quem oferece comete o ato lesivo no momento da oferta."
+  ],
+  [
+   "A lei vale também para atos contra a administração pública estrangeira?",
+   "Sim. A lei se aplica aos atos lesivos praticados por pessoa jurídica brasileira contra a administração pública estrangeira, ainda que cometidos no exterior. Os incisos II e III exigem prova específica, pois usam o termo comprovadamente."
+  ]
+ ],
+ "229-cap29-anticorrupcao-x-improbidade-e-lei-de": [
+  [
+   "Qual a diferença entre a Lei Anticorrupção e a Lei de Improbidade?",
+   "A Lei 12.846/2013 tem como sujeito principal a pessoa jurídica, com responsabilidade objetiva, enquanto a Lei 8.429/1992 alcança o agente público e o terceiro que induz ou concorre. As responsabilidades são independentes e cumuláveis."
+  ],
+  [
+   "Qual o princípio geral da Lei de Acesso à Informação?",
+   "A publicidade é o preceito geral e o sigilo é a exceção. A lei vale para União, Estados, DF e Municípios e alcança também entidades privadas sem fins lucrativos que recebam recursos públicos, quanto à parcela recebida."
+  ]
+ ],
+ "231-cap29-etica-conflito-de-interesses-e-prote": [
+  [
+   "O que a lei considera conflito de interesses no serviço público?",
+   "É a situação gerada pelo confronto entre interesses públicos e privados que possa comprometer o interesse coletivo ou influenciar, de maneira imprópria, o desempenho da função. O post cita exemplos como usar informação privilegiada e atuar como intermediário de interesses privados."
+  ],
+  [
+   "Que proteção a lei dá a quem denuncia irregularidades?",
+   "O informante de relato razoável tem proteção contra retaliações e isenção de responsabilidade civil ou penal pelo relato, salvo informação ou prova falsa consciente. Sua identidade é preservada, e a retaliação é falta disciplinar grave."
+  ]
+ ],
+ "232-cap29-doutrina-divergente": [
+  [
+   "A responsabilidade da empresa na Lei Anticorrupção exige culpa?",
+   "A maioria da doutrina e a literalidade da lei entendem que a pessoa jurídica responde sem culpa, pela teoria do risco, bastando o ato lesivo, o nexo e o interesse ou benefício. Uma corrente minoritária vê uma culpa organizacional, mas prevalece a leitura de responsabilidade objetiva."
+  ],
+  [
+   "A empresa pode ser punida pela Lei Anticorrupção e também por improbidade?",
+   "A posição dominante é que as esferas são independentes, conforme o art. 30 da Lei 12.846. Há quem sustente bis in idem, e por isso se recomenda cuidado na dosimetria para evitar sanção desproporcional."
+  ]
+ ],
+ "233-cap30-caso-de-abertura-e-controle-da-admin": [
+  [
+   "O que é o controle da Administração?",
+   "É o conjunto de mecanismos de fiscalização e correção que permitem verificar a legalidade e, nos casos admitidos, o mérito da atividade administrativa."
+  ],
+  [
+   "Como o controle da Administração pode ser classificado?",
+   "Quanto à origem, é interno, externo ou popular. Quanto ao momento, é prévio, concomitante ou posterior. Quanto ao aspecto, controla a legalidade e, em regra, só o controle administrativo alcança o mérito."
+  ]
+ ],
+ "234-cap30-controle-administrativo": [
+  [
+   "O que é autotutela administrativa?",
+   "É o poder da Administração de anular seus atos ilegais e revogar os inconvenientes ou inoportunos, respeitados os direitos adquiridos e ressalvada a apreciação judicial. As Súmulas 346 e 473 do STF consolidaram essa ideia."
+  ],
+  [
+   "Existe prazo para a Administração anular atos que beneficiam o destinatário?",
+   "Sim. Pelo art. 54 da Lei 9.784/1999, o direito de anular atos com efeitos favoráveis decai em cinco anos, contados da data em que foram praticados, salvo comprovada má-fé. Nos efeitos patrimoniais contínuos, o prazo conta-se do primeiro pagamento."
+  ]
+ ],
+ "235-cap30-controle-legislativo-e-tribunais-de": [
+  [
+   "O Tribunal de Contas faz parte do Poder Judiciário?",
+   "Não. É órgão de controle externo, auxiliar do Legislativo, com autonomia, que julga contas mas não exerce jurisdição no sentido técnico. Suas decisões podem ser revistas pelo Judiciário."
+  ],
+  [
+   "Quem julga as contas do Presidente da República?",
+   "O julgamento é do Congresso Nacional. O TCU apenas aprecia as contas, mediante parecer prévio em 60 dias do recebimento. Já as contas dos administradores e demais responsáveis por dinheiros públicos são julgadas pelo Tribunal."
+  ]
+ ],
+ "236-cap30-controle-judicial": [
+  [
+   "Até onde vai o controle do Judiciário sobre atos administrativos?",
+   "O Judiciário controla a legalidade, incluindo princípios, razoabilidade, proporcionalidade e a existência dos motivos. Não substitui o administrador na escolha entre alternativas válidas, mas o mérito não protege a ilegalidade nem o abuso."
+  ],
+  [
+   "Qual o prazo para impetrar mandado de segurança?",
+   "O direito de requerer mandado de segurança se extingue em 120 dias contados da ciência do ato impugnado, prazo decadencial. É cabível para proteger direito líquido e certo, e cada caso depende dos fatos."
+  ]
+ ],
+ "238-cap30-advocacia-publica": [
+  [
+   "Qual é o papel da consultoria jurídica no controle de legalidade?",
+   "As consultorias jurídicas examinam, prévia e conclusivamente, editais, contratos e atos de dispensa ou inexigibilidade de licitação. O consultor controla a legalidade e a constitucionalidade, e o mérito é do gestor."
+  ],
+  [
+   "O parecer jurídico obriga o administrador a decidir conforme sua conclusão?",
+   "Depende do tipo. No parecer facultativo e no obrigatório, a autoridade decide e responde, e no vinculante só pode decidir nos termos do parecer. Cada caso depende do que a lei exige."
+  ]
+ ],
+ "239-cap30-consensualidade-na-administracao": [
+  [
+   "A Administração Pública pode fazer acordos?",
+   "Sim, pois a Administração pode transigir. Direito indisponível não é sinônimo de direito intransigível: a mediação admite direitos indisponíveis que comportem transação, desde que o consenso seja homologado em juízo, com oitiva do Ministério Público."
+  ],
+  [
+   "Qual a diferença entre conciliação, mediação e arbitragem?",
+   "Conciliação e mediação são formas de autocomposição: o conciliador pode sugerir soluções, e o mediador é imparcial e sem poder decisório. Na arbitragem, o árbitro decide, com sentença de efeitos de sentença judicial, para direitos patrimoniais disponíveis."
+  ]
+ ],
+ "241-cap31-caso-de-abertura-e-evolucao-e-concei": [
+  [
+   "Quais são as fases da relação entre o Direito Administrativo e a tecnologia?",
+   "O texto descreve três ondas: a informatização, com processos eletrônicos e cadastros; o governo eletrônico e digital, com serviços online; e o governo orientado a dados e algoritmos, com análise preditiva, automação e inteligência artificial."
+  ],
+  [
+   "O que é uma decisão automatizada?",
+   "É a decisão tomada por sistema, sem intervenção humana relevante. O texto a apresenta junto de conceitos como algoritmo, interoperabilidade e dados abertos."
+  ]
+ ],
+ "242-cap31-lei-14-129-2021-principios-regras-e": [
+  [
+   "A Lei 14.129/2021 vale para Estados e Municípios?",
+   "Só se eles a adotarem por meio de ato normativo próprio. Ela alcança a administração federal direta e indireta, e não é norma geral de observância obrigatória nacional."
+  ],
+  [
+   "Qual o objetivo da Lei do Governo Digital?",
+   "Dispor sobre princípios, regras e instrumentos para aumentar a eficiência da administração pública, especialmente por desburocratização, inovação, transformação digital e participação do cidadão. Entre as diretrizes estão linguagem clara, presunção de boa-fé do usuário e dados abertos."
+  ]
+ ],
+ "245-cap31-contratacao-de-tecnologia-da-informa": [
+  [
+   "Contratações de tecnologia da informação seguem a Lei 14.133/2021?",
+   "Sim, estão no âmbito da lei. O post destaca o estudo técnico preliminar, o julgamento por técnica e preço como preferencial para bens e serviços especiais de TIC, e a divulgação no Portal Nacional de Contratações Públicas."
+  ],
+  [
+   "Que cuidados os contratos públicos de TI devem ter com dados e segurança?",
+   "Devem prever, entre outras, cláusulas sobre propriedade e acesso a código-fonte, proteção de dados pessoais, níveis de serviço, segurança, auditoria e portabilidade, para evitar dependência de um fornecedor. O risco jurídico para a Administração inclui responsabilidade civil por vazamentos, responsabilidade disciplinar e sanção por descumprir a LGPD."
+  ]
+ ],
+ "246-cap31-doutrina-divergente": [
+  [
+   "O cidadão tem direito a conhecer o algoritmo usado em uma decisão administrativa?",
+   "Há divergência: uma corrente defende explicação completa, inclusive código e dados de treinamento, e outra entende que bastam informações sobre critérios e procedimentos, com proteção de segredos. Para atos estatais, a motivação é indispensável e o segredo comercial não a afasta."
+  ],
+  [
+   "Uma decisão administrativa pode ser tomada sem intervenção humana?",
+   "Parte da doutrina admite decisões automatizadas em atos vinculados e massificados e exige humano nos atos discricionários e sancionadores. Outra parte defende revisão humana sempre que direitos forem afetados. A posição cautelosa é admitir a automação com legalidade, motivação, contraditório e revisão."
+  ]
+ ]
+}
