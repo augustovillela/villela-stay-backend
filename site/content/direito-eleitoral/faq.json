@@ -1,1 +1,1262 @@
-{}
+{
+ "001-cap01-para-que-serve-a-historia-no-direito": [
+  [
+   "Por que estudar história para entender as regras eleitorais de hoje?",
+   "Segundo o post, quase toda regra eleitoral nasceu de um problema do passado. O voto secreto existe porque o voto aberto servia ao controle do eleitor, e a Justiça Eleitoral existe porque os resultados eram manipulados quando outros poderes contavam os votos."
+  ],
+  [
+   "De que formas a história costuma aparecer em provas de Direito Eleitoral?",
+   "O post aponta três modos: perguntas diretas, como qual Constituição criou a Justiça Eleitoral; perguntas de comparação, como o que mudou entre o voto censitário e o universal; e perguntas de fundamento, em que a história justifica uma regra atual."
+  ]
+ ],
+ "002-cap01-primeira-republica-18891930-voto-abe": [
+  [
+   "Quem podia votar segundo a Constituição de 1891?",
+   "A Constituição de 1891 aboliu o voto censitário e declarou eleitores os cidadãos maiores de 21 anos que se alistassem na forma da lei. Mas não podiam se alistar mendigos, analfabetos, praças de pré e religiosos sujeitos a voto de obediência."
+  ],
+  [
+   "Por que o voto aberto da Primeira República era um problema?",
+   "O voto não era secreto, e o texto de 1891 não o previa. Isso facilitava a pressão dos chefes locais sobre os eleitores, e o alistamento e a apuração ficavam nas mãos de autoridades políticas locais, o que abria espaço para fraudes."
+  ]
+ ],
+ "003-cap01-a-constituicao-de-1934-a-justica-ele": [
+  [
+   "O que mudou para a Justiça Eleitoral com a Constituição de 1934?",
+   "A Constituição de 16 de julho de 1934 colocou os órgãos da Justiça Eleitoral no texto constitucional: um tribunal superior, tribunais regionais e juízes singulares. Também lhes deu competências amplas, inclusive para julgar crimes eleitorais."
+  ],
+  [
+   "Quem podia votar e quem era obrigado a votar segundo essa Constituição?",
+   "O eleitor passou a ter 18 anos, de ambos os sexos. O alistamento e o voto eram obrigatórios para os homens e, para as mulheres, apenas para as que exercessem função pública remunerada."
+  ]
+ ],
+ "004-cap01-republica-de-1946-19461964": [
+  [
+   "O que a Constituição de 1946 mudou na Justiça Eleitoral?",
+   "A Constituição de 1946 restabeleceu o Estado de direito representativo e colocou a Justiça Eleitoral dentro do Poder Judiciário. O alistamento e o voto continuaram obrigatórios, e o analfabeto seguiu excluído."
+  ],
+  [
+   "Por que o Código Eleitoral de 1965 ainda é importante hoje?",
+   "A Lei 4.737, de 1965, instituiu o Código Eleitoral, que segue como base legislativa do Direito Eleitoral. Apesar de ter nascido no regime militar, sua técnica foi considerada tão sólida que sobreviveu a todas as Constituições posteriores, ainda que com muitos dispositivos alterados ou revogados."
+  ]
+ ],
+ "005-cap01-a-constituicao-de-1988": [
+  [
+   "Quem é obrigado a votar e quem pode votar por vontade própria, segundo a Constituição de 1988?",
+   "O alistamento e o voto são obrigatórios para os maiores de 18 anos e facultativos para os analfabetos, os maiores de 70 anos e os maiores de 16 e menores de 18 anos. Estrangeiros e conscritos, durante o serviço militar obrigatório, não podem se alistar."
+  ],
+  [
+   "O que é a anualidade eleitoral prevista na Constituição?",
+   "É o princípio da anualidade, previsto no art. 16 da Constituição. A lei que altera o processo eleitoral entra em vigor na publicação, mas não se aplica à eleição que ocorra até um ano da data de sua vigência."
+  ]
+ ],
+ "006-cap01-mudancas-recentes-2024-a-2026": [
+  [
+   "O que o STF decidiu sobre as sobras eleitorais?",
+   "O post informa que o STF deu interpretação conforme ao art. 109, § 2º, do Código Eleitoral, para que todos os partidos e candidatos participem da distribuição das sobras, sem as exigências de desempenho na etapa final. No julgamento dos embargos, em março de 2025, o Tribunal fixou que esse entendimento vale desde as eleições de 2022."
+  ],
+  [
+   "O novo Código Eleitoral já está em vigor?",
+   "Não, segundo o post. O PLP 112/2021 segue em tramitação, sem votação final, e deve ser tratado como proposta; as eleições de 2026 foram realizadas sob a legislação então vigente."
+  ]
+ ],
+ "007-cap01-linha-do-tempo-e-tres-fios-condutore": [
+  [
+   "Que marcos da história eleitoral brasileira aparecem na linha do tempo do post?",
+   "A linha do tempo vai da Constituição do Império, de 1824, até 2026. Passa, por exemplo, pelo Código Eleitoral de 1932, que trouxe a Justiça Eleitoral, o voto secreto e o voto feminino, e pela Constituição de 1988, que tornou o voto facultativo aos 16 anos."
+  ],
+  [
+   "Como o direito de votar mudou ao longo do tempo quanto a idade e alfabetização?",
+   "O post compara períodos: no Império a idade mínima era 25 anos com exceções, em 1891 passou a 21 e em 1934 a 18. Em 1988 o voto passou a ser facultativo aos 16 e 17 anos e o analfabeto também ganhou o voto facultativo."
+  ]
+ ],
+ "008-cap01-decisoes-essenciais": [
+  [
+   "Que decisões do STF o quadro do post reúne?",
+   "O quadro reúne a ADI 3.685 (anualidade), as ADIs 7.228, 7.263 e 7.325 (sobras eleitorais) e o Tema 564 (reeleição). Para cada uma, ele indica o tribunal, o que foi fixado e o alcance."
+  ],
+  [
+   "O que o STF decidiu sobre a distribuição das sobras eleitorais?",
+   "Nas ADIs 7.228, 7.263 e 7.325, deu interpretação conforme ao art. 109, § 2º, do Código Eleitoral: todos os partidos e candidatos participam da distribuição das sobras. Segundo o post, isso vale desde 2022, conforme embargos de 2025."
+  ]
+ ],
+ "009-cap02-conceito-objeto-e-autonomia": [
+  [
+   "O que o Direito Eleitoral estuda, em termos simples?",
+   "É o conjunto de normas que regula os direitos políticos, a organização da Justiça Eleitoral e o processo eleitoral, do alistamento à diplomação. Na prática, diz quem pode votar e ser votado, como se disputa um mandato, como se vota e se apura e como se punem as violações."
+  ],
+  [
+   "O Direito Eleitoral é um ramo autônomo do direito?",
+   "A doutrina majoritária aceita a autonomia, pois há normas próprias, ensino como disciplina e princípios específicos, como anualidade e lisura. Ele é visto como ramo do direito público, ligado ao Direito Constitucional, de onde extrai quase toda a sua base, embora uma minoria o enxergue de outra forma."
+  ]
+ ],
+ "010-cap02-principios-que-atravessam-a-materia": [
+  [
+   "Uma resolução do TSE pode criar uma nova causa de inelegibilidade ou uma multa?",
+   "Não. Segundo o post, inelegibilidade só pode ser criada por lei complementar, e sanção só por lei, de modo que uma resolução apenas regulamenta a lei sem contrariá-la nem restringir direitos."
+  ],
+  [
+   "Por que uma eleição não é anulada só porque houve alguma irregularidade na votação?",
+   "Pelo princípio do aproveitamento do voto, a nulidade só é declarada quando se demonstra prejuízo e não há como preservar a manifestação do eleitor. Cada caso depende dos fatos."
+  ]
+ ],
+ "011-cap02-o-poder-normativo-da-justica-eleitor": [
+  [
+   "O que significa dizer que a Justiça Eleitoral tem poder normativo?",
+   "Significa que, além de julgar e administrar, o TSE edita instruções e resoluções para a fiel execução da legislação eleitoral. O post explica que isso se deve ao calendário rígido da eleição e à necessidade de detalhamento técnico do processo."
+  ],
+  [
+   "Toda resolução do TSE vale para a próxima eleição?",
+   "Não. O post diz que a resolução precisa ter caráter regulamentar, sem restringir direitos nem criar sanções, e só se aplica ao pleito seguinte se for publicada até 5 de março do ano da eleição. Cada caso depende dos fatos e do texto da resolução."
+  ]
+ ],
+ "012-cap02-a-funcao-consultiva": [
+  [
+   "O que é uma consulta à Justiça Eleitoral e quem pode fazê-la?",
+   "A consulta é o instrumento pelo qual a Justiça Eleitoral responde, em tese, a dúvidas sobre a interpretação da legislação eleitoral. No TSE, ela é feita por autoridade com jurisdição federal ou órgão nacional de partido, e nos TREs por autoridade pública ou partido, não por qualquer cidadão ou candidato individual."
+  ],
+  [
+   "A resposta a uma consulta obriga a Justiça Eleitoral ou os candidatos?",
+   "Não, a resposta não tem caráter vinculante, ou seja, é uma orientação sobre o entendimento do Tribunal naquele momento. Não cabe reclamação para cobrar seu cumprimento nem recurso contra ela, embora tribunais, juízes e partidos a usem como termômetro da jurisprudência."
+  ]
+ ],
+ "013-cap02-o-controle-das-resolucoes-do-tse-e-a": [
+  [
+   "Quando o STF aceita analisar diretamente uma resolução do TSE?",
+   "O STF admite o controle abstrato (ADI, ADPF) quando a resolução tem conteúdo normativo autônomo, geral e abstrato e se alega ofensa direta à Constituição. Se a resolução apenas regulamenta uma lei e a dúvida é se ela foi além da lei, a questão tende a ser vista como de legalidade."
+  ],
+  [
+   "Um juiz ou tribunal pode deixar de aplicar uma resolução do TSE em um caso concreto?",
+   "Sim. Em qualquer processo eleitoral a parte pode alegar que a resolução é ilegal ou inconstitucional, e o juiz ou tribunal pode afastá-la naquele caso (controle incidental). Os tribunais regionais só precisam observar a reserva de plenário quando declaram a inconstitucionalidade de uma lei."
+  ]
+ ],
+ "014-cap02-interpretacao-e-integracao": [
+  [
+   "Como se interpretam as regras que limitam direitos políticos?",
+   "Restrições a direitos políticos, como inelegibilidades e perda ou suspensão desses direitos, são interpretadas de modo restritivo, porque limitam direitos fundamentais. Já a lei eleitoral em geral é lida de forma sistemática e teleológica, atenta aos fins a que se dirige."
+  ],
+  [
+   "Pode-se usar analogia no Direito Eleitoral?",
+   "A analogia é possível para preencher lacunas do processo, mas não para criar ilícitos penais nem inelegibilidades. Além disso, o CPC e o CPP se aplicam de forma subsidiária, conforme a natureza do processo."
+  ]
+ ],
+ "015-cap03-soberania-popular-e-formas-de-democr": [
+  [
+   "Qual é a diferença entre plebiscito e referendo?",
+   "O plebiscito é uma consulta feita ao povo antes de o ato legislativo ou administrativo ser criado. O referendo é uma consulta posterior, para ratificar ou rejeitar um ato já editado."
+  ],
+  [
+   "O Brasil tem democracia direta ou representativa?",
+   "O Brasil adota a forma representativa, com mecanismos de democracia semidireta, como plebiscito, referendo e iniciativa popular. A regra de funcionamento do poder, porém, é a representação por pessoas eleitas."
+  ]
+ ],
+ "016-cap03-sufragio-voto-e-escrutinio": [
+  [
+   "Qual é a diferença entre sufrágio, voto e escrutínio?",
+   "O post resume assim: o sufrágio é o direito de participar do poder político, o voto é o exercício desse direito e o escrutínio é o procedimento de votar e apurar."
+  ],
+  [
+   "O que quer dizer que o sufrágio é igual?",
+   "Quer dizer que o voto tem valor igual para todos, ou seja, um eleitor, um voto, sem pesos diferentes por renda, instrução ou origem. O post lembra que isso se refere ao valor do voto individual, e não à distribuição das cadeiras entre os Estados."
+  ]
+ ],
+ "017-cap03-voto-obrigatorio-e-facultativo": [
+  [
+   "Quem é obrigado a votar e para quem o voto é facultativo?",
+   "O alistamento e o voto são obrigatórios para os maiores de dezoito anos. Eles são facultativos para os analfabetos, os maiores de setenta anos e os maiores de dezesseis e menores de dezoito anos."
+  ],
+  [
+   "O que acontece com quem não vota e não justifica a ausência?",
+   "O eleitor que deixa de votar e não se justifica perante o juiz eleitoral em até 30 dias após a eleição incorre em multa de 3% a 10% do salário mínimo da região. Sem provar que votou, pagou a multa ou se justificou, ele também não pode, por exemplo, prestar concurso público ou obter passaporte."
+  ]
+ ],
+ "018-cap03-capacidade-eleitoral-ativa-e-passiva": [
+  [
+   "O que é preciso para ter capacidade de votar?",
+   "A capacidade eleitoral ativa exige nacionalidade brasileira, idade mínima de 16 anos, alistamento eleitoral e pleno gozo dos direitos políticos. Também não pode ser conscrito durante o serviço militar obrigatório."
+  ],
+  [
+   "Por que se diz que o cidadão não nasce eleitor?",
+   "Porque ele só passa a integrar o corpo eleitoral pelo alistamento, o ato de qualificação feito perante a Justiça Eleitoral. O alistamento é condição para exercer o voto."
+  ]
+ ],
+ "019-cap03-direitos-politicos-positivos-e-negat": [
+  [
+   "Qual a diferença entre direitos políticos positivos e negativos?",
+   "Os positivos permitem a participação política, como votar, ser votado, participar de plebiscito e referendo, filiar-se a partido e propor ação popular. Os negativos restringem ou privam essa participação, como as inelegibilidades e a perda ou suspensão dos direitos políticos."
+  ],
+  [
+   "Os direitos políticos podem ser cassados?",
+   "O art. 15 da Constituição veda a cassação de direitos políticos, e a perda ou suspensão só ocorre nos casos previstos nele. Como os direitos políticos negativos limitam direitos fundamentais, eles são interpretados de forma restritiva."
+  ]
+ ],
+ "020-cap04-principios-do-direito-eleitoral": [
+  [
+   "É possível se candidatar sem estar filiado a um partido?",
+   "Não. O post explica que não há candidatura avulsa, pois a filiação partidária é condição de elegibilidade, conforme o art. 14, § 3º, V, da Constituição."
+  ],
+  [
+   "Existem eleições municipais no Distrito Federal?",
+   "Não. O Distrito Federal elege Governador, Vice-Governador, Senadores, Deputados Federais e Deputados Distritais, pois a Constituição veda sua divisão em Municípios, e por isso não há registro de candidatos a Prefeito ou Vereador lá."
+  ]
+ ],
+ "021-cap04-anualidade-cf-art-16": [
+  [
+   "Como funciona a regra de que lei nova não vale para a eleição em curso?",
+   "Segundo o post, a lei que altera o processo eleitoral entra em vigor na data da publicação, mas não se aplica à eleição que ocorra até um ano dessa data. Pelo exemplo do texto, uma lei publicada em 15 de maio de 2026 não vale para eleição realizada até 15 de maio de 2027."
+  ],
+  [
+   "A anualidade vale só para leis ordinárias?",
+   "Não. O post explica que, na ADI 3.685, o STF entendeu que a regra protege o eleitor e limita também a emenda constitucional e a lei complementar, vinculando todos os que legislam."
+  ]
+ ],
+ "022-cap04-sistemas-eleitorais": [
+  [
+   "Qual a diferença entre o sistema majoritário e o proporcional?",
+   "No majoritário vence quem obtém mais votos, ou mais da metade dos votos válidos, e ele vale para cargos como Presidente, Governador, Prefeito e Senador. No proporcional, usado para deputados e vereadores, as cadeiras são distribuídas entre os partidos na proporção dos votos recebidos."
+  ],
+  [
+   "Votos em branco e nulos entram no cálculo da maioria absoluta?",
+   "Não, brancos e nulos não são computados no cálculo da maioria absoluta. Por isso, um candidato com mais de 50% dos votos válidos é eleito no primeiro turno, mesmo que, somando brancos e nulos, não passe de 50% do total de comparecimento."
+  ]
+ ],
+ "023-cap04-coligacao-e-federacao": [
+  [
+   "Em quais eleições os partidos ainda podem fazer coligação?",
+   "Somente nas eleições majoritárias. A EC 97/2017 vedou as coligações nas eleições proporcionais a partir de 2020. A coligação é uma aliança pontual de eleição e se extingue depois dela."
+  ],
+  [
+   "Qual é a principal diferença entre coligação e federação de partidos?",
+   "Na coligação, os partidos mantêm sua identidade e a aliança acaba após a eleição. Na federação, criada pela Lei 14.208/2021, dois ou mais partidos, depois de registrada a federação no TSE, atuam como se fossem uma única agremiação partidária."
+  ]
+ ],
+ "024-cap05-natureza-e-caracteristicas-da-justic": [
+  [
+   "A Justiça Eleitoral tem juízes próprios, de carreira?",
+   "Não. Ela não tem quadro próprio de magistrados: seus membros vêm de outros tribunais e da advocacia. Os juízes dos tribunais eleitorais servem por dois anos, no mínimo, e nunca por mais de dois biênios consecutivos."
+  ],
+  [
+   "O que a Justiça Eleitoral julga?",
+   "Ela é um ramo especializado do Judiciário e julga a matéria eleitoral, que abrange alistamento, partidos, candidaturas, campanhas, votação, apuração, diplomação e crimes eleitorais. Também reúne funções normativa, consultiva, administrativa e jurisdicional."
+  ]
+ ],
+ "025-cap05-os-orgaos-e-a-composicao-cf-arts-118": [
+  [
+   "Quais são os órgãos da Justiça Eleitoral?",
+   "Segundo o art. 118 da Constituição, são o Tribunal Superior Eleitoral, os Tribunais Regionais Eleitorais, os Juízes Eleitorais e as Juntas Eleitorais. Os mesários, que formam as mesas receptoras, não são órgãos do art. 118, mas auxiliares que viabilizam a votação."
+  ],
+  [
+   "Quem compõe a junta eleitoral e quem não pode fazer parte dela?",
+   "A junta é formada por um juiz de direito, que a preside, e por dois ou quatro cidadãos de notória idoneidade. Não podem integrá-la, por exemplo, candidatos e seus parentes até o segundo grau, membros de diretórios de partidos e autoridades e agentes policiais."
+  ]
+ ],
+ "026-cap05-as-funcoes-da-justica-eleitoral": [
+  [
+   "Quais são as funções da Justiça Eleitoral?",
+   "O post lista cinco: normativa, consultiva, administrativa, jurisdicional e poder de polícia. Elas permitem regulamentar, orientar, organizar as eleições, julgar e fiscalizar a propaganda."
+  ],
+  [
+   "As respostas da Justiça Eleitoral a consultas obrigam alguém?",
+   "Não. Segundo o post, a resposta a consulta é dada em tese, não vincula e não cabe reclamação por descumprimento, como indica a Súmula 35 do TSE."
+  ]
+ ],
+ "027-cap05-competencia": [
+  [
+   "O que o TSE julga diretamente, em primeira vez?",
+   "O post lista, entre outras, o registro de partidos, dos diretórios nacionais e de candidatos à Presidência e Vice-Presidência, além de crimes eleitorais de seus próprios juízes e dos juízes dos Tribunais Regionais. Também cabem ao TSE as impugnações à apuração, proclamação e diplomação na eleição presidencial."
+  ],
+  [
+   "Qual é o papel dos Tribunais Regionais Eleitorais nessa divisão de competências?",
+   "Os TREs julgam originariamente, entre outros temas, o registro dos diretórios estaduais e municipais de partidos e o registro de candidatos a Governador, Vice-Governador, membros do Congresso Nacional e Assembleias Legislativas. Também julgam conflitos de jurisdição entre juízes eleitorais do respectivo Estado."
+  ]
+ ],
+ "028-cap05-recursos-e-meios-de-impugnacao": [
+  [
+   "As decisões do TSE admitem recurso?",
+   "Em regra, são irrecorríveis. As exceções são as que contrariarem a Constituição, contra as quais cabe recurso extraordinário ao STF, e as que negarem habeas corpus ou mandado de segurança, contra as quais cabe recurso ordinário ao STF."
+  ],
+  [
+   "Quando uma decisão de TRE pode ser levada ao TSE?",
+   "Só nas hipóteses do art. 121, § 4º, da Constituição, como decisão contra disposição expressa da Constituição ou de lei, divergência entre tribunais eleitorais, inelegibilidade ou diplomas em eleições federais ou estaduais, perda de mandato e negativa de habeas corpus ou mandado de segurança. Cada caso depende dos fatos e do tipo de decisão."
+  ]
+ ],
+ "029-cap05-divisao-geografica-e-a-organizacao-d": [
+  [
+   "Qual a diferença entre zona eleitoral e seção eleitoral?",
+   "A zona eleitoral é a área de jurisdição de um juiz eleitoral, criada ou dividida pelo TRE com aprovação do TSE. A seção é a unidade de votação, com uma mesa receptora, e fica em um local de votação, que é o prédio que abriga uma ou mais seções."
+  ],
+  [
+   "Quem julga a retificação de dados cadastrais e a multa eleitoral: Justiça Eleitoral ou comum?",
+   "Segundo as súmulas do STJ citadas no post, o pedido de retificação de dados cadastrais, como a profissão registrada, é da Justiça comum estadual. Já a ação para anular débito de multa eleitoral é da Justiça Eleitoral."
+  ]
+ ],
+ "030-cap05-ministerio-publico-eleitoral-lc-75-1": [
+  [
+   "O Ministério Público Eleitoral é um órgão da Justiça Eleitoral?",
+   "Não. Conforme o post, ele é o próprio Ministério Público, federal e estadual, atuando junto à Justiça Eleitoral, onde fiscaliza a aplicação da lei, propõe ações eleitorais, recorre e tem a titularidade da ação penal eleitoral."
+  ],
+  [
+   "Um membro do Ministério Público pode impugnar o registro de um candidato se já tiver militado em política?",
+   "Não pode, se nos quatro anos anteriores tiver disputado cargo eletivo, integrado diretório de partido ou exercido atividade político-partidária. A regra busca assegurar a imparcialidade do órgão."
+  ]
+ ],
+ "031-cap06-o-que-e-um-partido-politico": [
+  [
+   "Partido político faz parte da administração pública?",
+   "Não. O post explica que o partido é pessoa jurídica de direito privado e não integra a administração pública, embora exerça função pública de interesse constitucional."
+  ],
+  [
+   "Quais exigências a Constituição faz aos partidos?",
+   "O post cita quatro: caráter nacional, proibição de receber recursos de entidade ou governo estrangeiros, prestação de contas à Justiça Eleitoral e funcionamento parlamentar de acordo com a lei. A criação de partidos é livre, respeitados certos valores."
+  ]
+ ],
+ "032-cap06-como-se-cria-um-partido-duas-etapas": [
+  [
+   "Quais são as duas etapas para criar um partido político?",
+   "A primeira é o registro no cartório de Registro Civil das Pessoas Jurídicas, com no mínimo 101 fundadores, quando o partido adquire personalidade jurídica. A segunda é o registro do estatuto no TSE, para o qual é preciso comprovar caráter nacional por meio de apoiamento de eleitores não filiados."
+  ],
+  [
+   "O que um partido só pode fazer depois de registrar o estatuto no TSE?",
+   "Somente o partido com estatuto registrado no TSE pode participar do processo eleitoral, receber recursos do fundo partidário e ter acesso gratuito ao rádio e à televisão. Só esse registro assegura também a exclusividade do nome, da sigla e dos símbolos."
+  ]
+ ],
+ "033-cap06-autonomia-partidaria-e-seu-limite": [
+  [
+   "O que significa a autonomia dos partidos políticos?",
+   "O art. 17, § 1º, da Constituição assegura aos partidos autonomia para definir sua estrutura interna, organização e funcionamento. Isso inclui a formação de seus órgãos, os critérios de escolha e o regime de coligações nas eleições majoritárias, além de normas de disciplina e fidelidade nos estatutos."
+  ],
+  [
+   "Os partidos podem se coligar para eleições de deputados e vereadores?",
+   "Não. As coligações continuam permitidas nas eleições majoritárias, mas são vedadas nas proporcionais desde as eleições de 2020, por força da EC 97/2017. Os partidos podem, porém, reunir-se em federação registrada no TSE."
+  ]
+ ],
+ "034-cap06-clausula-de-desempenho-barreira": [
+  [
+   "O que é a cláusula de desempenho dos partidos?",
+   "É uma regra do art. 17, § 3º, da Constituição que condiciona o acesso ao fundo partidário e ao rádio e à TV gratuitos a um desempenho mínimo nas eleições para a Câmara. Os partidos precisam cumprir uma das duas exigências, que são alternativas: um percentual mínimo de votos válidos ou um número mínimo de deputados federais eleitos."
+  ],
+  [
+   "A cláusula de desempenho vale igual para todas as eleições?",
+   "Não. A regra permanente, de 3% dos votos válidos ou 15 deputados federais, só vale a partir das eleições de 2030. Até lá há patamares crescentes de transição, por exemplo 2,5% ou 13 deputados para a legislatura iniciada em 2027."
+  ]
+ ],
+ "035-cap06-fidelidade-partidaria-e-perda-de-man": [
+  [
+   "Quem perde o mandato ao sair do partido pelo qual foi eleito?",
+   "Deputados federais, estaduais e distritais e vereadores perdem o mandato ao se desligarem do partido, salvo anuência do partido ou justa causa. Senadores, governadores, prefeitos e presidente, eleitos pelo sistema majoritário, não perdem o mandato por essa razão."
+  ],
+  [
+   "Quais são as hipóteses de justa causa para deixar o partido sem perder o mandato?",
+   "A lei lista como justa causa a mudança substancial ou o desvio reiterado do programa partidário, a grave discriminação política pessoal e a mudança feita na chamada janela partidária, nos trinta dias que antecedem o prazo de filiação exigido. Se houver dúvida, cada caso depende dos fatos."
+  ]
+ ],
+ "036-cap06-prestacao-de-contas-partidarias": [
+  [
+   "Até quando o partido deve enviar o balanço anual à Justiça Eleitoral?",
+   "Segundo o post, o balanço do exercício findo deve ser enviado até 30 de junho do ano seguinte. O do órgão nacional vai ao TSE, o dos estaduais ao TRE e o dos municipais ao juiz eleitoral."
+  ],
+  [
+   "O que acontece se as contas do partido forem desaprovadas?",
+   "De acordo com o post, a desaprovação implica a devolução do valor apontado como irregular, com multa de até 20%, e não impede o partido de participar da eleição. A sanção atinge só a esfera partidária responsável pela irregularidade."
+  ]
+ ],
+ "037-cap06-fundo-partidario": [
+  [
+   "De onde vem o Fundo Partidário e como ele é dividido entre os partidos?",
+   "Ele é formado por recursos públicos e por outras fontes que a lei enumera, como multas e doações. Do total, 5% são entregues em partes iguais aos partidos que atendam aos requisitos constitucionais de acesso, e 95% são distribuídos na proporção dos votos obtidos na última eleição geral para a Câmara dos Deputados."
+  ],
+  [
+   "Para que o partido pode usar o dinheiro do Fundo Partidário?",
+   "Pode usá-lo, entre outras finalidades, na manutenção de sedes e serviços, na propaganda doutrinária e política e nas campanhas. A lei também exige aplicar no mínimo 20% em instituto ou fundação de pesquisa e educação política e no mínimo 5% em programas de participação política das mulheres."
+  ]
+ ],
+ "038-cap06-instrumentos-de-democracia-direta-pl": [
+  [
+   "Qual é a diferença entre plebiscito e referendo?",
+   "O plebiscito consulta o povo antes do ato legislativo ou administrativo, e o referendo o consulta depois, para ratificar ou rejeitar o ato já editado. O post sugere memorizar assim: plebiscito é o \"pré\" e referendo é o \"pós\"."
+  ],
+  [
+   "Como funciona a iniciativa popular?",
+   "Ela consiste na apresentação à Câmara dos Deputados de projeto de lei subscrito por, no mínimo, 1% do eleitorado nacional, distribuído por pelo menos cinco Estados. O post indica ainda um mínimo de 0,3% do eleitorado em cada um desses Estados."
+  ]
+ ],
+ "039-cap06-jurisprudencia-e-normas-essenciais": [
+  [
+   "Quem muda de partido perde o mandato?",
+   "Segundo o post, a perda de mandato por desfiliação partidária não se aplica ao sistema majoritário, conforme a ADI 5.081 do STF e a Súmula 67 do TSE. A fidelidade partidária consta do texto constitucional, no art. 17, § 6º, por força da EC 111/2021."
+  ],
+  [
+   "Quais emendas e leis mudaram as regras de partidos citadas no post?",
+   "O post lista a EC 97/2017 (cláusula de desempenho e fim das coligações proporcionais), a EC 111/2021, a EC 117/2022 (pisos de 5% e 30% para mulheres), a EC 133/2024 (piso de 30% para candidaturas de pretos e pardos) e a Lei 14.208/2021 (federação de partidos). Antes de aplicar rito e prazos, convém consultar a regulamentação vigente."
+  ]
+ ],
+ "040-cap07-alistamento-eleitoral": [
+  [
+   "O que é alistamento eleitoral e ele é o mesmo que votar?",
+   "O alistamento é o ato pelo qual o cidadão se torna eleitor, por meio de qualificação e inscrição. Não se confunde com o voto, pois a pessoa pode estar alistada e ter o voto facultativo."
+  ],
+  [
+   "Uma pessoa analfabeta pode votar e ser candidata?",
+   "Pode se alistar e votar, de forma facultativa, mas é inelegível, ou seja, não pode ser candidata, conforme o art. 14, § 4º, da Constituição."
+  ]
+ ],
+ "041-cap07-transferencia-e-cancelamento-da-insc": [
+  [
+   "Quais são os requisitos para transferir o título de eleitor?",
+   "Segundo o post, o Código Eleitoral exige, ao mesmo tempo, requerimento no prazo legal antes da eleição, pelo menos um ano da inscrição primitiva e residência mínima de três meses no novo domicílio. Para servidores públicos removidos ou transferidos, e seus familiares, os requisitos de um ano e de três meses não se aplicam."
+  ],
+  [
+   "Eleitor com processo de exclusão em andamento pode votar?",
+   "Sim. O post destaca que, durante o processo e até a exclusão, o eleitor pode votar validamente, pois o simples fato de existir procedimento de exclusão não retira o direito de voto."
+  ]
+ ],
+ "042-cap07-domicilio-eleitoral-e-filiacao-parti": [
+  [
+   "O domicílio eleitoral é o mesmo que o endereço de residência?",
+   "Não exatamente: o conceito é mais amplo que o do Código Civil e não exige ânimo definitivo nem residência fixa, bastando um vínculo de moradia. Por isso, o candidato pode ter residência civil em uma cidade e domicílio eleitoral em outra, desde que haja vínculo real com a segunda."
+  ],
+  [
+   "Com quanto tempo de antecedência é preciso ter domicílio e filiação para concorrer?",
+   "O candidato deve ter domicílio eleitoral na circunscrição pelo prazo de seis meses e estar com a filiação deferida pelo partido há pelo menos seis meses da eleição. Em caso de fusão ou incorporação de partidos, vale a data da filiação ao partido de origem."
+  ]
+ ],
+ "043-cap07-convencoes-partidarias": [
+  [
+   "Quando as convenções partidárias devem ocorrer?",
+   "A escolha dos candidatos e a deliberação sobre coligações devem ser feitas de 20 de julho a 5 de agosto do ano da eleição. A ata é lavrada em livro aberto, rubricado pela Justiça Eleitoral, e publicada em 24 horas."
+  ],
+  [
+   "O que são o DRAP e o RRC no registro de candidatura?",
+   "O DRAP é o requerimento do partido ou da coligação, que informa as decisões da convenção, as coligações e o número de candidatos. O RRC é o pedido individual de cada candidato. O indeferimento do DRAP prejudica os candidatos vinculados a ele."
+  ]
+ ],
+ "044-cap07-numero-de-candidatos-e-cota-de-gener": [
+  [
+   "Quantos candidatos um partido pode registrar?",
+   "Pela redação da Lei 14.211/2021, cada partido pode registrar candidatos até 100% do número de lugares a preencher mais um. Os limites antigos de 150% e 200% foram revogados."
+  ],
+  [
+   "O que é a fraude à cota de gênero?",
+   "É o registro de candidaturas femininas fictícias, as chamadas candidaturas laranjas, apenas para atingir o percentual mínimo de 30% por sexo. A Súmula 73 do TSE aponta indícios como votação zerada ou inexpressiva, contas zeradas ou padronizadas e ausência de atos de campanha, e a análise é feita caso a caso."
+  ]
+ ],
+ "045-cap07-o-pedido-de-registro-de-candidatura": [
+  [
+   "Até quando partidos e coligações devem pedir o registro dos candidatos?",
+   "Até as dezenove horas do dia 15 de agosto do ano da eleição. Se o partido não requerer o registro de algum candidato, este pode fazê-lo em 48 horas após a publicação da lista de candidatos pela Justiça Eleitoral."
+  ],
+  [
+   "O que é o Requerimento de Declaração de Elegibilidade (RDE)?",
+   "É um pedido que o pré-candidato ou o partido pode apresentar, a qualquer tempo, quando tiver dúvida razoável sobre sua capacidade eleitoral passiva, para que a Justiça Eleitoral examine antecipadamente se há inelegibilidade. O post o descreve como um mecanismo de segurança jurídica."
+  ]
+ ],
+ "046-cap07-impugnacao-do-registro": [
+  [
+   "Quem pode impugnar o registro de uma candidatura e em quanto tempo?",
+   "Segundo o post, podem impugnar qualquer candidato, partido, coligação ou o Ministério Público, em petição fundamentada, no prazo de cinco dias contados da publicação do pedido."
+  ],
+  [
+   "O cidadão comum pode impugnar um registro?",
+   "Não tem legitimidade para impugnar, mas, conforme o post, pode noticiar a inelegibilidade no mesmo prazo, nos termos da regulamentação do TSE."
+  ]
+ ],
+ "047-cap08-conceitos-basicos": [
+  [
+   "O que é capacidade eleitoral passiva?",
+   "É o direito de ser votado, isto é, de concorrer a cargo eletivo e, se eleito, de exercê-lo. Para tê-la, o cidadão precisa reunir as condições de elegibilidade e não incidir em nenhuma causa de inelegibilidade."
+  ],
+  [
+   "Inelegibilidade é uma punição?",
+   "Em regra, não: o STF, ao julgar a Lei da Ficha Limpa, entendeu que a inelegibilidade é uma condição negativa de elegibilidade, e não uma pena pelo ilícito. Há, porém, casos em que ela surge como efeito da condenação em uma ação eleitoral, e cada situação depende dos fatos."
+  ]
+ ],
+ "048-cap08-as-condicoes-de-elegibilidade-cf-art": [
+  [
+   "Quais são as condições de elegibilidade previstas na Constituição?",
+   "O art. 14, § 3º, exige nacionalidade brasileira, pleno exercício dos direitos políticos, alistamento eleitoral, domicílio eleitoral na circunscrição, filiação partidária e idade mínima. O post informa que domicílio e filiação precisam estar deferidos há seis meses e que não existe candidatura avulsa."
+  ],
+  [
+   "Qual é a idade mínima para cada cargo?",
+   "São 35 anos para Presidente, Vice-Presidente e Senador, 30 para Governador e Vice-Governador, 21 para deputados, Prefeito, Vice-Prefeito e juiz de paz, e 18 para Vereador. O post explica que a data de aferição da idade mudou com a Lei 15.230/2025."
+  ]
+ ],
+ "049-cap08-inelegibilidades-constitucionais": [
+  [
+   "O analfabeto pode votar e ser candidato?",
+   "O analfabeto pode se alistar e votar, sendo o voto facultativo, mas é inelegível e não pode ser candidato. Também são inelegíveis os inalistáveis, como estrangeiros e conscritos durante o serviço militar obrigatório."
+  ],
+  [
+   "Um prefeito reeleito pode disputar um terceiro mandato em outro município?",
+   "Não. O post explica que, depois de reeleito, o chefe do Executivo não pode concorrer a um terceiro mandato consecutivo no mesmo cargo, e a vedação vale também para outro ente da Federação, conforme o STF no Tema 564. A reeleição é contada por cargo, e não por pessoa."
+  ]
+ ],
+ "050-cap08-a-lc-64-1990-e-a-lei-da-ficha-limpa": [
+  [
+   "O que mudou com a Lei da Ficha Limpa em relação à inelegibilidade?",
+   "A LC 135/2010 passou a exigir, para várias hipóteses, decisão transitada em julgado ou proferida por órgão colegiado, e fixou o prazo-padrão de oito anos. Antes, em geral, só havia inelegibilidade após o trânsito em julgado."
+  ],
+  [
+   "A Lei da Ficha Limpa viola a presunção de inocência?",
+   "O STF, em 2012, julgou a lei constitucional e entendeu que ela não ofende a presunção de inocência, pois inelegibilidade é condição negativa de elegibilidade e não sanção penal. A Corte também decidiu que a lei se aplica a fatos anteriores à sua vigência."
+  ]
+ ],
+ "051-cap08-desincompatibilizacao": [
+  [
+   "O que é desincompatibilização?",
+   "É o afastamento do cargo, emprego ou função antes da eleição, em prazo fixado em lei, para evitar o uso da máquina pública em benefício da candidatura. O post a descreve como requisito para a elegibilidade."
+  ],
+  [
+   "Os prazos de afastamento são iguais para todos os cargos?",
+   "Não. Segundo o post, servidores comuns se afastam três meses antes do pleito, enquanto ministros, magistrados, membros do Ministério Público, dirigentes e outros cargos têm prazo de seis meses. Para cargo em comissão, a Súmula 54 do TSE exige exoneração, e não apenas afastamento de fato."
+  ]
+ ],
+ "052-cap08-afericao-suspensao-e-superveniencia": [
+  [
+   "Em que momento se verificam as condições de elegibilidade e as inelegibilidades?",
+   "Elas são aferidas no momento do pedido de registro de candidatura, conforme o art. 26-D da LC 64/1990. As alterações posteriores que afastem a inelegibilidade, como o fim do prazo ou a anulação da decisão, podem ser reconhecidas até a diplomação."
+  ],
+  [
+   "Quem foi condenado por órgão colegiado ainda pode se candidatar?",
+   "O órgão colegiado competente para julgar o recurso pode suspender cautelarmente os efeitos da inelegibilidade, se houver plausibilidade da pretensão recursal e pedido expresso feito na interposição do recurso. Enquanto a suspensão durar, o candidato pode registrar-se e concorrer, mas cada caso depende dos fatos."
+  ]
+ ],
+ "053-cap08-direitos-politicos-perda-e-suspensao": [
+  [
+   "A Constituição permite cassar direitos políticos?",
+   "Não, a cassação é vedada. Só pode haver perda ou suspensão nos casos taxativos do art. 15, como cancelamento da naturalização, incapacidade civil absoluta, condenação criminal transitada em julgado, recusa de cumprir obrigação a todos imposta e improbidade administrativa."
+  ],
+  [
+   "Até quando dura a suspensão dos direitos políticos por condenação criminal?",
+   "Segundo a Súmula 9 do TSE, cessa com o cumprimento ou a extinção da pena, independentemente de reabilitação ou de prova de reparação dos danos. O post alerta que isso não elimina necessariamente a inelegibilidade da alínea e, que pode continuar depois da pena."
+  ]
+ ],
+ "054-cap09-por-que-existem-acoes-afirmativas-na": [
+  [
+   "Por que existem ações afirmativas nas eleições?",
+   "Porque mulheres são maioria do eleitorado, mas sempre foram minoria nas listas de candidatos e nos mandatos, e o mesmo ocorre com pessoas negras, indígenas e com deficiência. As causas apontadas são históricas, econômicas e partidárias, e as ações afirmativas se apoiam na igualdade material."
+  ],
+  [
+   "O Brasil reserva cadeiras para mulheres no Legislativo?",
+   "Não. O modelo brasileiro reserva candidaturas, recursos e, em alguns casos, o valor dos votos, atuando nas condições da disputa e não no resultado. Exemplos são a cota de 30% a 70% por sexo nas candidaturas e o piso de 30% do fundo eleitoral para candidatas."
+  ]
+ ],
+ "055-cap09-a-cota-de-genero-nas-candidaturas": [
+  [
+   "Qual é a regra da cota de gênero nas candidaturas?",
+   "Cada partido ou federação deve preencher o mínimo de 30% e o máximo de 70% das candidaturas para cada sexo. A lei fala em preencher, e não apenas em reservar, de modo que as vagas devem ser ocupadas por candidaturas reais."
+  ],
+  [
+   "A cota de gênero vale só para mulheres?",
+   "O texto da lei é neutro: os limites de 30% e 70% valem para cada sexo. Assim, um partido com muitas mulheres pode ter problema se os homens ficarem abaixo de 30%."
+  ]
+ ],
+ "056-cap09-fraude-a-cota-de-genero": [
+  [
+   "O que é fraude à cota de gênero?",
+   "É o desrespeito ao percentual mínimo de 30% de candidaturas femininas, muitas vezes por candidaturas de fachada, as chamadas candidaturas laranjas. Segundo o post, a Súmula 73 do TSE indica sinais como votação zerada ou inexpressiva, prestação de contas zerada ou padronizada e ausência de atos efetivos de campanha."
+  ],
+  [
+   "O que mudou em novembro de 2026 sobre esse tema?",
+   "Segundo o post, o TSE alterou o entendimento da Súmula 73 para proteger as mulheres eleitas que não participaram da fraude, preservando seus diplomas. O texto recomenda conferir a redação atualizada do enunciado, pois cada caso depende dos fatos."
+  ]
+ ],
+ "057-cap09-dinheiro-e-tempo-de-propaganda-para": [
+  [
+   "Qual é o percentual mínimo de recursos e tempo de propaganda destinado às candidatas?",
+   "A EC 117/2022 fixou que o FEFC, a parcela do fundo partidário para campanhas e o tempo de propaganda gratuita no rádio e na televisão destinados às candidatas devem ser de no mínimo 30%, proporcional ao número de candidatas. Esse percentual é um piso, e não um teto."
+  ],
+  [
+   "Como o STF decidiu sobre o repasse de recursos às campanhas de mulheres?",
+   "Na ADI 5.617, o STF julgou inconstitucionais os limites de 5% e 15% e decidiu que a distribuição dos recursos do Fundo Partidário às candidatas deve acompanhar a proporção das candidaturas de cada sexo, respeitado o piso de 30%. Se um partido registrar 40% de candidatas, por exemplo, a parcela delas deve refletir esse percentual."
+  ]
+ ],
+ "058-cap09-pessoas-negras-recursos-e-peso-do-vo": [
+  [
+   "O que o TSE decidiu em 2020 sobre recursos para candidaturas negras?",
+   "Respondeu a uma consulta dizendo que o Fundo Partidário, o FEFC e o tempo de propaganda gratuita devem ser distribuídos proporcionalmente ao total de candidatos negros de cada partido. O TSE entendia que valeria a partir de 2022, mas a ADPF 738 antecipou a aplicação para 2020."
+  ],
+  [
+   "A EC 133/2024 trouxe alguma regra sobre esse tema?",
+   "Sim. Ela acrescentou o § 9º ao art. 17 da Constituição, que manda aplicar 30% dos recursos do FEFC e do fundo partidário destinados às campanhas em candidaturas de pessoas pretas e pardas. A emenda também previu uma regra de transição para aplicações de eleições anteriores."
+  ]
+ ],
+ "059-cap09-violencia-politica-contra-a-mulher": [
+  [
+   "O que a lei considera violência política contra a mulher?",
+   "Segundo a Lei 14.192/2021, é qualquer ação, conduta ou omissão com a finalidade de impedir, obstaculizar ou restringir os direitos políticos da mulher. Também se equipara a ela qualquer distinção, exclusão ou restrição no exercício desses direitos em razão do sexo."
+  ],
+  [
+   "Existe crime específico para essa violência?",
+   "Sim. O art. 326-B do Código Eleitoral pune assediar, constranger, humilhar, perseguir ou ameaçar candidata ou detentora de mandato, com menosprezo ou discriminação à condição de mulher, cor, raça ou etnia, para dificultar sua campanha ou mandato. A pena é de reclusão de 1 a 4 anos e multa, com aumentos em certos casos; cada caso depende dos fatos."
+  ]
+ ],
+ "060-cap09-pessoas-com-deficiencia-e-outros-gru": [
+  [
+   "A pessoa com deficiência tem direito a uma cota de candidaturas?",
+   "Segundo o post, não há na legislação consultada uma cota de candidaturas para pessoas com deficiência equivalente à cota de gênero. As medidas previstas são de acessibilidade e de incentivo."
+  ],
+  [
+   "Que garantias o Estatuto da Pessoa com Deficiência dá no momento do voto?",
+   "Ele assegura procedimentos, instalações e equipamentos de votação acessíveis, proíbe seções eleitorais exclusivas para pessoas com deficiência e permite que a pessoa seja auxiliada por alguém de sua escolha, quando requerido. Também exige recursos de acessibilidade na propaganda eleitoral obrigatória e nos debates transmitidos pela televisão."
+  ]
+ ],
+ "061-cap09-jurisprudencia-essencial": [
+  [
+   "Que decisão do STF trata dos recursos do Fundo Partidário para candidatas?",
+   "O post cita a ADI 5.617, de março de 2018, que fixou a distribuição proporcional às candidaturas femininas, com piso de 30%, e afastou o teto de 15% e a limitação a três eleições."
+  ],
+  [
+   "Existe regra parecida para candidatos negros?",
+   "Sim. Segundo o post, a Consulta TSE 0600306-47 e a ADPF 738 trataram da distribuição proporcional de recursos e de tempo de propaganda a candidatos negros, com medida cautelar referendada pelo Plenário do STF em outubro de 2020."
+  ]
+ ],
+ "062-cap10-por-que-o-financiamento-e-tema-de-pr": [
+  [
+   "De onde pode vir o dinheiro de uma campanha eleitoral?",
+   "A campanha pode ser custeada por recursos próprios do candidato, dentro do limite do autofinanciamento, por doações de pessoas físicas e por recursos dos partidos, como o Fundo Partidário e o FEFC. O post cita ainda doações de outros partidos e candidatos, a venda de bens e serviços, a promoção de eventos de arrecadação e o financiamento coletivo."
+  ],
+  [
+   "Empresas ainda podem doar para candidatos e partidos?",
+   "Não. O post informa que, até 2014, empresas podiam doar, mas o STF, na ADI 4.650, julgada em 17 de setembro de 2015, declarou inconstitucional esse modelo."
+  ]
+ ],
+ "063-cap10-pessoas-fisicas-e-autofinanciamento": [
+  [
+   "Qual é o limite de doação de uma pessoa física a campanhas?",
+   "O limite é de 10% dos rendimentos brutos auferidos no ano anterior à eleição. No exemplo do post, quem teve R$ 120.000,00 de rendimentos brutos em 2025 pode doar até R$ 12.000,00 em 2026, somando todas as doações."
+  ],
+  [
+   "Quem paga a multa por doação acima do limite?",
+   "A multa, de até 100% da quantia em excesso, é do doador, não do candidato. O candidato que recebe valor acima do limite deve devolver o excedente, sob pena de desaprovação das contas."
+  ]
+ ],
+ "064-cap10-gastos-eleitorais-e-limites": [
+  [
+   "O que conta como gasto eleitoral?",
+   "O art. 26 enumera os gastos que podem ser pagos com recursos da campanha, como material impresso, propaganda e impulsionamento na internet, aluguel de locais, transporte, comitês, pessoal, carros de som, programas de rádio e TV, pesquisas e sites. Honorários de advogados e contadores da campanha são gastos eleitorais, mas ficam fora do limite de gastos."
+  ],
+  [
+   "O que acontece se o candidato gastar acima do limite?",
+   "O candidato paga multa de 100% da quantia excedente, sem prejuízo da apuração de abuso do poder econômico. Se o excesso for grave a ponto de afetar a igualdade da disputa, pode haver AIJE, com cassação e inelegibilidade, conforme as circunstâncias do caso."
+  ]
+ ],
+ "065-cap10-fundos-publicos": [
+  [
+   "Qual é a diferença entre o Fundo Partidário e o FEFC?",
+   "O Fundo Partidário é formado por dotações orçamentárias e outras fontes e distribuído aos partidos que cumprem os requisitos constitucionais, podendo parte dele ser usada em campanhas. O FEFC é um fundo só de campanha, abastecido pela União e distribuído pelo TSE aos partidos."
+  ],
+  [
+   "Há percentual mínimo de recursos reservado para candidatas e para pessoas pretas e pardas?",
+   "Sim. A Constituição prevê no mínimo 30% do FEFC, da parcela do fundo partidário para campanhas e do tempo de propaganda gratuita para candidatas, e 30% dos recursos desses fundos para candidaturas de pessoas pretas e pardas. O descumprimento pode levar à desaprovação das contas, conforme o caso."
+  ]
+ ],
+ "066-cap10-requisitos-para-arrecadar-e-gastar-e": [
+  [
+   "O que o candidato precisa ter para arrecadar e gastar na campanha?",
+   "Segundo o post, é preciso ter pedido de registro da candidatura, inscrição no CNPJ, conta bancária específica para a campanha e emissão de recibos eleitorais para as doações."
+  ],
+  [
+   "Quais são os prazos para prestar contas depois da eleição?",
+   "De acordo com o post, a prestação final é até o 30º dia após a eleição no primeiro turno e até o 20º dia após o segundo turno para quem o disputou. O atraso impede a diplomação dos eleitos enquanto perdurar."
+  ]
+ ],
+ "067-cap10-captacao-ou-gastos-ilicitos-de-recur": [
+  [
+   "O que é a ação do art. 30-A da Lei 9.504/1997 e quem pode propô-la?",
+   "É a representação à Justiça Eleitoral, feita em até 15 dias da diplomação, para investigar condutas contrárias às regras de arrecadação e gastos de recursos. A lei cita o partido e a coligação, mas, na prática, o Ministério Público Eleitoral e o candidato também são admitidos."
+  ],
+  [
+   "Qualquer irregularidade na contabilidade da campanha pode levar à cassação do diploma?",
+   "Não. A jurisprudência do TSE exige ilicitude relevante e a análise da gravidade da conduta no contexto da campanha, de modo que pequenas falhas de contabilidade não cassam. Comprovados a captação ou os gastos ilícitos, o diploma é negado ou cassado, e a condenação por decisão colegiada gera inelegibilidade de 8 anos."
+  ]
+ ],
+ "068-cap10-representacao-por-doacao-acima-do-li": [
+  [
+   "Como a Justiça Eleitoral descobre uma doação acima do limite?",
+   "A Receita Federal cruza os valores doados com os rendimentos da pessoa física e, se houver indício de excesso, comunica o Ministério Público Eleitoral. O MPE pode então apresentar representação para aplicar a multa e outras sanções cabíveis."
+  ],
+  [
+   "Quais podem ser as consequências para o doador?",
+   "O post cita multa de até 100% do excesso e, em caso de doação ilegal reconhecida por decisão colegiada ou transitada em julgado, inelegibilidade de 8 anos contada da decisão. Cada caso depende dos fatos e da prova produzida."
+  ]
+ ],
+ "069-cap11-conceitos-propaganda-eleitoral-parti": [
+  [
+   "Qual a diferença entre propaganda eleitoral, partidária e institucional?",
+   "A eleitoral busca votos para candidatos e só é permitida após 15 de agosto do ano da eleição. A partidária divulga o programa e as ideias do partido, e a institucional divulga atos e serviços do governo, sendo vedada, em regra, nos três meses antes da eleição."
+  ],
+  [
+   "O que caracteriza a propaganda eleitoral?",
+   "O elemento central é a finalidade eleitoral, identificada principalmente pelo pedido explícito de voto ou pela veiculação em meio ou local proibido. Partidos, coligações e candidatos respondem pelos excessos, mas a representação contra o beneficiário exige prova de autoria ou de prévio conhecimento."
+  ]
+ ],
+ "070-cap11-onde-bens-publicos-de-uso-comum-e-pa": [
+  [
+   "Posso colocar propaganda eleitoral em poste, ponte ou parada de ônibus?",
+   "Não. A lei veda propaganda de qualquer natureza em bens públicos ou de uso comum, como postes, viadutos, passarelas, pontes e paradas de ônibus. A sanção é a restauração do bem e, se isso não for feito no prazo, multa de R$ 2.000,00 a R$ 8.000,00."
+  ],
+  [
+   "Uma faixa de campanha em loja ou igreja é permitida?",
+   "Em geral não, porque para fins eleitorais bens de uso comum incluem locais de propriedade privada a que a população em geral tem acesso, como lojas, templos, clubes e estádios. Já a propaganda em bem particular que não seja de uso comum deve ser espontânea e gratuita."
+  ]
+ ],
+ "071-cap11-como-meios-proibidos-e-permitidos-ar": [
+  [
+   "Preciso de licença da polícia para fazer um ato de propaganda?",
+   "Segundo o post, não: basta comunicar à autoridade policial, com 24 horas de antecedência, o local e o horário. A polícia deve garantir o ato e o tráfego."
+  ],
+  [
+   "O que é permitido no dia da eleição?",
+   "O post diz que só é lícita a manifestação individual e silenciosa da preferência do eleitor, por bandeiras, broches, dísticos e adesivos. Uso de alto-falantes, comício, carreata e boca de urna são crimes nesse dia."
+  ]
+ ],
+ "072-cap11-radio-televisao-e-imprensa": [
+  [
+   "O que as emissoras de rádio e TV não podem fazer depois do prazo das convenções?",
+   "Na programação normal e no noticiário, não podem, por exemplo, usar trucagem ou montagem que degrade ou ridicularize candidato, veicular propaganda ou opinião favorável ou contrária a candidato ou dar tratamento privilegiado. A multa vai de R$ 20.000,00 a R$ 100.000,00, dobrada na reincidência."
+  ],
+  [
+   "Os jornais e revistas podem publicar anúncios de candidatos?",
+   "Sim, mas com limites: até a antevéspera da eleição, a imprensa escrita pode divulgar até 10 anúncios por veículo, em datas diversas, para cada candidato. O tamanho máximo é de 1/8 de página de jornal padrão e 1/4 de página de revista ou tabloide."
+  ]
+ ],
+ "073-cap11-internet-impulsionamento-e-inteligen": [
+  [
+   "A partir de quando é permitida a propaganda eleitoral na internet?",
+   "Após 15 de agosto. Entre as formas permitidas estão o sítio do candidato, partido ou coligação comunicado à Justiça Eleitoral, mensagens eletrônicas a endereços cadastrados gratuitamente e redes sociais com conteúdo gerado por candidatos, partidos ou pessoas que não contratem impulsionamento."
+  ],
+  [
+   "Pode haver propaganda paga na internet?",
+   "Em regra, não. A exceção é o impulsionamento identificado de forma inequívoca e contratado exclusivamente por partidos, coligações, candidatos e seus representantes, diretamente com provedor com sede e foro no País."
+  ]
+ ],
+ "074-cap11-direito-de-resposta-art-58": [
+  [
+   "Quando uma pessoa tem direito de resposta na campanha?",
+   "A partir da escolha em convenção, candidato, partido ou coligação atingidos por afirmação caluniosa, difamatória, injuriosa ou sabidamente inverídica, em qualquer veículo de comunicação social, têm direito de resposta. Ela é um direito de réplica, distinto da indenização civil e da ação penal."
+  ],
+  [
+   "Qual o prazo para pedir o direito de resposta?",
+   "Depende do veículo: 24 horas no horário eleitoral gratuito, 48 horas na programação normal de rádio e TV e 72 horas na imprensa escrita. Na internet, o pedido pode ser feito enquanto o conteúdo estiver no ar ou em 72 horas após sua retirada."
+  ]
+ ],
+ "075-cap11-poder-de-policia-e-processamento-das": [
+  [
+   "O juiz eleitoral pode aplicar multa por propaganda irregular por conta própria?",
+   "Não. O juiz, no exercício do poder de polícia, pode determinar a retirada da propaganda ilícita, mas a multa depende de representação de partido, coligação, candidato ou Ministério Público."
+  ],
+  [
+   "Como funciona, em resumo, o prazo de uma representação por propaganda irregular?",
+   "O representado é notificado para defesa em 48 horas, a decisão é publicada em 24 horas e o recurso deve ser feito em 24 horas, com julgamento pelo tribunal em 48 horas. Cada caso depende dos fatos."
+  ]
+ ],
+ "076-cap12-por-que-um-capitulo-sobre-o-direito": [
+  [
+   "Que problemas as campanhas nas redes trouxeram ao Direito Eleitoral?",
+   "O post cita desinformação, perfis falsos e anonimato, disparo em massa e uso de robôs, conteúdo sintético criado por inteligência artificial, uso de dados pessoais para microdirecionamento e violência política contra candidatas e candidatos."
+  ],
+  [
+   "O direito eleitoral pode restringir livremente o que se publica na internet?",
+   "Não. Segundo o post, ele parte da liberdade de expressão e da vedação à censura prévia, e a medida é a proporcionalidade: a intervenção mínima necessária para proteger a igualdade de chances, a informação do eleitor e a integridade do processo."
+  ]
+ ],
+ "077-cap12-propaganda-eleitoral-na-internet-as": [
+  [
+   "A partir de quando e de que formas é permitida a propaganda eleitoral na internet?",
+   "Ela é permitida após 15 de agosto do ano da eleição. As formas admitidas incluem sítio do candidato, partido ou coligação, mensagem eletrônica para endereços cadastrados gratuitamente e blogs e redes sociais com conteúdo gerado ou editado por candidatos, partidos, coligações ou qualquer pessoa natural, desde que sem impulsionamento contratado por quem não pode."
+  ],
+  [
+   "O que é proibido na propaganda eleitoral na internet?",
+   "É vedado falsear identidade, usar ferramentas não oferecidas pelo provedor para alterar a repercussão da propaganda, como robôs, e fazer propaganda paga, exceto o impulsionamento. Também é vedada a propaganda em sítios de pessoas jurídicas e sítios oficiais, e o anonimato durante a campanha."
+  ]
+ ],
+ "078-cap12-impulsionamento-de-conteudo": [
+  [
+   "O que é impulsionamento de conteúdo?",
+   "É a contratação, junto ao provedor de aplicação, de divulgação paga de conteúdo para ampliar o alcance. É a única forma de propaganda paga na internet permitida e é considerado gasto eleitoral, que deve ser declarado na prestação de contas."
+  ],
+  [
+   "Um eleitor comum pode pagar para impulsionar posts em favor de um candidato?",
+   "Não. A pessoa natural não pode contratar impulsionamento para fazer campanha por candidato, mas pode compartilhar e postar livremente. A contratação é restrita a partidos, coligações, candidatos e seus representantes."
+  ]
+ ],
+ "079-cap12-anonimato-perfis-falsos-e-disparo-em": [
+  [
+   "Por que o anonimato é proibido na propaganda pela internet?",
+   "Porque impede a responsabilização e o exercício do direito de resposta. A livre manifestação é garantida, mas quem se manifesta deve ser identificável, e a Justiça Eleitoral pode mandar retirar publicações com agressões ou ataques a candidatos a pedido do ofendido."
+  ],
+  [
+   "Pode-se enviar mensagens de campanha em massa por aplicativo?",
+   "A propaganda por mensagem eletrônica só pode ser enviada a endereços cadastrados gratuitamente, com meio de descadastramento atendido em 48 horas, e a compra de listas é proibida. O disparo em massa com ferramentas automatizadas ou bases de origem ilícita afronta as regras da lei e costuma ser examinado como possível abuso de poder, conforme a gravidade do caso."
+  ]
+ ],
+ "080-cap12-desinformacao-honra-e-direito-de-res": [
+  [
+   "Divulgar uma notícia falsa na campanha sempre é crime?",
+   "O crime do art. 323 do Código Eleitoral exige que o agente saiba que o fato é inverídico, que se trate de fato e não de opinião, que ele possa influenciar o eleitorado e que ocorra em propaganda ou período de campanha. Se for cometido pela internet ou rede social, a pena aumenta."
+  ],
+  [
+   "Por quanto tempo se pode pedir direito de resposta contra conteúdo na internet?",
+   "O pedido pode ser feito enquanto o conteúdo estiver no ar e em até 72 horas após a retirada. A resposta deve ser divulgada em até 48 horas da decisão, por tempo não inferior ao dobro do que a ofensa esteve disponível, às custas do ofensor."
+  ]
+ ],
+ "081-cap12-inteligencia-artificial-conteudo-sin": [
+  [
+   "Como a propaganda eleitoral deve tratar conteúdo feito com inteligência artificial?",
+   "Segundo o post, toda propaganda que use imagem, voz ou outro conteúdo manipulado por IA deve informar isso de forma explícita e acessível. O deepfake e o conteúdo manipulado para difundir fatos notoriamente inverídicos continuam vedados."
+  ],
+  [
+   "Existe período em que conteúdo sintético novo não pode ser divulgado?",
+   "Sim. O post informa que a publicação, a republicação e o impulsionamento pago de conteúdo sintético novo que modifique imagem, voz ou manifestação de candidato ou pessoa pública são vedados desde 72 horas antes da votação até 24 horas depois, mesmo se rotulados."
+  ]
+ ],
+ "082-cap12-responsabilidade-das-plataformas-o-r": [
+  [
+   "As plataformas respondem por conteúdo postado por terceiros?",
+   "Pelo Marco Civil da Internet, o provedor de aplicação só respondia civilmente se, após ordem judicial específica, não tornasse o conteúdo indisponível. Em 26 de junho de 2025, o STF considerou o art. 19 parcial e progressivamente inconstitucional, ampliando os casos em que as plataformas podem responder sem ordem judicial prévia."
+  ],
+  [
+   "Como a Lei 9.504/1997 trata a responsabilidade dos provedores na propaganda eleitoral?",
+   "Ela tem regime próprio: provedores que vendem impulsionamento respondem após ordem judicial específica, e o provedor de conteúdo responde se, após a ordem, não retirar a propaganda irregular. Quanto à decisão do STF, o post lembra que a tese literal deve ser verificada no acórdão antes de uso em peça."
+  ]
+ ],
+ "083-cap12-protecao-de-dados-pessoais-e-campanh": [
+  [
+   "A LGPD vale para campanhas eleitorais?",
+   "Sim. A LGPD se aplica a qualquer tratamento de dados pessoais, inclusive no meio digital, e na campanha ela se soma às regras eleitorais. Não existe uma base legal \"eleitoral\" autônoma na lei."
+  ],
+  [
+   "Por que a opinião política recebe atenção especial na proteção de dados?",
+   "Porque é dado pessoal sensível, e seu tratamento exige base legal restrita, em regra consentimento específico e destacado. O titular tem direitos como confirmar o tratamento, acessar, corrigir e eliminar seus dados."
+  ]
+ ],
+ "084-cap12-violencia-politica-de-genero-no-ambi": [
+  [
+   "Que mudanças a Lei 14.192/2021 trouxe contra a violência política de gênero?",
+   "Ela criou o crime do art. 326-B do Código Eleitoral, vedou propaganda que deprecie a condição de mulher (art. 243, X) e aumentou a pena de calúnia, difamação e injúria com discriminação ou cometidas na internet (art. 327). Também exige que os estatutos partidários tenham normas de prevenção e combate a essa violência."
+  ],
+  [
+   "A pena do crime de violência política contra a mulher pode aumentar?",
+   "Sim. A pena de reclusão de um a quatro anos e multa é aumentada em um terço se a vítima for gestante, maior de 60 anos ou pessoa com deficiência. Cada caso depende dos fatos."
+  ]
+ ],
+ "085-cap12-competencia-e-processo": [
+  [
+   "Quem julga as representações por propaganda irregular na internet?",
+   "Elas correm perante os juízes auxiliares, no TRE e no TSE, ou perante o juiz eleitoral, conforme o cargo, no rito de 48 horas para defesa, decisão em 24 horas e recurso em 24 horas."
+  ],
+  [
+   "Por que é importante preservar o conteúdo digital quando se denuncia uma ofensa na internet?",
+   "Porque a preservação é elemento crucial da prova digital, a chamada cadeia de custódia, que consiste em registrar, preservar e provar a autenticidade do conteúdo, com ata notarial ou captura certificada."
+  ]
+ ],
+ "086-cap13-visao-do-capitulo-e-atos-preparatori": [
+  [
+   "Quantos eleitores uma seção eleitoral pode ter?",
+   "Segundo o post, no máximo 400 eleitores nas capitais e 300 nas demais localidades, e no mínimo 50. O TRE pode autorizar exceções justificadas."
+  ],
+  [
+   "Quem não pode integrar a mesa receptora de votos?",
+   "O post lista, entre outros, candidatos e seus parentes até o 2º grau, o cônjuge, membros de diretórios partidários com função executiva, autoridades e agentes policiais, ocupantes de cargos de confiança do Poder Executivo e quem pertence ao serviço eleitoral."
+  ]
+ ],
+ "087-cap13-policia-dos-trabalhos-e-a-prisao-no": [
+  [
+   "Um eleitor pode ser preso perto da eleição?",
+   "Entre 5 dias antes e 48 horas depois do encerramento da eleição, nenhuma autoridade pode prender ou deter qualquer eleitor, salvo em flagrante delito, em caso de sentença criminal condenatória por crime inafiançável ou por desrespeito a salvo-conduto. Mesários e fiscais de partido, no exercício das funções, só podem ser presos em flagrante."
+  ],
+  [
+   "Em que horário ocorre a votação e quem tem preferência para votar?",
+   "O recebimento dos votos começa às 8 horas e termina às 17 horas, e quem está na fila às 17h recebe senha e vota. Têm preferência os candidatos e eleitores presentes, o juiz eleitoral e seus auxiliares, os idosos, os enfermos e as gestantes."
+  ]
+ ],
+ "088-cap13-apuracao-proclamacao-e-diplomacao": [
+  [
+   "Quem apura cada eleição e em quanto tempo?",
+   "Os TREs apuram as eleições de Governador, Senador e deputados, e o TSE apura a de Presidente e Vice. A apuração começa no dia seguinte à eleição e, salvo motivo justificado, deve terminar em 10 dias, prazo que pode ser prorrogado em até 5 dias mediante justificativa ao TRE."
+  ],
+  [
+   "Quem proclama os eleitos e entrega o diploma?",
+   "Nas eleições municipais, a junta eleitoral proclama e diploma Prefeito, Vice e Vereadores. Nas eleições gerais, o TRE faz isso, e a eleição presidencial é proclamada e diplomada pelo TSE."
+  ]
+ ],
+ "089-cap13-nulidade-e-anulabilidade-da-votacao": [
+  [
+   "Qual a diferença entre votação nula e votação anulável?",
+   "A nulidade (art. 220 do Código Eleitoral) é vício grave e insanável, que não pode ser suprido nem por consenso das partes e pode ser conhecido de ofício. A anulabilidade (arts. 221 e 222) é vício relativo, que depende de alegação e prova, como ata, protesto ou impugnação."
+  ],
+  [
+   "Quais situações tornam a votação nula?",
+   "O art. 220 cita mesa receptora ilegalmente constituída ou não nomeada, folhas de votação falsas, votação em dia, hora ou local diferentes dos designados ou encerrada antes das 17 horas, e preterição de formalidade essencial do sigilo do voto."
+  ]
+ ],
+ "090-cap13-captacao-ilicita-de-sufragio-lei-9-5": [
+  [
+   "O que é captação ilícita de sufrágio?",
+   "É o fato de o candidato doar, oferecer, prometer ou entregar ao eleitor bem ou vantagem pessoal, como dinheiro, emprego ou favor, com o fim de obter seu voto, do registro da candidatura até o dia da eleição. Basta a oferta ou a promessa, e não é preciso pedido explícito de votos."
+  ],
+  [
+   "Quais são as consequências da captação ilícita de sufrágio?",
+   "Há multa e cassação do registro ou do diploma, além de inelegibilidade de oito anos se a condenação for transitada em julgado ou colegiada. O mesmo fato pode ainda gerar condenação penal por corrupção eleitoral, e cada caso depende dos fatos."
+  ]
+ ],
+ "091-cap13-condutas-vedadas-a-agentes-publicos": [
+  [
+   "Para que servem as condutas vedadas a agentes públicos?",
+   "Segundo o post, protegem a igualdade de oportunidades entre candidatos, impedindo que a máquina pública seja usada como instrumento de campanha."
+  ],
+  [
+   "Quem responde por conduta vedada?",
+   "Em regra, o agente público, definido de forma ampla como quem exerce, ainda que transitoriamente ou sem remuneração, mandato, cargo, emprego ou função na administração. O post acrescenta que o beneficiário também responde, sendo candidato ou não."
+  ]
+ ],
+ "092-cap13-abuso-de-poder-lc-64-1990-art-22": [
+  [
+   "O que a investigação judicial eleitoral (AIJE) apura?",
+   "Ela apura o uso indevido, desvio ou abuso do poder econômico ou do poder de autoridade, ou a utilização indevida de veículos ou meios de comunicação social, em benefício de candidato ou partido. Podem propô-la partido, coligação, candidato ou Ministério Público Eleitoral, mas o eleitor não tem legitimidade."
+  ],
+  [
+   "É preciso provar que o abuso mudaria o resultado da eleição?",
+   "Não. Desde a LC 135/2010, não se considera a potencialidade de o fato alterar o resultado, mas apenas a gravidade das circunstâncias que caracterizam o ato abusivo. Cada caso depende dos fatos."
+  ]
+ ],
+ "093-cap13-o-art-30-a-e-a-gravidade-como-fio-co": [
+  [
+   "O que têm em comum os ilícitos dos arts. 41-A, 73, 22 e 30-A?",
+   "Eles compartilham o rito do art. 22 da LC 64/1990 e a sanção de cassação. Diferem pelo objeto, pelo sujeito, pelo período e pelo critério de configuração."
+  ],
+  [
+   "O que trata o art. 30-A e qual é seu prazo?",
+   "O art. 30-A trata da captação ou gasto ilícito de recursos, com prazo de 15 dias da diplomação. Pode levar à cassação do diploma e à inelegibilidade de 8 anos, conforme o post."
+  ]
+ ],
+ "094-cap14-por-que-estudar-a-urna-em-direito-el": [
+  [
+   "Por que a urna eletrônica interessa ao Direito Eleitoral?",
+   "Ela é ao mesmo tempo um equipamento e uma instituição jurídica, no ponto em que se encontram o sigilo do voto, a lisura do processo eleitoral e a publicidade e fiscalização. Os mecanismos de auditoria existem para que o voto seja contado como foi dado sem revelar em quem o eleitor votou."
+  ],
+  [
+   "O voto eletrônico tem base em lei ou só em resolução?",
+   "Segundo o post, o voto eletrônico não é criação de resolução e tem base em lei, com destaque para o art. 59 e seguintes da Lei 9.504/1997 e os crimes dos arts. 72 e 87. O tema também envolve a jurisprudência, como a ADI 5889."
+  ]
+ ],
+ "095-cap14-o-ciclo-do-voto-eletronico-passo-a-p": [
+  [
+   "O que é o boletim de urna?",
+   "É um documento emitido pela urna no encerramento da votação, com a contagem dos votos daquela seção, impresso e afixado para conhecimento público e fiscalização. A urna também gera um arquivo digital assinado, transmitido para a totalização."
+  ],
+  [
+   "Como se garante que os programas da urna não foram alterados?",
+   "Os programas recebem assinatura digital e geram um resumo digital, o chamado hash, que identifica o conjunto de arquivos. Qualquer alteração posterior faria o resumo divergir do registrado, e a divergência poderia ser detectada por quem fiscaliza."
+  ]
+ ],
+ "096-cap14-identificacao-do-eleitor-e-biometria": [
+  [
+   "A biometria registra em quem o eleitor votou?",
+   "Não. O post explica que a biometria é uma camada de identificação: confirma que quem se apresenta é o titular do título, mas não registra o voto, que fica sem o nome do eleitor."
+  ],
+  [
+   "O que é o Teste Público de Segurança?",
+   "É um evento aberto promovido pelo TSE em anos sem eleição, no qual especialistas inscritos propõem planos de ataque ao sistema de votação para tentar encontrar falhas. O post informa que ele se baseia em resoluções do TSE, e não em lei."
+  ]
+ ],
+ "097-cap14-o-voto-impresso-lei-stf-e-congresso": [
+  [
+   "Por que o STF derrubou o voto impresso previsto na lei?",
+   "O art. 59-A da Lei 9.504/1997 previa que a urna imprimisse o registro de cada voto. Na ADI 5889, o STF o declarou inconstitucional, entendendo que a impressão coloca em risco o sigilo e a liberdade do voto."
+  ],
+  [
+   "O que aconteceu com a proposta de emenda constitucional sobre o voto impresso?",
+   "A PEC 135/2019 pretendia tornar obrigatório o voto impresso. Em 10 de agosto de 2021, ela recebeu 229 votos favoráveis na Câmara, sem alcançar os 308 necessários, e foi arquivada, sem julgamento de mérito pelo STF."
+  ]
+ ],
+ "098-cap14-responsabilizacao-por-ataques-ao-sis": [
+  [
+   "Que condutas o art. 72 da Lei 9.504/1997 pune?",
+   "Pune com reclusão de cinco a dez anos, por exemplo, acessar o sistema de dados do serviço eleitoral para alterar a apuração, introduzir programa capaz de alterar ou destruir dados e causar dano físico ao equipamento de votação. São crimes de ação pública incondicionada."
+  ],
+  [
+   "Existe crime específico no Código Penal para divulgar desinformação sobre a urna?",
+   "Segundo o post, não. O art. 359-O, que previa a comunicação enganosa em massa, foi vetado. Já o art. 359-N pune quem impede ou perturba a eleição mediante violação indevida dos mecanismos de segurança do sistema eletrônico, com reclusão de 3 a 6 anos e multa."
+  ]
+ ],
+ "099-cap14-cadeia-de-custodia-e-nulidades-da-vo": [
+  [
+   "O que é cadeia de custódia no contexto eleitoral?",
+   "É o conjunto de registros e procedimentos que documenta, sem lacuna, o caminho de um equipamento, arquivo ou prova, da origem ao uso final. Aplica-se a mídias e arquivos de carga, urnas e lacres, atas e boletins de urna e logs do sistema."
+  ],
+  [
+   "Mera suspeita de fraude na urna basta para anular a votação?",
+   "Não. Quem alega fraude ou falha deve apontar fato concreto e, em regra, produzir ou pedir prova, como laudo ou perícia. O juiz verifica se o problema foi registrado em ata ou protesto no momento oportuno, se há prova do vício e se ele atingiu o resultado ou o sigilo."
+  ]
+ ],
+ "100-cap14-fiscalizacao-publicidade-e-dados-con": [
+  [
+   "O voto de cada eleitor pode ser rastreado se o boletim de urna é público?",
+   "Não. O post explica que o sistema precisa ser fiscalizável sem expor o eleitor: o boletim de urna é público, mas o voto individual não é rastreável."
+  ],
+  [
+   "O voto impresso foi adotado no Brasil?",
+   "Segundo o post, o STF declarou inconstitucional o art. 59-A da Lei 9.504/1997, que previa a impressão do registro do voto, e a PEC 135/2019, do voto impresso obrigatório, foi rejeitada na Câmara em 10/08/2021 e arquivada."
+  ]
+ ],
+ "101-cap15-vocabulario-o-que-cada-expressao-sig": [
+  [
+   "O que é eleição suplementar?",
+   "Segundo o post, é a eleição realizada fora do calendário ordinário para preencher cargo vago ou repetir eleição anulada. É uma expressão genérica usada pelo TSE e pelos TREs."
+  ],
+  [
+   "Qual a diferença entre eleição direta e indireta?",
+   "Na direta, os eleitores votam; na indireta, o voto é de um colégio restrito, como o Legislativo, conforme o post."
+  ]
+ ],
+ "102-cap15-o-fundamento-por-que-existe-eleicao": [
+  [
+   "Por que se faz nova eleição quando o diploma de um eleito no Executivo é cassado?",
+   "Porque o sistema majoritário parte da premissa de que quem ocupa o Executivo foi escolhido pela maioria dos votos válidos. Se o diploma é cassado ou o registro indeferido, deixar o segundo colocado assumir entregaria o cargo a alguém que não teve a maioria, e por isso se pede nova manifestação do eleitorado."
+  ],
+  [
+   "Quando a nulidade de votos obriga a realizar nova eleição?",
+   "Pelo art. 224 do Código Eleitoral, se a nulidade atingir mais da metade dos votos do país nas eleições presidenciais, do Estado nas federais e estaduais ou do município nas municipais, as demais votações ficam prejudicadas. O Tribunal marca então nova eleição em 20 a 40 dias."
+  ]
+ ],
+ "103-cap15-a-adi-5525-stf-2018": [
+  [
+   "O que o STF decidiu na ADI 5525 sobre o art. 224 do Código Eleitoral?",
+   "Julgou parcialmente procedente o pedido: declarou inconstitucional a expressão \"após o trânsito em julgado\" do § 3º e manteve como válida a hipótese de indeferimento do registro como causa de nova eleição. O acórdão é de 8 de março de 2018."
+  ],
+  [
+   "Por que Presidente e Senador ficaram fora da regra de eleição indireta do § 4º?",
+   "Porque a Constituição já regula expressamente como preencher essas vagas. O STF deu interpretação conforme para afastar o § 4º das vacâncias de Presidente, Vice-Presidente e Senador."
+  ]
+ ],
+ "104-cap15-eleicao-direta-ou-indireta-criterio": [
+  [
+   "Quando a nova eleição é direta e quando é indireta?",
+   "Pelo art. 224, § 4º, do Código Eleitoral, se a vacância ocorre mais de seis meses antes do fim do mandato, a nova eleição é direta, com voto do eleitorado. Se ocorre menos de seis meses antes, é indireta, por colégio definido em lei, em regra o Legislativo local."
+  ],
+  [
+   "Os prazos da eleição para Presidente e Senador são os mesmos?",
+   "Não, e o post alerta para a confusão. Para Presidente e Vice, a vacância nos dois últimos anos leva a eleição indireta pelo Congresso, e antes disso a direta; para Senador sem suplente, só há eleição se faltarem mais de 15 meses para o fim do mandato."
+  ]
+ ],
+ "105-cap15-quem-concorre-na-nova-eleicao": [
+  [
+   "Quem pode se candidatar em uma nova eleição?",
+   "Em regra, todos que preencham as condições de elegibilidade e não incidam em inelegibilidade. Há uma restrição lógica: quem deu causa à nulidade ou à cassação não pode se beneficiar da nova eleição."
+  ],
+  [
+   "O candidato cassado por captação ilícita de sufrágio pode concorrer na eleição suplementar?",
+   "Em princípio não, porque fica inelegível e, por isso, não pode registrar candidatura. A situação do vice depende do caso, pois é preciso verificar sua participação no ilícito e sua inelegibilidade pessoal."
+  ]
+ ],
+ "106-cap15-calendario-e-regras-da-suplementar": [
+  [
+   "Quem marca a data de uma eleição suplementar?",
+   "Segundo o post, o TRE ou o juiz eleitoral, conforme o caso, marca a data, e o TSE edita um calendário anual de datas possíveis. As suplementares são feitas aos domingos, em datas fixas, para reduzir custo e transtorno."
+  ],
+  [
+   "Quem paga e quem vota em uma suplementar?",
+   "O post informa que a eleição corre a expensas da Justiça Eleitoral e que votam os eleitores do município ou do ente em que ela ocorre, com as ressalvas da resolução. Cada eleição tem calendário próprio publicado pelo TRE."
+  ]
+ ],
+ "107-cap15-majoritario-e-proporcional-o-que-mud": [
+  [
+   "A cassação de um eleito leva a nova eleição em qualquer sistema?",
+   "Não. Na eleição majoritária, a cassação, o indeferimento ou a perda de mandato levam a nova eleição, nos termos do art. 224, § 3º. Na proporcional não há nova eleição por esse fundamento: recalcula-se o resultado, e o mandato vai para outro candidato ou suplente."
+  ],
+  [
+   "Qual a regra para vaga de Governador ou Prefeito por causa eleitoral?",
+   "Pelo esquema do post, se a vacância ocorrer com mais de 6 meses de mandato, a eleição é direta, às expensas da Justiça Eleitoral. Se ocorrer com menos de 6 meses, a eleição é indireta."
+  ]
+ ],
+ "108-cap15-decisoes-essenciais": [
+  [
+   "Qual foi o resultado da ADI 5525 em resumo?",
+   "O STF, em acórdão de 8/3/2018, declarou inconstitucional \"após o trânsito em julgado\" do § 3º do art. 224. Deu também interpretação conforme ao § 4º para afastá-lo das vacâncias de Presidente, Vice-Presidente e Senador, e manteve a validade de o indeferimento do registro ser causa de nova eleição."
+  ],
+  [
+   "Como o TSE trata as eleições suplementares?",
+   "Segundo o post, elas são disciplinadas por resolução própria e por calendário anual. O TSE reúne as datas possíveis para cada ano e, para 2026, houve portaria de dezembro de 2025."
+  ]
+ ],
+ "109-cap16-como-ler-o-quadro-o-metodo-dos-seis": [
+  [
+   "O que é o método dos seis campos para estudar ilícitos eleitorais?",
+   "É um roteiro para analisar cada fato narrado, preenchendo seis campos: conduta, ilícito, base legal, ação e rito, legitimados e prazo, e sanção e efeitos. Ele ajuda a não confundir institutos parecidos."
+  ],
+  [
+   "O mesmo fato pode configurar mais de um ilícito eleitoral?",
+   "Sim. Se o mesmo fato cai em mais de um ilícito, cada um tem sua própria via, e as vias não se excluem. O que muda de um para outro é o bem jurídico protegido, como a normalidade das eleições, a liberdade do voto ou a transparência do financiamento."
+  ]
+ ],
+ "110-cap16-a-matriz-principal": [
+  [
+   "Qual é a diferença de prazo entre a AIME e a AIJE?",
+   "Segundo a tabela do post, a AIJE pode ser proposta até a diplomação, enquanto a AIME deve ser proposta em 15 dias da diplomação. A AIME trata de fraude, corrupção ou abuso do poder econômico e pode levar à perda do mandato."
+  ],
+  [
+   "O que acontece em caso de fraude à cota de gênero?",
+   "O post indica que pode haver cassação do DRAP, nulidade dos votos do partido, cassação dos diplomas dos eleitos pela lista e inelegibilidade de quem participou ou anuiu, conforme a ação escolhida. Cada caso depende dos fatos."
+  ]
+ ],
+ "111-cap16-as-sancoes-uma-a-uma": [
+  [
+   "Qual a diferença entre cassação do registro e cassação do diploma?",
+   "Segundo o post, a diferença é temporal: a cassação do registro ocorre antes da diplomação e faz o candidato perder o direito de concorrer; a do diploma ocorre depois e faz perder o título de eleito."
+  ],
+  [
+   "A multa eleitoral torna a pessoa inelegível?",
+   "Não por si só. O post diz que a multa é a sanção mais comum e a mais leve, pode ser cumulada com a cassação e não implica inelegibilidade por si."
+  ]
+ ],
+ "112-cap16-casos-de-fronteira-e-figuras-que-a-p": [
+  [
+   "O que é caixa dois e como ele pode ser tratado juridicamente?",
+   "É o recurso arrecadado ou gasto fora da contabilidade oficial da campanha. Pode ser tratado de modo independente como ilícito eleitoral pelo art. 30-A, como crime, em regra falsidade ideológica eleitoral, e como improbidade ou lavagem, conforme as circunstâncias."
+  ],
+  [
+   "O que é fraude à cota de gênero?",
+   "A Lei 9.504/1997 exige mínimo de 30% e máximo de 70% de candidaturas de cada sexo, e a fraude é o desrespeito a esse percentual. A Súmula 73 do TSE aponta elementos como votação zerada ou inexpressiva, prestação de contas zerada ou padronizada e ausência de atos de campanha, e a ação pode ser a AIJE, a AIME ou a impugnação do DRAP."
+  ]
+ ],
+ "113-cap16-como-combinar-as-acoes-um-roteiro-de": [
+  [
+   "Um mesmo fato pode dar origem a mais de uma ação eleitoral?",
+   "Sim. No exemplo do post, o prefeito candidato que distribui cestas básicas pode ser alvo do art. 41-A, do art. 73, de AIJE por abuso de poder econômico e de ação penal por compra de voto, conforme o enquadramento do fato. Cada caso depende dos fatos e das provas."
+  ],
+  [
+   "Por que é arriscado escolher só uma das vias?",
+   "Porque cada via tem prazo próprio, e quem escolhe só uma deixa as outras decaírem. O art. 96-B da Lei 9.504/1997 manda reunir para julgamento comum as ações sobre o mesmo fato, e a ação de partido ou candidato não impede a do Ministério Público."
+  ]
+ ],
+ "114-cap16-independencia-das-esferas-e-limite-d": [
+  [
+   "A absolvição no processo criminal impede a condenação na Justiça Eleitoral?",
+   "Não necessariamente. As responsabilidades eleitoral, criminal, civil e administrativa são independentes, e a absolvição por insuficiência de provas não obriga a absolvição na esfera cível-eleitoral. A repercussão ocorre quando a sentença criminal reconhece a inexistência do fato ou a negativa de autoria."
+  ],
+  [
+   "Um mesmo fato pode ser julgado várias vezes?",
+   "O art. 96-B impede julgar de novo ação sobre o mesmo fato já decidido com trânsito em julgado, salvo nova prova. Mas a lei admite ações diferentes sobre o mesmo fato por fundamentos diferentes, que devem ser reunidas."
+  ]
+ ],
+ "115-cap17-as-acoes-no-tempo-e-a-airc-acao-de-i": [
+  [
+   "Quem pode propor a ação de impugnação de registro de candidatura (AIRC)?",
+   "Podem impugnar qualquer candidato, partido político, coligação e o Ministério Público. O eleitor não é legitimado e pode apenas dar notícia de inelegibilidade à Justiça Eleitoral."
+  ],
+  [
+   "Qual é o prazo para a AIRC?",
+   "O prazo é de cinco dias, contados da publicação do pedido de registro do candidato. Ele é peremptório e contínuo, ou seja, corre sem interrupção aos sábados, domingos e feriados."
+  ]
+ ],
+ "116-cap17-aije-e-representacoes-especiais": [
+  [
+   "Para que serve a AIJE?",
+   "Segundo o post, a ação de investigação judicial eleitoral apura abuso do poder econômico ou político e uso indevido dos meios de comunicação social em benefício de candidato ou partido."
+  ],
+  [
+   "Quais podem ser as consequências de uma AIJE procedente?",
+   "O post indica a cassação do registro ou do diploma e a inelegibilidade por oito anos subsequentes à eleição em que se verificou o ilícito. Para configurar o abuso, considera-se a gravidade das circunstâncias, e não a potencialidade de alterar o resultado."
+  ]
+ ],
+ "117-cap17-aime-e-rced": [
+  [
+   "Em que casos cabe a AIME e qual é o prazo?",
+   "A ação de impugnação de mandato eletivo exige prova de abuso do poder econômico, corrupção ou fraude, e o prazo é de quinze dias contados da diplomação. Podem propô-la partido, coligação, candidato e Ministério Público Eleitoral, e a ação tramita em segredo de justiça."
+  ],
+  [
+   "Qual a diferença entre a AIME e o RCED?",
+   "A AIME tem base constitucional e trata de abuso do poder econômico, corrupção ou fraude. O RCED, previsto no art. 262 do Código Eleitoral, trata de inelegibilidade superveniente ou de natureza constitucional e de falta de condição de elegibilidade, com prazo de três dias após o último dia fixado para a diplomação."
+  ]
+ ],
+ "118-cap17-recursos-eleitorais-regras-gerais-ce": [
+  [
+   "Os recursos eleitorais suspendem a execução da decisão?",
+   "Em regra, não: não têm efeito suspensivo e o acórdão é executado imediatamente. A exceção é o recurso ordinário contra decisão de juiz ou TRE que resulte em cassação de registro, afastamento do titular ou perda de mandato, que é recebido com efeito suspensivo."
+  ],
+  [
+   "Qual é o prazo geral para recorrer na Justiça Eleitoral?",
+   "É de três dias da publicação, se a lei não fixar prazo especial. O post lembra que os prazos são preclusivos, salvo matéria constitucional, e cita prazos especiais, como 24 horas nas representações do art. 96."
+  ]
+ ],
+ "119-cap17-a-escada-recursal": [
+  [
+   "Quais recursos cabem contra decisões na Justiça Eleitoral?",
+   "Contra a decisão do juiz ou junta cabe recurso inominado ao TRE. Das decisões do TRE cabem recurso especial ou ordinário ao TSE, em três dias, e das do TSE cabe recurso extraordinário ao STF quando contrariarem a Constituição, além do recurso ordinário contra a denegação de habeas corpus ou mandado de segurança."
+  ],
+  [
+   "Qual a diferença entre recurso especial e recurso ordinário eleitoral?",
+   "O especial cabe nos casos de contrariedade à lei ou à Constituição ou de divergência na interpretação entre tribunais eleitorais. O ordinário cabe quando a decisão trata de inelegibilidade ou diplomas em eleições federais ou estaduais, anula diplomas ou decreta perda de mandato federal ou estadual, ou nega habeas corpus e outros remédios."
+  ]
+ ],
+ "120-cap17-rescisoria-habeas-corpus-e-mandado-d": [
+  [
+   "Em que caso cabe ação rescisória na Justiça Eleitoral?",
+   "Somente contra decisões do próprio TSE que tratem de inelegibilidade, em ação proposta no TSE dentro de 120 dias da decisão irrecorrível. Não cabe contra acórdão de TRE."
+  ],
+  [
+   "Posso usar mandado de segurança contra qualquer decisão judicial eleitoral?",
+   "Não. Pela jurisprudência do TSE, não cabe mandado de segurança contra decisão judicial recorrível, salvo teratologia ou manifesta ilegalidade, nem contra decisão transitada em julgado. Cada caso depende dos fatos."
+  ]
+ ],
+ "121-cap18-natureza-e-panorama-e-regras-gerais": [
+  [
+   "O que o Direito Penal Eleitoral protege?",
+   "Segundo o post, protege a higidez do processo eleitoral: a liberdade e o sigilo do voto, a fé pública eleitoral, o funcionamento da Justiça Eleitoral, a lisura da propaganda, a organização dos partidos, a integridade do sistema eletrônico de votação e a participação política das mulheres."
+  ],
+  [
+   "Quando a lei não indica a pena mínima de um crime eleitoral, qual vale?",
+   "De acordo com o post, entende-se que será de quinze dias para a detenção e de um ano para a reclusão. Assim, reclusão até quatro anos significa de um a quatro anos."
+  ]
+ ],
+ "122-cap18-principais-crimes-por-bem-juridico": [
+  [
+   "O que é o crime de corrupção eleitoral?",
+   "O art. 299 do Código Eleitoral pune quem dá, oferece, promete, solicita ou recebe dinheiro, dádiva ou qualquer vantagem para obter ou dar voto, ou para conseguir ou prometer abstenção, ainda que a oferta não seja aceita. É um crime formal, que se consuma com a oferta, a promessa, a solicitação ou o recebimento, independentemente do resultado."
+  ],
+  [
+   "Como os crimes eleitorais são organizados no post?",
+   "Eles são agrupados por bem jurídico protegido, como serviços da Justiça Eleitoral, fé pública eleitoral, propaganda e honra, liberdade e sigilo do voto, e partidos e participação política. Cada grupo traz exemplos de tipos penais com suas penas, como a falsidade ideológica do art. 350, com reclusão de até 5 anos se o documento for público."
+  ]
+ ],
+ "123-cap18-transporte-e-refeicoes-a-eleitores-l": [
+  [
+   "Quem pode oferecer transporte e refeições a eleitores?",
+   "Na zona rural, veículos públicos ficam à disposição da Justiça Eleitoral para o transporte gratuito, e somente ela pode, quando imprescindível, fornecer refeições. Na zona urbana, é vedado a candidatos, partidos ou qualquer pessoa fornecer transporte ou refeições aos eleitores."
+  ],
+  [
+   "Há exceções à proibição de transportar eleitores perto da eleição?",
+   "Sim. Desde o dia anterior até o dia posterior à eleição, o art. 5º ressalva o serviço da Justiça Eleitoral, os coletivos de linhas regulares não fretados, o uso individual do proprietário para o próprio voto e da família, e o serviço normal de aluguel sem finalidade eleitoral."
+  ]
+ ],
+ "124-cap18-crime-eleitoral-e-ilicito-civel-elei": [
+  [
+   "O mesmo ato pode gerar processo criminal e cível-eleitoral?",
+   "Sim. O post mostra que o mesmo fato gera responsabilidades independentes, como a compra de voto, que é crime no art. 299 do Código Eleitoral e ilícito do art. 41-A da Lei 9.504/1997, com multa e cassação. Cada caso depende dos fatos."
+  ],
+  [
+   "Quem pode noticiar um crime eleitoral?",
+   "Qualquer cidadão que tiver conhecimento do crime pode comunicá-lo ao juiz eleitoral da zona onde o fato ocorreu, conforme o art. 356. Se a notícia for verbal, é reduzida a termo, assinada pelo apresentante e por duas testemunhas e remetida ao Ministério Público."
+  ]
+ ],
+ "125-cap18-o-rito-do-processo-penal-eleitoral": [
+  [
+   "Quais são os principais prazos do processo penal eleitoral?",
+   "Pelo quadro do post, a denúncia tem 10 dias, a defesa escrita 10 dias, as alegações finais 5 dias para cada parte, a sentença 10 dias após a conclusão dos autos e o recurso ao TRE 10 dias."
+  ],
+  [
+   "Quando o réu é interrogado no processo penal eleitoral?",
+   "Ao final da instrução. O STF, no HC 127.900, fixou que o art. 400 do CPP se aplica aos processos penais eleitorais, apesar de o art. 359 prever o interrogatório logo após o recebimento da denúncia."
+  ]
+ ],
+ "126-cap18-nulidades-e-preclusao-da-votacao-com": [
+  [
+   "O juiz pode anular a votação sem prova de prejuízo?",
+   "Segundo o post, não: o juiz não pronuncia nulidade sem demonstração de prejuízo, e a nulidade não aproveita a quem lhe deu causa."
+  ],
+  [
+   "Quando há nova eleição por nulidade?",
+   "O post indica que o art. 224 do Código Eleitoral prevê nova eleição em caso de nulidade de mais da metade dos votos. Cada caso depende dos fatos apurados."
+  ]
+ ]
+}
