@@ -6781,7 +6781,7 @@ ${gaArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'direito-civil', 'index.html'), layout(
       'Direito Civil: a série do curso | Villela Stay',
-      `A série Direito Civil, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${clNoAr} artigos no ar.`,
+      `A série Direito Civil, de Augusto Villela: a matéria em partes curtas, uma por assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes. ${clNoAr} artigos no ar.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
@@ -6805,13 +6805,10 @@ ${gaArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     CL_PATHS = ['/direito-civil/', ...clArtigos.map(a => a.caminho), ...clApoio.map(d => `/direito-civil/apoio/${d.chave}.html`)];
     CL_LLMS = `## Blog: Direito Civil (${clNoAr} artigos, em português)
 
-Série do livro e do curso *Direito Civil — para o dia a dia, o estudo e o trabalho*, de Augusto
-Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
-que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, conversa por voz,
-escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
-defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
+Série do livro e do curso *Direito Civil*, de Augusto Villela: a matéria em partes curtas, uma por
+assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes.
 Índice da série: ${SITE_URL}/direito-civil/
-Livro completo: ${CL_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${CL_CURSO.split('?')[0]}
+Livro completo: ${CL_LIVRO.split('?')[0]} · Villela Academy (videoaulas): ${CL_CURSO.split('?')[0]}
 
 ${clArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
@@ -7039,7 +7036,7 @@ ${clArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'direito-processual-civil', 'index.html'), layout(
       'Direito Processual Civil: a série do curso | Villela Stay',
-      `A série Direito Processual Civil, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${pcNoAr} artigos no ar.`,
+      `A série Direito Processual Civil, de Augusto Villela: a matéria em partes curtas, uma por assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes. ${pcNoAr} artigos no ar.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
@@ -7063,13 +7060,10 @@ ${clArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     PC_PATHS = ['/direito-processual-civil/', ...pcArtigos.map(a => a.caminho), ...pcApoio.map(d => `/direito-processual-civil/apoio/${d.chave}.html`)];
     PC_LLMS = `## Blog: Direito Processual Civil (${pcNoAr} artigos, em português)
 
-Série do livro e do curso *Direito Processual Civil — para o dia a dia, o estudo e o trabalho*, de Augusto
-Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
-que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, conversa por voz,
-escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
-defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
+Série do livro e do curso *Direito Processual Civil*, de Augusto Villela: a matéria em partes curtas, uma por
+assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes.
 Índice da série: ${SITE_URL}/direito-processual-civil/
-Livro completo: ${PC_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${PC_CURSO.split('?')[0]}
+Livro completo: ${PC_LIVRO.split('?')[0]} · Villela Academy (videoaulas): ${PC_CURSO.split('?')[0]}
 
 ${pcArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
@@ -7297,7 +7291,7 @@ ${pcArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'direito-constitucional', 'index.html'), layout(
       'Direito Constitucional: a série do curso | Villela Stay',
-      `A série Direito Constitucional, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${cnNoAr} artigos no ar.`,
+      `A série Direito Constitucional, de Augusto Villela: a matéria em partes curtas, uma por assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes. ${cnNoAr} artigos no ar.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
@@ -7321,13 +7315,10 @@ ${pcArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     CN_PATHS = ['/direito-constitucional/', ...cnArtigos.map(a => a.caminho), ...cnApoio.map(d => `/direito-constitucional/apoio/${d.chave}.html`)];
     CN_LLMS = `## Blog: Direito Constitucional (${cnNoAr} artigos, em português)
 
-Série do livro e do curso *Direito Constitucional — para o dia a dia, o estudo e o trabalho*, de Augusto
-Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
-que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, conversa por voz,
-escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
-defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
+Série do livro e do curso *Direito Constitucional*, de Augusto Villela: a matéria em partes curtas, uma por
+assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes.
 Índice da série: ${SITE_URL}/direito-constitucional/
-Livro completo: ${CN_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${CN_CURSO.split('?')[0]}
+Livro completo: ${CN_LIVRO.split('?')[0]} · Villela Academy (videoaulas): ${CN_CURSO.split('?')[0]}
 
 ${cnArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
@@ -7555,7 +7546,7 @@ ${cnArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'direito-administrativo', 'index.html'), layout(
       'Direito Administrativo: a série do curso | Villela Stay',
-      `A série Direito Administrativo, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${dvNoAr} artigos no ar.`,
+      `A série Direito Administrativo, de Augusto Villela: a matéria em partes curtas, uma por assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes. ${dvNoAr} artigos no ar.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
@@ -7579,13 +7570,10 @@ ${cnArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     DV_PATHS = ['/direito-administrativo/', ...dvArtigos.map(a => a.caminho), ...dvApoio.map(d => `/direito-administrativo/apoio/${d.chave}.html`)];
     DV_LLMS = `## Blog: Direito Administrativo (${dvNoAr} artigos, em português)
 
-Série do livro e do curso *Direito Administrativo — para o dia a dia, o estudo e o trabalho*, de Augusto
-Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
-que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, conversa por voz,
-escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
-defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
+Série do livro e do curso *Direito Administrativo*, de Augusto Villela: a matéria em partes curtas, uma por
+assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes.
 Índice da série: ${SITE_URL}/direito-administrativo/
-Livro completo: ${DV_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${DV_CURSO.split('?')[0]}
+Livro completo: ${DV_LIVRO.split('?')[0]} · Villela Academy (videoaulas): ${DV_CURSO.split('?')[0]}
 
 ${dvArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
@@ -7813,7 +7801,7 @@ ${dvArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'direito-penal', 'index.html'), layout(
       'Direito Penal: a série do curso | Villela Stay',
-      `A série Direito Penal, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${crNoAr} artigos no ar.`,
+      `A série Direito Penal, de Augusto Villela: a matéria em partes curtas, uma por assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes. ${crNoAr} artigos no ar.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
@@ -7837,13 +7825,10 @@ ${dvArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     CR_PATHS = ['/direito-penal/', ...crArtigos.map(a => a.caminho), ...crApoio.map(d => `/direito-penal/apoio/${d.chave}.html`)];
     CR_LLMS = `## Blog: Direito Penal (${crNoAr} artigos, em português)
 
-Série do livro e do curso *Direito Penal — para o dia a dia, o estudo e o trabalho*, de Augusto
-Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
-que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, conversa por voz,
-escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
-defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
+Série do livro e do curso *Direito Penal*, de Augusto Villela: a matéria em partes curtas, uma por
+assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes.
 Índice da série: ${SITE_URL}/direito-penal/
-Livro completo: ${CR_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${CR_CURSO.split('?')[0]}
+Livro completo: ${CR_LIVRO.split('?')[0]} · Villela Academy (videoaulas): ${CR_CURSO.split('?')[0]}
 
 ${crArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
@@ -8071,7 +8056,7 @@ ${crArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'direito-empresarial', 'index.html'), layout(
       'Direito Empresarial: a série do curso | Villela Stay',
-      `A série Direito Empresarial, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${epNoAr} artigos no ar.`,
+      `A série Direito Empresarial, de Augusto Villela: a matéria em partes curtas, uma por assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes. ${epNoAr} artigos no ar.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
@@ -8095,13 +8080,10 @@ ${crArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     EP_PATHS = ['/direito-empresarial/', ...epArtigos.map(a => a.caminho), ...epApoio.map(d => `/direito-empresarial/apoio/${d.chave}.html`)];
     EP_LLMS = `## Blog: Direito Empresarial (${epNoAr} artigos, em português)
 
-Série do livro e do curso *Direito Empresarial — para o dia a dia, o estudo e o trabalho*, de Augusto
-Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
-que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, conversa por voz,
-escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
-defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
+Série do livro e do curso *Direito Empresarial*, de Augusto Villela: a matéria em partes curtas, uma por
+assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes.
 Índice da série: ${SITE_URL}/direito-empresarial/
-Livro completo: ${EP_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${EP_CURSO.split('?')[0]}
+Livro completo: ${EP_LIVRO.split('?')[0]} · Villela Academy (videoaulas): ${EP_CURSO.split('?')[0]}
 
 ${epArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
@@ -8329,7 +8311,7 @@ ${epArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'direito-do-trabalho', 'index.html'), layout(
       'Direito do Trabalho: a série do curso | Villela Stay',
-      `A série Direito do Trabalho, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${trNoAr} artigos no ar.`,
+      `A série Direito do Trabalho, de Augusto Villela: a matéria em partes curtas, uma por assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes. ${trNoAr} artigos no ar.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
@@ -8353,13 +8335,10 @@ ${epArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     TR_PATHS = ['/direito-do-trabalho/', ...trArtigos.map(a => a.caminho), ...trApoio.map(d => `/direito-do-trabalho/apoio/${d.chave}.html`)];
     TR_LLMS = `## Blog: Direito do Trabalho (${trNoAr} artigos, em português)
 
-Série do livro e do curso *Direito do Trabalho — para o dia a dia, o estudo e o trabalho*, de Augusto
-Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
-que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, conversa por voz,
-escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
-defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
+Série do livro e do curso *Direito do Trabalho*, de Augusto Villela: a matéria em partes curtas, uma por
+assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes.
 Índice da série: ${SITE_URL}/direito-do-trabalho/
-Livro completo: ${TR_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${TR_CURSO.split('?')[0]}
+Livro completo: ${TR_LIVRO.split('?')[0]} · Villela Academy (videoaulas): ${TR_CURSO.split('?')[0]}
 
 ${trArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
@@ -8587,7 +8566,7 @@ ${trArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'direito-processual-penal', 'index.html'), layout(
       'Direito Processual Penal: a série do curso | Villela Stay',
-      `A série Direito Processual Penal, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${ppNoAr} artigos no ar.`,
+      `A série Direito Processual Penal, de Augusto Villela: a matéria em partes curtas, uma por assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes. ${ppNoAr} artigos no ar.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
@@ -8611,13 +8590,10 @@ ${trArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     PP_PATHS = ['/direito-processual-penal/', ...ppArtigos.map(a => a.caminho), ...ppApoio.map(d => `/direito-processual-penal/apoio/${d.chave}.html`)];
     PP_LLMS = `## Blog: Direito Processual Penal (${ppNoAr} artigos, em português)
 
-Série do livro e do curso *Direito Processual Penal — para o dia a dia, o estudo e o trabalho*, de Augusto
-Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
-que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, conversa por voz,
-escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
-defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
+Série do livro e do curso *Direito Processual Penal*, de Augusto Villela: a matéria em partes curtas, uma por
+assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes.
 Índice da série: ${SITE_URL}/direito-processual-penal/
-Livro completo: ${PP_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${PP_CURSO.split('?')[0]}
+Livro completo: ${PP_LIVRO.split('?')[0]} · Villela Academy (videoaulas): ${PP_CURSO.split('?')[0]}
 
 ${ppArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
@@ -8845,7 +8821,7 @@ ${ppArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'direito-financeiro', 'index.html'), layout(
       'Direito Financeiro: a série do curso | Villela Stay',
-      `A série Direito Financeiro, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${dfNoAr} artigos no ar.`,
+      `A série Direito Financeiro, de Augusto Villela: a matéria em partes curtas, uma por assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes. ${dfNoAr} artigos no ar.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
@@ -8869,13 +8845,10 @@ ${ppArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     DF_PATHS = ['/direito-financeiro/', ...dfArtigos.map(a => a.caminho), ...dfApoio.map(d => `/direito-financeiro/apoio/${d.chave}.html`)];
     DF_LLMS = `## Blog: Direito Financeiro (${dfNoAr} artigos, em português)
 
-Série do livro e do curso *Direito Financeiro — para o dia a dia, o estudo e o trabalho*, de Augusto
-Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
-que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, conversa por voz,
-escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
-defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
+Série do livro e do curso *Direito Financeiro*, de Augusto Villela: a matéria em partes curtas, uma por
+assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes.
 Índice da série: ${SITE_URL}/direito-financeiro/
-Livro completo: ${DF_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${DF_CURSO.split('?')[0]}
+Livro completo: ${DF_LIVRO.split('?')[0]} · Villela Academy (videoaulas): ${DF_CURSO.split('?')[0]}
 
 ${dfArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
@@ -9103,7 +9076,7 @@ ${dfArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'direito-internacional', 'index.html'), layout(
       'Direito Internacional: a série do curso | Villela Stay',
-      `A série Direito Internacional, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${ciNoAr} artigos no ar.`,
+      `A série Direito Internacional, de Augusto Villela: a matéria em partes curtas, uma por assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes. ${ciNoAr} artigos no ar.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
@@ -9127,13 +9100,10 @@ ${dfArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     CI_PATHS = ['/direito-internacional/', ...ciArtigos.map(a => a.caminho), ...ciApoio.map(d => `/direito-internacional/apoio/${d.chave}.html`)];
     CI_LLMS = `## Blog: Direito Internacional (${ciNoAr} artigos, em português)
 
-Série do livro e do curso *Direito Internacional — para o dia a dia, o estudo e o trabalho*, de Augusto
-Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
-que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, conversa por voz,
-escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
-defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
+Série do livro e do curso *Direito Internacional*, de Augusto Villela: a matéria em partes curtas, uma por
+assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes.
 Índice da série: ${SITE_URL}/direito-internacional/
-Livro completo: ${CI_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${CI_CURSO.split('?')[0]}
+Livro completo: ${CI_LIVRO.split('?')[0]} · Villela Academy (videoaulas): ${CI_CURSO.split('?')[0]}
 
 ${ciArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
@@ -9361,7 +9331,7 @@ ${ciArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'direito-tributario', 'index.html'), layout(
       'Direito Tributário: a série do curso | Villela Stay',
-      `A série Direito Tributário, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${tbNoAr} artigos no ar.`,
+      `A série Direito Tributário, de Augusto Villela: a matéria em partes curtas, uma por assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes. ${tbNoAr} artigos no ar.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
@@ -9385,13 +9355,10 @@ ${ciArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     TB_PATHS = ['/direito-tributario/', ...tbArtigos.map(a => a.caminho), ...tbApoio.map(d => `/direito-tributario/apoio/${d.chave}.html`)];
     TB_LLMS = `## Blog: Direito Tributário (${tbNoAr} artigos, em português)
 
-Série do livro e do curso *Direito Tributário — para o dia a dia, o estudo e o trabalho*, de Augusto
-Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
-que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, conversa por voz,
-escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
-defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
+Série do livro e do curso *Direito Tributário*, de Augusto Villela: a matéria em partes curtas, uma por
+assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes.
 Índice da série: ${SITE_URL}/direito-tributario/
-Livro completo: ${TB_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${TB_CURSO.split('?')[0]}
+Livro completo: ${TB_LIVRO.split('?')[0]} · Villela Academy (videoaulas): ${TB_CURSO.split('?')[0]}
 
 ${tbArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
@@ -9619,7 +9586,7 @@ ${tbArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'direito-ambiental', 'index.html'), layout(
       'Direito Ambiental: a série do curso | Villela Stay',
-      `A série Direito Ambiental, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${amNoAr} artigos no ar.`,
+      `A série Direito Ambiental, de Augusto Villela: a matéria em partes curtas, uma por assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes. ${amNoAr} artigos no ar.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
@@ -9643,13 +9610,10 @@ ${tbArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     AM_PATHS = ['/direito-ambiental/', ...amArtigos.map(a => a.caminho), ...amApoio.map(d => `/direito-ambiental/apoio/${d.chave}.html`)];
     AM_LLMS = `## Blog: Direito Ambiental (${amNoAr} artigos, em português)
 
-Série do livro e do curso *Direito Ambiental — para o dia a dia, o estudo e o trabalho*, de Augusto
-Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
-que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, conversa por voz,
-escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
-defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
+Série do livro e do curso *Direito Ambiental*, de Augusto Villela: a matéria em partes curtas, uma por
+assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes.
 Índice da série: ${SITE_URL}/direito-ambiental/
-Livro completo: ${AM_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${AM_CURSO.split('?')[0]}
+Livro completo: ${AM_LIVRO.split('?')[0]} · Villela Academy (videoaulas): ${AM_CURSO.split('?')[0]}
 
 ${amArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
@@ -9877,7 +9841,7 @@ ${amArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'direito-penal-militar', 'index.html'), layout(
       'Direito Penal Militar: a série do curso | Villela Stay',
-      `A série Direito Penal Militar, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${pmNoAr} artigos no ar.`,
+      `A série Direito Penal Militar, de Augusto Villela: a matéria em partes curtas, uma por assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes. ${pmNoAr} artigos no ar.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
@@ -9901,13 +9865,10 @@ ${amArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     PM_PATHS = ['/direito-penal-militar/', ...pmArtigos.map(a => a.caminho), ...pmApoio.map(d => `/direito-penal-militar/apoio/${d.chave}.html`)];
     PM_LLMS = `## Blog: Direito Penal Militar (${pmNoAr} artigos, em português)
 
-Série do livro e do curso *Direito Penal Militar — para o dia a dia, o estudo e o trabalho*, de Augusto
-Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
-que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, conversa por voz,
-escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
-defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
+Série do livro e do curso *Direito Penal Militar*, de Augusto Villela: a matéria em partes curtas, uma por
+assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes.
 Índice da série: ${SITE_URL}/direito-penal-militar/
-Livro completo: ${PM_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${PM_CURSO.split('?')[0]}
+Livro completo: ${PM_LIVRO.split('?')[0]} · Villela Academy (videoaulas): ${PM_CURSO.split('?')[0]}
 
 ${pmArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
@@ -10135,7 +10096,7 @@ ${pmArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'direito-previdenciario', 'index.html'), layout(
       'Direito Previdenciário: a série do curso | Villela Stay',
-      `A série Direito Previdenciário, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${pvNoAr} artigos no ar.`,
+      `A série Direito Previdenciário, de Augusto Villela: a matéria em partes curtas, uma por assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes. ${pvNoAr} artigos no ar.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
@@ -10159,13 +10120,10 @@ ${pmArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     PV_PATHS = ['/direito-previdenciario/', ...pvArtigos.map(a => a.caminho), ...pvApoio.map(d => `/direito-previdenciario/apoio/${d.chave}.html`)];
     PV_LLMS = `## Blog: Direito Previdenciário (${pvNoAr} artigos, em português)
 
-Série do livro e do curso *Direito Previdenciário — para o dia a dia, o estudo e o trabalho*, de Augusto
-Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
-que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, conversa por voz,
-escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
-defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
+Série do livro e do curso *Direito Previdenciário*, de Augusto Villela: a matéria em partes curtas, uma por
+assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes.
 Índice da série: ${SITE_URL}/direito-previdenciario/
-Livro completo: ${PV_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${PV_CURSO.split('?')[0]}
+Livro completo: ${PV_LIVRO.split('?')[0]} · Villela Academy (videoaulas): ${PV_CURSO.split('?')[0]}
 
 ${pvArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
@@ -10393,7 +10351,7 @@ ${pvArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'direito-processual-trabalho', 'index.html'), layout(
       'Direito Processual do Trabalho: a série do curso | Villela Stay',
-      `A série Direito Processual do Trabalho, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${ptNoAr} artigos no ar.`,
+      `A série Direito Processual do Trabalho, de Augusto Villela: a matéria em partes curtas, uma por assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes. ${ptNoAr} artigos no ar.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
@@ -10417,13 +10375,10 @@ ${pvArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     PT_PATHS = ['/direito-processual-trabalho/', ...ptArtigos.map(a => a.caminho), ...ptApoio.map(d => `/direito-processual-trabalho/apoio/${d.chave}.html`)];
     PT_LLMS = `## Blog: Direito Processual do Trabalho (${ptNoAr} artigos, em português)
 
-Série do livro e do curso *Direito Processual do Trabalho — para o dia a dia, o estudo e o trabalho*, de Augusto
-Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
-que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, conversa por voz,
-escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
-defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
+Série do livro e do curso *Direito Processual do Trabalho*, de Augusto Villela: a matéria em partes curtas, uma por
+assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes.
 Índice da série: ${SITE_URL}/direito-processual-trabalho/
-Livro completo: ${PT_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${PT_CURSO.split('?')[0]}
+Livro completo: ${PT_LIVRO.split('?')[0]} · Villela Academy (videoaulas): ${PT_CURSO.split('?')[0]}
 
 ${ptArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
@@ -10651,7 +10606,7 @@ ${ptArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'direito-digital', 'index.html'), layout(
       'Direito Digital: a série do curso | Villela Stay',
-      `A série Direito Digital, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${ddNoAr} artigos no ar.`,
+      `A série Direito Digital, de Augusto Villela: a matéria em partes curtas, uma por assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes. ${ddNoAr} artigos no ar.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
@@ -10675,13 +10630,10 @@ ${ptArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     DD_PATHS = ['/direito-digital/', ...ddArtigos.map(a => a.caminho), ...ddApoio.map(d => `/direito-digital/apoio/${d.chave}.html`)];
     DD_LLMS = `## Blog: Direito Digital (${ddNoAr} artigos, em português)
 
-Série do livro e do curso *Direito Digital — para o dia a dia, o estudo e o trabalho*, de Augusto
-Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
-que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, conversa por voz,
-escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
-defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
+Série do livro e do curso *Direito Digital*, de Augusto Villela: a matéria em partes curtas, uma por
+assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes.
 Índice da série: ${SITE_URL}/direito-digital/
-Livro completo: ${DD_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${DD_CURSO.split('?')[0]}
+Livro completo: ${DD_LIVRO.split('?')[0]} · Villela Academy (videoaulas): ${DD_CURSO.split('?')[0]}
 
 ${ddArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
@@ -10909,7 +10861,7 @@ ${ddArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'direito-saude', 'index.html'), layout(
       'Direito da Saúde: a série do curso | Villela Stay',
-      `A série Direito da Saúde, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${saNoAr} artigos no ar.`,
+      `A série Direito da Saúde, de Augusto Villela: a matéria em partes curtas, uma por assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes. ${saNoAr} artigos no ar.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
@@ -10933,13 +10885,10 @@ ${ddArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     SA_PATHS = ['/direito-saude/', ...saArtigos.map(a => a.caminho), ...saApoio.map(d => `/direito-saude/apoio/${d.chave}.html`)];
     SA_LLMS = `## Blog: Direito da Saúde (${saNoAr} artigos, em português)
 
-Série do livro e do curso *Direito da Saúde — para o dia a dia, o estudo e o trabalho*, de Augusto
-Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
-que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, conversa por voz,
-escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
-defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
+Série do livro e do curso *Direito da Saúde*, de Augusto Villela: a matéria em partes curtas, uma por
+assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes.
 Índice da série: ${SITE_URL}/direito-saude/
-Livro completo: ${SA_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${SA_CURSO.split('?')[0]}
+Livro completo: ${SA_LIVRO.split('?')[0]} · Villela Academy (videoaulas): ${SA_CURSO.split('?')[0]}
 
 ${saArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
@@ -11167,7 +11116,7 @@ ${saArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'direito-consumidor', 'index.html'), layout(
       'Direito do Consumidor: a série do curso | Villela Stay',
-      `A série Direito do Consumidor, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${coNoAr} artigos no ar.`,
+      `A série Direito do Consumidor, de Augusto Villela: a matéria em partes curtas, uma por assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes. ${coNoAr} artigos no ar.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
@@ -11191,13 +11140,10 @@ ${saArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     CO_PATHS = ['/direito-consumidor/', ...coArtigos.map(a => a.caminho), ...coApoio.map(d => `/direito-consumidor/apoio/${d.chave}.html`)];
     CO_LLMS = `## Blog: Direito do Consumidor (${coNoAr} artigos, em português)
 
-Série do livro e do curso *Direito do Consumidor — para o dia a dia, o estudo e o trabalho*, de Augusto
-Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
-que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, conversa por voz,
-escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
-defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
+Série do livro e do curso *Direito do Consumidor*, de Augusto Villela: a matéria em partes curtas, uma por
+assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes.
 Índice da série: ${SITE_URL}/direito-consumidor/
-Livro completo: ${CO_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${CO_CURSO.split('?')[0]}
+Livro completo: ${CO_LIVRO.split('?')[0]} · Villela Academy (videoaulas): ${CO_CURSO.split('?')[0]}
 
 ${coArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
@@ -11425,7 +11371,7 @@ ${coArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'direito-urbanistico', 'index.html'), layout(
       'Direito Urbanístico e Imobiliário: a série do curso | Villela Stay',
-      `A série Direito Urbanístico e Imobiliário, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${urNoAr} artigos no ar.`,
+      `A série Direito Urbanístico e Imobiliário, de Augusto Villela: a matéria em partes curtas, uma por assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes. ${urNoAr} artigos no ar.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
@@ -11449,13 +11395,10 @@ ${coArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     UR_PATHS = ['/direito-urbanistico/', ...urArtigos.map(a => a.caminho), ...urApoio.map(d => `/direito-urbanistico/apoio/${d.chave}.html`)];
     UR_LLMS = `## Blog: Direito Urbanístico e Imobiliário (${urNoAr} artigos, em português)
 
-Série do livro e do curso *Direito Urbanístico e Imobiliário — para o dia a dia, o estudo e o trabalho*, de Augusto
-Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
-que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, conversa por voz,
-escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
-defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
+Série do livro e do curso *Direito Urbanístico e Imobiliário*, de Augusto Villela: a matéria em partes curtas, uma por
+assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes.
 Índice da série: ${SITE_URL}/direito-urbanistico/
-Livro completo: ${UR_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${UR_CURSO.split('?')[0]}
+Livro completo: ${UR_LIVRO.split('?')[0]} · Villela Academy (videoaulas): ${UR_CURSO.split('?')[0]}
 
 ${urArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
@@ -11683,7 +11626,7 @@ ${urArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'formas-consensuais', 'index.html'), layout(
       'Formas Consensuais: a série do curso | Villela Stay',
-      `A série Formas Consensuais, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${fcNoAr} artigos no ar.`,
+      `A série Formas Consensuais, de Augusto Villela: a matéria em partes curtas, uma por assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes. ${fcNoAr} artigos no ar.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
@@ -11707,13 +11650,10 @@ ${urArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     FC_PATHS = ['/formas-consensuais/', ...fcArtigos.map(a => a.caminho), ...fcApoio.map(d => `/formas-consensuais/apoio/${d.chave}.html`)];
     FC_LLMS = `## Blog: Formas Consensuais (${fcNoAr} artigos, em português)
 
-Série do livro e do curso *Formas Consensuais — para o dia a dia, o estudo e o trabalho*, de Augusto
-Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
-que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, conversa por voz,
-escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
-defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
+Série do livro e do curso *Formas Consensuais*, de Augusto Villela: a matéria em partes curtas, uma por
+assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes.
 Índice da série: ${SITE_URL}/formas-consensuais/
-Livro completo: ${FC_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${FC_CURSO.split('?')[0]}
+Livro completo: ${FC_LIVRO.split('?')[0]} · Villela Academy (videoaulas): ${FC_CURSO.split('?')[0]}
 
 ${fcArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
@@ -11941,7 +11881,7 @@ ${fcArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'eca', 'index.html'), layout(
       'ECA: a série do curso | Villela Stay',
-      `A série ECA, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${ecNoAr} artigos no ar.`,
+      `A série ECA, de Augusto Villela: a matéria em partes curtas, uma por assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes. ${ecNoAr} artigos no ar.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
@@ -11965,13 +11905,10 @@ ${fcArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     EC_PATHS = ['/eca/', ...ecArtigos.map(a => a.caminho), ...ecApoio.map(d => `/eca/apoio/${d.chave}.html`)];
     EC_LLMS = `## Blog: ECA (${ecNoAr} artigos, em português)
 
-Série do livro e do curso *ECA — para o dia a dia, o estudo e o trabalho*, de Augusto
-Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
-que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, conversa por voz,
-escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
-defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
+Série do livro e do curso *ECA*, de Augusto Villela: a matéria em partes curtas, uma por
+assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes.
 Índice da série: ${SITE_URL}/eca/
-Livro completo: ${EC_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${EC_CURSO.split('?')[0]}
+Livro completo: ${EC_LIVRO.split('?')[0]} · Villela Academy (videoaulas): ${EC_CURSO.split('?')[0]}
 
 ${ecArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
@@ -12199,7 +12136,7 @@ ${ecArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'direito-institucional', 'index.html'), layout(
       'Direito Institucional: a série do curso | Villela Stay',
-      `A série Direito Institucional, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${djNoAr} artigos no ar.`,
+      `A série Direito Institucional, de Augusto Villela: a matéria em partes curtas, uma por assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes. ${djNoAr} artigos no ar.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
@@ -12223,13 +12160,10 @@ ${ecArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     DJ_PATHS = ['/direito-institucional/', ...djArtigos.map(a => a.caminho), ...djApoio.map(d => `/direito-institucional/apoio/${d.chave}.html`)];
     DJ_LLMS = `## Blog: Direito Institucional (${djNoAr} artigos, em português)
 
-Série do livro e do curso *Direito Institucional — para o dia a dia, o estudo e o trabalho*, de Augusto
-Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
-que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, conversa por voz,
-escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
-defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
+Série do livro e do curso *Direito Institucional*, de Augusto Villela: a matéria em partes curtas, uma por
+assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes.
 Índice da série: ${SITE_URL}/direito-institucional/
-Livro completo: ${DJ_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${DJ_CURSO.split('?')[0]}
+Livro completo: ${DJ_LIVRO.split('?')[0]} · Villela Academy (videoaulas): ${DJ_CURSO.split('?')[0]}
 
 ${djArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
@@ -12457,7 +12391,7 @@ ${djArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'direito-economico', 'index.html'), layout(
       'Direito Econômico: a série do curso | Villela Stay',
-      `A série Direito Econômico, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${dmNoAr} artigos no ar.`,
+      `A série Direito Econômico, de Augusto Villela: a matéria em partes curtas, uma por assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes. ${dmNoAr} artigos no ar.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
@@ -12481,13 +12415,10 @@ ${djArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     DM_PATHS = ['/direito-economico/', ...dmArtigos.map(a => a.caminho), ...dmApoio.map(d => `/direito-economico/apoio/${d.chave}.html`)];
     DM_LLMS = `## Blog: Direito Econômico (${dmNoAr} artigos, em português)
 
-Série do livro e do curso *Direito Econômico — para o dia a dia, o estudo e o trabalho*, de Augusto
-Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
-que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, conversa por voz,
-escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
-defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
+Série do livro e do curso *Direito Econômico*, de Augusto Villela: a matéria em partes curtas, uma por
+assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes.
 Índice da série: ${SITE_URL}/direito-economico/
-Livro completo: ${DM_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${DM_CURSO.split('?')[0]}
+Livro completo: ${DM_LIVRO.split('?')[0]} · Villela Academy (videoaulas): ${DM_CURSO.split('?')[0]}
 
 ${dmArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
@@ -12715,7 +12646,7 @@ ${dmArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'direito-notarial-registral', 'index.html'), layout(
       'Direito Notarial e Registral: a série do curso | Villela Stay',
-      `A série Direito Notarial e Registral, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${dnNoAr} artigos no ar.`,
+      `A série Direito Notarial e Registral, de Augusto Villela: a matéria em partes curtas, uma por assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes. ${dnNoAr} artigos no ar.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
@@ -12739,13 +12670,10 @@ ${dmArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     DN_PATHS = ['/direito-notarial-registral/', ...dnArtigos.map(a => a.caminho), ...dnApoio.map(d => `/direito-notarial-registral/apoio/${d.chave}.html`)];
     DN_LLMS = `## Blog: Direito Notarial e Registral (${dnNoAr} artigos, em português)
 
-Série do livro e do curso *Direito Notarial e Registral — para o dia a dia, o estudo e o trabalho*, de Augusto
-Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
-que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, conversa por voz,
-escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
-defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
+Série do livro e do curso *Direito Notarial e Registral*, de Augusto Villela: a matéria em partes curtas, uma por
+assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes.
 Índice da série: ${SITE_URL}/direito-notarial-registral/
-Livro completo: ${DN_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${DN_CURSO.split('?')[0]}
+Livro completo: ${DN_LIVRO.split('?')[0]} · Villela Academy (videoaulas): ${DN_CURSO.split('?')[0]}
 
 ${dnArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
@@ -12973,7 +12901,7 @@ ${dnArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'direitos-humanos', 'index.html'), layout(
       'Direitos Humanos: a série do curso | Villela Stay',
-      `A série Direitos Humanos, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${dhNoAr} artigos no ar.`,
+      `A série Direitos Humanos, de Augusto Villela: a matéria em partes curtas, uma por assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes. ${dhNoAr} artigos no ar.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
@@ -12997,13 +12925,10 @@ ${dnArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     DH_PATHS = ['/direitos-humanos/', ...dhArtigos.map(a => a.caminho), ...dhApoio.map(d => `/direitos-humanos/apoio/${d.chave}.html`)];
     DH_LLMS = `## Blog: Direitos Humanos (${dhNoAr} artigos, em português)
 
-Série do livro e do curso *Direitos Humanos — para o dia a dia, o estudo e o trabalho*, de Augusto
-Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
-que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, conversa por voz,
-escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
-defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
+Série do livro e do curso *Direitos Humanos*, de Augusto Villela: a matéria em partes curtas, uma por
+assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes.
 Índice da série: ${SITE_URL}/direitos-humanos/
-Livro completo: ${DH_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${DH_CURSO.split('?')[0]}
+Livro completo: ${DH_LIVRO.split('?')[0]} · Villela Academy (videoaulas): ${DH_CURSO.split('?')[0]}
 
 ${dhArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
@@ -13231,7 +13156,7 @@ ${dhArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'teoria-do-direito', 'index.html'), layout(
       'Teoria do Direito: a série do curso | Villela Stay',
-      `A série Teoria do Direito, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${dtNoAr} artigos no ar.`,
+      `A série Teoria do Direito, de Augusto Villela: a matéria em partes curtas, uma por assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes. ${dtNoAr} artigos no ar.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
@@ -13255,13 +13180,10 @@ ${dhArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     DT_PATHS = ['/teoria-do-direito/', ...dtArtigos.map(a => a.caminho), ...dtApoio.map(d => `/teoria-do-direito/apoio/${d.chave}.html`)];
     DT_LLMS = `## Blog: Teoria do Direito (${dtNoAr} artigos, em português)
 
-Série do livro e do curso *Teoria do Direito — para o dia a dia, o estudo e o trabalho*, de Augusto
-Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
-que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, conversa por voz,
-escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
-defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
+Série do livro e do curso *Teoria do Direito*, de Augusto Villela: a matéria em partes curtas, uma por
+assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes.
 Índice da série: ${SITE_URL}/teoria-do-direito/
-Livro completo: ${DT_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${DT_CURSO.split('?')[0]}
+Livro completo: ${DT_LIVRO.split('?')[0]} · Villela Academy (videoaulas): ${DT_CURSO.split('?')[0]}
 
 ${dtArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
@@ -13489,7 +13411,7 @@ ${dtArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'direito-eleitoral', 'index.html'), layout(
       'Direito Eleitoral: a série do curso | Villela Stay',
-      `A série Direito Eleitoral, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${dlNoAr} artigos no ar.`,
+      `A série Direito Eleitoral, de Augusto Villela: a matéria em partes curtas, uma por assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes. ${dlNoAr} artigos no ar.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
@@ -13513,13 +13435,10 @@ ${dtArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     DL_PATHS = ['/direito-eleitoral/', ...dlArtigos.map(a => a.caminho), ...dlApoio.map(d => `/direito-eleitoral/apoio/${d.chave}.html`)];
     DL_LLMS = `## Blog: Direito Eleitoral (${dlNoAr} artigos, em português)
 
-Série do livro e do curso *Direito Eleitoral — para o dia a dia, o estudo e o trabalho*, de Augusto
-Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
-que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, conversa por voz,
-escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
-defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
+Série do livro e do curso *Direito Eleitoral*, de Augusto Villela: a matéria em partes curtas, uma por
+assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes.
 Índice da série: ${SITE_URL}/direito-eleitoral/
-Livro completo: ${DL_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${DL_CURSO.split('?')[0]}
+Livro completo: ${DL_LIVRO.split('?')[0]} · Villela Academy (videoaulas): ${DL_CURSO.split('?')[0]}
 
 ${dlArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
@@ -13747,7 +13666,7 @@ ${dlArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'direito-agrario', 'index.html'), layout(
       'Direito Agrário: a série do curso | Villela Stay',
-      `A série Direito Agrário, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${dgNoAr} artigos no ar.`,
+      `A série Direito Agrário, de Augusto Villela: a matéria em partes curtas, uma por assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes. ${dgNoAr} artigos no ar.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
@@ -13771,13 +13690,10 @@ ${dlArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     DG_PATHS = ['/direito-agrario/', ...dgArtigos.map(a => a.caminho), ...dgApoio.map(d => `/direito-agrario/apoio/${d.chave}.html`)];
     DG_LLMS = `## Blog: Direito Agrário (${dgNoAr} artigos, em português)
 
-Série do livro e do curso *Direito Agrário — para o dia a dia, o estudo e o trabalho*, de Augusto
-Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
-que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, conversa por voz,
-escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
-defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
+Série do livro e do curso *Direito Agrário*, de Augusto Villela: a matéria em partes curtas, uma por
+assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes.
 Índice da série: ${SITE_URL}/direito-agrario/
-Livro completo: ${DG_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${DG_CURSO.split('?')[0]}
+Livro completo: ${DG_LIVRO.split('?')[0]} · Villela Academy (videoaulas): ${DG_CURSO.split('?')[0]}
 
 ${dgArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
@@ -14005,7 +13921,7 @@ ${dgArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'direito-esportivo', 'index.html'), layout(
       'Direito Esportivo: a série do curso | Villela Stay',
-      `A série Direito Esportivo, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${dxNoAr} artigos no ar.`,
+      `A série Direito Esportivo, de Augusto Villela: a matéria em partes curtas, uma por assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes. ${dxNoAr} artigos no ar.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
@@ -14029,13 +13945,10 @@ ${dgArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     DX_PATHS = ['/direito-esportivo/', ...dxArtigos.map(a => a.caminho), ...dxApoio.map(d => `/direito-esportivo/apoio/${d.chave}.html`)];
     DX_LLMS = `## Blog: Direito Esportivo (${dxNoAr} artigos, em português)
 
-Série do livro e do curso *Direito Esportivo — para o dia a dia, o estudo e o trabalho*, de Augusto
-Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
-que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, conversa por voz,
-escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
-defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
+Série do livro e do curso *Direito Esportivo*, de Augusto Villela: a matéria em partes curtas, uma por
+assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes.
 Índice da série: ${SITE_URL}/direito-esportivo/
-Livro completo: ${DX_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${DX_CURSO.split('?')[0]}
+Livro completo: ${DX_LIVRO.split('?')[0]} · Villela Academy (videoaulas): ${DX_CURSO.split('?')[0]}
 
 ${dxArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
@@ -14263,7 +14176,7 @@ ${dxArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     }];
     fs.writeFileSync(path.join(od, 'direito-portuario', 'index.html'), layout(
       'Direito Portuário e Marítimo: a série do curso | Villela Stay',
-      `A série Direito Portuário e Marítimo, de Augusto Villela: o Gemini e o ecossistema Google com método, para o dia a dia, o estudo e o trabalho — pedir bem, privacidade, escrita, pesquisa com fontes, NotebookLM, IA criativa, SynthID, agentes e um plano de trinta dias. ${dpNoAr} artigos no ar.`,
+      `A série Direito Portuário e Marítimo, de Augusto Villela: a matéria em partes curtas, uma por assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes. ${dpNoAr} artigos no ar.`,
       `
 <div class="cap">
   <section class="cap-hub-hero">
@@ -14287,13 +14200,10 @@ ${dxArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     DP_PATHS = ['/direito-portuario/', ...dpArtigos.map(a => a.caminho), ...dpApoio.map(d => `/direito-portuario/apoio/${d.chave}.html`)];
     DP_LLMS = `## Blog: Direito Portuário e Marítimo (${dpNoAr} artigos, em português)
 
-Série do livro e do curso *Direito Portuário e Marítimo — para o dia a dia, o estudo e o trabalho*, de Augusto
-Villela: o Gemini e o ecossistema Google usados com método — a diferença entre a IA que responde e a
-que age, o mapa dos produtos, como o modelo erra, pedir e iterar, privacidade, conversa por voz,
-escrita, planejamento, pesquisa aprofundada, busca com IA, estudo com as próprias fontes, pesquisa
-defensável, educação, imagem, vídeo, som, SynthID e publicação, agentes e um plano de trinta dias.
+Série do livro e do curso *Direito Portuário e Marítimo*, de Augusto Villela: a matéria em partes curtas, uma por
+assunto, a partir do livro. Cada artigo abre com resumo, índice e perguntas frequentes.
 Índice da série: ${SITE_URL}/direito-portuario/
-Livro completo: ${DP_LIVRO.split('?')[0]} · Curso on-line (25 videoaulas): ${DP_CURSO.split('?')[0]}
+Livro completo: ${DP_LIVRO.split('?')[0]} · Villela Academy (videoaulas): ${DP_CURSO.split('?')[0]}
 
 ${dpArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `;
