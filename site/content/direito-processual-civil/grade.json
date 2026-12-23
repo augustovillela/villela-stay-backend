@@ -29,7 +29,7 @@
    "n": 5,
    "chave": "005-cap01-o-codigo-de-1939-o-primeiro-codigo-n",
    "titulo": "Os Códigos de Processo Civil de 1939 e de 1973",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 6,
@@ -701,7 +701,7 @@
    "n": 117,
    "chave": "117-cap16-caso-de-abertura-e-prova-documental",
    "titulo": "Prova documental (arts. 405 a 438)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 118,
@@ -839,7 +839,7 @@
    "n": 140,
    "chave": "140-cap19-cumprimento-provisorio-arts-520-a-52",
    "titulo": "Cumprimento provisório da sentença (arts. 520 a 522)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 141,
@@ -863,7 +863,7 @@
    "n": 144,
    "chave": "144-cap19-padroes-de-cobranca-por-banca-sem-re",
    "titulo": "Cumprimento de sentença: como as bancas cobram e pegadinhas",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 145,
@@ -1067,13 +1067,13 @@
    "n": 178,
    "chave": "178-cap24-jurisprudencia-e-precedentes-arts-92",
    "titulo": "Jurisprudência e precedentes (arts. 926 a 928)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 179,
    "chave": "179-cap24-ordem-dos-processos-nos-tribunais-ar",
    "titulo": "Ordem dos processos nos tribunais (arts. 929 a 946)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 180,
@@ -1097,19 +1097,19 @@
    "n": 183,
    "chave": "183-cap24-acao-rescisoria-sintese-e-incidente",
    "titulo": "Ação rescisória: síntese e IRDR (arts. 976 a 987)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 184,
    "chave": "184-cap24-reclamacao-arts-988-a-993",
    "titulo": "Reclamação (arts. 988 a 993)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 185,
    "chave": "185-cap24-dispositivos-centrais-lei-seca-curta",
    "titulo": "Processos nos tribunais: dispositivos centrais do CPC",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 186,
@@ -1193,7 +1193,7 @@
    "n": 199,
    "chave": "199-cap27-caso-de-abertura-e-recurso-ordinario",
    "titulo": "Recurso ordinário (arts. 1.027 e 1.028): o caso da construtora",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 200,
@@ -1223,19 +1223,19 @@
    "n": 204,
    "chave": "204-cap27-juizo-de-admissibilidade-na-origem-e",
    "titulo": "Admissibilidade na origem e agravo (arts. 1.030 e 1.042)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 205,
    "chave": "205-cap27-julgamento-por-amostragem-recursos-r",
    "titulo": "Recursos repetitivos: julgamento por amostragem (arts. 1.036 a 1.041)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 206,
    "chave": "206-cap27-embargos-de-divergencia-arts-1-043-e",
    "titulo": "Embargos de divergência, reclamação e Lei 8.038/1990",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 207,
@@ -1247,7 +1247,7 @@
    "n": 208,
    "chave": "208-cap28-consignacao-em-pagamento-arts-539-a",
    "titulo": "Consignação em pagamento (arts. 539 a 549)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 209,
@@ -1337,7 +1337,7 @@
    "n": 223,
    "chave": "223-cap31-caso-de-abertura-e-por-que-o-cpc-197",
    "titulo": "Por que o CPC/1973 ainda importa: o caso do médico endividado",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 224,
@@ -1469,7 +1469,7 @@
    "n": 245,
    "chave": "245-cap34-acoes-locaticias-lei-8-245-1991-arts",
    "titulo": "Ações locatícias (Lei 8.245/1991, arts. 58 a 75)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 246,
@@ -1517,13 +1517,13 @@
    "n": 253,
    "chave": "253-cap35-disposicoes-finais-e-transitorias-do",
    "titulo": "Disposições finais e transitórias do CPC (arts. 1.045 a 1.072)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 254,
    "chave": "254-cap35-jurisprudencia-e-precedentes-leitura",
    "titulo": "Jurisprudência e precedentes: o que o art. 927 manda observar",
-   "tem_artigo": false
+   "tem_artigo": true
   }
  ]
 }
