@@ -1,1 +1,1832 @@
-{}
+{
+ "001-cap02-como-ler-uma-linha-do-tempo-de-ideia": [
+  [
+   "Que perguntas devo fazer ao estudar cada etapa do pensamento jurídico?",
+   "O post sugere três perguntas: que problema aquela etapa quis resolver, que conceito ela deixou e que crítica ela provocou. Assim a linha do tempo deixa de ser uma lista de datas e vira uma sucessão de respostas a problemas."
+  ],
+  [
+   "O que os gregos queriam dizer com justo por natureza e justo por convenção?",
+   "Os gregos distinguiam o que vale por natureza (physis) do que vale por decisão humana (nomos). Daí nasce a pergunta sobre se a lei vale porque é lei ou porque é justa, que atravessa toda a história do Direito."
+  ]
+ ],
+ "002-cap02-roma-jus-lex-e-aequitas-e-idade-medi": [
+  [
+   "O que significam as palavras romanas jus, lex e aequitas?",
+   "Jus é o direito, o que é devido a cada um, e também a ordem jurídica como um todo. Lex é a lei, o ato de autoridade que põe a norma, e aequitas é a equidade, o ajuste da regra ao caso concreto em nome do justo."
+  ],
+  [
+   "Como o pensamento medieval dividia as leis?",
+   "Seguindo Tomás de Aquino, o post apresenta a lei eterna (a razão divina que governa o universo), a lei natural (a participação do ser racional nessa ordem) e a lei humana (a razão do legislador, que concretiza a lei natural). Há ainda a lei divina, que vem da revelação e complementa o que a razão sozinha não alcança."
+  ]
+ ],
+ "003-cap02-idade-moderna-razao-contrato-e-direi": [
+  [
+   "O que mudou na ideia de fundamento do Direito com a modernidade?",
+   "O fundamento do Direito deixou de estar em Deus e passou para a razão e o consentimento. O direito natural passou a ser dedutível da razão humana, sem depender de revelação."
+  ],
+  [
+   "Como Hobbes, Locke e Rousseau entendem o pacto que funda o poder político?",
+   "Em Hobbes, o pacto serve à segurança e concentra o poder no soberano. Em Locke, protege direitos preexistentes e funda um poder limitado, e em Rousseau cria a vontade geral como fundamento da lei."
+  ]
+ ],
+ "004-cap02-seculo-xx-crise-do-formalismo-e-giro": [
+  [
+   "As correntes do século XX acabaram com o positivismo jurídico?",
+   "Não. O post explica que essas correntes não refutam o positivismo, mas ampliam o objeto de estudo: o Direito passa a ser visto também como prática, poder e valor."
+  ],
+  [
+   "Por que o julgamento de Nuremberg é importante para a teoria do Direito?",
+   "Porque colocou o problema de julgar agentes que cumpriam leis do próprio regime. Isso levou a questionar se obedecer à lei seria justificativa suficiente e se a validade jurídica seria o único critério a considerar."
+  ]
+ ],
+ "005-cap02-pos-guerra-constituicoes-direitos-hu": [
+  [
+   "O que mudou no Direito depois de 1945?",
+   "Depois de 1945, o Ocidente passou a reconstruir o Direito sobre a dignidade da pessoa humana. Segundo Barroso, isso aparece em marcos históricos (como o constitucionalismo do pós-guerra na Alemanha e na Itália e, no Brasil, a Constituição de 1988), filosóficos (o pós-positivismo) e teóricos (a força normativa da Constituição)."
+  ],
+  [
+   "O que é o pós-positivismo?",
+   "É a corrente que busca superar o legalismo estrito sem voltar à metafísica jusnaturalista. Ela dá força normativa aos princípios, reaproxima Direito e moral e valoriza a teoria da argumentação."
+  ]
+ ],
+ "006-cap03-o-direito-como-ordem-normativa-entre": [
+  [
+   "O que faz o Direito ser diferente da moral e da religião?",
+   "O Direito é uma ordem normativa institucionalizada e coercível: há órgãos que criam e aplicam as normas, e a sanção é prevista antes e pode ser imposta pelo Estado, mesmo contra a vontade do infrator. Na moral e na religião a reprovação vem da consciência ou da comunidade, sem esse aparato organizado."
+  ],
+  [
+   "Uma mesma conduta pode ser regulada pelo Direito e pela moral ao mesmo tempo?",
+   "Sim. Matar alguém, por exemplo, viola o Direito (crime), a moral (reprovação) e, em regra, as religiões. A diferença está em quem responde e como: o Estado pune por meio de processo, enquanto a comunidade moral reprova por juízo social."
+  ]
+ ],
+ "007-cap03-moral-etica-e-deontologia-e-dever-vi": [
+  [
+   "Qual é a diferença entre moral, ética e deontologia?",
+   "Moral é o conjunto de normas, valores e costumes que orientam a conduta numa comunidade. Ética é a reflexão filosófica sobre essa moral, e deontologia é o conjunto de deveres de uma profissão. O post lembra que, no uso comum, moral e ética muitas vezes são tratadas como sinônimos."
+  ],
+  [
+   "A moral pessoal do juiz pode servir de critério para decidir?",
+   "Não. O Direito incorpora conteúdos morais por cláusulas gerais, como boa-fé e função social, mas elas apontam para padrões socialmente aceitos e controláveis por argumentação, e não para a consciência privada do julgador."
+  ]
+ ],
+ "008-cap03-o-conteudo-etico-da-constituicao-de": [
+  [
+   "Quais são os pontos do núcleo ético da Constituição segundo o post?",
+   "São quatro: a dignidade da pessoa humana, os objetivos fundamentais do art. 3º, a moralidade administrativa e o pluralismo com a laicidade do Estado. Eles funcionam como orientação para interpretar as demais normas."
+  ],
+  [
+   "O que significa dizer que o Estado é laico?",
+   "Significa que o Estado não adota uma moral religiosa oficial, pois a Constituição veda aos entes federativos estabelecer cultos ou igrejas, subvencioná-los ou manter com eles relações de dependência ou aliança. O post esclarece que o Estado laico não é hostil à religião."
+  ]
+ ],
+ "009-cap03-moral-pessoal-e-moral-social-os-limi": [
+  [
+   "O juiz pode decidir conforme sua consciência moral ou religiosa?",
+   "Não. A convicção pessoal não é razão de decidir: o juiz deve decidir segundo o Direito, com fundamentação que permita controle das razões."
+  ],
+  [
+   "O que o juiz pode fazer se sua convicção o impede de julgar com isenção?",
+   "Ele pode declarar-se suspeito por motivo de foro íntimo, sem declarar as razões. Assim, não impõe sua moral e também não finge uma imparcialidade que não tem."
+  ]
+ ],
+ "010-cap03-decisoes-essenciais": [
+  [
+   "Que decisões o post reúne para mostrar o encontro entre moral e Direito?",
+   "O quadro lista a ADI 4.277 e a ADPF 132 sobre união estável entre pessoas do mesmo sexo, o REsp 1.183.378/RS sobre casamento civil, a Resolução CNJ 175/2013 e a ADPF 779 sobre a legítima defesa da honra."
+  ],
+  [
+   "O que o STF decidiu na ADPF 779?",
+   "O STF entendeu, por unanimidade, que a tese da legítima defesa da honra é inconstitucional e que ela não pode ser usada em nenhuma fase do processo, sob pena de nulidade."
+  ]
+ ],
+ "011-cap04-por-que-o-debate-importa-e-dois-pont": [
+  [
+   "O positivismo jurídico diz que o Direito não tem nenhuma relação com a moral?",
+   "Não. Segundo o post, o positivismo sustenta que a existência e o conteúdo do Direito dependem de fatos sociais, e não do mérito moral das normas. Ele nega que a moral seja condição de validade, mas admite, por exemplo, que o Direito lida com matérias morais e pode ser avaliado quanto à justiça."
+  ],
+  [
+   "Quais são os três sentidos de positivismo segundo Bobbio?",
+   "Bobbio distingue o positivismo como modo de abordar o Direito (descrevendo-o como é), como teoria (o Direito como produto do Estado, com primado da lei) e como ideologia (a ideia de que se deve obedecer à lei porque é lei). Só o terceiro sentido impõe obediência."
+  ]
+ ],
+ "012-cap04-o-debate-hartfuller-1958": [
+  [
+   "Qual era o ponto central da discussão entre Hart e Fuller?",
+   "Hart defendia separar a pergunta sobre o que o Direito é da pergunta sobre o seu mérito moral. Fuller sustentava que o Direito depende de virtudes internas, a que chamou de moralidade interna do Direito, e que um sistema que as viole de modo extremo falharia em ser Direito."
+  ],
+  [
+   "Como cada lado trata uma lei injusta, como as do regime nazista?",
+   "Quem nega que a lei injusta seja Direito, como Fuller, permite punir quem se valeu dela sem ferir a legalidade. Quem a reconhece como Direito, mas imoral, como o positivismo, a critica moralmente e, para punir, precisa de lei posterior ou de outra solução, com custo para a irretroatividade."
+  ]
+ ],
+ "013-cap04-a-formula-de-radbruch-e-alexy-a-pret": [
+  [
+   "O que diz a fórmula de Radbruch sobre a lei injusta?",
+   "Em regra, a lei posta prevalece, mesmo injusta, em nome da segurança jurídica. Quando a injustiça atinge grau intolerável, ou a lei nega deliberadamente a igualdade, a lei deve ceder. A fórmula não serve para afastar leis apenas por serem comuns ou discutíveis."
+  ],
+  [
+   "O que é a pretensão de correção de Alexy?",
+   "É a tese de que normas, decisões judiciais e o sistema jurídico pretendem necessariamente ser corretos, inclusive moralmente. Por isso, para Alexy, normas extremamente injustas perdem o caráter jurídico, enquanto injustiças menores continuam válidas, ainda que defeituosas."
+  ]
+ ],
+ "014-cap04-positivismo-exclusivo-e-inclusivo-e": [
+  [
+   "Qual é a diferença entre o positivismo exclusivo e o inclusivo?",
+   "Para o positivismo exclusivo, o Direito não incorpora a moral, apenas se refere a ela, e a validade depende de fontes sociais. Para o inclusivo, considerações morais podem determinar o que é Direito quando as fontes sociais as tornam relevantes."
+  ],
+  [
+   "O que é a norma fundamental de Kelsen?",
+   "Segundo o post, um ato ganha validade quando uma norma superior o autoriza, e essa cadeia termina na primeira Constituição. Como a validade dela não pode vir de outra norma jurídica, ela é pressuposta, e essa pressuposição é a norma fundamental."
+  ]
+ ],
+ "015-cap04-hart-o-sistema-como-uniao-de-regras": [
+  [
+   "O que são regras primárias e secundárias para Hart?",
+   "Para Hart, o Direito é a união de regras primárias, que impõem deveres, e regras secundárias, que tratam de reconhecimento, mudança e julgamento. A regra de reconhecimento é o critério último de validade do sistema."
+  ],
+  [
+   "Qual é a principal crítica de Dworkin ao modelo de Hart?",
+   "Dworkin sustenta que identificar o Direito exige argumentos morais e políticos, e que o direito contém princípios com dimensão de peso. Os positivistas respondem, por exemplo, que a controvérsia é questão de grau."
+  ]
+ ],
+ "016-cap04-coercao-sancao-e-obrigatoriedade-e-d": [
+  [
+   "Qual é a diferença entre coercibilidade e obrigatoriedade?",
+   "Coercibilidade é a possibilidade de usar força legítima para impor a norma. Obrigatoriedade trata de por que se deve obedecer, e por isso a coerção sozinha não responde à pergunta moral sobre o dever de obedecer."
+  ],
+  [
+   "Sanção é a mesma coisa que pena?",
+   "Não. O post explica que a sanção é a consequência prevista para o descumprimento e pode ser punitiva, reparatória, de nulidade e, em visões ampliadas, premial."
+  ]
+ ],
+ "017-cap05-jusnaturalismo": [
+  [
+   "O que quer dizer \"natural\" no jusnaturalismo?",
+   "Não significa \"da natureza física\". Significa algo dado por um critério que não depende da vontade do legislador, um direito anterior e superior ao direito posto, que lhe dá fundamento e medida."
+  ],
+  [
+   "O jusnaturalismo ainda tem alguma influência hoje?",
+   "Sim. O post cita a fórmula de Radbruch (a injustiça extrema não é Direito), a dignidade da pessoa humana como fundamento das constituições do pós-guerra e a ideia de direitos humanos como direitos que o Estado reconhece. Isso não significa que o Direito brasileiro seja jusnaturalista, pois esses direitos estão positivados na Constituição."
+  ]
+ ],
+ "018-cap05-positivismos": [
+  [
+   "O que defende o positivismo jurídico?",
+   "Que o Direito é identificado por sua fonte, isto é, por atos humanos e fatos sociais, e não por seu mérito moral. A existência e o conteúdo do Direito dependem de fatos sociais, e a justiça ou a utilidade de uma norma não bastam para dizer se ela é ou deixa de ser Direito."
+  ],
+  [
+   "Quem é positivista precisa obedecer a qualquer lei, mesmo inconstitucional?",
+   "Não. O texto explica que só o positivismo entendido como ideologia impõe o dever de obedecer à lei porque é lei, e que Kelsen e Hart adotam o positivismo como método, que apenas descreve o Direito como ele é. O positivista não está obrigado a aplicar lei inconstitucional, porque a validade da lei depende da Constituição."
+  ]
+ ],
+ "019-cap05-realismos-e-teorias-criticas-e-pos-p": [
+  [
+   "O que defende o realismo jurídico norte-americano de Holmes?",
+   "Que a vida do Direito é experiência e não lógica, e que o Direito pode ser visto como a previsão do que os tribunais farão. O foco sai do texto da lei e vai para a decisão judicial."
+  ],
+  [
+   "O que é o pós-positivismo e qual sua relação com o neoconstitucionalismo?",
+   "O pós-positivismo reúne posições que, sem voltar ao direito natural, afirmam a força normativa dos princípios, a reaproximação entre Direito e moral e a importância da argumentação. Segundo o post, em Barroso ele é a base filosófica do neoconstitucionalismo."
+  ]
+ ],
+ "020-cap05-teoria-tridimensional-do-direito-mig": [
+  [
+   "O que Miguel Reale quer dizer com tridimensionalismo do Direito?",
+   "Para Reale, o Direito é a integração normativa de fatos segundo valores, e fato, valor e norma estão sempre presentes juntos em qualquer fenômeno jurídico. Eles não são camadas somadas, pois cada um pede os outros."
+  ],
+  [
+   "Qual a diferença entre o tridimensionalismo genérico e o específico?",
+   "O genérico apenas justapõe três perspectivas, cada uma estudando um elemento (sociologia, filosofia e ciência do Direito). O específico e concreto, que é o de Reale, estuda as três dimensões unidas em cada momento da experiência jurídica."
+  ]
+ ],
+ "021-cap05-que-teoria-o-juiz-usa-e-jurisprudenc": [
+  [
+   "O juiz brasileiro é obrigado a seguir uma teoria do Direito específica?",
+   "Nenhuma teoria é imposta por lei, mas o ordenamento orienta. O post descreve um modelo misto, com ponto de partida positivista, complementado por princípios e ponderação, com freios argumentativos."
+  ],
+  [
+   "O juiz pode deixar de decidir porque a lei tem lacuna?",
+   "Não. O juiz não se exime de decidir por lacuna e só decide por equidade nos casos previstos em lei, o que contém o arbítrio."
+  ]
+ ],
+ "022-cap06-como-usar-as-fichas-e-hans-kelsen-18": [
+  [
+   "Como são organizadas as fichas de autores desse livro?",
+   "Cada ficha segue a mesma estrutura: problema, tese central, obras confirmadas, termos-chave, como a banca cobra e pegadinha. O texto avisa que as teses são formuladas com cuidado, sem citações literais não conferidas."
+  ],
+  [
+   "O que Kelsen quis resolver com a pureza metodológica?",
+   "Ele buscou construir uma ciência do Direito que descreva o Direito sem confundi-lo com moral, política ou sociologia. Para ele, o Direito é uma ordem de normas escalonadas, em que cada uma tira validade de uma norma superior até a norma fundamental."
+  ]
+ ],
+ "023-cap06-h-l-a-hart-1907-1992-o-sistema-de-re": [
+  [
+   "O que é a regra de reconhecimento para Hart?",
+   "É o critério último de validade do sistema jurídico e existe como prática social dos agentes oficiais. Não é uma norma moral."
+  ],
+  [
+   "Hart nega qualquer ligação entre Direito e moral?",
+   "Não. O post aponta como erro dizer que Hart nega qualquer conexão entre Direito e moral, pois ele admite um conteúdo mínimo de direito natural e a avaliação moral do Direito. Ele também critica a teoria do comando de Austin."
+  ]
+ ],
+ "024-cap06-ronald-dworkin-1931-2013-principios": [
+  [
+   "Qual a diferença entre regras e princípios para Dworkin?",
+   "Para Dworkin, as regras se aproximam do tudo ou nada, enquanto os princípios têm dimensão de peso. Por isso, nos casos difíceis, os juízes argumentam com princípios e não apenas aplicam regras."
+  ],
+  [
+   "Dworkin dá ao juiz liberdade ampla para decidir conforme sua moral?",
+   "Não. Ele nega a discricionariedade forte e exige que o juiz decida com integridade, buscando a interpretação que melhor se ajuste à prática jurídica e que melhor a justifique moralmente."
+  ]
+ ],
+ "025-cap06-jurgen-habermas-n-1929-direito-democ": [
+  [
+   "Como Habermas explica a legitimidade do Direito?",
+   "Para Habermas, a legitimidade do Direito moderno vem de um processo democrático de formação da opinião e da vontade, no qual os destinatários das normas podem se ver como seus autores. Assim o Direito seria ao mesmo tempo coercitivo e válido por boas razões."
+  ],
+  [
+   "Qual a diferença entre a visão de Habermas e a de Luhmann sobre o Direito?",
+   "Luhmann descreve o Direito como um subsistema social que se reproduz por suas próprias operações, com o código lícito/ilícito e a função de estabilizar expectativas normativas. Habermas foca na legitimidade democrática e na argumentação. O post alerta para não confundir um autor com o outro."
+  ]
+ ],
+ "026-cap06-miguel-reale-1910-2006-o-tridimensio": [
+  [
+   "Que problema Miguel Reale tenta resolver com sua teoria?",
+   "Ele busca superar a redução do Direito apenas à norma, apenas ao fato ou apenas ao valor. A resposta é o tridimensionalismo específico e concreto, em que fato, valor e norma estão em correlação."
+  ],
+  [
+   "O que são os enfoques dogmático e zetético de Tércio Sampaio Ferraz Júnior?",
+   "No enfoque dogmático, o Direito vigente é o ponto de partida e as questões têm respostas definidas pela decisão. No enfoque zetético, as questões são abertas e investigam o próprio Direito com apoio de história, sociologia e filosofia."
+  ]
+ ],
+ "027-cap06-luis-roberto-barroso-neoconstitucion": [
+  [
+   "Quais são os três marcos do neoconstitucionalismo segundo Barroso?",
+   "Barroso os organiza em marco histórico, filosófico e teórico. O histórico liga-se ao constitucionalismo do pós-guerra e à Constituição de 1988, o filosófico ao pós-positivismo e o teórico à força normativa da Constituição."
+  ],
+  [
+   "Neoconstitucionalismo é o mesmo que ativismo judicial?",
+   "Não. O post aponta como impreciso tratar os dois como sinônimos, embora existam críticas acadêmicas sobre se a teoria sustenta o ativismo."
+  ]
+ ],
+ "028-cap07-o-que-e-direito-comparado": [
+  [
+   "Direito comparado é um ramo do Direito, como o direito civil?",
+   "Não. É um método e uma perspectiva de estudo que confronta ordenamentos ou soluções para problemas equivalentes, e pode ser aplicado ao direito civil, penal ou constitucional de países diferentes."
+  ],
+  [
+   "Para que serve comparar o direito de diferentes países?",
+   "Serve para conhecer e criticar o próprio direito, orientar reformas legislativas, apoiar a interpretação (como argumento persuasivo, nunca fonte vinculante), harmonizar regras por tratados e lidar com contratos e litígios internacionais."
+  ]
+ ],
+ "029-cap07-o-que-e-uma-familia-juridica": [
+  [
+   "Para que serve agrupar os ordenamentos em famílias jurídicas?",
+   "O agrupamento é um instrumento didático, que ajuda o iniciante a organizar a variedade de sistemas. Ele tem limites, porque os ordenamentos reais são híbridos e a globalização aproxima soluções."
+  ],
+  [
+   "O Brasil pertence a qual família jurídica?",
+   "Na visão didática do post, o Brasil está na família romano-germânica (civil law), marcada pela lei codificada e pela doutrina. Já o common law se forma pela decisão judicial e pelo precedente."
+  ]
+ ],
+ "030-cap07-a-familia-romano-germanica-civil-law": [
+  [
+   "Quais são as principais características da família romano-germânica (civil law)?",
+   "A lei, em especial a lei codificada, é a fonte primária, e o raciocínio parte do texto legal e de conceitos gerais. Também se destacam a codificação, o papel da doutrina, o juiz como aplicador da norma, a carreira judicial e um processo de tendência inquisitorial."
+  ],
+  [
+   "O que o juiz brasileiro deve fazer quando a lei é omissa?",
+   "Segundo o art. 4º da LINDB, deve decidir de acordo com a analogia, os costumes e os princípios gerais de direito. A jurisprudência não aparece nessa lista como fonte autônoma, o que convive hoje com dispositivos do CPC que dão eficácia obrigatória a certos precedentes."
+  ]
+ ],
+ "031-cap07-a-familia-do-common-law": [
+  [
+   "Como nasceu o common law?",
+   "Nasceu na Inglaterra, a partir da atuação de tribunais reais que, ao longo dos séculos, construíram por meio de decisões um direito comum ao reino. Ao lado dele se desenvolveu a equity, jurisdição de equidade que complementava os remédios do common law."
+  ],
+  [
+   "No common law não existem leis, só decisões de tribunais?",
+   "Não. O post explica que o common law moderno é intensamente legislado. A diferença está no modo de raciocinar: a lei é lida à luz da jurisprudência que a interpreta, e o precedente continua sendo um dos pilares do sistema."
+  ]
+ ],
+ "032-cap07-sistemas-mistos-e-direitos-religioso": [
+  [
+   "O que é um sistema jurídico misto e o Brasil se enquadra nele?",
+   "Sistema misto é o ordenamento que combina elementos de mais de uma tradição, como a Escócia, a Louisiana e o Quebec. O Brasil costuma ser descrito como romano-germânico com influências de common law, e não como misto em sentido técnico, porque sua estrutura básica continua sendo a da lei codificada."
+  ],
+  [
+   "O direito muçulmano é um conjunto de regras uniforme?",
+   "Não. O post explica que é um direito de fundamento religioso, mas que há escolas, interpretações e legislações nacionais bastante diferentes. Na prática atual, muitos países de maioria muçulmana adotam sistemas mistos."
+  ]
+ ],
+ "033-cap07-o-brasil-e-as-familias-juridicas": [
+  [
+   "A qual família jurídica pertence o direito brasileiro?",
+   "À família romano-germânica, por razões históricas e estruturais, como a Constituição escrita, os códigos e as leis como fontes primárias. A legalidade é princípio estruturante."
+  ],
+  [
+   "O Brasil adotou o sistema de precedentes do common law?",
+   "Há uma aproximação, chamada de commonlization, com valorização dos precedentes em dispositivos do CPC e da Constituição. O CPC/2015 incorporou técnicas associadas ao common law, mas manteve a estrutura de civil law."
+  ]
+ ],
+ "034-cap07-decisoes-e-marcos-essenciais": [
+  [
+   "Por que os marcos desse tema são normativos e não jurisprudenciais?",
+   "Porque o capítulo trata de teoria comparada, e a jurisprudência é transversal. Por isso o post destaca os artigos 926, 927 e 489, § 1º, V, do CPC, além da Lei 15.484/2026."
+  ],
+  [
+   "O que os arts. 926 e 927 do CPC estabeleceram, segundo o post?",
+   "Positivaram, em 2015, o dever de estabilidade, integridade e coerência da jurisprudência e a eficácia obrigatória de pronunciamentos qualificados. O post também diz que a Lei 15.484/2026 ampliou o rol do art. 927."
+  ]
+ ],
+ "035-cap08-por-que-dividir-o-direito-e-direito": [
+  [
+   "Qual a diferença entre direito objetivo e direito subjetivo?",
+   "Direito objetivo é o conjunto de normas que regem a vida social (norma agendi). Direito subjetivo é a faculdade ou poder que a norma confere a alguém (facultas agendi), e tem titular determinado ou determinável."
+  ],
+  [
+   "Os ramos do Direito são compartimentos separados?",
+   "Não. O ordenamento é unitário e a mesma situação da vida pode envolver vários ramos ao mesmo tempo. O post dá o exemplo da compra de um imóvel por uma empresa, que pode envolver direito civil, empresarial, tributário, administrativo, registral e processual."
+  ]
+ ],
+ "036-cap08-direito-publico-e-direito-privado": [
+  [
+   "Como distinguir direito público de direito privado?",
+   "Os critérios clássicos olham o interesse predominante (público ou particular), os sujeitos, a natureza da relação (subordinação ou coordenação) e o espaço da autonomia da vontade. Nenhum critério isolado resolve todos os casos, então o método prático é combiná-los."
+  ],
+  [
+   "Por que a fronteira entre os dois ramos hoje é menos nítida?",
+   "Porque há fenômenos como a publicização do direito privado, em que normas cogentes protegem a parte vulnerável, e a privatização do direito público, em que técnicas privadas entram na atividade estatal. A constitucionalização também espalha valores constitucionais por todos os ramos."
+  ]
+ ],
+ "037-cap08-as-demais-divisoes-do-direito": [
+  [
+   "Qual é a diferença entre direito material e direito processual?",
+   "O direito material define o que cada um pode exigir, como o direito do credor ao pagamento. O direito processual regula como se pede, se prova e se decide em juízo, por meio de petição, prazo, prova e recurso."
+  ],
+  [
+   "O que distingue normas cogentes de normas dispositivas?",
+   "As normas cogentes são imperativas e não podem ser afastadas pela vontade das partes. As dispositivas, também chamadas supletivas, valem apenas se as partes não dispuserem de outro modo."
+  ]
+ ],
+ "038-cap09-a-pergunta-da-teoria-e-a-teoria-da-v": [
+  [
+   "Por que a teoria do direito pergunta qual é a natureza do direito subjetivo?",
+   "Porque a resposta muda a forma de explicar situações práticas, como a proteção de uma criança ou de uma pessoa em coma, que não têm vontade juridicamente relevante. Também importa para saber se um terceiro beneficiado indiretamente por um contrato tem direito."
+  ],
+  [
+   "O que diz a teoria da vontade sobre o direito subjetivo?",
+   "Para ela, o direito subjetivo é um poder, uma esfera em que a vontade do titular prevalece, reconhecida e garantida pelo ordenamento. O post cita Savigny e Windscheid como autores dessa linha."
+  ]
+ ],
+ "039-cap09-a-teoria-do-interesse-e-teorias-mist": [
+  [
+   "O que diz a teoria do interesse sobre o direito subjetivo?",
+   "Para ela, o direito subjetivo é um interesse juridicamente protegido, e a vontade é apenas um meio de realizá-lo. Jhering é o autor associado a essa ideia."
+  ],
+  [
+   "Quais são as críticas à teoria do interesse e o que propõe a teoria mista?",
+   "Critica-se que pode haver interesse sem direito e direito sem interesse pessoal, além de o conceito de interesse ser vago. A teoria mista combina interesse e poder da vontade, mas acumula as críticas das duas teorias."
+  ]
+ ],
+ "040-cap09-a-analise-de-hohfeld": [
+  [
+   "Quais são as quatro posições elementares de Hohfeld?",
+   "São pretensão, privilégio (ou liberdade), poder e imunidade. Hohfeld as propôs para decompor os diferentes usos da palavra direito."
+  ],
+  [
+   "Para que serve a análise de Hohfeld na prática?",
+   "É uma ferramenta de precisão: antes de discutir se alguém tem direito, pergunta-se qual das posições está em jogo, como exigir algo de outra pessoa, ter liberdade de agir, poder alterar situações jurídicas ou estar protegido contra alterações."
+  ]
+ ],
+ "041-cap09-direito-subjetivo-pretensao-acao-exc": [
+  [
+   "Se a pretensão prescreve, o direito deixa de existir?",
+   "Segundo o post, não: prescrita a pretensão, o direito subsiste como direito, mas o titular não pode exigir a prestação em juízo se a prescrição for alegada por quem ela beneficia. Cada caso depende dos fatos e dos prazos aplicáveis."
+  ],
+  [
+   "O que é um direito potestativo?",
+   "É o poder de, por ato de vontade unilateral, alterar a esfera jurídica de outra pessoa, que fica em sujeição. Não há prestação a ser cumprida, pois o efeito se produz sem a colaboração do outro lado; exemplos são anular um negócio por defeito de consentimento e revogar mandato."
+  ]
+ ],
+ "042-cap09-um-mapa-de-situacoes-juridicas-subje": [
+  [
+   "Para que serve o mapa de situações jurídicas subjetivas?",
+   "Ele reúne o vocabulário das posições jurídicas em uma visão de conjunto, separando situações ativas (vantagem) e passivas (desvantagem), como direito subjetivo e dever, ou direito potestativo e sujeição. É um roteiro para identificar as posições jurídicas em uma questão ou caso."
+  ],
+  [
+   "Qual a relação entre pretensão e prescrição no Código Civil de 2002?",
+   "O Código Civil de 2002 positivou a pretensão como objeto da prescrição, no art. 189, superando a fórmula do Código de 1916, que falava em prescrição das ações pessoais e reais. Os prazos específicos devem ser buscados em material de Direito Civil."
+  ]
+ ],
+ "043-cap10-texto-norma-e-dispositivo": [
+  [
+   "Texto de lei e norma são a mesma coisa?",
+   "Não. O texto é a sequência de palavras publicada em veículo oficial; a norma é o sentido extraído desse texto pela interpretação. Por isso um mesmo texto pode gerar várias normas, e uma mesma norma pode decorrer de vários textos."
+  ],
+  [
+   "Como é a estrutura lógica típica de uma norma jurídica?",
+   "A norma liga uma hipótese, que descreve uma situação abstrata, a uma consequência, que é o efeito jurídico. O esquema é: se A, então deve ser B. O verbo é dever ser, porque a norma indica o que deve acontecer, e não o que acontece."
+  ]
+ ],
+ "044-cap10-especies-de-normas": [
+  [
+   "Qual é a diferença entre regras e princípios?",
+   "Segundo o post, as regras descrevem condutas específicas e se aplicam no modo tudo ou nada, enquanto os princípios enunciam valores e fins mais gerais e podem ser realizados em graus. O conflito entre regras se resolve no plano da validade, e a colisão entre princípios, por ponderação."
+  ],
+  [
+   "O que são normas primárias e secundárias?",
+   "No uso comum dos manuais brasileiros, a norma primária prescreve a conduta devida e a secundária prescreve a sanção pelo descumprimento. O post avisa que Kelsen usa os termos de outra forma, o que gera confusão de terminologia."
+  ]
+ ],
+ "045-cap10-existencia-validade-vigencia-vigor-e": [
+  [
+   "Qual é a diferença entre existência e validade de uma norma?",
+   "A existência pergunta se a norma foi editada por ato reconhecível de autoridade competente. A validade pergunta se foi editada conforme o ordenamento, em competência, processo e conteúdo."
+  ],
+  [
+   "O que diferencia vigência, vigor e eficácia?",
+   "Vigência é o período em que a norma está em vigor, vigor é a força vinculante e eficácia jurídica é a aptidão para produzir efeitos. A eficácia social, ou efetividade, mede o quanto a norma é cumprida na prática."
+  ]
+ ],
+ "046-cap10-vigencia-no-tempo-a-lindb-e-a-lc-95": [
+  [
+   "Quando uma lei começa a valer se ela não disser nada sobre isso?",
+   "Pela regra supletiva da LINDB, a lei começa a vigorar em todo o país quarenta e cinco dias depois de oficialmente publicada. A própria lei pode fixar prazo diferente ou determinar vigência imediata."
+  ],
+  [
+   "O que a LC 95/1998 exige sobre vigência e revogação?",
+   "Exige que a vigência seja indicada de forma expressa, reservando a cláusula de vigência na data da publicação às leis de pequena repercussão. Também exige que a cláusula de revogação enumere as leis ou disposições revogadas, evitando o genérico revogam-se as disposições em contrário."
+  ]
+ ],
+ "047-cap10-aplicacao-da-lei-no-tempo-efeito-ime": [
+  [
+   "A lei nova pode atingir situações já consumadas?",
+   "Como regra, a lei em vigor tem efeito imediato e geral, mas respeita o ato jurídico perfeito, o direito adquirido e a coisa julgada. Essas três figuras têm estatura constitucional, de modo que a lei não pode violá-las."
+  ],
+  [
+   "A lei penal pode retroagir?",
+   "Segundo o post, a lei penal não retroage, salvo para beneficiar o réu. A irretroatividade é a regra geral, e a retroatividade expressa exige justificativa constitucional."
+  ]
+ ],
+ "048-cap10-integracao-e-aplicacao-lindb-arts-3o": [
+  [
+   "Alguém pode deixar de cumprir a lei alegando que não a conhece?",
+   "Em regra, não. O art. 3º da LINDB diz que ninguém se escusa de cumprir a lei alegando que não a conhece, presunção necessária para a segurança jurídica, embora o erro de proibição no direito penal tenha tratamento próprio."
+  ],
+  [
+   "O que os arts. 4º e 5º da LINDB determinam ao juiz?",
+   "O art. 4º manda decidir pela analogia, pelos costumes e pelos princípios gerais de direito quando a lei for omissa. O art. 5º manda atender, na aplicação da lei, aos fins sociais a que ela se dirige e às exigências do bem comum."
+  ]
+ ],
+ "049-cap11-o-ponto-de-partida-regras-e-principi": [
+  [
+   "Qual foi a crítica de Dworkin ao positivismo de regras?",
+   "Dworkin sustentou que o direito não é apenas um conjunto de regras identificáveis pela origem. Em casos difíceis, o juiz recorre a princípios, que fazem parte do direito e o vinculam, o que exige argumento moral e político para identificar o direito."
+  ],
+  [
+   "Como regras e princípios se aplicam, segundo Dworkin?",
+   "As regras se aplicam no modo tudo ou nada: ou a regra é válida e sua consequência deve ser aceita, ou não é válida e nada contribui para a decisão. Os princípios têm dimensão de peso: incidem, mas podem ser superados por outros."
+  ]
+ ],
+ "050-cap11-alexy-principios-como-mandamentos-de": [
+  [
+   "O que significa dizer que princípios são mandamentos de otimização?",
+   "Significa que os princípios ordenam que algo seja realizado na maior medida possível, dentro das possibilidades fáticas e jurídicas, e por isso podem ser satisfeitos em graus diferentes. As regras, ao contrário, só podem ser cumpridas ou não cumpridas."
+  ],
+  [
+   "Como se resolve a colisão entre dois princípios?",
+   "Por ponderação: no caso concreto, um princípio cede diante do outro, sem ser invalidado, e os dois continuam no sistema. A prioridade entre eles é condicionada às circunstâncias do caso, e pode se inverter em outras condições."
+  ]
+ ],
+ "051-cap11-avila-regras-principios-e-postulados": [
+  [
+   "Como Humberto Ávila define regras e princípios?",
+   "Para ele, regras são normas descritivas, aplicadas por subsunção, e princípios são normas finalísticas, que estabelecem um estado de coisas a ser promovido. Ele critica o modelo de tudo ou nada e o de otimização."
+  ],
+  [
+   "O que são postulados normativos aplicativos?",
+   "São normas de segundo grau, ou metanormas, que estruturam a aplicação de outras normas, como regras e princípios. Entre eles o autor inclui a ponderação, a proporcionalidade e a razoabilidade."
+  ]
+ ],
+ "052-cap11-colisao-conflito-e-antinomia-distinc": [
+  [
+   "Qual é a diferença entre antinomia e colisão de princípios?",
+   "A antinomia aparente ocorre entre regras do mesmo ordenamento com sentidos contrários e se resolve pelos critérios cronológico, hierárquico e da especialidade. A colisão de princípios se resolve por ponderação e proporcionalidade."
+  ],
+  [
+   "Como a ponderação aparece no direito brasileiro?",
+   "O post cita o CPC/2015: o art. 8º manda observar a proporcionalidade e a razoabilidade, e o art. 489, § 2º, exige que o juiz justifique o objeto e os critérios gerais da ponderação em caso de colisão entre normas."
+  ]
+ ],
+ "053-cap12-sancao-conceito-e-funcao": [
+  [
+   "Sanção é sempre um castigo?",
+   "Na acepção mais comum, sim: é a consequência desfavorável ao infrator, como pena, multa, indenização ou nulidade. Em sentido mais amplo, também pode ser positiva ou premial, isto é, uma vantagem ligada a uma conduta desejada."
+  ],
+  [
+   "Qual a diferença entre sanção, coação e coercibilidade?",
+   "Sanção é a consequência jurídica da conduta. Coação é o uso da força autorizada pelo Direito para impor o cumprimento ou a sanção, e coercibilidade é a possibilidade jurídica de usar essa força. Não se deve confundir com a coação do direito civil, que é um vício que afeta a vontade de quem faz um negócio."
+  ]
+ ],
+ "054-cap12-o-debate-teorico-sancao-coacao-e-con": [
+  [
+   "A obrigação jurídica é só uma ameaça de sanção?",
+   "Para Austin, o direito é comando do soberano apoiado em ameaça, e Kelsen o vê como ordem coativa. Hart critica esses modelos: há obrigações sem sanção provável, e a obrigação é uma razão para impor sanções, não uma consequência delas."
+  ],
+  [
+   "Qual a diferença entre ser obrigado e ter uma obrigação, segundo Hart?",
+   "Ser obrigado é agir sob ameaça, como o assaltado. Ter uma obrigação pressupõe a existência de uma regra social praticada que impõe a conduta, com pressão social séria e persistente em favor da conformidade."
+  ]
+ ],
+ "055-cap12-tipos-de-sancao": [
+  [
+   "Quais são os principais tipos de sanção negativa?",
+   "O post agrupa as sanções negativas em punitivas, reparatórias, de execução forçada, de invalidade (nulidade, anulabilidade e ineficácia) e restritivas de direitos. Há ainda as sanções positivas, também chamadas premiais, como benefícios e incentivos."
+  ],
+  [
+   "Nulidade e anulabilidade são uma espécie de pena?",
+   "Não. São sanções em sentido amplo: consequências do desrespeito a requisitos de validade, pelas quais a ordem jurídica nega efeitos ao ato. A pena, por sua vez, está ligada às sanções punitivas. Cada situação concreta depende dos fatos e da norma aplicável."
+  ]
+ ],
+ "056-cap12-dever-juridico-obrigacao-onus-sujeic": [
+  [
+   "Qual a diferença entre dever jurídico e obrigação?",
+   "Dever jurídico é a conduta imposta pela norma, cujo descumprimento gera sanção. A obrigação é uma espécie de dever, em geral patrimonial, em que o devedor deve ao credor uma prestação; assim, toda obrigação é um dever, mas nem todo dever é obrigação."
+  ],
+  [
+   "O que é ônus jurídico e como ele difere de uma obrigação?",
+   "Ônus é a conduta que o titular precisa adotar para obter uma vantagem para si, sem que ninguém possa exigi-la. Se não for cumprido, a consequência é a perda da vantagem, e não uma pena, como acontece no ônus da prova."
+  ]
+ ],
+ "057-cap12-responsabilidade": [
+  [
+   "O que é responsabilidade no sentido jurídico?",
+   "É a situação de quem deve responder pelo descumprimento de um dever jurídico, sujeitando-se às consequências, como sanção ou reparação. O esquema é dever, descumprimento, ilícito e responsabilidade."
+  ],
+  [
+   "Qual é a diferença entre débito e responsabilidade na teoria civil clássica?",
+   "O débito é o dever de prestar, e a responsabilidade é a sujeição do patrimônio ou da pessoa à execução. Cada caso concreto depende dos fatos e das normas aplicáveis."
+  ]
+ ],
+ "058-cap12-mapa-do-capitulo-e-decisoes-e-marcos": [
+  [
+   "Quais temas o mapa do capítulo reúne?",
+   "Reúne sanção, coação, dever jurídico e responsabilidade, com o debate entre Austin, Kelsen, Hart, Raz e Bobbio. Mostra também figuras como obrigação, ônus, sujeição e encargo."
+  ],
+  [
+   "Existe súmula ou tema que precise ser memorizado nesse assunto?",
+   "Segundo o post, não: para a teoria geral, os marcos são normativos e doutrinários, como Kelsen, Hart, Bobbio, o Código Civil de 2002 (arts. 187 e 927, parágrafo único) e a legalidade na Constituição."
+  ]
+ ],
+ "059-cap13-o-que-se-chama-de-fonte-do-direito": [
+  [
+   "Qual a diferença entre fontes materiais e fontes formais?",
+   "As fontes materiais são os fatores reais que determinam o conteúdo das normas, como necessidades sociais, conflitos de interesse e valores. As fontes formais são as formas pelas quais o direito se exterioriza e pode ser conhecido, como a Constituição, a lei e o costume reconhecido."
+  ],
+  [
+   "As classificações de fontes do Direito são iguais em todos os manuais?",
+   "Não. O post avisa que os rótulos não são uniformes: há autores que chamam a jurisprudência de fonte imediata e outros de mediata. Em prova, o enunciado costuma indicar o sentido adotado; se não indicar, vale a classificação dominante nos manuais."
+  ]
+ ],
+ "060-cap13-a-lei": [
+  [
+   "Por que a lei é a principal fonte do direito brasileiro?",
+   "O Brasil pertence à família romano-germânica, de direito codificado, em que o ponto de partida é o texto normativo. O fundamento é o princípio da legalidade, do art. 5º, II, da CF: ninguém é obrigado a fazer ou deixar de fazer algo senão em virtude de lei."
+  ],
+  [
+   "Lei complementar é hierarquicamente superior à lei ordinária?",
+   "Segundo o texto, a doutrina majoritária e a jurisprudência não veem hierarquia entre elas, e sim campos materiais distintos, cada uma valendo em sua matéria reservada. Tratá-la como superior por exigir quórum maior é uma imprecisão que a banca costuma explorar."
+  ]
+ ],
+ "061-cap13-o-costume": [
+  [
+   "Quais são os dois elementos do costume jurídico?",
+   "Há o elemento objetivo, que é a repetição uniforme, geral e duradoura de uma conduta, e o subjetivo, que é a convicção de que aquilo é juridicamente exigível. Sem o segundo elemento existe apenas um uso ou hábito, e não costume jurídico."
+  ],
+  [
+   "O costume pode revogar uma lei?",
+   "Segundo o post, não. A revogação é ato de outra lei, e o desuso, por mais longo que seja, não revoga o texto. O costume, porém, pode integrar lacunas, já que a LINDB o inclui entre os meios de suprir a omissão da lei."
+  ]
+ ],
+ "062-cap13-jurisprudencia-e-sumulas": [
+  [
+   "Jurisprudência é o mesmo que uma decisão isolada ou uma súmula?",
+   "Não. Jurisprudência é o conjunto de decisões reiteradas de tribunais num mesmo sentido; um acórdão sozinho não faz jurisprudência. A súmula é o enunciado que resume a jurisprudência dominante de um tribunal."
+  ],
+  [
+   "A jurisprudência obriga os juízes no Brasil?",
+   "Em regra, é fonte mediata, que orienta sem obrigar. O post explica que há decisões e enunciados com eficácia vinculante prevista em norma, como a súmula vinculante e o rol do art. 927 do CPC, sem que o Brasil se torne um país de common law."
+  ]
+ ],
+ "063-cap13-doutrina-e-principios-gerais-de-dire": [
+  [
+   "A doutrina obriga o juiz a decidir de determinado modo?",
+   "Em regra, não. A doutrina tem autoridade persuasiva e é fonte mediata, usada como argumento de autoridade e não como norma."
+  ],
+  [
+   "Para que servem os princípios gerais de direito e a equidade?",
+   "Os princípios gerais suprem lacunas e são lembrados como meio de integração. A equidade adapta a regra geral ao caso, mas o juiz só decide por equidade nos casos previstos em lei."
+  ]
+ ],
+ "064-cap13-negocio-juridico-e-autonomia-privada": [
+  [
+   "O contrato pode criar regras sem limite entre as partes?",
+   "Não. O contrato faz lei entre as partes, mas só dentro do que a lei permite: a autonomia privada é fonte de normas entre as partes, subordinada à lei e à ordem pública."
+  ],
+  [
+   "O juiz pode deixar de decidir porque a lei é omissa?",
+   "Não. O CPC, art. 140, proíbe o non liquet, e a LINDB, art. 4º, manda decidir o caso de acordo com a analogia, os costumes e os princípios gerais de direito."
+  ]
+ ],
+ "065-cap14-dogmatica-e-zetetica-dois-modos-de-e": [
+  [
+   "Qual a diferença entre enfoque dogmático e enfoque zetético?",
+   "O enfoque dogmático parte das normas vigentes como ponto de partida e busca a solução de casos concretos. O zetético é investigativo e pergunta pelos próprios pontos de partida, como por que a norma existe e a quem serve."
+  ],
+  [
+   "Dogmática jurídica é o mesmo que dogmatismo?",
+   "Não. Dogmática é a ciência do direito posto, que interpreta, sistematiza e cria critérios para decidir. Dogmatismo seria recusar o pensamento crítico, e a crítica da norma acontece em outro plano, como a zetética, o debate legislativo ou o controle de constitucionalidade."
+  ]
+ ],
+ "066-cap14-revisao-de-norma-juridica-o-que-o-or": [
+  [
+   "Qual a diferença entre texto e norma?",
+   "O dispositivo é o texto, objeto da interpretação, e a norma é o sentido que resulta dele. Um mesmo dispositivo pode gerar várias normas, e uma norma pode derivar de vários dispositivos."
+  ],
+  [
+   "O que são normas primárias e secundárias?",
+   "Para Hart, as primárias impõem deveres de conduta e as secundárias tratam delas, por meio de regras de reconhecimento, alteração e julgamento. Em Kelsen, a primária é a que prescreve a sanção ao ilícito, e o texto avisa que a terminologia aparece invertida em trechos de uma obra póstuma."
+  ]
+ ],
+ "067-cap14-o-ordenamento-juridico-e-seus-atribu": [
+  [
+   "Quais são os três atributos do ordenamento jurídico segundo Bobbio?",
+   "São a unidade, a coerência e a completude. A unidade pergunta se as normas se reconduzem a um fundamento comum, a coerência se elas se harmonizam e a completude se há norma para todo caso."
+  ],
+  [
+   "O que acontece quando há antinomia ou lacuna no ordenamento?",
+   "Na antinomia, duas normas são incompatíveis, e o sistema responde com critérios de solução. Na lacuna falta norma para o caso, e a resposta é a integração, por analogia, costumes e princípios gerais. Bobbio diz que a antinomia é excesso de normas e a lacuna, falta de normas."
+  ]
+ ],
+ "068-cap14-lacunas-e-integracao-completude": [
+  [
+   "O juiz pode deixar de decidir porque não há lei sobre o caso?",
+   "Não. O art. 140 do CPC proíbe o juiz de se eximir de decidir sob a alegação de lacuna ou obscuridade do ordenamento, o que se chama de proibição do non liquet. Por isso a completude é uma exigência normativa: o juiz sempre decide, recorrendo aos meios admitidos."
+  ],
+  [
+   "Quais são os tipos de lacuna?",
+   "O post apresenta três: a normativa (não há norma para o caso), a ontológica (há norma, mas ela envelheceu frente aos fatos) e a axiológica (há norma, mas sua aplicação levaria a solução injusta). Só a normativa autoriza integração em sentido estrito."
+  ]
+ ],
+ "069-cap14-antinomias-e-criterios-de-solucao-co": [
+  [
+   "O que é uma antinomia jurídica?",
+   "É a incompatibilidade entre duas normas do mesmo ordenamento, com o mesmo âmbito de validade, de modo que cumprir uma implica descumprir a outra."
+  ],
+  [
+   "Quais critérios resolvem uma antinomia aparente?",
+   "Os critérios clássicos são o hierárquico, em que a norma superior prevalece, o cronológico, em que a posterior prevalece, e o da especialidade, em que a especial prevalece sobre a geral. Se nenhum resolve, ou eles conflitam entre si, a antinomia é real."
+  ]
+ ],
+ "070-cap14-competencia-nao-e-hierarquia-o-feder": [
+  [
+   "Lei federal é sempre superior à lei estadual?",
+   "Não. O post explica que não há hierarquia entre entes federativos, e sim repartição constitucional de competências. A lei de um ente que invade a competência de outro é inconstitucional, e não simplesmente inferior."
+  ],
+  [
+   "O que acontece com a lei estadual quando surge uma lei federal de normas gerais?",
+   "Na competência concorrente, a lei estadual tem a eficácia suspensa no que contrariar a norma geral federal, segundo o art. 24, § 4º. Ela não é revogada e, em termos de manual, recupera a eficácia se a lei federal deixar de existir."
+  ]
+ ],
+ "071-cap14-o-ordenamento-brasileiro-visao-de-co": [
+  [
+   "Quais são os três elementos que o esquema usa para descrever o ordenamento brasileiro?",
+   "O esquema organiza o ordenamento em unidade (hierarquia, com a Constituição no topo), coerência (tratamento das antinomias) e completude (tratamento das lacunas)."
+  ],
+  [
+   "Que critérios o esquema indica para resolver antinomias?",
+   "O esquema lista os critérios hierárquico, cronológico e da especialidade. Em caso de conflito entre eles, indica, por exemplo, que hierárquico prevalece sobre cronológico e que especialidade prevalece sobre cronológico, em regra."
+  ]
+ ],
+ "072-cap15-hans-kelsen-e-a-teoria-pura-do-direi": [
+  [
+   "O que significa dizer que a teoria de Kelsen é pura?",
+   "Significa que a ciência do direito deve ser livre de elementos estranhos, como psicologia, sociologia, ética e política. Não se nega que o direito se relacione com a moral na vida social: o jurista apenas descreve o que o direito prescreve, sem misturar juízos morais."
+  ],
+  [
+   "O que é a norma fundamental de Kelsen?",
+   "É a pressuposição de que se deve agir como a primeira Constituição prescreve, ou seja, de que ela é válida. Ela não é posta por ato de vontade, não é a própria Constituição nem uma regra moral, e serve de fundamento de validade da primeira Constituição."
+  ]
+ ],
+ "073-cap15-hart-regra-de-reconhecimento": [
+  [
+   "O que é a regra de reconhecimento de Hart?",
+   "É uma regra social, praticada por juízes e outras autoridades, que especifica os critérios de validade das demais normas. Não é pressuposta em abstrato: é um fato social complexo, a prática efetiva dos tribunais de identificar o direito por certos critérios."
+  ],
+  [
+   "Qual a diferença entre o fundamento do sistema em Kelsen e em Hart?",
+   "Em Kelsen, o fundamento último é a norma fundamental, pressuposta pelo jurista. Em Hart, é a regra de reconhecimento, uma prática social de funcionários do sistema."
+  ]
+ ],
+ "074-cap15-a-piramide-brasileira": [
+  [
+   "Como é desenhada a pirâmide de Kelsen no Brasil?",
+   "Com a Constituição Federal e as emendas no topo, depois as leis e demais espécies do art. 59, em seguida os atos infralegais, como decretos regulamentares e portarias, e por fim os atos individuais, como sentenças e contratos."
+  ],
+  [
+   "Existe hierarquia entre lei complementar e lei ordinária ou entre lei federal, estadual e municipal?",
+   "Segundo o post, a doutrina majoritária e a jurisprudência veem entre lei complementar e ordinária campos materiais distintos, e não hierarquia. Entre leis de entes diferentes também não há hierarquia, mas repartição de competências."
+  ]
+ ],
+ "075-cap15-a-constituicao-supremacia-rigidez-e": [
+  [
+   "Por que a rigidez da Constituição importa para o controle de constitucionalidade?",
+   "Porque a Constituição só muda por processo mais difícil que o das leis. Sem essa diferença de grau, a lei posterior simplesmente alteraria a Constituição."
+  ],
+  [
+   "O que são as cláusulas pétreas?",
+   "São os limites ao poder de reforma previstos no art. 60, § 4º, que vedam propostas de emenda tendentes a abolir a forma federativa de Estado, o voto direto, secreto, universal e periódico, a separação dos Poderes e os direitos e garantias individuais."
+  ]
+ ],
+ "076-cap15-bloco-de-constitucionalidade": [
+  [
+   "O que é bloco de constitucionalidade?",
+   "É a expressão usada para o conjunto de normas que servem de parâmetro para o controle de constitucionalidade, além do texto formal da Constituição. Ele pode ser entendido em sentido restrito ou amplo."
+  ],
+  [
+   "Por que ampliar o bloco de constitucionalidade é controvertido?",
+   "Porque ampliar o parâmetro de controle aumenta a possibilidade de declarar inconstitucionalidade, com risco de subjetivismo e de maior margem para o Judiciário substituir o juízo do legislador."
+  ]
+ ],
+ "077-cap15-controle-de-constitucionalidade-visa": [
+  [
+   "Para que serve o controle de constitucionalidade?",
+   "Se a Constituição é suprema e rígida, a lei que a contraria é inválida. O controle de constitucionalidade é o mecanismo institucional para reconhecer e remover essa invalidade."
+  ],
+  [
+   "Qual a diferença entre o controle difuso e o concentrado?",
+   "No difuso, qualquer juiz ou tribunal examina a questão constitucional no caso concreto, em regra com efeitos entre as partes. No concentrado, o STF julga ações próprias, em tese, com eficácia contra todos e efeito vinculante."
+  ]
+ ],
+ "078-cap15-mapa-do-capitulo": [
+  [
+   "O que o mapa do capítulo mostra sobre a hierarquia das normas no Brasil?",
+   "Ele compara a estrutura escalonada de Kelsen com o Brasil: a Constituição de 1988 no topo, depois as espécies do art. 59 (emendas, leis complementares, leis ordinárias e outras), em seguida os atos infralegais, que não inovam, e por fim os atos individuais, como sentenças e contratos."
+  ],
+  [
+   "Como o mapa trata os tratados internacionais e a defesa da Constituição?",
+   "Os tratados de direitos humanos aprovados pelo rito do art. 5º, § 3º, equivalem a emenda; os sem esse rito são supralegais; os demais valem como lei ordinária. A supremacia da Constituição é defendida pelo controle difuso, feito pelo juiz, e pelo concentrado, feito pelo STF."
+  ]
+ ],
+ "079-cap16-conceitos-hermeneutica-interpretacao": [
+  [
+   "Qual a diferença entre hermenêutica, interpretação, aplicação e integração?",
+   "Hermenêutica é a teoria da interpretação, com seus princípios, métodos e regras. Interpretação é extrair o sentido do texto normativo, aplicação é levar a norma ao caso e integração é preencher uma lacuna quando não há norma para o caso."
+  ],
+  [
+   "Interpretar é descobrir um sentido já pronto no texto?",
+   "Segundo o post, não: interpretar é construir a norma. O texto não se confunde com a norma, que é o sentido atribuído a ele em face do caso, de modo que o mesmo texto pode gerar normas diferentes conforme o intérprete e o contexto."
+  ]
+ ],
+ "080-cap16-breve-historia-dos-metodos-de-interp": [
+  [
+   "O que defendia a Escola da Exegese?",
+   "Na França do século XIX, sob a influência da codificação napoleônica, ela via a interpretação como operação quase mecânica: o juiz aplica o código, buscando a vontade do legislador, e o código seria completo e coerente."
+  ],
+  [
+   "Quais são os elementos de interpretação sistematizados por Savigny?",
+   "São quatro: o gramatical, que examina as palavras; o lógico, que olha a conexão interna das proposições; o histórico, que considera a gênese e o estado do direito ao tempo da norma; e o sistemático, que relaciona a norma com o conjunto."
+  ]
+ ],
+ "081-cap16-classificacao-da-interpretacao": [
+  [
+   "Quem faz a interpretação autêntica de uma norma?",
+   "No sentido mais comum nos manuais brasileiros, é o próprio legislador que editou a norma, e não o juiz. Em Kelsen a expressão tem outro uso, referindo-se ao órgão aplicador do direito."
+  ],
+  [
+   "Existe um método de interpretação que prevalece sobre os demais?",
+   "Não há hierarquia fixa entre os métodos, como o gramatical, o lógico, o sistemático, o histórico e o teleológico. A prática combina todos eles."
+  ]
+ ],
+ "082-cap16-fim-social-e-bem-comum-lindb-art-5o": [
+  [
+   "O que significa o juiz atender aos fins sociais e ao bem comum?",
+   "Significa buscar a finalidade da norma a partir do texto e do contexto, e não a preferência pessoal do juiz. O post ressalta que isso não autoriza decidir contra o texto nem impõe interpretação literal."
+  ],
+  [
+   "O que diz o art. 20 da LINDB sobre decidir com base em valores abstratos?",
+   "Diz que não se decide com base em valores jurídicos abstratos sem considerar as consequências práticas da decisão. A motivação deve demonstrar a necessidade e a adequação da medida, inclusive diante das alternativas."
+  ]
+ ],
+ "083-cap16-fundamentacao-e-argumentacao-cpc-art": [
+  [
+   "Por que o juiz precisa fundamentar suas decisões?",
+   "O dever tem base constitucional (CF, art. 93, IX) e processual (CPC). Ele serve ao controle da decisão, à legitimidade democrática do Judiciário, à coerência com os precedentes e ao contraditório efetivo."
+  ],
+  [
+   "A decisão pode ser breve e ainda assim estar fundamentada?",
+   "Sim. O post explica que o STF reafirmou que a fundamentação pode ser sucinta, sem exame pormenorizado de cada argumento. O CPC, porém, aponta vícios que impedem considerar a decisão fundamentada: ela pode ser breve, mas não vazia."
+  ]
+ ],
+ "084-cap16-ponderacao-e-proporcionalidade-cpc-a": [
+  [
+   "O que o CPC exige do juiz quando há colisão entre normas?",
+   "O art. 489, § 2º, do CPC exige que o juiz justifique o objeto e os critérios gerais da ponderação, enunciando as razões que autorizam afastar a norma e as premissas fáticas da conclusão. Não basta dizer que ponderou os interesses e decidir."
+  ],
+  [
+   "Quais são as três etapas do exame de proporcionalidade?",
+   "A adequação pergunta se o meio escolhido serve ao fim. A necessidade pergunta se existe meio menos gravoso igualmente eficaz. A proporcionalidade em sentido estrito pergunta se as vantagens superam as desvantagens."
+  ]
+ ],
+ "085-cap17-logica-e-direito-o-que-a-logica-pode": [
+  [
+   "Um argumento logicamente válido garante uma conclusão justa?",
+   "Não. Validade lógica significa que a conclusão decorre das premissas, mas isso é diferente de verdade ou correção. Se uma premissa for falsa ou inaceitável, a conclusão pode ser falsa ou injusta mesmo com lógica perfeita."
+  ],
+  [
+   "Qual é a diferença entre dedução, indução e abdução no direito?",
+   "Na dedução vai-se do geral ao particular, como ao aplicar a regra ao caso. Na indução vai-se do particular ao geral, com conclusão provável, como na formação da jurisprudência. Na abdução busca-se a melhor explicação para fatos observados, como uma hipótese investigativa."
+  ]
+ ],
+ "086-cap17-o-silogismo-juridico": [
+  [
+   "Como funciona o silogismo jurídico?",
+   "A premissa maior é a norma geral e abstrata, a premissa menor é o fato concreto qualificado juridicamente, e a conclusão é a consequência para o caso. Se o fato se encaixa na hipótese da norma, aplica-se a consequência."
+  ],
+  [
+   "Quais são os limites do silogismo na decisão judicial?",
+   "O texto da norma pode ser vago, várias normas podem disputar aplicação, o fato pode ser controvertido e pode faltar regra para o caso. O silogismo mostra que a conclusão decorre das premissas, mas não explica por que aceitar essas premissas."
+  ]
+ ],
+ "087-cap17-descoberta-e-justificacao-e-as-grand": [
+  [
+   "Qual a diferença entre contexto de descoberta e contexto de justificação?",
+   "O de descoberta é como o juiz realmente chegou à decisão, por intuição, valores ou experiência. O de justificação são as razões que ele apresenta às partes, aos tribunais e à sociedade."
+  ],
+  [
+   "Por que o Direito exige que a decisão seja justificada por razões públicas?",
+   "Porque, para a legitimidade da decisão, importa a motivação apresentada, e não o foro íntimo do julgador. Isso decorre do dever constitucional e legal de fundamentar as decisões."
+  ]
+ ],
+ "088-cap17-argumento-juridico-completo-um-esque": [
+  [
+   "Quais são os passos de um argumento jurídico completo?",
+   "O esquema vai da questão e da norma, passando por interpretação, fatos, subsunção, precedentes, contra-argumentos e consequências, até a conclusão. Cada passo deve responder à pergunta do passo anterior."
+  ],
+  [
+   "O que é um entimema e por que ele importa?",
+   "É um argumento em que uma premissa fica implícita. Quando essa premissa oculta é duvidosa, o argumento é fraco, por isso tornar explícita a garantia é a melhor defesa contra argumentos frágeis."
+  ]
+ ],
+ "089-cap17-contraditorio-onus-argumentativo-e-b": [
+  [
+   "O que significa contraditório substancial na decisão judicial?",
+   "Significa que o juiz não pode decidir com base em fundamento sobre o qual as partes não tiveram oportunidade de se manifestar, mesmo em matéria que possa decidir de ofício. Em termos argumentativos, o argumento decisivo deve ter sido submetido à crítica."
+  ],
+  [
+   "Quem quer superar um precedente tem algum ônus?",
+   "Sim. Quem propõe exceção a uma regra ou a superação de precedente assume o ônus de justificar a mudança com razões mais fortes. O post acrescenta que agir com boa-fé inclui citar corretamente e não omitir precedentes contrários relevantes."
+  ]
+ ],
+ "090-cap18-casos-faceis-e-casos-dificeis-e-savi": [
+  [
+   "O que torna um caso difícil, e não apenas famoso?",
+   "Um caso é difícil quando a solução não decorre imediatamente das normas e dos fatos, por vagueza ou ambiguidade, colisão de normas, lacuna ou injustiça da solução literal. A dificuldade é jurídica, não de repercussão: um caso famoso pode ser fácil."
+  ],
+  [
+   "Quais são os elementos de interpretação associados a Savigny?",
+   "São o gramatical, o lógico, o histórico e o sistemático, aos quais costuma se acrescentar o teleológico, de Jhering. Eles são instrumentos e podem divergir, e a teoria clássica não dá hierarquia universal entre eles, cabendo ao intérprete justificar sua escolha."
+  ]
+ ],
+ "091-cap18-gadamer-e-a-hermeneutica-filosofica": [
+  [
+   "O que são pré-compreensão e círculo hermenêutico em Gadamer?",
+   "A pré-compreensão é a bagagem de pré-juízos que todo intérprete traz e que pode ser revista no diálogo com o texto. O círculo hermenêutico é o movimento de compreender o todo a partir das partes e as partes a partir do todo."
+  ],
+  [
+   "A hermenêutica de Gadamer permite que o juiz decida como quiser?",
+   "Não. O post afirma que Gadamer não pretende fornecer um método de decisão e que invocá-lo para justificar decisões livres é um erro, pois a compreensão é condicionada pela tradição, pelo texto e pelos limites do sentido."
+  ]
+ ],
+ "092-cap18-a-virada-linguistica-e-hart-textura": [
+  [
+   "O que é a virada linguística e o que ela mudou na teoria do direito?",
+   "É a mudança na filosofia do século XX que colocou a linguagem no centro da análise. Na teoria do direito, as normas passam a ser vistas como enunciados linguísticos, e a vagueza e a ambiguidade tornam-se objetos centrais de estudo."
+  ],
+  [
+   "O que Hart chama de textura aberta?",
+   "É a ideia de que as regras, por usarem linguagem natural, têm um núcleo de significado claro e uma penumbra em que não é claro se se aplicam. No exemplo do parque, o automóvel está no núcleo da regra que proíbe veículos, e a bicicleta, na penumbra."
+  ]
+ ],
+ "093-cap18-dworkin-principios-integridade-e-res": [
+  [
+   "O que Dworkin quer dizer com direito como integridade?",
+   "Que o direito deve ser interpretado como um todo coerente de princípios, e o juiz deve continuar a história jurídica de sua comunidade, como o autor de um romance em cadeia."
+  ],
+  [
+   "Dworkin diz que existe uma única resposta correta para os casos difíceis?",
+   "Para ele, quase todo caso tem uma resposta que melhor se ajusta às práticas jurídicas e melhor as justifica moralmente. O post chama a tese de controvertida, pois ele não afirma que os juristas sempre concordam."
+  ]
+ ],
+ "094-cap18-roteiro-de-analise-de-caso-dificil-e": [
+  [
+   "Como começar a analisar um caso jurídico difícil?",
+   "O roteiro manda identificar a questão jurídica em uma pergunta neutra e localizar a fonte da dificuldade, como vagueza, colisão, lacuna ou injustiça literal. Depois reúnem-se normas e precedentes e testam-se os elementos de interpretação."
+  ],
+  [
+   "Os casos comentados no post substituem a leitura do acórdão?",
+   "Não. O post diz que os resumos são didáticos, feitos pelos autores, e que as ementas e votos devem ser conferidos no portal do tribunal antes de qualquer citação em peça."
+  ]
+ ],
+ "095-cap19-aplicar-o-direito-do-fato-a-conseque": [
+  [
+   "Quais são as etapas de aplicação do Direito a um caso?",
+   "O post descreve quatro etapas: fixar os fatos, identificar e interpretar a norma, enquadrar o fato na hipótese da norma (subsunção) e declarar a consequência jurídica, fundamentando a decisão."
+  ],
+  [
+   "A aplicação do Direito é um processo automático?",
+   "Não. Quem decide escolhe e qualifica os fatos, interpreta a norma e justifica a conclusão. A subsunção funciona bem nos casos fáceis, mas nos casos difíceis, como regra indeterminada, lacuna ou colisão de princípios, exige argumentação."
+  ]
+ ],
+ "096-cap19-a-lindb-natureza-estrutura-e-histori": [
+  [
+   "O que é a LINDB e por que é chamada de norma sobre normas?",
+   "É o Decreto-Lei 4.657/1942, que antes se chamava Lei de Introdução ao Código Civil Brasileiro e teve o nome trocado pela Lei 12.376/2010. A doutrina a chama de sobredireito porque, em vez de regular condutas diretamente, regula como as demais normas nascem, vigem, se aplicam e se interpretam."
+  ],
+  [
+   "Como a LINDB se organiza?",
+   "Em três blocos: vigência e aplicação das normas (arts. 1º a 6º), direito internacional privado (arts. 7º a 19) e segurança jurídica e eficiência na aplicação do direito público (arts. 20 a 30, incluídos pela Lei 13.655/2018)."
+  ]
+ ],
+ "097-cap19-vigencia-revogacao-e-aplicacao-da-le": [
+  [
+   "Quando uma lei começa a valer no Brasil?",
+   "Salvo disposição em contrário, a lei começa a vigorar em todo o país 45 dias depois de oficialmente publicada, conforme o art. 1º da LINDB. Se a própria lei fixar outro prazo ou a vigência imediata, vale o que ela determinar."
+  ],
+  [
+   "De que formas uma lei pode ser revogada?",
+   "A revogação pode ser expressa, quando a lei nova declara que revoga a anterior, ou tácita, quando a lei nova é incompatível com a anterior ou regula inteiramente a matéria de que ela tratava."
+  ]
+ ],
+ "098-cap19-direito-intertemporal-a-lei-no-tempo": [
+  [
+   "O que acontece com contratos e situações em curso quando uma lei nova entra em vigor?",
+   "Segundo a LINDB, a lei em vigor tem efeito imediato e geral, mas respeita o ato jurídico perfeito, o direito adquirido e a coisa julgada. A Constituição também protege esses três pontos como direito fundamental."
+  ],
+  [
+   "O que é ato jurídico perfeito?",
+   "É o ato já consumado segundo a lei vigente ao tempo em que se efetuou. No exemplo do post, um contrato de aluguel celebrado em 2020 não é invalidado por uma lei de 2026 que exija outra forma, pois já se consumou conforme a lei da época. Cada caso depende de seus fatos."
+  ]
+ ],
+ "099-cap19-os-arts-20-a-30-da-lindb-seguranca-j": [
+  [
+   "O que a Lei 13.655/2018 incluiu na LINDB?",
+   "Incluiu onze artigos, do 20 ao 30, sobre segurança jurídica e eficiência na criação e na aplicação do direito público. O contexto era a insegurança vivida por administradores e agentes diante de decisões de controle."
+  ],
+  [
+   "Essas regras valem só para a Administração Pública?",
+   "Não. Elas se dirigem às esferas administrativa, controladora e judicial e também obrigam o juiz quando decide litígios de direito público."
+  ]
+ ],
+ "100-cap19-seguranca-juridica-e-protecao-da-con": [
+  [
+   "O que é proteção da confiança?",
+   "É a ideia de que o Estado não pode, sem transição ou compensação, frustrar a expectativa legítima criada por seus próprios atos, normas e entendimentos."
+  ],
+  [
+   "Segurança jurídica significa que a lei ou a jurisprudência nunca podem mudar?",
+   "Não. A lei pode mudar, a jurisprudência pode evoluir e o ato ilegal pode ser anulado. O que se exige é que a mudança respeite a confiança legítima, por meio de transição, modulação ou preservação das situações consolidadas."
+  ]
+ ],
+ "101-cap20-conceitos-fundamentais": [
+  [
+   "Qual a diferença entre precedente, jurisprudência, súmula e tese?",
+   "Precedente é uma decisão judicial anterior cujas razões servem de modelo para casos análogos. Jurisprudência é o conjunto de decisões reiteradas no mesmo sentido, súmula é o enunciado que resume a jurisprudência dominante de um tribunal, e tese é a regra jurídica extraída do julgamento."
+  ],
+  [
+   "O que são ratio decidendi e obiter dictum?",
+   "Ratio decidendi são os fundamentos determinantes da decisão, necessários ao resultado em função dos fatos relevantes. Obiter dictum é o que o julgador diz de passagem, sem necessidade para o resultado; por isso não vincula, embora possa persuadir."
+  ]
+ ],
+ "102-cap20-da-tradicao-codificada-aos-precedent": [
+  [
+   "O Brasil adotou o common law ao valorizar precedentes?",
+   "Não. O texto afirma que o sistema brasileiro se aproximou do common law, movimento chamado de commonlização, sem se tornar um, pois o precedente não substitui a lei e o juiz continua sujeito à Constituição e à lei."
+  ],
+  [
+   "Qual a diferença entre eficácia persuasiva e vinculante de uma decisão?",
+   "A persuasiva convence pela qualidade das razões, e o juiz pode não seguir, mas deve enfrentá-las se invocadas. A vinculante deve ser observada, e só se afasta por distinção ou superação devidamente demonstradas."
+  ]
+ ],
+ "103-cap20-o-dever-dos-tribunais-estabilidade-i": [
+  [
+   "Que deveres o art. 926 do CPC impõe aos tribunais?",
+   "O post traduz esses deveres como uniformizar a jurisprudência, mantê-la estável, íntegra e coerente. Isso significa eliminar divergências internas, não mudar de entendimento sem razão forte, decidir de modo harmônico com o ordenamento e tratar casos iguais de modo igual."
+  ],
+  [
+   "O que significa a integridade da jurisprudência?",
+   "Significa decidir de modo coerente com o conjunto do ordenamento e com seus princípios, e não por fragmentos. A doutrina brasileira costuma relacionar a ideia à teoria de Dworkin, embora o texto legal não cite autores."
+  ]
+ ],
+ "104-cap20-o-rol-do-art-927-o-que-juizes-e-trib": [
+  [
+   "O que o art. 927 do CPC determina?",
+   "Determina que juízes e tribunais observem certas decisões e enunciados, como as decisões do STF em controle concentrado, as súmulas vinculantes, os acórdãos de casos repetitivos, as súmulas do STF e do STJ nas respectivas matérias e a orientação do plenário ou do órgão especial."
+  ],
+  [
+   "A doutrina e as decisões isoladas obrigam os juízes como o rol do art. 927?",
+   "Não. O post explica que a doutrina não compõe o rol e é fonte persuasiva, não vinculante. Decisões isoladas que não estejam no art. 927 têm força persuasiva, mas não a obrigatoriedade do rol."
+  ]
+ ],
+ "105-cap20-precedentes-e-dever-de-fundamentacao": [
+  [
+   "Quando uma decisão que invoca precedente não é considerada fundamentada?",
+   "Quando se limita a invocar precedente ou súmula sem identificar seus fundamentos determinantes nem demonstrar que o caso se ajusta a eles. Dizer apenas que se aplica a jurisprudência pacífica do tribunal é o exemplo de vício."
+  ],
+  [
+   "O juiz pode deixar de seguir um precedente que a parte invocou?",
+   "Pode, mas precisa demonstrar que o caso é distinto ou que o entendimento foi superado. Cada caso depende dos fatos e dos argumentos apresentados."
+  ]
+ ],
+ "106-cap20-precedente-sumula-vinculante-e-contr": [
+  [
+   "Quem é vinculado pela súmula vinculante?",
+   "Segundo o quadro, a súmula vinculante obriga os demais órgãos do Judiciário e a Administração pública direta e indireta. Seu descumprimento pode ser levado ao STF por reclamação."
+  ],
+  [
+   "O que é preciso para aprovar uma súmula vinculante?",
+   "O quadro indica aprovação por dois terços dos membros do STF, além de reiteradas decisões, controvérsia atual, grave insegurança e multiplicação de processos."
+  ]
+ ],
+ "107-cap21-da-leitura-ao-uso-metodo-para-trabal": [
+  [
+   "Como ler um acórdão para usá-lo como precedente?",
+   "O post sugere perguntar não só o que o tribunal disse, mas o que decidiu, a partir de quais fatos e por quais razões necessárias. O roteiro passa por relatório, fatos relevantes, questão jurídica, regra que resolveu a questão, o que foi dito a mais, votos divergentes e dispositivo."
+  ],
+  [
+   "Como separar ratio decidendi de obiter dictum?",
+   "O post propõe um teste de necessidade: se a passagem for retirada e a conclusão ainda se sustentar com os fatos do caso, provavelmente é obiter. Também é provável obiter a passagem que trata de fatos que não estavam no caso. O roteiro é instrumento de estudo e nem sempre dá resposta definitiva."
+  ]
+ ],
+ "108-cap21-tecnicas-de-aplicacao-e-afastamento": [
+  [
+   "Qual a diferença entre distinção e superação de um precedente?",
+   "Na distinção, o juiz mostra que o caso difere do precedente em ponto relevante, e o precedente continua válido, só não regula aquele caso. Na superação, o precedente é abandonado, total ou parcialmente, porque o tribunal competente muda o entendimento."
+  ],
+  [
+   "O que é modulação de efeitos?",
+   "É a limitação dos efeitos temporais da decisão que muda o entendimento ou declara a inconstitucionalidade, para que valha, por exemplo, só para o futuro, protegendo quem agiu conforme o entendimento anterior. Ela é diferente da sinalização, que avisa antes que o precedente provavelmente será superado."
+  ]
+ ],
+ "109-cap21-instrumentos-de-formacao-de-preceden": [
+  [
+   "Para que serve o incidente de assunção de competência (IAC)?",
+   "Serve para questões de direito relevantes, com grande repercussão social, que não se repetem em múltiplos processos. O acórdão proferido vincula juízes e órgãos fracionários do tribunal, salvo revisão da tese."
+  ],
+  [
+   "Quando cabe o incidente de resolução de demandas repetitivas (IRDR)?",
+   "Quando houver, ao mesmo tempo, efetiva repetição de processos sobre a mesma questão unicamente de direito e risco de ofensa à isonomia e à segurança jurídica. A tese fixada se aplica aos processos da área do tribunal, inclusive casos futuros, salvo revisão."
+  ]
+ ],
+ "110-cap21-sumula-tese-enunciado-efeitos-pratic": [
+  [
+   "Súmula é lei?",
+   "Não. Segundo o post, a súmula é um resumo da jurisprudência, e seu efeito é o de observância obrigatória pelo art. 927, IV, do CPC, exceto a súmula vinculante, que tem eficácia constitucional."
+  ],
+  [
+   "Por que a tese deve ser lida junto com o caso que a originou?",
+   "Porque a tese de repetitivo é formulada em função de um conjunto de fatos típicos. No caso comentado do post, o juiz que aplica a tese sem enfrentar a falta de um fato relevante decide sem fundamentação adequada e deveria distinguir o caso."
+  ]
+ ],
+ "111-cap22-relacao-juridica": [
+  [
+   "O que é uma relação jurídica e como ela surge?",
+   "É o vínculo entre sujeitos, regulado pelo Direito, em que alguém pode exigir de outro um comportamento. Surge quando a norma incide sobre um fato previsto em sua hipótese."
+  ],
+  [
+   "Quais são os elementos de uma relação jurídica?",
+   "O post indica sujeito ativo, sujeito passivo, objeto imediato, objeto mediato, vínculo e fato jurídico. Na compra de um carro, por exemplo, o objeto imediato é a prestação, como pagar o preço, e o mediato é o bem."
+  ]
+ ],
+ "112-cap22-fato-juridico-em-sentido-amplo": [
+  [
+   "O que é fato jurídico?",
+   "É todo acontecimento ao qual a norma atribui consequência jurídica, como nascimento, modificação ou extinção de relações. Nem todo fato social interessa ao Direito."
+  ],
+  [
+   "Qual a diferença entre ato jurídico em sentido estrito e negócio jurídico?",
+   "Em ambos a conduta é voluntária. No ato em sentido estrito os efeitos já vêm previstos em lei, enquanto no negócio jurídico a vontade escolhe os efeitos dentro dos limites da lei."
+  ]
+ ],
+ "113-cap22-a-escada-ponteana-existencia-validad": [
+  [
+   "O que é a escada ponteana?",
+   "É a forma de analisar o negócio jurídico em três planos, em ordem: primeiro se ele existe, depois se é válido e, por fim, se é eficaz. Cada plano tem sua pergunta e seus defeitos."
+  ],
+  [
+   "Um negócio inválido pode produzir efeitos?",
+   "Segundo o post, os planos são independentes e um negócio pode existir, ser inválido e produzir efeitos. O exemplo é o negócio anulável, que produz efeitos até a anulação. Cada situação depende dos fatos."
+  ]
+ ],
+ "114-cap22-requisitos-de-validade-do-negocio-ju": [
+  [
+   "Quais são os requisitos de validade do negócio jurídico tratados no texto?",
+   "Agente capaz, objeto lícito, possível, determinado ou determinável, e forma prescrita ou não defesa em lei. A regra é a liberdade de forma, salvo quando a lei exigir forma especial."
+  ],
+  [
+   "O que acontece se o requisito de validade não for respeitado?",
+   "Depende do vício: absolutamente incapaz sem representação, objeto ilícito, impossível ou indeterminável e forma essencial não observada geram nulidade, e relativamente incapaz sem assistência gera anulabilidade. Cada caso depende dos fatos e da lei aplicável."
+  ]
+ ],
+ "115-cap22-interpretacao-e-declaracao-de-vontad": [
+  [
+   "Como se interpreta uma declaração de vontade em um negócio jurídico?",
+   "Atende-se mais à intenção nela consubstanciada do que ao sentido literal da linguagem, e o negócio deve ser interpretado conforme a boa-fé e os usos do lugar de sua celebração, segundo o Código Civil."
+  ],
+  [
+   "Qual a diferença entre condição e termo?",
+   "A condição subordina o efeito do negócio a um evento futuro e incerto. O termo subordina o início ou o fim da eficácia a um evento futuro e certo."
+  ]
+ ],
+ "116-cap22-defeitos-do-negocio-juridico": [
+  [
+   "Quais são os vícios do consentimento no negócio jurídico?",
+   "O post lista erro, dolo, coação, estado de perigo e lesão. Em todos, a vontade se forma mal, como no vendedor que mente sobre a quilometragem de um carro (dolo) ou na venda de imóvel por metade do valor por necessidade premente (lesão)."
+  ],
+  [
+   "O que é simulação e o que acontece com o negócio simulado?",
+   "Simulação é a declaração enganosa da vontade, combinada entre as partes, para produzir efeito diverso do que aparenta. O negócio simulado é nulo, mas subsiste o que se dissimulou, se for válido na substância e na forma, ressalvados os direitos de terceiros de boa-fé."
+  ]
+ ],
+ "117-cap22-invalidade-nulidade-e-anulabilidade": [
+  [
+   "Quais as principais diferenças entre negócio nulo e anulável?",
+   "O nulo pode ser alegado por qualquer interessado, não pode ser confirmado e não convalesce com o tempo. O anulável pode ser confirmado pelas partes e só deixa de produzir efeito depois de julgada a anulação por sentença."
+  ],
+  [
+   "Em que casos o negócio jurídico é nulo?",
+   "Entre outros, quando celebrado por pessoa absolutamente incapaz, com objeto ilícito, impossível ou indeterminável, sem a forma prescrita em lei, ou quando simulado. A lista completa está no art. 166 do Código Civil, e cada caso depende dos fatos."
+  ]
+ ],
+ "118-cap22-ato-ilicito-e-abuso-do-direito": [
+  [
+   "Quais são os elementos do ato ilícito?",
+   "Conforme o art. 186 do Código Civil, são conduta, culpa em sentido amplo, violação de direito, dano e nexo causal entre a conduta e o dano."
+  ],
+  [
+   "O que é abuso do direito?",
+   "É o ilícito de quem, ao exercer um direito, excede manifestamente os limites do seu fim econômico ou social, da boa-fé ou dos bons costumes. O direito existe, mas seu exercício é disfuncional. Cada caso depende dos fatos."
+  ]
+ ],
+ "119-cap23-vocabulario-basico-sujeito-pessoa-pe": [
+  [
+   "Qual a diferença entre capacidade de direito e capacidade de fato?",
+   "A capacidade de direito é a aptidão para ser titular de direitos, e toda pessoa a tem. A capacidade de fato é a aptidão para praticar pessoalmente os atos da vida civil, e pode faltar total ou parcialmente."
+  ],
+  [
+   "O que é legitimidade e como ela difere da capacidade?",
+   "Legitimidade é a aptidão específica para um ato ou posição jurídica, derivada da relação da pessoa com o objeto ou com o caso. Enquanto a personalidade é uma qualidade de todo sujeito e a capacidade de fato é um grau, a legitimidade é adequação a um caso específico."
+  ]
+ ],
+ "120-cap23-a-pessoa-natural": [
+  [
+   "Quando começa a personalidade civil da pessoa natural?",
+   "Segundo o art. 2º do Código Civil, começa do nascimento com vida, mas a lei põe a salvo, desde a concepção, os direitos do nascituro. A doutrina tem três teorias sobre o tema: a natalista, a concepcionista e a da personalidade condicional."
+  ],
+  [
+   "Quem é considerado incapaz pelo Código Civil e como atua?",
+   "Os absolutamente incapazes são os menores de 16 anos e atuam por meio de representantes. Os relativamente incapazes, como os maiores de 16 e menores de 18, atuam com assistência, e a menoridade cessa aos 18 anos completos, com hipóteses de emancipação."
+  ]
+ ],
+ "121-cap23-a-pessoa-juridica": [
+  [
+   "O que é uma pessoa jurídica e qual a consequência de ter personalidade própria?",
+   "É a entidade ou organização a que o Direito atribui personalidade, tornando-a sujeito de direitos e deveres distinto de seus membros. Isso lhe dá titularidade própria, pois ela contrata, é proprietária e é parte em processo, e autonomia patrimonial, pois suas dívidas são dela."
+  ],
+  [
+   "Quais teorias explicam a natureza da pessoa jurídica?",
+   "O post apresenta a teoria da ficção, a da realidade orgânica ou objetiva, a da realidade técnica e a normativista de Kelsen. Segundo o texto, os manuais brasileiros tendem a considerar a realidade técnica a mais compatível com o Código Civil."
+  ]
+ ],
+ "122-cap23-entes-despersonalizados": [
+  [
+   "O que são entes despersonalizados?",
+   "São universalidades ou coletividades sem personalidade jurídica plena, mas às quais o Direito reconhece, para certos fins, aptidão para figurar em relações jurídicas ou em processo. A lei específica define o que cada um pode fazer."
+  ],
+  [
+   "Quem representa em juízo a massa falida, o espólio e o condomínio?",
+   "A massa falida é representada pelo administrador judicial, o espólio pelo inventariante e o condomínio edilício pelo administrador ou síndico. O post mostra, assim, que ter capacidade processual não coincide necessariamente com ter personalidade jurídica."
+  ]
+ ],
+ "123-cap23-representacao-assistencia-e-legitimi": [
+  [
+   "Qual a diferença entre representação e assistência?",
+   "Na representação, o representante age em nome e no interesse do representado. Na assistência, o assistente acompanha o assistido, que pratica o ato, no caso do relativamente incapaz."
+  ],
+  [
+   "Como o Direito brasileiro trata os animais hoje, segundo o post?",
+   "Na lei civil, os animais são tratados como bens, e a proteção a eles é entendida como dever imposto às pessoas, não como direito subjetivo dos animais. Ao mesmo tempo, o ordenamento reconhece valor próprio na proteção da fauna e proíbe a crueldade."
+  ]
+ ],
+ "124-cap24-o-tempo-como-fato-juridico-e-prescri": [
+  [
+   "Por que o Direito dá importância ao passar do tempo?",
+   "O post aponta três justificativas de manuais: segurança jurídica, dificuldade de provar fatos antigos e sanção à inércia de quem não exerce seus direitos."
+  ],
+  [
+   "O que prescreve: o direito ou a pretensão?",
+   "Pelo art. 189 do Código Civil, o que prescreve é a pretensão, isto é, o poder de exigir a prestação do devedor. O direito subjetivo permanece, e o direito constitucional de ação não prescreve."
+  ]
+ ],
+ "125-cap24-decadencia": [
+  [
+   "O que é decadência?",
+   "É a extinção do direito, em regra potestativo, pelo não exercício no prazo estabelecido em lei ou em contrato. Um exemplo do post é o direito de pedir a anulação de negócio por erro, com prazo decadencial de quatro anos."
+  ],
+  [
+   "O prazo de decadência pode ser suspenso ou interrompido?",
+   "Em regra não: salvo disposição legal em contrário, não se aplicam à decadência as normas que impedem, suspendem ou interrompem a prescrição. A exceção citada é a que protege os absolutamente incapazes."
+  ]
+ ],
+ "126-cap24-prescricao-x-decadencia-criterios-de": [
+  [
+   "Qual a diferença básica entre prescrição e decadência?",
+   "A prescrição extingue a pretensão, o poder de exigir a prestação, e o prazo só pode ser fixado pela lei. A decadência extingue o direito, em regra potestativo, e o prazo pode vir da lei ou da vontade das partes."
+  ],
+  [
+   "Existe um critério prático para saber se o prazo é prescricional ou decadencial?",
+   "Um critério difundido observa o tipo de ação: as condenatórias, como cobrar e reparar, tendem a prazo prescricional, e as constitutivas, como anular e rescindir, tendem a prazo decadencial. Esse critério não substitui o Código: onde a lei classifica expressamente, vale a lei."
+  ]
+ ],
+ "127-cap24-preclusao": [
+  [
+   "O que é preclusão?",
+   "É a perda de uma faculdade processual por ter sido exercida, por ter decorrido o prazo ou por ter sido praticado ato incompatível. Sua função é dar andamento ordenado ao processo, impedindo que ele retroceda indefinidamente."
+  ],
+  [
+   "Preclusão e coisa julgada são a mesma coisa?",
+   "Não. A preclusão opera dentro do processo, enquanto a coisa julgada opera também para além dele. Quando ocorre a última preclusão, a de recorrer, forma-se o trânsito em julgado. Cada caso depende dos fatos e dos prazos aplicáveis."
+  ]
+ ],
+ "128-cap24-coisa-julgada": [
+  [
+   "Qual a diferença entre coisa julgada formal e material?",
+   "A formal torna a decisão imutável dentro do mesmo processo, quando nenhum recurso é mais cabível, e abrange qualquer decisão que encerre o processo. A material torna imutável e indiscutível a decisão de mérito também fora do processo, impedindo rediscutir a mesma lide em outro."
+  ],
+  [
+   "Quem perdeu uma ação pode propor outra com argumentos que não usou antes?",
+   "Em regra não. Pela eficácia preclusiva da coisa julgada (art. 508), consideram-se deduzidas e repelidas todas as alegações e defesas que a parte poderia ter oposto. Cada situação, porém, depende dos fatos e do que foi decidido."
+  ]
+ ],
+ "129-cap24-casos-praticos-comentados": [
+  [
+   "No caso da dívida reconhecida por e-mail, por que o prazo de prescrição recomeça?",
+   "Porque o e-mail é ato inequívoco de reconhecimento do direito pelo devedor, o que interrompe a prescrição. O prazo é zerado e passa a contar de novo a partir da data do e-mail."
+  ],
+  [
+   "Ajuizar a ação depois do prazo original significa sempre que a dívida prescreveu?",
+   "Não. No caso comentado, como houve interrupção, a ação ajuizada no novo prazo não estava prescrita. O post trata de casos hipotéticos, e cada situação real depende dos fatos."
+  ]
+ ],
+ "130-cap25-por-que-o-direito-precisa-de-prova": [
+  [
+   "Por que o processo depende de prova?",
+   "Porque a norma descreve a hipótese, mas os fatos do caso não saem do texto da lei: saem dos autos. Daí a frase clássica de que alegar e não provar é quase não alegar."
+  ],
+  [
+   "O que, em regra, precisa ser provado no processo?",
+   "Em princípio, fatos pertinentes, relevantes e controvertidos. O direito em geral não se prova, porque o juiz o conhece, com exceção do direito municipal, estadual, estrangeiro ou costumeiro, se o juiz determinar (CPC, art. 376)."
+  ]
+ ],
+ "131-cap25-verdade-e-prova-o-que-se-busca-prova": [
+  [
+   "O juiz busca a verdade absoluta no processo?",
+   "Não. O post explica que a verdade absoluta é inatingível, pois o juiz não presenciou os fatos e trabalha com vestígios. Busca-se a melhor reconstrução possível dentro das regras do processo, e a busca da verdade não justifica qualquer método, já que a Constituição proíbe provas obtidas por meios ilícitos."
+  ],
+  [
+   "Como o juiz deve valorar as provas?",
+   "Pelo sistema da persuasão racional (livre convencimento motivado): o juiz é livre para valorar, mas deve indicar na decisão as razões da formação do seu convencimento, com base na prova dos autos."
+  ]
+ ],
+ "132-cap25-onus-da-prova": [
+  [
+   "Quem deve provar o que no processo civil?",
+   "Pela regra geral do art. 373 do CPC, o autor prova o fato constitutivo do seu direito, e o réu prova fato impeditivo, modificativo ou extintivo do direito do autor. Quem não prova o que alegou não comete ilícito, apenas corre o risco de perder."
+  ],
+  [
+   "O juiz pode mudar a distribuição do ônus da prova?",
+   "Sim, nos casos previstos em lei ou diante de peculiaridades da causa, como impossibilidade ou excessiva dificuldade de provar, ou maior facilidade de obter a prova do fato contrário. A decisão deve ser fundamentada e dar à parte a chance de cumprir o novo encargo, e as partes também podem convencionar de modo diverso, com limites."
+  ]
+ ],
+ "133-cap25-fatos-que-nao-dependem-de-prova-e-pr": [
+  [
+   "Quais fatos dispensam prova no processo civil?",
+   "Segundo o art. 374 do CPC, não dependem de prova os fatos notórios, os afirmados por uma parte e confessados pela contrária, os admitidos como incontroversos e aqueles em cujo favor milita presunção legal de existência ou veracidade."
+  ],
+  [
+   "Qual a diferença entre presunção absoluta e relativa?",
+   "A presunção legal relativa admite prova em contrário, e a absoluta não admite. Em ambos os casos, parte-se de um fato conhecido para chegar a um fato não provado diretamente."
+  ]
+ ],
+ "134-cap25-ficcao-juridica": [
+  [
+   "O que é uma ficção jurídica?",
+   "É a técnica pela qual o Direito trata como verdadeiro, para efeitos jurídicos, algo que se sabe ser falso ou que não ocorreu, a fim de atribuir ao fato uma consequência desejada. Um exemplo do post é a regra de que ninguém se escusa de cumprir a lei alegando que não a conhece."
+  ],
+  [
+   "Qual a diferença entre presunção e ficção?",
+   "Na presunção, o fato presumido provavelmente é verdadeiro e, sendo relativa, admite prova em contrário. Na ficção, o fato é sabidamente falso ou inexistente e, em regra, não se admite prova em contrário."
+  ]
+ ],
+ "135-cap25-prova-presuncao-de-inocencia-e-prova": [
+  [
+   "Quem tem de provar a culpa no processo penal, segundo o post?",
+   "A acusação. A defesa não precisa provar inocência, e a dúvida razoável resolve-se a favor do acusado, o que se chama in dubio pro reo."
+  ],
+  [
+   "O que acontece com a prova obtida por meio ilícito?",
+   "É inadmissível e deve ser desentranhada do processo. As provas derivadas das ilícitas também são inadmissíveis, salvo quando não houver nexo de causalidade ou quando puderem ser obtidas por fonte independente."
+  ]
+ ],
+ "136-cap25-prova-e-teoria-do-direito-cinco-idei": [
+  [
+   "Por que se diz que a prova é a fronteira entre fato e norma?",
+   "Porque o Direito só enxerga fatos por meio de formas processuais, e a decisão é sempre tomada sob incerteza. O ônus e os padrões de prova distribuem o risco do erro."
+  ],
+  [
+   "A busca da verdade no processo tem limites?",
+   "Sim. O post afirma que ela é limitada por direitos fundamentais, como a ilicitude da prova, a vedação à autoincriminação e a intimidade. Além disso, o juiz deve expor como chegou ao fato."
+  ]
+ ],
+ "137-cap26-o-que-e-filosofia-e-o-que-e-filosofi": [
+  [
+   "O que estuda a filosofia do Direito?",
+   "Ela aplica as áreas da filosofia ao fenômeno jurídico, em três campos: a ontologia jurídica (o que é o Direito), a epistemologia jurídica (como se conhece o Direito) e a axiologia ou deontologia jurídica (os valores que o Direito deve realizar, com a justiça em primeiro lugar)."
+  ],
+  [
+   "Por que um juiz precisa de filosofia?",
+   "Porque toda decisão escolhe entre sentidos possíveis do texto, valora fatos e pondera bens. Ao dizer que algo é razoável, proporcional ou justo, o juiz usa conceitos filosóficos, e a filosofia dá o vocabulário para tornar essas valorações visíveis e controláveis."
+  ]
+ ],
+ "138-cap26-liberdade": [
+  [
+   "Qual a diferença entre liberdade negativa e liberdade positiva?",
+   "A negativa é a ausência de interferência, ligada à legalidade e à autonomia privada. A positiva é a autodeterminação e a existência de condições reais de escolher, ligada à participação política e aos direitos sociais."
+  ],
+  [
+   "O que a ideia de liberdade muda na atuação do juiz?",
+   "Em matéria de direitos, a liberdade é a regra e a restrição é exceção, e toda limitação precisa de base legal, finalidade legítima e proporcionalidade. Restringir um direito exige motivação reforçada, e o conflito entre liberdades se resolve por ponderação."
+  ]
+ ],
+ "139-cap26-igualdade": [
+  [
+   "Qual a diferença entre igualdade formal e material?",
+   "A igualdade formal é a igualdade perante a lei: a mesma regra para todos, sem privilégios. A material é tratar igualmente os iguais e desigualmente os desiguais, na medida de sua desigualdade, com o objetivo de reduzir desigualdades."
+  ],
+  [
+   "Tratar desigualmente os desiguais autoriza qualquer diferença de tratamento?",
+   "Não. O post aponta que a fórmula é abstrata e não diz quais diferenças justificam tratamento diverso. A resposta moderna exige que o critério de distinção seja pertinente ao fim da norma e proporcional."
+  ]
+ ],
+ "140-cap26-justica-e-equidade": [
+  [
+   "Qual é a diferença entre justiça corretiva e distributiva?",
+   "Segundo Aristóteles, a justiça corretiva repara a perda e restabelece o equilíbrio entre as partes, como na indenização por dano. A distributiva reparte bens, honrarias e encargos segundo critério de mérito ou necessidade."
+  ],
+  [
+   "O que é equidade e o juiz pode julgar por equidade em qualquer caso?",
+   "Equidade é a correção da lei onde ela falha por ser geral, ajustando a regra ao caso. O julgamento por equidade, que cria a solução do caso fora da legalidade estrita, só é possível nos casos previstos em lei, conforme o art. 140, parágrafo único, do CPC."
+  ]
+ ],
+ "141-cap26-verdade-e-processo": [
+  [
+   "Que tipo de verdade o processo busca?",
+   "O processo trabalha com a verdade de correspondência como meta e com regras de procedimento como limite. Busca-se a melhor reconstrução possível dos fatos."
+  ],
+  [
+   "Ainda faz sentido separar verdade real e verdade formal?",
+   "O post afirma que a dicotomia entre verdade real, no processo penal, e verdade formal, no civil, é hoje considerada insuficiente. Em ambos se busca reconstruir os fatos, e o que varia é o grau de exigência e a iniciativa probatória."
+  ]
+ ],
+ "142-cap26-teoria-dos-direitos-fundamentais-vis": [
+  [
+   "Qual a diferença entre direitos humanos e direitos fundamentais?",
+   "Direitos humanos são reconhecidos no plano internacional, independentemente de positivação interna. Direitos fundamentais são direitos humanos positivados na Constituição de um Estado, com regime jurídico reforçado."
+  ],
+  [
+   "O que são as dimensões dos direitos fundamentais?",
+   "É a classificação, associada a Karel Vasak, que organiza os direitos em liberdades civis e políticas, direitos sociais, econômicos e culturais, e direitos de solidariedade. Várias obras preferem o termo dimensões a gerações, para evitar a ideia de substituição."
+  ]
+ ],
+ "143-cap26-limites-e-colisao": [
+  [
+   "Os direitos fundamentais são absolutos?",
+   "Em regra, não. Eles podem colidir entre si e com bens coletivos. A exceção típica, para a doutrina majoritária, é a vedação da tortura e do tratamento desumano ou degradante, tratada como norma que não admite ponderação."
+  ],
+  [
+   "Como se resolve a colisão entre direitos fundamentais?",
+   "O post indica três técnicas: concordância prática, que harmoniza os direitos; ponderação, que pesa os bens no caso concreto; e proporcionalidade, que examina adequação, necessidade e proporcionalidade em sentido estrito. As restrições também têm limites, como a base legal e o respeito ao núcleo essencial do direito."
+  ]
+ ],
+ "144-cap27-pontos-de-partida": [
+  [
+   "Quais são os três tipos clássicos de justiça de Aristóteles?",
+   "A comutativa (ou corretiva) restabelece o equilíbrio nas trocas e repara perdas. A distributiva reparte bens, honrarias e encargos conforme um critério, e a geral (ou legal) é o cumprimento do que a lei impõe em vista do bem comum."
+  ],
+  [
+   "O que é justiça social e onde ela aparece na Constituição?",
+   "É a exigência de que as instituições assegurem condições básicas de vida digna e reduzam desigualdades injustificadas. Na Constituição aparece como objetivo da República, no art. 3º, como construir uma sociedade livre, justa e solidária e reduzir as desigualdades."
+  ]
+ ],
+ "145-cap27-aristoteles-a-justica-como-proporcao": [
+  [
+   "Qual a diferença entre justiça distributiva e justiça corretiva em Aristóteles?",
+   "Na distributiva, a igualdade é proporcional ao mérito, de modo que repartir igualmente pessoas de méritos diferentes seria injusto. Na corretiva, a igualdade é aritmética: o juiz restabelece o equilíbrio tratando as partes como iguais."
+  ],
+  [
+   "O que é equidade para Aristóteles?",
+   "É a correção da lei onde a sua generalidade a faz falhar. O exemplo clássico é a régua de Lesbos, que se adapta à forma da pedra."
+  ]
+ ],
+ "146-cap27-utilitarismo-a-justica-como-maximiza": [
+  [
+   "O que defende o utilitarismo sobre a justiça?",
+   "Defende que uma ação, norma ou instituição é justa se maximiza a felicidade ou o bem-estar agregado. O post cita Bentham e Mill como autores, e entre as críticas está a de que a soma pode sacrificar minorias."
+  ],
+  [
+   "Como John Rawls propõe escolher os princípios de justiça?",
+   "Pelo método da posição original e do véu de ignorância: representantes escolhem os princípios sem saber sua classe, raça, gênero, talentos ou concepção de bem. Sem informação arbitrária, escolheriam regras que também protegessem quem ficaria na pior posição."
+  ]
+ ],
+ "147-cap27-amartya-sen-capacidades-e-justica-co": [
+  [
+   "O que são capacidades para Amartya Sen?",
+   "São as coisas que as pessoas podem de fato fazer ou ser, entendidas como liberdades substantivas, ou seja, oportunidades reais e não só direitos formais. Ter direito a votar, por exemplo, não basta se a pessoa não consegue chegar à seção eleitoral."
+  ],
+  [
+   "O que significa justiça comparativa em Sen?",
+   "Em vez de buscar a sociedade perfeitamente justa, propõe-se comparar o que é menos injusto e eliminar injustiças remediáveis. O foco é a vida que as pessoas realmente levam."
+  ]
+ ],
+ "148-cap27-robert-nozick-justica-como-titularid": [
+  [
+   "Qual é a ideia central de Nozick sobre justiça?",
+   "Para Nozick, a justiça de uma distribuição depende da história: é justa a que resulta de aquisições e transferências justas. As titularidades só podem ser limitadas para retificar injustiças passadas."
+  ],
+  [
+   "A teoria de Nozick descreve a ordem constitucional brasileira?",
+   "Segundo o post, não. A Constituição consagra a livre iniciativa, mas ao lado de valores sociais do trabalho, de função social e de objetivos redistributivos, o que afasta o modelo nozickiano."
+  ]
+ ],
+ "149-cap27-nancy-fraser-redistribuicao-reconhec": [
+  [
+   "Qual a ideia central de Nancy Fraser sobre justiça?",
+   "Fraser sustenta que a justiça é multidimensional, com injustiças de redistribuição (econômicas), de reconhecimento (culturais) e de representação (políticas). O princípio unificador é a paridade de participação, que permite a todos participar como pares na vida social."
+  ],
+  [
+   "Como a teoria de Fraser se relaciona com as ações afirmativas no Brasil?",
+   "O post afirma que as ações afirmativas combinam redistribuição, pelo acesso a bens escassos, e reconhecimento, pelo combate ao racismo estrutural. Ele observa que a fundamentação do STF sobre cotas raciais mistura os dois registros."
+  ]
+ ],
+ "150-cap28-o-estado-conceito-e-elementos": [
+  [
+   "Quais são os elementos do Estado?",
+   "A teoria clássica aponta três: povo, território e poder soberano (governo). Há quem acrescente a finalidade, o bem comum, mas o rol de três elementos é apontado como o mais seguro para provas."
+  ],
+  [
+   "O que é soberania e ela é absoluta hoje?",
+   "Soberania é o poder supremo no plano interno e independente no plano externo, e é fundamento da República brasileira (CF, art. 1º, I). O conceito clássico é relativizado pela soberania popular e pela abertura ao direito internacional, como os tratados de direitos humanos."
+  ]
+ ],
+ "151-cap28-legitimidade-do-poder-e-estado-de-di": [
+  [
+   "Quais são os três tipos de dominação legítima de Weber?",
+   "A tradicional, fundada na crença na santidade das tradições, a carismática, fundada na devoção às qualidades extraordinárias de uma pessoa, e a racional-legal, fundada na crença na validade das regras. O Estado moderno de Direito repousa na racional-legal."
+  ],
+  [
+   "Legalidade e legitimidade significam a mesma coisa?",
+   "Não. Uma ordem pode ser legal, por seguir o procedimento, e mesmo assim carecer de legitimidade, por exemplo por conteúdo injusto ou falta de consentimento."
+  ]
+ ],
+ "152-cap28-separacao-dos-poderes": [
+  [
+   "Por que se defende a separação dos Poderes?",
+   "Segundo Montesquieu, dividir o poder entre órgãos distintos, com meios de se limitarem mutuamente, evita o abuso decorrente da concentração. A prática norte-americana acrescentou o sistema de freios e contrapesos."
+  ],
+  [
+   "Cada Poder exerce apenas a sua função?",
+   "Não. No Brasil, o Legislativo, o Executivo e o Judiciário são independentes e harmônicos, mas cada um tem função típica e funções atípicas, como o Executivo que edita medida provisória ou o Judiciário que administra a organização dos tribunais."
+  ]
+ ],
+ "153-cap28-democracia-e-o-judiciario-e-a-democr": [
+  [
+   "Quais são os modelos de democracia comparados no post?",
+   "Direta, representativa, participativa e deliberativa. A Constituição adota a democracia semidireta, representativa em regra, com instrumentos de participação direta."
+  ],
+  [
+   "O que é a dificuldade contramajoritária?",
+   "É a expressão de Alexander Bickel para o problema de uma corte invalidar lei ou ato de representantes eleitos sem que seus membros tenham sido eleitos. Uma resposta comum é que direitos fundamentais são condições da própria democracia."
+  ]
+ ],
+ "154-cap28-casos-de-referencia-no-stf": [
+  [
+   "Quais casos do STF o post apresenta como referência?",
+   "Entre eles estão a união estável homoafetiva (ADI 4277 e ADPF 132), a criminalização da homofobia e da transfobia (ADO 26 e MI 4733) e o estado de coisas inconstitucional no sistema carcerário (ADPF 347)."
+  ],
+  [
+   "Por que essas decisões geram debate sobre democracia?",
+   "Porque cada caso recebe uma leitura democrática com argumentos dos dois lados. Uns destacam a proteção de minorias diante da omissão do Legislativo, e outros criticam a tensão com a separação dos poderes ou com a legalidade penal."
+  ]
+ ],
+ "155-cap28-dialogos-institucionais-e-backlash": [
+  [
+   "O que sustentam as teorias dos diálogos institucionais?",
+   "Sustentam que nenhum poder tem a última palavra definitiva e que o sentido da Constituição se constrói em interações contínuas entre Judiciário, Legislativo, Executivo e sociedade. Em versões fracas, o diálogo apenas descreve essa interação, sem mudar quem decide em última instância."
+  ],
+  [
+   "O que é backlash?",
+   "É a reação social e política adversa a uma decisão judicial, que pode reduzir a proteção do direito que a decisão queria garantir. A literatura debate se é um efeito inevitável de decisões controvertidas ou um argumento a favor da autocontenção judicial."
+  ]
+ ],
+ "156-cap28-decisao-judicial-e-democracia-o-que": [
+  [
+   "De onde vem a legitimidade do juiz, se ele não é eleito?",
+   "O texto afirma que ela vem do procedimento e da fundamentação, e não do voto. Entre as exigências estão a fundamentação das decisões, o contraditório e a ampla defesa, a publicidade, o respeito a precedentes e o acesso à justiça."
+  ],
+  [
+   "Que cuidados o juiz deve ter ao decidir sobre políticas públicas?",
+   "A lista inclui identificar o fundamento constitucional ou legal claro do direito, verificar se há omissão ou ilegalidade e não mera discordância de política, e considerar a escassez de recursos sem usá-la como desculpa genérica. Também se recomenda preferir soluções que provoquem os poderes políticos a ordens detalhadas, sempre explicitando o critério de justiça e as consequências."
+  ]
+ ],
+ "157-cap29-dogmatica-sociologia-e-antropologia": [
+  [
+   "Qual a diferença entre o enfoque dogmático e o sociológico do Direito?",
+   "O dogmático pergunta qual solução o ordenamento prevê e trabalha com a interpretação e a aplicação de normas. O sociológico pergunta como o Direito atua e se relaciona com a sociedade, usando observação, dados e teoria social."
+  ],
+  [
+   "O que é eficácia social, ou efetividade, de uma norma?",
+   "É o grau em que a norma é de fato cumprida e aplicada. Uma norma pode ser válida e vigente e, ainda assim, ter baixa efetividade, se quase ninguém a observa."
+  ]
+ ],
+ "158-cap29-antropologia-juridica": [
+  [
+   "O que estuda a antropologia jurídica?",
+   "Estuda o Direito como fenômeno cultural: como diferentes sociedades criam, justificam e aplicam normas e resolvem conflitos, inclusive sociedades sem Estado formal. Malinowski, por exemplo, mostrou que sociedades sem códigos escritos têm normas e sanções sociais."
+  ],
+  [
+   "Relativismo cultural significa aceitar qualquer prática de outra cultura?",
+   "Não. O relativismo cultural é o antídoto contra o etnocentrismo, mas o post esclarece que ele não equivale a aceitar qualquer prática: no Brasil, o limite é a dignidade da pessoa humana e os direitos fundamentais."
+  ]
+ ],
+ "159-cap29-pluralismo-juridico": [
+  [
+   "Qual a diferença entre monismo e pluralismo jurídico?",
+   "No monismo, só há Direito se emanado do Estado ou por ele reconhecido. No pluralismo, várias ordens normativas, como a estatal, a comunitária e a internacional, coexistem no mesmo espaço social."
+  ],
+  [
+   "O que distingue o pluralismo fraco do forte?",
+   "No fraco, o Estado reconhece e delega competência a ordens menores, como a arbitragem. No forte, há ordens normativas autônomas que existem independentemente do reconhecimento estatal."
+  ]
+ ],
+ "160-cap29-analise-economica-do-direito-aed": [
+  [
+   "O que é a análise econômica do Direito?",
+   "É a aplicação dos métodos e conceitos da economia ao estudo das normas e instituições jurídicas. Parte da premissa de que as pessoas respondem a incentivos, pois as normas mudam custos e benefícios das condutas."
+  ],
+  [
+   "Qual a diferença entre a vertente positiva e a normativa?",
+   "A positiva descreve e prevê os efeitos de uma norma sobre o comportamento. A normativa avalia se a norma é eficiente e propõe reformas."
+  ]
+ ],
+ "161-cap30-por-que-a-tecnologia-interessa-a-teo": [
+  [
+   "Por que a tecnologia interessa à Teoria do Direito?",
+   "Porque ela tensiona conceitos clássicos, como norma, sujeito de direito, prova, fundamentação, privacidade e jurisdição. O post pergunta, por exemplo, se uma regra técnica embutida em código funciona como norma jurídica e quem responde por uma ferramenta."
+  ],
+  [
+   "O uso de algoritmos retira a responsabilidade jurídica das pessoas?",
+   "Não. O post afirma que o algoritmo é uma ferramenta e que a responsabilidade permanece com pessoas e organizações. Ele também alerta que, ao estudar o tema, é preciso separar lei vigente, ato infralegal, jurisprudência e projeto de lei, e que tratar projeto como lei é erro."
+  ]
+ ],
+ "162-cap30-inteligencia-artificial-e-decisao": [
+  [
+   "Quais são os riscos jurídicos de usar inteligência artificial em decisões?",
+   "O texto aponta três: a opacidade, porque a parte não consegue contestar o que não entende, o viés, quando a ferramenta reproduz desigualdades dos dados, e o deslocamento da responsabilidade, quando o decisor terceiriza o juízo à máquina. O dever de fundamentar pressupõe razões que possam ser examinadas e contestadas."
+  ],
+  [
+   "Existe lei específica sobre responsabilidade civil por IA no Brasil?",
+   "Segundo o texto, não há lei geral sobre o tema, e se aplicam as regras existentes, como o Código Civil, o Código de Defesa do Consumidor e a LGPD. O projeto de lei específico, o PL 2338/2023, tramitava na Câmara em dezembro de 2026 e não era lei. A responsabilidade em cada caso depende dos fatos."
+  ]
+ ],
+ "163-cap30-marco-civil-da-internet": [
+  [
+   "O que é o Marco Civil da Internet?",
+   "É a Lei 12.965/2014, chamada no post de constituição da internet no Brasil. Ela estabelece princípios, garantias, direitos e deveres para o uso da rede, como liberdade de expressão, proteção da privacidade e neutralidade da rede."
+  ],
+  [
+   "O que previa o art. 19 do Marco Civil e o que o STF decidiu sobre ele?",
+   "Na redação original, o provedor só podia ser responsabilizado por conteúdo de terceiros se descumprisse ordem judicial específica. O post informa que, em junho de 2025, o STF reconheceu a inconstitucionalidade parcial e progressiva do artigo, admitindo hipóteses de responsabilização sem prévia ordem judicial. Os detalhes da tese devem ser lidos no texto oficial."
+  ]
+ ],
+ "164-cap30-protecao-de-dados-pessoais": [
+  [
+   "O que a LGPD regula?",
+   "A Lei 13.709/2018 disciplina o tratamento de dados pessoais por pessoas naturais e jurídicas, de direito público ou privado, inclusive nos meios digitais. Entre seus fundamentos estão o respeito à privacidade e a autodeterminação informativa."
+  ],
+  [
+   "O que o STF decidiu sobre o direito ao esquecimento?",
+   "No Tema 786, o STF fixou que é incompatível com a Constituição a ideia de um direito ao esquecimento, entendido como o poder de impedir, pela passagem do tempo, a divulgação de fatos verídicos e licitamente obtidos. A tese admite que excessos ou abusos sejam analisados caso a caso."
+  ]
+ ],
+ "165-cap30-eca-digital-e-protecao-de-criancas-e": [
+  [
+   "O que é o ECA Digital?",
+   "É a Lei 15.211/2025, que estabelece regras de proteção para crianças e adolescentes em ambiente digital. Segundo o post, a fiscalização foi atribuída à ANPD."
+  ],
+  [
+   "Desde quando o ECA Digital vale e o que muda para as plataformas?",
+   "O post informa que a lei entrou em vigor em 17 de março de 2026. Os deveres de cuidado deslocam-se também para as plataformas, que passam a responder por desenho de produtos e por mecanismos de verificação e controle."
+  ]
+ ],
+ "166-cap30-justica-de-transicao": [
+  [
+   "O que é justiça de transição?",
+   "É o conjunto de mecanismos, judiciais e extrajudiciais, pelos quais uma sociedade enfrenta um legado de violações graves e sistemáticas de direitos humanos. Busca reconhecer as vítimas, responsabilizar, prevenir a repetição e reconstruir a confiança nas instituições."
+  ],
+  [
+   "Quais são os eixos tradicionais da justiça de transição?",
+   "O post lista verdade, memória, reparação, justiça e reformas institucionais, com exemplos como comissões da verdade, memoriais, indenizações, processos de responsabilização e reforma das forças de segurança."
+  ]
+ ],
+ "167-cap30-ponte-para-direito-digital-e-direito": [
+  [
+   "Qual a função deste capítulo sobre tecnologia?",
+   "Ele funciona como uma ponte: apresenta o vocabulário e o mapa normativo, mas os detalhes ficam em outros livros da coleção."
+  ],
+  [
+   "Onde se aprofundam os temas de direito digital e direitos humanos?",
+   "Segundo o post, o livro de Direito Digital aprofunda temas como Marco Civil, LGPD, crimes cibernéticos, provas digitais e responsabilidade de plataformas. O de Direitos Humanos trata dos sistemas global e interamericano, e o de Constitucional, dos direitos fundamentais e do controle de constitucionalidade."
+  ]
+ ],
+ "168-cap31-por-que-metodologia-e-como-ler-uma-l": [
+  [
+   "Como se deve ler uma lei corretamente?",
+   "O texto propõe um roteiro de sete passos: conferir a redação atual, a vigência, a hierarquia e a competência, a estrutura, as remissões e conceitos, os vetos e as normas complementares. Usar a redação antiga é apontado como o erro mais comum."
+  ],
+  [
+   "Toda lei entra em vigor 45 dias depois de publicada?",
+   "Não. Esse é o prazo da regra geral da LINDB, art. 1º, que vale salvo disposição contrária, e a própria lei pode fixar vigência imediata ou outro prazo. O CPC, por exemplo, entrou em vigor um ano após a publicação."
+  ]
+ ],
+ "169-cap31-como-ler-um-acordao": [
+  [
+   "Quais são as principais partes de um acórdão?",
+   "Ementa, relatório, voto, dispositivo, eventuais votos divergentes e, em certos casos, a tese fixada. A ementa é uma síntese e não a decisão em si, e o dispositivo é o comando do que foi decidido."
+  ],
+  [
+   "Qual a diferença entre ratio decidendi e obiter dictum?",
+   "A ratio decidendi são os fundamentos determinantes da decisão, sem os quais o resultado seria diferente. O obiter dictum é o que o julgador diz de passagem, sem necessidade para o resultado."
+  ]
+ ],
+ "170-cap31-como-ler-doutrina-e-pesquisar-com-fo": [
+  [
+   "Doutrina é fonte obrigatória do Direito?",
+   "Não. A doutrina, produção dos juristas em manuais, tratados e artigos, não é fonte imediata e obrigatória, mas orienta a interpretação, a construção de teses e a crítica. Por isso convém datar a obra e verificar se o tema mudou desde sua edição."
+  ],
+  [
+   "Onde buscar fontes confiáveis para pesquisar legislação e jurisprudência?",
+   "O post indica o portal oficial da Presidência para a legislação federal, os portais da Câmara e do Senado para tramitação, e os portais dos tribunais para a jurisprudência. Vale sempre verificar se a súmula não foi cancelada ou superada."
+  ]
+ ],
+ "171-cap31-como-citar": [
+  [
+   "Como se cita um artigo de lei em um texto jurídico?",
+   "Indica-se o diploma, o artigo e, quando útil, o parágrafo, inciso e alínea, como em \"CPC, art. 489, § 1º, V\". Em texto corrido, a primeira menção pode vir completa e as demais abreviadas."
+  ],
+  [
+   "Quais dados devem constar na citação de jurisprudência?",
+   "O tribunal, a classe e o número do processo, o órgão julgador, o relator e a data do julgamento, com link ou publicação oficial. Para súmulas, indicam-se o tribunal e o número."
+  ]
+ ],
+ "172-cap31-raciocinio-juridico-escrito": [
+  [
+   "Qual é o roteiro básico para escrever um raciocínio jurídico?",
+   "É Questão, Regra, Aplicação e Conclusão, que na prática anglo-americana aparece como IRAC. No Brasil, o post o apresenta como disciplina mental, sem exigência de rótulos."
+  ],
+  [
+   "O que o CPC exige para que uma decisão seja considerada fundamentada?",
+   "O art. 489, § 1º, lista vícios que tornam a decisão não fundamentada, como parafrasear a norma sem explicar sua relação com a causa ou não enfrentar os argumentos relevantes. A sentença também deve conter relatório, fundamentos e dispositivo."
+  ]
+ ],
+ "173-cap32-a-linguagem-juridica-o-que-ela-e-e-o": [
+  [
+   "Quais são as camadas da linguagem jurídica?",
+   "O post identifica três: termos técnicos com significado preciso, palavras comuns com sentido técnico (como posse, dolo e prazo) e fórmulas de tradição, que são ornamentais e muitas vezes já abandonadas em decisões modernas."
+  ],
+  [
+   "Escrever de forma mais formal torna o texto mais jurídico?",
+   "Não. O post aponta como erro frequente do iniciante supor que mais formal é mais jurídico. A boa redação transmite norma, fato e conclusão com a menor distância possível entre o que o autor quer dizer e o que o leitor entende."
+  ]
+ ],
+ "174-cap32-criterios-de-qualidade-clareza-preci": [
+  [
+   "Quais critérios de redação a LC 95/1998 oferece para textos jurídicos?",
+   "O art. 11 manda redigir com clareza, precisão e ordem lógica, e esses critérios servem de checklist para qualquer redação jurídica. Entre eles estão frases curtas, ordem direta, uso de siglas consagradas e a indicação expressa do dispositivo remetido."
+  ],
+  [
+   "Por que repetir a mesma palavra é recomendado em textos jurídicos?",
+   "Porque trocar termos só por estilo, como contrato, avença e pacto, pode sugerir institutos diferentes. Por isso se recomenda repetir a palavra quando a ideia se repete, evitando a sinonímia com propósito meramente estilístico."
+  ]
+ ],
+ "175-cap32-vicios-de-linguagem-mais-comuns": [
+  [
+   "Quais são os vícios de linguagem mais comuns na escrita jurídica?",
+   "O post lista, entre outros, a prolixidade, a ambiguidade, o excesso de nominalizações, a voz passiva sem agente, o gerundismo, o latinismo gratuito, o pleonasmo e as siglas não explicadas. Para cada um, indica uma forma mais direta de escrever."
+  ],
+  [
+   "Uma vírgula pode mudar o sentido de um texto jurídico?",
+   "Sim. O post mostra que a vírgula altera o sentido, comparando frases em que os servidores que faltarem são punidos com e sem vírgulas. Em normas e contratos, a pontuação mal posta pode gerar litígio."
+  ]
+ ],
+ "176-cap32-linguagem-simples-no-judiciario": [
+  [
+   "O que é linguagem simples no Judiciário?",
+   "É a técnica de comunicação que organiza o texto para que o leitor encontre a informação, a entenda e a use, sem perda de precisão. Não é linguagem infantil nem dispensa a técnica."
+  ],
+  [
+   "Simplificar o texto jurídico pode mudar o sentido de um termo técnico?",
+   "Não deve. O post alerta que não se pode trocar o termo técnico por outro que mude o sentido jurídico; o caminho é explicar o termo ao leigo, como dizer que prescrição é a perda do direito de exigir a obrigação na Justiça pelo decurso do prazo."
+  ]
+ ],
+ "177-cap32-citacoes-e-referencias-em-textos-jur": [
+  [
+   "Qual a diferença entre citação e referência?",
+   "A citação é a menção no texto de informação colhida em outra fonte, e a referência é a lista das fontes. As normas técnicas brasileiras regulam ambas, a NBR 10520 para citações e a NBR 6023 para referências."
+  ],
+  [
+   "Como funcionam as citações direta curta, direta longa e indireta?",
+   "A direta curta vai entre aspas no corpo do texto, e a longa em bloco recuado, sem aspas. A indireta é a paráfrase, com palavras próprias, indicando autor e ano."
+  ]
+ ],
+ "178-cap32-estrutura-dos-textos-juridicos": [
+  [
+   "Qual é a estrutura usual de um parecer jurídico?",
+   "Cabeçalho, ementa (opcional), relatório ou consulta, fundamentação, conclusão e fecho. Um bom parecer traz resposta direta, fontes verificáveis, honestidade sobre as incertezas e separação entre fato e opinião."
+  ],
+  [
+   "Quais são os elementos essenciais da sentença?",
+   "Segundo o art. 489, caput, do CPC, são o relatório, os fundamentos e o dispositivo. Nos Juizados Especiais Cíveis, a Lei 9.099/1995 dispensa o relatório."
+  ]
+ ],
+ "179-cap32-modelos-comentados": [
+  [
+   "O que torna melhor a redação de um dispositivo de sentença?",
+   "Segundo o post, o dispositivo é o comando executável e deve dizer quem, a quê, quanto e desde quando, resolvendo cada pedido. Fórmulas vagas como \"o que for devido\" remetem a uma liquidação futura sem necessidade e abrem discussão."
+  ],
+  [
+   "O que o modelo de parecer mostra sobre uma boa conclusão?",
+   "Mostra que a redação fraca é prolixa e evasiva e não diz o que fazer, enquanto a melhorada responde ao consulente, indica a condição e a providência prática. O exemplo é só de forma, e o enquadramento legal de um caso real depende dos fatos e da legislação aplicável."
+  ]
+ ],
+ "180-cap32-checklist-de-revisao": [
+  [
+   "O que conferir antes de entregar um texto jurídico?",
+   "O checklist pergunta se tese e conclusão estão claras e coerentes, se cada afirmação jurídica tem fonte conferida e se as frases são curtas e na ordem direta. Também verifica a uniformidade dos termos, a explicação das siglas, uma ideia por parágrafo, a pontuação e a completude das citações."
+  ],
+  [
+   "Por que o checklist menciona argumentos contrários e o tom da linguagem?",
+   "Porque a revisão inclui verificar se os argumentos contrários foram enfrentados e se a linguagem é respeitosa, sem adjetivos desnecessários. Isso ajuda a deixar o texto mais completo e sóbrio."
+  ]
+ ],
+ "181-cap33-brocardos-e-expressoes-latinas-150": [
+  [
+   "O que significa o brocardo jura novit curia?",
+   "Significa que o tribunal conhece o direito. O juiz conhece a lei, e a parte não precisa provar o direito nacional vigente."
+  ],
+  [
+   "O que quer dizer audiatur et altera pars?",
+   "Quer dizer que se ouça também a outra parte. O brocardo expressa o contraditório e a ampla defesa."
+  ]
+ ],
+ "182-cap33-glossario-de-termos-da-teoria-do-dir": [
+  [
+   "Para que serve o glossário de termos da Teoria do Direito?",
+   "Ele traz definições curtas de termos da área, em ordem alfabética, sempre com a remissão ao capítulo do livro em que o tema é desenvolvido."
+  ],
+  [
+   "O que são antinomia e completude, segundo o glossário?",
+   "Antinomia é o conflito entre normas válidas que pretendem regular o mesmo caso de modos incompatíveis. Completude é o atributo do ordenamento de não ter lacunas ou de ter meios de supri-las."
+  ]
+ ],
+ "183-cap33-indice-remissivo-por-assunto-e-erros": [
+  [
+   "Para que serve o índice remissivo por assunto do livro?",
+   "Ele indica em quais capítulos do Livro 05 estudar cada assunto, da história do pensamento jurídico até a aplicação do Direito e os precedentes."
+  ],
+  [
+   "Quais são erros comuns no uso do latim em textos jurídicos?",
+   "Entre eles, confundir a tradução de um brocardo com texto de lei, usar o brocardo sem o conceito e errar a grafia ou o plural. O post também alerta contra estrangeirismo desnecessário e atribuição de frases sem fonte confiável."
+  ]
+ ]
+}
