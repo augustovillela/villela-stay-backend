@@ -44,6 +44,26 @@ function registrarRotasCliente(app, { jwtSecret }) {
   require('../reforce/sso').registrar(app, {
     jwtSecret, resolver: resolverSessao,
     // matrícula ativa no curso de slug `reforce` (ou administrador da plataforma)
+    // entrada direta pelo formulário do Reforce: mesma conferência do login da Academia (rate limit, 2FA, auditoria), sem sessão da Academia
+    validarLogin: ({ ip, email, senha, codigo }) => {
+      if (bloqueado(ip)) return { ok: false, erro: 'bloqueio' };
+      const u = repo.Usuarios.porEmail(email);
+      if (!u || u.status !== 'ativo' || !repo.Usuarios.conferirSenha(u, senha)) {
+        falha(ip);
+        repo.Auditoria.registrar({ quem: (u && u.id) || 'anonimo', acao: 'auth.login.falha', entidade: 'users', detalhe: `reforce ${s(email, 110)}`, ip });
+        return { ok: false, erro: 'senha' };
+      }
+      const fa = require('./governanca').DoisFA.conferirLogin(u.id, codigo);
+      if (fa.precisa && !fa.ok) {
+        if (!codigo) return { ok: false, erro: 'codigo' };
+        falha(ip);
+        return { ok: false, erro: 'codigo_errado' };
+      }
+      tentativas.delete(ip);
+      require('./db').db.prepare('UPDATE users SET ultimo_login = ? WHERE id = ?').run(new Date().toISOString(), u.id);
+      repo.Auditoria.registrar({ quem: u.id, acao: 'auth.login', entidade: 'users', entidade_id: u.id, detalhe: 'reforce', ip });
+      return { ok: true, usuario: u };
+    },
     temCurso: (u) => !!require('./db').db.prepare("SELECT 1 FROM enrollments e JOIN products p ON p.id = e.product_id WHERE e.user_id = ? AND e.status = 'ativa' AND p.slug = 'reforce'").get(u.id)
       || repo.podeAgirComo(u, 'admin'),
   });

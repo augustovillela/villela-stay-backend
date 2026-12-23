@@ -9,7 +9,7 @@ import { recomendar, abrirPercurso, contextoDoEstudante } from './percursos.js';
 import { jornada } from './trilha.js';
 import { postIt, todasHtml, ligarDicas } from './dicas.js';
 import { configR2 } from './r2.js';
-import { chaveSso, criarToken, lerToken, consumir, contaDaAcademy, criarResponsavelDaAcademy, botaoAcademia, paginaPasseInvalido, paginaVincular, paginaEntrando, paginaSemCurso } from './sso.js';
+import { chaveSso, criarToken, lerToken, consumir, contaDaAcademy, criarResponsavelDaAcademy, botaoAcademia, paginaPasseInvalido, paginaVincular, paginaEntrando, paginaSemCurso, urlCriarContaAcademia } from './sso.js';
 import { tratarEstudante, tratarProfessor, ehProfessor, convidarProfessor, removerProfessor, professoresHtml, jornadaHtml, servirVideo, servirAudio } from './rotas-trilha.js';
 import { estudantesDoResponsavel, podeVer, painel, exportar } from './responsavel.js';
 import { ESTADOS } from './dominio.js';
@@ -118,7 +118,8 @@ export async function tratarApp(db, req, res, url, { agora = () => new Date().to
       const convidada = d.h && db.prepare("SELECT id, papel FROM contas WHERE convite_hash = ? AND academy_id IS NULL").get(d.h);
       if (convidada) { db.prepare('UPDATE contas SET academy_id = ?, convite_hash = NULL WHERE id = ?').run(d.u, convidada.id); entrar(convidada); return true; }
       if (!d.c) { html(res, 200, paginaSemCurso(req)); return true; }
-      html(res, 200, paginaVincular(req, criarToken(chaveS, 'vinc', { u: d.u, nome: d.nome }, agoraS, 15 * 60000), d.nome));
+      // Primeiro acesso de quem TEM o curso: cria a conta de responsável na hora, sem tela de escolha.
+      entrar(criarResponsavelDaAcademy(db, d.u, d.nome, agoraS));
       return true;
     }
     if (ehPost && (r[1] === 'vincular' || r[1] === 'novo')) {
@@ -151,7 +152,11 @@ export async function tratarApp(db, req, res, url, { agora = () => new Date().to
   if (raiz === 'entrar') {
     if (!ehPost) {
       if (api) { json(res, 405, { erro: 'use POST' }); return true; }
-      html(res, 200, pagina({ titulo: 'Entrar', trilha: [{ nome: 'Início', href: '/' }, { nome: 'Entrar' }], corpo: `${botaoAcademia(req) ? `<div class="caixa"><p>Entre com o e-mail e a senha da Villela Academy. É uma conta só, para responsável e estudante.</p>${botaoAcademia(req)}</div><details class="caixa"><summary>Tenho um usuário antigo do Reforce</summary><form method="post" action="/entrar"><p><label>Usuário <input name="login" autocomplete="username" autocapitalize="none" required></label></p><p><label>Senha <input name="senha" type="password" autocomplete="current-password" required></label></p><p class="grande"><button>Entrar</button></p></form></details>` : `<div class="caixa"><p>Entre para ver a sua próxima atividade.</p><form method="post" action="/entrar"><p><label>Usuário <input name="login" autocomplete="username" autocapitalize="none" required></label></p><p><label>Senha <input name="senha" type="password" autocomplete="current-password" required></label></p><p class="grande"><button>Entrar</button></p></form></div>`}<p class="recado">Contas de estudantes são cadastradas pelo responsável, com o e-mail do estudante.</p>` }));
+      const e = url.searchParams.get('e') || '';
+      const MSG = { senha: 'E-mail ou senha incorretos.', codigo: 'Digite o código do autenticador.', codigo_errado: 'Código do autenticador incorreto.', bloqueio: 'Muitas tentativas. Espere 15 minutos e tente de novo.', indisponivel: 'Não foi possível entrar agora. Tente de novo em instantes.' };
+      const unica = !!chaveSso();
+      const criar = urlCriarContaAcademia(req);
+      html(res, 200, pagina({ titulo: 'Entrar', trilha: [{ nome: 'Início', href: '/' }, { nome: 'Entrar' }], corpo: `<div class="caixa">${MSG[e] ? `<p class="aviso" role="alert">${esc(MSG[e])}</p>` : ''}<p>${unica ? 'Entre com o e-mail e a senha da Villela Academy. É uma conta só, para responsável e estudante.' : 'Entre para ver a sua próxima atividade.'}</p><form method="post" action="/entrar"><p><label>${unica ? 'E-mail' : 'Usuário'} <input name="login" autocomplete="username" autocapitalize="none" required></label></p><p><label>Senha <input name="senha" type="password" autocomplete="current-password" required></label></p>${unica ? `<p><label>Código do autenticador (só se você ativou) <input name="codigo" inputmode="numeric" autocomplete="one-time-code"${e === 'codigo' || e === 'codigo_errado' ? ' autofocus' : ''}></label></p>` : ''}<p class="grande"><button>Entrar</button></p></form>${unica && criar ? `<p class="recado"><a href="${esc(criar)}">Ainda não tenho conta na Academy</a>. Usuário antigo do Reforce? Digite-o no campo de e-mail.</p>` : ''}</div><p class="recado">Contas de estudantes são cadastradas pelo responsável, com o e-mail do estudante.</p>` }));
       return true;
     }
     const ip = ipDoPedido(req, confiarProxy);
@@ -225,7 +230,7 @@ export async function tratarApp(db, req, res, url, { agora = () => new Date().to
         try {
           const novo = criarEstudante(db, { responsavelId: rid, apelido: corpo.apelido, serieId: corpo.serie_id, senha: corpo.senha, email: corpo.email, consentimento: corpo.consentimento, agora: agora() });
           if (api) { json(res, 201, novo); return true; }
-          html(res, 201, pagina({ titulo: 'Conta criada', trilha: [{ nome: 'Início', href: '/' }, { nome: 'Responsável', href: '/responsavel' }, { nome: 'Conta criada' }], corpo: `<p>A conta de <strong>${esc(novo.apelido)}</strong> foi criada.</p>${novo.convidado ? '<p><strong>Um e-mail e uma senha só.</strong> O estudante entra com a conta da Villela Academy, a mesma do Academy e do Reforce. Se ele ainda não tem conta, peça para criá-la em <a href="/entrar">“Entrar com a conta da Academy”</a> (o link “Ainda não tenho conta”), com o e-mail que você informou, e confirmar o e-mail. Depois é só tocar em “Entrar com a conta da Academy” aqui no Reforce: a conta é reconhecida sozinha, sem pagar nada.</p>' : `<p>Usuário para entrar: <strong>${esc(novo.login)}</strong>. A senha é a que você definiu e não é exibida de novo.</p>`}<p><a href="/responsavel">Voltar</a></p>` }));
+          html(res, 201, pagina({ titulo: 'Conta criada', trilha: [{ nome: 'Início', href: '/' }, { nome: 'Responsável', href: '/responsavel' }, { nome: 'Conta criada' }], corpo: `<p>A conta de <strong>${esc(novo.apelido)}</strong> foi criada.</p>${novo.convidado ? '<p><strong>Um e-mail e uma senha só.</strong> O estudante entra aqui no Reforce com o e-mail e a senha da Villela Academy, os mesmos do Academy. Se ele ainda não tem conta, peça para criá-la na Academy com o e-mail que você informou e confirmar o e-mail pelo link que chega na caixa de entrada. Depois é só digitar o e-mail e a senha na tela de entrar do Reforce: a conta é reconhecida sozinha, sem pagar nada.</p>' : `<p>Usuário para entrar: <strong>${esc(novo.login)}</strong>. A senha é a que você definiu e não é exibida de novo.</p>`}<p><a href="/responsavel">Voltar</a></p>` }));
         } catch (e) { erro(res, e); }
         return true;
       }

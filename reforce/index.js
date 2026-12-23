@@ -79,6 +79,45 @@ function tentarDeNovo(dataDir) {
 
 const texto = (res, status, corpo, extra = {}) => { res.writeHead(status, { 'content-type': 'text/plain; charset=utf-8', ...extra }); res.end(corpo); };
 
+function encaminhar(req, res, corpo) {
+  const headers = { ...req.headers, 'x-forwarded-for': req.ip || '' };
+  if (corpo) headers['content-length'] = String(corpo.length);
+  const saida = http.request({ host: '127.0.0.1', port: PORTA, method: req.method, path: req.originalUrl, headers }, (r) => {
+    res.writeHead(r.statusCode, r.headers);
+    r.pipe(res);
+  });
+  saida.on('error', () => { if (!res.headersSent) texto(res, 502, 'O Reforce não respondeu. Tente de novo.'); else res.destroy(); });
+  if (corpo) saida.end(corpo); else req.pipe(saida);
+}
+
+const lerCorpo = (req, max = 8192) => new Promise((ok, falha) => {
+  const partes = []; let n = 0;
+  req.on('data', (c) => { n += c.length; if (n > max) { falha(new Error('corpo grande')); req.destroy(); } else partes.push(c); });
+  req.on('end', () => ok(Buffer.concat(partes)));
+  req.on('error', falha);
+});
+
+/** Uma tela só: quem digita um E-MAIL entra com a conta da Academia (confere aqui e segue para o passe); quem digita um
+ *  usuário antigo do Reforce segue o caminho de sempre. Erros voltam para /entrar?e=... */
+async function entradaPelaAcademia(req, res) {
+  const volta = (e) => { res.writeHead(303, { location: `/entrar?e=${e}`, 'cache-control': 'no-store' }); res.end(); };
+  try {
+    const origem = req.headers.origin;
+    if (origem && new URL(origem).host !== req.headers.host) return texto(res, 403, 'Origem não permitida.');
+    const corpo = await lerCorpo(req);
+    const f = new URLSearchParams(corpo.toString('utf8'));
+    const login = String(f.get('login') || '').trim();
+    if (!login.includes('@')) return encaminhar(req, res, corpo); // usuário antigo do Reforce
+    const r = require('./sso').entrar({ ip: req.ip || '', email: login.slice(0, 254), senha: String(f.get('senha') || '').slice(0, 200), codigo: String(f.get('codigo') || '').trim().slice(0, 12) });
+    if (!r.ok) return volta(r.erro || 'senha');
+    res.writeHead(303, { location: `/sso?t=${encodeURIComponent(r.passe)}`, 'cache-control': 'no-store' });
+    res.end();
+  } catch (e) {
+    console.error('[reforce] entrada:', e.message);
+    if (!res.headersSent) volta('indisponivel');
+  }
+}
+
 /** Repassa tudo que chega em reforce.* para o processo do Reforce. Montar ANTES dos leitores de corpo. */
 function repassar(req, res, next) {
   if (!String(req.hostname || '').toLowerCase().startsWith('reforce.')) return next();
@@ -86,13 +125,8 @@ function repassar(req, res, next) {
   if (req.path === '/health') return next();
   if (req.path === '/robots.txt') return texto(res, 200, 'User-agent: *\nDisallow: /\n'); // acesso só por convite
   if (!pronto) return texto(res, 503, 'O Reforce está ligando. Tente de novo em um minuto.', { 'retry-after': '60' });
-  const headers = { ...req.headers, 'x-forwarded-for': req.ip || '' };
-  const saida = http.request({ host: '127.0.0.1', port: PORTA, method: req.method, path: req.originalUrl, headers }, (r) => {
-    res.writeHead(r.statusCode, r.headers);
-    r.pipe(res);
-  });
-  saida.on('error', () => { if (!res.headersSent) texto(res, 502, 'O Reforce não respondeu. Tente de novo.'); else res.destroy(); });
-  req.pipe(saida);
+  if (req.method === 'POST' && req.path === '/entrar' && /^application\/x-www-form-urlencoded/i.test(req.headers['content-type'] || '')) return void entradaPelaAcademia(req, res);
+  encaminhar(req, res, null);
 }
 
 /** Cria a conta de uma família (ou gera senha nova). A senha volta uma única vez. */
@@ -110,4 +144,4 @@ function iniciar(dataDir, jwtSecret) {
   ligar(dataDir);
 }
 
-module.exports = { repassar, iniciar, conta, estado: () => ({ pronto }) };
+module.exports = { repassar, iniciar, conta, estado: () => ({ pronto }), _pronto: (v) => { pronto = !!v; } };

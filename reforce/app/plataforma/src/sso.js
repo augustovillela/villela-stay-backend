@@ -51,6 +51,11 @@ export const urlAcademia = (req) => {
   return /^reforce\./i.test(host) ? `https://${host.replace(/^reforce\./i, 'academia.')}/academy/reforce/entrar` : null;
 };
 
+export const urlCriarContaAcademia = (req) => {
+  const host = String(req.headers.host || '');
+  return /^reforce\./i.test(host) ? `https://${host.replace(/^reforce\./i, 'academia.')}/academy` : null;
+};
+
 export const urlCursoAcademia = (req) => {
   const host = String(req.headers.host || '');
   return /^reforce\./i.test(host) ? `https://${host.replace(/^reforce\./i, 'academia.')}/academy/cursos/reforce` : null;
@@ -65,7 +70,7 @@ export const botaoAcademia = (req) => (chaveSso() && urlAcademia(req)
   ? `<p class="grande"><a class="botao grande" href="${esc(urlAcademia(req))}">Entrar com a conta da Academy</a></p><p class="recado">Mesmo e-mail e senha da Villela Academy, onde fica o curso.</p>`
   : '');
 
-export const paginaPasseInvalido = (req) => pagina({ titulo: 'Link vencido', trilha: [{ nome: 'Início', href: '/' }, { nome: 'Entrar' }], corpo: `<div class="caixa"><p>Este link de entrada venceu ou já foi usado.</p>${botaoAcademia(req)}<p><a href="/entrar">Entrar com usuário do Reforce</a></p></div>` });
+export const paginaPasseInvalido = (req) => pagina({ titulo: 'Link vencido', trilha: [{ nome: 'Início', href: '/' }, { nome: 'Entrar' }], corpo: `<div class="caixa"><p>Este link de entrada venceu ou já foi usado.</p><p class="grande"><a class="botao grande" href="/entrar">Entrar de novo</a></p></div>` });
 
 export const paginaVincular = (req, tokenVinculo, nome) => pagina({
   titulo: 'Primeiro acesso', trilha: [{ nome: 'Início', href: '/' }, { nome: 'Primeiro acesso' }],

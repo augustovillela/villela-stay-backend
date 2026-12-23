@@ -28,9 +28,18 @@ fetch('/academy/api/login',{method:'POST',headers:{'content-type':'application/j
 .then(function(r){return r.json().then(function(d){return{ok:r.ok,d:d}})}).then(function(x){if(x.ok){location.reload();return}if(x.d.precisa_2fa)document.getElementById('c2').hidden=false;e.textContent=x.d.erro||'Não foi possível entrar.'})
 .catch(function(){e.textContent='Sem conexão. Tente de novo.'})});</script></body></html>`;
 
+let entradaUnica = null;
+
 /** `resolver(req)` devolve { usuario } ou null (do verificador de sessão da Academia). */
-function registrar(app, { jwtSecret, resolver, temCurso = () => true }) {
+function registrar(app, { jwtSecret, resolver, temCurso = () => true, validarLogin = null }) {
   const chave = derivarChave(jwtSecret);
+  // Entrada direta pelo formulário do Reforce: confere e-mail e senha na Academia e devolve o passe, sem tela intermediária.
+  entradaUnica = validarLogin ? (d) => {
+    const r = validarLogin(d);
+    if (!r.ok) return r;
+    const u = r.usuario;
+    return { ok: true, passe: criarPasse(chave, { uid: u.id, nome: u.nome, email: u.email, verificado: !!u.email_verificado, temCurso: !!temCurso(u) }) };
+  } : null;
   app.get('/academy/reforce/entrar', (req, res) => {
     const destino = hostDoReforce(req.hostname);
     if (!destino) return res.status(404).send('Não encontrado.');
@@ -44,4 +53,7 @@ function registrar(app, { jwtSecret, resolver, temCurso = () => true }) {
   });
 }
 
-module.exports = { derivarChave, criarPasse, hostDoReforce, registrar };
+/** { ok, passe } ou { ok:false, erro } — `erro`: senha | codigo | codigo_errado | bloqueio | indisponivel. */
+const entrar = (d) => (entradaUnica ? entradaUnica(d) : { ok: false, erro: 'indisponivel' });
+
+module.exports = { derivarChave, criarPasse, hostDoReforce, registrar, entrar };
