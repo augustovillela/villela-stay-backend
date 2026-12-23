@@ -287,19 +287,19 @@
    "n": 48,
    "chave": "048-cap08-atos-punitivos-e-atos-ordinatorios",
    "titulo": "Atos punitivos e atos ordinatórios",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 49,
    "chave": "049-cap08-atos-normativos",
    "titulo": "Atos normativos",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 50,
    "chave": "050-cap08-formalizacao-publicidade-e-eficacia",
    "titulo": "Formalização, publicidade e eficácia",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 51,
@@ -791,7 +791,7 @@
    "n": 132,
    "chave": "132-cap18-parceria-publico-privada-lei-11-079",
    "titulo": "Parceria público-privada (Lei 11.079/2004)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 133,
@@ -929,7 +929,7 @@
    "n": 155,
    "chave": "155-cap21-estagio-probatorio-e-estabilidade",
    "titulo": "Estágio probatório e estabilidade",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 156,
@@ -971,13 +971,13 @@
    "n": 162,
    "chave": "162-cap21-doutrina-divergente-em-caixa",
    "titulo": "Doutrina divergente em caixa",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 163,
    "chave": "163-cap22-caso-de-abertura-e-o-mapa-do-capitul",
    "titulo": "Caso de abertura e o mapa do capítulo",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 164,
@@ -1037,7 +1037,7 @@
    "n": 173,
    "chave": "173-cap23-conceitos-e-investidura",
    "titulo": "Conceitos e investidura",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 174,
@@ -1085,7 +1085,7 @@
    "n": 181,
    "chave": "181-cap24-caso-de-abertura-e-o-mapa-do-capitul",
    "titulo": "Caso de abertura e o mapa do capítulo",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 182,
@@ -1331,7 +1331,7 @@
    "n": 222,
    "chave": "222-cap29-caso-de-abertura-e-o-mapa-do-capitul",
    "titulo": "Caso de abertura e o mapa do capítulo",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 223,
@@ -1349,13 +1349,13 @@
    "n": 225,
    "chave": "225-cap29-sancoes-administrativas-e-dosimetria",
    "titulo": "Sanções administrativas e dosimetria",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 226,
    "chave": "226-cap29-processo-administrativo-de-responsab",
    "titulo": "Processo administrativo de responsabilização (PAR)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 227,
@@ -1367,7 +1367,7 @@
    "n": 228,
    "chave": "228-cap29-prescricao-cadastros-e-integracao-co",
    "titulo": "Prescrição, cadastros e integração com outras leis e programa de integridade",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 229,
@@ -1457,7 +1457,7 @@
    "n": 243,
    "chave": "243-cap31-dados-pessoais-e-decisoes-automatiza",
    "titulo": "Dados pessoais e decisões automatizadas",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 244,

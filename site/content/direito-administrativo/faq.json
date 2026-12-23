@@ -1788,5 +1788,145 @@
    "Uma decisão administrativa pode ser tomada sem intervenção humana?",
    "Parte da doutrina admite decisões automatizadas em atos vinculados e massificados e exige humano nos atos discricionários e sancionadores. Outra parte defende revisão humana sempre que direitos forem afetados. A posição cautelosa é admitir a automação com legalidade, motivação, contraditório e revisão."
   ]
+ ],
+ "048-cap08-atos-punitivos-e-atos-ordinatorios": [
+  [
+   "O que são atos punitivos da Administração e que exemplos existem?",
+   "Atos punitivos são os que impõem sanção a quem infringe a lei, o regulamento ou o contrato. Exemplos são multas de trânsito ou sanitárias, interdição de estabelecimento, embargo de obra e penalidades disciplinares a servidores."
+  ],
+  [
+   "Uma circular ou uma instrução interna da Administração obriga o cidadão comum?",
+   "Em regra, não. Esses atos ordinatórios organizam o funcionamento interno e obrigam os servidores, e o particular só será alcançado se a lei ou o regulamento assim dispuser. Cada caso depende dos fatos e da norma aplicável."
+  ]
+ ],
+ "049-cap08-atos-normativos": [
+  [
+   "Qual a diferença entre uma lei e um ato normativo administrativo, como um decreto?",
+   "A lei inova originariamente no ordenamento, nos limites da Constituição. O ato normativo administrativo é infralegal, isto é, subordinado à lei e à Constituição, e serve para explicitar a lei ou organizar a Administração."
+  ],
+  [
+   "Um decreto pode criar tributo ou mudar elementos essenciais dele?",
+   "Não. Segundo o texto, criar tributo ou alterar seus elementos essenciais por decreto viola a reserva de lei, e o decreto só pode regulamentar, por exemplo, prazos operacionais se a lei permitir. O decreto autônomo prevalece apenas nos casos do art. 84, VI, da Constituição."
+  ]
+ ],
+ "050-cap08-formalizacao-publicidade-e-eficacia": [
+  [
+   "Todo ato administrativo precisa seguir uma forma específica?",
+   "Não. Os atos não dependem de forma determinada, salvo quando a lei a exigir. Na prática, aparecem regras gerais, como ser escrito, em português, com data, local e assinatura da autoridade responsável."
+  ],
+  [
+   "O nome dado ao ato, como portaria, define a sua natureza?",
+   "Não. O nome do ato não altera sua natureza: uma portaria pode ser ato de pessoal, ordem interna ou norma geral, conforme o conteúdo e a competência de quem a expede."
+  ]
+ ],
+ "132-cap18-parceria-publico-privada-lei-11-079": [
+  [
+   "O que diferencia a PPP de uma concessão comum?",
+   "A PPP é uma concessão patrocinada ou administrativa. Na patrocinada, além da tarifa paga pelos usuários, há contraprestação em dinheiro do parceiro público; a concessão comum, sem essa contraprestação, não é PPP."
+  ],
+  [
+   "Há limites mínimos de valor e de prazo para fazer uma PPP?",
+   "Sim. O texto informa que é vedado contrato de PPP com valor inferior a R$ 10.000.000,00 ou com prestação de serviço por período inferior a cinco anos, e o prazo de vigência não pode passar de trinta e cinco anos, incluída a prorrogação."
+  ]
+ ],
+ "155-cap21-estagio-probatorio-e-estabilidade": [
+  [
+   "Quanto tempo de serviço o servidor precisa ter para adquirir a estabilidade?",
+   "A Constituição exige três anos de efetivo exercício, além de avaliação especial de desempenho. Embora a lei fale em dois anos, a norma constitucional posterior e superior prevalece."
+  ],
+  [
+   "Quais fatores são avaliados no estágio probatório do servidor?",
+   "São avaliados cinco fatores: assiduidade, disciplina, capacidade de iniciativa, produtividade e responsabilidade. No âmbito federal, o Decreto 12.374/2025 prevê estágio de trinta e seis meses para os nomeados após sua publicação."
+  ]
+ ],
+ "162-cap21-doutrina-divergente-em-caixa": [
+  [
+   "O estágio probatório e a estabilidade são a mesma coisa?",
+   "Há duas correntes: uma os vê como institutos distintos, e outra sustenta que os prazos se fundem. O texto afirma que prevalece a corrente da coincidência, adotada pela Administração federal."
+  ],
+  [
+   "Por que se fala em estágio de 36 meses se a lei antiga mencionava 24?",
+   "Porque a Constituição passou a exigir três anos para a estabilidade, e a corrente que prevalece entende que a avaliação especial se completa aos 36 meses. O Decreto 12.374/2025 positiva essa ideia para nomeados após sua publicação."
+  ]
+ ],
+ "163-cap22-caso-de-abertura-e-o-mapa-do-capitul": [
+  [
+   "Que temas o capítulo sobre regime disciplinar do servidor federal estuda?",
+   "Cobre o regime disciplinar da Lei 8.112/1990, com deveres, proibições, acumulação, responsabilidades, penalidades e prescrição, e o processo administrativo disciplinar. Também trata da Lei 15.047/2024, do sistema federal de correição e de traços do regime disciplinar militar."
+  ],
+  [
+   "O que significa legalidade sancionadora na punição de servidores?",
+   "Significa que não há pena sem lei anterior que defina a infração e a sanção. O texto explica que essa tipicidade administrativa é mais flexível que a penal em alguns tipos abertos, mas sempre sujeita a controle de motivação e proporcionalidade."
+  ]
+ ],
+ "173-cap23-conceitos-e-investidura": [
+  [
+   "Como se ingressa em um cargo público efetivo?",
+   "A investidura em cargo efetivo depende de prévia aprovação em concurso público. Já o cargo em comissão, destinado a direção, chefia e assessoramento, é de livre nomeação e exoneração."
+  ],
+  [
+   "O prazo para entrar em exercício é igual na lei federal e na lei do Distrito Federal?",
+   "Não. Segundo o texto, na lei federal o prazo de exercício é de 15 dias da posse, e no Distrito Federal é de cinco dias úteis. Cada estatuto deve ser consultado para o caso concreto."
+  ]
+ ],
+ "181-cap24-caso-de-abertura-e-o-mapa-do-capitul": [
+  [
+   "Que assuntos o capítulo sobre aposentadoria e previdência dos servidores aborda?",
+   "Organiza-se em cinco blocos: quem está em cada regime, as regras permanentes do art. 40 da Constituição, o cálculo e as transições da EC 103/2019, a pensão por morte e acumulações, e a previdência complementar e os militares."
+  ],
+  [
+   "Um Município que não reformou seu regime de previdência aplica as regras novas?",
+   "Segundo o texto, os requisitos de idade, o cálculo e as transições dependem de lei própria dos entes subnacionais. Enquanto ela não vem, valem as normas anteriores à EC 103/2019, e isso pode ser cobrado em prova."
+  ]
+ ],
+ "222-cap29-caso-de-abertura-e-o-mapa-do-capitul": [
+  [
+   "Quais normas formam o microssistema de integridade e transparência da Administração?",
+   "O texto cita a Lei Anticorrupção (Lei 12.846/2013), as regras de programa de integridade da Lei 14.133/2021, a Lei de Acesso à Informação, a LGPD, as normas de ética e conflito de interesses e as de proteção ao informante."
+  ],
+  [
+   "O que o caso da construtora Horizonte pretende ilustrar?",
+   "Ele abre várias perguntas, como a responsabilidade da empresa mesmo com a recusa do fiscal, a possibilidade de acordo e a divulgação de dados do contrato. O capítulo responde a cada uma delas e resolve o caso ao final."
+  ]
+ ],
+ "225-cap29-sancoes-administrativas-e-dosimetria": [
+  [
+   "Qual é a multa prevista para a pessoa jurídica na Lei Anticorrupção?",
+   "A multa vai de 0,1% a 20% do faturamento bruto do último exercício anterior ao da instauração do processo, sem os tributos, e nunca é inferior à vantagem auferida, quando estimável. Se não for possível usar o faturamento, a multa fica entre R$ 6.000,00 e R$ 60.000.000,00."
+  ],
+  [
+   "Ter um programa de integridade reduz a sanção aplicada à empresa?",
+   "O programa não elimina a responsabilidade objetiva, mas funciona como fator de redução da sanção quando for real e efetivo, e não apenas formal. A dosimetria considera outros fatores, e cada caso depende dos fatos."
+  ]
+ ],
+ "226-cap29-processo-administrativo-de-responsab": [
+  [
+   "Quem instaura e julga o processo administrativo de responsabilização da empresa?",
+   "Cabe à autoridade máxima de cada órgão ou entidade, de ofício ou mediante provocação, com contraditório e ampla defesa. A competência pode ser delegada, mas não subdelegada."
+  ],
+  [
+   "Qual é o prazo de defesa da empresa e quem conduz o processo?",
+   "O processo é conduzido por comissão de dois ou mais servidores estáveis, e a pessoa jurídica tem 30 dias para apresentar defesa, contados da intimação. Depois, a comissão elabora relatório e a autoridade instauradora julga."
+  ]
+ ],
+ "228-cap29-prescricao-cadastros-e-integracao-co": [
+  [
+   "Em quanto tempo prescreve a punição da empresa pela Lei Anticorrupção e de quando conta o prazo?",
+   "A prescrição é de cinco anos, contados da data da ciência da infração pela Administração, e não da prática do ato. Nas infrações permanentes ou continuadas, conta-se do dia em que cessou a permanência ou continuidade."
+  ],
+  [
+   "O que é um programa de integridade e por que ele importa nas contratações?",
+   "É o conjunto de mecanismos internos de integridade, auditoria, incentivo à denúncia e aplicação de códigos de ética, para prevenir e sanar desvios e fraudes. Na Lei 14.133/2021, em contratações de grande vulto, o edital deve exigir sua implantação pelo vencedor em seis meses."
+  ]
+ ],
+ "243-cap31-dados-pessoais-e-decisoes-automatiza": [
+  [
+   "A pessoa pode pedir revisão de uma decisão tomada apenas por sistema automatizado?",
+   "Sim. O titular dos dados tem direito de solicitar a revisão de decisões tomadas unicamente com base em tratamento automatizado que afetem seus interesses, e o controlador deve informar os critérios usados, observados os segredos comercial e industrial."
+  ],
+  [
+   "O segredo comercial do fornecedor do software pode impedir a Administração de explicar sua decisão?",
+   "Segundo o texto, não. O segredo comercial não pode ser invocado para impedir o dever estatal de motivação e de controle sobre atos administrativos que afetem direitos. Cada situação depende dos fatos e da norma aplicável."
+  ]
  ]
 }
