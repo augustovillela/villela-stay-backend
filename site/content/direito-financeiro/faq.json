@@ -1,1 +1,842 @@
-{}
+{
+ "001-cap01-caso-de-abertura-o-superavit-que-nao": [
+  [
+   "Um município pode ter superávit primário e mesmo assim ver a dívida crescer?",
+   "Sim. O resultado primário não inclui os juros da dívida, então ele mede apenas se a receita não financeira cobre a despesa não financeira. Já o resultado nominal soma os juros e mostra quanto o ente precisou de financiamento, ou seja, quanto a dívida cresceu."
+  ],
+  [
+   "Para que servem as finanças públicas e o Direito Financeiro?",
+   "As finanças públicas reúnem os fenômenos de obtenção, gestão e aplicação do dinheiro de que o Estado precisa para manter serviços como segurança, justiça e educação. O Direito Financeiro estuda as normas que disciplinam esses fenômenos, enquanto a Ciência das Finanças os estuda como fatos econômicos."
+  ]
+ ],
+ "002-cap01-as-tres-funcoes-do-estado-musgrave": [
+  [
+   "Quais são as três funções do Estado na visão de Musgrave?",
+   "Segundo o post, Richard Musgrave sistematizou, em obra de 1959, o papel financeiro do Estado em três funções: a alocativa, a distributiva e a estabilizadora. As provas de concurso costumam cobrá-las por meio de exemplos."
+  ],
+  [
+   "Um mesmo instrumento do governo pode servir a mais de uma função?",
+   "Sim. O post explica que as funções não são compartimentos estanques, e um benefício assistencial, por exemplo, distribui renda e ao mesmo tempo sustenta o consumo em tempo de crise. Por isso é preciso identificar o objetivo predominante descrito em cada situação."
+  ]
+ ],
+ "005-cap01-duas-visoes-de-financas-classica-e-m": [
+  [
+   "Qual a diferença entre a visão clássica e a visão moderna sobre o orçamento do Estado?",
+   "Na visão clássica, o Estado é pequeno e o orçamento é neutro e equilibrado, com receitas iguais às despesas. Na visão moderna, o orçamento é instrumento de política econômica, e o que importa é o equilíbrio da economia ao longo do ciclo, não de cada exercício."
+  ],
+  [
+   "O Brasil segue as finanças clássicas ou as modernas?",
+   "O texto explica que a Constituição de 1988 e a LRF combinam as duas tradições. A Constituição adota o planejamento e a função distributiva (visão moderna), enquanto a LRF impõe metas, limites e vedações que lembram o ideal clássico de disciplina."
+  ]
+ ],
+ "006-cap01-o-estado-fiscal-e-glossario-essencia": [
+  [
+   "O que diferencia um Estado que vive de tributos de outro que vive do próprio patrimônio?",
+   "O Estado fiscal se financia principalmente com tributos pagos por particulares. O Estado patrimonial se sustenta com o rendimento do próprio patrimônio, como terras, monopólios e empresas. O Brasil é considerado um Estado fiscal, embora tenha outras fontes de receita."
+  ],
+  [
+   "Qual é a diferença entre déficit primário e déficit nominal?",
+   "O resultado primário exclui as receitas e despesas financeiras, como juros, e mostra o esforço fiscal do período. O resultado nominal inclui os juros. Há ainda o resultado orçamentário, que compara receitas e despesas previstas ou realizadas."
+  ]
+ ],
+ "008-cap02-caso-de-abertura-a-lei-estadual-que": [
+  [
+   "O que é a atividade financeira do Estado?",
+   "É a atividade de obter, gerir e gastar o dinheiro necessário para cumprir as tarefas do Estado, como segurança, saúde e educação. Os manuais a dividem em três momentos: obtenção (arrecadação de receitas), gestão (planejamento, autorização e controle) e dispêndio (pagamento da despesa)."
+  ],
+  [
+   "Uma lei estadual pode criar regras contábeis próprias, diferentes das da Lei 4.320/1964?",
+   "O post ensina que a resposta depende de uma sequência de perguntas: se a matéria é de direito financeiro ou de orçamento, se existe lei federal de normas gerais, se a Constituição reserva o tema à lei complementar e se a lei estadual contraria a norma geral ou apenas a suplementa. Cada caso depende da análise dessas questões."
+  ]
+ ],
+ "009-cap02-o-direito-financeiro-e-as-disciplina": [
+  [
+   "Qual a diferença entre Direito Financeiro e Ciência das Finanças?",
+   "A Ciência das Finanças, ou Economia do Setor Público, é ciência econômica e estuda os fenômenos financeiros do Estado como fatos. O Direito Financeiro estuda as normas jurídicas que disciplinam esses mesmos fenômenos."
+  ],
+  [
+   "Como o Direito Financeiro se distingue do Direito Tributário?",
+   "O Direito Tributário trata da relação entre fisco e contribuinte, como obrigação, fato gerador, lançamento e cobrança. O Direito Financeiro tem objeto mais amplo e vê o tributo como receita pública, examinando sua classificação, previsão no orçamento, repartição e gasto."
+  ]
+ ],
+ "010-cap02-conceito-objeto-e-autonomia": [
+  [
+   "O que estuda o Direito Financeiro e quais são os seus blocos de conteúdo?",
+   "É o ramo do direito público que disciplina a atividade financeira do Estado, ou seja, como ele obtém, gere e aplica os recursos públicos. Seu objeto se divide em receitas, despesas (e precatórios), orçamento, crédito e dívida públicos, e responsabilidade fiscal, controle e federalismo fiscal."
+  ],
+  [
+   "Dizer que o Direito Financeiro é autônomo significa que ele é independente dos outros ramos?",
+   "Não. A autonomia decorre de objeto, normas, princípios e linguagem próprios, mas não é independência, pois o Direito Financeiro dialoga o tempo todo com o Constitucional, o Tributário, o Administrativo e a Economia."
+  ]
+ ],
+ "013-cap03-caso-de-abertura-a-taxa-do-municipio": [
+  [
+   "Quando uma cobrança do município é questão de Direito Tributário e quando é de Direito Financeiro?",
+   "A questão é tributária quando se discute quem deve, quanto e como se cobra, como o fato gerador. É financeira quando se discute para onde vai o dinheiro e como é gerido, como a rubrica no orçamento, a vinculação a um fundo ou a repartição com outros entes. O tributo é objeto dos dois ramos, em momentos diferentes."
+  ],
+  [
+   "O município pode gastar o dinheiro arrecadado como quiser?",
+   "Não. O post mostra que o prefeito do caso fictício afirma isso, mas as cobranças levantam outras perguntas: se são tributo, de qual espécie, e se o produto pode ser vinculado a um fundo. Também aponta que a multa depositada fora do caixa único fere a unidade de tesouraria."
+  ]
+ ],
+ "014-cap03-o-que-e-tributo": [
+  [
+   "Como o Código Tributário Nacional define tributo?",
+   "O art. 3º do CTN define tributo como prestação pecuniária compulsória, em moeda ou valor nela exprimível, que não seja sanção de ato ilícito, instituída em lei e cobrada mediante atividade administrativa plenamente vinculada. Por isso a multa, por exemplo, não é tributo."
+  ],
+  [
+   "A definição de tributo da Lei 4.320/1964 é igual à do CTN?",
+   "Não são iguais, mas não se contradizem. A Lei 4.320 enxerga o tributo como receita derivada e menciona a destinação do produto, enquanto o CTN trata da qualificação jurídica e declara a destinação irrelevante para a natureza do tributo."
+  ]
+ ],
+ "017-cap03-taxa-preco-publico-tarifa": [
+  [
+   "O que diferencia uma taxa de um preço público ou tarifa?",
+   "A taxa é tributo, compulsória e instituída por lei, ligada ao poder de polícia ou a serviço público específico e divisível. O preço público, ou tarifa, é receita originária, que decorre de relação voluntária ou contratual e só é paga por quem usa o serviço."
+  ],
+  [
+   "O pedágio é taxa ou preço público?",
+   "De acordo com o post, na ADI 800 o Plenário do STF entendeu que o pedágio tem natureza de preço público, porque não é exigido de quem não utiliza a via. O critério central foi a compulsoriedade. Cada caso concreto pode depender de seus fatos e da norma aplicável."
+  ]
+ ],
+ "020-cap03-casos-de-fronteira-resolvidos": [
+  [
+   "Como saber se uma cobrança do Estado é tributo ou outro tipo de receita?",
+   "O post sugere um raciocínio em etapas: ver se é compulsória, se decorre de lei, se é sanção, qual o fato gerador e qual a finalidade e a destinação, para então classificar a fonte de receita. Por exemplo, a multa de trânsito não é tributo por ser sanção de ato ilícito."
+  ],
+  [
+   "O pedágio e a iluminação pública podem ser cobrados como taxa?",
+   "Segundo o post, a iluminação pública não pode ser taxa e é remunerada por contribuição municipal do art. 149-A. Já o pedágio é tratado como preço público, receita originária que não se submete à legalidade tributária estrita."
+  ]
+ ],
+ "022-cap04-caso-de-abertura-as-tres-decisoes-do": [
+  [
+   "Todo dinheiro que entra no caixa do governo é receita pública?",
+   "Não. Receita é o ingresso definitivo, que se incorpora ao patrimônio público sem obrigação de devolução. Valores como cauções, depósitos de terceiros e consignações são entradas provisórias, que o Estado deve devolver e que ficam fora do orçamento."
+  ],
+  [
+   "Um empréstimo tomado pelo governo conta como receita no orçamento?",
+   "Depende do tipo. Pela Lei 4.320, o empréstimo de longo prazo entra no orçamento como receita de capital. A antecipação de receita orçamentária, que é empréstimo de curto prazo para cobrir o caixa, não entra."
+  ]
+ ],
+ "023-cap04-classificacoes-doutrinarias": [
+  [
+   "Qual a diferença entre receitas originárias e derivadas?",
+   "Nas receitas originárias o Estado atua como particular, a partir do seu patrimônio ou da atividade econômica, como em aluguéis, dividendos e preços públicos. Nas derivadas ele usa o poder de império e retira parcela do patrimônio dos particulares, como ocorre com tributos e multas."
+  ],
+  [
+   "Taxa e preço público são a mesma coisa?",
+   "Não. A taxa é tributo, portanto receita derivada, compulsória e instituída por lei, enquanto o preço público é receita originária, decorrente de relação contratual ou voluntária."
+  ]
+ ],
+ "024-cap04-classificacao-legal-categorias-econo": [
+  [
+   "Em quais categorias econômicas a Lei 4.320 classifica a receita pública?",
+   "O art. 11 da Lei 4.320 classifica a receita em duas categorias econômicas: receitas correntes e receitas de capital. Cada categoria reúne fontes próprias, como a receita tributária entre as correntes e as operações de crédito entre as de capital."
+  ],
+  [
+   "Como classificar a venda de um imóvel público e o IPTU?",
+   "Segundo os exemplos do post, o IPTU é receita corrente, de natureza tributária. A venda de um imóvel público é receita de capital, na fonte alienação de bens."
+  ]
+ ],
+ "025-cap04-estagios-da-receita-regimes-e-unidad": [
+  [
+   "Quais são os estágios da receita pública?",
+   "A doutrina descreve quatro estágios: previsão, lançamento, arrecadação e recolhimento. Alguns autores acrescentam um quinto, mas para provas a lista de quatro é a majoritária."
+  ],
+  [
+   "O que significa a unidade de tesouraria?",
+   "Significa que todas as receitas são recolhidas a um caixa único, sem criação de caixas especiais para cada órgão. A destinação a fins específicos se faz por dotação, fundo ou vinculação legal, e não por conta separada."
+  ]
+ ],
+ "027-cap04-regras-constitucionais-e-legais-de-a": [
+  [
+   "O que é a dívida ativa e a inscrição cria a dívida?",
+   "Dívida ativa é o crédito da Fazenda Pública que, vencido o prazo de pagamento, foi inscrito em registro próprio depois de apuradas a liquidez e a certeza. A inscrição não cria a dívida, apenas a formaliza para a cobrança. O documento correspondente é a Certidão de Dívida Ativa, que serve de título para a execução fiscal."
+  ],
+  [
+   "Qual a diferença entre dívida ativa tributária e não tributária?",
+   "A tributária reúne créditos de natureza tributária, como tributos e seus adicionais e multas. A não tributária abrange os demais créditos, como multas não tributárias, aluguéis, preços de serviços públicos e indenizações. Foro, laudêmio e taxa de ocupação são receitas patrimoniais, apesar do nome, e entram na não tributária."
+  ]
+ ],
+ "032-cap05-receitas-patrimoniais": [
+  [
+   "O que são receitas patrimoniais?",
+   "São as receitas que o Estado obtém da exploração do seu patrimônio, agindo como proprietário ou investidor e não pelo poder de império. Entram aqui aluguéis de imóveis públicos, juros de aplicações, dividendos de estatais, outorgas de concessões e compensações financeiras."
+  ],
+  [
+   "Royalties do petróleo são tributos?",
+   "Segundo o post, não. Royalties e participações especiais são classificados como receitas patrimoniais, pois não decorrem de poder de império, mas de o bem público estar sendo explorado. A distribuição entre entes produtores e não produtores é tema de forte disputa federativa."
+  ]
+ ],
+ "033-cap06-caso-de-abertura-e-federalismo-fisca": [
+  [
+   "Por que a Constituição reparte receitas entre os entes da Federação?",
+   "Porque as competências tributárias se concentram na União e nos Estados, enquanto as necessidades de gasto estão muito pulverizadas, sobretudo nos Municípios. A repartição de receitas busca corrigir esse descompasso, tanto entre os níveis da Federação quanto entre entes do mesmo nível."
+  ],
+  [
+   "Qual a diferença entre transferência obrigatória e transferência voluntária?",
+   "As transferências obrigatórias decorrem da Constituição ou da lei, como o FPM e a cota do ICMS, e não podem ser retidas. A transferência voluntária decorre da decisão do ente transferidor, por convênio, e fica condicionada à adimplência e à prestação de contas, podendo ser suspensa."
+  ]
+ ],
+ "034-cap06-reparticao-direta-da-receita-cf-arts": [
+  [
+   "O que é a repartição direta da receita?",
+   "É quando um ente institui o imposto, mas, por força da Constituição, parte do produto da arrecadação pertence a outro ente, sem passar por fundo. Exemplos são parte do IPVA e do ICMS, que cabem aos Municípios."
+  ],
+  [
+   "De quem é o imposto de renda retido na fonte sobre pagamentos feitos por Município, Estado ou DF?",
+   "Pertence ao próprio ente que fez o pagamento. No Tema 1130, o STF fixou que isso vale também para valores pagos a pessoas contratadas para fornecer bens ou prestar serviços, e não só para a folha de servidores. A tese trata do imposto de renda, não de contribuições como CSLL, PIS e Cofins."
+  ]
+ ],
+ "035-cap06-reparticao-indireta-os-fundos-art-15": [
+  [
+   "O que é a repartição indireta de receitas?",
+   "É quando a União entrega parte do produto de certos impostos a fundos ou a entes, seguindo critérios de rateio definidos em lei complementar. Um exemplo é a entrega de 50% do produto do IR, do IPI e do imposto seletivo, dividida entre fundos como o FPE e o FPM e programas regionais."
+  ],
+  [
+   "Como se divide o FPM e quanto ele soma ao todo?",
+   "O FPM recebe 22,5% da arrecadação, mais três parcelas adicionais de 1% entregues em dezembro, julho e setembro, o que totaliza 25,5%. Esses percentuais incidem sobre o produto da arrecadação e não sobre os 50% já separados."
+  ]
+ ],
+ "036-cap06-garantias-e-controle-da-entrega-arts": [
+  [
+   "A União ou o Estado pode reter os repasses devidos aos Municípios?",
+   "A regra do art. 160 é a vedação de retenção ou restrição à entrega desses recursos. A exceção é que a União e os Estados podem condicionar a entrega ao pagamento de seus créditos e ao cumprimento dos mínimos de saúde."
+  ],
+  [
+   "Qual é o papel do TCU na repartição dos fundos de participação?",
+   "O TCU calcula as quotas dos fundos de participação, mas não julga nem distribui o repasse. A entrega dos recursos é feita pela União, e os entes devem divulgar até o último dia do mês seguinte à arrecadação os valores arrecadados, recebidos e entregues."
+  ]
+ ],
+ "039-cap07-caso-de-abertura-e-conceito-e-regras": [
+  [
+   "O que é despesa pública?",
+   "É a aplicação de recursos do Estado, autorizada por lei, para custear serviços públicos, realizar investimentos, cumprir obrigações e transferir recursos a outras entidades. O Estado arrecada para gastar, mas só gasta na forma da lei."
+  ],
+  [
+   "Todo gasto público precisa estar previsto na lei orçamentária?",
+   "A despesa orçamentária depende de dotação na LOA ou em crédito adicional, e o art. 167 veda iniciar programas não incluídos na lei orçamentária e realizar despesas que excedam os créditos. Já a despesa extraorçamentária, como a devolução de cauções, não depende dessa autorização, pois movimenta valores que não pertencem ao Estado."
+  ]
+ ],
+ "043-cap08-caso-de-abertura-e-por-que-existe-o": [
+  [
+   "Por que existe o regime de precatórios?",
+   "Porque os bens públicos são impenhoráveis e a continuidade do serviço público exige que as despesas passem pelo orçamento. Assim, a condenação é requisitada ao tribunal, o ente a inclui no orçamento e o pagamento segue uma fila cronológica."
+  ],
+  [
+   "A idade do credor garante receber o precatório mais rápido?",
+   "No caso de abertura, a preferência da idade vale somente até o triplo do que a lei do Estado define como pequeno valor, e o restante entra na ordem cronológica. Além disso, idade e doença dão preferência, mas não dão direito a sequestro. Cada caso depende dos fatos."
+  ]
+ ],
+ "045-cap08-preferencias-e-ordem-de-pagamento": [
+  [
+   "Em que ordem o governo paga os precatórios?",
+   "A ordem é cronológica dentro de cada classe. Primeiro vêm os créditos alimentares de titulares com 60 anos ou mais, doença grave ou deficiência, até o triplo do valor de pequeno valor. Depois os demais créditos alimentares e, por fim, os não alimentares, na ordem de apresentação."
+  ],
+  [
+   "Quem compra um precatório herda a preferência do credor idoso?",
+   "Não. O credor pode ceder o precatório a terceiros sem a concordância do devedor, mas ao cessionário não se aplicam as preferências especiais, porque elas são pessoais. A cessão só produz efeitos depois da comunicação por petição ao tribunal de origem e à entidade devedora."
+  ]
+ ],
+ "046-cap08-requisicao-de-pequeno-valor-rpv": [
+  [
+   "O que é a requisição de pequeno valor (RPV)?",
+   "É a forma de pagamento de obrigações definidas em lei como de pequeno valor que a Fazenda deve pagar por sentença transitada em julgado. Ela dispensa a fila de precatórios e tem prazo curto de pagamento."
+  ],
+  [
+   "O credor pode dividir um crédito grande em vários pequenos para receber por RPV?",
+   "Não, o fracionamento do valor da execução para enquadrar parcela como pequeno valor é vedado. A saída legítima é renunciar ao excedente para receber o restante por RPV, e cada caso depende dos fatos e das regras do ente devedor."
+  ]
+ ],
+ "049-cap08-regime-de-pagamentos-limitados-de-es": [
+  [
+   "Como a EC 136/2025 limita o pagamento de precatórios por Estados e Municípios?",
+   "A emenda limita os pagamentos anuais a um percentual da receita corrente líquida do exercício anterior, e esse percentual varia conforme o estoque de precatórios em mora em 1º de janeiro. Pela tabela do post, o limite vai de 1% da RCL, para estoque de até 15%, até 5%, para estoque acima de 85%."
+  ],
+  [
+   "O ente pode pagar precatórios acima desse limite?",
+   "Sim. O § 28 permite o pagamento acima do limite, desde que haja dotação orçamentária específica. O post também menciona que o credor pode optar por acordo direto em Juízos Auxiliares de Conciliação, com renúncia de parcela do valor."
+  ]
+ ],
+ "056-cap10-caso-de-abertura-e-conceitos": [
+  [
+   "O que é uma operação de crédito para a LRF?",
+   "É o compromisso financeiro assumido em razão de mútuo, abertura de crédito, emissão e aceite de título, aquisição financiada de bens, arrendamento mercantil e outras operações assemelhadas. A confissão de dívida com fornecedor também é equiparada a operação de crédito."
+  ],
+  [
+   "Como o dinheiro de um empréstimo é tratado no orçamento?",
+   "O ingresso é receita de capital e deve cobrir despesa de capital, não o gasto corrente, o que é a chamada regra de ouro. No pagamento, os juros são despesa corrente e a amortização é despesa de capital."
+  ]
+ ],
+ "058-cap10-a-regra-de-ouro-cf-art-167-iii": [
+  [
+   "O que diz a regra de ouro das finanças públicas?",
+   "Ela proíbe operações de crédito que excedam o total das despesas de capital. A ideia é que o endividamento financie bens que duram mais que o ano, como obras e equipamentos, e não gastos correntes como pessoal e custeio."
+  ],
+  [
+   "A regra de ouro impede qualquer empréstimo para despesas correntes?",
+   "Não necessariamente. Segundo o post, o STF entendeu que a regra compara totais e não liga cada real de crédito a um real de investimento. O que se proíbe é contratar crédito acima do montante das despesas de capital, salvo exceção aprovada por maioria absoluta do Legislativo."
+  ]
+ ],
+ "059-cap10-limites-e-reconducao-da-divida-lrf-a": [
+  [
+   "Quem fixa os limites da dívida consolidada dos entes públicos?",
+   "Os limites globais da dívida consolidada e da dívida mobiliária são fixados pelo Senado, em percentual da receita corrente líquida, para cada esfera de governo. A verificação ocorre ao final de cada quadrimestre."
+  ],
+  [
+   "O que acontece quando a dívida consolidada ultrapassa o limite?",
+   "O ente deve reconduzir a dívida ao limite até o término dos três quadrimestres seguintes, reduzindo o excedente em pelo menos 25% no primeiro. Enquanto houver excesso, fica impedido de fazer operações de crédito, com ressalvas, e, vencido o prazo, também de receber transferências voluntárias."
+  ]
+ ],
+ "061-cap10-operacoes-vedadas": [
+  [
+   "O que a LRF proíbe nas operações de crédito entre entes da Federação?",
+   "O art. 35 veda a operação de crédito entre um ente e outro, diretamente ou por fundo, autarquia, fundação ou estatal dependente, mesmo sob a forma de novação, refinanciamento ou postergação de dívida. A lógica é evitar que a União financie Estados sem controle e que Estados empurrem dívidas para Municípios."
+  ],
+  [
+   "Existe alguma exceção a essa proibição?",
+   "Sim. O post cita, entre outras, operações entre instituição financeira estatal e outro ente que não financiem despesas correntes nem refinanciem dívidas não contraídas com a própria instituição. Estados e Municípios também podem comprar títulos da dívida da União como aplicação de disponibilidades."
+  ]
+ ],
+ "062-cap10-operacao-por-antecipacao-de-receita": [
+  [
+   "Para que serve a operação por antecipação de receita orçamentária (ARO)?",
+   "Serve para atender a insuficiência de caixa durante o exercício. Ela só pode ser realizada a partir do décimo dia do início do exercício e deve ser liquidada, com juros e encargos, até 10 de dezembro do mesmo ano."
+  ],
+  [
+   "Quando a ARO é proibida?",
+   "É proibida enquanto existir operação anterior da mesma natureza não integralmente resgatada e no último ano de mandato do Presidente, Governador ou Prefeito. Também não é autorizada se forem cobrados outros encargos além da taxa de juros."
+  ]
+ ],
+ "065-cap11-os-titulos-publicos-federais": [
+  [
+   "Para que o governo federal emite títulos públicos?",
+   "Os títulos servem a dois papéis. O fiscal é financiar o déficit e refinanciar dívida vencida. O monetário é permitir que o Banco Central compre e venda títulos no mercado para regular a liquidez e os juros."
+  ],
+  [
+   "O Banco Central pode comprar títulos do Tesouro?",
+   "Comprar no mercado é permitido e não é financiamento ao Tesouro. Comprar diretamente na colocação é vedado, com a exceção de títulos da União para refinanciar a dívida federal que esteja vencendo na carteira do Banco Central, em leilão público."
+  ]
+ ],
+ "066-cap11-tesouro-e-banco-central-divisao-de-f": [
+  [
+   "O Banco Central pode emprestar dinheiro ao Tesouro Nacional?",
+   "Não. A Constituição veda que o Banco Central conceda, direta ou indiretamente, empréstimos ao Tesouro, e a LRF acrescenta que ele não emite títulos da dívida pública. A compra de títulos do Tesouro na colocação primária equivaleria a financiamento por via oblíqua."
+  ],
+  [
+   "Qual a diferença entre as funções do Tesouro Nacional e do Banco Central?",
+   "O Tesouro cuida da gestão da dívida e do caixa da União e da execução financeira, com meta de resultado primário. O Banco Central tem como objetivo a estabilidade de preços, trabalha com metas de inflação e é o único que emite moeda."
+  ]
+ ],
+ "067-cap11-resultado-do-banco-central-e-relacao": [
+  [
+   "O que acontece com o lucro do Banco Central?",
+   "Pela Lei 13.820/2019, o resultado positivo, depois de constituídas as reservas, vira obrigação do Banco Central com a União, paga até o décimo dia útil após a aprovação do balanço. O valor é destinado exclusivamente ao pagamento da dívida pública mobiliária federal."
+  ],
+  [
+   "Quem cobre o prejuízo do Banco Central?",
+   "O prejuízo é coberto primeiro pela reversão da reserva de resultado e depois pela redução do patrimônio institucional. O saldo restante vira obrigação da União com o Banco Central, e o Tesouro pode emitir títulos da dívida para pagá-lo."
+  ]
+ ],
+ "068-cap11-autonomia-do-banco-central-lc-179-20": [
+  [
+   "Qual é o objetivo fundamental do Banco Central pela LC 179/2021?",
+   "Assegurar a estabilidade de preços. Sem prejuízo disso, a lei prevê como objetivos secundários zelar pela estabilidade e eficiência do sistema financeiro, suavizar as flutuações da atividade econômica e fomentar o pleno emprego."
+  ],
+  [
+   "Como funcionam os mandatos no Banco Central autônomo?",
+   "O presidente e os diretores têm mandato de 4 anos, com uma recondução. A exoneração é limitada a quatro hipóteses: pedido, enfermidade incapacitante, condenação com perda de cargos públicos e desempenho insuficiente comprovado e recorrente."
+  ]
+ ],
+ "070-cap11-operacoes-do-tesouro-e-do-banco-cent": [
+  [
+   "O Banco Central pode emprestar dinheiro ao Tesouro?",
+   "Não, a operação é proibida. O Banco Central pode, porém, comprar e vender títulos do Tesouro no mercado para regular a moeda e os juros, o que é permitido."
+  ],
+  [
+   "Estados e municípios podem emitir novos títulos da dívida?",
+   "Segundo o quadro do post, a emissão de títulos novos por Estados e Municípios é proibida. Eles podem, contudo, aplicar suas disponibilidades em títulos da União."
+  ]
+ ],
+ "071-cap11-decisoes-e-atos-de-referencia": [
+  [
+   "O que o STF decidiu sobre o crédito da folha de pagamento em banco privado?",
+   "Conforme a referência citada no post, na Rcl 3872 o crédito da folha de pagamento em banco privado não ofende o art. 164, § 3º, por não ser disponibilidade de caixa. O próprio post indica que se baseia em informativo do STF."
+  ],
+  [
+   "Qual é a regra do art. 164, § 3º, tratada nas decisões de referência?",
+   "As decisões citadas tratam do depósito das disponibilidades de caixa em instituições financeiras oficiais. Na ADI 2661 (medida cautelar), a lei que excepciona esse depósito é considerada lei federal de caráter nacional."
+  ]
+ ],
+ "072-cap12-caso-de-abertura-e-conceito-funcoes": [
+  [
+   "O que é o orçamento público?",
+   "É o instrumento legal que estima a receita e fixa a despesa do ente para determinado período, expressando o plano de governo em termos financeiros. A Lei 4.320/1964 exige que ele obedeça aos princípios de unidade, universalidade e anualidade."
+  ],
+  [
+   "Uma emenda à lei orçamentária pode tratar de qualquer assunto, como o prazo do IPTU?",
+   "Não. No caso do post, a emenda que altera o prazo do IPTU é matéria estranha à previsão da receita e à fixação da despesa e viola a exclusividade do art. 165, § 8º. Já a emenda que amplia a dotação da pavimentação é, em regra, admissível, observados os limites do processo legislativo orçamentário."
+  ]
+ ],
+ "074-cap12-plano-plurianual-ppa": [
+  [
+   "O que o plano plurianual (PPA) estabelece?",
+   "O PPA estabelece, de forma regionalizada, as diretrizes, objetivos e metas da administração para as despesas de capital e outras delas decorrentes e para os programas de duração continuada. Em seu desenho tradicional, cobre quatro anos, começando no segundo ano do mandato do chefe do Executivo."
+  ],
+  [
+   "Um investimento que dura mais de um ano precisa estar no PPA?",
+   "Sim. Nenhum investimento cuja execução ultrapasse um exercício financeiro pode ser iniciado sem prévia inclusão no PPA, ou sem lei que autorize a inclusão, sob pena de crime de responsabilidade."
+  ]
+ ],
+ "077-cap12-principios-orcamentarios": [
+  [
+   "O que significam os princípios da unidade e da universalidade do orçamento?",
+   "Unidade quer dizer que cada ente tem um só orçamento, ainda que com três partes. Universalidade significa que a lei compreende todas as receitas e todas as despesas, inclusive as operações de crédito autorizadas."
+  ],
+  [
+   "O orçamento vale só por um ano?",
+   "A regra é a anualidade: o orçamento vigora por um exercício, coincidente com o ano civil. Ela não é absoluta, pois créditos especiais e extraordinários podem ser reabertos e incorporados ao exercício seguinte quando o ato for promulgado nos últimos quatro meses do ano."
+  ]
+ ],
+ "078-cap12-vedacoes-constitucionais-art-167": [
+  [
+   "Quais despesas e operações o art. 167 da Constituição veda?",
+   "O art. 167 traz uma lista de vedações, como iniciar programas não incluídos na LOA, assumir despesas acima dos créditos orçamentários e conceder créditos ilimitados. Veda também abrir crédito suplementar ou especial sem prévia autorização legislativa e sem indicação dos recursos, e instituir fundos sem autorização legislativa."
+  ],
+  [
+   "Quando é possível abrir crédito extraordinário?",
+   "Somente para atender despesas imprevisíveis e urgentes, como as decorrentes de guerra, comoção interna ou calamidade pública, observado o art. 62 da Constituição."
+  ]
+ ],
+ "081-cap13-caso-de-abertura-e-o-processo-legisl": [
+  [
+   "Como é apreciado o projeto de orçamento no Congresso Nacional?",
+   "Os projetos de PPA, LDO, LOA e créditos adicionais são apreciados pelas duas Casas, na forma do regimento comum, e na prática a votação ocorre em sessão conjunta. A iniciativa é privativa do Chefe do Executivo, e sanção, veto, promulgação e publicação seguem o regime geral."
+  ],
+  [
+   "O dinheiro de uma emenda individual na modalidade transferência especial pode pagar folha de pagamento?",
+   "Segundo o caso de abertura, a resposta é não. O post também afirma que dispensar o convênio não dispensa o plano de trabalho nem a fiscalização do Tribunal de Contas da União."
+  ]
+ ],
+ "082-cap13-limites-as-emendas": [
+  [
+   "Quais requisitos uma emenda ao projeto de lei orçamentária precisa cumprir?",
+   "A emenda deve ser compatível com o PPA e com a LDO. Além disso, deve indicar recursos provenientes de anulação de despesa ou, alternativamente, ser relacionada à correção de erros ou omissões ou aos dispositivos do texto do projeto."
+  ],
+  [
+   "De quais despesas o parlamentar não pode tirar recursos para uma emenda?",
+   "A anulação de despesa não pode incidir sobre dotações para pessoal e seus encargos, serviço da dívida e transferências tributárias constitucionais para Estados, Municípios e Distrito Federal. A lógica é que o parlamentar pode redistribuir, mas não criar gasto sem fonte."
+  ]
+ ],
+ "084-cap13-execucao-obrigatoria-regra-excecoes": [
+  [
+   "O governo é obrigado a executar as emendas parlamentares individuais?",
+   "Sim, em regra. É obrigatória a execução orçamentária e financeira das emendas individuais, nos limites previstos, e também das emendas de bancada. A execução deve ser equitativa, com critérios objetivos e imparciais, sem premiar ou punir autores por razões políticas."
+  ],
+  [
+   "Quando uma emenda pode deixar de ser executada?",
+   "Nos casos de impedimento de ordem técnica, que a lei complementar lista em rol exaustivo, como a falta de licença ambiental prévia. Além disso, se a meta fiscal estiver em risco, as emendas podem ser reduzidas na mesma proporção da limitação das demais despesas discricionárias."
+  ]
+ ],
+ "085-cap13-transferencias-especiais-e-com-final": [
+  [
+   "Como funciona a transferência especial das emendas individuais?",
+   "É o repasse direto ao ente beneficiado, sem convênio, e os recursos passam a pertencer ao ente no ato da transferência. Devem ser aplicados em programações finalísticas de competência do Executivo do ente, com pelo menos 70% em despesas de capital."
+  ],
+  [
+   "Dá para usar esses recursos para pagar a folha de pessoal?",
+   "Não. O art. 166-A veda, em qualquer caso, a aplicação em despesas com pessoal e encargos sociais e em encargos do serviço da dívida, tanto na transferência especial quanto na com finalidade definida."
+  ]
+ ],
+ "086-cap13-o-que-o-stf-decidiu-sobre-as-emendas": [
+  [
+   "O que o STF decidiu sobre o chamado orçamento secreto?",
+   "Na ADPF 854, em 19 de dezembro de 2022, o Plenário declarou incompatíveis com a Constituição as práticas que usavam as emendas do relator-geral para incluir despesas no projeto de LOA sem identificar quem as solicitou. O núcleo da decisão é a exigência de transparência."
+  ],
+  [
+   "As emendas impositivas deixaram de ser obrigatórias depois das decisões do STF?",
+   "Não exatamente. O post explica que a impositividade não é absoluta, pois a execução das emendas fica condicionada a requisitos de transparência e rastreabilidade, e o Executivo deve verificar, de modo fundamentado, se a emenda está apta a ser executada."
+  ]
+ ],
+ "087-cap13-duodecimos-e-autonomia-financeira-cf": [
+  [
+   "O que são os duodécimos previstos no art. 168 da Constituição?",
+   "São as parcelas mensais em que os recursos das dotações do Legislativo, Judiciário, Ministério Público e Defensoria Pública são entregues, até o dia 20 de cada mês. Isso garante a esses órgãos a sua autonomia financeira."
+  ],
+  [
+   "O que acontece com o saldo dos repasses duodecimais que sobrar?",
+   "O saldo financeiro deve ser restituído ao caixa único do Tesouro do ente ou ter seu valor deduzido das primeiras parcelas do exercício seguinte. Também é vedada a transferência desses recursos a fundos."
+  ]
+ ],
+ "088-cap14-caso-de-abertura-e-a-lei-4-320-1964": [
+  [
+   "Se uma enchente exige gastos que não estão no orçamento, o prefeito pode abrir crédito por decreto?",
+   "Só se o crédito for extraordinário, ou seja, para despesa imprevisível e urgente como uma calamidade pública. Remanejar dotação de outra área por simples portaria viola a vedação de transposição sem autorização legislativa. Cada caso depende dos fatos."
+  ],
+  [
+   "Qual é o papel da Lei 4.320/1964 hoje?",
+   "Ela traz normas gerais de direito financeiro para elaboração e controle de orçamentos e balanços de todos os entes. Foi recepcionada pela Constituição de 1988 e, segundo o entendimento majoritário, tem status de lei complementar nas matérias que a Constituição reserva a esse tipo de lei."
+  ]
+ ],
+ "089-cap14-creditos-adicionais": [
+  [
+   "O que são créditos adicionais?",
+   "São autorizações de despesas não computadas ou insuficientemente dotadas na lei de orçamento, usadas como instrumento de flexibilidade controlada durante a execução. Suas espécies são o crédito suplementar, o especial e o extraordinário."
+  ],
+  [
+   "Qual a diferença entre crédito suplementar, especial e extraordinário?",
+   "O suplementar reforça uma dotação já existente, o especial atende despesas sem dotação específica e exige lei específica. O extraordinário serve a despesas urgentes e imprevistas, como guerra, comoção interna ou calamidade pública, e dispensa autorização legislativa prévia."
+  ]
+ ],
+ "090-cap14-execucao-do-orcamento": [
+  [
+   "O que são as cotas trimestrais da despesa?",
+   "São um quadro aprovado pelo Poder Executivo logo após a promulgação da lei de orçamento, com a despesa que cada unidade orçamentária pode utilizar. Servem para assegurar os recursos em tempo útil e para manter o equilíbrio entre a receita arrecadada e a despesa realizada."
+  ],
+  [
+   "Qual a diferença entre cotas trimestrais e cronograma mensal de desembolso?",
+   "As cotas trimestrais estão na Lei 4.320, enquanto o cronograma mensal de desembolso vem da LRF, que deslocou o foco para a programação financeira mensal. Esse cronograma deve ser estabelecido até trinta dias após a publicação dos orçamentos."
+  ]
+ ],
+ "091-cap14-fundos-especiais-arts-71-a-74-e-cont": [
+  [
+   "O que é um fundo especial segundo a Lei 4.320?",
+   "É o produto de receitas especificadas que, por lei, se vinculam à realização de determinados objetivos ou serviços, podendo ter normas peculiares de aplicação. Ele não é um caixa fora do orçamento, pois a aplicação se faz por dotação na lei de orçamento ou em créditos adicionais."
+  ],
+  [
+   "Pode-se criar um fundo sem autorização do Legislativo?",
+   "Não. A Constituição veda a instituição de fundos de qualquer natureza sem prévia autorização legislativa. Também veda a criação de fundo público quando seus objetivos puderem ser alcançados por vinculação de receitas orçamentárias específicas ou por execução direta da programação orçamentária."
+  ]
+ ],
+ "092-cap14-contabilidade-publica-arts-83-a-100": [
+  [
+   "O que a contabilidade pública precisa permitir, segundo a Lei 4.320?",
+   "Ela deve permitir acompanhar a execução orçamentária, conhecer a composição do patrimônio, determinar os custos dos serviços industriais, levantar os balanços gerais e analisar os resultados econômicos e financeiros."
+  ],
+  [
+   "O que é dívida flutuante e o que é dívida fundada?",
+   "A dívida flutuante inclui os restos a pagar, os serviços da dívida a pagar, os depósitos e os débitos de tesouraria. A dívida fundada compreende os compromissos com exigibilidade superior a doze meses, contraídos para cobrir desequilíbrio orçamentário ou financiar obras e serviços públicos."
+  ]
+ ],
+ "093-cap14-balancos-e-demonstracoes-arts-101-a": [
+  [
+   "Quais são as demonstrações contábeis previstas na Lei 4.320/1964?",
+   "São o Balanço Orçamentário, o Balanço Financeiro, o Balanço Patrimonial e a Demonstração das Variações Patrimoniais. Cada uma mostra um aspecto das contas, como receitas e despesas previstas e realizadas, movimentos de caixa ou alterações no patrimônio."
+  ],
+  [
+   "Qual a diferença entre ativo financeiro e ativo permanente?",
+   "O critério é a necessidade de autorização. O ativo financeiro reúne créditos e valores realizáveis independentemente de autorização orçamentária, enquanto o permanente depende de autorização legislativa para mobilização ou alienação."
+  ]
+ ],
+ "094-cap14-restos-a-pagar-sintese": [
+  [
+   "O que são restos a pagar?",
+   "São as despesas empenhadas e não pagas até 31 de dezembro. Dividem-se em processadas, que já foram liquidadas, e não processadas, que ainda não foram liquidadas."
+  ],
+  [
+   "O que muda com o art. 41-A da LRF sobre restos a pagar?",
+   "Segundo o post, o dispositivo, incluído pela LC 212/2025 e com vigência a partir de 1º de janeiro de 2027, veda a concessão e a ampliação de incentivos tributários quando a caixa for insuficiente para cobrir os restos a pagar inscritos e outras obrigações financeiras. Se a insuficiência persistir por dois exercícios consecutivos, aplicam-se também restrições do art. 22 da LRF."
+  ]
+ ],
+ "095-cap14-decisoes-essenciais": [
+  [
+   "O Judiciário pode controlar a abertura de crédito extraordinário?",
+   "Segundo a decisão resumida no post, sim. Na ADI 4048, o STF entendeu, em cautelar, que os requisitos de imprevisibilidade e urgência do crédito extraordinário são controláveis pelo Judiciário."
+  ],
+  [
+   "O que o STF decidiu na ADI 4048?",
+   "Suspendeu a MP 405/2007, convertida na Lei 11.658/2008, que abria crédito extraordinário para despesas que não se enquadravam no conceito constitucional. A decisão cautelar é de maio de 2008."
+  ]
+ ],
+ "096-cap15-caso-de-abertura-e-visao-geral-do-ci": [
+  [
+   "Quais são as fases do ciclo orçamentário?",
+   "São quatro: elaboração, pelo Executivo; aprovação, pelo Legislativo com sanção do chefe do Executivo; execução, por todos os Poderes e órgãos; e controle e avaliação, que envolve controle interno, Legislativo com Tribunal de Contas e a sociedade."
+  ],
+  [
+   "As fases do orçamento acontecem uma depois da outra?",
+   "Não, elas se sobrepõem no tempo. O Executivo executa o orçamento de um ano enquanto elabora o do ano seguinte, e o controle do orçamento do ano anterior ainda está em curso."
+  ]
+ ],
+ "097-cap15-fase-1-elaboracao-da-proposta": [
+  [
+   "Quem tem a iniciativa de enviar o projeto de orçamento?",
+   "A iniciativa é privativa do Chefe do Poder Executivo: o Presidente, os Governadores e os Prefeitos enviam os projetos de PPA, LDO e LOA. Os demais Poderes e o Ministério Público elaboram propostas parciais dentro dos limites da LDO, e o Executivo as consolida."
+  ],
+  [
+   "O que compõe a proposta orçamentária enviada ao Legislativo?",
+   "Segundo o art. 22 da Lei 4.320, ela tem a mensagem, o projeto de lei de orçamento, tabelas explicativas e a especificação dos programas especiais de trabalho custeados por dotações globais. A estimativa da receita parte das demonstrações mensais de arrecadação e da arrecadação dos três últimos exercícios, pelo menos."
+  ]
+ ],
+ "098-cap15-fase-2-aprovacao-e-sancao": [
+  [
+   "Quais são os prazos de envio e devolução do PPA, da LDO e da LOA da União?",
+   "Enquanto não vier a lei complementar do art. 165, § 9º, o PPA e a LOA são enviados até 31 de agosto e a LDO até 15 de abril, contando sobre o ano civil. A devolução para sanção ocorre até o fim da sessão legislativa para o PPA e a LOA, e até o fim do primeiro período da sessão legislativa para a LDO."
+  ],
+  [
+   "Por quanto tempo vale o PPA?",
+   "O PPA tem vigência de quatro anos, começando no segundo ano do mandato e terminando no primeiro ano do mandato seguinte. Assim, o novo governante executa, no primeiro ano, o plano do antecessor."
+  ]
+ ],
+ "100-cap15-relatorios-da-execucao": [
+  [
+   "O que é o Relatório Resumido da Execução Orçamentária (RREO) e com que frequência é publicado?",
+   "É um relatório que abrange todos os Poderes e o Ministério Público, publicado até trinta dias após o encerramento de cada bimestre. Traz, entre outros itens, o balanço orçamentário e os demonstrativos da execução das receitas e das despesas."
+  ],
+  [
+   "Quando é emitido o Relatório de Gestão Fiscal (RGF)?",
+   "Ao final de cada quadrimestre, pelos titulares dos Poderes e órgãos referidos no art. 20 da LRF. Entre os assinantes está o Chefe do Poder Executivo."
+  ]
+ ],
+ "103-cap16-caso-de-abertura-e-fundo-especial-co": [
+  [
+   "O que é um fundo especial no orçamento público?",
+   "É o produto de receitas especificadas que, por lei, se vinculam a determinados objetivos ou serviços, podendo ter normas peculiares de aplicação. O fundo não fica fora do orçamento: seus recursos são aplicados por meio de dotação na lei orçamentária ou em créditos adicionais."
+  ],
+  [
+   "Um fundo pode ser criado diretamente pela lei orçamentária?",
+   "Não. A Constituição veda a instituição de fundos sem prévia autorização legislativa, e a lei orçamentária não pode conter matéria estranha à previsão da receita e à fixação da despesa."
+  ]
+ ],
+ "105-cap16-fundos-de-previdencia-e-seguridade-r": [
+  [
+   "Os recursos da previdência podem ser usados para outras despesas do governo?",
+   "Não. A Constituição veda usar recursos do regime próprio de previdência para despesas distintas do pagamento dos benefícios e das despesas de organização e funcionamento do regime. Também veda usar as contribuições sociais do art. 195 para despesas diferentes dos benefícios do Regime Geral."
+  ],
+  [
+   "Onde ficam depositados os recursos dos regimes de previdência?",
+   "Pela LRF, as disponibilidades de caixa dos regimes de previdência ficam em conta separada das demais disponibilidades do ente e são aplicadas nas condições de mercado, com limites de prudência. É vedada a aplicação em títulos da dívida estadual e municipal, em ações de empresas controladas pelo ente e em empréstimos a segurados e ao ente."
+  ]
+ ],
+ "106-cap16-os-tres-orcamentos-da-loa-art-165-5o": [
+  [
+   "Quais são os três orçamentos que compõem a LOA?",
+   "Segundo o art. 165, § 5º, são o orçamento fiscal, o orçamento de investimento das empresas estatais e o orçamento da seguridade social. O fiscal é a regra geral e abrange os Poderes da União, seus fundos, órgãos e entidades."
+  ],
+  [
+   "O orçamento de investimento abrange todas as empresas públicas e sociedades de economia mista?",
+   "Não. O post alerta que ele abrange apenas as empresas em que a União detém a maioria do capital social com direito a voto, e somente quanto aos investimentos, não ao custeio."
+  ]
+ ],
+ "109-cap16-decisoes-essenciais": [
+  [
+   "A venda de uma subsidiária de empresa estatal exige lei específica?",
+   "Segundo a decisão resumida no post (ADI 5624 e conexas), não: a venda do controle de subsidiárias e controladas de estatais não exige autorização legislativa específica. Já a venda do controle da empresa matriz exige autorização legislativa e licitação."
+  ],
+  [
+   "Que cuidados a venda de controle de estatais deve observar?",
+   "O post indica que deve haver procedimento competitivo e respeito ao art. 37 da Constituição. A decisão cautelar foi referendada pelo Plenário do STF em junho de 2019."
+  ]
+ ],
+ "110-cap17-caso-de-abertura-e-para-que-serve-a": [
+  [
+   "Por que não se pode pagar uma obra que foi feita sem empenho prévio?",
+   "Porque a Lei 4.320/1964 proíbe a realização de despesa sem prévio empenho. O empenho reserva a dotação e cria a obrigação formal de pagamento, e sem ele a despesa nasce fora do orçamento, o que pode gerar nulidade do contrato e responsabilidade do agente."
+  ],
+  [
+   "Para que serve a contabilidade pública?",
+   "Ela cumpre duas funções: informar, com dados confiáveis para gestores, Legislativo, órgãos de controle e sociedade, e controlar, permitindo verificar se a despesa foi autorizada, empenhada, liquidada e paga conforme a lei."
+  ]
+ ],
+ "111-cap17-o-arcabouco-normativo-quem-edita-o-q": [
+  [
+   "Quais são as principais normas que regem a execução orçamentária?",
+   "A Lei 4.320/1964 define empenho, liquidação, pagamento, restos a pagar, créditos adicionais, contabilidade e balanços. A Lei de Responsabilidade Fiscal a complementa com regras de escrituração, consolidação das contas, prestação de contas, transparência, relatórios e fiscalização."
+  ],
+  [
+   "Quem edita as normas de contabilidade aplicada ao setor público?",
+   "As NBC TSP são editadas pelo Conselho Federal de Contabilidade e tratam de conceitos e registros de ativos, passivos, receitas e despesas. O MCASP é editado pela Secretaria do Tesouro Nacional para padronizar os procedimentos contábeis."
+  ]
+ ],
+ "112-cap17-siafi-conta-unica-e-siafic": [
+  [
+   "O que é o Siafi?",
+   "É o Sistema Integrado de Administração Financeira do Governo Federal, descrito pelo Tesouro Nacional como o principal instrumento de registro, acompanhamento e controle da execução orçamentária, financeira e patrimonial da União."
+  ],
+  [
+   "Como o Siafi registra os estágios da despesa e como Estados e Municípios controlam a execução?",
+   "No Siafi, a Nota de Empenho marca o empenho, a Nota de Lançamento registra a liquidação e a Ordem Bancária marca o pagamento, feito a partir da Conta Única. Estados, DF e Municípios mantêm seus próprios sistemas, que devem seguir o padrão mínimo do Siafic, fixado pelo Decreto 10.540/2020."
+  ]
+ ],
+ "113-cap17-os-estagios-da-despesa-orcamentaria": [
+  [
+   "Quais são os estágios da despesa pública na execução orçamentária?",
+   "A Lei 4.320 prevê três estágios: empenho, liquidação e pagamento. Antes deles há atos preparatórios, como a licitação ou a contratação direta."
+  ],
+  [
+   "O empenho equivale ao pagamento?",
+   "Não. O empenho é o ato de autoridade competente que cria para o Estado a obrigação de pagamento e reserva a dotação, mas não é pagamento e não transfere propriedade. Ele não pode exceder o limite dos créditos concedidos, e é vedada despesa sem prévio empenho."
+  ]
+ ],
+ "115-cap17-demonstracoes-contabeis-e-relatorios": [
+  [
+   "Quais são as quatro demonstrações dos resultados do exercício na Lei 4.320?",
+   "São o Balanço Orçamentário, o Balanço Financeiro, o Balanço Patrimonial e a Demonstração das Variações Patrimoniais. Cada uma responde a uma pergunta diferente, como se o orçamento foi cumprido, para onde foi o caixa e como está o patrimônio."
+  ],
+  [
+   "Qual a diferença entre o RREO e o RGF?",
+   "O RREO é o relatório resumido da execução orçamentária, publicado a cada bimestre, até 30 dias após o seu encerramento. O RGF é o relatório de gestão fiscal, quadrimestral, que compara os limites de pessoal, dívida, garantias e operações de crédito."
+  ]
+ ],
+ "116-cap17-execucao-e-licitacoes-e-contratos-le": [
+  [
+   "Pode-se contratar sem que haja dinheiro previsto no orçamento?",
+   "Pelo post, não. A Lei 14.133 exige que a contratação seja compatível com as leis orçamentárias e, em seu art. 150, que haja indicação dos créditos orçamentários para pagar as parcelas do exercício, sob pena de nulidade do ato e responsabilização de quem lhe der causa."
+  ],
+  [
+   "O pagamento de contratos públicos segue alguma ordem?",
+   "Sim. O art. 141 determina que os pagamentos observem, para cada fonte diferenciada de recursos, a ordem cronológica de exigibilidade, com as exceções que a lei elenca. Quebrar a ordem sem justificativa expõe o gestor a responsabilização."
+  ]
+ ],
+ "117-cap17-execucao-e-responsabilidade-onde-os": [
+  [
+   "O que acontece quando uma despesa é feita sem prévio empenho?",
+   "Conforme o quadro do post, a consequência típica é a nulidade do ato, com possibilidade de saneamento por reconhecimento de dívida e apuração de responsabilidade. Pode haver ainda ofensa à ordem cronológica de pagamentos."
+  ],
+  [
+   "Quais outras falhas de execução geram consequências para o gestor?",
+   "O post lista, por exemplo, o empenho acima da dotação, a liquidação sem comprovação da entrega e o pagamento fora da ordem cronológica. Também cita a multa pela não publicação do RGF no prazo. As consequências dependem dos fatos e da norma aplicável a cada caso."
+  ]
+ ],
+ "118-cap18-caso-de-abertura-e-a-logica-da-lrf": [
+  [
+   "Como funcionam os degraus de alerta da LRF para despesa com pessoal?",
+   "O caso de abertura mostra três degraus: 90% do limite (alerta), 95% (limite prudencial, com vedações) e 100% (excesso, com prazo para correção e sanções). Por isso, mesmo abaixo do limite máximo, o ente já pode estar sujeito a restrições."
+  ],
+  [
+   "O que a LRF entende por responsabilidade na gestão fiscal?",
+   "Ela pressupõe a ação planejada e transparente, em que se previnem riscos e corrigem desvios capazes de afetar o equilíbrio das contas públicas. Para isso, a lei usa metas de resultados entre receitas e despesas e a obediência a limites e condições."
+  ]
+ ],
+ "131-cap19-o-art-167-a-e-o-regime-extraordinari": [
+  [
+   "Quem decreta a calamidade pública de âmbito nacional?",
+   "É decretada pelo Congresso Nacional, por iniciativa privativa do Presidente da República. Dizer que é o Presidente quem decreta é uma armadilha clássica apontada no post."
+  ],
+  [
+   "O que é o mecanismo de ajuste fiscal do art. 167-A?",
+   "É um mecanismo aplicável a Estados, DF e Municípios quando, em 12 meses, as despesas correntes superam 95% das receitas correntes. É facultativo e prevê vedações. Entre 85% e 95%, o chefe do Executivo pode adotar as medidas por ato de vigência imediata."
+  ]
+ ],
+ "136-cap20-crimes-contra-as-financas-publicas-c": [
+  [
+   "Quais são os crimes contra as finanças públicas?",
+   "A Lei 10.028/2000 acrescentou ao Código Penal um capítulo com oito tipos, dos arts. 359-A a 359-H. Eles incluem contratar operação de crédito sem autorização legislativa, ordenar despesa não autorizada por lei e aumentar a despesa com pessoal nos 180 dias finais do mandato."
+  ],
+  [
+   "Quem pode cometer esses crimes?",
+   "São crimes próprios, praticados em regra por quem tem competência para ordenar, autorizar ou executar o ato descrito. São dolosos e de ação penal pública incondicionada, e a análise de cada caso depende dos fatos."
+  ]
+ ],
+ "137-cap20-crimes-de-responsabilidade": [
+  [
+   "Crime de responsabilidade é sempre crime no sentido penal?",
+   "Não. O post distingue dois sentidos: a infração político-administrativa, julgada por órgão político e punida com perda do cargo e inabilitação, e o crime comum funcional do prefeito, julgado pelo Judiciário e sujeito a pena criminal."
+  ],
+  [
+   "Estados e Municípios podem criar novos crimes de responsabilidade?",
+   "Não. A Súmula Vinculante 46 fixa que a definição desses crimes e as normas de processo e julgamento são de competência legislativa privativa da União, de modo que Estados e Municípios não podem criar tipos novos nem alterar o rito."
+  ]
+ ],
+ "138-cap20-improbidade-administrativa-e-gestao": [
+  [
+   "Para haver improbidade administrativa é preciso dolo?",
+   "Sim. Depois da Lei 14.230/2021, só são atos de improbidade as condutas dolosas tipificadas na lei, e dolo é a vontade livre e consciente de alcançar o resultado ilícito. Cada caso depende da prova dos fatos."
+  ],
+  [
+   "Quais são os três tipos de improbidade citados no post?",
+   "São os do art. 9º (enriquecimento ilícito), do art. 10 (lesão ao erário) e do art. 11. Na gestão financeira, exemplos do art. 10 incluem ordenar ou permitir despesas não autorizadas em lei."
+  ]
+ ],
+ "140-cap21-caso-de-abertura": [
+  [
+   "O que são contas de governo e contas de gestão do prefeito?",
+   "As contas de governo expressam o desempenho global do município e são julgadas pela Câmara com base em parecer prévio. As contas de gestão referem-se aos atos de ordenação de despesas e são julgadas pelo Tribunal de Contas."
+  ],
+  [
+   "Se a Câmara aprova as contas, o Tribunal de Contas não pode mais punir o prefeito?",
+   "Segundo o caso do post, pode sim. A aprovação das contas de governo pela Câmara não impede o Tribunal de aplicar multa e imputar débito pelos atos de gestão. Os efeitos eleitorais, por outro lado, têm a palavra final da Câmara. Cada situação depende dos fatos."
+  ]
+ ],
+ "141-cap21-controle-da-gestao-financeira-especi": [
+  [
+   "Quem tem de prestar contas do dinheiro público?",
+   "Pelo art. 70 da Constituição, qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos presta contas. A regra acompanha o dinheiro público onde ele estiver, inclusive em mãos privadas."
+  ],
+  [
+   "Quais são as espécies de controle da gestão financeira?",
+   "São três: o controle interno, exercido por cada Poder; o externo, exercido pelo Poder Legislativo com o auxílio do Tribunal de Contas; e o social, que cabe a cidadãos, partidos, associações e sindicatos. O controle jurisdicional se soma a eles, sem substituí-los."
+  ]
+ ],
+ "142-cap21-o-controle-interno": [
+  [
+   "Para que serve o sistema de controle interno previsto no art. 74 da Constituição?",
+   "Os três Poderes mantêm, de forma integrada, um sistema que avalia o cumprimento das metas do plano plurianual e a execução dos programas e dos orçamentos. Ele também comprova a legalidade e avalia os resultados da gestão, controla operações de crédito, avais e garantias e apoia o controle externo."
+  ],
+  [
+   "O que o responsável pelo controle interno deve fazer ao saber de uma irregularidade?",
+   "Deve dar ciência ao Tribunal de Contas. Se não comunicar, responde de forma solidária, pois o controle interno não pode guardar o achado para o chefe do Executivo."
+  ]
+ ],
+ "145-cap21-responsabilizacao-panorama-das-esfer": [
+  [
+   "Quem erra na gestão de recursos públicos responde em quais esferas?",
+   "O post lista esferas distintas: contas (Tribunal de Contas), administrativa, improbidade, crimes de responsabilidade, penal e institucional (sanções previstas na LRF). Cada uma tem fonte e consequências próprias."
+  ],
+  [
+   "Existem crimes contra as finanças públicas no Código Penal?",
+   "Sim, nos arts. 359-A a 359-H, inseridos pela Lei 10.028/2000. Exemplos são ordenar despesa não autorizada por lei e realizar operação de crédito sem autorização legislativa."
+  ]
+ ],
+ "146-cap21-a-lei-organica-do-tcu-lei-8-443-1992": [
+  [
+   "Como o TCU pode julgar as contas de um responsável?",
+   "As contas podem ser julgadas regulares, regulares com ressalva ou irregulares. Com ressalva são as que mostram falta formal sem dano ao erário. Irregulares são, por exemplo, as com omissão do dever de prestar contas, ato ilegal, dano ao erário ou desvio de recursos."
+  ],
+  [
+   "Quais sanções o TCU pode aplicar?",
+   "Entre as sanções de destaque estão multa de até cem por cento do valor atualizado do dano, inabilitação de cinco a oito anos para cargo em comissão ou função de confiança e declaração de inidoneidade do licitante por até cinco anos. O julgamento das contas não se confunde com a sanção."
+  ]
+ ],
+ "149-cap22-tribunais-de-contas-os-julgados-do-s": [
+  [
+   "Quem julga as contas do Prefeito para fins de inelegibilidade?",
+   "Segundo o Tema 835, para fins de inelegibilidade a Câmara Municipal julga as contas do Prefeito, com parecer prévio do Tribunal de Contas, que só deixa de valer por decisão de 2/3 dos vereadores. Já débito e multa são tratados pela ADPF 982 e pelo Tema 1287, que convivem com essa regra."
+  ],
+  [
+   "O ressarcimento ao erário decorrente de decisão do Tribunal de Contas prescreve?",
+   "Pelo Tema 899, é prescritível a pretensão de ressarcimento ao erário fundada em decisão de Tribunal de Contas. Já o Tema 897 considerou imprescritíveis as ações de ressarcimento fundadas em ato doloso de improbidade administrativa tipificado na Lei de Improbidade, dentro dos limites da tese de cada tema."
+  ]
+ ],
+ "150-cap22-emendas-parlamentares-e-orcamento-a": [
+  [
+   "O STF declarou inconstitucionais as emendas parlamentares impositivas?",
+   "Não. O post explica que a emenda impositiva está na Constituição e que o STF apenas condicionou a execução de determinadas modalidades a regras de publicidade, justificativa de destinação e controle. A prática do chamado orçamento secreto, esta sim, foi considerada inconstitucional na ADPF 854."
+  ],
+  [
+   "Qual é o fio condutor das decisões do STF sobre emendas?",
+   "É a transparência e a rastreabilidade da execução orçamentária. Como as decisões vieram em boa parte de medidas cautelares referendadas, o post recomenda apresentá-las como jurisprudência em consolidação."
+  ]
+ ],
+ "151-cap22-renuncia-de-receita-e-desoneracao-a": [
+  [
+   "O que o STF decidiu sobre a desoneração da folha na ADI 7633?",
+   "Conforme o post, o Plenário declarou inconstitucionais alguns artigos da Lei 14.784/2023, sem pronúncia de nulidade, para preservar os efeitos já produzidos e o regime de transição. A tese é que conceder ou ampliar incentivo tributário exige observar o art. 14 da LRF e o art. 113 do ADCT."
+  ],
+  [
+   "A decisão proibiu o governo de conceder desonerações?",
+   "Não. A decisão exige estimativa do impacto orçamentário-financeiro e indicação de compensação, mas não proíbe desonerações. O post alerta que afirmar o contrário é a pegadinha típica de prova."
+  ]
+ ],
+ "153-cap22-o-tcu-como-fonte-de-interpretacao": [
+  [
+   "O TCU é um órgão do Poder Judiciário?",
+   "Não. O TCU não exerce jurisdição, mas suas decisões têm força vinculante sobre o jurisdicionado no caso concreto, e a multa e o débito são títulos executivos. Suas decisões se sujeitam a controle judicial de legalidade."
+  ],
+  [
+   "Qual o valor do parecer do TCU sobre as contas do Presidente da República?",
+   "O parecer prévio, emitido em sessenta dias, é opinativo. O julgamento das contas de governo da União cabe ao Congresso Nacional."
+  ]
+ ]
+}
