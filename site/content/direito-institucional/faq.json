@@ -1,1 +1,1142 @@
-{}
+{
+ "001-cap01-o-que-se-entende-por-acesso-a-justic": [
+  [
+   "Acesso à justiça significa apenas poder entrar com um processo?",
+   "Não. Há o sentido estrito, que é poder propor uma ação, ser ouvido e obter uma decisão do Judiciário, e o sentido amplo, que é o acesso a uma ordem jurídica justa. Esse sentido amplo inclui informação sobre os próprios direitos, orientação antes do conflito, meios de resolvê-lo sem processo e igualdade real entre as partes."
+  ],
+  [
+   "Por que as instituições dos arts. 127 a 135 são chamadas de essenciais à Justiça?",
+   "Segundo o post, sem elas o Judiciário seria uma porta aberta a quem tem advogado, dinheiro e informação, e fechada ao resto. Por isso a Defensoria, o Ministério Público e a advocacia aparecem como formas de dar acesso à justiça no dia a dia. Cada situação concreta, porém, depende dos fatos."
+  ]
+ ],
+ "002-cap01-cappelletti-e-garth-o-projeto-de-flo": [
+  [
+   "Quais obstáculos ao acesso à justiça os autores apontam?",
+   "Segundo a doutrina que resume a obra, são obstáculos econômicos (custas, honorários e duração do processo), organizacionais (desigualdade entre litigantes habituais e eventuais) e processuais (o processo individual protege mal interesses difusos e coletivos)."
+  ],
+  [
+   "O que são as três ondas de acesso à justiça?",
+   "A primeira onda é a assistência judiciária para os pobres, a segunda é a representação dos interesses difusos e coletivos, e a terceira é o novo enfoque, que repensa o sistema com procedimentos mais simples e formas alternativas como conciliação e mediação. No Brasil, as ondas aparecem de forma simultânea, e não em sequência."
+  ]
+ ],
+ "003-cap01-modelos-comparados-de-assistencia-ju": [
+  [
+   "Como funciona o modelo judicare de assistência jurídica?",
+   "No judicare, a pessoa necessitada escolhe um advogado particular e o Estado paga os honorários por ato ou causa. O post aponta como vantagem a liberdade de escolha e como limite o fato de a pessoa precisar saber que tem direito e procurar o advogado."
+  ],
+  [
+   "Qual modelo de assistência jurídica a Constituição de 1988 adotou no Brasil?",
+   "Em regra, a Constituição optou por uma instituição pública com carreira própria, concurso e independência, que é a Defensoria Pública (art. 134). Segundo o post, convênios e advogados dativos aparecem sobretudo onde a Defensoria ainda não chegou."
+  ]
+ ],
+ "004-cap01-evolucao-historica-do-ministerio-pub": [
+  [
+   "Como era o Ministério Público no Brasil antes da República e da Constituição de 1934?",
+   "Segundo a literatura citada no post, na Colônia e no Império o Brasil seguia o direito português e ainda não conhecia o Ministério Público como instituição. A Constituição do Império não tratou do tema, mas deu ao cargo de Procurador da Coroa, Soberania e Fazenda funções próprias."
+  ],
+  [
+   "O que mudou para o Ministério Público com a Constituição de 1988?",
+   "Com a Constituição de 1988, o MP deixou de ser auxiliar do Executivo e ganhou o perfil do art. 127: instituição permanente, essencial à função jurisdicional e defensora da ordem jurídica, do regime democrático e dos interesses sociais e individuais indisponíveis. Também recebeu autonomia funcional e administrativa, garantias para os membros e funções institucionais amplas."
+  ]
+ ],
+ "005-cap01-evolucao-historica-da-assistencia-ju": [
+  [
+   "O que mudou com a Constituição de 1988 na assistência aos mais pobres?",
+   "O art. 5º, LXXIV, passou a assegurar assistência jurídica integral e gratuita, e não mais apenas \"judiciária\", isto é, processual, a quem comprovar insuficiência de recursos. Além disso, o art. 134 criou a Defensoria Pública como instituição essencial à função jurisdicional."
+  ],
+  [
+   "Como era a assistência a quem não tinha dinheiro antes da Defensoria Pública?",
+   "Ela era prestada por advogados dativos, por órgãos ligados ao Ministério Público ou por serviços públicos locais. Nesse modelo, o pobre dependia da boa vontade do profissional ou do órgão."
+  ]
+ ],
+ "006-cap01-a-advocacia-publica-e-a-advocacia-na": [
+  [
+   "O que mudou em 1988 sobre a defesa da União em juízo?",
+   "Antes de 1988, o Ministério Público Federal acumulava a defesa da União em juízo. A Constituição separou as funções: vedou ao MP a representação judicial e a consultoria jurídica de entidades públicas (art. 129, IX) e criou a Advocacia-Geral da União (arts. 131 e 132)."
+  ],
+  [
+   "Qual é a diferença entre acesso formal e acesso material à justiça?",
+   "O acesso formal é a existência da porta aberta, ou seja, o direito de ação e o funcionamento dos tribunais. O acesso material é a capacidade real de atravessar essa porta e obter um resultado justo, o que esbarra em obstáculos como o econômico, o informacional e o técnico, que instituições como a Defensoria, o MP e a advocacia ajudam a enfrentar."
+  ]
+ ],
+ "007-cap01-linha-do-tempo": [
+  [
+   "Quais foram os marcos de 1988 e 1994 para as instituições de Justiça?",
+   "Em 1988, a Constituição passou a tratar do tema nos arts. 127 a 135 e no art. 5º, LXXIV. Em 1994 vieram a LC 80, sobre a Defensoria, e a Lei 8.906, o Estatuto da Advocacia e da OAB."
+  ],
+  [
+   "O que mudou com as emendas constitucionais de 2004, 2013 e 2014?",
+   "A EC 45/2004 criou o CNMP e deu autonomia às Defensorias estaduais, além de exigir 3 anos de atividade jurídica. A EC 74/2013 estendeu a autonomia à DPU e à Defensoria do DF, e a EC 80/2014 trouxe a Seção IV, os princípios da Defensoria e o art. 98 do ADCT."
+  ]
+ ],
+ "008-cap02-o-que-sao-as-funcoes-essenciais-a-ju": [
+  [
+   "As funções essenciais à Justiça formam um quarto Poder?",
+   "Não. O post explica que Ministério Público, Advocacia Pública, Advocacia e Defensoria Pública não integram o Judiciário nem são um quarto Poder, mas instituições de Estado com tarefas próprias, sem as quais a jurisdição não funciona."
+  ],
+  [
+   "O que o Ministério Público defende, segundo o art. 127 da Constituição?",
+   "O Ministério Público defende a ordem jurídica, o regime democrático e os interesses sociais e individuais indisponíveis, isto é, aqueles dos quais o titular não pode abrir mão. Por isso o MP pode atuar em favor de uma pessoa quando o interesse for indisponível, mas não em disputas puramente patrimoniais entre particulares."
+  ]
+ ],
+ "009-cap02-advocacia-publica-arts-131-e-132": [
+  [
+   "Quem escolhe o chefe da AGU e ele precisa ser da carreira?",
+   "O Advogado-Geral da União é de livre nomeação do Presidente da República, entre cidadãos maiores de 35 anos, de notável saber jurídico e reputação ilibada. Ele não precisa ser membro da carreira e não passa pelo Senado."
+  ],
+  [
+   "Qual a diferença entre a chefia da AGU e a dos Ministérios Públicos?",
+   "A chefia da AGU é de livre nomeação, enquanto a dos Ministérios Públicos é escolhida na carreira. O post lembra ainda que o art. 129, IX, veda que o MP faça o trabalho da advocacia pública, porque quem fiscaliza o Estado não pode ser seu advogado."
+  ]
+ ],
+ "010-cap02-advocacia-art-133-e-defensoria-publi": [
+  [
+   "Qual é a diferença entre dizer que o advogado é indispensável e que a Defensoria é essencial?",
+   "A Constituição usa \"indispensável\" para o advogado, que é inviolável por seus atos no exercício da profissão, nos limites da lei. Já o Ministério Público e a Defensoria são chamados de \"essenciais à função jurisdicional\", e as duas expressões não devem ser trocadas."
+  ],
+  [
+   "Qual é a missão da Defensoria Pública segundo o art. 134?",
+   "Fundamentalmente, a orientação jurídica, a promoção dos direitos humanos e a defesa, judicial e extrajudicial, dos direitos individuais e coletivos dos necessitados, de forma integral e gratuita. O texto indica que essa lista é um núcleo, e não um limite, pois a LC 80/1994 acrescenta outras funções."
+  ]
+ ],
+ "011-cap02-chefias-comparadas-quem-passa-pelo-s": [
+  [
+   "Quais chefes de instituições jurídicas passam pelo Senado na nomeação?",
+   "Segundo o post, passam pelo Senado, na nomeação, o Procurador-Geral da República e o Defensor Público-Geral Federal. O Advogado-Geral da União não passa, pois é de livre nomeação do Presidente, maior de 35 anos e de notável saber jurídico."
+  ],
+  [
+   "Quem tem prazo em dobro no processo civil?",
+   "O Ministério Público, a Fazenda Pública e a Defensoria Pública têm prazo em dobro, previsto nos arts. 180, 183 e 186 do CPC, contado a partir da intimação pessoal. A dobra não se aplica quando a lei fixar prazo próprio, e se os dois lados têm o benefício, cada um conta o seu prazo em dobro."
+  ]
+ ],
+ "012-cap03-principios-institucionais": [
+  [
+   "Quais são os princípios institucionais do Ministério Público?",
+   "São três: unidade, indivisibilidade e independência funcional, previstos no art. 127, § 1º, da Constituição e no art. 4º da LC 75/1993. A hierarquia existe só no plano administrativo e não é princípio institucional."
+  ],
+  [
+   "A unidade do Ministério Público vale entre o MP federal e o estadual?",
+   "Não. A unidade vale dentro de cada ramo, de modo que um procurador da República não substitui um promotor estadual, nem o contrário, salvo se a lei autorizar. Também não há unidade entre o MPU e os MPs estaduais."
+  ]
+ ],
+ "013-cap03-autonomia": [
+  [
+   "Qual é a autonomia do Ministério Público segundo a Constituição?",
+   "Segundo o art. 127, § 2º, a autonomia é funcional e administrativa. A palavra financeira aparece na Lei 8.625/1993, mas não no texto constitucional."
+  ],
+  [
+   "O que o Ministério Público pode fazer com base nessa autonomia?",
+   "Pode propor ao Legislativo a criação e a extinção de seus cargos e serviços auxiliares, prover os cargos por concurso e definir a política remuneratória e os planos de carreira, na forma da lei. Quanto ao orçamento, a proposta é elaborada dentro dos limites da LDO."
+  ]
+ ],
+ "014-cap03-garantias-dos-membros": [
+  [
+   "Quais são as principais garantias dos membros do Ministério Público?",
+   "São a vitaliciedade, adquirida após dois anos de exercício, a inamovibilidade e a irredutibilidade de subsídio. A perda do cargo de quem é vitalício só ocorre por sentença judicial transitada em julgado."
+  ],
+  [
+   "Qual quórum vale para remover um membro do MP por interesse público: maioria absoluta ou dois terços?",
+   "A Constituição, depois da EC 45/2004, exige maioria absoluta, enquanto a LC 75/1993 fala em dois terços do Conselho Superior. O post explica que a regra constitucional vale como piso e que o quórum de dois terços pode subsistir por ser mais exigente, e que em provas é preciso indicar a fonte pedida."
+  ]
+ ],
+ "015-cap03-vedacoes": [
+  [
+   "O membro do Ministério Público pode exercer a advocacia ou receber honorários?",
+   "Não. O art. 128, § 5º, II, veda receber, a qualquer título, honorários, percentagens ou custas processuais e também veda exercer a advocacia."
+  ],
+  [
+   "Um membro do MP pode ser professor ou participar de sociedade empresarial?",
+   "Pode exercer uma função de magistério, que é a única outra função pública permitida. As leis orgânicas vedam o comércio, mas ressalvam que participar como cotista ou acionista não é proibido. Cada situação concreta deve ser examinada conforme as normas aplicáveis."
+  ]
+ ],
+ "016-cap03-prerrogativas-e-deveres": [
+  [
+   "Quais são exemplos de prerrogativas funcionais dos membros do MP estadual?",
+   "O post cita a inviolabilidade pelas opiniões e pelo teor das manifestações processuais, a vista dos autos, a sustentação oral, o livre ingresso e o acesso ao preso, mesmo incomunicável, nos termos da lei. Também há a intimação pessoal e o uso de vestes talares."
+  ],
+  [
+   "Um membro do MP estadual pode ser preso em qualquer situação?",
+   "Segundo o post, ele só pode ser preso por ordem judicial escrita, salvo em flagrante de crime inafiançável, e a prisão deve ser comunicada ao Procurador-Geral de Justiça em 24 horas. Se houver indício de infração penal, a polícia remete os autos ao Procurador-Geral de Justiça, a quem cabe a apuração."
+  ]
+ ],
+ "017-cap03-promotor-natural": [
+  [
+   "O que significa o princípio do promotor natural?",
+   "Significa que o acusado tem direito a que a atribuição para acusar esteja definida em lei e em critérios gerais anteriores ao fato, e que o membro do MP não pode ser privado do caso por ato arbitrário. Ele impede o acusador de exceção e o engavetador."
+  ],
+  [
+   "O Procurador-Geral de Justiça pode assumir o caso de outro promotor?",
+   "Só em condições limitadas. Na ADI 2.854, o STF decidiu que a avocação prevista no art. 10, IX, g, da Lei 8.625 depende da concordância do promotor natural e de deliberação prévia do Conselho Superior. A designação para feito determinado também exige a concordância do titular."
+  ]
+ ],
+ "018-cap03-o-mp-ao-lado-da-defensoria-o-que-mud": [
+  [
+   "Como a perda do cargo difere entre membros do MP e defensores da União?",
+   "No MP, a perda do cargo depende de sentença judicial transitada em julgado, após a vitaliciedade. Na Defensoria Pública da União, aplica-se o regime da estabilidade, na forma da lei."
+  ],
+  [
+   "O defensor público precisa de inscrição na OAB para exercer o cargo?",
+   "A LC 80 pede registro na OAB, mas o post informa que o STF decidiu (ADI 4.636 e Tema 1.074) que a inscrição não pode ser exigida do Defensor no exercício do cargo. Já para o MP, a Constituição exige concurso, OAB e três anos de atividade jurídica."
+  ]
+ ],
+ "019-cap04-mapa-da-organizacao": [
+  [
+   "Como o Ministério Público está organizado, segundo a Constituição?",
+   "O art. 128 divide o MP em Ministério Público da União, que reúne MPF, MPT, MPM e MPDFT, e os Ministérios Públicos dos Estados. O CNMP faz o controle administrativo, financeiro e disciplinar de todos eles."
+  ],
+  [
+   "Quem nomeia o chefe do Ministério Público estadual e do MPDFT?",
+   "Nos MPs estaduais, o Procurador-Geral de Justiça é nomeado pelo Governador, entre lista tríplice da carreira, com mandato de dois anos e uma recondução. No MPDFT, o Procurador-Geral de Justiça é nomeado pelo Presidente da República, entre lista tríplice, sem aprovação prévia do Senado."
+  ]
+ ],
+ "020-cap04-ministerio-publico-da-uniao-lc-75-19": [
+  [
+   "Quem é o chefe do Ministério Público da União e do Ministério Público Federal?",
+   "É o Procurador-Geral da República, que chefia o MPU e o MPF e exerce as funções do MP junto ao STF. Ele também propõe ao Legislativo os projetos de lei do MPU e apresenta a proposta orçamentária."
+  ],
+  [
+   "Como o Procurador-Geral da República pode ser exonerado de ofício?",
+   "A exoneração de ofício precisa ser precedida de autorização da maioria absoluta do Senado, em votação secreta. Isso está previsto no parágrafo único do art. 25 da LC 75/1993."
+  ]
+ ],
+ "021-cap04-ministerios-publicos-dos-estados-lei": [
+  [
+   "Como o MP estadual se organiza em órgãos?",
+   "A Lei 8.625/1993 divide os órgãos em administração superior, administração, execução e auxiliares. Entre os auxiliares estão os Centros de Apoio Operacional, que não são órgãos de execução."
+  ],
+  [
+   "Como é escolhido o Procurador-Geral de Justiça?",
+   "Os integrantes da carreira votam e formam uma lista tríplice, e o Chefe do Poder Executivo nomeia o escolhido para mandato de dois anos, permitida uma recondução. Se o Governador não nomear em quinze dias, assume automaticamente o membro mais votado."
+  ]
+ ],
+ "022-cap04-conselho-nacional-do-ministerio-publ": [
+  [
+   "Como é composto o CNMP e como são escolhidos os seus membros?",
+   "O CNMP tem 14 membros, entre eles o Procurador-Geral da República, que o preside, membros do MPU e dos MPs estaduais, juízes, advogados e cidadãos de notável saber jurídico. Eles são nomeados pelo Presidente da República depois de aprovados pela maioria absoluta do Senado, com mandato de dois anos e uma recondução."
+  ],
+  [
+   "O que o CNMP controla?",
+   "Ele controla a atuação administrativa e financeira do MP e o cumprimento dos deveres funcionais de seus membros. Pode, por exemplo, apreciar a legalidade de atos administrativos, receber reclamações contra membros ou órgãos e elaborar relatório anual."
+  ]
+ ],
+ "023-cap04-4-4-a-orgaos-de-execucao-quem-atua-n": [
+  [
+   "Qual a diferença entre promotor de justiça e procurador de justiça?",
+   "O promotor de justiça atua no primeiro grau, na comarca ou Promotoria em que está lotado, oferecendo denúncias e propondo ações. O procurador de justiça atua no segundo grau, junto ao Tribunal de Justiça, emitindo pareceres como fiscal da ordem jurídica e podendo recorrer."
+  ],
+  [
+   "Quem decide quando dois membros do MP divergem sobre quem deve atuar em um caso?",
+   "Isso se chama conflito de atribuições. Entre membros do mesmo MP estadual, decide o Procurador-Geral de Justiça; entre órgãos do mesmo ramo do MPU, decide a Câmara de Coordenação e Revisão."
+  ]
+ ],
+ "024-cap05-ingresso-na-carreira": [
+  [
+   "Como se ingressa na carreira do Ministério Público?",
+   "O ingresso se dá por concurso público de provas e títulos, com participação da OAB, e exige do bacharel em direito no mínimo três anos de atividade jurídica, observada a ordem de classificação. A exigência dos três anos foi introduzida pela EC 45/2004."
+  ],
+  [
+   "O estágio da faculdade conta como atividade jurídica para o concurso?",
+   "Segundo o post, só conta a atividade posterior à conclusão do curso de Direito, de modo que o período de estágio na graduação não é computado. O CNMP regulamentou o tema por resolução, então cada caso deve ser analisado conforme o edital e as regras aplicáveis."
+  ]
+ ],
+ "025-cap05-estagio-probatorio-e-vitaliciamento": [
+  [
+   "O que é o estágio probatório no Ministério Público?",
+   "É o período de dois anos de efetivo exercício que antecede a vitaliciedade. A Constituição fala em vitaliciedade \"após dois anos de exercício\", e nesse período o membro pode deixar de ser vitaliciado mediante procedimento próprio."
+  ],
+  [
+   "Depois de vitalício, o membro do MP pode perder o cargo?",
+   "Só por sentença judicial transitada em julgado, em ação civil própria, nas hipóteses citadas no texto: crime incompatível com o cargo, exercício da advocacia e abandono por mais de trinta dias. A vitaliciedade não impede sanções disciplinares menores, como advertência, censura e suspensão."
+  ]
+ ],
+ "026-cap05-promocao-e-remocao": [
+  [
+   "Qual é a diferença entre promoção e remoção no Ministério Público?",
+   "Promoção é a passagem de um nível da carreira a outro superior, como de Promotor a Procurador de Justiça. Remoção é a mudança de lotação dentro do mesmo nível. Ambas seguem critérios de antiguidade e merecimento, alternadamente."
+  ],
+  [
+   "Os membros do MP precisam morar na comarca onde atuam?",
+   "Em regra, sim: a Constituição (art. 129, § 2º) exige residência na comarca da lotação, salvo autorização do chefe. Para os MPs estaduais, o post informa que a Resolução CNMP 331/2026 passou a disciplinar o tema, admitindo certas hipóteses de residência em localidade próxima, enquanto no MPU a LC 75 impõe residência no local da lotação."
+  ]
+ ],
+ "027-cap05-o-quinto-constitucional": [
+  [
+   "Como funciona o quinto constitucional?",
+   "O art. 94 reserva um quinto dos lugares de certos tribunais a membros do MP e a advogados, ambos com mais de dez anos de carreira ou de atividade. A classe forma uma lista sêxtupla, o tribunal a reduz a uma lista tríplice e o Executivo escolhe um nome em vinte dias."
+  ],
+  [
+   "A Constituição exige lista tríplice para escolher o Procurador-Geral da República?",
+   "Não. O art. 128, § 1º, prevê nomeação pelo Presidente da República entre integrantes da carreira, após aprovação pela maioria absoluta do Senado. A escolha entre os mais votados em consulta da associação da carreira é um costume político, sem previsão constitucional ou legal."
+  ]
+ ],
+ "028-cap05-corregedorias-e-processo-disciplinar": [
+  [
+   "O que faz a Corregedoria-Geral do Ministério Público estadual?",
+   "É o órgão orientador e fiscalizador das atividades funcionais e da conduta dos membros. Realiza correições e inspeções, instaura e preside processos disciplinares e propõe o não vitaliciamento."
+  ],
+  [
+   "O CNMP pode atuar em processos disciplinares de promotores e procuradores?",
+   "O CNMP não substitui a corregedoria local, mas pode receber reclamações, avocar processos disciplinares em curso e rever os julgados há menos de um ano. Cada caso depende dos fatos e do procedimento aplicável."
+  ]
+ ],
+ "029-cap05-aposentadoria-e-conflitos-entre-a-lc": [
+  [
+   "Com que idade ocorre a aposentadoria compulsória dos membros do Ministério Público?",
+   "A regra vigente é a de 75 anos, fixada pela LC 152/2015, com proventos proporcionais ao tempo de contribuição. O art. 231 da LC 75/1993 ainda menciona setenta anos, mas é um texto desatualizado."
+  ],
+  [
+   "O que fazer quando a LC 75/1993 e a Lei 8.625/1993 divergem?",
+   "O post indica que cada ramo segue sua própria lei, como no caso das prerrogativas, e que, quando há conflito com a Constituição, prevalece a Constituição. Um exemplo é o quórum de remoção por interesse público, em que a regra constitucional de maioria absoluta funciona como piso."
+  ]
+ ],
+ "030-cap06-para-que-servem-os-instrumentos-extr": [
+  [
+   "Por que boa parte da atuação do Ministério Público acontece antes de existir uma ação judicial?",
+   "O texto aponta três razões: investigar exige poderes de requisição, notificação e inspeção; prevenir o dano costuma custar menos ao interesse público do que reparar depois; e a solução consensual do conflito é uma diretriz do sistema. A recomendação e o TAC existem para essa atuação preventiva."
+  ],
+  [
+   "O que significa atuação resolutiva do Ministério Público?",
+   "É a atuação em que o membro busca resolver o problema social de fundo, e não apenas produzir peças processuais. O texto explica que é um conceito de gestão da instituição, e não um dispositivo de lei."
+  ]
+ ],
+ "031-cap06-poderes-de-investigacao-e-requisicao": [
+  [
+   "O que o MP pode exigir de órgãos públicos e de entidades privadas?",
+   "Com base no art. 129 da Constituição e nas leis orgânicas, o MP pode requisitar informações, exames, perícias e documentos de autoridades públicas e também de entidades privadas, além de notificar testemunhas. Esses poderes servem para instruir inquéritos civis e outros procedimentos."
+  ],
+  [
+   "Uma autoridade pode negar informações ao MP alegando sigilo?",
+   "Segundo o post, no MP da União nenhuma autoridade pode opor ao MP a exceção de sigilo, sem prejuízo do caráter sigiloso da informação, e o membro responde pelo uso indevido dela. As requisições têm prazo razoável de até dez dias úteis, prorrogável mediante solicitação justificada."
+  ]
+ ],
+ "032-cap06-noticia-de-fato-e-procedimento-admin": [
+  [
+   "O que é uma Notícia de Fato no Ministério Público?",
+   "É qualquer demanda dirigida aos órgãos da atividade-fim do MP, como atendimento presencial, documento, requerimento ou representação. Ela é registrada, distribuída de forma livre e aleatória e deve ser apreciada em 30 dias, prorrogáveis uma vez, de forma fundamentada, por até 90 dias."
+  ],
+  [
+   "Quem pede o arquivamento de uma Notícia de Fato pode recorrer?",
+   "Sim. Se a notícia for arquivada, o noticiante é cientificado e pode recorrer em 10 dias ao Conselho Superior ou à Câmara de Coordenação e Revisão. O post lembra que a resolução foi alterada depois de 2017, então vale conferir a versão consolidada do CNMP."
+  ]
+ ],
+ "033-cap06-procedimento-preparatorio-e-inquerit": [
+  [
+   "O inquérito civil é obrigatório antes de uma ação civil pública?",
+   "Não. O inquérito civil é um procedimento administrativo de investigação, unilateral e facultativo, e o membro do MP que já tem elementos suficientes pode ajuizar a ação diretamente."
+  ],
+  [
+   "Como pode terminar um inquérito civil?",
+   "Pode terminar com ação civil pública, termo de ajustamento de conduta (TAC), recomendação ou arquivamento, e essas vias podem se combinar. O arquivamento é ato complexo, pois depende do membro e da homologação do órgão de revisão."
+  ]
+ ],
+ "034-cap06-procedimento-investigatorio-criminal": [
+  [
+   "O que é o procedimento investigatório criminal (PIC) do Ministério Público?",
+   "É um instrumento de natureza administrativa e investigatória, instaurado e presidido por membro do MP com atribuição criminal, para apurar infrações penais de iniciativa pública. Ele prepara o juízo sobre a ação penal ou o acordo de não persecução penal."
+  ],
+  [
+   "O Ministério Público pode investigar crimes por conta própria?",
+   "Sim. O post informa que o STF, no Tema 184, reconheceu o poder de investigação criminal do MP, com limites como respeito aos direitos do investigado, reserva de jurisdição, prazo razoável e controle judicial dos atos. As ADIs 2943, 3309 e 3318 reafirmaram esse poder, nos parâmetros fixados no julgamento."
+  ]
+ ],
+ "035-cap06-recomendacao-e-audiencia-publica": [
+  [
+   "A recomendação do Ministério Público é obrigatória para quem a recebe?",
+   "Não, ela não tem caráter coercitivo, e quem a recebe pode não cumpri-la. Ainda assim, dá ciência formal da interpretação do MP e pode servir depois para mostrar que o destinatário sabia da irregularidade."
+  ],
+  [
+   "Para que serve a audiência pública do Ministério Público?",
+   "É um meio de participação social para colher subsídios sobre tema de interesse público. A Lei 8.625/1993 inclui a promoção de audiências públicas entre as medidas do MP na defesa dos direitos constitucionais."
+  ]
+ ],
+ "036-cap06-compromisso-de-ajustamento-de-condut": [
+  [
+   "O que é um compromisso de ajustamento de conduta (TAC)?",
+   "É um acordo em que o interessado se compromete a adequar a sua conduta às exigências legais, mediante cominações, e que tem eficácia de título executivo extrajudicial (Lei 7.347/1985, art. 5º, § 6º). Em caso de descumprimento, o título pode ser executado diretamente."
+  ],
+  [
+   "Quem pode tomar um TAC e o que pode ser negociado nele?",
+   "Podem tomar o compromisso os órgãos públicos legitimados, como o Ministério Público e a Defensoria Pública. Associações e sindicatos não podem. O membro do MP não é titular dos direitos envolvidos e não pode renunciar a eles: a negociação cabe quanto ao modo, ao tempo e ao lugar do cumprimento."
+  ]
+ ],
+ "037-cap06-acordos-de-nao-persecucao": [
+  [
+   "Quando o Ministério Público pode propor o acordo de não persecução penal?",
+   "Quando não for caso de arquivamento e o investigado tiver confessado formal e circunstancialmente infração sem violência ou grave ameaça, com pena mínima inferior a quatro anos. O acordo deve ser necessário e suficiente para a reprovação e a prevenção do crime, e é homologado pelo juiz."
+  ],
+  [
+   "Quais condições podem ser ajustadas no acordo penal?",
+   "Entre elas estão reparar o dano ou restituir a coisa à vítima, renunciar a bens e direitos ligados ao crime, prestar serviço à comunidade, pagar prestação pecuniária ou cumprir outra condição proporcional. O descumprimento leva ao oferecimento da denúncia, e cada caso depende dos fatos."
+  ]
+ ],
+ "038-cap06-controle-externo-da-atividade-polici": [
+  [
+   "O que é o controle externo da atividade policial pelo Ministério Público?",
+   "É a fiscalização, pelo MP, da regularidade e adequação dos procedimentos policiais e da integração entre as funções do MP e das forças de segurança voltadas à persecução penal e ao interesse público. O post destaca que esse controle não se limita à área criminal."
+  ],
+  [
+   "De que formas o controle externo da polícia é exercido?",
+   "Pode ser difuso, exercido por todos os membros com atribuição criminal ou cível ao examinar procedimentos e processos, ou concentrado, exercido por órgãos especializados. Entre os instrumentos, o MPU pode ter livre ingresso em estabelecimentos policiais ou prisionais e requisitar a instauração de inquérito."
+  ]
+ ],
+ "039-cap06-o-angulo-da-defensoria": [
+  [
+   "A Defensoria Pública pode propor ação civil pública e firmar TAC?",
+   "Sim. A Defensoria é legitimada à ação civil pública e, sendo órgão público, pode tomar termo de ajustamento de conduta (TAC)."
+  ],
+  [
+   "A Defensoria pode instaurar inquérito civil?",
+   "Não, porque o inquérito civil é privativo do Ministério Público. Para instruir ações e acordos, a Defensoria usa pedidos de certidões e informações, requisição de exames, perícias e documentos, recomendação sem força vinculante e audiência pública."
+  ]
+ ],
+ "040-cap07-o-mapa-constitucional-das-areas": [
+  [
+   "De onde vêm as áreas de atuação do Ministério Público?",
+   "Elas são organizadas a partir do art. 127 da Constituição, que define o MP, e das funções do art. 129. Por exemplo, a ação penal pública é função da área criminal, e o inquérito civil e a ação civil pública aparecem em áreas como consumidor, ambiente e patrimônio."
+  ],
+  [
+   "O Ministério Público é o único que pode propor ações civis coletivas?",
+   "Não. O art. 129, § 1º, ressalva que a legitimação do MP não impede a de terceiros, e a lista de legitimados inclui, por exemplo, a Defensoria Pública, os entes federativos e associações. Se o MP não for parte, atua obrigatoriamente como fiscal da lei."
+  ]
+ ],
+ "041-cap07-area-criminal": [
+  [
+   "Quem promove a ação penal pública?",
+   "O Ministério Público promove, privativamente, a ação penal pública (CF, art. 129, I). A ação penal privada subsidiária só existe quando o MP fica inerte no prazo legal."
+  ],
+  [
+   "O que o membro do MP pode fazer ao receber um inquérito policial?",
+   "Segundo o post, ele pode oferecer denúncia, requisitar novas diligências, propor ANPP, promover o arquivamento ou declinar da atribuição. A decisão em cada caso depende dos fatos apurados."
+  ]
+ ],
+ "042-cap07-infancia-e-juventude": [
+  [
+   "Quais são as principais funções do MP no Estatuto da Criança e do Adolescente?",
+   "O art. 201 do ECA prevê, entre outras, conceder remissão, acompanhar procedimentos contra adolescentes, promover ações de alimentos e de destituição do poder familiar e propor inquérito civil e ação civil pública para proteger crianças e adolescentes. O MP também inspeciona entidades de atendimento e pode requisitar força policial e serviços de saúde, educação e assistência social."
+  ],
+  [
+   "O MP pode ajuizar ação de alimentos para uma criança?",
+   "Sim. A Súmula 594 do STJ reconhece a legitimidade do MP para ajuizar ação de alimentos em proveito de criança ou adolescente, mesmo sem situação de risco e independentemente de dúvidas sobre a existência ou a eficiência da Defensoria na comarca."
+  ]
+ ],
+ "043-cap07-consumidor-e-meio-ambiente": [
+  [
+   "Como o Ministério Público atua na defesa do consumidor?",
+   "Atua por inquérito civil, recomendação a fornecedores, TAC com empresas, ação civil pública e ação coletiva de consumo, além de fiscalizar cláusulas abusivas em contratos de massa. A Súmula 601 do STJ reconhece sua legitimidade para defender direitos difusos, coletivos e individuais homogêneos dos consumidores."
+  ],
+  [
+   "Por que o meio ambiente é considerado campo clássico da ação civil pública?",
+   "O post explica que o mesmo fato, como um desmatamento, pode gerar responsabilidade penal, administrativa e civil, e o MP pode atuar nas três esferas. Os instrumentos extrajudiciais, como recomendação, TAC e inquérito civil, são predominantes."
+  ]
+ ],
+ "044-cap07-patrimonio-publico-e-improbidade-adm": [
+  [
+   "Quais são as consequências de um ato de improbidade administrativa segundo a Constituição?",
+   "O art. 37, § 4º, prevê suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e ressarcimento ao erário, na forma e gradação da lei e sem prejuízo da ação penal cabível. A lei aplicável é a Lei 8.429/1992, bastante alterada pela Lei 14.230/2021."
+  ],
+  [
+   "A Lei 14.230/2021 ainda admite improbidade por culpa?",
+   "Não. O post explica que os atos de improbidade são condutas dolosas e que a modalidade culposa do art. 10 foi revogada, de modo que a mera voluntariedade do agente não basta. Também não é improbidade a ação ou omissão baseada em interpretação da lei ou da jurisprudência, ainda que não pacificada, nos termos do art. 1º, § 8º."
+  ]
+ ],
+ "045-cap07-pessoa-idosa": [
+  [
+   "O que o Ministério Público pode fazer pela proteção da pessoa idosa?",
+   "Pelo art. 74 do Estatuto da Pessoa Idosa, pode instaurar inquérito civil e ação civil pública, promover ações como as de alimentos e de interdição e inspecionar as entidades de atendimento, corrigindo irregularidades. Pode ainda atuar como substituto processual da pessoa idosa em situação de risco."
+  ],
+  [
+   "Se o Ministério Público não for parte em um processo sobre pessoa idosa, ele ainda participa?",
+   "Sim, nos processos em que não for parte ele atua obrigatoriamente, e a falta de intervenção acarreta a nulidade do feito. Suas manifestações devem ser fundamentadas."
+  ]
+ ],
+ "046-cap07-saude-e-educacao": [
+  [
+   "Como o MP atua na defesa da saúde e da educação?",
+   "O MP as defende com base no art. 129, II, da Constituição, que trata de zelar pelo respeito dos Poderes Públicos aos direitos constitucionais. A atuação pode ser individual, como pedir medicamento ou vaga em escola, coletiva, por ação civil pública, e de fiscalização, com inspeções em hospitais e escolas."
+  ],
+  [
+   "O Judiciário pode intervir em políticas públicas de saúde e educação?",
+   "O post afirma que a jurisprudência do STF reconhece a possibilidade de intervenção judicial diante de omissão ou deficiência grave do serviço, sem ofensa à separação dos Poderes. O STF também afirmou a possibilidade de decisões estruturais, com planos elaborados pela Administração."
+  ]
+ ],
+ "047-cap08-dois-papeis-do-mp-no-processo": [
+  [
+   "De que formas o Ministério Público atua em um processo civil?",
+   "Como parte, quando propõe a ação em nome próprio, como na ação civil pública ou na ação de improbidade, e como fiscal da ordem jurídica, quando intervém em processo alheio. Em alguns casos ele pode atuar nos dois papéis."
+  ],
+  [
+   "O MP pode defender o Município ou a União em juízo?",
+   "Não. O art. 129, IX, da Constituição veda ao MP a representação judicial e a consultoria jurídica de entidades públicas, que cabem à Advocacia Pública. Por isso, a mera presença da Fazenda Pública não obriga a intervenção do MP."
+  ]
+ ],
+ "048-cap08-quando-o-mp-intervem-como-fiscal-da": [
+  [
+   "Em quais processos o MP deve ser intimado para intervir como fiscal da ordem jurídica?",
+   "O MP será intimado, com prazo de 30 dias para intervir, nos processos que envolvam interesse público ou social, interesse de incapaz ou litígios coletivos pela posse de terra rural ou urbana. A intervenção também ocorre nos casos previstos em lei ou na Constituição."
+  ],
+  [
+   "A presença da Fazenda Pública no processo obriga a intervenção do MP?",
+   "Não. O post diz que a participação da Fazenda Pública não configura, por si só, hipótese de intervenção, e que a Súmula 189 do STJ afirma ser desnecessária a intervenção do MP nas execuções fiscais. É preciso verificar, no caso concreto, se há interesse que transcenda o das partes."
+  ]
+ ],
+ "049-cap08-prazo-em-dobro-requisicao-dos-autos": [
+  [
+   "O Ministério Público tem prazo em dobro para se manifestar nos autos?",
+   "Sim, o prazo em dobro conta-se a partir da intimação pessoal, que se faz por carga, remessa ou meio eletrônico. A publicação no diário, sozinha, não inicia o prazo, e a contagem em dobro não se aplica quando a lei fixa expressamente prazo próprio para o MP."
+  ],
+  [
+   "O processo fica parado se o Ministério Público não der parecer no prazo?",
+   "Não. Findo o prazo sem parecer, o juiz requisita os autos e dá andamento ao processo, e o membro que retém os autos responde funcional e disciplinarmente. Por outro lado, é nulo o processo em que o MP não foi intimado quando devia intervir, mas a nulidade só é decretada após sua intimação e depende da existência de prejuízo."
+  ]
+ ],
+ "050-cap08-o-mp-na-acao-civil-publica-lei-7-347": [
+  [
+   "Quem pode propor uma ação civil pública?",
+   "Têm legitimidade o Ministério Público, a Defensoria Pública, a União, os Estados, o DF e os Municípios, autarquias, empresas públicas, fundações, sociedades de economia mista e associações constituídas há pelo menos um ano com finalidade ligada aos bens protegidos. O juiz pode dispensar o requisito de tempo da associação quando houver manifesto interesse social."
+  ],
+  [
+   "O que acontece se uma associação abandona a ação civil pública ou não executa a sentença?",
+   "Em caso de desistência infundada ou abandono pela associação, o MP ou outro legitimado assume a titularidade. Se a associação não executar a sentença em 60 dias após o trânsito em julgado, o MP deve executá-la."
+  ]
+ ],
+ "051-cap08-atribuicoes-processuais-do-mp-da-uni": [
+  [
+   "O que é um conflito de atribuição no Ministério Público?",
+   "É a situação em que dois ou mais membros do MP se declaram, reciprocamente, com ou sem atribuição para atuar em determinado caso. Não tem natureza jurisdicional e não se confunde com o conflito de competência, que opõe órgãos do Judiciário e é decidido por tribunal."
+  ],
+  [
+   "Quem resolve o conflito de atribuição entre ramos diferentes do MPU, como MPF e MPT?",
+   "Segundo o post, quem decide é o Procurador-Geral da República, que pode delegar a decisão aos Procuradores-Gerais, conforme o art. 26, VII, da LC 75/1993. Entre órgãos de um mesmo MP estadual, a decisão cabe ao Procurador-Geral de Justiça."
+  ]
+ ],
+ "052-cap08-o-desenho-comparado-mp-advocacia-pub": [
+  [
+   "O prazo em dobro vale para MP, Advocacia Pública e Defensoria?",
+   "Sim. O CPC dá prazo em dobro às três funções, contado a partir da intimação pessoal, e prevê responsabilidade civil e regressiva por dolo ou fraude. O prazo em dobro não se aplica quando a lei fixar expressamente prazo próprio."
+  ],
+  [
+   "A Defensoria também intervém como fiscal, como o MP?",
+   "No art. 178 o CPC nomeia só o MP como fiscal da ordem jurídica. A intervenção da Defensoria em processo alheio para defender grupos vulneráveis, chamada de custos vulnerabilis, é construção de doutrina e jurisprudência, sem regra geral no Código."
+  ]
+ ],
+ "053-cap08-intimacao-pessoal-e-nulidades": [
+  [
+   "De que forma é feita a intimação pessoal do MP, da Advocacia Pública e da Defensoria?",
+   "A intimação pessoal é feita por carga, remessa ou meio eletrônico, e a publicação no diário de justiça não basta. Retirar os autos em carga implica ciência de qualquer decisão neles contida."
+  ],
+  [
+   "Como se alega a nulidade por falta de intimação pessoal?",
+   "A nulidade deve ser alegada na primeira oportunidade em que couber falar nos autos. Reconhecido o vício, o ato é tido por tempestivo, e cada situação depende dos fatos do processo."
+  ]
+ ],
+ "054-cap09-onde-essas-figuras-se-encaixam-no-ma": [
+  [
+   "O que o art. 130 da Constituição garante ao Ministério Público junto aos Tribunais de Contas?",
+   "O artigo manda aplicar a esses membros as disposições da seção do MP sobre direitos, vedações e forma de investidura. Não há equiparação em matéria de autonomia institucional, e essa omissão gerou a discussão doutrinária e judicial."
+  ],
+  [
+   "O Ministério Público de Contas faz parte do Ministério Público da União?",
+   "Não. Segundo o mapa apresentado no post, o MP junto aos Tribunais de Contas fica fora do MPU e dos MPs estaduais. O MPU compreende o MPF, o MPT, o MPM e o MPDFT."
+  ]
+ ],
+ "055-cap09-o-ministerio-publico-eleitoral": [
+  [
+   "Existe um ramo do Ministério Público chamado Ministério Público Eleitoral?",
+   "Não. A Constituição não criou um ramo com esse nome: a função eleitoral é exercida junto à Justiça Eleitoral por membros do Ministério Público Federal e, no primeiro grau, por membros do MP estadual que exercem a função por delegação."
+  ],
+  [
+   "Quem é o Procurador-Geral Eleitoral e quem atua nas zonas eleitorais?",
+   "O Procurador-Geral Eleitoral é o Procurador-Geral da República, que oficia perante o TSE. Perante os juízes e as juntas eleitorais, as funções são exercidas pelos Promotores Eleitorais, membros do Ministério Público local."
+  ]
+ ],
+ "056-cap09-o-ministerio-publico-militar": [
+  [
+   "O que é o Ministério Público Militar e onde atua?",
+   "O MPM é um ramo do Ministério Público da União. Atua perante a Justiça Militar da União, ou seja, nas Auditorias Militares e no Superior Tribunal Militar."
+  ],
+  [
+   "Quais são as principais atribuições do MPM?",
+   "Perante a Justiça Militar, o MPM promove, privativamente, a ação penal pública, promove a declaração de indignidade ou de incompatibilidade para o oficialato e se manifesta nos processos quando entender haver interesse que justifique a intervenção. Também requisita diligências e inquérito policial militar e exerce o controle externo da polícia judiciária militar."
+  ]
+ ],
+ "057-cap09-pontos-de-contato-com-outras-funcoes": [
+  [
+   "Quem representa o poder público para cobrar o ressarcimento apurado pelo Tribunal de Contas?",
+   "A representação judicial dos entes públicos, inclusive para o ressarcimento de danos apurados pelos Tribunais de Contas, é da Advocacia Pública. O MP de Contas aciona a AGU ou os dirigentes das entidades para as medidas de ressarcimento."
+  ],
+  [
+   "O CNMP controla o MP que atua junto aos Tribunais de Contas?",
+   "O texto constitucional fala em membros e órgãos do MP da União e dos Estados e não menciona o MP junto aos Tribunais de Contas. Por isso, o post afirma que o alcance desse controle não foi conferido em fonte oficial."
+  ]
+ ],
+ "058-cap10-natureza-e-missao-cf-art-134": [
+  [
+   "Qual é a missão da Defensoria Pública segundo a Constituição?",
+   "A Defensoria é instituição permanente, essencial à função jurisdicional do Estado, incumbida da orientação jurídica, da promoção dos direitos humanos e da defesa, judicial e extrajudicial, dos direitos individuais e coletivos dos necessitados, de forma integral e gratuita."
+  ],
+  [
+   "Quem são os necessitados atendidos pela Defensoria?",
+   "A leitura vai além da pobreza monetária e abrange a vulnerabilidade econômica, a social (como crianças, idosos, pessoas com deficiência e presos) e a jurídica, como a do réu revel citado por edital. A Constituição fala em quem comprovar insuficiência de recursos."
+  ]
+ ],
+ "059-cap10-evolucao-constitucional-e-principios": [
+  [
+   "Quais emendas constitucionais reforçaram a Defensoria Pública?",
+   "A EC 45/2004 deu autonomia funcional e administrativa às Defensorias Estaduais, a EC 69/2012 transferiu ao DF a organização de sua Defensoria e a EC 74/2013 estendeu a autonomia à DPU e à DPDF. A EC 80/2014 reescreveu o art. 134 e previu defensores em todas as unidades jurisdicionais."
+  ],
+  [
+   "Quais são os princípios institucionais da Defensoria Pública?",
+   "São a unidade, a indivisibilidade e a independência funcional. Pela unidade, a Defensoria é uma só instituição, e pela indivisibilidade um Defensor pode substituir outro. Já a independência funcional significa que nenhum superior dá ordens sobre o conteúdo da atuação do Defensor no caso concreto."
+  ]
+ ],
+ "060-cap10-funcoes-institucionais-lc-80-art-4o": [
+  [
+   "Quais são algumas funções da Defensoria Pública previstas na LC 80?",
+   "O art. 4º inclui prestar orientação jurídica e defender os necessitados em todos os graus, promover a difusão dos direitos humanos, prestar atendimento interdisciplinar e promover ação civil pública quando o resultado puder beneficiar grupo de pessoas hipossuficientes. Também prevê a defesa de grupos vulneráveis, como criança e adolescente, idoso e pessoa com deficiência."
+  ],
+  [
+   "A Defensoria deve priorizar resolver o conflito na Justiça ou fora dela?",
+   "O art. 4º, II, manda promover, prioritariamente, a solução extrajudicial dos litígios, por meio de mediação, conciliação, arbitragem e outras técnicas."
+  ]
+ ],
+ "061-cap10-organizacao-da-defensoria-estadual-l": [
+  [
+   "Como é escolhido o Defensor Público-Geral do Estado?",
+   "Ele é nomeado pelo Governador, entre membros estáveis da carreira maiores de 35 anos, a partir de lista tríplice formada pelo voto de todos os membros. O mandato é de 2 anos, permitida uma recondução, e se o Governador não nomear em 15 dias assume o mais votado."
+  ],
+  [
+   "Para que serve a Ouvidoria-Geral da Defensoria?",
+   "É um órgão auxiliar de promoção da qualidade dos serviços. O Ouvidor vem de fora da carreira, é escolhido a partir de lista tríplice formada pela sociedade civil e recebe reclamações contra membros e servidores, enviando-as ao Corregedor-Geral."
+  ]
+ ],
+ "062-cap10-defensoria-publica-da-uniao-e-defens": [
+  [
+   "Como a LC 80 organiza a Defensoria Pública da União?",
+   "A DPU tem órgãos de administração superior, de atuação e de execução. Seu chefe, o Defensor Público-Geral Federal, é nomeado pelo Presidente da República a partir de lista tríplice, após aprovação pela maioria absoluta do Senado, com mandato de 2 anos e uma recondução."
+  ],
+  [
+   "Onde a DPU atua?",
+   "Nos Estados, no DF e nos Territórios, junto às Justiças Federal, do Trabalho, Eleitoral e Militar, aos tribunais superiores e às instâncias administrativas da União. Onde não houver unidade da DPU, ela firma convênio com as Defensorias dos Estados e do DF."
+  ]
+ ],
+ "063-cap10-garantias-prerrogativas-deveres-e-ve": [
+  [
+   "Qual a diferença entre garantias e prerrogativas dos defensores públicos?",
+   "Segundo o post, a garantia protege a função, como a independência funcional, a inamovibilidade, a irredutibilidade de vencimentos e a estabilidade. A prerrogativa dá meios de trabalho, como a intimação pessoal com prazo em dobro e a comunicação reservada com assistidos presos."
+  ],
+  [
+   "O defensor público pode receber honorários ou advogar fora das suas atribuições?",
+   "Não. Entre as vedações do art. 130 da LC 80 estão exercer a advocacia fora das atribuições institucionais e receber honorários, percentagens ou custas em razão das atribuições."
+  ]
+ ],
+ "064-cap10-capacidade-postulatoria-e-inscricao": [
+  [
+   "O Defensor Público precisa estar inscrito na OAB para atuar?",
+   "Não. Segundo o post, o STF, no Tema 1074 e na ADI 4636, afastou a exigência de inscrição do Defensor nos quadros da OAB, pois sua capacidade postulatória decorre da nomeação e posse. Ele responde disciplinarmente perante a Corregedoria da Defensoria."
+  ],
+  [
+   "O Defensor Público precisa de procuração para representar o assistido?",
+   "Em regra, não, pois ele representa sem mandato, salvo poderes especiais. O post acrescenta que o Defensor não recebe honorários dos assistidos."
+  ]
+ ],
+ "065-cap10-assistencia-juridica-assistencia-jud": [
+  [
+   "Qual é a diferença entre assistência jurídica, assistência judiciária e gratuidade da justiça?",
+   "A assistência jurídica integral e gratuita é um serviço do Estado que abrange orientação, consultoria e defesa judicial e extrajudicial, entregue pela Defensoria. A assistência judiciária é o patrocínio gratuito em juízo, regime anterior à Constituição de 1988, e a gratuidade da justiça é a isenção de custas, despesas e honorários concedida pelo juiz."
+  ],
+  [
+   "Quem ganha a gratuidade da justiça precisa ser atendido pela Defensoria?",
+   "Não. O texto explica que um não gera o outro automaticamente: o defensor pode pedir a gratuidade, mas quem a concede é o juiz, e ela pode ser deferida a quem tem advogado particular. Cada caso depende dos fatos apresentados ao juiz."
+  ]
+ ],
+ "066-cap11-visao-geral-as-quatro-frentes-de-atu": [
+  [
+   "Em quais frentes a Defensoria Pública atua?",
+   "O post organiza a atuação em quatro frentes: individual judicial, coletiva, atípica (ou institucional) e extrajudicial e preventiva. Essa divisão ajuda a estudar as funções da Defensoria sem se perder em dispositivos."
+  ],
+  [
+   "A Defensoria só atua em favor de quem comprova renda baixa?",
+   "Nem sempre. O post indica que a atuação atípica reúne funções que não dependem da renda do assistido, como a curadoria especial e a intervenção como custos vulnerabilis. Já a atuação extrajudicial inclui orientação jurídica, educação em direitos, mediação e conciliação."
+  ]
+ ],
+ "067-cap11-a-defensoria-no-cpc-arts-185-a-187": [
+  [
+   "O que o CPC diz sobre o prazo da Defensoria Pública?",
+   "O art. 186 dá prazo em dobro para todas as manifestações processuais, contado a partir da intimação pessoal do defensor. O benefício é da instituição e não depende de a parte representada ser pobre naquele processo específico."
+  ],
+  [
+   "O que significa a Defensoria atuar de forma integral e gratuita, em todos os graus?",
+   "Segundo o art. 185, ela atua em primeira instância, nos tribunais de segunda instância e nos tribunais superiores. A forma integral implica atuação em todas as fases e instâncias, e a gratuita implica ausência de custo ao assistido."
+  ]
+ ],
+ "068-cap11-tutela-coletiva": [
+  [
+   "A Defensoria Pública pode propor ação civil pública?",
+   "Sim. A Lei 11.448/2007 incluiu a Defensoria entre os legitimados da Lei da Ação Civil Pública, e o STF, na ADI 3943, julgou improcedente a ação que questionava essa inclusão. O Tema 607 fixou a legitimidade para tutela de direitos difusos ou coletivos de que sejam titulares, em tese, pessoas necessitadas."
+  ],
+  [
+   "É preciso provar a pobreza de cada pessoa do grupo para a Defensoria propor ação coletiva?",
+   "Segundo a leitura prevalecente, não. Basta que o grupo, pela natureza do direito, possa incluir necessitados, mas a Defensoria não é legitimada universal e a legitimidade se liga ao benefício potencial a grupo hipossuficiente."
+  ]
+ ],
+ "069-cap11-curadoria-especial-cpc-art-72": [
+  [
+   "Em quais situações o juiz nomeia curador especial?",
+   "Segundo o art. 72 do CPC, nomeia-se curador especial ao incapaz sem representante legal ou cujos interesses colidam com os do representante, e ao réu preso revel e ao réu revel citado por edital ou com hora certa. Nesses últimos casos, a curadoria dura até a constituição de advogado, e a curatela é exercida pela Defensoria Pública."
+  ],
+  [
+   "A pessoa precisa ser pobre para ter curador especial?",
+   "Não. O art. 72 não condiciona a nomeação à hipossuficiência econômica, por isso a curadoria é exemplo de função atípica da Defensoria, exercida por força de lei. A finalidade é impedir condenação sem defesa técnica quando a parte não teve chance real de se defender."
+  ]
+ ],
+ "070-cap11-custos-vulnerabilis": [
+  [
+   "O que significa custos vulnerabilis?",
+   "É a expressão doutrinária para a intervenção da Defensoria em processo alheio, para zelar pelos interesses de grupos vulneráveis que possam ser afetados pela decisão, sem representar uma das partes. O nome foi formado por analogia com o custos legis do Ministério Público."
+  ],
+  [
+   "Existe uma lei que preveja expressamente o custos vulnerabilis?",
+   "O texto afirma que nenhum dispositivo legal define a figura e que o CPC não a prevê com esse nome. A base invocada é o art. 134 da Constituição e as funções do art. 4º da LC 80, e o STJ admitiu a intervenção em 2019."
+  ]
+ ],
+ "071-cap11-prerrogativas-dos-defensores": [
+  [
+   "Quais são algumas prerrogativas dos defensores públicos?",
+   "Entre elas estão a intimação pessoal e os prazos em dobro, a vista pessoal dos processos fora dos cartórios, o livre ingresso em estabelecimentos policiais, prisionais e de internação sem agendamento prévio e o poder de requisição a autoridades públicas de documentos, perícias e informações."
+  ],
+  [
+   "O defensor público pode receber honorários ou advogar fora da instituição?",
+   "Não. O post lista entre as vedações exercer advocacia fora das atribuições institucionais e receber honorários, percentagens ou custas em razão de suas atribuições."
+  ]
+ ],
+ "072-cap11-atuacao-extrajudicial": [
+  [
+   "A Defensoria Pública deve priorizar a solução consensual dos conflitos?",
+   "Sim. A LC 80, no art. 4º, II, manda a Defensoria promover prioritariamente a solução extrajudicial dos litígios, por mediação, conciliação, arbitragem e outras técnicas de composição de conflitos."
+  ],
+  [
+   "Qual é a diferença entre conciliador e mediador?",
+   "O conciliador atua preferencialmente quando não há vínculo anterior entre as partes e pode sugerir soluções. O mediador atua quando há vínculo anterior e ajuda as partes a identificarem, por si mesmas, soluções consensuais."
+  ]
+ ],
+ "073-cap11-atuacao-criminal-e-em-estabeleciment": [
+  [
+   "Que funções a Defensoria exerce na área criminal?",
+   "Entre elas estão acompanhar o inquérito policial, patrocinar ação penal privada e subsidiária da pública e atuar em estabelecimentos policiais, penitenciários e de internação de adolescentes. Também atua nos Juizados Especiais e protege vítimas de tortura e abusos."
+  ],
+  [
+   "Um acusado pode ser processado sem defensor?",
+   "Segundo o CPP, nenhum acusado, ainda que ausente ou foragido, será processado ou julgado sem defensor, e o juiz nomeia defensor a quem não tiver. A Súmula 523 do STF diz que a falta de defesa gera nulidade absoluta, enquanto a deficiência só anula o processo se houver prova de prejuízo."
+  ]
+ ],
+ "074-cap11-quando-a-defensoria-atua-e-quando-re": [
+  [
+   "Quem define os critérios de renda para a Defensoria atender uma pessoa?",
+   "Os critérios concretos de renda e patrimônio são fixados por resolução do Conselho Superior de cada Defensoria. Por isso cada Defensoria da União, dos Estados e do DF tem regra própria."
+  ],
+  [
+   "O que acontece se a Defensoria recusar o atendimento?",
+   "A LC 80 assegura ao assistido o direito à revisão da recusa, e o piso legal em todas as Defensorias é a revisão da recusa e a decisão final do Defensor Público-Geral. Os prazos e demais regras variam conforme a resolução de cada Defensoria, e cada caso depende dos fatos."
+  ]
+ ],
+ "075-cap12-o-conceito-de-necessitado": [
+  [
+   "Quem alega não ter recursos precisa provar isso para obter a gratuidade da justiça?",
+   "A pessoa natural tem a seu favor a presunção de veracidade da alegação, e o juiz só pode indeferir se houver elementos nos autos que evidenciem a falta dos requisitos, devendo antes pedir que a parte comprove. A pessoa jurídica deve provar a insuficiência de recursos."
+  ],
+  [
+   "Só a Defensoria pode pedir a gratuidade da justiça?",
+   "Não, o texto diz que a gratuidade pode ser pedida por qualquer advogado, e não só pela Defensoria. Ela dispensa, por exemplo, custas, honorários periciais e outras despesas do processo."
+  ]
+ ],
+ "076-cap12-especies-de-vulnerabilidade": [
+  [
+   "A Defensoria só atende pessoas de baixa renda?",
+   "O post mostra que a vulnerabilidade pode ser econômica, organizacional, jurídica ou social. A corrente ampliativa, que prevalece nas provas de Defensoria e nos tribunais superiores, sobretudo na tutela coletiva e nas funções atípicas, admite essas várias formas, mas há também uma corrente restritiva que a limita aos necessitados econômicos."
+  ],
+  [
+   "O que é vulnerabilidade jurídica ou processual?",
+   "É a impossibilidade de defesa efetiva por circunstância do processo. Os exemplos citados são o réu revel citado por edital ou hora certa, o réu preso revel e o acusado sem advogado."
+  ]
+ ],
+ "077-cap12-as-grandes-decisoes-do-stf-sobre-a-d": [
+  [
+   "O STF aceitou que a Defensoria proponha ação civil pública?",
+   "Sim. Na ADI 3943, julgada em 7 de maio de 2015, o Plenário julgou improcedente a ação da CONAMP, entendendo que não há norma que torne o MP exclusivo na ação civil pública. O Tema 607 reafirmou essa legitimidade em novembro de 2015."
+  ],
+  [
+   "O Defensor Público precisa se inscrever na OAB?",
+   "Não. No julgamento conjunto da ADI 4636 e do RE 1.240.999 (Tema 1.074), o STF, por maioria, afastou a exigência de inscrição na OAB como condição para a capacidade postulatória do integrante da Defensoria."
+  ]
+ ],
+ "078-cap12-honorarios-da-defensoria-contra-o-en": [
+  [
+   "A Defensoria Pública tem direito a honorários quando vence uma ação contra o ente público a que pertence?",
+   "Sim. No Tema 1.002, o STF fixou que são devidos honorários sucumbenciais à Defensoria quando representa parte vencedora em demanda contra qualquer ente público, inclusive aquele que integra. Os valores devem ir exclusivamente ao aparelhamento das Defensorias, sem rateio entre os membros."
+  ],
+  [
+   "O que aconteceu com a Súmula 421 do STJ?",
+   "Ela dizia que não eram devidos honorários à Defensoria contra o ente público ao qual pertence, mas foi cancelada pela Corte Especial do STJ em 17/4/2024. O STF também modulou a tese para não alcançar decisões já transitadas em julgado nem processos com a questão preclusa."
+  ]
+ ],
+ "079-cap12-custos-vulnerabilis-na-jurisprudenci": [
+  [
+   "O que é a atuação da Defensoria como custos vulnerabilis?",
+   "É a intervenção da Defensoria em processos que formam precedente com repercussão em direitos de grupos vulneráveis, admitida pelo STJ no EDcl no REsp 1.712.163/SP. O post destaca que ela tem natureza distinta do amicus curiae e que a legitimação é privativa da Defensoria."
+  ],
+  [
+   "Existe norma que defina os poderes do custos vulnerabilis no processo?",
+   "Não. O post afirma que não há norma que defina seus poderes processuais, como prazos, recursos e ônus, de modo que a intervenção é admitida pela jurisprudência, mas o regime processual ainda é construído caso a caso."
+  ]
+ ],
+ "080-cap13-mapa-das-areas-e-area-criminal": [
+  [
+   "Em quais áreas a Defensoria Pública atua?",
+   "O texto organiza a atuação em áreas como a criminal, a infracional de adolescentes, a cível individual e coletiva e a de grupos vulneráveis. Há também atuações atípicas, como a curadoria especial, e atuações extrajudiciais, como a mediação e a educação em direitos."
+  ],
+  [
+   "O que a Defensoria faz quando alguém é preso em flagrante e não tem advogado?",
+   "A LC 80 prevê o acompanhamento do inquérito policial, com comunicação imediata da prisão em flagrante quando o preso não constituir advogado. O CPP determina o envio da cópia integral do auto à Defensoria em até 24 horas nessa situação."
+  ]
+ ],
+ "081-cap13-execucao-penal": [
+  [
+   "Qual é o papel da Defensoria na execução penal?",
+   "Segundo a Lei de Execução Penal, a Defensoria é órgão da execução penal e vela pela regular execução da pena e da medida de segurança, atuando na defesa dos necessitados de forma individual e coletiva. Ela pode, por exemplo, requerer progressão de regime e livramento condicional e visitar os estabelecimentos penais."
+  ],
+  [
+   "Quem tem direito à assistência jurídica gratuita na execução penal?",
+   "A assistência jurídica é destinada aos presos e aos internados sem recursos financeiros para constituir advogado (art. 15 da LEP). As Unidades da Federação devem ter serviços de assistência jurídica integral e gratuita pela Defensoria Pública, dentro e fora dos estabelecimentos penais."
+  ]
+ ],
+ "082-cap13-violencia-domestica-e-familiar-contr": [
+  [
+   "A mulher em situação de violência doméstica precisa estar acompanhada de advogado?",
+   "Sim. O art. 27 da Lei Maria da Penha diz que, em todos os atos processuais, cíveis e criminais, ela deve estar acompanhada de advogado, ressalvado o previsto no art. 19. O art. 28 garante o acesso à Defensoria Pública ou à assistência judiciária gratuita, com atendimento específico e humanizado."
+  ],
+  [
+   "A Defensoria pode atender a vítima e o agressor?",
+   "Pode ser acionada por ambos, mas a LC 80 manda atuar com defensores distintos quando houver interesses antagônicos. Na prática, os núcleos especializados atendem a vítima, e o agressor é atendido por outro defensor, em unidade diferente."
+  ]
+ ],
+ "083-cap13-familia-e-sucessoes-e-consumidor": [
+  [
+   "Em quais temas de família a Defensoria costuma atuar?",
+   "Os temas mais frequentes são alimentos, guarda, convivência, divórcio, reconhecimento e dissolução de união estável, investigação de paternidade e inventários simples. O art. 4º, II, da LC 80 manda priorizar a mediação e a conciliação."
+  ],
+  [
+   "A Defensoria pode atuar em questões de consumo?",
+   "Sim. O art. 4º, VIII, da LC 80 lhe atribui a defesa dos interesses individuais e coletivos do consumidor, como superendividamento, negativação indevida e cobranças abusivas. No plano coletivo, pode propor ações civis públicas contra cláusulas abusivas e aumentos ilegais de mensalidade, e cada caso depende dos fatos."
+  ]
+ ],
+ "084-cap13-saude-e-moradia-e-conflitos-fundiari": [
+  [
+   "A Defensoria pode atuar em questões de saúde contra o próprio ente que a mantém?",
+   "Sim. A LC 80, art. 4º, § 2º, autoriza a atuação contra pessoas jurídicas de direito público, inclusive o ente federativo a que a Defensoria está vinculada. O post trata saúde como área de grande demanda individual, como medicamentos e cirurgias, e coletiva, como falta de leitos e filas."
+  ],
+  [
+   "Como a Defensoria participa dos conflitos coletivos pela posse de moradia?",
+   "O CPC prevê a intimação da Defensoria em ação possessória contra grande número de pessoas hipossuficientes e, nos litígios coletivos, audiência de mediação antes da liminar quando o esbulho ocorreu há mais de ano e dia. A Defensoria também é intimada se houver parte beneficiária de gratuidade."
+  ]
+ ],
+ "085-cap13-infancia-juventude-idosos-e-pessoas": [
+  [
+   "Que tipos de casos a Defensoria atende na área de infância, idosos e pessoas com deficiência?",
+   "Para crianças e adolescentes, o texto cita acolhimento institucional, adoção, alimentos, saúde e vagas em creche. Para idosos, cita saúde, planos de saúde e curatela, e para pessoas com deficiência, acessibilidade, benefícios assistenciais e educação inclusiva."
+  ],
+  [
+   "O que acontece se o defensor entender que não há caso para atuar?",
+   "Ele comunica o Defensor Público-Geral, que decide, e o assistido tem direito à revisão da recusa. O assistido também tem direito ao defensor natural, definido previamente por critérios de atribuição."
+  ]
+ ],
+ "086-cap14-advocacia-geral-da-uniao-cf-art-131": [
+  [
+   "O que faz a Advocacia-Geral da União?",
+   "Segundo o art. 131 da Constituição, a AGU representa a União, judicial e extrajudicialmente, e exerce a consultoria e o assessoramento jurídico do Poder Executivo. Antes de 1988, a União era representada em juízo pelo Ministério Público Federal."
+  ],
+  [
+   "Como é escolhido o Advogado-Geral da União?",
+   "O chefe da AGU é de livre nomeação pelo Presidente da República, dentre cidadãos maiores de trinta e cinco anos, de notável saber jurídico e reputação ilibada. O ingresso nas classes iniciais das carreiras da instituição se dá por concurso público de provas e títulos."
+  ]
+ ],
+ "087-cap14-procuradorias-dos-estados-e-do-distr": [
+  [
+   "O que o art. 132 da Constituição estabelece para os procuradores dos Estados e do DF?",
+   "Eles se organizam em carreira, com ingresso por concurso público de provas e títulos e participação da OAB em todas as fases. Exercem a representação judicial e a consultoria jurídica das respectivas unidades federadas e têm estabilidade após três anos de efetivo exercício, mediante avaliação de desempenho."
+  ],
+  [
+   "Os Municípios são obrigados a ter procuradoria?",
+   "Não. A Constituição não impõe a criação de procuradorias municipais, que são uma opção do Município."
+  ]
+ ],
+ "088-cap14-advocacia-publica-no-cpc-arts-75-e-1": [
+  [
+   "Quem representa a União, os Estados e os Municípios em juízo, segundo o CPC?",
+   "Conforme o art. 75, a União é representada pela Advocacia-Geral da União, o Estado e o Distrito Federal por seus procuradores, e o Município por seu prefeito ou procurador. Autarquias e fundações de direito público são representadas por quem a lei do ente designar."
+  ],
+  [
+   "A Advocacia Pública tem prazo em dobro nos processos?",
+   "Sim. O art. 183 do CPC dá à União, aos Estados, ao Distrito Federal, aos Municípios e às suas autarquias e fundações de direito público prazo em dobro, contado a partir da intimação pessoal. O benefício não se aplica quando a lei estabelece prazo próprio para o ente público."
+  ]
+ ],
+ "089-cap14-honorarios-de-sucumbencia-dos-advoga": [
+  [
+   "Advogados públicos podem receber honorários de sucumbência?",
+   "Sim. O CPC, art. 85, § 19, prevê que os advogados públicos percebem honorários de sucumbência, nos termos da lei, e o STF julgou isso constitucional na ADI 6053. A condição é respeitar o teto do art. 37, XI, da Constituição."
+  ],
+  [
+   "Os honorários de sucumbência dos advogados públicos federais entram no subsídio?",
+   "Segundo a Lei 13.327/2016, lida no post, os honorários pertencem originariamente aos ocupantes dos cargos e não integram o subsídio nem servem de base de cálculo para vantagens. Também não compõem a base da contribuição previdenciária, e o rateio considera o tempo de efetivo exercício ou de aposentadoria."
+  ]
+ ],
+ "090-cap14-a-defensoria-contra-o-ente-publico-e": [
+  [
+   "A Defensoria Pública pode entrar com ação contra o Estado ou outro ente público?",
+   "Sim, a LC 80, no art. 4º, § 2º, autoriza a Defensoria a demandar contra pessoas jurídicas de direito público. Tanto o ente público quanto a Defensoria têm prazo em dobro, nos termos do CPC."
+  ],
+  [
+   "A Defensoria pode receber honorários quando vence uma ação contra o ente que a mantém?",
+   "Sim, após o Tema 1.002 do STF, que reconheceu honorários à Defensoria também contra o ente que a integra, a Súmula 421 do STJ foi cancelada em 17/4/2024. Os valores se destinam ao aparelhamento da instituição, sem rateio."
+  ]
+ ],
+ "091-cap14-a-advocacia-na-constituicao-e-no-est": [
+  [
+   "O que a Constituição diz sobre o advogado?",
+   "O art. 133 afirma que o advogado é indispensável à administração da justiça, sendo inviolável por seus atos e manifestações no exercício da profissão, nos limites da lei."
+  ],
+  [
+   "O advogado público também se sujeita ao Estatuto da Advocacia?",
+   "Sim. O post informa que os integrantes da AGU, da Procuradoria da Fazenda Nacional, da Defensoria Pública e das procuradorias jurídicas dos Estados, dos Municípios e de entidades da administração indireta também se sujeitam ao Estatuto, de modo que o advogado público tem dois regimes: o da carreira e o do Estatuto da OAB."
+  ]
+ ],
+ "092-cap15-panorama-da-lei-8-906-1994-e-das-alt": [
+  [
+   "Como o Estatuto da Advocacia está organizado?",
+   "Em quatro títulos: a advocacia (arts. 1º a 43), a OAB (arts. 44 a 67), o processo na OAB (arts. 68 a 77) e as disposições gerais e transitórias (arts. 78 a 87)."
+  ],
+  [
+   "O Estatuto da Advocacia já foi alterado?",
+   "Sim. O post traz uma cronologia de mudanças, como a Lei 13.247/2016, que permitiu a sociedade unipessoal de advocacia, e a Lei 14.365/2022. Em 2026 constam a Lei 15.472, sobre a natureza alimentar e o privilégio dos honorários, e a Lei 15.511, sobre diretorias da OAB."
+  ]
+ ],
+ "093-cap15-atividades-privativas-e-natureza-da": [
+  [
+   "Quais são as atividades privativas da advocacia?",
+   "Segundo o art. 1º do Estatuto, são a postulação a órgão do Poder Judiciário e aos juizados especiais e as atividades de consultoria, assessoria e direção jurídicas. A impetração de habeas corpus não se inclui nessa privatividade."
+  ],
+  [
+   "O que acontece com atos privativos de advogado praticados por quem não está inscrito na OAB?",
+   "De acordo com o art. 4º, esses atos são nulos, sem prejuízo das sanções civis, penais e administrativas. Também são nulos os atos praticados por advogado impedido, suspenso ou licenciado."
+  ]
+ ],
+ "094-cap15-prerrogativas-e-direitos-do-advogado": [
+  [
+   "Existe hierarquia entre advogados, juízes e membros do Ministério Público?",
+   "Não. O art. 6º do Estatuto estabelece que não há hierarquia nem subordinação entre eles, e que todos devem tratar-se com consideração e respeito recíprocos. Nas audiências de instrução, os advogados ficam no mesmo plano e em posição equidistante do magistrado."
+  ],
+  [
+   "Quais são alguns direitos do advogado previstos no art. 7º?",
+   "O post cita, entre outros, a inviolabilidade do escritório e das comunicações, a comunicação pessoal e reservada com clientes presos, o exame de autos de processos e investigações e a sustentação oral. Há também o direito de recusar-se a depor sobre fato relacionado a cliente ou sobre sigilo profissional."
+  ]
+ ],
+ "095-cap15-inscricao-exame-de-ordem-estagio-e-l": [
+  [
+   "Quais são os requisitos para se inscrever como advogado na OAB?",
+   "O art. 8º exige, entre outros, capacidade civil, diploma de Direito de instituição oficialmente autorizada, aprovação no Exame de Ordem, idoneidade moral e compromisso perante o Conselho. Também é exigido não exercer atividade incompatível com a advocacia."
+  ],
+  [
+   "O Exame de Ordem é constitucional?",
+   "O STF, no RE 603.583, julgado em 26/10/2011, por unanimidade, considerou constitucional o Exame de Ordem como condição para o exercício da advocacia. A Corte entendeu que a Constituição remete à lei a fixação das qualificações profissionais."
+  ]
+ ],
+ "096-cap15-sociedade-de-advogados-associacao-e": [
+  [
+   "Como uma sociedade de advogados adquire personalidade jurídica?",
+   "A personalidade jurídica decorre do registro aprovado pelo Conselho Seccional da OAB, e não do registro civil comum ou da junta comercial. Podem ser constituídas sociedades simples de advocacia ou sociedades unipessoais de advocacia."
+  ],
+  [
+   "Os sócios respondem pelos danos causados aos clientes?",
+   "Sim. Segundo o art. 17, o sócio e o titular da sociedade individual respondem subsidiária e ilimitadamente pelos danos causados aos clientes por ação ou omissão no exercício da advocacia, sem prejuízo da responsabilidade disciplinar."
+  ]
+ ],
+ "097-cap15-honorarios-arts-22-a-26": [
+  [
+   "Quais são os tipos de honorários advocatícios?",
+   "Os convencionados, fixados em contrato, os arbitrados, fixados pelo juiz na falta de contrato, e os de sucumbência, fixados na decisão judicial pela derrota da parte contrária."
+  ],
+  [
+   "De quem são os honorários de sucumbência incluídos na condenação?",
+   "Segundo o art. 23 do Estatuto, pertencem ao advogado, que tem direito autônomo de executar a sentença nessa parte. O art. 24 também prevê que é nula a cláusula que retire do advogado a sucumbência."
+  ]
+ ],
+ "098-cap15-incompatibilidades-e-impedimentos-ar": [
+  [
+   "Qual a diferença entre incompatibilidade e impedimento na advocacia?",
+   "A incompatibilidade determina a proibição total do exercício da advocacia, e o impedimento, a proibição parcial. A incompatibilidade permanece mesmo que o ocupante se licencie."
+  ],
+  [
+   "Quem está impedido de advogar contra a Fazenda Pública?",
+   "Segundo o art. 30, estão impedidos os servidores da administração direta, indireta e fundacional contra a Fazenda Pública que os remunere ou à qual seja vinculada a entidade empregadora. Também estão impedidos os membros do Poder Legislativo contra ou a favor de pessoas jurídicas de direito público e entidades a elas ligadas."
+  ]
+ ],
+ "099-cap15-etica-e-infracoes-disciplinares-arts": [
+  [
+   "O advogado responde por seus atos no exercício da profissão?",
+   "Sim. O art. 32 diz que o advogado é responsável pelos atos praticados com dolo ou culpa e, em caso de lide temerária, responde solidariamente com o cliente se estiver coligado com ele para lesar a parte contrária, o que é apurado em ação própria. Cada caso depende dos fatos."
+  ],
+  [
+   "Como estudar as infrações disciplinares do art. 34 do Estatuto da Advocacia?",
+   "O post sugere agrupar as infrações pelo tipo de conduta, como exercício irregular e captação, falsidade e desonestidade, e sigilo e lealdade ao cliente. O art. 34 tem 30 incisos, e o Código de Ética e Disciplina vigente foi aprovado pela Resolução CFOAB 02/2015."
+  ]
+ ],
+ "100-cap15-a-oab-natureza-orgaos-e-eleicoes-art": [
+  [
+   "A OAB é uma autarquia comum ligada ao governo?",
+   "Não. O art. 44, § 1º, diz que a OAB não mantém vínculo funcional ou hierárquico com órgãos da Administração Pública, e o STF, na ADI 3026, a tratou como entidade independente e sui generis. Por isso se fala em \"serviço público independente\"."
+  ],
+  [
+   "Quais são os órgãos da OAB?",
+   "Conforme o art. 45, são o Conselho Federal, os Conselhos Seccionais, as Subseções e as Caixas de Assistência dos Advogados. Todos têm personalidade jurídica própria."
+  ]
+ ],
+ "101-cap15-processo-disciplinar-na-oab-arts-68": [
+  [
+   "Qual é o prazo para manifestações e recursos no processo disciplinar da OAB?",
+   "O prazo é de quinze dias para manifestações e recursos (art. 69). Nas comunicações pessoais ou reservadas, o prazo começa no primeiro dia útil após a juntada do aviso de recebimento."
+  ],
+  [
+   "Quem julga o processo disciplinar na OAB e ele é público?",
+   "A competência é exclusiva do Conselho Seccional em cujo território ocorreu a infração, e o Tribunal de Ética e Disciplina julga. O processo é instaurado de ofício ou mediante representação e corre em sigilo até o término."
+  ]
+ ],
+ "102-cap15-disposicoes-finais-arts-78-a-87": [
+  [
+   "Quem edita o Regulamento Geral do Estatuto da Advocacia?",
+   "O Conselho Federal da OAB, por deliberação de pelo menos dois terços das delegações, conforme o art. 78."
+  ],
+  [
+   "Qual é o regime dos servidores da OAB?",
+   "Os servidores da OAB seguem o regime trabalhista, de acordo com o art. 79. O art. 80 prevê ainda conferências dos Conselhos a cada três anos, fora do ano eleitoral."
+  ]
+ ],
+ "103-cap16-a-funcao-e-o-seu-fundamento-constitu": [
+  [
+   "Quais são as duas faces da advocacia pública?",
+   "O contencioso, em que o advogado público atua em nome do ente como parte em ações e recursos, e o consultivo, em que examina minutas de atos, contratos e editais e orienta o gestor antes da decisão. A consultoria é preventiva, e o contencioso é reativo."
+  ],
+  [
+   "Por que se diz que a advocacia pública é função de Estado e não de governo?",
+   "Porque o interesse defendido é o do ente, e não o do ocupante do cargo. Na prática, o advogado público deve dizer ao gestor que um ato é ilegal, o ingresso é por concurso e o parecer em regra orienta, mas a decisão é do administrador."
+  ]
+ ],
+ "104-cap16-a-agu-na-lei-complementar-no-73-1993": [
+  [
+   "Como a AGU é organizada pela LC 73/1993?",
+   "A AGU se divide em órgãos de direção superior, órgãos de execução e o Gabinete do Advogado-Geral. A chefia é do Advogado-Geral da União, de livre nomeação do Presidente da República, e o art. 3º o define como o mais elevado órgão de assessoramento jurídico do Poder Executivo."
+  ],
+  [
+   "Quais funções do Advogado-Geral da União costumam ser cobradas em provas?",
+   "O post destaca, entre outras, representar a União perante o STF, defender a norma impugnada nas ações diretas de inconstitucionalidade e assessorar o Presidente em assuntos jurídicos. Também cabe a ele exercer o controle interno da legalidade dos atos da Administração e fixar a interpretação a ser seguida uniformemente pela Administração Federal."
+  ]
+ ],
+ "105-cap16-pareceres-sumulas-e-orientacoes-quem": [
+  [
+   "Um parecer do Advogado-Geral da União obriga toda a Administração Federal?",
+   "Depende. Se aprovado pelo Presidente e publicado com despacho presidencial, o parecer vincula toda a Administração Federal; se aprovado mas não publicado, obriga apenas as repartições interessadas, a partir do momento em que tenham ciência."
+  ],
+  [
+   "O que é a súmula administrativa da AGU?",
+   "É um enunciado obrigatório para todos os órgãos jurídicos da Administração Federal direta e para os órgãos vinculados, publicado no Diário Oficial da União por três dias consecutivos. Ela nasce de jurisprudência reiterada dos tribunais e orienta a Administração a não litigar nem recorrer em teses em que perde repetidamente."
+  ]
+ ],
+ "106-cap16-a-representacao-do-ente-em-juizo-o-c": [
+  [
+   "Quem representa a União, os Estados e os Municípios em juízo?",
+   "Conforme o art. 75 do CPC, a União é representada pela Advocacia-Geral da União, os Estados e o Distrito Federal por seus procuradores, e o Município pelo prefeito ou pelo procurador."
+  ],
+  [
+   "O Ministério Público pode defender o Estado em juízo?",
+   "Não. O art. 129, IX, da Constituição veda ao MP a representação judicial e a consultoria jurídica de entidades públicas. Nas causas do Estado, quem o representa é o procurador do Estado: o MP defende a sociedade e a ordem jurídica, e a advocacia pública defende o ente."
+  ]
+ ],
+ "107-cap16-honorarios-de-sucumbencia-dos-advoga": [
+  [
+   "O que o CPC diz sobre honorários dos advogados públicos?",
+   "O art. 85 do CPC afirma que os honorários constituem direito do advogado e têm natureza alimentar, e que os advogados públicos perceberão honorários de sucumbência, nos termos da lei. Ou seja, o Código reconhece o direito e remete à lei de cada ente o modo de distribuição."
+  ],
+  [
+   "Como a Lei 13.327/2016 trata os honorários dos advogados públicos federais?",
+   "Ela prevê que os honorários de sucumbência pertencem originariamente aos ocupantes dos cargos da carreira, não integram o subsídio e não entram na base da contribuição previdenciária. O rateio segue critério de cota-parte, e um Conselho Curador vinculado à AGU fiscaliza a destinação dos valores."
+  ]
+ ],
+ "108-cap16-jurisprudencia-essencial": [
+  [
+   "Qual é o entendimento do STF sobre honorários da Defensoria contra o ente que ela integra?",
+   "No Tema 1002, o Plenário fixou, por unanimidade, que são devidos honorários à Defensoria quando representa parte vencedora contra qualquer ente público, inclusive o que integra. A destinação é exclusiva ao aparelhamento da instituição, sem rateio entre membros."
+  ],
+  [
+   "A Defensoria pode propor ações coletivas?",
+   "Sim. O post cita a ADI 3943 (2015) e o Tema 607 como reconhecimento da legitimidade da Defensoria para ações coletivas, com pertinência temática. Essa exigência ajuda a definir a fronteira entre a defesa do ente e a defesa do necessitado."
+  ]
+ ],
+ "109-cap17-como-estudar-e-citar-jurisprudencia": [
+  [
+   "Qual é a diferença entre tema, tese e súmula?",
+   "O tema é o número que o tribunal dá à questão de repercussão geral ou de recurso repetitivo, e a tese é o enunciado que resolve o tema. A súmula é um verbete geral, e o processo-paradigma é o caso concreto, de modo que misturar os números leva a erros."
+  ],
+  [
+   "Por que é importante associar a tese jurisprudencial a um ano?",
+   "Porque os entendimentos mudam. O post cita a Súmula 421 do STJ, que existiu por mais de uma década e foi cancelada, e o Tema 184 do STF, decidido em 2015 e com embargos rejeitados em 2025."
+  ]
+ ],
+ "110-cap17-promotor-natural": [
+  [
+   "O que é o princípio do promotor natural?",
+   "É a garantia de que o acusado e a sociedade serão atendidos por um membro do Ministério Público cujo órgão de atribuição foi definido por critérios legais prévios e abstratos, e não por escolha casuística da chefia. O objetivo é evitar o acusador de exceção, designado para um caso específico."
+  ],
+  [
+   "O promotor natural impede que a chefia redistribua as atribuições dos promotores?",
+   "Não impede a redistribuição feita por ato normativo geral e abstrato, aprovado conforme a lei. O que ele veda é a designação seletiva de um membro para um caso concreto, quando isso afeta a imparcialidade e a independência funcional."
+  ]
+ ],
+ "111-cap17-conselhos-nacionais-e-autonomia-inst": [
+  [
+   "O que são o CNJ e o CNMP e quando foram criados?",
+   "São conselhos criados pela Emenda Constitucional nº 45/2004. O CNMP tem quatorze membros, é presidido pelo Procurador-Geral da República e controla a atuação administrativa e financeira do Ministério Público e o cumprimento dos deveres funcionais dos membros."
+  ],
+  [
+   "Quem julga ações contra atos do CNJ e do CNMP?",
+   "Segundo o post, em 2020 (ADI 4412) o Plenário do STF decidiu que a competência para ações ordinárias contra atos administrativos desses conselhos, no exercício de suas atribuições constitucionais, é do próprio STF. O post ressalta que decisões posteriores leem o tema de forma mais restritiva, e que cada caso depende dos fatos."
+  ]
+ ],
+ "112-cap17-defensoria-publica-e-legitimidade-pa": [
+  [
+   "A Defensoria Pública pode propor ação civil pública?",
+   "Sim. Na ADI 3943, em 7 de maio de 2015, o STF julgou constitucional, por unanimidade, a legitimidade da Defensoria para propor ação civil pública. A Constituição não reserva ao MP a exclusividade das ações coletivas."
+  ],
+  [
+   "Todos os beneficiários da ação coletiva da Defensoria precisam ser pobres?",
+   "Não. A jurisprudência aceita que haja pessoas economicamente necessitadas entre os possíveis beneficiários, sem exigir prova prévia da pobreza do público. Exige-se, porém, pertinência temática, isto é, relação com a missão de proteger os necessitados."
+  ]
+ ],
+ "113-cap17-honorarios-da-defensoria-e-a-sumula": [
+  [
+   "A Súmula 421 do STJ ainda vale?",
+   "Não. A Corte Especial do STJ a cancelou em 17 de abril de 2024, em alinhamento ao Tema 1002 do STF. Ela dizia que não eram devidos honorários à Defensoria quando atuava contra a pessoa jurídica de direito público à qual pertence."
+  ],
+  [
+   "Os defensores públicos podem dividir entre si os honorários de sucumbência?",
+   "Não. Segundo o Tema 1002, os valores devem ser destinados exclusivamente ao aparelhamento das Defensorias, sendo vedado o rateio entre os membros."
+  ]
+ ],
+ "114-cap17-tabela-tema-tribunal-tese-uso": [
+  [
+   "O que o STF decidiu no Tema 184 sobre investigação feita pelo Ministério Público?",
+   "O STF decidiu que o MP pode investigar crimes por autoridade própria, em prazo razoável, com respeito aos direitos do investigado, à reserva de jurisdição e às prerrogativas dos advogados. Os atos devem ser documentados e controlados pelo Judiciário, e o julgamento foi em 14/05/2015."
+  ],
+  [
+   "A Defensoria Pública pode propor ação civil pública?",
+   "Sim. Segundo a tabela do post, a ADI 3943 reconheceu que a Defensoria tem legitimidade para ação civil pública e que não há exclusividade do MP. O Tema 607 acrescenta que, para direitos difusos ou coletivos de necessitados, deve haver pertinência temática."
+  ]
+ ]
+}
