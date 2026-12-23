@@ -6517,7 +6517,7 @@ ${gaArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // mesmo das séries anteriores, todo sob .cap.
   const CL_DIR = path.join(__dirname, 'content', 'direito-civil');
   const CL_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-direito-civil';
-  const CL_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-direito-civil';
+  const CL_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?categoria=direito&utm_source=villelastay&utm_medium=blog-direito-civil';
   const clDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
@@ -6783,7 +6783,7 @@ ${clArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // mesmo das séries anteriores, todo sob .cap.
   const PC_DIR = path.join(__dirname, 'content', 'direito-processual-civil');
   const PC_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-direito-processual-civil';
-  const PC_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-direito-processual-civil';
+  const PC_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?categoria=direito&utm_source=villelastay&utm_medium=blog-direito-processual-civil';
   const pcDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
@@ -7049,7 +7049,7 @@ ${pcArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // mesmo das séries anteriores, todo sob .cap.
   const CN_DIR = path.join(__dirname, 'content', 'direito-constitucional');
   const CN_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-direito-constitucional';
-  const CN_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-direito-constitucional';
+  const CN_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?categoria=direito&utm_source=villelastay&utm_medium=blog-direito-constitucional';
   const cnDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
@@ -7315,7 +7315,7 @@ ${cnArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // mesmo das séries anteriores, todo sob .cap.
   const DV_DIR = path.join(__dirname, 'content', 'direito-administrativo');
   const DV_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-direito-administrativo';
-  const DV_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-direito-administrativo';
+  const DV_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?categoria=direito&utm_source=villelastay&utm_medium=blog-direito-administrativo';
   const dvDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
@@ -7581,7 +7581,7 @@ ${dvArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // mesmo das séries anteriores, todo sob .cap.
   const CR_DIR = path.join(__dirname, 'content', 'direito-penal');
   const CR_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-direito-penal';
-  const CR_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-direito-penal';
+  const CR_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?categoria=direito&utm_source=villelastay&utm_medium=blog-direito-penal';
   const crDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
@@ -7847,7 +7847,7 @@ ${crArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // mesmo das séries anteriores, todo sob .cap.
   const EP_DIR = path.join(__dirname, 'content', 'direito-empresarial');
   const EP_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-direito-empresarial';
-  const EP_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-direito-empresarial';
+  const EP_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?categoria=direito&utm_source=villelastay&utm_medium=blog-direito-empresarial';
   const epDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
@@ -8113,7 +8113,7 @@ ${epArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // mesmo das séries anteriores, todo sob .cap.
   const TR_DIR = path.join(__dirname, 'content', 'direito-do-trabalho');
   const TR_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-direito-do-trabalho';
-  const TR_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-direito-do-trabalho';
+  const TR_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?categoria=direito&utm_source=villelastay&utm_medium=blog-direito-do-trabalho';
   const trDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
@@ -8379,7 +8379,7 @@ ${trArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // mesmo das séries anteriores, todo sob .cap.
   const PP_DIR = path.join(__dirname, 'content', 'direito-processual-penal');
   const PP_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-direito-processual-penal';
-  const PP_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-direito-processual-penal';
+  const PP_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?categoria=direito&utm_source=villelastay&utm_medium=blog-direito-processual-penal';
   const ppDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
@@ -8645,7 +8645,7 @@ ${ppArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // mesmo das séries anteriores, todo sob .cap.
   const DF_DIR = path.join(__dirname, 'content', 'direito-financeiro');
   const DF_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-direito-financeiro';
-  const DF_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-direito-financeiro';
+  const DF_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?categoria=direito&utm_source=villelastay&utm_medium=blog-direito-financeiro';
   const dfDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
@@ -8911,7 +8911,7 @@ ${dfArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // mesmo das séries anteriores, todo sob .cap.
   const CI_DIR = path.join(__dirname, 'content', 'direito-internacional');
   const CI_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-direito-internacional';
-  const CI_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-direito-internacional';
+  const CI_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?categoria=direito&utm_source=villelastay&utm_medium=blog-direito-internacional';
   const ciDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
@@ -9177,7 +9177,7 @@ ${ciArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // mesmo das séries anteriores, todo sob .cap.
   const TB_DIR = path.join(__dirname, 'content', 'direito-tributario');
   const TB_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-direito-tributario';
-  const TB_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-direito-tributario';
+  const TB_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?categoria=direito&utm_source=villelastay&utm_medium=blog-direito-tributario';
   const tbDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
@@ -9443,7 +9443,7 @@ ${tbArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // mesmo das séries anteriores, todo sob .cap.
   const AM_DIR = path.join(__dirname, 'content', 'direito-ambiental');
   const AM_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-direito-ambiental';
-  const AM_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-direito-ambiental';
+  const AM_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?categoria=direito&utm_source=villelastay&utm_medium=blog-direito-ambiental';
   const amDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
@@ -9709,7 +9709,7 @@ ${amArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // mesmo das séries anteriores, todo sob .cap.
   const PM_DIR = path.join(__dirname, 'content', 'direito-penal-militar');
   const PM_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-direito-penal-militar';
-  const PM_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-direito-penal-militar';
+  const PM_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?categoria=direito&utm_source=villelastay&utm_medium=blog-direito-penal-militar';
   const pmDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
@@ -9975,7 +9975,7 @@ ${pmArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // mesmo das séries anteriores, todo sob .cap.
   const PV_DIR = path.join(__dirname, 'content', 'direito-previdenciario');
   const PV_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-direito-previdenciario';
-  const PV_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-direito-previdenciario';
+  const PV_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?categoria=direito&utm_source=villelastay&utm_medium=blog-direito-previdenciario';
   const pvDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
@@ -10241,7 +10241,7 @@ ${pvArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // mesmo das séries anteriores, todo sob .cap.
   const PT_DIR = path.join(__dirname, 'content', 'direito-processual-trabalho');
   const PT_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-direito-processual-trabalho';
-  const PT_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-direito-processual-trabalho';
+  const PT_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?categoria=direito&utm_source=villelastay&utm_medium=blog-direito-processual-trabalho';
   const ptDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
@@ -10507,7 +10507,7 @@ ${ptArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // mesmo das séries anteriores, todo sob .cap.
   const DD_DIR = path.join(__dirname, 'content', 'direito-digital');
   const DD_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-direito-digital';
-  const DD_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-direito-digital';
+  const DD_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?categoria=direito&utm_source=villelastay&utm_medium=blog-direito-digital';
   const ddDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
@@ -10773,7 +10773,7 @@ ${ddArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // mesmo das séries anteriores, todo sob .cap.
   const SA_DIR = path.join(__dirname, 'content', 'direito-saude');
   const SA_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-direito-saude';
-  const SA_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-direito-saude';
+  const SA_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?categoria=direito&utm_source=villelastay&utm_medium=blog-direito-saude';
   const saDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
@@ -11039,7 +11039,7 @@ ${saArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // mesmo das séries anteriores, todo sob .cap.
   const CO_DIR = path.join(__dirname, 'content', 'direito-consumidor');
   const CO_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-direito-consumidor';
-  const CO_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-direito-consumidor';
+  const CO_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?categoria=direito&utm_source=villelastay&utm_medium=blog-direito-consumidor';
   const coDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
@@ -11305,7 +11305,7 @@ ${coArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // mesmo das séries anteriores, todo sob .cap.
   const UR_DIR = path.join(__dirname, 'content', 'direito-urbanistico');
   const UR_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-direito-urbanistico';
-  const UR_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-direito-urbanistico';
+  const UR_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?categoria=direito&utm_source=villelastay&utm_medium=blog-direito-urbanistico';
   const urDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
@@ -11571,7 +11571,7 @@ ${urArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // mesmo das séries anteriores, todo sob .cap.
   const FC_DIR = path.join(__dirname, 'content', 'formas-consensuais');
   const FC_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-formas-consensuais';
-  const FC_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-formas-consensuais';
+  const FC_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?categoria=direito&utm_source=villelastay&utm_medium=blog-formas-consensuais';
   const fcDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
@@ -11837,7 +11837,7 @@ ${fcArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // mesmo das séries anteriores, todo sob .cap.
   const EC_DIR = path.join(__dirname, 'content', 'eca');
   const EC_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-eca';
-  const EC_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-eca';
+  const EC_CURSO = 'https://academia.villelastay.com.br/academy/cursos/estatuto-da-crianca-e-do-adolescente-eca?utm_source=villelastay&utm_medium=blog-eca';
   const ecDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
@@ -12103,7 +12103,7 @@ ${ecArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // mesmo das séries anteriores, todo sob .cap.
   const DJ_DIR = path.join(__dirname, 'content', 'direito-institucional');
   const DJ_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-direito-institucional';
-  const DJ_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-direito-institucional';
+  const DJ_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?categoria=direito&utm_source=villelastay&utm_medium=blog-direito-institucional';
   const djDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
@@ -12369,7 +12369,7 @@ ${djArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // mesmo das séries anteriores, todo sob .cap.
   const DM_DIR = path.join(__dirname, 'content', 'direito-economico');
   const DM_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-direito-economico';
-  const DM_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-direito-economico';
+  const DM_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?categoria=direito&utm_source=villelastay&utm_medium=blog-direito-economico';
   const dmDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
@@ -12635,7 +12635,7 @@ ${dmArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // mesmo das séries anteriores, todo sob .cap.
   const DN_DIR = path.join(__dirname, 'content', 'direito-notarial-registral');
   const DN_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-direito-notarial-registral';
-  const DN_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-direito-notarial-registral';
+  const DN_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?categoria=direito&utm_source=villelastay&utm_medium=blog-direito-notarial-registral';
   const dnDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
@@ -12901,7 +12901,7 @@ ${dnArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // mesmo das séries anteriores, todo sob .cap.
   const DH_DIR = path.join(__dirname, 'content', 'direitos-humanos');
   const DH_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-direitos-humanos';
-  const DH_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-direitos-humanos';
+  const DH_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?categoria=direito&utm_source=villelastay&utm_medium=blog-direitos-humanos';
   const dhDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
@@ -13167,7 +13167,7 @@ ${dhArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // mesmo das séries anteriores, todo sob .cap.
   const DT_DIR = path.join(__dirname, 'content', 'teoria-do-direito');
   const DT_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-teoria-do-direito';
-  const DT_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-teoria-do-direito';
+  const DT_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?categoria=direito&utm_source=villelastay&utm_medium=blog-teoria-do-direito';
   const dtDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
@@ -13433,7 +13433,7 @@ ${dtArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // mesmo das séries anteriores, todo sob .cap.
   const DL_DIR = path.join(__dirname, 'content', 'direito-eleitoral');
   const DL_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-direito-eleitoral';
-  const DL_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-direito-eleitoral';
+  const DL_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?categoria=direito&utm_source=villelastay&utm_medium=blog-direito-eleitoral';
   const dlDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
@@ -13699,7 +13699,7 @@ ${dlArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // mesmo das séries anteriores, todo sob .cap.
   const DG_DIR = path.join(__dirname, 'content', 'direito-agrario');
   const DG_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-direito-agrario';
-  const DG_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-direito-agrario';
+  const DG_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?categoria=direito&utm_source=villelastay&utm_medium=blog-direito-agrario';
   const dgDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
@@ -13965,7 +13965,7 @@ ${dgArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // mesmo das séries anteriores, todo sob .cap.
   const DX_DIR = path.join(__dirname, 'content', 'direito-esportivo');
   const DX_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-direito-esportivo';
-  const DX_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-direito-esportivo';
+  const DX_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?categoria=direito&utm_source=villelastay&utm_medium=blog-direito-esportivo';
   const dxDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
@@ -14231,7 +14231,7 @@ ${dxArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // mesmo das séries anteriores, todo sob .cap.
   const DP_DIR = path.join(__dirname, 'content', 'direito-portuario');
   const DP_LIVRO = 'https://livros.villelastay.com.br/livros?utm_source=villelastay&utm_medium=blog-direito-portuario';
-  const DP_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?utm_source=villelastay&utm_medium=blog-direito-portuario';
+  const DP_CURSO = 'https://academia.villelastay.com.br/academy/marketplace?categoria=direito&utm_source=villelastay&utm_medium=blog-direito-portuario';
   const dpDestexto = s => String(s).replace(/<[^>]+>/g, '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
