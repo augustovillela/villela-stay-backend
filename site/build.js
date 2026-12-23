@@ -21034,7 +21034,7 @@ const ASSUNTOS_HUB = [
   { id: 'inteligencia-artificial', nome: t('Inteligência artificial', 'Artificial intelligence', 'Inteligencia artificial'),
     series: [capCardsHub, cjCardsHub, cgCardsHub, gaCardsHub, gkCardsHub, agCardsHub, soCardsHub],
     slugs: ['quantas-vezes-pedir-para-refazer', 'ia-nao-substitui-voce'] },
-  { id: 'casa-construcao-oficios', nome: t('Casa, construção e ofícios', 'Home, building and trades', 'Casa, construcción y oficios'),
+  { id: 'casa-construcao-oficios', nome: t('Viver de Chácara: Casa, construção e ofícios', 'Viver de Chácara: Home, building and trades', 'Viver de Chácara: Casa, construcción y oficios'),
     series: [peCardsHub, ctCardsHub, dcCardsHub, paCardsHub, htCardsHub, pnCardsHub, elCardsHub, slCardsHub, mrCardsHub, bhCardsHub, piCardsHub],
     slugs: ['containers', 'domo-geodesico'] },
   { id: 'gastronomia', nome: t('Gastronomia', 'Food', 'Gastronomía'),
@@ -21060,13 +21060,16 @@ const assuntosHub = [
 ].map(g => ({
   ...g,
   cards: [...g.series, ...g.slugs.map(s => BLOG.find(a => a.slug === s)).filter(Boolean).map(blogCardHub)].filter(Boolean),
-})).filter(g => g.cards.length);
+})).filter(g => g.cards.length)
+  // Quantos blogs (cards: séries + artigos avulsos) o assunto tem. Contado do próprio HTML dos
+  // cards, e não digitado: entra série nova e o número anda sozinho. Pedido do Augusto em 23/12/2026.
+  .map(g => ({ ...g, total: (g.cards.join('').match(/<a class="blog-card[ "]/g) || []).length }));
 const assuntosHtml = `
   <div class="blog-assuntos">
-    <nav class="blog-menu" aria-label="${t('Assuntos do blog', 'Blog topics', 'Temas del blog')}">${assuntosHub.map(g => `<a href="#${g.id}">${g.nome}</a>`).join('')}</nav>
+    <nav class="blog-menu" aria-label="${t('Assuntos do blog', 'Blog topics', 'Temas del blog')}">${assuntosHub.map(g => `<a href="#${g.id}">${g.nome} <span class="blog-menu-n">${g.total}</span></a>`).join('')}</nav>
     ${assuntosHub.map(g => `
     <section class="blog-assunto" id="${g.id}" aria-labelledby="${g.id}-titulo">
-      <h2 id="${g.id}-titulo">${g.nome}</h2>
+      <h2 id="${g.id}-titulo">${g.nome} <span class="blog-assunto-n">${g.total}</span></h2>
       <div class="blog-grade">${g.cards.join('')}</div>
     </section>`).join('')}
   </div>`;
@@ -21074,6 +21077,9 @@ const ASSUNTOS_CSS = `
 .blog-menu{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:40px}
 .blog-menu a{padding:9px 16px;border:1px solid #ddd3c0;border-radius:999px;background:#fff;color:var(--petroleo);font-weight:600;font-size:14px;text-decoration:none}
 .blog-menu a:hover{border-color:#c58a39;background:#fffdf9}
+.blog-menu-n,.blog-assunto-n{display:inline-block;min-width:1.7em;padding:1px 8px;border-radius:999px;background:#f3ecdd;color:#8a5a17;font-weight:700;text-align:center;font-variant-numeric:tabular-nums}
+.blog-menu-n{margin-left:4px;font-size:12px}
+.blog-assunto-n{margin-left:8px;font-size:.5em;vertical-align:middle;font-family:inherit}
 .blog-assunto{scroll-margin-top:calc(var(--blog-topo,190px) + 16px)}
 .blog-assunto + .blog-assunto{margin-top:56px}`;
 // O cabeçalho do site é fixo e a altura dele muda com a largura da tela (quebra em várias
