@@ -4657,6 +4657,55 @@ if (LANG === 'pt' && fs.existsSync(CAP_DIR)) {
         <span class="cap-ad-txt"><strong>Curso on-line Claude AI na Prática</strong><span>22 módulos com aula em vídeo, artigo e apresentação — do primeiro prompt ao time de agentes.</span></span>
         <span class="cap-ad-btn">Ver na Academy →</span></a>`;
 
+  // ---- cards de divulgação dos blogs de Direito (Livraria + Villela Academy) ----
+  // UM desenho para as 30 séries de Direito: capa de livro e tela de aula desenhadas em CSS (sem
+  // imagem nova), selo, benefícios em lista e botão. Pedido do Augusto em 23/12/2026: o card antigo
+  // (ícone + uma frase) era simples demais para levar o leitor à Livraria e à Academy.
+  // ⚠️ Os benefícios listados são os que o card antigo já afirmava — não acrescentar promessa aqui
+  // sem conferir o que a Livraria e a Academy entregam. `min` é a versão compacta (topo do post e
+  // entre as partes do artigo, injetada pelo CAP_JS): só selo, título e botão.
+  const direitoAnuncio = (qual, min, { livro, curso, nome }) => {
+    const itens = lista => `<span class="dir-ad-lista">${lista.map(x => `<span>${x}</span>`).join('')}</span>`;
+    return qual === 'livro'
+      ? `<a class="cap-ad cap-ad-livro dir-ad dir-ad-livro${min ? ' cap-ad-min' : ''}" href="${livro}" target="_blank" rel="noopener"><span class="dir-ad-arte" aria-hidden="true"><span class="dir-livro" lang="pt-BR"><span class="dir-livro-selo">Livraria Villela</span><span class="dir-livro-tit">${esc(nome)}</span><span class="dir-livro-autor">Augusto Villela</span></span></span><span class="dir-ad-corpo"><span class="dir-ad-selo">Livraria Villela · Livro completo</span><strong class="dir-ad-tit">${min ? `Livro ${esc(nome)}` : `${esc(nome)}: o livro inteiro`}</strong><span class="dir-ad-desc">Aqui no blog o assunto vem em partes curtas. No livro ele está completo, do primeiro ao último capítulo.</span>${itens(['Capítulos inteiros', 'Quadros-resumo', 'Casos práticos comentados', 'Flashcards'])}<span class="dir-ad-btn">${min ? 'Ver na Livraria' : 'Ver o livro na Livraria'} <span class="dir-ad-seta">→</span></span></span></a>`
+      : `<a class="cap-ad cap-ad-curso dir-ad dir-ad-curso${min ? ' cap-ad-min' : ''}" href="${curso}" target="_blank" rel="noopener"><span class="dir-ad-arte" aria-hidden="true"><span class="dir-tela"><span class="dir-tela-barra"></span></span></span><span class="dir-ad-corpo"><span class="dir-ad-selo">Villela Academy · Assinatura</span><strong class="dir-ad-tit">Villela Academy: assinantes têm tudo</strong><span class="dir-ad-desc">Quem assina estuda Direito com tudo liberado: do livro ao vídeo, das questões às funcionalidades de estudo.</span>${itens(['Livros', 'Vídeos', 'Material das aulas', 'Questões', 'Funcionalidades de estudo', 'Villela Legal'])}<span class="dir-ad-btn">${min ? 'Conhecer a Academy' : 'Conhecer o Villela Academy'} <span class="dir-ad-seta">→</span></span></span></a>`;
+  };
+  const DIREITO_AD_CSS = `
+.cap-ad.dir-ad{position:relative;align-items:stretch;gap:20px;padding:24px 24px 22px;border-radius:18px;overflow:hidden;border:1px solid rgba(224,177,90,.38);box-shadow:0 14px 34px rgba(15,26,43,.22);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.cap-ad.dir-ad::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,#e0b15a,#f6dfa6,#e0b15a)}
+.cap-ad.dir-ad:hover,.cap-ad.dir-ad:focus-visible{transform:translateY(-3px);box-shadow:0 22px 46px rgba(15,26,43,.34);border-color:#e0b15a}
+.cap-ad.dir-ad-livro{background:radial-gradient(130% 150% at 0% 0%,#24406a 0%,#13223d 55%,#0b1525 100%)}
+.cap-ad.dir-ad-curso{background:radial-gradient(130% 150% at 100% 0%,#2d8794 0%,#17505a 55%,#0e363d 100%)}
+.dir-ad-arte{flex:0 0 108px;display:flex;align-items:center;justify-content:center}
+.dir-livro{display:flex;flex-direction:column;justify-content:space-between;width:104px;height:144px;padding:14px 9px 11px 17px;border-radius:3px 8px 8px 3px;background:linear-gradient(90deg,#071226 0,#071226 7px,#1a3157 7px,#1a3157 9px,#0d1f3f 9px);box-shadow:inset 0 0 0 1px rgba(224,177,90,.6),9px 12px 22px rgba(0,0,0,.45);transform:rotate(-5deg);transition:transform .25s ease;text-align:left}
+.dir-livro-selo{font:700 7px/1.2 Inter,"Segoe UI",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#e0b15a}
+.dir-livro-tit{font:700 11.5px/1.18 Lora,Georgia,serif;color:#fff;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:anywhere}
+.dir-livro-autor{font:600 7.5px/1.2 Inter,"Segoe UI",sans-serif;color:#cdd5e3;border-top:1px solid rgba(224,177,90,.5);padding-top:5px}
+.dir-tela{position:relative;width:108px;height:78px;border-radius:10px;background:linear-gradient(160deg,#0d2f36,#081c20);box-shadow:inset 0 0 0 1px rgba(255,255,255,.2),9px 12px 22px rgba(0,0,0,.35);transform:rotate(4deg);transition:transform .25s ease}
+.dir-tela::before{content:"";position:absolute;left:50%;top:42%;width:32px;height:32px;margin:-16px 0 0 -16px;border-radius:50%;background:#e0b15a;box-shadow:0 0 0 6px rgba(224,177,90,.22)}
+.dir-tela::after{content:"";position:absolute;left:50%;top:42%;margin:-7px 0 0 -4px;border-left:11px solid #0e363d;border-top:7px solid transparent;border-bottom:7px solid transparent}
+.dir-tela-barra{position:absolute;left:11px;right:11px;bottom:10px;height:4px;border-radius:2px;background:linear-gradient(90deg,#e0b15a 0,#e0b15a 42%,rgba(255,255,255,.22) 42%)}
+.cap-ad.dir-ad:hover .dir-livro{transform:rotate(-2deg) translateY(-3px)}
+.cap-ad.dir-ad:hover .dir-tela{transform:rotate(1deg) translateY(-3px)}
+.dir-ad-corpo{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.dir-ad-selo{font:700 11px/1.3 Inter,"Segoe UI",sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#ecca82}
+.cap-ad.dir-ad .dir-ad-tit{font:700 21px/1.22 Lora,Georgia,serif;color:#fff}
+.dir-ad-desc{font-size:15px;line-height:1.45;color:#dde4ec}
+.dir-ad-lista{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 6px}
+.dir-ad-lista span{padding:4px 11px 4px 8px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);font:600 12.5px/1.4 Inter,"Segoe UI",sans-serif;color:#f5efe4;white-space:nowrap}
+.dir-ad-lista span::before{content:"✓";margin-right:5px;color:#ecca82;font-weight:800}
+.dir-ad-btn{margin-top:auto;display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;background:#e0b15a;color:#1c1a17;font:800 15px/1.2 Inter,"Segoe UI",sans-serif;white-space:nowrap;box-shadow:0 6px 16px rgba(224,177,90,.3)}
+.dir-ad-seta{display:inline-block;transition:transform .2s ease}
+.cap-ad.dir-ad:hover .dir-ad-btn{background:#f0c673}
+.cap-ad.dir-ad:hover .dir-ad-seta{transform:translateX(4px)}
+.cap-ad.dir-ad.cap-ad-min{align-items:center;padding:16px 18px 14px}
+.cap-ad-min .dir-ad-arte,.cap-ad-min .dir-ad-desc,.cap-ad-min .dir-ad-lista{display:none}
+.cap-ad-min .dir-ad-corpo{flex-direction:row;flex-wrap:wrap;align-items:center;gap:4px 14px}
+.cap-ad-min .dir-ad-selo{flex:1 1 100%}
+.cap-ad.dir-ad.cap-ad-min .dir-ad-tit{flex:1 1 180px;font-size:17px}
+.cap-ad-min .dir-ad-btn{margin-top:0;padding:9px 16px;font-size:14px}
+@media (max-width:520px){.cap-ad.dir-ad{flex-wrap:nowrap;gap:14px;padding:20px 16px 18px}.dir-ad-arte{flex-basis:78px;align-items:flex-start;padding-top:6px}.dir-livro{width:78px;height:110px;padding:10px 6px 8px 13px}.dir-livro-tit{font-size:9.5px}.dir-tela{width:78px;height:58px}.cap-ad.dir-ad .dir-ad-tit{font-size:19px}.dir-ad-btn{width:100%;justify-content:center;white-space:normal;text-align:center}.cap-ad.dir-ad.cap-ad-min{flex-wrap:wrap}}
+@media (prefers-reduced-motion:reduce){.cap-ad.dir-ad,.dir-livro,.dir-tela,.dir-ad-seta{transition:none}.cap-ad.dir-ad:hover,.cap-ad.dir-ad:hover .dir-livro,.cap-ad.dir-ad:hover .dir-tela,.cap-ad.dir-ad:hover .dir-ad-seta{transform:none}}`;
   const CAP_CSS_EXTRA = `
 @media (max-width:640px){.cap-corpo table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}.cap-corpo code{overflow-wrap:anywhere;word-break:break-word}}
 .cap-trilha{font-size:14px;letter-spacing:.02em;color:#d9d2c5;margin:0 0 14px}
@@ -6578,17 +6627,9 @@ ${gaArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     const clSemFaq = clArtigos.filter(a => !a.faq.length).map(a => a.chave);
     if (clSemFaq.length) console.warn(`[direito-civil] SEM perguntas frequentes: ${clSemFaq.join(', ')} — escrever em content/direito-civil/faq.json`);
 
-    const clAnuncio = (qual, min = false) => qual === 'livro'
-      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${CL_LIVRO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">📘</span>
-          <span class="cap-ad-txt"><strong>Livro Direito Civil</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
-          <span class="cap-ad-btn">Ver na Livraria →</span></a>`
-      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${CL_CURSO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">🎓</span>
-          <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
-          <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
+    const clAnuncio = (qual, min = false) => direitoAnuncio(qual, min, { livro: CL_LIVRO, curso: CL_CURSO, nome: 'Direito Civil' });
     const CL_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(clAnuncio('livro', true))},${JSON.stringify(clAnuncio('curso', true))}];`);
-    const CL_CSS = `${clCss}${CAP_CSS_EXTRA}
+    const CL_CSS = `${clCss}${CAP_CSS_EXTRA}${DIREITO_AD_CSS}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 /* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
@@ -6844,17 +6885,9 @@ ${clArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     const pcSemFaq = pcArtigos.filter(a => !a.faq.length).map(a => a.chave);
     if (pcSemFaq.length) console.warn(`[direito-processual-civil] SEM perguntas frequentes: ${pcSemFaq.join(', ')} — escrever em content/direito-processual-civil/faq.json`);
 
-    const pcAnuncio = (qual, min = false) => qual === 'livro'
-      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${PC_LIVRO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">📘</span>
-          <span class="cap-ad-txt"><strong>Livro Direito Processual Civil</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
-          <span class="cap-ad-btn">Ver na Livraria →</span></a>`
-      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${PC_CURSO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">🎓</span>
-          <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
-          <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
+    const pcAnuncio = (qual, min = false) => direitoAnuncio(qual, min, { livro: PC_LIVRO, curso: PC_CURSO, nome: 'Direito Processual Civil' });
     const PC_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(pcAnuncio('livro', true))},${JSON.stringify(pcAnuncio('curso', true))}];`);
-    const PC_CSS = `${pcCss}${CAP_CSS_EXTRA}
+    const PC_CSS = `${pcCss}${CAP_CSS_EXTRA}${DIREITO_AD_CSS}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 /* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
@@ -7110,17 +7143,9 @@ ${pcArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     const cnSemFaq = cnArtigos.filter(a => !a.faq.length).map(a => a.chave);
     if (cnSemFaq.length) console.warn(`[direito-constitucional] SEM perguntas frequentes: ${cnSemFaq.join(', ')} — escrever em content/direito-constitucional/faq.json`);
 
-    const cnAnuncio = (qual, min = false) => qual === 'livro'
-      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${CN_LIVRO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">📘</span>
-          <span class="cap-ad-txt"><strong>Livro Direito Constitucional</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
-          <span class="cap-ad-btn">Ver na Livraria →</span></a>`
-      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${CN_CURSO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">🎓</span>
-          <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
-          <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
+    const cnAnuncio = (qual, min = false) => direitoAnuncio(qual, min, { livro: CN_LIVRO, curso: CN_CURSO, nome: 'Direito Constitucional' });
     const CN_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(cnAnuncio('livro', true))},${JSON.stringify(cnAnuncio('curso', true))}];`);
-    const CN_CSS = `${cnCss}${CAP_CSS_EXTRA}
+    const CN_CSS = `${cnCss}${CAP_CSS_EXTRA}${DIREITO_AD_CSS}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 /* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
@@ -7376,17 +7401,9 @@ ${cnArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     const dvSemFaq = dvArtigos.filter(a => !a.faq.length).map(a => a.chave);
     if (dvSemFaq.length) console.warn(`[direito-administrativo] SEM perguntas frequentes: ${dvSemFaq.join(', ')} — escrever em content/direito-administrativo/faq.json`);
 
-    const dvAnuncio = (qual, min = false) => qual === 'livro'
-      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${DV_LIVRO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">📘</span>
-          <span class="cap-ad-txt"><strong>Livro Direito Administrativo</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
-          <span class="cap-ad-btn">Ver na Livraria →</span></a>`
-      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${DV_CURSO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">🎓</span>
-          <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
-          <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
+    const dvAnuncio = (qual, min = false) => direitoAnuncio(qual, min, { livro: DV_LIVRO, curso: DV_CURSO, nome: 'Direito Administrativo' });
     const DV_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(dvAnuncio('livro', true))},${JSON.stringify(dvAnuncio('curso', true))}];`);
-    const DV_CSS = `${dvCss}${CAP_CSS_EXTRA}
+    const DV_CSS = `${dvCss}${CAP_CSS_EXTRA}${DIREITO_AD_CSS}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 /* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
@@ -7642,17 +7659,9 @@ ${dvArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     const crSemFaq = crArtigos.filter(a => !a.faq.length).map(a => a.chave);
     if (crSemFaq.length) console.warn(`[direito-penal] SEM perguntas frequentes: ${crSemFaq.join(', ')} — escrever em content/direito-penal/faq.json`);
 
-    const crAnuncio = (qual, min = false) => qual === 'livro'
-      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${CR_LIVRO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">📘</span>
-          <span class="cap-ad-txt"><strong>Livro Direito Penal</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
-          <span class="cap-ad-btn">Ver na Livraria →</span></a>`
-      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${CR_CURSO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">🎓</span>
-          <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
-          <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
+    const crAnuncio = (qual, min = false) => direitoAnuncio(qual, min, { livro: CR_LIVRO, curso: CR_CURSO, nome: 'Direito Penal' });
     const CR_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(crAnuncio('livro', true))},${JSON.stringify(crAnuncio('curso', true))}];`);
-    const CR_CSS = `${crCss}${CAP_CSS_EXTRA}
+    const CR_CSS = `${crCss}${CAP_CSS_EXTRA}${DIREITO_AD_CSS}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 /* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
@@ -7908,17 +7917,9 @@ ${crArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     const epSemFaq = epArtigos.filter(a => !a.faq.length).map(a => a.chave);
     if (epSemFaq.length) console.warn(`[direito-empresarial] SEM perguntas frequentes: ${epSemFaq.join(', ')} — escrever em content/direito-empresarial/faq.json`);
 
-    const epAnuncio = (qual, min = false) => qual === 'livro'
-      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${EP_LIVRO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">📘</span>
-          <span class="cap-ad-txt"><strong>Livro Direito Empresarial</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
-          <span class="cap-ad-btn">Ver na Livraria →</span></a>`
-      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${EP_CURSO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">🎓</span>
-          <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
-          <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
+    const epAnuncio = (qual, min = false) => direitoAnuncio(qual, min, { livro: EP_LIVRO, curso: EP_CURSO, nome: 'Direito Empresarial' });
     const EP_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(epAnuncio('livro', true))},${JSON.stringify(epAnuncio('curso', true))}];`);
-    const EP_CSS = `${epCss}${CAP_CSS_EXTRA}
+    const EP_CSS = `${epCss}${CAP_CSS_EXTRA}${DIREITO_AD_CSS}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 /* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
@@ -8174,17 +8175,9 @@ ${epArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     const trSemFaq = trArtigos.filter(a => !a.faq.length).map(a => a.chave);
     if (trSemFaq.length) console.warn(`[direito-do-trabalho] SEM perguntas frequentes: ${trSemFaq.join(', ')} — escrever em content/direito-do-trabalho/faq.json`);
 
-    const trAnuncio = (qual, min = false) => qual === 'livro'
-      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${TR_LIVRO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">📘</span>
-          <span class="cap-ad-txt"><strong>Livro Direito do Trabalho</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
-          <span class="cap-ad-btn">Ver na Livraria →</span></a>`
-      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${TR_CURSO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">🎓</span>
-          <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
-          <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
+    const trAnuncio = (qual, min = false) => direitoAnuncio(qual, min, { livro: TR_LIVRO, curso: TR_CURSO, nome: 'Direito do Trabalho' });
     const TR_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(trAnuncio('livro', true))},${JSON.stringify(trAnuncio('curso', true))}];`);
-    const TR_CSS = `${trCss}${CAP_CSS_EXTRA}
+    const TR_CSS = `${trCss}${CAP_CSS_EXTRA}${DIREITO_AD_CSS}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 /* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
@@ -8440,17 +8433,9 @@ ${trArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     const ppSemFaq = ppArtigos.filter(a => !a.faq.length).map(a => a.chave);
     if (ppSemFaq.length) console.warn(`[direito-processual-penal] SEM perguntas frequentes: ${ppSemFaq.join(', ')} — escrever em content/direito-processual-penal/faq.json`);
 
-    const ppAnuncio = (qual, min = false) => qual === 'livro'
-      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${PP_LIVRO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">📘</span>
-          <span class="cap-ad-txt"><strong>Livro Direito Processual Penal</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
-          <span class="cap-ad-btn">Ver na Livraria →</span></a>`
-      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${PP_CURSO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">🎓</span>
-          <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
-          <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
+    const ppAnuncio = (qual, min = false) => direitoAnuncio(qual, min, { livro: PP_LIVRO, curso: PP_CURSO, nome: 'Direito Processual Penal' });
     const PP_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(ppAnuncio('livro', true))},${JSON.stringify(ppAnuncio('curso', true))}];`);
-    const PP_CSS = `${ppCss}${CAP_CSS_EXTRA}
+    const PP_CSS = `${ppCss}${CAP_CSS_EXTRA}${DIREITO_AD_CSS}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 /* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
@@ -8706,17 +8691,9 @@ ${ppArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     const dfSemFaq = dfArtigos.filter(a => !a.faq.length).map(a => a.chave);
     if (dfSemFaq.length) console.warn(`[direito-financeiro] SEM perguntas frequentes: ${dfSemFaq.join(', ')} — escrever em content/direito-financeiro/faq.json`);
 
-    const dfAnuncio = (qual, min = false) => qual === 'livro'
-      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${DF_LIVRO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">📘</span>
-          <span class="cap-ad-txt"><strong>Livro Direito Financeiro</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
-          <span class="cap-ad-btn">Ver na Livraria →</span></a>`
-      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${DF_CURSO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">🎓</span>
-          <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
-          <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
+    const dfAnuncio = (qual, min = false) => direitoAnuncio(qual, min, { livro: DF_LIVRO, curso: DF_CURSO, nome: 'Direito Financeiro' });
     const DF_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(dfAnuncio('livro', true))},${JSON.stringify(dfAnuncio('curso', true))}];`);
-    const DF_CSS = `${dfCss}${CAP_CSS_EXTRA}
+    const DF_CSS = `${dfCss}${CAP_CSS_EXTRA}${DIREITO_AD_CSS}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 /* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
@@ -8972,17 +8949,9 @@ ${dfArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     const ciSemFaq = ciArtigos.filter(a => !a.faq.length).map(a => a.chave);
     if (ciSemFaq.length) console.warn(`[direito-internacional] SEM perguntas frequentes: ${ciSemFaq.join(', ')} — escrever em content/direito-internacional/faq.json`);
 
-    const ciAnuncio = (qual, min = false) => qual === 'livro'
-      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${CI_LIVRO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">📘</span>
-          <span class="cap-ad-txt"><strong>Livro Direito Internacional</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
-          <span class="cap-ad-btn">Ver na Livraria →</span></a>`
-      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${CI_CURSO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">🎓</span>
-          <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
-          <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
+    const ciAnuncio = (qual, min = false) => direitoAnuncio(qual, min, { livro: CI_LIVRO, curso: CI_CURSO, nome: 'Direito Internacional' });
     const CI_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(ciAnuncio('livro', true))},${JSON.stringify(ciAnuncio('curso', true))}];`);
-    const CI_CSS = `${ciCss}${CAP_CSS_EXTRA}
+    const CI_CSS = `${ciCss}${CAP_CSS_EXTRA}${DIREITO_AD_CSS}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 /* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
@@ -9238,17 +9207,9 @@ ${ciArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     const tbSemFaq = tbArtigos.filter(a => !a.faq.length).map(a => a.chave);
     if (tbSemFaq.length) console.warn(`[direito-tributario] SEM perguntas frequentes: ${tbSemFaq.join(', ')} — escrever em content/direito-tributario/faq.json`);
 
-    const tbAnuncio = (qual, min = false) => qual === 'livro'
-      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${TB_LIVRO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">📘</span>
-          <span class="cap-ad-txt"><strong>Livro Direito Tributário</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
-          <span class="cap-ad-btn">Ver na Livraria →</span></a>`
-      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${TB_CURSO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">🎓</span>
-          <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
-          <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
+    const tbAnuncio = (qual, min = false) => direitoAnuncio(qual, min, { livro: TB_LIVRO, curso: TB_CURSO, nome: 'Direito Tributário' });
     const TB_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(tbAnuncio('livro', true))},${JSON.stringify(tbAnuncio('curso', true))}];`);
-    const TB_CSS = `${tbCss}${CAP_CSS_EXTRA}
+    const TB_CSS = `${tbCss}${CAP_CSS_EXTRA}${DIREITO_AD_CSS}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 /* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
@@ -9504,17 +9465,9 @@ ${tbArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     const amSemFaq = amArtigos.filter(a => !a.faq.length).map(a => a.chave);
     if (amSemFaq.length) console.warn(`[direito-ambiental] SEM perguntas frequentes: ${amSemFaq.join(', ')} — escrever em content/direito-ambiental/faq.json`);
 
-    const amAnuncio = (qual, min = false) => qual === 'livro'
-      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${AM_LIVRO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">📘</span>
-          <span class="cap-ad-txt"><strong>Livro Direito Ambiental</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
-          <span class="cap-ad-btn">Ver na Livraria →</span></a>`
-      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${AM_CURSO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">🎓</span>
-          <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
-          <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
+    const amAnuncio = (qual, min = false) => direitoAnuncio(qual, min, { livro: AM_LIVRO, curso: AM_CURSO, nome: 'Direito Ambiental' });
     const AM_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(amAnuncio('livro', true))},${JSON.stringify(amAnuncio('curso', true))}];`);
-    const AM_CSS = `${amCss}${CAP_CSS_EXTRA}
+    const AM_CSS = `${amCss}${CAP_CSS_EXTRA}${DIREITO_AD_CSS}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 /* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
@@ -9770,17 +9723,9 @@ ${amArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     const pmSemFaq = pmArtigos.filter(a => !a.faq.length).map(a => a.chave);
     if (pmSemFaq.length) console.warn(`[direito-penal-militar] SEM perguntas frequentes: ${pmSemFaq.join(', ')} — escrever em content/direito-penal-militar/faq.json`);
 
-    const pmAnuncio = (qual, min = false) => qual === 'livro'
-      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${PM_LIVRO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">📘</span>
-          <span class="cap-ad-txt"><strong>Livro Direito Penal Militar</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
-          <span class="cap-ad-btn">Ver na Livraria →</span></a>`
-      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${PM_CURSO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">🎓</span>
-          <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
-          <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
+    const pmAnuncio = (qual, min = false) => direitoAnuncio(qual, min, { livro: PM_LIVRO, curso: PM_CURSO, nome: 'Direito Penal Militar' });
     const PM_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(pmAnuncio('livro', true))},${JSON.stringify(pmAnuncio('curso', true))}];`);
-    const PM_CSS = `${pmCss}${CAP_CSS_EXTRA}
+    const PM_CSS = `${pmCss}${CAP_CSS_EXTRA}${DIREITO_AD_CSS}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 /* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
@@ -10036,17 +9981,9 @@ ${pmArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     const pvSemFaq = pvArtigos.filter(a => !a.faq.length).map(a => a.chave);
     if (pvSemFaq.length) console.warn(`[direito-previdenciario] SEM perguntas frequentes: ${pvSemFaq.join(', ')} — escrever em content/direito-previdenciario/faq.json`);
 
-    const pvAnuncio = (qual, min = false) => qual === 'livro'
-      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${PV_LIVRO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">📘</span>
-          <span class="cap-ad-txt"><strong>Livro Direito Previdenciário</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
-          <span class="cap-ad-btn">Ver na Livraria →</span></a>`
-      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${PV_CURSO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">🎓</span>
-          <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
-          <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
+    const pvAnuncio = (qual, min = false) => direitoAnuncio(qual, min, { livro: PV_LIVRO, curso: PV_CURSO, nome: 'Direito Previdenciário' });
     const PV_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(pvAnuncio('livro', true))},${JSON.stringify(pvAnuncio('curso', true))}];`);
-    const PV_CSS = `${pvCss}${CAP_CSS_EXTRA}
+    const PV_CSS = `${pvCss}${CAP_CSS_EXTRA}${DIREITO_AD_CSS}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 /* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
@@ -10302,17 +10239,9 @@ ${pvArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     const ptSemFaq = ptArtigos.filter(a => !a.faq.length).map(a => a.chave);
     if (ptSemFaq.length) console.warn(`[direito-processual-trabalho] SEM perguntas frequentes: ${ptSemFaq.join(', ')} — escrever em content/direito-processual-trabalho/faq.json`);
 
-    const ptAnuncio = (qual, min = false) => qual === 'livro'
-      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${PT_LIVRO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">📘</span>
-          <span class="cap-ad-txt"><strong>Livro Direito Processual do Trabalho</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
-          <span class="cap-ad-btn">Ver na Livraria →</span></a>`
-      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${PT_CURSO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">🎓</span>
-          <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
-          <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
+    const ptAnuncio = (qual, min = false) => direitoAnuncio(qual, min, { livro: PT_LIVRO, curso: PT_CURSO, nome: 'Direito Processual do Trabalho' });
     const PT_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(ptAnuncio('livro', true))},${JSON.stringify(ptAnuncio('curso', true))}];`);
-    const PT_CSS = `${ptCss}${CAP_CSS_EXTRA}
+    const PT_CSS = `${ptCss}${CAP_CSS_EXTRA}${DIREITO_AD_CSS}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 /* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
@@ -10568,17 +10497,9 @@ ${ptArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     const ddSemFaq = ddArtigos.filter(a => !a.faq.length).map(a => a.chave);
     if (ddSemFaq.length) console.warn(`[direito-digital] SEM perguntas frequentes: ${ddSemFaq.join(', ')} — escrever em content/direito-digital/faq.json`);
 
-    const ddAnuncio = (qual, min = false) => qual === 'livro'
-      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${DD_LIVRO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">📘</span>
-          <span class="cap-ad-txt"><strong>Livro Direito Digital</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
-          <span class="cap-ad-btn">Ver na Livraria →</span></a>`
-      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${DD_CURSO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">🎓</span>
-          <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
-          <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
+    const ddAnuncio = (qual, min = false) => direitoAnuncio(qual, min, { livro: DD_LIVRO, curso: DD_CURSO, nome: 'Direito Digital' });
     const DD_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(ddAnuncio('livro', true))},${JSON.stringify(ddAnuncio('curso', true))}];`);
-    const DD_CSS = `${ddCss}${CAP_CSS_EXTRA}
+    const DD_CSS = `${ddCss}${CAP_CSS_EXTRA}${DIREITO_AD_CSS}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 /* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
@@ -10834,17 +10755,9 @@ ${ddArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     const saSemFaq = saArtigos.filter(a => !a.faq.length).map(a => a.chave);
     if (saSemFaq.length) console.warn(`[direito-saude] SEM perguntas frequentes: ${saSemFaq.join(', ')} — escrever em content/direito-saude/faq.json`);
 
-    const saAnuncio = (qual, min = false) => qual === 'livro'
-      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${SA_LIVRO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">📘</span>
-          <span class="cap-ad-txt"><strong>Livro Direito da Saúde</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
-          <span class="cap-ad-btn">Ver na Livraria →</span></a>`
-      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${SA_CURSO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">🎓</span>
-          <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
-          <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
+    const saAnuncio = (qual, min = false) => direitoAnuncio(qual, min, { livro: SA_LIVRO, curso: SA_CURSO, nome: 'Direito da Saúde' });
     const SA_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(saAnuncio('livro', true))},${JSON.stringify(saAnuncio('curso', true))}];`);
-    const SA_CSS = `${saCss}${CAP_CSS_EXTRA}
+    const SA_CSS = `${saCss}${CAP_CSS_EXTRA}${DIREITO_AD_CSS}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 /* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
@@ -11100,17 +11013,9 @@ ${saArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     const coSemFaq = coArtigos.filter(a => !a.faq.length).map(a => a.chave);
     if (coSemFaq.length) console.warn(`[direito-consumidor] SEM perguntas frequentes: ${coSemFaq.join(', ')} — escrever em content/direito-consumidor/faq.json`);
 
-    const coAnuncio = (qual, min = false) => qual === 'livro'
-      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${CO_LIVRO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">📘</span>
-          <span class="cap-ad-txt"><strong>Livro Direito do Consumidor</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
-          <span class="cap-ad-btn">Ver na Livraria →</span></a>`
-      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${CO_CURSO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">🎓</span>
-          <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
-          <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
+    const coAnuncio = (qual, min = false) => direitoAnuncio(qual, min, { livro: CO_LIVRO, curso: CO_CURSO, nome: 'Direito do Consumidor' });
     const CO_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(coAnuncio('livro', true))},${JSON.stringify(coAnuncio('curso', true))}];`);
-    const CO_CSS = `${coCss}${CAP_CSS_EXTRA}
+    const CO_CSS = `${coCss}${CAP_CSS_EXTRA}${DIREITO_AD_CSS}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 /* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
@@ -11366,17 +11271,9 @@ ${coArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     const urSemFaq = urArtigos.filter(a => !a.faq.length).map(a => a.chave);
     if (urSemFaq.length) console.warn(`[direito-urbanistico] SEM perguntas frequentes: ${urSemFaq.join(', ')} — escrever em content/direito-urbanistico/faq.json`);
 
-    const urAnuncio = (qual, min = false) => qual === 'livro'
-      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${UR_LIVRO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">📘</span>
-          <span class="cap-ad-txt"><strong>Livro Direito Urbanístico e Imobiliário</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
-          <span class="cap-ad-btn">Ver na Livraria →</span></a>`
-      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${UR_CURSO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">🎓</span>
-          <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
-          <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
+    const urAnuncio = (qual, min = false) => direitoAnuncio(qual, min, { livro: UR_LIVRO, curso: UR_CURSO, nome: 'Direito Urbanístico e Imobiliário' });
     const UR_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(urAnuncio('livro', true))},${JSON.stringify(urAnuncio('curso', true))}];`);
-    const UR_CSS = `${urCss}${CAP_CSS_EXTRA}
+    const UR_CSS = `${urCss}${CAP_CSS_EXTRA}${DIREITO_AD_CSS}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 /* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
@@ -11632,17 +11529,9 @@ ${urArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     const fcSemFaq = fcArtigos.filter(a => !a.faq.length).map(a => a.chave);
     if (fcSemFaq.length) console.warn(`[formas-consensuais] SEM perguntas frequentes: ${fcSemFaq.join(', ')} — escrever em content/formas-consensuais/faq.json`);
 
-    const fcAnuncio = (qual, min = false) => qual === 'livro'
-      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${FC_LIVRO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">📘</span>
-          <span class="cap-ad-txt"><strong>Livro Formas Consensuais</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
-          <span class="cap-ad-btn">Ver na Livraria →</span></a>`
-      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${FC_CURSO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">🎓</span>
-          <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
-          <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
+    const fcAnuncio = (qual, min = false) => direitoAnuncio(qual, min, { livro: FC_LIVRO, curso: FC_CURSO, nome: 'Formas Consensuais' });
     const FC_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(fcAnuncio('livro', true))},${JSON.stringify(fcAnuncio('curso', true))}];`);
-    const FC_CSS = `${fcCss}${CAP_CSS_EXTRA}
+    const FC_CSS = `${fcCss}${CAP_CSS_EXTRA}${DIREITO_AD_CSS}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 /* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
@@ -11898,17 +11787,9 @@ ${fcArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     const ecSemFaq = ecArtigos.filter(a => !a.faq.length).map(a => a.chave);
     if (ecSemFaq.length) console.warn(`[eca] SEM perguntas frequentes: ${ecSemFaq.join(', ')} — escrever em content/eca/faq.json`);
 
-    const ecAnuncio = (qual, min = false) => qual === 'livro'
-      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${EC_LIVRO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">📘</span>
-          <span class="cap-ad-txt"><strong>Livro ECA</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
-          <span class="cap-ad-btn">Ver na Livraria →</span></a>`
-      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${EC_CURSO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">🎓</span>
-          <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
-          <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
+    const ecAnuncio = (qual, min = false) => direitoAnuncio(qual, min, { livro: EC_LIVRO, curso: EC_CURSO, nome: 'ECA' });
     const EC_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(ecAnuncio('livro', true))},${JSON.stringify(ecAnuncio('curso', true))}];`);
-    const EC_CSS = `${ecCss}${CAP_CSS_EXTRA}
+    const EC_CSS = `${ecCss}${CAP_CSS_EXTRA}${DIREITO_AD_CSS}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 /* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
@@ -12164,17 +12045,9 @@ ${ecArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     const djSemFaq = djArtigos.filter(a => !a.faq.length).map(a => a.chave);
     if (djSemFaq.length) console.warn(`[direito-institucional] SEM perguntas frequentes: ${djSemFaq.join(', ')} — escrever em content/direito-institucional/faq.json`);
 
-    const djAnuncio = (qual, min = false) => qual === 'livro'
-      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${DJ_LIVRO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">📘</span>
-          <span class="cap-ad-txt"><strong>Livro Direito Institucional</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
-          <span class="cap-ad-btn">Ver na Livraria →</span></a>`
-      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${DJ_CURSO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">🎓</span>
-          <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
-          <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
+    const djAnuncio = (qual, min = false) => direitoAnuncio(qual, min, { livro: DJ_LIVRO, curso: DJ_CURSO, nome: 'Direito Institucional' });
     const DJ_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(djAnuncio('livro', true))},${JSON.stringify(djAnuncio('curso', true))}];`);
-    const DJ_CSS = `${djCss}${CAP_CSS_EXTRA}
+    const DJ_CSS = `${djCss}${CAP_CSS_EXTRA}${DIREITO_AD_CSS}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 /* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
@@ -12430,17 +12303,9 @@ ${djArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     const dmSemFaq = dmArtigos.filter(a => !a.faq.length).map(a => a.chave);
     if (dmSemFaq.length) console.warn(`[direito-economico] SEM perguntas frequentes: ${dmSemFaq.join(', ')} — escrever em content/direito-economico/faq.json`);
 
-    const dmAnuncio = (qual, min = false) => qual === 'livro'
-      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${DM_LIVRO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">📘</span>
-          <span class="cap-ad-txt"><strong>Livro Direito Econômico</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
-          <span class="cap-ad-btn">Ver na Livraria →</span></a>`
-      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${DM_CURSO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">🎓</span>
-          <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
-          <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
+    const dmAnuncio = (qual, min = false) => direitoAnuncio(qual, min, { livro: DM_LIVRO, curso: DM_CURSO, nome: 'Direito Econômico' });
     const DM_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(dmAnuncio('livro', true))},${JSON.stringify(dmAnuncio('curso', true))}];`);
-    const DM_CSS = `${dmCss}${CAP_CSS_EXTRA}
+    const DM_CSS = `${dmCss}${CAP_CSS_EXTRA}${DIREITO_AD_CSS}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 /* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
@@ -12696,17 +12561,9 @@ ${dmArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     const dnSemFaq = dnArtigos.filter(a => !a.faq.length).map(a => a.chave);
     if (dnSemFaq.length) console.warn(`[direito-notarial-registral] SEM perguntas frequentes: ${dnSemFaq.join(', ')} — escrever em content/direito-notarial-registral/faq.json`);
 
-    const dnAnuncio = (qual, min = false) => qual === 'livro'
-      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${DN_LIVRO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">📘</span>
-          <span class="cap-ad-txt"><strong>Livro Direito Notarial e Registral</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
-          <span class="cap-ad-btn">Ver na Livraria →</span></a>`
-      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${DN_CURSO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">🎓</span>
-          <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
-          <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
+    const dnAnuncio = (qual, min = false) => direitoAnuncio(qual, min, { livro: DN_LIVRO, curso: DN_CURSO, nome: 'Direito Notarial e Registral' });
     const DN_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(dnAnuncio('livro', true))},${JSON.stringify(dnAnuncio('curso', true))}];`);
-    const DN_CSS = `${dnCss}${CAP_CSS_EXTRA}
+    const DN_CSS = `${dnCss}${CAP_CSS_EXTRA}${DIREITO_AD_CSS}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 /* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
@@ -12962,17 +12819,9 @@ ${dnArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     const dhSemFaq = dhArtigos.filter(a => !a.faq.length).map(a => a.chave);
     if (dhSemFaq.length) console.warn(`[direitos-humanos] SEM perguntas frequentes: ${dhSemFaq.join(', ')} — escrever em content/direitos-humanos/faq.json`);
 
-    const dhAnuncio = (qual, min = false) => qual === 'livro'
-      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${DH_LIVRO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">📘</span>
-          <span class="cap-ad-txt"><strong>Livro Direitos Humanos</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
-          <span class="cap-ad-btn">Ver na Livraria →</span></a>`
-      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${DH_CURSO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">🎓</span>
-          <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
-          <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
+    const dhAnuncio = (qual, min = false) => direitoAnuncio(qual, min, { livro: DH_LIVRO, curso: DH_CURSO, nome: 'Direitos Humanos' });
     const DH_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(dhAnuncio('livro', true))},${JSON.stringify(dhAnuncio('curso', true))}];`);
-    const DH_CSS = `${dhCss}${CAP_CSS_EXTRA}
+    const DH_CSS = `${dhCss}${CAP_CSS_EXTRA}${DIREITO_AD_CSS}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 /* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
@@ -13228,17 +13077,9 @@ ${dhArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     const dtSemFaq = dtArtigos.filter(a => !a.faq.length).map(a => a.chave);
     if (dtSemFaq.length) console.warn(`[teoria-do-direito] SEM perguntas frequentes: ${dtSemFaq.join(', ')} — escrever em content/teoria-do-direito/faq.json`);
 
-    const dtAnuncio = (qual, min = false) => qual === 'livro'
-      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${DT_LIVRO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">📘</span>
-          <span class="cap-ad-txt"><strong>Livro Teoria do Direito</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
-          <span class="cap-ad-btn">Ver na Livraria →</span></a>`
-      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${DT_CURSO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">🎓</span>
-          <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
-          <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
+    const dtAnuncio = (qual, min = false) => direitoAnuncio(qual, min, { livro: DT_LIVRO, curso: DT_CURSO, nome: 'Teoria do Direito' });
     const DT_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(dtAnuncio('livro', true))},${JSON.stringify(dtAnuncio('curso', true))}];`);
-    const DT_CSS = `${dtCss}${CAP_CSS_EXTRA}
+    const DT_CSS = `${dtCss}${CAP_CSS_EXTRA}${DIREITO_AD_CSS}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 /* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
@@ -13494,17 +13335,9 @@ ${dtArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     const dlSemFaq = dlArtigos.filter(a => !a.faq.length).map(a => a.chave);
     if (dlSemFaq.length) console.warn(`[direito-eleitoral] SEM perguntas frequentes: ${dlSemFaq.join(', ')} — escrever em content/direito-eleitoral/faq.json`);
 
-    const dlAnuncio = (qual, min = false) => qual === 'livro'
-      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${DL_LIVRO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">📘</span>
-          <span class="cap-ad-txt"><strong>Livro Direito Eleitoral</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
-          <span class="cap-ad-btn">Ver na Livraria →</span></a>`
-      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${DL_CURSO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">🎓</span>
-          <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
-          <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
+    const dlAnuncio = (qual, min = false) => direitoAnuncio(qual, min, { livro: DL_LIVRO, curso: DL_CURSO, nome: 'Direito Eleitoral' });
     const DL_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(dlAnuncio('livro', true))},${JSON.stringify(dlAnuncio('curso', true))}];`);
-    const DL_CSS = `${dlCss}${CAP_CSS_EXTRA}
+    const DL_CSS = `${dlCss}${CAP_CSS_EXTRA}${DIREITO_AD_CSS}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 /* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
@@ -13760,17 +13593,9 @@ ${dlArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     const dgSemFaq = dgArtigos.filter(a => !a.faq.length).map(a => a.chave);
     if (dgSemFaq.length) console.warn(`[direito-agrario] SEM perguntas frequentes: ${dgSemFaq.join(', ')} — escrever em content/direito-agrario/faq.json`);
 
-    const dgAnuncio = (qual, min = false) => qual === 'livro'
-      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${DG_LIVRO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">📘</span>
-          <span class="cap-ad-txt"><strong>Livro Direito Agrário</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
-          <span class="cap-ad-btn">Ver na Livraria →</span></a>`
-      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${DG_CURSO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">🎓</span>
-          <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
-          <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
+    const dgAnuncio = (qual, min = false) => direitoAnuncio(qual, min, { livro: DG_LIVRO, curso: DG_CURSO, nome: 'Direito Agrário' });
     const DG_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(dgAnuncio('livro', true))},${JSON.stringify(dgAnuncio('curso', true))}];`);
-    const DG_CSS = `${dgCss}${CAP_CSS_EXTRA}
+    const DG_CSS = `${dgCss}${CAP_CSS_EXTRA}${DIREITO_AD_CSS}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 /* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
@@ -14026,17 +13851,9 @@ ${dgArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     const dxSemFaq = dxArtigos.filter(a => !a.faq.length).map(a => a.chave);
     if (dxSemFaq.length) console.warn(`[direito-esportivo] SEM perguntas frequentes: ${dxSemFaq.join(', ')} — escrever em content/direito-esportivo/faq.json`);
 
-    const dxAnuncio = (qual, min = false) => qual === 'livro'
-      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${DX_LIVRO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">📘</span>
-          <span class="cap-ad-txt"><strong>Livro Direito Esportivo</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
-          <span class="cap-ad-btn">Ver na Livraria →</span></a>`
-      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${DX_CURSO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">🎓</span>
-          <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
-          <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
+    const dxAnuncio = (qual, min = false) => direitoAnuncio(qual, min, { livro: DX_LIVRO, curso: DX_CURSO, nome: 'Direito Esportivo' });
     const DX_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(dxAnuncio('livro', true))},${JSON.stringify(dxAnuncio('curso', true))}];`);
-    const DX_CSS = `${dxCss}${CAP_CSS_EXTRA}
+    const DX_CSS = `${dxCss}${CAP_CSS_EXTRA}${DIREITO_AD_CSS}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 /* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
@@ -14292,17 +14109,9 @@ ${dxArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
     const dpSemFaq = dpArtigos.filter(a => !a.faq.length).map(a => a.chave);
     if (dpSemFaq.length) console.warn(`[direito-portuario] SEM perguntas frequentes: ${dpSemFaq.join(', ')} — escrever em content/direito-portuario/faq.json`);
 
-    const dpAnuncio = (qual, min = false) => qual === 'livro'
-      ? `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${DP_LIVRO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">📘</span>
-          <span class="cap-ad-txt"><strong>Livro Direito Portuário e Marítimo</strong><span>O livro completo: capítulos inteiros, quadros-resumo, casos práticos comentados e flashcards. Na Livraria Villela.</span></span>
-          <span class="cap-ad-btn">Ver na Livraria →</span></a>`
-      : `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${DP_CURSO}" target="_blank" rel="noopener">
-          <span class="cap-ad-icone">🎓</span>
-          <span class="cap-ad-txt"><strong>Villela Academy: assinantes têm tudo</strong><span>Livros, vídeos, material das aulas, questões e todas as funcionalidades de estudo. O Villela Legal, sistema para assinantes, também está disponível.</span></span>
-          <span class="cap-ad-btn">Conhecer o Villela Academy →</span></a>`;
+    const dpAnuncio = (qual, min = false) => direitoAnuncio(qual, min, { livro: DP_LIVRO, curso: DP_CURSO, nome: 'Direito Portuário e Marítimo' });
     const DP_JS = CAP_JS.replace(/var ads=\[[^\n]+\];/, `var ads=[${JSON.stringify(dpAnuncio('livro', true))},${JSON.stringify(dpAnuncio('curso', true))}];`);
-    const DP_CSS = `${dpCss}${CAP_CSS_EXTRA}
+    const DP_CSS = `${dpCss}${CAP_CSS_EXTRA}${DIREITO_AD_CSS}
 .cap-hero .cap-trilha a{color:#e8d3a6}
 .cap-hero .cap-trilha a:hover{color:#fff}
 /* Celular: tabela larga e código inline alargavam a página (viewport de 708px num aparelho de 375px). */
