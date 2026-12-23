@@ -1,1 +1,1242 @@
-{}
+{
+ "001-cap01-o-conflito-e-a-pergunta-que-organiza": [
+  [
+   "Qual é a diferença entre conflito e lide?",
+   "Conflito é a divergência real entre pessoas, com suas emoções, histórias e interesses. Lide é o recorte desse conflito que chega a juízo como pedido e causa de pedir, e a sentença resolve apenas esse recorte."
+  ],
+  [
+   "Por que um acordo pode resolver mais do que uma sentença?",
+   "Porque as partes podem incluir no acordo aspectos que o juiz não poderia decidir, como um pedido de desculpas ou uma forma de convivência. Assim, a autocomposição pode alcançar o conflito em toda a sua extensão, e não só o que foi pedido na inicial."
+  ]
+ ],
+ "002-cap01-as-tres-formas-de-solucao-de-conflit": [
+  [
+   "O que separa a autocomposição da heterocomposição?",
+   "O que separa as formas é quem decide o conflito. Na autocomposição as próprias partes decidem, e na heterocomposição um terceiro decide e a decisão vincula as partes."
+  ],
+  [
+   "Conciliação e mediação são formas de autocomposição mesmo havendo um terceiro?",
+   "Sim, porque o conciliador e o mediador apenas auxiliam e não decidem. O conteúdo da solução continua sendo das partes."
+  ]
+ ],
+ "003-cap01-o-art-3o-do-cpc-o-quadro-constitucio": [
+  [
+   "O estímulo à conciliação e à mediação impede alguém de ir ao Judiciário?",
+   "Não. O post explica que o estímulo ao consenso não elimina o acesso ao Judiciário, e quem não consegue ou não quer negociar pode sempre ajuizar a causa."
+  ],
+  [
+   "O que significa o Estado ter o dever de promover a solução consensual \"sempre que possível\"?",
+   "Significa que o Estado deve estruturar centros, capacitar profissionais e treinar servidores para o consenso. A expressão \"sempre que possível\" funciona como limite, pois há causas em que o consenso não é possível ou não é admitido, por exemplo quando a lei não permite transação."
+  ]
+ ],
+ "004-cap01-o-juiz-e-a-autocomposicao-art-139-v": [
+  [
+   "O juiz é obrigado a tentar a conciliação das partes?",
+   "Segundo o post, o art. 139, V, do CPC trata a promoção da autocomposição como dever do juiz, e não como faculdade. Ela pode ser tentada a qualquer tempo, de preferência com o auxílio de conciliadores e mediadores."
+  ],
+  [
+   "O juiz pode pressionar as partes para fechar um acordo?",
+   "Não. O post explica que o art. 165, § 2º, veda qualquer constrangimento ou intimidação na conciliação, pois a coação vicia o consentimento. Explicar o procedimento, os riscos e as vantagens é legítimo, mas ameaçar com demora ou impor valor não é."
+  ]
+ ],
+ "005-cap01-como-escolher-o-metodo": [
+  [
+   "Qual a diferença entre conciliador e mediador segundo o CPC?",
+   "Pelo art. 165 do CPC, o conciliador atua preferencialmente quando não há vínculo anterior entre as partes e pode sugerir soluções para o litígio. O mediador atua preferencialmente quando há vínculo anterior e ajuda as partes a compreender os interesses em conflito para que encontrem, por si próprias, a solução."
+  ],
+  [
+   "Como saber qual método de solução de conflitos combina melhor com cada situação?",
+   "O post sugere perguntas de triagem: por exemplo, se a relação vai continuar depois do conflito, a mediação tende a ser mais adequada, e se o conflito é pontual entre pessoas sem vínculo, a conciliação. Em casos de violência ou grande desequilíbrio entre as partes, é preciso cautela com métodos que supõem igualdade de condições; cada caso depende dos fatos."
+  ]
+ ],
+ "006-cap01-limites-o-que-admite-autocomposicao": [
+  [
+   "Direito indisponível pode ser tratado em mediação?",
+   "Pode, quando admitir transação, por exemplo quanto ao modo, ao tempo e ao lugar do cumprimento. Nesse caso, o consenso precisa ser homologado em juízo, com a participação do Ministério Público."
+  ],
+  [
+   "Ter um direito indisponível dispensa a audiência de conciliação ou mediação?",
+   "Não, por si só. A audiência deixa de ser feita quando as duas partes manifestam desinteresse ou quando a causa não admite autocomposição, e a existência de direito indisponível pode ainda deixar margem para transação. Cada caso depende dos fatos."
+  ]
+ ],
+ "007-cap01-resultados-que-forca-tem-o-acordo-e": [
+  [
+   "Um acordo de mediação sem homologação tem força de título executivo?",
+   "Sim. O termo final de mediação com acordo, sem homologação, é título executivo extrajudicial. Se for homologado judicialmente, passa a ser título executivo judicial."
+  ],
+  [
+   "Qual a diferença entre um acordo homologado em juízo e um não homologado?",
+   "A homologação transforma o acordo em título executivo judicial, enquanto o termo final de mediação sozinho é título extrajudicial. A força jurídica do acordo depende, portanto, do caminho percorrido."
+  ]
+ ],
+ "008-cap01-teoria-do-conflito-a-leitura-moderna": [
+  [
+   "O conflito é sempre algo ruim, segundo a teoria moderna?",
+   "Não. A teoria moderna vê o conflito como inerente à vida social e capaz de efeitos produtivos, como mudança e ajuste de expectativas. O que diferencia o conflito saudável do nocivo é o processo com que ele é tratado."
+  ],
+  [
+   "Por que é importante agir cedo diante de um conflito?",
+   "Porque os conflitos tendem a escalar em espiral, com cada reação sentida como agressão e respondida com mais intensidade. Por isso a intervenção precoce é mais eficaz, e em estágios avançados é preciso desescalar antes de negociar."
+  ]
+ ],
+ "009-cap01-mapa-do-capitulo": [
+  [
+   "Qual a diferença entre conciliação, mediação e arbitragem no mapa do capítulo?",
+   "No mapa, o conciliador não tem vínculo prévio com as partes e pode sugerir soluções, o mediador tem vínculo e apenas auxilia, e o árbitro decide. Conciliação e mediação são formas de autocomposição assistida, e a arbitragem é uma forma de heterocomposição."
+  ],
+  [
+   "Um acordo precisa ser homologado para ter força jurídica?",
+   "Segundo o post, a homologação judicial faz do acordo um título judicial. O termo final de mediação é título extrajudicial e passa a ser judicial se for homologado."
+  ]
+ ],
+ "010-cap02-anatomia-do-conflito": [
+  [
+   "O que é um conflito e por que a percepção das partes importa?",
+   "Conflito é uma relação em que as partes percebem objetivos, interesses ou valores como incompatíveis e agem a partir dessa percepção. Como depende da percepção, e não só dos fatos, informação, escuta e reformulação podem resolver conflitos que uma sentença não resolveria."
+  ],
+  [
+   "Conflito, disputa e lide são a mesma coisa?",
+   "Não. O conflito é o fenômeno mais amplo, com emoções, histórias e relações; a disputa é o episódio específico, expresso em uma reivindicação; e a lide é a disputa já traduzida para a linguagem jurídica e apta a ser levada a juízo. Quanto mais se avança nessa escala, mais se perdem os elementos não jurídicos do conflito."
+  ]
+ ],
+ "011-cap02-tipologia-as-cinco-causas-do-conflit": [
+  [
+   "Quais são as cinco causas de conflito apontadas por Christopher Moore?",
+   "São dados (informação), interesses, estrutura, valores e relacionamento. Identificar a causa ajuda a escolher a intervenção mais adequada."
+  ],
+  [
+   "Por que conflitos de valores são os mais difíceis de resolver por consenso?",
+   "Porque as partes não aceitam negociar aquilo que consideram inegociável. A estratégia costuma ser delimitar o que se discute e separar o acordo prático da adesão ao valor do outro."
+  ]
+ ],
+ "012-cap02-dinamica-a-escalada-do-conflito": [
+  [
+   "Como os conflitos crescem até ficarem difíceis de resolver?",
+   "Eles escalam em espiral: cada reação é sentida como agressão e provoca resposta mais intensa, as queixas se generalizam e as partes se polarizam. Friedrich Glasl descreveu esse processo em nove estágios, agrupados em três níveis."
+  ],
+  [
+   "Por que é importante agir cedo diante de um conflito?",
+   "Segundo o post, quanto mais cedo ocorre a conversa estruturada, maior a chance de acordo e menor o custo. Em estágios avançados é preciso primeiro reduzir a temperatura e restabelecer um mínimo de respeito antes de pedir propostas."
+  ]
+ ],
+ "013-cap02-estilos-de-lidar-com-o-conflito-thom": [
+  [
+   "Quais são os cinco estilos de lidar com o conflito descritos no instrumento Thomas-Kilmann?",
+   "São competir, colaborar, transigir, evitar e acomodar, que combinam assertividade (cuidado com os próprios interesses) e cooperação (cuidado com os interesses do outro). Nenhum estilo é o certo: o bom negociador varia o estilo conforme o caso."
+  ],
+  [
+   "Qual a diferença entre posição e interesse numa negociação?",
+   "Posição é o que a parte diz que quer, a exigência declarada. Interesse é o porquê da posição, ou seja, o que a parte busca atender com ela, como segurança, tempo ou reputação."
+  ]
+ ],
+ "014-cap02-os-quatro-principios-da-negociacao-b": [
+  [
+   "O que é o método de Harvard de negociação?",
+   "É a negociação baseada em princípios, proposta no livro Como Chegar ao Sim, de Fisher, Ury e Patton, como alternativa à barganha posicional. Ele se apoia em quatro pilares: separar as pessoas do problema, focar nos interesses, inventar opções de ganhos mútuos e insistir em critérios objetivos."
+  ],
+  [
+   "O que significa separar as pessoas do problema numa negociação?",
+   "Significa distinguir a substância do conflito da relação entre as partes, tratando emoções, percepções e comunicação de forma direta. Na prática, reconhece-se o sentimento do outro sem validar a pretensão e reformulam-se acusações em termos neutros."
+  ]
+ ],
+ "015-cap02-maana-batna-valor-de-reserva-e-zona": [
+  [
+   "O que é a MAANA (ou BATNA) em uma negociação?",
+   "É a melhor alternativa à negociação de um acordo, isto é, o que a parte fará se não houver acordo. Ela define o poder de negociação e serve de régua para o valor de reserva, o ponto abaixo do qual não convém fechar acordo."
+  ],
+  [
+   "O que é a zona de acordo possível (ZOPA)?",
+   "É o intervalo entre os valores de reserva das duas partes. Se os valores não se sobrepõem, não há acordo racional possível, a menos que a negociação mude as variáveis; o exemplo numérico do post usa valores fictícios e cada caso depende dos fatos."
+  ]
+ ],
+ "016-cap02-negociacao-distributiva-e-integrativ": [
+  [
+   "Qual a diferença entre negociação distributiva e integrativa?",
+   "Na distributiva, parte-se de um bolo de tamanho fixo e o que um ganha o outro perde. Na integrativa, o foco são interesses e opções, o bolo pode crescer e a relação tende a se preservar."
+  ],
+  [
+   "O que é ancoragem em uma negociação?",
+   "É o viés pelo qual o primeiro número apresentado influencia todas as estimativas seguintes, como a primeira oferta ou o valor da inicial. Para neutralizá-lo, o texto sugere usar critérios objetivos e reancorar com padrões."
+  ]
+ ],
+ "017-cap02-acesso-a-justica-cultura-da-pacifica": [
+  [
+   "O que são as ondas de acesso à justiça de Cappelletti e Garth?",
+   "São três movimentos de reforma do acesso ao sistema de justiça: a assistência judiciária aos pobres, a representação dos interesses difusos e coletivos e o novo enfoque de acesso à justiça, que inclui meios como conciliação, mediação e arbitragem."
+  ],
+  [
+   "O que significa a expressão cultura da pacificação?",
+   "É a proposta, ligada a Kazuo Watanabe, de valorizar o consenso quando for apropriado e a sentença quando for necessária, em contraponto à cultura da sentença. Parte da ideia de que acesso à justiça é receber tratamento adequado do conflito."
+  ]
+ ],
+ "018-cap02-aplicacao-ao-processo-calculo-racion": [
+  [
+   "Como se avalia se vale a pena fazer um acordo em vez de seguir com o processo?",
+   "O post descreve a análise de decisão: estimar o resultado possível, sua probabilidade, os custos, o tempo, a capacidade de execução e fatores não monetários. O acordo é racional quando o valor da proposta, líquido de custos e ajustado pelo tempo, supera o valor esperado da sentença."
+  ],
+  [
+   "Esse cálculo substitui o juízo ético do advogado?",
+   "Não. O cálculo é um instrumento, e não um substituto, do juízo ético do profissional, que deve informar o cliente com honestidade sobre chances e riscos e respeitar a autonomia dele. Cada caso depende dos fatos."
+  ]
+ ],
+ "019-cap03-por-que-estudar-a-historia-e-o-direi": [
+  [
+   "Por que a história ajuda a entender as regras atuais sobre consenso?",
+   "Segundo o post, regras como a audiência do art. 334 do CPC, em que se comparece sem obrigação de fazer acordo, só fazem sentido à luz de uma trajetória em que o consenso ora foi condição de acesso ao processo, ora foi desprestigiado, ora voltou como política pública."
+  ],
+  [
+   "A tentativa de conciliação já foi obrigatória antes de se processar alguém no Brasil?",
+   "Sim. O post conta que a Constituição de 1824 (art. 161) previa que nenhum processo começaria sem a tentativa de reconciliação, e o Regulamento 737, de 1850, repetiu a exigência para causas comerciais, com algumas exceções."
+  ]
+ ],
+ "020-cap03-o-cpc-de-1973-o-juiz-e-a-conciliacao": [
+  [
+   "Como o CPC de 1973 tratava a conciliação?",
+   "O CPC de 1973 concebia o processo como relação essencialmente adjudicatória, mas foi reformado para valorizar a conciliação. O inciso IV do art. 125, incluído pela Lei 8.952/1994, passou a incumbir o juiz de tentar conciliar as partes a qualquer tempo."
+  ],
+  [
+   "O que foram os Juizados de Pequenas Causas?",
+   "Foram criados pela Lei 7.244/1984 para julgar, à escolha do autor, causas de reduzido valor econômico, com oralidade, simplicidade, informalidade, economia processual e celeridade, buscando sempre que possível a conciliação. Foi a primeira grande experiência brasileira de justiça de massa com foco em conciliação, e a lei foi depois revogada pela Lei 9.099/1995."
+  ]
+ ],
+ "021-cap03-a-constituicao-de-1988-e-a-lei-9-099": [
+  [
+   "Como a Constituição de 1988 trata a solução consensual de conflitos?",
+   "O preâmbulo fala em solução pacífica das controvérsias, o art. 5º, XXXV garante que a lei não exclui da apreciação do Judiciário lesão ou ameaça a direito, e o art. 98, I prevê os juizados especiais. O preâmbulo não tem força normativa autônoma, mas orienta a interpretação."
+  ],
+  [
+   "O que é a Lei 9.099/1995?",
+   "É a lei que dispôs sobre os Juizados Especiais Cíveis e Criminais, regulamentando o art. 98, I da Constituição. Seu processo busca, sempre que possível, a conciliação ou a transação."
+  ]
+ ],
+ "022-cap03-a-lei-de-arbitragem-1996-e-sua-const": [
+  [
+   "O que a Lei de Arbitragem permite e quem pode usá-la?",
+   "A Lei 9.307/1996 permite que pessoas capazes de contratar usem a arbitragem para resolver litígios sobre direitos patrimoniais disponíveis. O árbitro é juiz de fato e de direito, e a sentença arbitral tem os mesmos efeitos da sentença judicial."
+  ],
+  [
+   "A Lei de Arbitragem foi considerada constitucional?",
+   "Sim. O Supremo Tribunal Federal, em 12 de dezembro de 2001, entendeu a lei constitucional, por maioria, e rejeitou a alegação de ofensa à inafastabilidade do controle jurisdicional."
+  ]
+ ],
+ "023-cap03-o-movimento-pela-conciliacao-e-a-res": [
+  [
+   "O que foi a Resolução CNJ 125/2010?",
+   "Foi a norma que instituiu a Política Judiciária Nacional de Tratamento Adequado dos Conflitos de Interesses, tornando a conciliação e a mediação política permanente do Judiciário. Ela também criou os Núcleos Permanentes (NUPEMEC) e os Centros Judiciários (CEJUSCs) e aprovou o Código de Ética de Conciliadores e Mediadores."
+  ],
+  [
+   "Quais leis de 2015 moldaram o sistema atual de consenso?",
+   "Foram três: a Lei 13.105 (novo CPC), a Lei 13.129 (reforma da Lei de Arbitragem) e a Lei 13.140 (Lei de Mediação). O CPC colocou a solução consensual entre as normas fundamentais do processo."
+  ]
+ ],
+ "024-cap03-desenvolvimentos-posteriores-e-direi": [
+  [
+   "A nova lei de licitações trata de mediação e arbitragem?",
+   "Sim. O post informa que a Lei 14.133/2021 prevê meios alternativos de prevenção e resolução de controvérsias, como conciliação, mediação, comitê de resolução de disputas e arbitragem."
+  ],
+  [
+   "Como surgiu o movimento de ADR nos Estados Unidos?",
+   "Segundo o post, o movimento de ADR (resolução alternativa de disputas) se desenvolveu a partir da década de 1970, em reação à sobrecarga e ao custo da litigância. A ideia do tribunal multiportas é atribuída a Frank Sander, em conferência de 1976."
+  ]
+ ],
+ "025-cap03-linha-do-tempo-da-legislacao-consens": [
+  [
+   "Desde quando existe a ideia de conciliação prévia no direito brasileiro?",
+   "A linha do tempo do post começa em 1824, com os arts. 161 e 162 da Constituição do Império, que previam a conciliação prévia como condição para iniciar processo e os juízes de paz. Em 1850, o Regulamento 737 também previu a conciliação prévia nas causas comerciais, com exceções."
+  ],
+  [
+   "Quais foram alguns marcos mais recentes da legislação consensual?",
+   "O post destaca, entre outros, a Resolução CNJ 125 de 2010, que instituiu a Política Judiciária Nacional de Tratamento Adequado dos Conflitos, e o ano de 2015, com o CPC, a reforma da arbitragem e a Lei de Mediação. Aparecem ainda a Lei 14.133 de 2021, sobre meios alternativos nas contratações públicas, e a Lei 14.879 de 2024, sobre eleição de foro."
+  ]
+ ],
+ "026-cap04-negociacao-a-autocomposicao-sem-terc": [
+  [
+   "O que é negociação e em que ela difere da conciliação e da mediação?",
+   "Na negociação, as próprias partes conversam e compõem o conflito sem a ajuda de terceiro. Na conciliação e na mediação há um terceiro, que apenas ajuda as partes a negociar melhor, e quem decide continua sendo as partes."
+  ],
+  [
+   "O Código de Processo Civil regula a negociação direta?",
+   "Não, pois ela pertence à liberdade contratual. O Código reconhece sua importância ao admitir técnicas negociais nas sessões de conciliação e mediação e ao impor a advogados, defensores públicos e membros do Ministério Público o dever de estimular a solução consensual."
+  ]
+ ],
+ "027-cap04-os-principios-do-art-166-do-cpc": [
+  [
+   "Quais princípios orientam a conciliação e a mediação segundo o CPC?",
+   "O art. 166 enumera a independência, a imparcialidade, a autonomia da vontade, a confidencialidade, a oralidade, a informalidade e a decisão informada."
+  ],
+  [
+   "Alguém pode ser obrigado a fazer acordo em uma mediação ou conciliação?",
+   "Não. Pela autonomia da vontade, as partes decidem se, como e quanto compor, e ninguém é forçado a acordar. O facilitador também não substitui o advogado, pois não dá aconselhamento jurídico individual."
+  ]
+ ],
+ "028-cap04-escolha-do-facilitador-art-168-do-cp": [
+  [
+   "As partes podem escolher quem será o conciliador ou mediador?",
+   "Sim. O art. 168 do CPC permite que as partes escolham, de comum acordo, o conciliador, o mediador ou a câmara privada, e o profissional escolhido pode ou não estar cadastrado no tribunal. Se não houver acordo, haverá distribuição entre os cadastrados."
+  ],
+  [
+   "O que é um negócio jurídico processual?",
+   "É o ato de vontade em que as partes, dentro do processo ou com vistas a ele, definem efeitos sobre o procedimento ou sobre situações processuais. Ele trata do modo de resolver o conflito, e não do conteúdo da relação de direito material."
+  ]
+ ],
+ "029-cap04-o-art-190-do-cpc": [
+  [
+   "O que as partes podem combinar sobre o processo segundo o art. 190 do CPC?",
+   "Quando o processo trata de direitos que admitem autocomposição, partes plenamente capazes podem estipular mudanças no procedimento e convencionar sobre seus ônus, poderes, faculdades e deveres processuais, antes ou durante o processo."
+  ],
+  [
+   "O juiz pode recusar um acordo processual das partes?",
+   "Só em hipóteses limitadas: nulidade, inserção abusiva em contrato de adesão ou manifesta situação de vulnerabilidade de uma das partes. Segundo o post, o controle é de validade e não de conveniência, então o juiz não pode recusar só por achar a convenção inadequada."
+  ]
+ ],
+ "030-cap04-negocios-tipicos-e-atipicos": [
+  [
+   "Qual a diferença entre negócio processual típico e atípico?",
+   "Os típicos têm requisitos próprios previstos em dispositivos específicos, como a eleição de foro do art. 63. Os atípicos se fundam na cláusula geral do art. 190, como a ampliação ou redução de prazos ou o rateio de despesas processuais."
+  ],
+  [
+   "O que mudou na cláusula de eleição de foro com a Lei 14.879/2024?",
+   "Segundo o post, a cláusula só produz efeito se constar de instrumento escrito, referir-se a negócio jurídico determinado e guardar pertinência com o domicílio ou a residência de uma das partes ou com o local da obrigação. O juiz pode reconhecer de ofício a ineficácia da cláusula abusiva antes da citação, e na relação de consumo a regra não se aplica quando prejudicar o consumidor."
+  ]
+ ],
+ "031-cap04-o-calendario-processual-art-191-e-li": [
+  [
+   "O que é o calendário processual?",
+   "É um acordo entre o juiz e as partes que fixa as datas para a prática dos atos processuais, útil em causas complexas. Ele vincula as partes e o juiz, e seus prazos só mudam em casos excepcionais e justificados."
+  ],
+  [
+   "O que uma convenção processual não pode fazer?",
+   "Segundo o texto, ela não pode dispor sobre os poderes do juiz, suprimir o contraditório gerando desigualdade nem afastar normas de ordem pública. A validade de cada cláusula depende do caso concreto."
+  ]
+ ],
+ "032-cap04-termo-de-ajustamento-de-conduta-como": [
+  [
+   "O que é um termo de ajustamento de conduta (TAC)?",
+   "É um instrumento de autocomposição em que o legitimado, como o Ministério Público, e o interessado ajustam o cumprimento de obrigações para prevenir ou reparar lesão a direito. A Resolução CNMP 179/2017 o define como negócio jurídico com eficácia de título executivo extrajudicial."
+  ],
+  [
+   "O Ministério Público pode renunciar a direitos em um TAC?",
+   "Não, porque o membro do Ministério Público não é titular dos direitos tutelados. Ele negocia o modo, o tempo e o lugar do cumprimento e a compensação de danos, mas não o se cumprir."
+  ]
+ ],
+ "033-cap05-natureza-e-teoria-do-negocio-juridic": [
+  [
+   "Por que se fala em \"negócio\" jurídico processual?",
+   "Porque o CPC de 2015 reconheceu que, dentro de certos limites, a vontade das partes pode escolher efeitos processuais. O art. 190 permite que as partes construam o procedimento naquilo que não ferir a ordem pública processual."
+  ],
+  [
+   "Quando o juiz pode recusar a aplicação de uma convenção processual?",
+   "O post explica que, ao recusar a aplicação, o juiz está declarando que a convenção, naquele caso, é nula, abusiva ou ineficaz diante da vulnerabilidade da parte. Isso é analisado no plano da validade, e cada caso depende dos fatos."
+  ]
+ ],
+ "034-cap05-classificacoes-uteis": [
+  [
+   "Qual a diferença entre negócio processual típico e atípico?",
+   "Os típicos estão previstos em artigos específicos, com requisitos próprios, como a eleição de foro, o calendário processual e a distribuição convencional do ônus da prova. Os atípicos se fundam na cláusula geral do art. 190 e ficam limitados pelos requisitos dele."
+  ],
+  [
+   "Qual a diferença entre negócio processual pré-processual e incidental?",
+   "O pré-processual é celebrado antes do processo, em geral por cláusula contratual, e exige cuidado porque as partes decidem sem conhecer o litígio. O incidental é celebrado durante o processo, com ciência do conflito concreto e, em regra, com assistência técnica."
+  ]
+ ],
+ "035-cap05-requisitos-de-validade-em-detalhe": [
+  [
+   "Quais são os requisitos para um negócio processual ser válido?",
+   "Segundo o post, o art. 190 exige que a causa admita autocomposição e que as partes sejam plenamente capazes, além de vontade livre e boa-fé. A convenção só pode tratar de ônus, poderes, faculdades e deveres processuais das partes, e não alcança os poderes do juiz, terceiros nem normas de ordem pública."
+  ],
+  [
+   "O juiz pode controlar um negócio processual?",
+   "Sim, o controle pode ser feito de ofício ou a requerimento, conforme o parágrafo único do art. 190, e a parte interessada pode alegar a invalidade na primeira oportunidade. Cada caso depende dos fatos, especialmente quando há vulnerabilidade de uma das partes."
+  ]
+ ],
+ "036-cap05-clausulas-comuns-o-que-se-pode-e-o-q": [
+  [
+   "Quais cláusulas processuais costumam ser admitidas pelas partes?",
+   "O quadro do post indica, em geral, como admitidas a alteração de prazos de atos das partes, o calendário processual, a suspensão do processo por convenção, o saneamento consensual e a perícia consensual. Ele é um guia de raciocínio e não um catálogo de respostas."
+  ],
+  [
+   "Quais cláusulas são consideradas inválidas?",
+   "O quadro aponta como inválidas as que vedam ao juiz a tutela de urgência, as que dispensam o contraditório gerando desigualdade e as que alteram competência absoluta ou regras de ordem pública. Cada caso depende dos requisitos do art. 190."
+  ]
+ ],
+ "037-cap05-quem-pode-celebrar-e-jurisprudencia": [
+  [
+   "Quem pode celebrar convenções processuais?",
+   "Podem celebrá-las as pessoas jurídicas de direito privado e as pessoas naturais plenamente capazes. O post também menciona a Fazenda Pública, desde que haja autorização e se observem a legalidade e a supremacia do interesse público."
+  ],
+  [
+   "A Fazenda Pública pode fazer convenção processual?",
+   "Segundo a doutrina citada no post, sim, desde que haja autorização e sejam observadas a legalidade e a supremacia do interesse público. Cada caso depende dos fatos e das regras aplicáveis."
+  ]
+ ],
+ "038-cap05-modelos-de-clausulas-didaticos": [
+  [
+   "Posso usar os modelos de cláusulas do post diretamente em um contrato?",
+   "Não sem cuidado. Os modelos são autorais, ilustrativos e simplificados, e devem ser adaptados ao contrato, às partes e ao tempo, além de revistos por advogado antes de qualquer uso real."
+  ],
+  [
+   "O que prevê o modelo de cláusula de mediação prévia com standstill?",
+   "Ele prevê que, antes de ajuizar ação ou instaurar arbitragem, a parte notifique a outra para uma primeira reunião de mediação. As partes se comprometem a comparecer a essa reunião, sem obrigação de nela permanecer, e a não ajuizar ação até o fim da mediação ou o prazo previsto, ressalvadas as medidas de urgência."
+  ]
+ ],
+ "039-cap05-relacao-com-outros-institutos": [
+  [
+   "O negócio processual do art. 190 é a mesma coisa que arbitragem?",
+   "Não. O post explica que a arbitragem afasta a jurisdição estatal e tem lei própria, enquanto o negócio processual do art. 190 altera o procedimento dentro da jurisdição. As duas figuras podem coexistir."
+  ],
+  [
+   "A convenção processual vira título executivo como um acordo homologado?",
+   "Segundo o post, a autocomposição homologada produz título executivo judicial, mas a convenção processual, por si, não é título e produz efeitos conforme o seu conteúdo."
+  ]
+ ],
+ "040-cap06-o-lugar-da-conciliacao-no-sistema-e": [
+  [
+   "Onde o CPC de 2015 trata da solução consensual dos conflitos?",
+   "O art. 3º do CPC de 2015 coloca a autocomposição entre as normas fundamentais: manda o Estado promover, sempre que possível, a solução consensual e determina que juízes, advogados, defensores públicos e membros do Ministério Público estimulem a conciliação e a mediação, inclusive no curso do processo."
+  ],
+  [
+   "Em quais ambientes a conciliação pode acontecer?",
+   "O post cita a conciliação judicial no CPC, conduzida em centros judiciários ou pelo conciliador do juízo, e a conciliação nos Juizados Especiais, regida por leis próprias. Há ainda a conciliação extrajudicial, em câmaras privadas, órgãos institucionais ou por profissionais independentes, e a da Justiça do Trabalho, que segue a CLT."
+  ]
+ ],
+ "041-cap06-escolha-cadastro-e-capacitacao-arts": [
+  [
+   "As partes podem escolher o conciliador ou o mediador?",
+   "Sim, de comum acordo, e o profissional escolhido pode ou não estar cadastrado no tribunal. Não havendo acordo, há distribuição entre os cadastrados, observada a formação."
+  ],
+  [
+   "Conciliadores e mediadores são remunerados?",
+   "Em regra recebem conforme tabela fixada pelo tribunal, com parâmetros do CNJ, ressalvado o quadro próprio. A conciliação e a mediação também podem ser feitas como trabalho voluntário, conforme a regulamentação do tribunal."
+  ]
+ ],
+ "042-cap06-impedimento-quarentena-e-exclusao-ar": [
+  [
+   "O que o conciliador ou mediador deve fazer se estiver impedido?",
+   "Deve comunicar imediatamente, de preferência por meio eletrônico, e devolver os autos ao juiz ou ao coordenador do centro, que faz nova distribuição. Se a causa for apurada depois de iniciado o procedimento, ele interrompe a atividade, lavra ata e solicita nova distribuição."
+  ],
+  [
+   "O que é a quarentena do conciliador e do mediador?",
+   "É o prazo de 1 ano, contado do término da última audiência em que atuou, durante o qual o facilitador não pode assessorar, representar ou patrocinar qualquer das partes. Não se confunde com o afastamento cautelar, que pode durar até 180 dias."
+  ]
+ ],
+ "043-cap06-dialogo-entre-o-cpc-e-a-lei-de-media": [
+  [
+   "Se as duas partes não querem a audiência de mediação, o juiz ainda a designa?",
+   "O post explica que prevalece a leitura conjunta do CPC e da Lei de Mediação. Como a autonomia da vontade é princípio da mediação, o desinteresse de ambas as partes continua a afastar a audiência."
+  ],
+  [
+   "Quais causas os Juizados Especiais Cíveis podem julgar?",
+   "São as causas cíveis de menor complexidade, como as de valor até 40 salários mínimos, a ação de despejo para uso próprio e as possessórias sobre imóveis de valor não superior a esse limite. Ficam excluídas, por exemplo, as causas de natureza alimentar, falimentar, fiscal e de interesse da Fazenda Pública."
+  ]
+ ],
+ "044-cap06-juizados-especiais-da-fazenda-public": [
+  [
+   "Que tipo de causa os Juizados da Fazenda Pública julgam?",
+   "Causas cíveis de interesse dos Estados, do Distrito Federal, dos Territórios e dos Municípios, até 60 salários mínimos. O post lista exclusões, como mandado de segurança, desapropriação, ação de improbidade e execuções fiscais."
+  ],
+  [
+   "Os representantes do poder público podem fazer acordo nos Juizados?",
+   "Sim, dentro dos limites da lei. Nos Juizados da Fazenda, os representantes judiciais dos réus podem conciliar, transigir ou desistir nos termos da lei do respectivo ente, e nos Juizados Federais o art. 10 autoriza a União, autarquias, fundações e empresas públicas federais a fazer o mesmo."
+  ]
+ ],
+ "045-cap06-conciliacao-na-justica-do-trabalho-v": [
+  [
+   "Como funciona a conciliação na Justiça do Trabalho?",
+   "Na CLT, os dissídios individuais e coletivos estão sempre sujeitos à conciliação, e há duas propostas obrigatórias: na abertura da audiência e após as razões finais. Frustrada a conciliação, o procedimento segue para instrução e julgamento."
+  ],
+  [
+   "Passar pela comissão de conciliação prévia é obrigatório antes de entrar com a reclamação trabalhista?",
+   "Segundo o post, em 2018 o Plenário do STF assentou nas ADIs 2139, 2160 e 2237 que a submissão prévia à comissão é meio legítimo, mas não obrigatório, de solução de conflitos. Por isso ela não pode ser exigida como condição para ajuizar a reclamação."
+  ]
+ ],
+ "046-cap07-o-que-o-conciliador-faz-e-o-que-nao": [
+  [
+   "O conciliador pode sugerir soluções para o conflito?",
+   "Sim, o art. 165, § 2º do CPC lhe permite sugerir soluções para o litígio. Mesmo assim, ele não julga, não impõe e não ameaça, pois a decisão é das partes."
+  ],
+  [
+   "Quais princípios orientam o trabalho do conciliador?",
+   "O post cita independência, imparcialidade, autonomia da vontade, confidencialidade, oralidade, informalidade e decisão informada. A decisão informada significa que a parte deve entender o que aceita."
+  ]
+ ],
+ "047-cap07-preparacao-da-sessao-e-roteiro-de-au": [
+  [
+   "Como o conciliador se prepara antes da audiência?",
+   "Ele lê o processo, confere a representação das partes e os poderes para negociar e transigir, verifica seus próprios impedimentos, prepara o ambiente e prevê o tempo da sessão."
+  ],
+  [
+   "Como é o roteiro de uma audiência de conciliação?",
+   "O roteiro tem seis fases: abertura e declaração inicial, exposição das versões, esclarecimento e reformulação, identificação de interesses e geração de opções, teste de realidade e negociação, e fechamento com redação do termo."
+  ]
+ ],
+ "048-cap07-tecnicas-do-conciliador-em-quadro-e": [
+  [
+   "Que técnicas o conciliador usa para ajudar as partes?",
+   "O quadro do post lista técnicas como rapport, escuta ativa, paráfrase e resumo, recontextualização, perguntas abertas, validação das emoções, geração de opções, teste de realidade e caucus. Elas vêm da teoria da negociação e da prática de mediação."
+  ],
+  [
+   "Qual a diferença entre persuadir e constranger numa conciliação?",
+   "O art. 165, § 2º, proíbe qualquer tipo de constrangimento ou intimidação. São legítimas condutas como esclarecer o procedimento e apresentar riscos de forma equilibrada, e são indevidas, por exemplo, afirmar que a parte vai perder se não houver acordo hoje ou ameaçar com demora."
+  ]
+ ],
+ "049-cap07-redacao-do-termo-de-acordo": [
+  [
+   "O que não pode faltar num termo de acordo bem redigido?",
+   "Segundo o post, o termo deve ser claro, exequível e completo, com qualificação das partes, objeto, obrigações com prazos e valores, multa pelo descumprimento, quitação, custas e honorários, pedido de homologação e assinaturas. Também é preciso evitar expressões vagas como \"em breve\" no lugar de prazos certos."
+  ],
+  [
+   "Um acordo precisa ser homologado pelo juiz para poder ser cobrado?",
+   "Não necessariamente. O post explica que a sentença homologatória forma título executivo judicial, mas o acordo extrajudicial também pode ter força executiva em certas hipóteses, como o instrumento referendado pelos advogados dos transatores. Cada caso depende dos fatos e da forma do acordo."
+  ]
+ ],
+ "050-cap07-conciliacao-em-materia-de-familia": [
+  [
+   "Como o CPC trata a conciliação nas ações de família?",
+   "O CPC reserva às ações de família, como divórcio, guarda e visitação, um regime próprio, no qual todos os esforços serão empreendidos para a solução consensual (art. 694). O juiz pode contar com profissionais de outras áreas, como psicologia e serviço social, e a audiência pode ter tantas sessões quantas forem necessárias."
+  ],
+  [
+   "A conciliação em família é indicada quando há violência doméstica?",
+   "O post destaca a triagem de segurança: a conciliação pressupõe igualdade mínima de poder e ausência de coação, e casos de violência exigem cuidado redobrado, sessões separadas e, muitas vezes, o afastamento do método. Nas ações de guarda, o juiz indaga sobre risco de violência antes da audiência; cada caso depende dos fatos."
+  ]
+ ],
+ "051-cap07-conciliacao-em-materia-de-consumo-e": [
+  [
+   "Que cuidados a conciliação de consumo exige?",
+   "É preciso observar a vulnerabilidade do consumidor, pois cláusulas de quitação ampla e confidencialidade são sensíveis. O consumidor pode aceitar valor baixo por cansaço, por isso deve saber ao que está renunciando."
+  ],
+  [
+   "Como é a conciliação na Justiça do Trabalho?",
+   "A CLT submete os dissídios à conciliação e determina propostas conciliatórias na abertura e ao final da instrução, em regra conduzidas pelo juiz. O juiz deve recusar acordo lesivo, fraudulento ou fruto de lide simulada."
+  ]
+ ],
+ "052-cap07-conciliacao-pre-processual-e-extraju": [
+  [
+   "Como funciona a conciliação pré-processual?",
+   "Ela ocorre nos Cejuscs antes do ajuizamento: a parte reclamante convida a reclamada para uma sessão. Se há acordo, ele é homologado a pedido; se não há, o interessado segue para a via judicial."
+  ],
+  [
+   "O que pode levar à nulidade de um acordo em conciliação?",
+   "O post cita, entre outros, a falta de poderes do signatário, a coação, a ameaça ou a promessa de resultado, a lide simulada ou fraude e a cláusula obscura ou ilíquida. Cada caso depende dos fatos."
+  ]
+ ],
+ "053-cap08-natureza-e-ambito-da-lei": [
+  [
+   "O que a Lei 13.140/2015 considera mediação?",
+   "A atividade técnica exercida por terceiro imparcial sem poder decisório, que, escolhido ou aceito pelas partes, as auxilia e estimula a identificar ou desenvolver soluções consensuais. Ou seja, o mediador não julga nem impõe a solução."
+  ],
+  [
+   "Que tipo de conflito pode ser levado à mediação?",
+   "Pode ser mediado o conflito sobre direitos disponíveis ou sobre direitos indisponíveis que admitam transação, no todo ou em parte. Quando o consenso envolve direitos indisponíveis, mas transigíveis, ele deve ser homologado em juízo, com a participação do Ministério Público."
+  ]
+ ],
+ "054-cap08-principios-art-2o": [
+  [
+   "Quais são os princípios da mediação na Lei de Mediação?",
+   "O art. 2º enumera oito: imparcialidade do mediador, isonomia entre as partes, oralidade, informalidade, autonomia da vontade, busca do consenso, confidencialidade e boa-fé."
+  ],
+  [
+   "Quem tem cláusula de mediação no contrato é obrigado a participar da mediação?",
+   "A obrigação é só de comparecer à primeira reunião. Segundo o post, ninguém é obrigado a permanecer em procedimento de mediação, pois a permanência é sempre voluntária."
+  ]
+ ],
+ "055-cap08-o-mediador-arts-4o-a-9o": [
+  [
+   "Quem escolhe o mediador e o que ele faz?",
+   "O mediador é designado pelo tribunal ou escolhido pelas partes. Sua função é conduzir o procedimento de comunicação entre elas, buscando o entendimento e o consenso e facilitando a resolução do conflito, com gratuidade assegurada aos necessitados."
+  ],
+  [
+   "O mediador precisa ser formado em Direito?",
+   "Segundo o post, o mediador judicial não precisa ser graduado em Direito: basta curso superior reconhecido concluído há pelo menos dois anos e a capacitação exigida. O mediador extrajudicial precisa ser pessoa capaz, de confiança das partes e capacitada para fazer mediação."
+  ]
+ ],
+ "056-cap08-procedimento-comum-arts-14-a-20": [
+  [
+   "Posso fazer mediação enquanto um processo está em andamento?",
+   "Sim. As partes pedem ao juiz ou árbitro a suspensão do processo por prazo suficiente para a solução consensual, e a suspensão não impede medidas de urgência."
+  ],
+  [
+   "Como termina o procedimento de mediação?",
+   "Ele se encerra com o termo final, quando há acordo ou quando não se justificam novos esforços, por declaração do mediador ou de qualquer das partes. O termo final com acordo é título executivo extrajudicial e, se homologado em juízo, título executivo judicial."
+  ]
+ ],
+ "057-cap08-mediacao-extrajudicial-arts-21-a-23": [
+  [
+   "Como é feito o convite para uma mediação extrajudicial?",
+   "O convite pode ser feito por qualquer meio de comunicação e deve indicar o escopo proposto, a data e o local da primeira reunião. Se não for respondido em até 30 dias do recebimento, considera-se rejeitado."
+  ],
+  [
+   "O que a cláusula de mediação precisa conter?",
+   "No mínimo, o prazo mínimo e máximo para a primeira reunião, o local, os critérios de escolha do mediador ou da equipe e a penalidade para quem convidado não comparecer. Esses itens podem ser substituídos pela indicação do regulamento de uma instituição idônea de mediação."
+  ]
+ ],
+ "058-cap08-mediacao-judicial-arts-24-a-29": [
+  [
+   "Qual o prazo da mediação judicial?",
+   "O procedimento deve ser concluído em até 60 dias, contados da primeira sessão, salvo se as partes, de comum acordo, pedirem prorrogação. Havendo acordo, o juiz arquiva o processo e, se solicitado pelas partes, homologa o acordo por sentença."
+  ],
+  [
+   "As partes podem recusar o mediador na mediação judicial?",
+   "Em regra, os mediadores judiciais não dependem de prévia aceitação das partes, observados o impedimento e a suspeição. Na mediação extrajudicial, ao contrário, a escolha é feita pelas partes ou por critério contratual."
+  ]
+ ],
+ "059-cap08-confidencialidade-arts-30-e-31": [
+  [
+   "O que foi dito na mediação pode ser usado depois num processo?",
+   "Em regra, não. A informação do procedimento é confidencial em relação a terceiros e não pode ser revelada sequer em processo arbitral ou judicial, e a prova apresentada em desacordo com a regra não é admitida. Há exceções, como a decisão expressa das partes em sentido diverso ou a exigência de lei."
+  ],
+  [
+   "A confidencialidade da mediação protege também quem cometeu um crime?",
+   "Não. O post informa que a informação relativa à ocorrência de crime de ação pública não está abrigada pela confidencialidade. Ela também não afasta o dever de prestar informações à administração tributária após o termo final da mediação."
+  ]
+ ],
+ "060-cap08-mediacao-pela-internet-e-comparacao": [
+  [
+   "A mediação pode ser feita pela internet?",
+   "Sim. O art. 46 da Lei de Mediação admite que ela seja feita pela internet ou por outro meio de comunicação que permita a transação à distância, desde que as partes estejam de acordo. A parte domiciliada no exterior pode se submeter à mediação segundo a lei brasileira."
+  ],
+  [
+   "Se eu comparecer à audiência de mediação, sou obrigado a ficar até o fim?",
+   "Segundo o post, o art. 2º, § 2º, da Lei de Mediação garante que, depois de comparecer, ninguém é obrigado a permanecer. Já o art. 334, § 8º, do CPC pune a ausência injustificada à audiência judicial."
+  ]
+ ],
+ "061-cap08-modelos-e-tecnicas-visao-introdutori": [
+  [
+   "A Lei de Mediação adota um modelo oficial de mediação?",
+   "Não. A Lei 13.140 não adota modelo oficial, e a escolha depende do mediador, do caso e do regulamento da câmara. A doutrina cita, por exemplo, os modelos facilitativo, transformativo e circular-narrativo."
+  ],
+  [
+   "O que o mediador não deve fazer durante a sessão?",
+   "Ele não deve antecipar resultado para pressionar, ameaçar com a demora nem impor valor. Sua postura é explicar o procedimento, escutar cada parte e verificar se todos compreenderam o que assinam."
+  ]
+ ],
+ "062-cap09-o-que-muda-de-uma-area-para-outra-e": [
+  [
+   "O método da mediação muda conforme a área do conflito?",
+   "Não, o método é o mesmo: um terceiro imparcial, sem poder decisório, que auxilia as partes a encontrar soluções consensuais. O que varia é o tipo de relação, o poder entre as partes, a disponibilidade do direito, os terceiros afetados e a norma setorial aplicável."
+  ],
+  [
+   "Toda situação é adequada para a mediação?",
+   "Nem sempre. O mediador deve triar o caso e verificar se as partes têm condições de negociar livremente e com informação suficiente. Quando não têm, o método deve ser adaptado ou dispensado."
+  ]
+ ],
+ "063-cap09-mediacao-empresarial": [
+  [
+   "Por que a mediação é vantajosa em conflitos entre empresas?",
+   "Porque esses conflitos envolvem relações duradouras, segredos e reputação, e a mediação oferece sigilo, rapidez, soluções criativas e preservação da relação. Exemplos de soluções são a renegociação de prazos, preços e governança."
+  ],
+  [
+   "O que é a cláusula de standstill nos contratos?",
+   "É o compromisso de não iniciar arbitragem ou ação por certo prazo ou até uma condição, com suspensão pelo árbitro ou juiz, previsto no art. 23 da Lei de Mediação. As medidas de urgência continuam possíveis."
+  ]
+ ],
+ "064-cap09-mediacao-comunitaria-e-mediacao-esco": [
+  [
+   "Que tipos de conflito a mediação comunitária costuma tratar?",
+   "Conflitos de vizinhança, moradia, uso de espaços comuns, ruído, animais e convivência de bairro. Muitas vezes os mediadores são membros capacitados da própria comunidade, o que aproxima linguagem e confiança."
+  ],
+  [
+   "A mediação escolar serve para casos graves, como violência ou abuso?",
+   "Não. Segundo o post, a mediação escolar atua em conflitos de menor gravidade, e situações de violência grave, abuso, crimes ou risco à integridade exigem encaminhamento imediato aos órgãos competentes."
+  ]
+ ],
+ "065-cap09-mediacao-fundiaria-e-conflitos-colet": [
+  [
+   "O que o CPC prevê nos conflitos coletivos pela posse de imóvel?",
+   "Quando o esbulho ou a turbação afirmado na petição inicial houver ocorrido há mais de ano e dia, o juiz deve designar audiência de mediação antes de apreciar o pedido de liminar (art. 565). O Ministério Público é intimado e, havendo gratuidade da justiça, também a Defensoria Pública."
+  ],
+  [
+   "Por que a mediação é importante nesses conflitos fundiários?",
+   "Esses conflitos envolvem centenas de famílias, direitos fundamentais como a moradia e a política urbana. A mediação abre um canal de diálogo, permite soluções negociadas, como prazo para desocupação ou reassentamento, e reduz o risco de violência em reintegrações forçadas."
+  ]
+ ],
+ "066-cap09-mediacao-em-saude-e-modelos-de-media": [
+  [
+   "A mediação em saúde substitui a tutela de urgência?",
+   "Não. A mediação não substitui a tutela de urgência, e a Lei 13.140 ressalva medidas de urgência durante a suspensão do processo. Cada caso depende dos fatos."
+  ],
+  [
+   "Quais são os principais modelos de mediação?",
+   "O quadro do post apresenta o facilitativo, focado em interesses, o transformativo, focado na relação, o circular-narrativo, focado nas narrativas, e o avaliativo. Este último é mais próximo da conciliação e controvertido na mediação pura."
+  ]
+ ],
+ "067-cap09-ferramentas-do-mediador": [
+  [
+   "O que é a reformulação feita pelo mediador?",
+   "É a ferramenta que tira a acusação e traz o interesse. Por exemplo, a frase \"ele é irresponsável\" pode virar \"você precisa de previsibilidade\"."
+  ],
+  [
+   "O que é o caucus na mediação?",
+   "É a sessão privada, na qual o mediador se reúne separadamente com as partes para explorar limites e emoções com sigilo. A informação dada nessa sessão não pode ser revelada às demais partes, salvo autorização expressa."
+  ]
+ ],
+ "068-cap09-o-que-o-mediador-nao-faz": [
+  [
+   "O mediador pode decidir o conflito ou aconselhar juridicamente as partes?",
+   "Não. O mediador não decide nem impõe acordos, e também não aconselha juridicamente, porque as partes têm advogados ou defensores."
+  ],
+  [
+   "O mediador pode depois atuar como árbitro, testemunha ou advogado de uma das partes?",
+   "Não como árbitro nem como testemunha no conflito em que atuou. Além disso, por um ano ele não pode assessorar, representar ou patrocinar uma das partes."
+  ]
+ ],
+ "069-cap10-conceitos-odr-mediacao-digital-e-con": [
+  [
+   "O que é ODR?",
+   "ODR (online dispute resolution) é o conjunto de meios e ferramentas de solução de conflitos mediados por tecnologia. O post distingue três níveis: comunicação digital, plataformas de negociação assistida e negociação automatizada ou assistida por algoritmos."
+  ],
+  [
+   "Posso fazer uma mediação pela internet?",
+   "Pode, desde que as partes estejam de acordo. O art. 46 da Lei de Mediação admite a mediação pela internet ou por outro meio que permita a transação à distância, e o CPC admite audiência de conciliação ou mediação por meio eletrônico."
+  ]
+ ],
+ "070-cap10-a-resolucao-cnj-358-2020": [
+  [
+   "O que a Resolução CNJ 358 de 2020 regulamenta?",
+   "Ela regulamenta a criação de soluções tecnológicas para a resolução de conflitos pelo Judiciário por meio da conciliação e da mediação. Determina que os tribunais disponibilizem, em até 18 meses, um sistema informatizado para isso, chamado SIREC."
+  ],
+  [
+   "Quem é responsável pelo sistema criado a partir dessa resolução?",
+   "Segundo o post, o sistema pode ser desenvolvido pelo próprio tribunal ou contratado, com preferência pelo desenvolvimento colaborativo na Plataforma Digital do Poder Judiciário. A titularidade do sistema e das interfaces de integração cabe aos tribunais, e o estágio da implantação varia em cada um."
+  ]
+ ],
+ "071-cap10-plataformas-e-ecossistema": [
+  [
+   "Que tipos de plataformas existem para resolver conflitos online?",
+   "O post cita plataformas do Judiciário, plataformas governamentais de consumo, plataformas de agências reguladoras, plataformas privadas de ODR e serviços públicos de mediação digital. O Consumidor.gov.br é o serviço federal de consumo mais conhecido."
+  ],
+  [
+   "O que avaliar na qualidade de uma plataforma de resolução online?",
+   "Os critérios apontados são acessibilidade, segurança, confidencialidade, neutralidade, interoperabilidade e assinatura eletrônica válida. Por exemplo, pergunta-se se a plataforma grava a sessão e se o algoritmo favorece o litigante habitual."
+  ]
+ ],
+ "072-cap10-confidencialidade-e-protecao-de-dado": [
+  [
+   "A confidencialidade vale também na mediação feita online?",
+   "Sim. As regras de confidencialidade da Lei 13.140 aplicam-se integralmente à mediação digital. O dever alcança o mediador, as partes, prepostos, advogados, assessores técnicos e outras pessoas de confiança."
+  ],
+  [
+   "Quais riscos a mediação digital traz para o sigilo?",
+   "O post cita a gravação da sessão, a presença oculta de terceiros, o vazamento de arquivos e mensagens, o uso secundário de dados pela plataforma e a captura de tela de propostas. Por isso se recomendam regras claras no início da sessão."
+  ]
+ ],
+ "073-cap10-roteiro-de-uma-sessao-por-videoconfe": [
+  [
+   "O que se deve preparar antes de uma mediação por videoconferência?",
+   "É preciso confirmar que as partes concordam com a mediação à distância, fazer teste técnico, reunir os documentos necessários e enviar por escrito as regras de confidencialidade, gravação e conduta. Também se oferece alternativa presencial quando houver dificuldade de acesso."
+  ],
+  [
+   "Como o mediador deve proceder na abertura da sessão online?",
+   "Ele verifica a identidade dos presentes, apresenta todos e declara que não há terceiros ocultos. Faz ainda a declaração de abertura, com seu papel, a voluntariedade, a confidencialidade e a proibição de gravação, e informa o protocolo para falhas de conexão."
+  ]
+ ],
+ "074-cap10-valor-juridico-do-acordo-firmado-onl": [
+  [
+   "Um acordo feito por videoconferência tem valor jurídico?",
+   "Sim, segundo o post. O termo final de mediação com acordo é título executivo extrajudicial, e o acordo em audiência judicial eletrônica é reduzido a termo e homologado por sentença, com eficácia de título executivo judicial."
+  ],
+  [
+   "Quais são os riscos da mediação online?",
+   "O post cita exclusão digital, assimetria de poder entre as partes, perda de qualidade da escuta, problemas de segurança e privacidade, coação invisível e automação excessiva. A decisão deve continuar sendo das partes, e ninguém é obrigado a permanecer no procedimento."
+  ]
+ ],
+ "075-cap10-conciliacao-e-mediacao-online-no-con": [
+  [
+   "Como costuma funcionar a mediação online nas relações de consumo?",
+   "A lógica típica é: a reclamação é registrada em uma plataforma, a empresa responde em prazo, pode haver mediação ou conciliação online e, se houver acordo, é lavrado um termo eletrônico. Se não houver, o consumidor pode recorrer ao Judiciário."
+  ],
+  [
+   "Usar uma plataforma de acordo online impede o consumidor de ir à Justiça?",
+   "Não. O post explica que o consumidor deve entender que a plataforma não o impede de ir ao Judiciário e deve conhecer os efeitos do acordo, como quitação, prazos e obrigações. Manter a voluntariedade e a informação é o desafio desse modelo."
+  ]
+ ],
+ "076-cap11-onde-este-capitulo-se-encaixa-e-natu": [
+  [
+   "Qual a diferença entre arbitragem e mediação ou conciliação?",
+   "Na arbitragem, as partes escolhem um terceiro privado que decide, e a decisão vale como sentença, o que é heterocomposição por vontade das partes. Na autocomposição, as próprias partes constroem a solução."
+  ],
+  [
+   "A arbitragem viola o direito de acesso ao Judiciário?",
+   "Segundo o post, o STF declarou a constitucionalidade da Lei de Arbitragem em 2001, entendendo que a cláusula compromissória não ofende a inafastabilidade da jurisdição. Ninguém é obrigado a arbitrar, e a renúncia é válida porque o direito é disponível e a parte é capaz."
+  ]
+ ],
+ "077-cap11-arbitrabilidade-quem-pode-e-sobre-o": [
+  [
+   "Quais são os dois filtros para saber se um conflito pode ir à arbitragem?",
+   "O art. 1º da Lei 9.307/1996 exige, de um lado, a capacidade de contratar (filtro subjetivo) e, de outro, que o litígio trate de direitos patrimoniais disponíveis (filtro objetivo)."
+  ],
+  [
+   "A administração pública pode participar de arbitragem?",
+   "Sim, a administração pública, direta e indireta, pode usar a arbitragem para direitos patrimoniais disponíveis. Nesse caso a arbitragem será sempre de direito e respeitará o princípio da publicidade."
+  ]
+ ],
+ "078-cap11-a-convencao-de-arbitragem": [
+  [
+   "Qual a diferença entre cláusula compromissória e compromisso arbitral?",
+   "A cláusula compromissória é firmada antes do conflito, geralmente no contrato, para litígios que possam surgir. O compromisso arbitral é firmado depois, para submeter à arbitragem um litígio já existente."
+  ],
+  [
+   "O que é cláusula cheia e cláusula vazia?",
+   "Cláusula cheia é a que já traz os elementos para instituir a arbitragem sem nova colaboração da parte, como a indicação da câmara e do regulamento. Cláusula vazia apenas diz que as partes arbitrarão, sem indicar como, e a lei oferece o caminho dos arts. 6º e 7º."
+  ]
+ ],
+ "079-cap11-resistencia-a-instituicao-arts-6o-e": [
+  [
+   "O que fazer quando uma parte se recusa a iniciar a arbitragem prevista em cláusula?",
+   "A parte interessada notifica a outra para firmar o compromisso arbitral, e o silêncio ou a recusa equivalem a resistência. Em seguida, pode pedir ao juiz a citação da outra parte, e a sentença que julgar procedente o pedido vale como compromisso arbitral."
+  ],
+  [
+   "Quem pode ser árbitro?",
+   "Segundo o art. 13, qualquer pessoa capaz que tenha a confiança das partes. A lei não exige formação jurídica nem inscrição em ordem profissional, e o número de árbitros deve ser sempre ímpar."
+  ]
+ ],
+ "080-cap11-o-procedimento-arbitral": [
+  [
+   "Quem define as regras do procedimento arbitral?",
+   "O procedimento obedece ao que as partes estabelecerem na convenção, que pode se reportar às regras de um órgão arbitral institucional ou delegar ao árbitro a regulação. Em qualquer caso, devem ser respeitados o contraditório, a igualdade das partes, a imparcialidade do árbitro e seu livre convencimento."
+  ],
+  [
+   "O árbitro pode determinar medidas que exigem força, como uma penhora?",
+   "Não, o árbitro não tem poder de coerção. Quando o ato exige coerção, os árbitros expedem uma carta arbitral para que o órgão do Judiciário pratique ou determine o cumprimento do ato."
+  ]
+ ],
+ "081-cap11-a-sentenca-arbitral": [
+  [
+   "Qual é o prazo para a sentença arbitral?",
+   "É o estipulado pelas partes e, se nada foi convencionado, seis meses contados da instituição da arbitragem ou da substituição do árbitro. As partes e os árbitros podem prorrogar o prazo de comum acordo."
+  ],
+  [
+   "Cabe recurso contra a sentença arbitral?",
+   "Não, ela não fica sujeita a recurso nem a homologação pelo Judiciário. A parte pode, em 5 dias, pedir ao árbitro que corrija erro material ou esclareça obscuridade, dúvida ou contradição, mas isso não é recurso."
+  ]
+ ],
+ "082-cap11-o-controle-judicial-nulidade": [
+  [
+   "Quando uma sentença arbitral pode ser anulada?",
+   "O art. 32 lista hipóteses como convenção de arbitragem nula, sentença de quem não podia ser árbitro, sentença fora dos limites da convenção, prevaricação, concussão ou corrupção passiva e desrespeito aos princípios do contraditório, da igualdade e da imparcialidade."
+  ],
+  [
+   "Erro do árbitro ao julgar o mérito anula a sentença?",
+   "Por si só, não. A ação de nulidade controla a regularidade do procedimento, e não o acerto da decisão. O pedido deve ser feito em até 90 dias após a notificação da sentença."
+  ]
+ ],
+ "083-cap11-arbitragem-e-administracao-publica": [
+  [
+   "A administração pública pode se submeter à arbitragem?",
+   "Sim. A Lei 13.129/2015 deu base geral a essa possibilidade. O núcleo é a disponibilidade: a Administração não negocia o interesse público primário, mas pode arbitrar questões patrimoniais disponíveis de contratos."
+  ],
+  [
+   "Que regras especiais valem para a arbitragem com o Estado?",
+   "Segundo o post, a arbitragem deve ser sempre de direito e com publicidade. A Lei 14.133/2021 também prevê critérios isonômicos, técnicos e transparentes para a escolha de árbitros."
+  ]
+ ],
+ "084-cap11-arbitragem-e-direito-do-trabalho": [
+  [
+   "Pode haver arbitragem em conflito trabalhista individual?",
+   "Só em hipótese específica. O art. 507-A da CLT permite cláusula compromissória nos contratos com remuneração superior a duas vezes o limite máximo dos benefícios do Regime Geral de Previdência Social, desde que por iniciativa do empregado ou com a sua concordância expressa. Fora dessa hipótese, a cláusula é nula, segundo o post."
+  ],
+  [
+   "A arbitragem pode ser usada em conflitos coletivos de trabalho?",
+   "Sim. A Constituição prevê que, frustrada a negociação coletiva, as partes poderão eleger árbitros. O post cita ainda a arbitragem de ofertas finais na participação nos lucros ou resultados, em que o árbitro escolhe integralmente uma das propostas."
+  ]
+ ],
+ "085-cap11-jurisprudencia-e-sumulas-essenciais": [
+  [
+   "A Lei de Arbitragem é constitucional?",
+   "Segundo o post, sim: no julgamento da SE 5.206, em 2001, o STF declarou por maioria constitucional a Lei de Arbitragem. Entendeu que a cláusula compromissória e o suprimento judicial da vontade da parte recalcitrante não ofendem o art. 5º, XXXV, da Constituição."
+  ],
+  [
+   "O que diz a Súmula 485 do STJ sobre arbitragem?",
+   "Ela afirma que a Lei de Arbitragem se aplica aos contratos que contenham cláusula arbitral, ainda que celebrados antes da sua edição. O post também registra que, no CC 111.230/DF, o STJ reconheceu natureza jurisdicional à atividade desenvolvida na arbitragem."
+  ]
+ ],
+ "086-cap12-antecedentes-da-lei-de-1996-a-reform": [
+  [
+   "O que a Lei 9.307/1996 mudou na arbitragem?",
+   "Deu força obrigatória à cláusula compromissória, dispensou a homologação da sentença arbitral e equiparou seus efeitos aos da sentença judicial. Antes, o regime exigia homologação judicial do laudo."
+  ],
+  [
+   "O que diz a Súmula 485 do STJ?",
+   "Diz que a Lei de Arbitragem se aplica aos contratos com cláusula arbitral, ainda que celebrados antes da sua edição. Na prática, cláusulas arbitrais firmadas antes de 1996 têm a eficácia da nova lei."
+  ]
+ ],
+ "087-cap12-arbitragem-institucional-e-ad-hoc": [
+  [
+   "Qual a diferença entre arbitragem ad hoc e institucional?",
+   "Na ad hoc, as partes ou os árbitros definem o procedimento caso a caso, sem instituição que o administre. Na institucional, a convenção remete ao regulamento de uma câmara, que administra o procedimento."
+  ],
+  [
+   "O que faz uma câmara de arbitragem?",
+   "Ela recebe o requerimento, notifica a parte contrária, auxilia na constituição do tribunal, cobra as taxas e fiscaliza prazos. Cada câmara tem regulamento próprio, por isso a primeira pergunta é qual regulamento a cláusula adotou."
+  ]
+ ],
+ "088-cap12-clausulas-patologicas-e-arbitragens": [
+  [
+   "O que são cláusulas patológicas na arbitragem?",
+   "São convenções defeituosas que dificultam ou impedem a instituição da arbitragem, como indicar uma câmara que não existe, prever regras incompatíveis ou prever número par de árbitros sem desempate."
+  ],
+  [
+   "Como se resolve uma cláusula arbitral com defeito?",
+   "A saída da lei é o art. 7º: o juiz integra o compromisso, tentando a conciliação e, não havendo acordo, decidindo. Em caso de dúvida, a tendência é prestigiar a vontade de arbitrar, salvo quando a patologia impeça de forma insanável identificar essa vontade."
+  ]
+ ],
+ "089-cap12-arbitragem-internacional": [
+  [
+   "O que é uma sentença arbitral estrangeira?",
+   "Pelo critério territorial da Lei 9.307, é a sentença arbitral proferida fora do território nacional. Segundo o post, não importam a nacionalidade das partes, a língua ou a lei aplicável, mas onde a sentença foi proferida."
+  ],
+  [
+   "Como uma sentença arbitral estrangeira passa a valer no Brasil?",
+   "Ela precisa ser homologada pelo Superior Tribunal de Justiça. O STJ não reexamina o mérito, mas verifica requisitos formais e a ordem pública, e o pedido exige documentos como o original ou cópia certificada da sentença, com tradução oficial."
+  ]
+ ],
+ "090-cap12-arbitragem-com-a-administracao-publi": [
+  [
+   "Que tipo de conflito com a União pode ir para arbitragem segundo o Decreto 10.025/2019?",
+   "O decreto regulamenta a arbitragem nos setores portuário e de transportes, em litígios entre a União ou entidades federais e os concessionários e outros operadores. Só podem ser arbitrados direitos patrimoniais disponíveis, como o reequilíbrio econômico-financeiro, indenizações por extinção do contrato e inadimplemento contratual."
+  ],
+  [
+   "Como deve ser essa arbitragem com a Administração Pública?",
+   "O post indica que ela é de direito, e não de equidade, aplica a legislação brasileira, ocorre no Brasil e em português, com informações públicas, ressalvados os segredos legais. Dá-se preferência à arbitragem institucional, em câmara credenciada pela AGU."
+  ]
+ ],
+ "091-cap13-tres-familias-num-so-capitulo-e-prat": [
+  [
+   "O que são as práticas colaborativas?",
+   "É um método em que cada parte contrata um advogado formado no método e todos assinam um termo se comprometendo a resolver o conflito sem litígio. Se uma parte for ao Judiciário, os advogados se retiram e as partes precisam contratar novos."
+  ],
+  [
+   "As práticas colaborativas têm lei federal própria?",
+   "Segundo o post, até onde as fontes oficiais consultadas indicam, não há norma federal específica. O CPC oferece base geral, como o estímulo aos métodos consensuais e a possibilidade de acordos processuais."
+  ]
+ ],
+ "092-cap13-justica-restaurativa-resolucao-cnj-2": [
+  [
+   "O que é a Justiça Restaurativa no Judiciário?",
+   "É a política regulamentada pela Resolução CNJ 225, de 31 de maio de 2016. Reúne princípios, métodos e técnicas para tratar conflitos que geram dano, com participação do ofensor, da vítima, das famílias e da comunidade, com apoio de facilitadores."
+  ],
+  [
+   "Qual o foco da Justiça Restaurativa?",
+   "O foco está na satisfação das necessidades de todos os envolvidos e na responsabilização ativa de quem contribuiu direta ou indiretamente para o fato danoso. Cada caso depende dos fatos."
+  ]
+ ],
+ "093-cap13-consensualidade-penal-o-ponto-de-par": [
+  [
+   "O consenso no processo penal acaba com a obrigatoriedade da ação penal pública?",
+   "Não. A consensualidade não revoga essa regra, mas abre exceções que a lei desenha, como a transação e a suspensão do processo na Lei 9.099/1995, o ANPP no CPP e a colaboração premiada. O MP não pode criar condições que a lei não prevê."
+  ],
+  [
+   "O que é o acordo de não persecução penal (ANPP)?",
+   "É um acordo previsto no art. 28-A do CPP, incluído pela Lei 13.964/2019, que o Ministério Público poderá propor quando necessário e suficiente para a reprovação e a prevenção do crime. Entre os eixos, está a confissão formal e circunstanciada de infração sem violência ou grave ameaça. O detalhe, segundo o post, está no capítulo 14."
+  ]
+ ],
+ "094-cap13-colaboracao-premiada-cautelas": [
+  [
+   "O que é a colaboração premiada?",
+   "Segundo o post, é um negócio jurídico processual e meio de obtenção de prova, que pressupõe utilidade e interesse públicos. A homologação pelo juiz verifica regularidade, legalidade e voluntariedade."
+  ],
+  [
+   "O colaborador precisa ter advogado e pode ser condenado só pelo que ele mesmo disser?",
+   "O post explica que nenhuma tratativa pode ocorrer sem advogado constituído ou defensor público. Além disso, nenhuma medida cautelar, recebimento de denúncia ou sentença condenatória pode se fundar apenas nas declarações do colaborador."
+  ]
+ ],
+ "095-cap13-mediacao-e-limites-no-processo-penal": [
+  [
+   "A Lei de Mediação permite mediação no processo penal?",
+   "Não. Segundo o post, a Lei 13.140/2015 cuida de particulares e da administração pública e não cria mediação penal que substitua a ação penal pública. No processo penal, o espaço consensual é o dos institutos próprios e da justiça restaurativa."
+  ],
+  [
+   "Por que o juiz e o Ministério Público participam de acordos sobre direitos indisponíveis?",
+   "Porque o consenso sobre direitos indisponíveis, mas transigíveis, exige homologação judicial com oitiva do Ministério Público (art. 3º, § 2º, da Lei de Mediação). O post usa isso para ilustrar que o juiz participa sempre que há interesse público envolvido."
+  ]
+ ],
+ "096-cap14-fundamentos-justica-negocial-e-oport": [
+  [
+   "O Ministério Público pode negociar livremente no processo penal?",
+   "Não. O sistema brasileiro adota a obrigatoriedade como regra e a oportunidade regrada como exceção, de modo que o consenso penal não é livre e depende do que a lei prevê. O juiz controla a legalidade e a voluntariedade, não a conveniência."
+  ],
+  [
+   "Quais infrações são de menor potencial ofensivo?",
+   "Segundo o art. 61 da Lei 9.099, são as contravenções penais e os crimes com pena máxima não superior a 2 anos, cumulada ou não com multa. A Lei Maria da Penha afasta a transação penal e a suspensão condicional do processo nos crimes de violência doméstica contra a mulher."
+  ]
+ ],
+ "097-cap14-composicao-dos-danos-civis-e-transac": [
+  [
+   "O que acontece quando há composição dos danos civis na audiência preliminar?",
+   "O acordo é reduzido a escrito e, homologado pelo juiz por sentença irrecorrível, tem eficácia de título a ser executado no juízo cível. Em ação penal privada ou pública condicionada à representação, acarreta a renúncia ao direito de queixa ou representação."
+  ],
+  [
+   "O que é a transação penal?",
+   "É a proposta do Ministério Público de aplicação imediata de pena restritiva de direitos ou multa, sem pena privativa de liberdade. Ela não é admitida em certas situações, como a de quem já foi condenado a pena privativa de liberdade por sentença definitiva."
+  ]
+ ],
+ "098-cap14-suspensao-condicional-do-processo-ar": [
+  [
+   "Quais os requisitos da suspensão condicional do processo?",
+   "Pena mínima igual ou inferior a um ano, acusado que não esteja sendo processado nem tenha sido condenado por outro crime, e presença dos demais requisitos da suspensão condicional da pena. O MP propõe ao oferecer a denúncia."
+  ],
+  [
+   "O que acontece se o acusado cumprir o período de prova?",
+   "Se o prazo, de dois a quatro anos, terminar sem revogação, o juiz declara extinta a punibilidade. Se o acusado não aceitar a proposta, o processo prossegue."
+  ]
+ ],
+ "099-cap14-o-acordo-de-nao-persecucao-penal-cpp": [
+  [
+   "O que é o acordo de não persecução penal?",
+   "Segundo o post, é um negócio jurídico processual penal de natureza híbrida, instituído em lei pela Lei 13.964/2019, que incluiu o art. 28-A no CPP. Ele é processual por permitir a composição antes da ação penal e material por prever a extinção da punibilidade a quem cumprir o acordo."
+  ],
+  [
+   "Quais são os requisitos para esse acordo?",
+   "O post lista, entre outros, a confissão formal e circunstanciada, infração sem violência ou grave ameaça, pena mínima inferior a 4 anos e acordo necessário e suficiente para a reprovação e prevenção do crime. Cada caso depende dos fatos e da análise do Ministério Público."
+  ]
+ ],
+ "100-cap14-acordo-de-nao-persecucao-civel-lei-8": [
+  [
+   "O que é o acordo de não persecução cível?",
+   "É o acordo em que o Ministério Público, conforme as circunstâncias do caso, pode ajustar com o investigado ou demandado, desde que haja ao menos o integral ressarcimento do dano e a reversão à pessoa jurídica lesada da vantagem indevida obtida (art. 17-B). Ele exige oitiva do ente lesado, aprovação do órgão competente do MP em até 60 dias, se anterior à ação, e homologação judicial."
+  ],
+  [
+   "O que acontece se o acordo for descumprido?",
+   "Segundo o post, o investigado ou demandado fica impedido de celebrar novo acordo por 5 anos, contados do conhecimento do descumprimento pelo Ministério Público. Cada caso depende dos termos do acordo e dos fatos."
+  ]
+ ],
+ "101-cap14-colaboracao-premiada-lei-12-850-2013": [
+  [
+   "A colaboração premiada é uma prova?",
+   "Não em si. Segundo o post, é negócio jurídico processual e meio de obtenção de prova, e a palavra do colaborador é elemento que precisa ser corroborado."
+  ],
+  [
+   "O juiz participa da negociação do acordo de colaboração?",
+   "Não, a negociação ocorre entre o delegado de polícia ou o Ministério Público, o investigado e o defensor. O juiz atua depois, na homologação, em que examina regularidade, legalidade, adequação dos benefícios e voluntariedade."
+  ]
+ ],
+ "102-cap15-o-estado-como-parte-em-conflitos-con": [
+  [
+   "O poder público pode fazer acordos para resolver conflitos?",
+   "Sim, mas apenas nos limites da lei. O administrador só pode transigir quando a lei autoriza e nos termos em que autoriza, e o ato deve ser motivado, publicado e submetido a controle."
+  ],
+  [
+   "Para que servem as câmaras de prevenção e resolução administrativa de conflitos?",
+   "Podem ser criadas por União, Estados, Distrito Federal e Municípios no âmbito da Advocacia Pública. Têm competência para dirimir conflitos entre órgãos públicos, avaliar pedidos de composição entre particular e pessoa jurídica de direito público e promover, quando couber, a celebração de TAC."
+  ]
+ ],
+ "103-cap15-ambito-federal-transacao-por-adesao": [
+  [
+   "O que é a transação por adesão na administração pública federal?",
+   "É a transação em controvérsias jurídicas da administração federal direta, autarquias e fundações, com base em autorização do Advogado-Geral da União fundada em jurisprudência pacífica ou em parecer aprovado pelo Presidente da República. Os requisitos são fixados em resolução administrativa."
+  ],
+  [
+   "Quem adere à transação precisa abrir mão de algo?",
+   "Sim. A adesão implica renúncia ao direito sobre o qual se fundam ação ou recurso, administrativo ou judicial, quanto ao objeto da resolução. Se a pessoa for parte em ação coletiva, a renúncia deve ser expressa, por petição ao juiz."
+  ]
+ ],
+ "104-cap15-transacao-tributaria-lei-13-988-2020": [
+  [
+   "O que é a transação tributária da Lei 13.988/2020?",
+   "É a transação resolutiva de litígio relativo à cobrança de créditos da Fazenda Pública, de natureza tributária ou não tributária, feita mediante concessões mútuas entre a União e o devedor."
+  ],
+  [
+   "O devedor tem direito a fazer a transação com a União?",
+   "Não. O post explica que a União pode transigir quando houver, motivadamente, interesse público, e o devedor não tem direito subjetivo à transação. Na transação por adesão, ele aceita todas as condições fixadas no edital, sem negociar cláusulas."
+  ]
+ ],
+ "105-cap15-acordo-de-leniencia-lei-12-846-2013": [
+  [
+   "O que é o acordo de leniência da Lei 12.846/2013?",
+   "É o ajuste em que a pessoa jurídica responsável por atos lesivos à administração pública colabora efetivamente com as investigações e o processo administrativo em troca de redução de sanções. A colaboração deve identificar os demais envolvidos, quando couber, e permitir obter com rapidez informações e documentos que comprovem o ilícito."
+  ],
+  [
+   "O acordo de leniência livra a empresa de reparar o dano?",
+   "Não. O post explica que o acordo não exime a pessoa jurídica da obrigação de reparar integralmente o dano, embora possa reduzir em até 2/3 o valor da multa e isentá-la de certas sanções. Se a empresa descumprir o acordo, fica impedida de celebrar novo por 3 anos."
+  ]
+ ],
+ "106-cap15-acordo-de-nao-persecucao-civel-tac-e": [
+  [
+   "O que é o termo de ajustamento de conduta (TAC)?",
+   "É o compromisso pelo qual o legitimado se obriga a adequar sua conduta às exigências legais, com eficácia de título executivo extrajudicial. O Ministério Público não pode renunciar a direito de que não é titular."
+  ],
+  [
+   "O que o acordo de não persecução cível exige no mínimo?",
+   "Exige o ressarcimento integral do dano e a reversão da vantagem indevida. Depende também da oitiva do ente lesado, da aprovação do órgão revisor do Ministério Público e de homologação judicial."
+  ]
+ ],
+ "107-cap15-demandas-de-massa-e-superendividamen": [
+  [
+   "Como a consensualidade ajuda nas demandas de massa?",
+   "Nas demandas repetitivas, ela serve para desafogar o Judiciário e dar isonomia a casos idênticos. Os instrumentos citados são a transação por adesão, as câmaras administrativas, a mediação coletiva de serviços públicos e a dispensa de ações e recursos pela AGU."
+  ],
+  [
+   "O que é superendividamento segundo o CDC?",
+   "É a impossibilidade manifesta de o consumidor, pessoa natural e de boa-fé, pagar a totalidade de suas dívidas de consumo. Não alcança quem contraiu as dívidas mediante fraude ou má-fé, ou para comprar produtos e serviços de luxo de alto valor."
+  ]
+ ],
+ "108-cap15-a-defensoria-publica-diante-da-admin": [
+  [
+   "Qual o papel da Defensoria Pública diante da transação por adesão?",
+   "A Defensoria orienta o assistido sobre a adesão prevista no art. 35 da Lei 13.140, lembrando que ela implica renúncia."
+  ],
+  [
+   "Os acordos extrajudiciais referendados pela Defensoria têm força executiva?",
+   "Segundo o post, a Defensoria pode referendar acordos extrajudiciais, que são reconhecidos como títulos executivos extrajudiciais."
+  ]
+ ],
+ "109-cap16-por-que-temas-especiais-e-improbidad": [
+  [
+   "É possível fazer acordo em ação de improbidade administrativa?",
+   "Sim. O post conta que a lei antes vedava o acordo, mas hoje admite o acordo de não persecução cível, que a Lei 14.230/2021 estruturou no art. 17-B da Lei 8.429/1992."
+  ],
+  [
+   "Direito indisponível pode ser objeto de acordo?",
+   "Segundo o post, indisponibilidade não significa intransigibilidade absoluta: o direito indisponível pode ser composto quanto ao modo, tempo e lugar do cumprimento. Na mediação, o consenso sobre esses direitos deve ser homologado em juízo, com oitiva do Ministério Público."
+  ]
+ ],
+ "110-cap16-tutela-coletiva-o-compromisso-de-aju": [
+  [
+   "O que é o compromisso de ajustamento de conduta (TAC)?",
+   "É o compromisso, previsto no art. 5º, § 6º, da Lei da Ação Civil Pública, pelo qual o interessado se ajusta às exigências legais perante um órgão público legitimado, mediante cominações. Ele tem eficácia de título executivo extrajudicial, de modo que, se descumprido, pode ser executado diretamente."
+  ],
+  [
+   "O TAC precisa ser homologado pelo juiz para valer?",
+   "Não, ele dispensa homologação judicial para valer como título. Pode ser levado ao juiz quando a ação já estiver em curso, caso em que a homologação o converte em título judicial."
+  ]
+ ],
+ "111-cap16-compromissos-na-area-ambiental-e-no": [
+  [
+   "O que é o termo de compromisso ambiental do art. 79-A da Lei 9.605/1998?",
+   "É um termo que órgãos ambientais do SISNAMA podem celebrar, com força de título executivo extrajudicial, com responsáveis por atividades que usem recursos ambientais. Seu objetivo é permitir que a atividade se ajuste às exigências do órgão."
+  ],
+  [
+   "Para que serve o compromisso do art. 26 da LINDB?",
+   "Autoriza a autoridade administrativa a celebrar compromisso com os interessados para eliminar irregularidade, incerteza jurídica ou situação contenciosa na aplicação do direito público. Ele só produz efeitos a partir da publicação oficial."
+  ]
+ ],
+ "112-cap16-consumidor-instrumentos-consensuais": [
+  [
+   "Quais meios consensuais o Código de Defesa do Consumidor oferece?",
+   "O post cita a convenção coletiva de consumo, o TAC em defesa do consumidor, os núcleos de conciliação e mediação de superendividamento e a conciliação no superendividamento. Também menciona a mediação e a conciliação no JEC e nos Procons."
+  ],
+  [
+   "Como funciona o tratamento do superendividamento em duas fases?",
+   "Primeiro há a conciliação, em audiência com a presença de todos os credores, para repactuar as dívidas em um plano de pagamento de até cinco anos, preservado o mínimo existencial. Se não houver acordo com algum credor, o juiz pode instaurar processo por superendividamento, com plano judicial compulsório."
+  ]
+ ],
+ "113-cap16-direitos-indisponiveis-e-acordos-em": [
+  [
+   "Pode haver acordo em ação civil pública ou coletiva?",
+   "Sim, a ação civil pública admite acordo em juízo e fora dele. Como o legitimado coletivo não é titular do direito, o acordo deve ser fiscalizado, e a homologação judicial é o momento em que o juiz verifica adequação, publicidade e respeito ao núcleo indisponível do direito."
+  ],
+  [
+   "O que é desjudicializar?",
+   "É retirar da via judicial atos que não envolvem litígio, atribuindo-os a notários e registradores. É forma de consensualidade porque a premissa é a concordância dos interessados, como no inventário e partilha extrajudiciais com herdeiros capazes e concordes."
+  ]
+ ],
+ "114-cap16-setor-regulado-e-camaras-administrat": [
+  [
+   "A Administração Pública pode usar mediação e arbitragem em conflitos com concessionárias?",
+   "Sim, conforme o post. A consensualidade no setor regulado ocorre por câmaras administrativas de resolução de conflitos, arbitragem para direitos patrimoniais disponíveis e mediação, comitês de resolução de disputas e arbitragem em contratos de concessão, conforme cláusula contratual e legislação setorial."
+  ],
+  [
+   "Que cuidados a Administração deve ter ao fazer esses acordos?",
+   "O princípio da legalidade se traduz em previsão legal ou regulamentar, publicidade, parecer jurídico prévio e respeito à indisponibilidade do interesse público primário."
+  ]
+ ],
+ "115-cap17-do-dever-de-estimular-ao-desenho-ins": [
+  [
+   "Quais normas sustentam a estrutura pública de conciliação e mediação no Brasil?",
+   "O post aponta três camadas: o CPC, que no art. 3º manda o Estado promover a solução consensual e nos arts. 165 a 175 cria os centros judiciários; a Lei 13.140/2015, sobre mediação; e a Resolução CNJ 125/2010, que institui a política nacional. A lei prevalece sobre a resolução, que detalha o modo de executar."
+  ],
+  [
+   "O que é a Política Judiciária Nacional de Tratamento Adequado dos Conflitos?",
+   "Instituída pela Resolução CNJ 125, ela busca assegurar a todos o direito à solução dos conflitos por meios adequados à sua natureza e peculiaridade. A ideia central é a adequação: a resolução não elege a mediação como melhor método em abstrato."
+  ]
+ ],
+ "116-cap17-nucleos-permanentes-nupemec-e-centro": [
+  [
+   "O que são os Nupemec?",
+   "São os Núcleos Permanentes de Métodos Consensuais de Solução de Conflitos, que os tribunais devem criar, coordenados por magistrados. Entre outras funções, desenvolvem a política judiciária de tratamento adequado dos conflitos, instalam os Cejuscs e promovem a capacitação."
+  ],
+  [
+   "O que fazem os Cejuscs?",
+   "Os Centros Judiciários de Solução de Conflitos e Cidadania são unidades do Judiciário responsáveis pelas sessões de conciliação e mediação e pelo atendimento e orientação do cidadão. As sessões pré-processuais devem ser feitas nos Centros."
+  ]
+ ],
+ "117-cap17-o-regime-do-cpc-para-conciliadores-e": [
+  [
+   "Qual a diferença entre conciliador e mediador no CPC?",
+   "O conciliador atua preferencialmente quando não houve vínculo anterior entre as partes e pode sugerir soluções. O mediador atua preferencialmente quando houve vínculo anterior e auxilia as partes a identificarem, por si, as soluções."
+  ],
+  [
+   "As partes podem escolher o conciliador ou mediador?",
+   "Sim, de comum acordo, e a escolha dispensa cadastro. Sem acordo, haverá distribuição entre os cadastrados, e mesmo o facilitador não cadastrado se submete aos princípios e ao dever de confidencialidade."
+  ]
+ ],
+ "118-cap17-o-mediador-na-lei-13-140-2015": [
+  [
+   "Quais princípios orientam a mediação na Lei 13.140/2015?",
+   "A imparcialidade do mediador, a isonomia entre as partes, a oralidade, a informalidade, a autonomia da vontade, a busca do consenso, a confidencialidade e a boa-fé. Se o contrato prevê mediação, as partes comparecem à primeira reunião, mas ninguém é obrigado a permanecer."
+  ],
+  [
+   "O que o mediador deve fazer se houver dúvida sobre sua imparcialidade?",
+   "Ele deve revelar às partes, antes de aceitar a função, qualquer fato que possa suscitar dúvida justificada sobre sua imparcialidade, e as partes podem recusá-lo. Aplicam-se a ele as mesmas hipóteses de impedimento e suspeição do juiz."
+  ]
+ ],
+ "119-cap17-justica-do-trabalho-e-defensoria": [
+  [
+   "Quem conduz conciliação e mediação na Justiça do Trabalho?",
+   "Segundo o curso citado no post, são magistrados e servidores do próprio Judiciário trabalhista, sob supervisão do magistrado, diferentemente do modelo do CPC, que admite facilitadores externos cadastrados."
+  ],
+  [
+   "Qual o papel da Defensoria Pública na mediação?",
+   "O defensor atua como assistente das partes na mediação (Lei 13.140, art. 10) e como facilitador em câmaras de conciliação e mediação, observados os impedimentos. O dever de priorizar a solução extrajudicial decorre de sua lei orgânica nacional."
+  ]
+ ],
+ "120-cap18-natureza-e-alcance-do-codigo-de-etic": [
+  [
+   "Para quem vale o Código de Ética da Resolução CNJ 125/2010?",
+   "Ele é o Anexo III da resolução e se aplica a conciliadores e mediadores judiciais, inclusive nos Centros e em outros órgãos judiciários em que ocorram sessões. Somente conciliadores e mediadores capacitados e cadastrados pelos tribunais podem atuar no Judiciário."
+  ],
+  [
+   "O que significa o princípio da confidencialidade para o conciliador e o mediador?",
+   "Significa o dever de manter sigilo sobre as informações obtidas na sessão, salvo autorização expressa das partes, violação à ordem pública ou às leis vigentes. O facilitador também não pode atuar como testemunha do caso nem como advogado dos envolvidos."
+  ]
+ ],
+ "121-cap18-regras-de-conduta-do-art-2o-e-condut": [
+  [
+   "Quais são as regras de conduta do facilitador no art. 2º do Código de Ética?",
+   "São cinco: informação, autonomia da vontade, ausência de obrigação de resultado, desvinculação da profissão de origem e compreensão quanto à conciliação e à mediação."
+  ],
+  [
+   "O conciliador ou mediador pode dar parecer jurídico a uma das partes?",
+   "Não, isso é apontado como conduta indevida. O adequado é indicar que a parte consulte um advogado, mantendo sigilo sobre o que foi dito em sessão privada, salvo autorização."
+  ]
+ ],
+ "122-cap18-hierarquia-de-deveres-codigo-cpc-e-l": [
+  [
+   "Que deveres o conciliador e o mediador têm em comum nas três fontes?",
+   "Confidencialidade, imparcialidade, autonomia da vontade e decisão informada aparecem no Código de Ética, no CPC e na Lei 13.140. Outros deveres, como competência e empoderamento, são exclusivos do Código de Ética."
+  ],
+  [
+   "O facilitador pode ser excluído do cadastro por má conduta?",
+   "Sim. O art. 173 do CPC prevê a exclusão por dolo ou culpa na condução do procedimento, violação da confidencialidade ou atuação apesar de impedimento ou suspeição. A apuração se dá em processo administrativo no tribunal, com contraditório."
+  ]
+ ],
+ "123-cap18-formacao-capacitacao-e-cadastro": [
+  [
+   "O mediador precisa ser advogado?",
+   "Não. No mediador extrajudicial basta ser capaz, ter a confiança das partes e ser capacitado. O mediador judicial precisa ser graduado há pelo menos dois anos em curso superior, que não precisa ser Direito, além de capacitado e cadastrado no tribunal."
+  ],
+  [
+   "Como funciona a capacitação de conciliadores e mediadores?",
+   "Só são admitidos os capacitados na forma do Anexo I da Resolução 125 do CNJ, com cursos que incluem estágio supervisionado. O CNJ define o parâmetro curricular e os tribunais realizam ou credenciam os cursos, e o aperfeiçoamento é permanente."
+  ]
+ ],
+ "124-cap18-decisoes-e-documentos-essenciais": [
+  [
+   "Posso usar em juízo uma prova obtida violando o sigilo da mediação?",
+   "Segundo o post, a prova obtida em violação ao sigilo da mediação é inadmissível por força do art. 30 da Lei 13.140."
+  ],
+  [
+   "Existe súmula do STF ou do STJ sobre o Código de Ética de mediadores?",
+   "O post informa que não foi identificada, em fonte oficial lida, súmula do STF ou do STJ sobre o Código de Ética, e que a fonte principal é o texto normativo. Qualquer tese específica encontrada em material de cursinho deve ser verificada no portal do tribunal."
+  ]
+ ]
+}
