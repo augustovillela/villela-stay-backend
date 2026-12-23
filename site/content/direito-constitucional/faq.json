@@ -1,1 +1,1682 @@
-{}
+{
+ "001-cap01-caso-de-abertura-e-conceito-de-const": [
+  [
+   "Quais são os sentidos clássicos de Constituição?",
+   "O post apresenta quatro sentidos clássicos, mais uma leitura que os une. O sentido sociológico, de Lassalle, vê a Constituição como a soma dos fatores reais de poder; o sentido político, de Schmitt, a vê como a decisão política fundamental do titular do poder constituinte."
+  ],
+  [
+   "O que significa dizer que um texto constitucional é uma \"mera folha de papel\"?",
+   "É a ideia de Lassalle: o documento escrito que não reflete os fatores reais de poder de um país é só uma folha de papel. A tese é descritiva, pois explica por que certos textos não funcionam, e não como os textos devem ser feitos."
+  ]
+ ],
+ "002-cap01-objeto-funcoes-e-elementos-e-estrutu": [
+  [
+   "Para que serve a Constituição, segundo o post?",
+   "O objeto da Constituição é organizar o Estado e o exercício do poder, limitar esse poder e reconhecer direitos fundamentais. A doutrina costuma listar ainda funções como garantir direitos, legitimar a ordem política e dar estabilidade às instituições."
+  ],
+  [
+   "O preâmbulo da Constituição tem força de norma?",
+   "A doutrina se divide: há quem lhe dê valor jurídico pleno, quem veja só valor político e quem adote um valor interpretativo. Na ADI 2.076, o STF entendeu que o preâmbulo não é norma central e que a invocação da proteção de Deus não tem força normativa, de modo que ele orienta a interpretação, mas não é parâmetro autônomo de controle."
+  ]
+ ],
+ "003-cap01-classificacao-da-constituicao-de-198": [
+  [
+   "Como a Constituição de 1988 é classificada quanto à origem e à estabilidade?",
+   "Quanto à origem, é promulgada, ou seja, votada por assembleia representativa. Quanto à estabilidade, é rígida, pois exige processo mais difícil que o da lei para ser alterada; parte da doutrina a chama de super-rígida por causa das cláusulas pétreas."
+  ],
+  [
+   "O que significa dizer que a Constituição é analítica e formal?",
+   "Analítica quer dizer extensa e detalhista, em oposição à sintética, que é concisa. Formal quer dizer que é constitucional tudo o que consta do documento, qualquer que seja a matéria, por isso a CF/88 contém muita matéria apenas formalmente constitucional."
+  ]
+ ],
+ "004-cap01-supremacia-rigidez-e-bloco-de-consti": [
+  [
+   "Por que a supremacia da Constituição depende de ela ser rígida?",
+   "Porque, se qualquer lei pudesse alterar a Constituição, ela não seria superior à lei. A supremacia formal significa que a Constituição só se altera por um processo mais difícil que o da lei, e no Brasil isso aparece no art. 60."
+  ],
+  [
+   "O que é o bloco de constitucionalidade?",
+   "É o conjunto de normas que servem de parâmetro para o controle de constitucionalidade. Segundo o post, ele é formado pelo texto permanente, pelo ADCT, pelas emendas e pelos tratados de direitos humanos aprovados pelo rito do art. 5º, § 3º."
+  ]
+ ],
+ "005-cap01-teoria-do-estado-elementos-evolucao": [
+  [
+   "Quais são os elementos que formam um Estado?",
+   "Os elementos são o povo, o território e o poder soberano, e alguns autores acrescentam a finalidade. O povo é o conjunto de pessoas ligadas ao Estado pela nacionalidade ou pela cidadania, e o território é a base física e o âmbito de validade das normas."
+  ],
+  [
+   "O que diferencia o Estado liberal do Estado social?",
+   "O Estado liberal limita o poder pela lei e pela separação dos Poderes e atua por abstenção, ligado aos direitos de liberdade. O Estado social, surgido no século XX, percebeu que a liberdade formal não basta e passou a prestar e regular serviços como educação, saúde, previdência e trabalho."
+  ]
+ ],
+ "006-cap01-constitucionalismo-das-origens-ao-ne": [
+  [
+   "Constitucionalismo e Constituição escrita são a mesma coisa?",
+   "Não. Constitucionalismo é o movimento político e a técnica jurídica de limitar o poder pelo direito e garantir direitos, e pode existir sem um documento único. O post cita a Inglaterra como exemplo de constitucionalismo sem Constituição escrita."
+  ],
+  [
+   "O que é o neoconstitucionalismo?",
+   "É a forma de descrever o arranjo constitucional do pós-guerra a partir de três marcos: o histórico, o filosófico (pós-positivismo) e o teórico (força normativa da Constituição, expansão da jurisdição constitucional e nova interpretação constitucional). No Brasil, o marco histórico é a Constituição de 1988."
+  ]
+ ],
+ "007-cap01-correntes-contemporaneas-e-sistemas": [
+  [
+   "As correntes contemporâneas do constitucionalismo criam normas jurídicas?",
+   "Não. O post explica que são construções doutrinárias e que nenhuma cria norma; o juiz as usa como lente para ler a Constituição de 1988 e os precedentes do STF."
+  ],
+  [
+   "O que é o patriotismo constitucional de Habermas?",
+   "É a ideia de que a lealdade política dos cidadãos se dirige aos princípios e procedimentos da ordem democrática, e não a uma nação étnica, religiosa ou cultural. O post a relaciona a dispositivos como o pluralismo político e a promoção do bem de todos, sem preconceitos."
+  ]
+ ],
+ "008-cap01-historia-constitucional-brasileira": [
+  [
+   "Qual a diferença entre uma Constituição outorgada e uma promulgada na história do Brasil?",
+   "No post, a de 1824 e a de 1937 aparecem como outorgadas, isto é, impostas por quem detinha o poder. As de 1891, 1934, 1946 e 1988 são apresentadas como promulgadas."
+  ],
+  [
+   "O que a Constituição de 1988 tem de marcante em relação às anteriores?",
+   "Ela é chamada de Constituição cidadã e foi elaborada por uma Assembleia Nacional Constituinte convocada pela Emenda Constitucional 26, de 1985. Foi promulgada em 5 de outubro de 1988."
+  ]
+ ],
+ "009-cap01-forma-sistema-e-regime-de-governo-pr": [
+  [
+   "Qual a diferença entre forma de Estado, forma de governo, sistema e regime de governo?",
+   "Forma de Estado trata da distribuição territorial do poder (federal ou unitário). Forma de governo é a organização da titularidade do poder (república ou monarquia), sistema de governo é a relação entre Executivo e Legislativo (presidencialismo ou parlamentarismo) e regime de governo é o modo de exercício do poder em relação aos governados (democracia ou autocracia)."
+  ],
+  [
+   "O que a Constituição de 1988 define sobre o Estado brasileiro e o direito de secessão?",
+   "Ela fixa uma república federativa, em Estado democrático de direito e presidencialista. A união de Estados, Municípios e Distrito Federal é indissolúvel, de modo que não há direito de secessão."
+  ]
+ ],
+ "010-cap01-jurisprudencia-essencial-do-capitulo": [
+  [
+   "A invocação de Deus no preâmbulo tem força normativa?",
+   "Segundo o post, na ADI 2.076 o STF firmou que o preâmbulo não é norma central e que a invocação da proteção de Deus não tem força normativa. Também não é de reprodução obrigatória nas Constituições estaduais."
+  ],
+  [
+   "O que o STF decidiu sobre a prisão do depositário infiel?",
+   "No RE 466.343, o Plenário entendeu que tratados de direitos humanos sem o rito do § 3º têm status supralegal e que a prisão civil do depositário infiel é inadmissível. A Súmula Vinculante 25 diz que essa prisão é ilícita, qualquer que seja a modalidade do depósito."
+  ]
+ ],
+ "011-cap02-caso-de-abertura-e-a-teoria-da-separ": [
+  [
+   "Cada Poder da República só exerce a sua função principal?",
+   "Não. Cada Poder tem uma função típica, como legislar, administrar ou julgar, e também exerce funções atípicas que a Constituição autoriza, como o Judiciário organizar seus concursos. Fora do que a Constituição autoriza, o Poder não pode exercer função alheia."
+  ],
+  [
+   "A separação dos Poderes permite que as Forças Armadas arbitrem um conflito entre Poderes?",
+   "Segundo o post, não: a separação de Poderes não admite árbitro hierárquico, e a Constituição subordina as Forças Armadas à autoridade civil. Quanto a eventual crime, o texto explica que o que a lei pune é a tentativa de abolir o Estado Democrático de Direito com violência ou grave ameaça, e cada caso depende dos fatos."
+  ]
+ ],
+ "012-cap02-freios-e-contrapesos-na-constituicao": [
+  [
+   "O que significa dizer que os Poderes são independentes e harmônicos?",
+   "Independência quer dizer que cada Poder tem organização e funcionamento próprios e não se subordina aos demais. Harmonia significa cooperação e respeito às competências de cada um, sem que algum Poder prevaleça de forma abstrata sobre os outros."
+  ],
+  [
+   "Como os Poderes se controlam uns aos outros?",
+   "Pelos freios e contrapesos, que aparecem no texto constitucional em exemplos como o veto e a sanção do Presidente, o julgamento do Presidente pelo Senado nos crimes de responsabilidade e as comissões parlamentares de inquérito. A separação dos Poderes também é cláusula pétrea, no sentido de que não se pode abolir seu núcleo."
+  ]
+ ],
+ "014-cap02-as-forcas-armadas-na-constituicao-ar": [
+  [
+   "O art. 142 da Constituição dá às Forças Armadas o papel de poder moderador entre os Poderes?",
+   "Não. Segundo o post, na ADI 6457 o Plenário do STF rejeitou a tese de poder moderador, e a leitura majoritária na doutrina é que as Forças Armadas são instrumento do Estado sob comando civil."
+  ],
+  [
+   "O que a Constituição diz sobre as Forças Armadas e a autoridade do Presidente?",
+   "O art. 142 as define como instituições nacionais permanentes e regulares, organizadas na hierarquia e na disciplina, sob a autoridade suprema do Presidente da República. Essa autoridade é de comando administrativo-militar, e não de arbítrio sobre os demais Poderes."
+  ]
+ ],
+ "016-cap02-o-direito-penal-da-democracia": [
+  [
+   "O que diz a Constituição sobre grupos armados que atacam a ordem democrática?",
+   "O art. 5º, XLIV, considera crime inafiançável e imprescritível a ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático. Como a norma é de eficácia limitada quanto à tipificação, depende de lei para definir o crime."
+  ],
+  [
+   "Que lei trouxe os crimes contra o Estado Democrático de Direito para o Código Penal?",
+   "A Lei 14.197, de 1º de setembro de 2021, acrescentou o Título XII à Parte Especial do Código Penal e revogou a Lei de Segurança Nacional. O post também registra que a manifestação crítica aos poderes constitucionais não constitui crime."
+  ]
+ ],
+ "019-cap03-caso-de-abertura-e-poder-constituint": [
+  [
+   "O que é o poder constituinte originário e quem é seu titular?",
+   "É o poder de elaborar uma Constituição nova, criando ou refundando o Estado. Na concepção democrática, o titular é o povo, e o exercício se dá por assembleia constituinte eleita ou outro meio de manifestação."
+  ],
+  [
+   "A Constituição de 1988 foi outorgada ou promulgada?",
+   "Foi promulgada. Ela nasceu de uma Assembleia Nacional Constituinte convocada pela Emenda Constitucional 26, de 27/11/1985, e não foi imposta por ato unilateral do governante."
+  ]
+ ],
+ "020-cap03-poder-constituinte-derivado": [
+  [
+   "Quais são as três formas do poder constituinte derivado?",
+   "O post indica o poder reformador, que altera o texto por emenda; o decorrente, pelo qual Estados e Distrito Federal elaboram Constituição ou lei orgânica; e o revisor, que fez uma revisão única cinco anos após a promulgação. Todos são criados e limitados pela Constituição."
+  ],
+  [
+   "Os Municípios têm poder constituinte decorrente?",
+   "Não. A lei orgânica municipal é lei, subordinada às Constituições Federal e estadual, de modo que o Município não exerce poder constituinte decorrente."
+  ]
+ ],
+ "021-cap03-o-rito-da-emenda-art-60": [
+  [
+   "Quem pode propor uma emenda à Constituição?",
+   "Podem propor um terço, no mínimo, dos membros da Câmara dos Deputados ou do Senado Federal, o Presidente da República ou mais da metade das Assembleias Legislativas, cada uma por maioria relativa de seus membros. O um terço é contado em cada Casa isoladamente, e não somando o Congresso."
+  ],
+  [
+   "O Presidente da República sanciona ou veta uma emenda constitucional?",
+   "Não. A proposta é votada em dois turnos em cada Casa, com três quintos dos votos dos membros, e a emenda é promulgada pelas Mesas da Câmara e do Senado, sem sanção nem veto."
+  ]
+ ],
+ "024-cap03-direito-constitucional-intertemporal": [
+  [
+   "O que acontece com as leis antigas quando entra uma nova Constituição?",
+   "A lei anterior compatível com a nova Constituição é recebida, e a incompatível é revogada. Segundo o post, o STF trata essa incompatibilidade como revogação (não recepção), e não como inconstitucionalidade superveniente."
+  ],
+  [
+   "Cabe ADI contra uma lei anterior à Constituição de 1988?",
+   "Segundo o post, não, porque a jurisprudência entende que a norma anterior incompatível foi revogada. Cabe, porém, a arguição de descumprimento de preceito fundamental, além da discussão no controle difuso, e cada caso depende de suas particularidades."
+  ]
+ ],
+ "026-cap04-caso-de-abertura-e-eficacia-validade": [
+  [
+   "Qual a diferença entre validade e vigência de uma norma?",
+   "Validade é a pertinência da norma ao ordenamento, por compatibilidade formal e material com a norma superior. Vigência é a existência da norma no tempo, da publicação (ou do fim da vacatio legis) até a revogação."
+  ],
+  [
+   "O que diz a doutrina brasileira da efetividade?",
+   "Ela sustenta que a Constituição é norma jurídica imperativa, que os direitos nela previstos geram posições exigíveis e que o Judiciário garante essa exigibilidade. O texto positiva a ideia ao dizer que as normas de direitos e garantias fundamentais têm aplicação imediata (art. 5º, § 1º)."
+  ]
+ ],
+ "027-cap04-classificacao-das-normas-quanto-a-ef": [
+  [
+   "Qual a diferença entre norma de eficácia plena, contida e limitada?",
+   "A de eficácia plena produz todos os efeitos desde a promulgação, sem depender de lei. A contida tem efeito imediato, mas a lei pode reduzir seu alcance, e a limitada depende de lei para produzir seus efeitos essenciais."
+  ],
+  [
+   "Por que o aviso prévio proporcional é exemplo de norma de eficácia limitada?",
+   "Porque o art. 7º, XXI, exigia uma lei para dar medida ao direito, e ela só veio em 2011, com a Lei 12.506. Antes disso, o direito não tinha medida definida."
+  ]
+ ],
+ "028-cap04-eficacia-minima-das-normas-limitadas": [
+  [
+   "As normas constitucionais de eficácia limitada não valem nada enquanto não houver lei?",
+   "Não é assim: nenhuma norma constitucional é desprovida de eficácia. Desde a promulgação, as normas limitadas revogam a legislação anterior incompatível, vinculam o legislador, servem de parâmetro para o controle de constitucionalidade e condicionam a interpretação das demais normas."
+  ],
+  [
+   "O que pode ser feito quando a falta de uma norma regulamentadora impede o exercício de um direito?",
+   "A Constituição oferece o mandado de injunção, previsto no art. 5º, LXXI e regulado pela Lei 13.300/2016, e também a ADO. Reconhecida a mora legislativa, o juízo pode fixar prazo razoável para a edição da norma e estabelecer as condições para o exercício do direito, e cada caso depende de suas circunstâncias."
+  ]
+ ],
+ "029-cap04-inconstitucionalidade-especies-e-tec": [
+  [
+   "Qual é a diferença entre inconstitucionalidade formal e material?",
+   "A formal é o vício de competência, de iniciativa ou de procedimento. A material é o vício de conteúdo da norma."
+  ],
+  [
+   "Quem pode modular os efeitos de uma decisão de inconstitucionalidade e por qual quórum?",
+   "Segundo o post, o art. 27 da Lei 9.868/1999 permite modular os efeitos por razões de segurança jurídica ou de excepcional interesse social, pelo voto de dois terços dos Ministros. Cada caso depende dos fatos e da decisão do tribunal."
+  ]
+ ],
+ "030-cap04-interpretacao-constitucional-metodos": [
+  [
+   "Quais são os métodos clássicos de interpretação aplicados à Constituição?",
+   "Os métodos clássicos, ligados a Savigny, são o gramatical, o lógico, o sistemático, o histórico e o teleológico. O teleológico aparece no art. 5º da LINDB, que fala em fins sociais e exigências do bem comum."
+  ],
+  [
+   "O que significa o princípio da concordância prática na interpretação constitucional?",
+   "Significa buscar a harmonização dos bens em conflito, otimizando cada um deles com cedência recíproca. Ele convive com outros princípios, como a unidade da Constituição, que manda ler o texto como um todo."
+  ]
+ ],
+ "031-cap04-regras-e-principios-ponderacao-e-pro": [
+  [
+   "Qual é a diferença entre regras e princípios?",
+   "As regras são aplicadas no modelo do tudo ou nada, e o conflito entre elas se resolve no plano da validade. Os princípios são mandados de otimização, cumpridos em graus variáveis, e a colisão entre eles se resolve por ponderação."
+  ],
+  [
+   "Quais são os três testes da proporcionalidade?",
+   "São a adequação (o meio é apto a promover o fim legítimo), a necessidade (não há meio menos gravoso e igualmente eficaz) e a proporcionalidade em sentido estrito (o benefício supera a gravidade da restrição). Eles são aplicados nessa ordem."
+  ]
+ ],
+ "032-cap04-direito-intertemporal-lindb-arts-1o": [
+  [
+   "Quando uma lei começa a vigorar se ela não disser nada a respeito?",
+   "Salvo disposição contrária, a lei começa a vigorar em todo o país quarenta e cinco dias depois de oficialmente publicada, conforme o art. 1º da LINDB. Se houver nova publicação para corrigir o texto antes de entrar em vigor, o prazo recomeça a contar."
+  ],
+  [
+   "A lei nova pode prejudicar o direito adquirido, o ato jurídico perfeito e a coisa julgada?",
+   "A lei em vigor tem efeito imediato e geral, mas devem ser respeitados o ato jurídico perfeito, o direito adquirido e a coisa julgada (LINDB, art. 6º). Se uma situação concreta se enquadra ou não nesses conceitos depende dos fatos."
+  ]
+ ],
+ "033-cap04-jurisprudencia-essencial": [
+  [
+   "Servidor público pode fazer greve enquanto não há lei específica?",
+   "Nos MIs 670, 708 e 712, julgados em 25/10/2007, o STF determinou a aplicação, no que couber, da Lei 7.783/1989 à greve dos servidores enquanto faltar lei específica. Cada situação concreta depende de seus fatos."
+  ],
+  [
+   "O que estabelece a Súmula Vinculante 13?",
+   "Segundo o post, a SV 13, de 21/08/2008, veda o nepotismo nos três Poderes, com base direta nos princípios do art. 37 da Constituição."
+  ]
+ ],
+ "034-cap05-caso-de-abertura-e-conceito-terminol": [
+  [
+   "Qual a diferença entre direitos fundamentais, direitos humanos e direitos da personalidade?",
+   "Direitos fundamentais são os reconhecidos e garantidos pela Constituição de um Estado. Direitos humanos são esses mesmos bens quando reconhecidos a todo ser humano no plano internacional, e direitos da personalidade são os tutelados no direito privado; a diferença está no plano de positivação, não no conteúdo."
+  ],
+  [
+   "Os direitos fundamentais valem também nas relações entre particulares, como a de uma associação com seus sócios?",
+   "O post usa esse problema como caso de abertura e lembra o RE 201.819, em que o STF enfrentou a exclusão de um associado sem chance de defesa. A questão é pesar a liberdade de auto-organização contra o devido processo, e a resposta pode mudar quando a entidade tem poder de fato sobre a subsistência do associado."
+  ]
+ ],
+ "035-cap05-dimensoes-e-terminologia": [
+  [
+   "Por que a doutrina prefere falar em dimensões e não em gerações de direitos?",
+   "Porque os direitos se acumulam: a chegada de uma nova dimensão não extingue a anterior, mas a amplia e a reinterpreta. O post também lembra a crítica de Cançado Trindade, de que a ideia de gerações contraria a indivisibilidade dos direitos humanos."
+  ],
+  [
+   "Qual é o valor-guia de cada uma das três primeiras dimensões?",
+   "A primeira tem como valor-guia a liberdade, a segunda a igualdade e a terceira a fraternidade ou solidariedade. Para a quarta e a quinta dimensões, o post diz que não há consenso."
+  ]
+ ],
+ "036-cap05-caracteristicas-e-funcoes": [
+  [
+   "Algum direito fundamental é absoluto?",
+   "A regra é que os direitos fundamentais são relativos, pois convivem com outros direitos e bens constitucionais. A exceção usualmente apontada é a proibição da tortura, tratada pela doutrina como regra sem ponderação."
+  ],
+  [
+   "O que são as dimensões subjetiva e objetiva dos direitos fundamentais?",
+   "Na dimensão subjetiva, o direito é uma posição jurídica que o titular pode exigir do Estado ou de particulares. Na dimensão objetiva, os direitos formam uma ordem de valores que orienta a interpretação das leis e impõe ao Estado deveres de proteção, inclusive contra ameaças de particulares."
+  ]
+ ],
+ "037-cap05-eficacia-aplicacao-imediata-vertical": [
+  [
+   "A aplicação imediata dos direitos fundamentais dispensa qualquer lei?",
+   "Não necessariamente. O art. 5º, § 1º, não transforma todas as normas em regras completas, já que muitas dependem de lei. Ele significa que o intérprete deve extrair a maior eficácia possível sem esperar a lei e que o legislador não pode esvaziar o direito."
+  ],
+  [
+   "O que é eficácia horizontal dos direitos fundamentais?",
+   "É a vinculação dos particulares aos direitos fundamentais nas relações entre si, por exemplo entre empregador e empregado ou numa associação. A eficácia vertical, ao contrário, é a vinculação dos poderes públicos, que é a eficácia original desses direitos."
+  ]
+ ],
+ "038-cap05-clausulas-petreas-art-60-4o-e-restri": [
+  [
+   "O que as cláusulas pétreas proíbem?",
+   "O art. 60, § 4º, veda a deliberação de proposta de emenda tendente a abolir a forma federativa de Estado, o voto direto, secreto, universal e periódico, a separação dos Poderes e os direitos e garantias individuais. A proteção atinge a emenda que tende a abolir, e não toda alteração."
+  ],
+  [
+   "Uma emenda pode restringir um direito protegido por cláusula pétrea?",
+   "Segundo o post, o poder de reforma pode regulamentar, ampliar e até restringir direitos, desde que preserve o núcleo essencial. A cláusula protege o conteúdo dos direitos, e não a literalidade dos incisos."
+  ]
+ ],
+ "039-cap05-colisao-e-concorrencia": [
+  [
+   "O que é colisão de direitos fundamentais?",
+   "Ocorre quando o exercício de um direito por um titular afeta o direito de outro titular ou um bem coletivo protegido pela Constituição. Um exemplo é a liberdade de imprensa diante da honra de uma pessoa."
+  ],
+  [
+   "Como a colisão se diferencia da concorrência de direitos?",
+   "Na concorrência, uma só conduta do mesmo titular é amparada por mais de um direito, como um piquete pacífico que é ao mesmo tempo greve, reunião e expressão. Por isso não há ponderação entre titulares, e se aplica o regime mais favorável ou a norma mais específica."
+  ]
+ ],
+ "041-cap05-direitos-fundamentais-e-tratados-de": [
+  [
+   "Qual é o valor dos tratados de direitos humanos no Brasil?",
+   "Os tratados aprovados em cada Casa do Congresso, em dois turnos, por três quintos dos votos, são equivalentes às emendas constitucionais (art. 5º, § 3º). Os aprovados sem esse rito têm status supralegal, abaixo da Constituição e acima das leis, conforme o RE 466.343."
+  ],
+  [
+   "O que é o incidente de deslocamento de competência?",
+   "É o mecanismo do art. 109, V-A e § 5º, em que somente o Procurador-Geral da República pode pedir, perante o STJ, o deslocamento do caso. Isso ocorre em grave violação de direitos humanos e para cumprir obrigação de tratado, em qualquer fase do inquérito ou processo."
+  ]
+ ],
+ "042-cap05-jurisprudencia-do-stf-em-sintese-e-p": [
+  [
+   "Os direitos fundamentais valem apenas contra o Poder Público?",
+   "Não. O post aponta como errada essa ideia, pois há eficácia horizontal dos direitos fundamentais, como no RE 201.819, que tratou da exclusão de sócio de entidade privada sem contraditório e ampla defesa."
+  ],
+  [
+   "Direitos humanos e direitos fundamentais são a mesma coisa?",
+   "Segundo o post, não são expressões idênticas, sem diferença de plano. Direitos humanos pertencem ao plano internacional, e direitos fundamentais são os positivados na Constituição."
+  ]
+ ],
+ "043-cap05-padroes-de-cobranca-por-banca": [
+  [
+   "Como as bancas costumam cobrar o tema dos direitos fundamentais?",
+   "Depende do tipo de banca. As de carreiras jurídicas de nível superior cobram a teoria, muitas vezes em questões discursivas e orais, enquanto as de múltipla escolha de carreiras administrativas e policiais cobram a literalidade dos dispositivos do art. 5º e do art. 60, § 4º."
+  ],
+  [
+   "Qual é a armadilha recorrente nessas questões?",
+   "É a inversão da palavra decisiva do enunciado, como trocar \"tendente a abolir\" por \"vedada qualquer alteração\", ou \"supralegal\" por \"constitucional\". Por isso vale ler com atenção cada termo."
+  ]
+ ],
+ "044-cap06-caso-de-abertura-e-conceito-e-fontes": [
+  [
+   "O que é um tratado internacional, segundo o post?",
+   "É o acordo internacional formal, concluído por escrito entre Estados ou organizações internacionais e regido pelo direito internacional, seja qual for sua denominação (convenção, pacto, protocolo, carta, acordo). O regime geral é o da Convenção de Viena sobre o Direito dos Tratados."
+  ],
+  [
+   "Que dúvida o caso do fiel depositário levanta sobre os tratados?",
+   "Ele mostra um conflito entre a Constituição, que admitia a prisão do depositário infiel, e um tratado que só admite prisão por dívida alimentar. A pergunta é qual prevalece, e a resposta do STF em 2008 reorganizou a hierarquia dos tratados de direitos humanos."
+  ]
+ ],
+ "046-cap06-hierarquia-dos-tratados": [
+  [
+   "Qual era a posição tradicional do STF sobre os tratados comuns?",
+   "Equiparava o tratado comum à lei ordinária federal, resolvendo eventuais conflitos pelos critérios cronológico e da especialidade. Nessa visão, o tratado comum não prevalece sobre a lei posterior contrária, ainda que gere responsabilidade internacional do Estado."
+  ],
+  [
+   "O que muda quando um tratado de direitos humanos é aprovado pelo rito do art. 5º, § 3º?",
+   "Os tratados de direitos humanos aprovados em cada Casa do Congresso, em dois turnos, por três quintos dos votos, são equivalentes às emendas constitucionais. Eles passam a integrar o bloco de constitucionalidade, mas a expressão do texto é \"equivalentes\": equivale a emenda, não é emenda."
+  ]
+ ],
+ "047-cap06-controle-de-convencionalidade": [
+  [
+   "O que é controle de convencionalidade?",
+   "É o juízo de compatibilidade entre uma norma interna e um tratado, em especial de direitos humanos, usando como parâmetro o texto do tratado e a interpretação do órgão que o aplica. A expressão vem da jurisprudência da Corte Interamericana."
+  ],
+  [
+   "Qual a diferença entre tratado equivalente a emenda e tratado supralegal nesse controle?",
+   "O tratado aprovado pelo rito do art. 5º, § 3º, serve de parâmetro de constitucionalidade, inclusive no controle abstrato. Já a lei contrária a tratado supralegal fica inaplicável, paralisada, e não necessariamente inconstitucional."
+  ]
+ ],
+ "048-cap06-conflitos-entre-tratado-e-lei-e-trib": [
+  [
+   "O que prevalece quando uma lei posterior conflita com um tratado?",
+   "Depende do tipo de tratado. Com tratado comum, a posição tradicional é que prevalece a lei posterior, com responsabilidade internacional do Estado; com tratado de direitos humanos supralegal, a lei é paralisada e prevalece o tratado."
+  ],
+  [
+   "Qual a base constitucional do Tribunal Penal Internacional no Brasil?",
+   "É o art. 5º, § 4º, introduzido pela EC 45/2004, segundo o qual o Brasil se submete à jurisdição de Tribunal Penal Internacional a cuja criação tenha manifestado adesão. O TPI atua por complementaridade, ou seja, quando o Estado não quer ou não pode julgar, e a jurisdição nacional tem primazia."
+  ]
+ ],
+ "049-cap06-extradicao": [
+  [
+   "O brasileiro pode ser extraditado?",
+   "Pelo art. 5º, LI, nenhum brasileiro será extraditado, salvo o naturalizado em caso de crime comum praticado antes da naturalização ou de comprovado envolvimento em tráfico ilícito de entorpecentes. O brasileiro nato não é extraditado."
+  ],
+  [
+   "Quem decide sobre um pedido de extradição no Brasil?",
+   "O STF processa e julga originariamente a extradição solicitada por Estado estrangeiro. Pela Lei de Migração, nenhuma extradição será concedida sem prévio pronunciamento do STF."
+  ]
+ ],
+ "050-cap06-incidente-de-deslocamento-de-compete": [
+  [
+   "Quem pode pedir o incidente de deslocamento de competência?",
+   "Somente o Procurador-Geral da República, perante o Superior Tribunal de Justiça, em qualquer fase do inquérito ou do processo. O incidente não é recurso nem conflito de competência."
+  ],
+  [
+   "Para que serve o incidente de deslocamento de competência?",
+   "Serve para federalizar um caso de grave violação de direitos humanos, a fim de assegurar o cumprimento de obrigações de tratados internacionais de direitos humanos dos quais o Brasil seja parte. O efeito é o deslocamento da competência para a Justiça Federal."
+  ]
+ ],
+ "051-cap06-jurisprudencia-do-stf-e-pontos-de-pr": [
+  [
+   "Qual é o status dos tratados de direitos humanos que não passaram pelo rito do art. 5º, § 3º?",
+   "No RE 466.343, o STF decidiu que esses tratados têm status supralegal. Só os aprovados pelo rito do § 3º equivalem a emendas constitucionais."
+  ],
+  [
+   "O que diz a Súmula Vinculante 25?",
+   "Ela afirma que é ilícita a prisão civil de depositário infiel, qualquer que seja a modalidade do depósito. Segundo o post, ela não revogou o art. 5º, LXVII, e a prisão do devedor de alimentos permanece."
+  ]
+ ],
+ "052-cap06-padroes-de-cobranca-por-banca": [
+  [
+   "Como as bancas costumam cobrar o tema dos tratados de direitos humanos?",
+   "Segundo o post, as bancas nacionais de múltipla escolha cobram o rito do § 3º, a supralegalidade, a SV 25 e o incidente de deslocamento, em assertivas curtas de certo ou errado. Concursos de magistratura, Ministério Público e Defensoria exploram também o controle de convencionalidade e as correntes sobre hierarquia."
+  ],
+  [
+   "Quais armadilhas de redação aparecem nesse tema?",
+   "O post cita a troca de \"três quintos\" por \"dois terços\" ou \"maioria absoluta\" e a troca de \"dois turnos\" por \"turno único\". Também é comum misturar \"equivalente a emenda\" com \"supralegal\"."
+  ]
+ ],
+ "053-cap07-caso-de-abertura-e-panorama-constitu": [
+  [
+   "Quais direitos da Constituição protegem alguém que teve foto íntima divulgada na internet?",
+   "O post indica a proteção da intimidade, da vida privada, da honra e da imagem no art. 5º, X, além do sigilo de comunicações e dados no art. 5º, XII. Cada caso depende dos fatos."
+  ],
+  [
+   "Como a Constituição equilibra liberdade de informação e direitos da personalidade?",
+   "O art. 220, § 1º, diz que nenhuma lei conterá dispositivo que embarace a plena liberdade de informação jornalística, observado o disposto no art. 5º, IV, V, X, XIII e XIV. O post o apresenta como parâmetro de equilíbrio entre liberdade de informação e direitos da personalidade."
+  ]
+ ],
+ "054-cap07-protecao-de-dados-pessoais-da-privac": [
+  [
+   "A proteção de dados pessoais é um direito fundamental na Constituição?",
+   "Sim. A EC 115/2022 incluiu o inciso LXXIX no art. 5º, que assegura, nos termos da lei, o direito à proteção dos dados pessoais, inclusive nos meios digitais. Por estar no art. 5º, tem proteção de cláusula pétrea e aplicação imediata."
+  ],
+  [
+   "O que o STF decidiu na ADI 6387 sobre dados pessoais?",
+   "A relatora, Ministra Rosa Weber, concedeu liminar suspendendo a Medida Provisória 954/2020, que obrigava empresas de telefonia a compartilhar dados de clientes com o IBGE, e o Plenário referendou a decisão. O julgamento reconheceu a proteção de dados como direito fundamental autônomo e antecipou a EC 115/2022."
+  ]
+ ],
+ "058-cap07-criancas-e-adolescentes-no-ambiente": [
+  [
+   "O que é o ECA Digital?",
+   "É a Lei 15.211/2025, sancionada em 17/09/2025, que dispõe sobre a proteção de crianças e adolescentes em ambientes digitais. O post cita, entre as obrigações, verificação confiável de idade para conteúdo restrito e ferramentas de supervisão parental."
+  ],
+  [
+   "Existe um artigo da Constituição específico sobre inteligência artificial?",
+   "Não há dispositivo constitucional específico sobre o tema. O post indica parâmetros aplicáveis, como a dignidade da pessoa humana, a igualdade, a privacidade e a proteção de dados, e a competência privativa da União para legislar sobre informática."
+  ]
+ ],
+ "059-cap07-transparencia-e-lei-de-acesso-a-info": [
+  [
+   "Preciso explicar o motivo para pedir uma informação pública?",
+   "Segundo a Lei 12.527/2011, qualquer interessado pode pedir acesso, e são vedadas exigências relativas aos motivos do pedido de informação de interesse público. O acesso é imediato, se possível; do contrário, a resposta vem em até 20 dias, prorrogáveis por 10 mediante justificativa."
+  ],
+  [
+   "Por quanto tempo uma informação pode ser mantida em sigilo?",
+   "A lei prevê prazos máximos de restrição conforme a classificação: ultrassecreta, 25 anos; secreta, 15 anos; reservada, 5 anos. As informações pessoais têm acesso restrito por até 100 anos, e cada caso concreto depende dos fatos."
+  ]
+ ],
+ "065-cap08-consciencia-crenca-e-culto-vi-vii-e": [
+  [
+   "O que é a escusa de consciência?",
+   "É a possibilidade de alguém invocar sua crença ou convicção para se eximir de uma obrigação legal imposta a todos, desde que cumpra a prestação alternativa fixada em lei. Exige três elementos: obrigação legal geral, invocação da crença e recusa da prestação alternativa."
+  ],
+  [
+   "O Estado brasileiro é laico? O que isso significa?",
+   "Sim. A Constituição veda aos entes federativos estabelecer cultos ou igrejas, subvencioná-los ou manter com eles relações de dependência ou aliança, ressalvada a colaboração de interesse público. O post explica que laicidade não é laicismo: o Estado não adota religião, mas protege todas."
+  ]
+ ],
+ "066-cap08-domicilio-e-sigilos-xi-e-xii": [
+  [
+   "Em que situações alguém pode entrar na casa de outra pessoa sem o consentimento do morador?",
+   "A Constituição prevê quatro exceções: flagrante delito, desastre, prestação de socorro e, durante o dia, determinação judicial. A expressão \"durante o dia\" liga-se só à determinação judicial; as outras três valem a qualquer hora."
+  ],
+  [
+   "Uma ordem de delegado basta para entrar na casa de alguém?",
+   "Não. O post explica que a ordem de delegado, fiscal ou autoridade administrativa não basta, pois há reserva de jurisdição: a determinação precisa ser judicial. O conceito de casa é amplo e abrange, por exemplo, quarto de hotel e escritório."
+  ]
+ ],
+ "067-cap08-profissao-informacao-e-locomocao-xii": [
+  [
+   "Qualquer pessoa pode exercer qualquer profissão sem exigência de lei?",
+   "O art. 5º, XIII, garante a liberdade de trabalho, ofício ou profissão, atendidas as qualificações profissionais que a lei estabelecer. A lei só pode exigir qualificações compatíveis com a natureza do ofício e com o risco da atividade para a coletividade."
+  ],
+  [
+   "Preciso de autorização para participar de uma reunião pacífica?",
+   "Pelo art. 5º, XVI, a reunião pacífica, sem armas, em locais abertos ao público, independe de autorização, mas exige prévio aviso à autoridade. O aviso serve para garantir a segurança e evitar choque de eventos, e não é pedido de licença."
+  ]
+ ],
+ "068-cap08-propriedade-heranca-e-criacao-xxii-a": [
+  [
+   "O direito de propriedade é absoluto pela Constituição?",
+   "Não. A propriedade é garantida, mas deve atender à função social, que é critério de aferição e tem regras próprias para a propriedade urbana e a rural (arts. 182 e 186)."
+  ],
+  [
+   "Como funciona a desapropriação e quais são as exceções ao pagamento prévio em dinheiro?",
+   "A regra é a desapropriação mediante justa e prévia indenização em dinheiro, e a lei estabelece o procedimento. As exceções previstas na Constituição são a desapropriação-sanção urbanística, a desapropriação para reforma agrária e o confisco de propriedade usada em cultivo ilegal de plantas psicotrópicas ou em exploração de trabalho escravo."
+  ]
+ ],
+ "069-cap08-consumidor-informacao-peticao-acesso": [
+  [
+   "O direito de petição exige advogado ou pagamento de taxa?",
+   "Não. Segundo o art. 5º, XXXIV, o direito de petição aos Poderes Públicos é assegurado independentemente do pagamento de taxas, e o post diz que ele independe de advogado."
+  ],
+  [
+   "É preciso esgotar a via administrativa antes de procurar a Justiça?",
+   "Em regra, não. O inciso XXXV diz que a lei não excluirá da apreciação do Judiciário lesão ou ameaça a direito, e a exceção constitucional citada no post é a Justiça Desportiva. Cada caso depende dos fatos."
+  ]
+ ],
+ "070-cap08-lei-9-265-1996-gratuidade-dos-atos-d": [
+  [
+   "Quais atos de cidadania são gratuitos segundo a Lei 9.265/1996?",
+   "Entre outros, o texto cita o alistamento militar, os pedidos de informações ao poder público para defesa de direitos, o registro civil de nascimento e o assento de óbito com a primeira certidão, e requerimentos que visem às garantias individuais e à defesa do interesse público. A lei regulamenta o art. 5º, LXXVII, da Constituição."
+  ],
+  [
+   "Estrangeiros têm os mesmos direitos que brasileiros?",
+   "A regra é a igualdade nos direitos individuais, e a distinção só é legítima quando a Constituição a prevê. Por exemplo, estrangeiros não podem alistar-se como eleitores nem ocupar cargos privativos de brasileiro nato, como Presidente da República."
+  ]
+ ],
+ "071-cap08-artigos-constitucionais-comentados-l": [
+  [
+   "Quando alguém pode entrar na casa de outra pessoa sem o consentimento do morador?",
+   "Segundo o art. 5º, XI, apenas em caso de flagrante delito ou desastre, para prestar socorro ou, durante o dia, por determinação judicial. O post destaca que são quatro exceções e que o horário só importa para a ordem judicial."
+  ],
+  [
+   "É preciso autorização para fazer uma reunião em local aberto ao público?",
+   "Pelo art. 5º, XVI, não: as pessoas podem reunir-se pacificamente, sem armas, independentemente de autorização. É exigido apenas prévio aviso à autoridade competente, e a reunião não pode frustrar outra anteriormente convocada para o mesmo local."
+  ]
+ ],
+ "080-cap13-caso-de-abertura-e-nacionalidade-cid": [
+  [
+   "Qual a diferença entre nacionalidade e cidadania?",
+   "Nacionalidade é o vínculo jurídico-político que liga a pessoa a um Estado. Cidadania, no sentido estrito, é a nacionalidade somada ao gozo dos direitos políticos, isto é, poder votar e ser votado."
+  ],
+  [
+   "O que é um apátrida e o que diferencia povo de população?",
+   "Apátrida é a pessoa que nenhum Estado considera como seu nacional. Povo é o conjunto dos nacionais, vistos juridicamente, enquanto população reúne todos os que vivem no território, nacionais ou não."
+  ]
+ ],
+ "081-cap13-brasileiros-natos-art-12-i": [
+  [
+   "Filho de estrangeiros nascido no Brasil é brasileiro nato?",
+   "Em regra sim, desde que os pais estrangeiros não estejam a serviço de seu país. Se estiverem, como diplomatas ou funcionários de missão oficial, o filho nascido aqui não é brasileiro nato."
+  ],
+  [
+   "Filho de brasileiro nascido no exterior pode ser brasileiro nato?",
+   "Sim, se o pai ou a mãe brasileiros estiverem a serviço da República Federativa do Brasil. Nesse caso, o nascimento por si só atribui a nacionalidade, sem depender de registro nem de opção."
+  ]
+ ],
+ "082-cap13-brasileiros-naturalizados-art-12-ii": [
+  [
+   "O que é a naturalização e quais as duas situações previstas na Constituição?",
+   "É a aquisição derivada da nacionalidade, por ato de vontade do estrangeiro e aceitação do Estado. A primeira situação é a dos originários de países de língua portuguesa, que precisam de residência por um ano ininterrupto e idoneidade moral; a segunda é a dos estrangeiros de qualquer nacionalidade residentes há mais de quinze anos ininterruptos e sem condenação penal, que requeiram a nacionalidade."
+  ],
+  [
+   "O estrangeiro com mais de quinze anos de residência vira brasileiro automaticamente?",
+   "Não. Nessa hipótese a naturalização é direito de quem preenche os requisitos, mas depende de requerimento e não é automática."
+  ]
+ ],
+ "083-cap13-cargos-privativos-de-brasileiro-nato": [
+  [
+   "Quais cargos só podem ser ocupados por brasileiro nato?",
+   "Segundo o post, são Presidente e Vice-Presidente da República, Presidente da Câmara, Presidente do Senado, Ministro do STF, carreira diplomática, oficial das Forças Armadas e Ministro de Estado da Defesa."
+  ],
+  [
+   "Por que o Presidente da Câmara e o do Senado precisam ser natos?",
+   "Porque eles integram a linha de substituição do Presidente da República, e o post explica que há uma lógica de soberania na lista de cargos reservados aos natos."
+  ]
+ ],
+ "084-cap13-perda-da-nacionalidade-art-12-4o-e-5": [
+  [
+   "Em que casos o brasileiro perde a nacionalidade hoje?",
+   "Pelo texto atual do art. 12, § 4º, a perda ocorre quando a naturalização é cancelada por sentença judicial, por fraude no processo ou atentado contra a ordem constitucional e o Estado Democrático, ou quando há pedido expresso de perda. Neste último caso, a perda não ocorre se resultar em apatridia."
+  ],
+  [
+   "Adquirir outra nacionalidade ainda faz o brasileiro perder a brasileira?",
+   "Não. Com a EC 131/2023, a mera aquisição de outra nacionalidade deixou de ser causa de perda. Só o pedido expresso a produz, e quem a perdeu por pedido pode readquirir a nacionalidade brasileira originária, na forma da lei."
+  ]
+ ],
+ "085-cap13-lingua-e-simbolos-art-13-e-estrangei": [
+  [
+   "Qual é o idioma oficial do Brasil e quais são os símbolos da República?",
+   "O idioma oficial é a língua portuguesa. Os símbolos da República são quatro: a bandeira, o hino, as armas e o selo nacionais, e Estados, Distrito Federal e Municípios podem ter símbolos próprios."
+  ],
+  [
+   "Estrangeiros têm direitos fundamentais no Brasil mesmo sem residir aqui?",
+   "Segundo o post, sim. A jurisprudência do STF entende que a expressão residentes no País é ampliativa, de modo que o estrangeiro não residente, como um turista, também goza de direitos fundamentais, como o habeas corpus e o devido processo."
+  ]
+ ],
+ "086-cap13-extradicao-expulsao-deportacao-e-out": [
+  [
+   "Qual a diferença entre extradição, expulsão e deportação?",
+   "A extradição é a entrega de uma pessoa a outro Estado, que a requer para processo penal ou execução de pena, e é processada no STF. Expulsão e deportação são medidas administrativas de retirada compulsória: a expulsão atinge quem cometeu crimes graves e a deportação, quem está em situação migratória irregular."
+  ],
+  [
+   "Um brasileiro pode ser extraditado?",
+   "O brasileiro nato jamais é extraditado. O naturalizado só pode ser extraditado por crime comum cometido antes da naturalização ou por comprovado envolvimento em tráfico ilícito de entorpecentes e drogas afins, na forma da lei."
+  ]
+ ],
+ "087-cap13-lei-de-migracao-lei-13-445-2017-prin": [
+  [
+   "Quem a Lei de Migração considera imigrante, emigrante e visitante?",
+   "Imigrante é o estrangeiro ou apátrida que trabalha, reside ou se estabelece no Brasil, e emigrante é o brasileiro que se estabelece no exterior. Visitante é o estrangeiro que vem ao Brasil para estadas de curta duração, sem pretensão de se estabelecer."
+  ],
+  [
+   "Quais princípios orientam a política migratória segundo a lei?",
+   "Entre os princípios do art. 3º estão o repúdio à xenofobia e ao racismo, a não criminalização da migração, a acolhida humanitária e o direito à reunião familiar. O art. 4º garante ao migrante, em igualdade com os nacionais, a inviolabilidade dos direitos à vida, à liberdade, à igualdade, à segurança e à propriedade."
+  ]
+ ],
+ "088-cap13-refugio-e-asilo-lei-9-474-1997": [
+  [
+   "Quem é considerado refugiado segundo a Lei 9.474/1997?",
+   "É quem, por fundado temor de perseguição por raça, religião, nacionalidade, grupo social ou opiniões políticas, está fora de seu país de nacionalidade e não pode ou não quer buscar proteção dele. Também é refugiado o apátrida nas mesmas condições e quem é obrigado a deixar o país por grave e generalizada violação de direitos humanos."
+  ],
+  [
+   "Refúgio e asilo são a mesma coisa?",
+   "Não. O refúgio tem natureza convencional e objetiva e é decidido por órgão colegiado, enquanto o asilo político, previsto no art. 4º, X, da Constituição, tem natureza política e discricionária e pode ser diplomático ou territorial."
+  ]
+ ],
+ "089-cap13-artigos-constitucionais-comentados-l": [
+  [
+   "O que é a regra do art. 12, § 1º, para os portugueses?",
+   "Aos portugueses com residência permanente no País, se houver reciprocidade em favor de brasileiros, são atribuídos os direitos inerentes ao brasileiro. O post comenta que se trata de equiparação de direitos, e não de naturalização."
+  ],
+  [
+   "A lei pode criar distinções entre brasileiros natos e naturalizados?",
+   "Em regra, não. O art. 12, § 2º, diz que a lei não poderá estabelecer distinção entre natos e naturalizados, salvo nos casos previstos na própria Constituição."
+  ]
+ ],
+ "091-cap14-democracia-direta-plebiscito-referen": [
+  [
+   "Qual é a diferença entre plebiscito e referendo?",
+   "O plebiscito é a consulta feita antes do ato legislativo ou administrativo, e o povo aprova ou rejeita a proposta. O referendo é feito depois do ato, e o povo o ratifica ou rejeita."
+  ],
+  [
+   "Quantas assinaturas são necessárias para a iniciativa popular de projeto de lei?",
+   "O post indica que o projeto deve ser subscrito por, no mínimo, 1% do eleitorado e é apresentado à Câmara dos Deputados. Já a convocação nacional de plebiscito se faz por decreto legislativo, por proposta de pelo menos um terço dos membros de qualquer das Casas do Congresso."
+  ]
+ ],
+ "092-cap14-condicoes-de-elegibilidade": [
+  [
+   "Quais são as condições de elegibilidade previstas na Constituição?",
+   "São nacionalidade brasileira, pleno exercício dos direitos políticos, alistamento eleitoral, domicílio eleitoral na circunscrição, filiação partidária e idade mínima. A condição é um requisito positivo, que é preciso ter, diferente da inelegibilidade, que é um impedimento."
+  ],
+  [
+   "Qual é a idade mínima para cada cargo eletivo?",
+   "São 35 anos para Presidente, Vice-Presidente e Senador, 30 para Governador e Vice-Governador, 21 para Deputado, Prefeito, Vice-Prefeito e juiz de paz, e 18 para Vereador. A data em que a idade é aferida varia conforme o cargo, nos termos da lei eleitoral."
+  ]
+ ],
+ "093-cap14-inelegibilidades-constitucionais": [
+  [
+   "O que é inelegibilidade e quais são as inelegibilidades absolutas do texto constitucional?",
+   "Inelegibilidade é o impedimento de ser votado. As duas absolutas do texto constitucional atingem os inalistáveis (estrangeiros e conscritos durante o serviço militar obrigatório) e os analfabetos, que não podem ser candidatos a nenhum cargo."
+  ],
+  [
+   "Um analfabeto pode votar?",
+   "Pode, de forma facultativa, mas não pode ser votado. O art. 14, § 4º, o torna inelegível."
+  ]
+ ],
+ "094-cap14-inelegibilidades-da-lc-64-1990-lei-d": [
+  [
+   "De onde vem a possibilidade de criar outros casos de inelegibilidade?",
+   "O art. 14, § 9º, da Constituição autoriza a lei complementar a estabelecer outros casos de inelegibilidade e seus prazos, para proteger a probidade administrativa e a moralidade do mandato. A LC 64/1990 é essa lei, reformada pela LC 135/2010, a Lei da Ficha Limpa."
+  ],
+  [
+   "A condenação criminal pode tornar alguém inelegível?",
+   "Segundo o post, a alínea e do art. 1º, I, da LC 64/1990 trata dos condenados criminalmente, por decisão transitada em julgado ou de órgão colegiado, pelos crimes do rol legal. Cada caso depende dos fatos e dos prazos previstos na lei."
+  ]
+ ],
+ "097-cap14-impugnacao-de-mandato-eletivo-art-14": [
+  [
+   "Em quanto tempo e com que provas se pode impugnar um mandato eletivo?",
+   "O prazo é de quinze dias contados da diplomação, perante a Justiça Eleitoral. A ação deve ser instruída com provas de abuso do poder econômico, corrupção ou fraude (art. 14, § 10)."
+  ],
+  [
+   "A ação de impugnação de mandato eletivo corre em sigilo e pode gerar responsabilidade para quem a propõe?",
+   "Ela tramita em segredo de justiça, e o autor responde, na forma da lei, se a ação for temerária ou de manifesta má-fé (art. 14, § 11). Essa ação é a AIME, que se diferencia da AIRC, da AIJE e do RCED."
+  ]
+ ],
+ "098-cap15-caso-de-abertura-e-a-federacao-brasi": [
+  [
+   "O que caracteriza um Estado federal?",
+   "É a forma de Estado em que há repartição territorial de poder político entre entes autônomos, com soberania atribuída ao todo. O post cita, entre as características, a Constituição rígida, a repartição constitucional de competências e a indissolubilidade do vínculo."
+  ],
+  [
+   "Um Estado pode deixar a federação brasileira?",
+   "Não. O art. 1º fala em união indissolúvel, e não há direito de secessão. A forma federativa de Estado também não pode ser abolida por emenda."
+  ]
+ ],
+ "099-cap15-bens-da-uniao-e-dos-estados": [
+  [
+   "Quais são exemplos de bens da União?",
+   "O art. 20 lista, entre outros, o mar territorial, as praias marítimas, os terrenos de marinha, os recursos minerais, inclusive os do subsolo, os potenciais de energia hidráulica e as terras tradicionalmente ocupadas pelos índios."
+  ],
+  [
+   "O que a Constituição diz sobre os bens dos Estados e dos Municípios?",
+   "Os bens dos Estados, previstos no art. 26, incluem as águas superficiais ou subterrâneas, ressalvadas as decorrentes de obras da União, e as terras devolutas não compreendidas entre as da União. O Município não tem rol constitucional de bens."
+  ]
+ ],
+ "102-cap15-metodo-de-resolucao-de-casos-e-juris": [
+  [
+   "Como saber quem pode legislar sobre determinada matéria?",
+   "O método começa por identificar a matéria predominante e enquadrá-la nas competências constitucionais. Se for privativa da União, só ela legisla; se for concorrente, a União fixa normas gerais e o Estado suplementa; se for de interesse local, o Município pode legislar."
+  ],
+  [
+   "O Município pode fixar o horário de funcionamento do comércio?",
+   "Segundo a Súmula Vinculante 38, sim, por se tratar de interesse local. O post lembra que julgados posteriores afirmam que esse poder não é ilimitado e deve respeitar a razoabilidade e a livre iniciativa."
+  ]
+ ],
+ "104-cap15-distrito-federal-e-territorios-e-sim": [
+  [
+   "Como o Distrito Federal é organizado?",
+   "O DF se rege por lei orgânica, votada em dois turnos com interstício mínimo de dez dias e aprovada por dois terços da Câmara Legislativa. A Constituição veda a divisão do DF em Municípios."
+  ],
+  [
+   "Os Estados precisam copiar o preâmbulo da Constituição Federal em suas constituições?",
+   "Não. O post cita a ADI 2076, em que o STF julgou improcedente a ação contra a ausência da expressão \"sob a proteção de Deus\" no preâmbulo da Constituição do Acre, pois o preâmbulo não é norma central de reprodução obrigatória."
+  ]
+ ],
+ "105-cap15-artigos-constitucionais-comentados-l": [
+  [
+   "Os Municípios são entes autônomos da Federação?",
+   "Sim. O art. 18 declara autônomos a União, os Estados, o Distrito Federal e os Municípios, e o post destaca que o Município é ente federado, ao contrário do Território."
+  ],
+  [
+   "Como se cria um novo Município segundo o art. 18, § 4º?",
+   "A criação, incorporação, fusão e desmembramento de Municípios se faz por lei estadual, no período definido por lei complementar federal, com plebiscito e estudo de viabilidade municipal. O post acrescenta que a LC 230/2026 cobre só o desmembramento para incorporação a outro Município limítrofe."
+  ]
+ ],
+ "107-cap16-o-poder-constituinte-decorrente-cons": [
+  [
+   "O que é o poder constituinte decorrente?",
+   "É o poder atribuído aos Estados para elaborar suas Constituições, com fundamento no art. 25, caput, da CF, observados os princípios da Constituição Federal. Em 1988, o art. 11 do ADCT mandou cada Assembleia Legislativa elaborar a Constituição do Estado no prazo de um ano da promulgação da CF."
+  ],
+  [
+   "Por que se diz que esse poder é derivado, limitado e condicionado?",
+   "É derivado porque nasce da Constituição Federal e não é autônomo como o originário, limitado porque se submete aos princípios da CF, e condicionado porque a Constituição estadual fica abaixo da federal e acima das leis estaduais e municipais."
+  ]
+ ],
+ "110-cap16-distrito-federal-e-iniciativa-legisl": [
+  [
+   "Por que o Distrito Federal é considerado diferente dos Estados e dos Municípios?",
+   "Porque reúne características estaduais e municipais. O post lembra que ele tem lei orgânica, votada em dois turnos, e que é vedada sua divisão em Municípios."
+  ],
+  [
+   "Cabe ADI no STF contra lei do DF sobre matéria municipal?",
+   "Segundo a Súmula 642, não cabe ADI de lei do DF derivada da sua competência legislativa municipal. O controle dessa lei perante a Lei Orgânica é feito pelo Tribunal de Justiça do DF."
+  ]
+ ],
+ "111-cap16-controle-de-constitucionalidade-no-a": [
+  [
+   "Lei municipal pode ser questionada por ADI no STF?",
+   "Segundo o post, o STF não conhece de ADI contra lei municipal em face da Constituição Federal. A via é o controle difuso ou a ADPF, e o Tribunal de Justiça controla a lei municipal perante a Constituição Estadual."
+  ],
+  [
+   "Quem julga a inconstitucionalidade de leis estaduais em face da Constituição do Estado?",
+   "Cabe aos Estados instituir a representação de inconstitucionalidade, julgada pelo Tribunal de Justiça, com o parâmetro na Constituição Estadual. A Constituição Federal veda atribuir a legitimação para agir a um único órgão."
+  ]
+ ],
+ "113-cap16-regioes-metropolitanas-consorcios-e": [
+  [
+   "Um Município pode se recusar a integrar uma região metropolitana?",
+   "Segundo o que o STF fixou na ADI 1842, não: a integração à região metropolitana é compulsória. A titularidade das funções de interesse comum é conjunta entre Estado e Municípios, com gestão colegiada."
+  ],
+  [
+   "Um consórcio público cria um novo ente federado?",
+   "Não. Os consórcios formam pessoa jurídica e servem à prestação consorciada de serviços, como saúde, saneamento e resíduos, mas não criam novo ente federado."
+  ]
+ ],
+ "115-cap16-artigos-constitucionais-comentados-l": [
+  [
+   "Em que dispositivo se apoia o poder dos Estados de elaborarem suas próprias constituições?",
+   "No art. 25, caput, segundo o qual os Estados se organizam e se regem pelas Constituições e leis que adotarem, observados os princípios da Constituição Federal. O post o aponta como fundamento do poder constituinte decorrente."
+  ],
+  [
+   "O que o art. 11 do ADCT determinou?",
+   "Determinou que cada Assembleia Legislativa, com poderes constituintes, elaborasse a Constituição do Estado no prazo de um ano. O post a classifica como norma transitória exaurida, de uso frequente em provas históricas."
+  ]
+ ],
+ "117-cap17-a-regra-da-nao-intervencao": [
+  [
+   "O que é intervenção federal e por que ela é excepcional?",
+   "É a medida temporária pela qual um ente maior suspende em parte a autonomia de um ente menor para proteger a Federação ou a ordem constitucional. O art. 34 abre com a regra de que a União não intervirá, e o rol de exceções é taxativo, com interpretação restritiva."
+  ],
+  [
+   "Intervenção federal é a mesma coisa que estado de defesa ou de sítio?",
+   "Não. Estados de defesa e de sítio restringem direitos e garantias para enfrentar crises, enquanto a intervenção afeta a organização política do ente, com afastamento de autoridades, nomeação de interventor ou suspensão de ato."
+  ]
+ ],
+ "118-cap17-o-sistema-constitucional-das-crises": [
+  [
+   "O que o Título V da Constituição reúne?",
+   "Reúne o estado de defesa, o estado de sítio, as Forças Armadas e a segurança pública, precedidos pelos órgãos de consulta (arts. 89 a 91). A lógica é a de legalidade extraordinária: em crise grave, restrições só são lícitas pelos meios, no tempo e nos limites que a própria Constituição desenha."
+  ],
+  [
+   "Quais são os conselhos de consulta do Presidente da República?",
+   "São o Conselho da República (art. 89), órgão superior de consulta que se pronuncia sobre intervenção federal, estado de defesa e estado de sítio, e o Conselho de Defesa Nacional (art. 91), órgão de consulta nos assuntos de soberania nacional e defesa do Estado democrático."
+  ]
+ ],
+ "119-cap17-estado-de-defesa-art-136": [
+  [
+   "Quando o Presidente pode decretar estado de defesa?",
+   "Ouvidos os dois Conselhos, para preservar ou restabelecer, em locais restritos e determinados, a ordem pública ou a paz social ameaçadas por grave e iminente instabilidade institucional ou atingidas por calamidades de grandes proporções. Não se decreta para o território nacional inteiro."
+  ],
+  [
+   "Quanto tempo pode durar o estado de defesa?",
+   "O prazo não pode ser superior a 30 dias, podendo ser prorrogado uma vez por igual período, se persistirem as razões que o justificaram."
+  ]
+ ],
+ "120-cap17-estado-de-sitio-arts-137-a-141": [
+  [
+   "Em que situações o Presidente pode decretar o estado de sítio?",
+   "Depois de ouvidos os dois Conselhos e de obter autorização do Congresso por maioria absoluta, em caso de comoção grave de repercussão nacional ou ineficácia de medida tomada no estado de defesa, ou de declaração de estado de guerra ou resposta a agressão armada estrangeira."
+  ],
+  [
+   "Quanto tempo pode durar o estado de sítio?",
+   "No caso de comoção grave ou ineficácia do estado de defesa, não pode ser superior a 30 dias, e cada prorrogação não pode exceder esse prazo. No caso de guerra ou agressão armada estrangeira, pode durar todo o tempo que durar a guerra ou a agressão."
+  ]
+ ],
+ "121-cap17-forcas-armadas-arts-142-e-143": [
+  [
+   "As Forças Armadas podem arbitrar conflitos entre os Poderes?",
+   "Segundo o STF, na ADI 6457, não. O Plenário acompanhou a tese de que o art. 142 não confere poder moderador às Forças Armadas e de que a condição de comandante supremo do Presidente não pode ser usada para interferir nos outros Poderes."
+  ],
+  [
+   "O que diz o art. 142 sobre as Forças Armadas?",
+   "Diz que Marinha, Exército e Aeronáutica são instituições nacionais permanentes e regulares, organizadas com base na hierarquia e na disciplina, sob a autoridade suprema do Presidente. Destinam-se à defesa da Pátria, à garantia dos poderes constitucionais e, por iniciativa destes, da lei e da ordem."
+  ]
+ ],
+ "124-cap18-mapa-do-capitulo-e-caso-de-abertura": [
+  [
+   "Qual a diferença entre Administração direta e indireta?",
+   "A Administração direta é composta pelos entes políticos e seus órgãos, sem personalidade própria. A indireta reúne autarquias, fundações públicas, empresas públicas e sociedades de economia mista, e a autarquia nasce de lei específica."
+  ],
+  [
+   "A discricionariedade administrativa permite ao governante nomear cargos e exonerar servidores como quiser?",
+   "Não. O post usa um caso fictício para mostrar que a Constituição limita a discricionariedade, por exemplo na criação de cargos, na nomeação de parentes, na exoneração de servidor estável e na responsabilidade por acidente. Cada situação depende dos fatos."
+  ]
+ ],
+ "125-cap18-acesso-concurso-comissao-confianca-e": [
+  [
+   "É obrigatório fazer concurso para ocupar cargo público?",
+   "Em regra sim: a investidura em cargo ou emprego depende de aprovação prévia em concurso público, ressalvadas as nomeações para cargo em comissão declarado em lei de livre nomeação e exoneração. A validade do concurso é de até dois anos, prorrogável uma vez por igual período."
+  ],
+  [
+   "Quem é aprovado dentro do número de vagas do edital tem direito à nomeação?",
+   "Segundo o post, sim: o aprovado dentro do número de vagas tem direito subjetivo à nomeação, conforme tese de repercussão geral. O aprovado fora das vagas só tem direito em caso de preterição arbitrária e imotivada, comprovada de modo cabal."
+  ]
+ ],
+ "126-cap18-regime-juridico-e-especies-de-agente": [
+  [
+   "O regime jurídico único para servidores públicos ainda existe?",
+   "A EC 19/1998 suprimiu essa exigência do art. 39. Em 2024, ao julgar o mérito da ADI 2135, o STF declarou válida a redação da emenda, de modo que o ente pode, por lei, voltar a contratar empregados públicos celetistas ao lado de estatutários, sem mudar o regime dos já admitidos."
+  ],
+  [
+   "Qual a diferença entre servidor estatutário e empregado público?",
+   "O estatutário ocupa cargo criado por lei, em regime legal, e não tem direito adquirido à manutenção do regime. O empregado público ocupa emprego em contrato celetista, com derrogações constitucionais como concurso, teto e acumulação."
+  ]
+ ],
+ "128-cap18-responsabilidade-civil-do-estado-e-i": [
+  [
+   "A responsabilidade do Estado por danos de seus agentes depende de culpa?",
+   "Em regra, não. O art. 37, § 6º, prevê responsabilidade objetiva, pela teoria do risco administrativo, que admite excludentes como culpa exclusiva da vítima e caso fortuito ou força maior. Cada caso depende dos fatos."
+  ],
+  [
+   "Existe improbidade administrativa culposa?",
+   "Segundo o post, não. A Lei 8.429/1992, na redação da Lei 14.230/2021, exige dolo, de modo que não há improbidade culposa."
+  ]
+ ],
+ "129-cap18-militares-dos-estados-do-df-e-dos-te": [
+  [
+   "Policiais militares e bombeiros militares podem se sindicalizar ou fazer greve?",
+   "Não. O art. 42 manda aplicar a eles regras do art. 142, entre elas a vedação de sindicalização e greve e de filiação partidária na ativa, além da impossibilidade de habeas corpus contra punições disciplinares."
+  ],
+  [
+   "Quem julga crimes militares cometidos por militares estaduais?",
+   "O post informa que o foro dos militares estaduais por crimes militares é a Justiça Militar estadual, conforme o art. 125, § 4º."
+  ]
+ ],
+ "130-cap18-pontos-de-prova-e-armadilhas": [
+  [
+   "Qual é o teto remuneratório do funcionalismo segundo o post?",
+   "O teto é o subsídio dos Ministros do STF, e não o do Presidente da República, como uma afirmação errada de prova costuma sugerir."
+  ],
+  [
+   "O concurso público pode ser prorrogado quantas vezes a Administração quiser?",
+   "Não. O post indica que o concurso vale por dois anos e admite uma única prorrogação. Também lembra que o aprovado fora das vagas só tem direito à nomeação em caso de preterição arbitrária e imotivada."
+  ]
+ ],
+ "131-cap19-mapa-do-capitulo-e-caso-de-abertura": [
+  [
+   "Como o Congresso Nacional é composto?",
+   "Pela Câmara dos Deputados, com 513 membros, e pelo Senado Federal, com 81. O post indica ainda que a legislatura dura quatro anos."
+  ],
+  [
+   "Uma CPI pode determinar qualquer medida por conta própria?",
+   "O post explica que a Constituição entrega à CPI poderes de investigação de autoridade judicial, mas reserva ao juiz certas medidas, a chamada cláusula de reserva de jurisdição. A resposta para cada ato depende de separar uma coisa da outra."
+  ]
+ ],
+ "132-cap19-estrutura-e-funcionamento-do-congres": [
+  [
+   "Como o Congresso Nacional é composto?",
+   "Pela Câmara dos Deputados, que representa o povo, e pelo Senado Federal, que representa os Estados e o Distrito Federal. Não há hierarquia entre as Casas, e a legislatura dura quatro anos."
+  ],
+  [
+   "Quais as diferenças entre deputados e senadores?",
+   "Segundo o post, a Câmara tem 513 deputados, mandato de 4 anos e idade mínima de 21 anos. O Senado tem 81 senadores, mandato de 8 anos e idade mínima de 35 anos."
+  ]
+ ],
+ "134-cap19-comissoes-e-cpi": [
+  [
+   "O que uma CPI precisa ter para ser criada?",
+   "Requerimento de um terço dos membros da Câmara e do Senado, em conjunto ou separadamente, para apurar fato determinado e por prazo certo. Esses três requisitos são cumulativos, e as conclusões, se for o caso, são encaminhadas ao Ministério Público."
+  ],
+  [
+   "O que a CPI pode e o que não pode fazer por conta própria?",
+   "Pode, por exemplo, determinar a quebra de sigilo bancário, fiscal e de dados telefônicos em decisão fundamentada, convocar testemunhas e investigados e requisitar documentos. Não pode interceptar o conteúdo de comunicações telefônicas, decretar prisão, salvo em flagrante, nem determinar busca e apreensão domiciliar, pois essas medidas dependem de decisão judicial."
+  ]
+ ],
+ "137-cap19-pontos-de-prova-e-armadilhas": [
+  [
+   "Qual é a duração do mandato de Senador?",
+   "O mandato de Senador é de oito anos, com renovação alternada, e não de quatro, como diz uma assertiva errada citada no post."
+  ],
+  [
+   "Quem autoriza e quem julga o processo contra o Presidente da República?",
+   "A Câmara autoriza, por dois terços, e o Senado julga. O post lembra ainda que, ao condenar, o Senado impõe perda do cargo com inabilitação por oito anos, e não prisão."
+  ]
+ ],
+ "138-cap20-mapa-do-capitulo-e-caso-de-abertura": [
+  [
+   "Uma lei com vício de iniciativa fica válida se o prefeito deixar passar o prazo do veto?",
+   "Segundo o post, a iniciativa é pressuposto de validade formal e a vontade do chefe do Executivo não a supre. Assim, o vício não é sanado pela sanção, nem pela sanção tácita."
+  ],
+  [
+   "Quais são as fases do processo legislativo?",
+   "O mapa do capítulo indica a iniciativa, a deliberação, a sanção ou veto, a promulgação e a publicação. As espécies normativas estão listadas no art. 59, como emenda, lei complementar, lei ordinária, lei delegada e medida provisória."
+  ]
+ ],
+ "139-cap20-especies-normativas-art-59": [
+  [
+   "Quais são as espécies normativas do processo legislativo?",
+   "São as emendas à Constituição, as leis complementares, as leis ordinárias, as leis delegadas, as medidas provisórias, os decretos legislativos e as resoluções."
+  ],
+  [
+   "Existe hierarquia entre lei complementar e lei ordinária?",
+   "Segundo o post, não há hierarquia, mas campos materiais diferentes. A lei complementar é exigida nas hipóteses enumeradas pela Constituição e exige maioria absoluta, e a lei ordinária que invade matéria de lei complementar é formalmente inconstitucional."
+  ]
+ ],
+ "140-cap20-emenda-constitucional-art-60": [
+  [
+   "Quem pode propor uma emenda à Constituição?",
+   "Um terço, no mínimo, dos membros da Câmara ou do Senado, o Presidente da República ou mais da metade das Assembleias Legislativas. O Judiciário, o PGR e os cidadãos não têm iniciativa de emenda."
+  ],
+  [
+   "Como uma emenda é aprovada?",
+   "A proposta é votada em cada Casa, em dois turnos, e exige três quintos dos votos dos respectivos membros em ambos. Depois é promulgada pelas Mesas da Câmara e do Senado, sem sanção nem veto."
+  ]
+ ],
+ "141-cap20-iniciativa-art-61": [
+  [
+   "Quem pode apresentar um projeto de lei?",
+   "Pelo art. 61, a iniciativa cabe a membros ou comissões da Câmara, do Senado ou do Congresso, ao Presidente da República, ao STF, aos Tribunais Superiores, ao Procurador-Geral da República e aos cidadãos. A iniciativa popular exige subscrição de pelo menos um por cento do eleitorado nacional, distribuído por ao menos cinco Estados."
+  ],
+  [
+   "O que acontece se uma lei invade a iniciativa reservada a outra autoridade?",
+   "O projeto é formalmente inconstitucional, e a sanção, expressa ou tácita, não convalida o vício. Isso vale, por exemplo, para as matérias de iniciativa privativa do Presidente da República listadas no art. 61, § 1º."
+  ]
+ ],
+ "142-cap20-processo-legislativo-ordinario-arts": [
+  [
+   "Quais são as fases do processo legislativo ordinário?",
+   "São cinco: iniciativa, discussão e votação com revisão pela outra Casa, sanção ou veto, promulgação e publicação. Se o projeto for emendado pela Casa revisora, ele volta à Casa iniciadora, que aprecia apenas as emendas."
+  ],
+  [
+   "Em quanto tempo o Presidente pode vetar um projeto e o que acontece se ele ficar em silêncio?",
+   "O veto, total ou parcial, deve ocorrer em quinze dias úteis contados do recebimento do projeto, com comunicação dos motivos em quarenta e oito horas ao Presidente do Senado. Decorrido o prazo sem manifestação, o silêncio importa sanção."
+  ]
+ ],
+ "143-cap20-medida-provisoria-art-62": [
+  [
+   "Em que caso o Presidente pode editar medida provisória?",
+   "Em caso de relevância e urgência, o Presidente da República pode adotar medidas provisórias com força de lei, submetendo-as de imediato ao Congresso Nacional."
+  ],
+  [
+   "Por quanto tempo uma medida provisória vale se o Congresso não a converter em lei?",
+   "Ela perde a eficácia desde a edição se não for convertida em lei em 60 dias, prorrogáveis uma vez por igual período. A contagem é suspensa durante o recesso."
+  ]
+ ],
+ "144-cap20-lei-delegada-art-68-e-lei-complement": [
+  [
+   "Quem elabora a lei delegada e ela passa por sanção?",
+   "A lei delegada é elaborada pelo Presidente da República, que deve solicitar a delegação ao Congresso Nacional, e ela não é sancionada. A delegação tem a forma de resolução do Congresso, que especifica o conteúdo e os termos do exercício."
+  ],
+  [
+   "Qual é o quórum de aprovação da lei complementar?",
+   "As leis complementares são aprovadas por maioria absoluta, conforme o art. 69. Isso a distingue da lei ordinária, que exige maioria dos votos presente a maioria absoluta, e da emenda, que exige três quintos em dois turnos."
+  ]
+ ],
+ "145-cap20-simetria-nos-entes-federativos-e-pon": [
+  [
+   "O que é o princípio da simetria no processo legislativo?",
+   "É o entendimento do STF de que certas regras do processo legislativo federal são de reprodução obrigatória nos Estados, no DF e nos Municípios, como a iniciativa privativa do Chefe do Executivo sobre servidores e estrutura administrativa. Nas demais matérias, os entes têm autonomia."
+  ],
+  [
+   "Como uma emenda constitucional é aprovada e promulgada?",
+   "Segundo o post, ela exige três quintos, em dois turnos, em cada Casa, e não depende de sanção do Presidente, sendo promulgada pelas Mesas. Em estado de defesa não se pode emendar a Constituição."
+  ]
+ ],
+ "146-cap21-caso-de-abertura-e-presidencialismo": [
+  [
+   "Qual a diferença entre presidencialismo e parlamentarismo?",
+   "No presidencialismo, as chefias de Estado e de governo se concentram em uma só pessoa, com mandato fixo, que não depende de voto de confiança parlamentar para permanecer no cargo. No parlamentarismo as chefias se separam e o gabinete responde ao Parlamento."
+  ],
+  [
+   "Quando acontece a eleição para Presidente da República?",
+   "Segundo o art. 77, a eleição do Presidente e do Vice é simultânea, no primeiro domingo de outubro em primeiro turno e no último domingo de outubro em segundo turno, se houver, do ano anterior ao do término do mandato vigente."
+  ]
+ ],
+ "147-cap21-posse-substituicao-sucessao-e-vacanc": [
+  [
+   "Qual a diferença entre substituir, suceder e exercer a Presidência?",
+   "O Vice substitui o Presidente no impedimento, de forma temporária, e o sucede na vaga, completando o mandato. Os Presidentes da Câmara, do Senado e do STF, nessa ordem, são chamados ao exercício na falta de Presidente e Vice, mas ocupam a cadeira sem completar o mandato."
+  ],
+  [
+   "O que ocorre se os cargos de Presidente e de Vice ficarem vagos?",
+   "Faz-se eleição noventa dias depois de aberta a última vaga. Se a vacância ocorrer nos últimos dois anos do período presidencial, a eleição será feita trinta dias depois, pelo Congresso Nacional, e os eleitos completam o período dos antecessores."
+  ]
+ ],
+ "153-cap22-caso-de-abertura-e-orgaos-e-organiza": [
+  [
+   "Quais são os órgãos do Poder Judiciário?",
+   "O art. 92 lista o STF, o CNJ, o STJ, o TST, os Tribunais Regionais Federais e Juízes Federais, os Tribunais e Juízes do Trabalho, Eleitorais e Militares, e os Tribunais e Juízes dos Estados e do Distrito Federal e Territórios. O Poder Judiciário é uno e nacional, e a divisão em Justiças é repartição de competência."
+  ],
+  [
+   "Um tribunal pode deixar de aplicar uma lei por considerá-la inconstitucional sem levar a questão ao plenário?",
+   "O post apresenta isso como problema ligado à cláusula de reserva de plenário (art. 97 e Súmula Vinculante 10). No caso apresentado, a turma que não aplica a lei sem declarar a inconstitucionalidade e sem submeter a questão ao plenário gera dúvida sobre a validade da decisão."
+  ]
+ ],
+ "154-cap22-estatuto-da-magistratura-art-93": [
+  [
+   "Quem tem a iniciativa da lei que trata do Estatuto da Magistratura?",
+   "Segundo o art. 93, a lei complementar do Estatuto da Magistratura é de iniciativa do STF, e não do Presidente da República."
+  ],
+  [
+   "Que lei vale enquanto o Estatuto da Magistratura não é editado?",
+   "Vige a Lei Orgânica da Magistratura Nacional (LC 35/1979), no que foi recepcionada."
+  ]
+ ],
+ "155-cap22-garantias-e-vedacoes-art-95": [
+  [
+   "Quais são as garantias dos juízes previstas no art. 95?",
+   "São a vitaliciedade, a inamovibilidade, salvo motivo de interesse público, e a irredutibilidade de subsídio. No primeiro grau, a vitaliciedade só é adquirida após dois anos de exercício."
+  ],
+  [
+   "O que é proibido aos juízes?",
+   "Entre as vedações do parágrafo único do art. 95 estão exercer outro cargo ou função, salvo uma de magistério, dedicar-se à atividade político-partidária e receber custas ou participação em processo. Há ainda a quarentena de três anos para advogar no juízo ou tribunal do qual se afastou."
+  ]
+ ],
+ "158-cap22-sumula-vinculante-art-103-a": [
+  [
+   "Quem fica vinculado a uma súmula vinculante?",
+   "O efeito vinculante alcança os demais órgãos do Poder Judiciário e a administração pública direta e indireta, nas esferas federal, estadual e municipal. Segundo o post, o legislador não é alcançado."
+  ],
+  [
+   "O que fazer se uma decisão ou ato contrariar uma súmula vinculante?",
+   "Cabe reclamação ao STF contra o ato administrativo ou a decisão judicial que contrariar a súmula, negar-lhe vigência ou aplicá-la indevidamente. Contra ato administrativo, a reclamação só é admitida após esgotadas as vias administrativas."
+  ]
+ ],
+ "160-cap23-caso-de-abertura-e-supremo-tribunal": [
+  [
+   "Como é composto o STF e quem nomeia seus Ministros?",
+   "O STF tem onze Ministros, escolhidos entre cidadãos com mais de trinta e cinco e menos de setenta anos, de notável saber jurídico e reputação ilibada. A nomeação é do Presidente da República, após aprovação pela maioria absoluta do Senado."
+  ],
+  [
+   "O STF julga o Presidente da República em infrações penais comuns?",
+   "Sim, o art. 102, I, b, dá ao STF competência originária para julgar nas infrações penais comuns o Presidente, o Vice-Presidente, os membros do Congresso Nacional, seus próprios Ministros e o Procurador-Geral da República."
+  ]
+ ],
+ "163-cap23-justica-do-trabalho-arts-111-a-117": [
+  [
+   "Como é composto o Tribunal Superior do Trabalho?",
+   "O TST tem vinte e sete Ministros, escolhidos entre brasileiros com mais de 35 e menos de setenta anos, de notável saber jurídico e reputação ilibada. Eles são nomeados pelo Presidente após aprovação por maioria absoluta do Senado."
+  ],
+  [
+   "O que a Justiça do Trabalho julga, segundo o art. 114?",
+   "Entre outras matérias, as ações oriundas da relação de trabalho, as que envolvam o direito de greve, as sobre representação sindical e as de indenização por dano moral ou patrimonial decorrentes da relação de trabalho. Cada caso depende de seus fatos e do enquadramento na lei."
+  ]
+ ],
+ "164-cap23-justica-eleitoral-arts-118-a-121-e-j": [
+  [
+   "Quais são os órgãos da Justiça Eleitoral e como o TSE é composto?",
+   "São o TSE, os TREs, os juízes eleitorais e as juntas eleitorais. O TSE tem no mínimo sete membros: três ministros do STF, dois do STJ e dois advogados nomeados pelo Presidente da República dentre seis indicados pelo STF."
+  ],
+  [
+   "As decisões do TSE admitem recurso?",
+   "Em regra são irrecorríveis, salvo as que contrariarem a Constituição e as denegatórias de habeas corpus ou mandado de segurança. Das decisões dos TREs só cabe recurso nas hipóteses do art. 121, § 4º."
+  ]
+ ],
+ "165-cap23-justica-dos-estados-e-do-df-arts-125": [
+  [
+   "Quem define a competência dos tribunais estaduais?",
+   "A competência dos tribunais é definida na Constituição do Estado, observados os princípios da Constituição Federal. A lei de organização judiciária é de iniciativa do Tribunal de Justiça."
+  ],
+  [
+   "Quais causas os juizados especiais podem julgar?",
+   "O art. 98, I, fala em causas cíveis de menor complexidade e infrações penais de menor potencial ofensivo, por procedimentos oral e sumaríssimo. No âmbito federal, o post cita causas de até sessenta salários mínimos."
+  ]
+ ],
+ "166-cap23-jurisprudencia-essencial-e-pontos-de": [
+  [
+   "Quantos ministros tem o STF e como são escolhidos?",
+   "O post lembra que o STF tem onze ministros e que a nomeação exige aprovação por maioria absoluta do Senado. Dizer que são quinze ou que não há sabatina é considerado errado."
+  ],
+  [
+   "Quem julga um Governador por crime comum?",
+   "Segundo o post, é o STJ, e não o STF. Outro ponto lembrado é que servidor estatutário não litiga na Justiça do Trabalho, conforme a ADI 3395."
+  ]
+ ],
+ "167-cap24-caso-de-abertura-e-ministerio-public": [
+  [
+   "O promotor pode ser obrigado por um superior a desistir de uma ação?",
+   "Segundo o post, não quanto ao conteúdo do ato. A independência funcional significa que cada membro age conforme a lei e sua convicção, e a hierarquia só existe no plano administrativo."
+  ],
+  [
+   "O Ministério Público pode defender o Município ou o prefeito em juízo?",
+   "Não. O art. 129, IX, impede o Ministério Público de representar ou assessorar entes públicos, tarefa que cabe à Advocacia Pública, como mostra a recusa da promotora no caso de abertura."
+  ]
+ ],
+ "170-cap24-advocacia-art-133-e-defensoria-publi": [
+  [
+   "O advogado é sempre indispensável e totalmente inviolável?",
+   "O art. 133 diz que o advogado é indispensável à administração da justiça e inviolável por seus atos e manifestações no exercício da profissão, nos limites da lei. O post lembra que há exceções previstas em lei e que a inviolabilidade não protege o abuso nem o crime."
+  ],
+  [
+   "Qual é a missão da Defensoria Pública?",
+   "É instituição permanente, essencial à função jurisdicional do Estado, incumbida fundamentalmente da orientação jurídica, da promoção dos direitos humanos e da defesa, em todos os graus, dos direitos individuais e coletivos, de forma integral e gratuita, aos necessitados."
+  ]
+ ],
+ "172-cap25-caso-de-abertura-e-supremacia-rigide": [
+  [
+   "Por que a rigidez da Constituição é importante para o controle de constitucionalidade?",
+   "Porque sem rigidez a supremacia seria só palavra: se a Constituição pudesse ser alterada como uma lei ordinária, qualquer lei posterior a modificaria. A de 1988 é rígida porque a emenda exige processo mais exigente que o da lei, com dois turnos e três quintos em cada Casa."
+  ],
+  [
+   "Um juiz de primeiro grau pode deixar de aplicar uma lei por considerá-la inconstitucional?",
+   "Sim, no controle difuso todo juiz controla a constitucionalidade. Já o órgão fracionário de tribunal que afasta a lei sem observar a reserva de plenário do art. 97 viola a Súmula Vinculante 10."
+  ]
+ ],
+ "174-cap25-momentos-e-orgaos-do-controle": [
+  [
+   "Qual a diferença entre controle preventivo e controle repressivo de constitucionalidade?",
+   "O preventivo incide sobre o projeto, antes de ele virar lei, enquanto o repressivo incide sobre a norma já em vigor. Cada um pode ser político ou judicial, e o controle preventivo judicial é excepcional."
+  ],
+  [
+   "O Tribunal de Contas e o Poder Executivo podem deixar de aplicar uma lei inconstitucional?",
+   "Pela leitura contemporânea da Súmula 347 do STF, o Tribunal de Contas pode deixar de aplicar a lei no caso concreto, mas não declarar a inconstitucionalidade com efeitos gerais e vinculantes. Quanto ao Executivo, ele pode vetar projeto inconstitucional e propor a ação direta, mas recusar-se a cumprir lei em vigor é excepcional e controvertido."
+  ]
+ ],
+ "175-cap25-os-sistemas-de-controle-e-controle-d": [
+  [
+   "Qual é a diferença entre controle difuso e controle concentrado?",
+   "No difuso, qualquer juiz recusa a lei no caso concreto, com efeitos entre as partes. No concentrado, uma corte decide em processo próprio e em tese, com eficácia geral. O Brasil adota um modelo misto, em que convivem os dois."
+  ],
+  [
+   "O cidadão comum pode pedir a declaração de inconstitucionalidade com efeito para todos?",
+   "Segundo o post, não tem essa via: quem quer a declaração com eficácia geral deve procurar o legitimado a propor a ação direta. O controle difuso, por sua vez, é incidental e examina a questão dentro de um caso concreto."
+  ]
+ ],
+ "176-cap25-a-clausula-de-reserva-de-plenario-ar": [
+  [
+   "O que é a cláusula de reserva de plenário?",
+   "É a regra do art. 97 da Constituição pela qual os tribunais só podem declarar a inconstitucionalidade de lei pelo voto da maioria absoluta de seus membros ou do órgão especial. Ela protege a presunção de constitucionalidade das leis e não vale para o juiz singular."
+  ],
+  [
+   "Uma turma pode afastar uma lei sem usar a palavra inconstitucional?",
+   "Não. A Súmula Vinculante 10 considera violada a cláusula quando o órgão fracionário afasta a incidência da lei, no todo ou em parte, mesmo sem declarar expressamente a inconstitucionalidade."
+  ]
+ ],
+ "178-cap25-o-senado-e-a-abstrativizacao-art-52": [
+  [
+   "Qual é o papel do Senado quando o STF declara uma lei inconstitucional?",
+   "Pelo art. 52, X, compete ao Senado suspender a execução, no todo ou em parte, de lei declarada inconstitucional por decisão definitiva do STF. Isso dá eficácia geral a uma decisão que, no controle difuso, valeria só para as partes."
+  ],
+  [
+   "O que é a abstrativização do controle difuso?",
+   "É a tese de que a decisão do Plenário do STF, mesmo tomada em um caso concreto, tem eficácia geral e vinculante. O post explica que a tese é discutida e que, para provas, a posição segura é dizer que a regra do art. 52, X, continua em vigor."
+  ]
+ ],
+ "179-cap25-sumula-vinculante-art-103-a-e-lei-11": [
+  [
+   "O que é preciso para o STF aprovar uma súmula vinculante?",
+   "É preciso decisão de dois terços dos membros do STF, após reiteradas decisões sobre matéria constitucional. O STF pode agir de ofício ou por provocação, e a súmula tem efeito vinculante a partir da publicação na imprensa oficial."
+  ],
+  [
+   "Quem fica vinculado pela súmula vinculante e o que fazer se ela for descumprida?",
+   "Ela vincula os demais órgãos do Judiciário e a administração pública direta e indireta, nas esferas federal, estadual e municipal. Contra decisão judicial ou ato administrativo que a contrarie, cabe reclamação."
+  ]
+ ],
+ "180-cap25-jurisprudencia-essencial": [
+  [
+   "O que diz a Súmula Vinculante 10?",
+   "Aprovada em 18/06/2008, ela estabelece que viola a cláusula de reserva de plenário a decisão de órgão fracionário que afasta a incidência da lei, no todo ou em parte, ainda que não declare expressamente a inconstitucionalidade."
+  ],
+  [
+   "Que status têm os tratados de direitos humanos que não seguiram o rito do art. 5º, § 3º?",
+   "Segundo o RE 466.343, julgado pelo Plenário em 2008, esses tratados têm status supralegal."
+  ]
+ ],
+ "181-cap25-pegadinhas": [
+  [
+   "Uma lei anterior à Constituição que a contraria é inconstitucional e pode ser objeto de ADI?",
+   "Não. Nesse caso a lei é considerada não recebida pela Constituição, pois o Brasil não admite a inconstitucionalidade superveniente, e a ADI não alcança o direito pré-constitucional."
+  ],
+  [
+   "A decisão do STF no controle difuso vale contra todos desde o início?",
+   "Em regra, não. Ela vale entre as partes, e o Senado pode ampliar seu alcance; a chamada abstrativização é tese discutida. Cada situação concreta pode ter particularidades."
+  ]
+ ],
+ "182-cap26-caso-de-abertura-e-controle-concentr": [
+  [
+   "O que caracteriza o controle concentrado e abstrato?",
+   "A validade da norma é a própria questão do processo, sem pretensão de direito subjetivo de alguém. Por isso o processo é objetivo, a decisão é geral e o processo não se encerra por vontade das partes."
+  ],
+  [
+   "Quais ações o STF julga no controle concentrado perante a Constituição Federal?",
+   "O post cita a ADI, a ADC, a ADO e a ADPF. Perante a Constituição estadual, quem julga a representação de inconstitucionalidade é o Tribunal de Justiça."
+  ]
+ ],
+ "183-cap26-adi-acao-direta-de-inconstitucionali": [
+  [
+   "O que pode ser questionado por meio de ADI?",
+   "Cabem em ADI leis ou atos normativos federais ou estaduais contra a Constituição Federal, como emendas constitucionais, leis ordinárias e complementares e medidas provisórias. O objeto exige generalidade e abstração."
+  ],
+  [
+   "Cabe ADI contra lei municipal?",
+   "Não. Contra lei municipal cabe ADPF ou representação de inconstitucionalidade no Tribunal de Justiça, perante a Constituição estadual."
+  ]
+ ],
+ "184-cap26-legitimados-do-art-103-e-pertinencia": [
+  [
+   "Quem pode propor ADI e ADC?",
+   "Os legitimados do art. 103, entre eles o Presidente da República, as Mesas do Senado e da Câmara, o Procurador-Geral da República, o Conselho Federal da OAB, partido político com representação no Congresso, Governador, Mesa de Assembleia Legislativa e confederação sindical ou entidade de classe de âmbito nacional."
+  ],
+  [
+   "O que é pertinência temática?",
+   "É o vínculo entre a finalidade institucional do legitimado e o objeto da norma questionada. Por exemplo, um Governador só pode questionar normas que afetem o seu Estado."
+  ]
+ ],
+ "185-cap26-rito-da-adi-lei-9-868-1999": [
+  [
+   "Quem propõe uma ADI pode desistir da ação depois de ajuizá-la?",
+   "Não. O art. 5º da Lei 9.868/1999 dispõe que, proposta a ação direta, não se admitirá desistência, porque o processo é objetivo e indisponível."
+  ],
+  [
+   "Terceiros podem intervir na ADI?",
+   "Em regra, não se admite intervenção de terceiros. O relator pode, por despacho irrecorrível, admitir a manifestação de outros órgãos ou entidades, o amicus curiae, que traz informações e argumentos sem ser parte."
+  ]
+ ],
+ "186-cap26-adc-acao-declaratoria-de-constitucio": [
+  [
+   "Para que serve a ação declaratória de constitucionalidade?",
+   "A ADC, criada pela Emenda Constitucional 3/1993, serve para afirmar a constitucionalidade de lei ou ato normativo federal quando há controvérsia judicial relevante. O objetivo é evitar que decisões divergentes nas instâncias inferiores gerem insegurança jurídica."
+  ],
+  [
+   "O que acontece se a ADC for julgada improcedente?",
+   "Por ter natureza dúplice, a improcedência da ADC equivale à declaração de inconstitucionalidade. Além disso, não se admitem desistência nem intervenção de terceiros."
+  ]
+ ],
+ "187-cap26-ado-acao-direta-de-inconstitucionali": [
+  [
+   "Quando ocorre a omissão inconstitucional e para que serve a ADO?",
+   "Ocorre quando o Poder Público deixa de editar norma ou de adotar providência necessária para tornar efetiva norma constitucional (art. 103, § 2º). A ADO é a ação para combater essa inércia e foi regulamentada pela Lei 12.063/2009."
+  ],
+  [
+   "Qual o efeito da decisão do STF numa ADO?",
+   "Se o omisso é o Poder Legislativo, a regra clássica é dar apenas ciência, sem fixar prazo nem legislar em seu lugar. Se for órgão administrativo, ele deve agir em trinta dias ou em prazo razoável fixado pelo Tribunal, embora na prática o STF tenha aberto exceções, como na ADO 26 sobre a homofobia."
+  ]
+ ],
+ "191-cap26-estado-de-coisas-inconstitucional-ec": [
+  [
+   "O que é o estado de coisas inconstitucional?",
+   "É uma técnica de origem colombiana, adotada no Brasil na ADPF 347, para situações de violação massiva e generalizada de direitos fundamentais, causada por falha estrutural e omissão de vários órgãos. Só se supera com atuação coordenada."
+  ],
+  [
+   "Quais são as críticas a essa técnica?",
+   "A doutrina discute a legitimidade democrática de o Judiciário gerir política pública, sua capacidade institucional e o risco de ativismo. A defesa da técnica diz que ela é subsidiária e só se justifica quando os demais Poderes falham de modo persistente."
+  ]
+ ],
+ "192-cap26-pegadinhas": [
+  [
+   "Cabe ADI contra lei municipal em face da Constituição Federal?",
+   "Não, e isso aparece como pegadinha. Cabe ADPF ou a representação no Tribunal de Justiça, perante a Constituição estadual."
+  ],
+  [
+   "Qual é a regra de efeitos da cautelar em ADI e da modulação?",
+   "A cautelar em ADI tem, em regra, efeito ex nunc, e não retroativo. A modulação dos efeitos exige dois terços, e não maioria absoluta."
+  ]
+ ],
+ "193-cap27-caso-de-abertura-e-jurisdicao-consti": [
+  [
+   "O que é jurisdição constitucional?",
+   "É a função de interpretar e aplicar a Constituição para proteger sua supremacia e os direitos fundamentais, por meio de órgãos jurisdicionais. Tem uma dimensão orgânica (quem exerce) e uma funcional (o que se faz)."
+  ],
+  [
+   "Se o juiz ignora a alegação de que o caso é diferente do precedente do STF, cabe reclamação direto?",
+   "Segundo o caso do post, não. A reclamação para garantir a observância de precedente em repercussão geral só cabe depois de esgotadas as instâncias ordinárias, e o caminho adequado é o recurso. Cada caso depende de seus fatos."
+  ]
+ ],
+ "194-cap27-competencia-originaria-do-stf-e-o-re": [
+  [
+   "O que é competência originária do STF?",
+   "É o conjunto de causas que o STF processa e julga desde o início, enumeradas no art. 102, I, como a ADI, a ADC e a reclamação. O post explica que esse rol é taxativo e de direito estrito, e que a regra é o juiz comum."
+  ],
+  [
+   "O que é o Regimento Interno do STF?",
+   "É o conjunto de normas internas que organiza o funcionamento do Tribunal, como a composição das Turmas, a competência do Plenário, a distribuição, as sessões e as atribuições do Presidente. As Turmas julgam, em regra, os casos de menor relevância institucional, e o Plenário, o controle concentrado e as questões de maior relevância."
+  ]
+ ],
+ "195-cap27-adi-interventiva-representacao-inter": [
+  [
+   "Quem pode propor a representação interventiva no STF?",
+   "Somente o Procurador-Geral da República, conforme o art. 2º da Lei 12.562/2011. O interessado pode provocá-lo, mas não pode propor a ação."
+  ],
+  [
+   "Em que casos a intervenção federal depende dessa representação?",
+   "Nos casos de violação dos princípios sensíveis do art. 34, VII, e de recusa à execução de lei federal. Nessas hipóteses, a decretação depende de provimento, pelo STF, de representação do Procurador-Geral da República."
+  ]
+ ],
+ "196-cap27-teoria-dos-precedentes-conceitos": [
+  [
+   "Por que as decisões judiciais orientam casos futuros num país de direito codificado como o Brasil?",
+   "A doutrina reconhece há décadas que as decisões orientam as seguintes, e o CPC de 2015 deu a essa orientação estrutura de sistema. Os objetivos são isonomia, segurança jurídica, eficiência e racionalidade."
+  ],
+  [
+   "Qual a diferença entre ratio decidendi e obiter dictum?",
+   "A ratio decidendi é a razão de decidir, a norma geral extraída da decisão e sem a qual o resultado seria outro, e é a parte que vincula. O obiter dictum é observação feita de passagem, desnecessária ao resultado, que não vincula, mas pode ter valor persuasivo."
+  ]
+ ],
+ "200-cap27-superacao-de-precedentes-do-stf-exem": [
+  [
+   "O que é mutação constitucional?",
+   "É a alteração do sentido da norma constitucional sem mudança do texto, por um processo informal. O limite é o próprio texto: a mutação não pode contrariar o sentido possível das palavras."
+  ],
+  [
+   "O que significa modulação de efeitos, segundo os exemplos do post?",
+   "É a definição de a partir de quando uma decisão passa a valer. No Tema 69, por exemplo, a exclusão do ICMS da base do PIS e da Cofins vale a partir de 15 de março de 2017, ressalvadas as ações anteriores."
+  ]
+ ],
+ "201-cap27-ativismo-autocontencao-e-dialogos-in": [
+  [
+   "Qual é a diferença entre ativismo judicial e judicialização?",
+   "O ativismo é uma postura, uma escolha de interpretação expansiva pelo Judiciário em esferas tradicionalmente políticas. A judicialização é um fenômeno decorrente do desenho institucional, como uma Constituição analítica e extensa que leva a política ao Judiciário."
+  ],
+  [
+   "O que é a teoria dos diálogos institucionais?",
+   "Para ela, a interpretação constitucional é um processo contínuo entre os Poderes e a sociedade, e a última palavra do STF é provisória e sujeita a reação. Exemplos são a reação legislativa, a modulação de efeitos, a audiência pública e o amicus curiae."
+  ]
+ ],
+ "202-cap27-pegadinhas": [
+  [
+   "Quem pode propor a ADI interventiva?",
+   "Somente o Procurador-Geral da República. Além disso, a decisão do STF autoriza a intervenção, mas o decreto é ato do Presidente."
+  ],
+  [
+   "O que vincula em uma decisão judicial: toda a fundamentação ou só parte dela?",
+   "Segundo o post, só a ratio decidendi vincula, e a obiter dictum não vincula. Também é útil saber que distinguir e superar um precedente são técnicas diferentes: na distinção o precedente permanece, na superação ele é abandonado."
+  ]
+ ],
+ "203-cap28-caso-de-abertura-e-o-sistema-tributa": [
+  [
+   "Qual a diferença entre imunidade e isenção tributária?",
+   "A imunidade é um limite constitucional à competência de tributar, enquanto a isenção é um favor concedido por lei. Por isso o post afirma que os dois institutos não se confundem."
+  ],
+  [
+   "A imunidade de templos e entidades assistenciais protege qualquer tributo?",
+   "Não. A imunidade do art. 150, VI, alcança o patrimônio, a renda e os serviços relacionados com as finalidades essenciais da entidade. O post a descreve como subjetiva, protegendo a entidade quando ela é contribuinte de direito; cada caso depende dos fatos."
+  ]
+ ],
+ "205-cap28-competencia-tributaria-e-lei-complem": [
+  [
+   "O que é competência tributária e ela pode ser delegada?",
+   "É a aptidão para instituir tributos por lei, e é indelegável. O post esclarece que o que não se confunde com ela é a capacidade de arrecadar e fiscalizar."
+  ],
+  [
+   "Para que serve a lei complementar em matéria tributária?",
+   "Pelo art. 146, cabe a ela dispor sobre conflitos de competência entre os entes, regular as limitações ao poder de tributar e estabelecer normas gerais de legislação tributária. O post acrescenta que o Código Tributário Nacional funciona, na prática, como lei complementar de normas gerais."
+  ]
+ ],
+ "206-cap28-os-impostos-de-cada-ente": [
+  [
+   "Quais impostos da União podem ter alíquotas alteradas pelo Executivo?",
+   "Segundo o art. 153, § 1º, o Poder Executivo pode, nas condições e nos limites fixados em lei, alterar as alíquotas dos impostos de importação, exportação, IPI e IOF. Isso é a extrafiscalidade posta em prática, sem o rito da lei."
+  ],
+  [
+   "Quais são alguns impostos dos Estados e do Distrito Federal?",
+   "O art. 155 prevê o ITCMD, sobre transmissão causa mortis e doação, o ICMS, sobre circulação de mercadorias e certos serviços, e o IPVA, sobre propriedade de veículos automotores. Pelo cronograma da reforma, o ICMS será extinto a partir de 2033."
+  ]
+ ],
+ "207-cap28-limitacoes-ao-poder-de-tributar-os-p": [
+  [
+   "O que significa o princípio da irretroatividade tributária?",
+   "Pelo art. 150, III, a, é vedado cobrar tributo em relação a fatos geradores ocorridos antes do início da vigência da lei que o instituiu ou aumentou."
+  ],
+  [
+   "Qual é a diferença entre anterioridade anual e nonagesimal?",
+   "A anual veda cobrar tributo no mesmo exercício financeiro em que foi publicada a lei que o instituiu ou aumentou. A nonagesimal veda a cobrança antes de decorridos noventa dias da publicação da lei, observada também a anual."
+  ]
+ ],
+ "208-cap28-imunidades-tributarias-art-150-vi": [
+  [
+   "Qual é a diferença entre imunidade, isenção e não incidência?",
+   "A imunidade vem da Constituição e retira a competência do ente para tributar, e por isso não pode ser revogada por lei. A isenção é dispensa legal do pagamento e pode ser revogada, e a não incidência é a situação que a lei não prevê como fato gerador."
+  ],
+  [
+   "Quais são as imunidades do art. 150, VI?",
+   "Incluem a imunidade recíproca entre os entes, os templos de qualquer culto, partidos políticos, entidades sindicais dos trabalhadores, instituições de educação e assistência social sem fins lucrativos, além de livros, jornais, periódicos e papel de impressão e fonogramas musicais produzidos no Brasil."
+  ]
+ ],
+ "209-cap28-reparticao-das-receitas-tributarias": [
+  [
+   "O que é a repartição das receitas tributárias?",
+   "É a regra constitucional pela qual parte do produto da arrecadação de certos impostos é transferida a outros entes. Segundo o post, ela reduz desigualdades regionais e fortalece Estados e Municípios."
+  ],
+  [
+   "A União pode reter os recursos que devem ser repassados a Estados e Municípios?",
+   "Segundo o art. 160, em regra é vedada a retenção ou qualquer restrição à entrega desses recursos. O texto admite condicionar a entrega ao pagamento de créditos da União e de débitos com a Seguridade Social, e à aplicação mínima em saúde e educação."
+  ]
+ ],
+ "211-cap28-pegadinhas": [
+  [
+   "O imposto de renda precisa respeitar a anterioridade?",
+   "O post explica que o imposto de renda está dispensado da noventena, mas respeita a anterioridade do exercício. Já o IPI faz o inverso: está dispensado da anterioridade anual, mas respeita os noventa dias."
+  ],
+  [
+   "A imunidade dos templos alcança todos os tributos?",
+   "Não. Ela alcança impostos sobre patrimônio, renda e serviços relacionados com as finalidades essenciais, e não todos os tributos. O post também lembra que a imunidade está na Constituição e a isenção, na lei."
+  ]
+ ],
+ "216-cap29-vedacoes-e-creditos-adicionais-arts": [
+  [
+   "O que o art. 167 proíbe em matéria orçamentária?",
+   "Entre outras vedações, proíbe iniciar programas ou projetos não incluídos na lei orçamentária anual, realizar despesas que excedam os créditos disponíveis e abrir crédito sem autorização legislativa e sem indicação dos recursos. Também veda a vinculação de receita de impostos a órgão, fundo ou despesa, com ressalvas."
+  ],
+  [
+   "Quais são os tipos de crédito adicional?",
+   "O suplementar reforça uma dotação já existente, o especial atende despesa sem dotação específica e o extraordinário serve a despesas urgentes e imprevistas, como guerra, comoção ou calamidade. Os dois primeiros são autorizados por lei e abertos por decreto, e o extraordinário se faz por medida provisória."
+  ]
+ ],
+ "217-cap29-duodecimos-e-despesa-com-pessoal-art": [
+  [
+   "O que são os duodécimos do art. 168 e quem os recebe?",
+   "São os repasses mensais das dotações dos Poderes Legislativo e Judiciário, do Ministério Público e da Defensoria Pública, entregues até o dia 20 de cada mês. A regra protege a autonomia financeira dessas instituições, e reter o repasse por falta de caixa a fere."
+  ],
+  [
+   "Há limite para a despesa com pessoal dos entes públicos?",
+   "Sim. O art. 169 diz que a despesa com pessoal ativo, inativo e pensionistas não pode exceder os limites de lei complementar; na LRF, em percentual da receita corrente líquida, são 50% para a União e 60% para Estados e Municípios. Vantagens, aumentos e novas contratações exigem prévia dotação suficiente e autorização específica na LDO."
+  ]
+ ],
+ "218-cap29-reparticao-de-receitas-tributarias-a": [
+  [
+   "Por que a Constituição divide o produto de certos impostos?",
+   "Para que Estados e Municípios tenham receita compatível com suas atribuições, no chamado federalismo fiscal."
+  ],
+  [
+   "A União pode reter os recursos que devem ser repassados a Estados e Municípios?",
+   "O art. 160 veda a retenção ou restrição à entrega dos recursos. O post lembra que a União e os Estados podem condicionar a entrega ao pagamento de seus créditos e ao cumprimento dos mínimos de saúde."
+  ]
+ ],
+ "220-cap29-jurisprudencia-e-decisoes-essenciais": [
+  [
+   "Incidem juros de mora durante o período de pagamento do precatório?",
+   "A Súmula Vinculante 17 diz que, durante o período constitucional de pagamento do precatório, não incidem juros de mora sobre os valores pagos. Havendo inadimplemento, o STF entende que os juros fluem após o período de graça."
+  ],
+  [
+   "O Judiciário pode aumentar vencimentos de servidores por isonomia?",
+   "Não. A Súmula Vinculante 37 estabelece que o Judiciário não pode aumentar vencimentos de servidores por isonomia."
+  ]
+ ],
+ "221-cap29-pontos-de-prova-e-pegadinhas": [
+  [
+   "PPA, LDO e LOA são leis complementares?",
+   "Não. O post explica que são leis ordinárias de iniciativa privativa do Executivo, nos termos do art. 165."
+  ],
+  [
+   "Qual é a diferença entre LDO e LOA?",
+   "A LOA fixa a despesa e estima a receita do exercício. A LDO orienta e fixa metas e prioridades, e não faz isso."
+  ]
+ ],
+ "222-cap30-mapa-do-capitulo-e-caso-de-abertura": [
+  [
+   "O que a Constituição trata no Título VII, sobre a ordem econômica?",
+   "O Título VII abrange os arts. 170 a 192 e trata da ordem econômica e financeira. Inclui os princípios gerais da atividade econômica, a política urbana, a política agrícola e fundiária e o sistema financeiro nacional."
+  ],
+  [
+   "Quais são os fundamentos da ordem econômica?",
+   "O art. 170 aponta como fundamentos o trabalho e a livre iniciativa. O post também menciona a livre concorrência e os limites à atuação estatal do art. 173 como pontos centrais do capítulo."
+  ]
+ ],
+ "223-cap30-visao-geral-e-remissoes-e-fundamento": [
+  [
+   "Em que se funda a ordem econômica na Constituição?",
+   "O art. 170 a funda na valorização do trabalho humano e na livre iniciativa, com o fim de assegurar a todos existência digna, conforme os ditames da justiça social. Os dois fundamentos são conjugados, e não opostos."
+  ],
+  [
+   "Que tipo de economia a Constituição de 1988 adota?",
+   "O post descreve uma economia de mercado com intervenção normativa intensa, que valoriza o trabalho e a empresa e submete ambos a finalidades sociais."
+  ]
+ ],
+ "227-cap30-politica-urbana-arts-182-e-183": [
+  [
+   "Quem executa a política urbana e qual o papel do plano diretor?",
+   "A política de desenvolvimento urbano é executada pelo Município, conforme diretrizes gerais da lei federal, o Estatuto da Cidade. O plano diretor, aprovado pela Câmara Municipal, é obrigatório para cidades com mais de vinte mil habitantes e é o instrumento básico da política de desenvolvimento e expansão urbana."
+  ],
+  [
+   "O que o Município pode fazer com um terreno urbano não edificado ou subutilizado?",
+   "Pode exigir seu adequado aproveitamento, sob pena, sucessivamente, de parcelamento ou edificação compulsórios, IPTU progressivo no tempo e desapropriação com pagamento em títulos da dívida pública. A desapropriação com títulos é o último degrau, e cada caso depende dos requisitos legais."
+  ]
+ ],
+ "228-cap30-politica-agricola-fundiaria-e-reform": [
+  [
+   "Quem pode desapropriar imóvel rural para reforma agrária?",
+   "Compete à União, por interesse social, desapropriar o imóvel rural que não esteja cumprindo sua função social, mediante prévia e justa indenização em títulos da dívida agrária."
+  ],
+  [
+   "Quais imóveis não podem ser desapropriados para reforma agrária?",
+   "Segundo o art. 185, a pequena e média propriedade rural, desde que o proprietário não possua outra, e a propriedade produtiva. Cada caso depende dos fatos e da definição legal."
+  ]
+ ],
+ "232-cap31-fronteiras-o-que-e-deste-capitulo-e": [
+  [
+   "O que compreende a seguridade social segundo a Constituição?",
+   "Compreende um conjunto integrado de ações de iniciativa dos Poderes Públicos e da sociedade, destinadas a assegurar os direitos relativos à saúde, à previdência e à assistência social, conforme o art. 194."
+  ],
+  [
+   "Quais são alguns objetivos da seguridade social?",
+   "Entre eles estão a universalidade da cobertura e do atendimento, a uniformidade entre populações urbanas e rurais, a seletividade e distributividade, a irredutibilidade do valor dos benefícios e a equidade no custeio."
+  ]
+ ],
+ "237-cap31-jurisprudencia-e-decisoes-essenciais": [
+  [
+   "O que o STF decidiu sobre a imunidade das entidades beneficentes do art. 195, § 7º?",
+   "Segundo o post, a definição do modo beneficente de atuação das entidades exige lei complementar. Aspectos procedimentais, como certificação e fiscalização, podem ser tratados por lei ordinária."
+  ],
+  [
+   "O STF tratou do fornecimento de medicamentos não incorporados ao SUS?",
+   "Sim. O post informa que, em setembro de 2024, o STF fixou parâmetros para esse fornecimento e definiu a competência e a legitimidade da União em certas ações. Cada caso concreto depende de seus fatos."
+  ]
+ ],
+ "241-cap32-cultura-arts-215-e-216-a": [
+  [
+   "O que a Constituição garante em matéria de cultura?",
+   "O art. 215 diz que o Estado garantirá a todos o pleno exercício dos direitos culturais e o acesso às fontes da cultura nacional, e apoiará e incentivará a valorização e a difusão das manifestações culturais. Também protege as manifestações das culturas populares, indígenas e afro-brasileiras."
+  ],
+  [
+   "O que é patrimônio cultural brasileiro?",
+   "Segundo o art. 216, são os bens de natureza material e imaterial, individualmente ou em conjunto, portadores de referência à identidade, à ação e à memória dos diferentes grupos formadores da sociedade brasileira. O Poder Público, com a colaboração da comunidade, o protege por inventários, registros, vigilância, tombamento e desapropriação."
+  ]
+ ],
+ "242-cap32-desporto-art-217-e-ciencia-tecnologi": [
+  [
+   "É preciso esgotar a justiça desportiva antes de ir ao Judiciário?",
+   "Para ações sobre disciplina e competições desportivas, sim: o Judiciário só as admite após esgotadas as instâncias da justiça desportiva, que tem prazo máximo de sessenta dias para decisão final. A exigência não exclui a apreciação judicial e não vale para outras questões, como contratos e trabalhistas."
+  ],
+  [
+   "Qual o papel do Estado na ciência, tecnologia e inovação?",
+   "O Estado promoverá e incentivará o desenvolvimento científico, a pesquisa, a capacitação científica e tecnológica e a inovação, conforme o art. 218. A pesquisa científica básica e tecnológica recebe tratamento prioritário."
+  ]
+ ],
+ "244-cap32-meio-ambiente-art-225": [
+  [
+   "O que o art. 225 garante sobre o meio ambiente?",
+   "Garante a todos o direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida. Impõe ao Poder Público e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações."
+  ],
+  [
+   "Quem causa dano ao meio ambiente responde de que forma?",
+   "Condutas lesivas sujeitam os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos. É a chamada tríplice responsabilidade, prevista no § 3º."
+  ]
+ ],
+ "245-cap32-familia-crianca-adolescente-jovem-e": [
+  [
+   "A união entre pessoas do mesmo sexo é reconhecida como entidade familiar?",
+   "Sim. O post informa que o STF, na ADPF 132 e na ADI 4.277, reconheceu a união entre pessoas do mesmo sexo como entidade familiar, nas mesmas regras da união estável. A Resolução CNJ 175/2013 veda aos cartórios recusar o casamento civil ou a conversão da união estável."
+  ],
+  [
+   "Quem deve assegurar os direitos de crianças, adolescentes e jovens?",
+   "O art. 227 diz que é dever da família, da sociedade e do Estado assegurar esses direitos com absoluta prioridade, além de colocá-los a salvo de negligência, discriminação, exploração, violência, crueldade e opressão."
+  ]
+ ],
+ "246-cap32-os-indios-arts-231-e-232": [
+  [
+   "O que a Constituição considera terras tradicionalmente ocupadas pelos índios?",
+   "São as habitadas em caráter permanente, as utilizadas para atividades produtivas, as imprescindíveis à preservação dos recursos ambientais necessários ao bem-estar e as necessárias à reprodução física e cultural, segundo seus usos, costumes e tradições."
+  ],
+  [
+   "As comunidades indígenas podem ir à Justiça em defesa de seus direitos?",
+   "Sim. O art. 232 diz que os índios, suas comunidades e organizações são partes legítimas para ingressar em juízo em defesa de seus direitos e interesses, com a intervenção do Ministério Público em todos os atos do processo."
+  ]
+ ],
+ "247-cap32-jurisprudencia-e-decisoes-essenciais": [
+  [
+   "Universidade pública pode cobrar taxa de matrícula?",
+   "Não. A Súmula Vinculante 12 afirma que a cobrança de taxa de matrícula nas universidades públicas viola o art. 206, IV, da Constituição."
+  ],
+  [
+   "O ensino domiciliar é um direito do aluno?",
+   "Segundo o Tema 822, o STF decidiu que não existe direito público subjetivo do aluno ou de sua família ao ensino domiciliar, que não existe na legislação brasileira vigente à época. O post indica ainda que a educação básica obrigatória vai dos 4 aos 17 anos."
+  ]
+ ],
+ "248-cap33-caso-de-abertura-e-o-distrito-federa": [
+  [
+   "O Distrito Federal pode ser dividido em Municípios?",
+   "Não. O art. 32, caput, veda a divisão do DF em Municípios, e por isso o projeto do caso de abertura seria inconstitucional na origem. As regiões administrativas existem para descentralizar a administração, mas não têm autonomia política."
+  ],
+  [
+   "O DF é um Estado?",
+   "Não. O post o descreve como ente federativo autônomo, com autogoverno, auto-organização, autolegislação e autoadministração, mas não é Estado nem Município. A doutrina o chama de ente híbrido ou sui generis."
+  ]
+ ],
+ "249-cap33-a-lei-organica-do-distrito-federal": [
+  [
+   "Como é aprovada a Lei Orgânica do Distrito Federal?",
+   "Conforme o art. 32, ela é votada em dois turnos, com interstício mínimo de dez dias, e aprovada por dois terços da Câmara Legislativa, que a promulga. Isso deve ocorrer atendidos os princípios da Constituição Federal."
+  ],
+  [
+   "Qual o quórum para emendar a Lei Orgânica do DF?",
+   "Segundo as notícias do STF citadas no post, na ADI 7.205 a Corte invalidou a exigência de dois terços e fixou o quórum de três quintos, por simetria com o art. 60, § 2º. A decisão valeu a partir da publicação da ata de julgamento, sem afetar dispositivos já aprovados."
+  ]
+ ],
+ "252-cap33-militares-do-distrito-federal-art-42": [
+  [
+   "Os policiais militares e bombeiros militares são militares?",
+   "Sim. Pelo art. 42, na redação da EC 18/1998, os membros das Polícias Militares e dos Corpos de Bombeiros Militares, organizados com base na hierarquia e na disciplina, são militares dos Estados, do Distrito Federal e dos Territórios."
+  ],
+  [
+   "Esses militares podem fazer greve ou se sindicalizar?",
+   "Não. O art. 142, § 3º, IV, proíbe ao militar a sindicalização e a greve, e a regra se aplica aos militares estaduais e do DF por remissão. O habeas corpus também não cabe em relação a punições disciplinares militares, embora o uso contra ilegalidade de forma seja debatido na jurisprudência."
+  ]
+ ],
+ "253-cap33-disposicoes-constitucionais-gerais-a": [
+  [
+   "O que o Título IX da Constituição reúne?",
+   "Reúne regras sem unidade temática. O post cita, por exemplo, o art. 236, sobre serviços notariais e de registro, e o art. 241, sobre consórcios públicos e convênios de cooperação."
+  ],
+  [
+   "O art. 233 da Constituição ainda está em vigor?",
+   "Não. Conforme o texto compilado no Planalto citado no post, o art. 233 foi revogado pela EC 28/2000."
+  ]
+ ],
+ "254-cap33-o-adct-como-sistema": [
+  [
+   "O ADCT tem a mesma força que o restante da Constituição?",
+   "Sim. O Ato das Disposições Constitucionais Transitórias é parte da Constituição, com a mesma hierarquia, e regula a transição do regime anterior ao de 1988 e matérias que não são permanentes."
+  ],
+  [
+   "Todas as normas do ADCT continuam valendo?",
+   "Não. Algumas esgotaram seus efeitos, como os arts. 2º, 3º e 16 em grande parte, e outras continuam vivas, como o art. 68, sobre a propriedade das terras dos remanescentes de quilombos. Em prova, é preciso verificar se o dispositivo ainda produz efeitos."
+  ]
+ ],
+ "255-cap33-o-poder-constituinte-decorrente": [
+  [
+   "O que é o poder constituinte decorrente?",
+   "É o poder que a própria Constituição confere aos entes para se auto-organizarem: aos Estados, as Constituições estaduais, e ao DF e aos Municípios, as leis orgânicas. É derivado, subordinado e condicionado."
+  ],
+  [
+   "Quais são os limites do poder constituinte decorrente?",
+   "São os princípios sensíveis, os princípios constitucionais estabelecidos e os princípios extensíveis. A ADI 7.205 ilustra o limite: o DF não podia fixar quórum de emenda menos flexível que o federal, por simetria."
+  ]
+ ]
+}
