@@ -1,1 +1,1402 @@
-{}
+{
+ "001-cap01-o-que-e-direito-portuario-e-maritimo": [
+  [
+   "Qual é a diferença entre Direito Marítimo e Direito Portuário?",
+   "O Direito Marítimo regula a navegação, a embarcação e a expedição marítima, ou seja, o navio, a carga e a viagem. O Direito Portuário regula o porto, sua exploração e o trabalho realizado ali."
+  ],
+  [
+   "Num exemplo do dia a dia, como saber a qual dos dois ramos pertence um problema?",
+   "Se o conflito é entre o armador e o dono da carga, como frete ou avaria, o tema é de Direito Marítimo. Se envolve o terminal e o poder público que lhe arrendou a área, ou a escolha de quem opera no cais, o tema é de Direito Portuário."
+  ]
+ ],
+ "002-cap01-autonomia-e-relacoes-com-outros-ramo": [
+  [
+   "Quando um ramo do Direito pode ser considerado autônomo?",
+   "Quando reúne objeto próprio, princípios específicos, legislação própria e método e tratamento acadêmico distintos. É com esses quatro critérios que se avalia o Direito Marítimo e o Direito Portuário."
+  ],
+  [
+   "O Direito Portuário é um ramo autônomo, como o Direito Marítimo?",
+   "A autonomia do Direito Portuário é mais discutida. Muitos autores o tratam como ramo especial do Direito Administrativo, com forte conteúdo trabalhista, e outros o consideram autônomo pelo conjunto de normas próprio, como a Lei 12.815/2013."
+  ]
+ ],
+ "003-cap01-competencia-legislativa-privativa-da": [
+  [
+   "Um Estado pode criar leis sobre direito marítimo ou sobre o regime dos portos?",
+   "Em regra não, porque essa matéria é de competência privativa da União. A exceção possível é uma lei complementar federal autorizar os Estados a legislar sobre questões específicas dessas matérias."
+  ],
+  [
+   "O que o Município pode regular nas cidades portuárias?",
+   "O Município pode editar normas de uso e ocupação do solo, como o zoneamento urbano e a altura de prédios no entorno do porto, porque isso é ordenação urbana e não regime portuário. A lei prevê ainda que o Município seja consultado antes de contratos e autorizações, e Estados e Municípios podem administrar portos por delegação, mediante convênio com a União."
+  ]
+ ],
+ "004-cap02-reparticao-de-competencias-na-consti": [
+  [
+   "Quem pode legislar sobre portos e navegação no Brasil?",
+   "A Constituição dá à União a competência privativa para legislar sobre direito marítimo e sobre o regime dos portos e da navegação. Estados e Municípios não legislam sobre isso, a menos que uma lei complementar autorize os Estados a tratar de questões específicas."
+  ],
+  [
+   "O Município não tem nenhum papel em relação aos portos?",
+   "Tem um papel próprio: o Município continua competente para o uso e a ocupação do solo urbano, e a Lei 12.815/2013 manda consultá-lo antes de contratos de concessão, arrendamento e autorizações. Essa competência local convive com a federal, sem substituí-la."
+  ]
+ ],
+ "005-cap02-quem-atua-no-setor": [
+  [
+   "Quais são os principais atores do setor portuário e o que cada um faz?",
+   "O post apresenta o poder concedente (a União), a ANTAQ, a administração do porto, a autoridade marítima, a autoridade aduaneira, o operador portuário e o OGMO. Cada um tem um papel próprio: por exemplo, a ANTAQ fiscaliza contratos e autorizações, e a administração do porto administra o porto organizado."
+  ],
+  [
+   "O que é a autoridade portuária e o que ela pode exigir de um navio que quer atracar?",
+   "A administração do porto é a autoridade portuária, exercida pela União, pela delegatária ou pela entidade concessionária. O comandante que quer entrar, atracar, fundear e sair do porto organizado deve obter autorização dela, e, se descumprir, a autoridade pode suspender operações prejudiciais e representar à ANTAQ por infração."
+  ]
+ ],
+ "006-cap02-navegacao-e-bandeira-lei-9-432-1997": [
+  [
+   "Quais são as principais modalidades de navegação previstas na Lei 9.432/1997?",
+   "A lei prevê, entre outras, o longo curso (entre portos brasileiros e estrangeiros), a cabotagem (entre portos ou pontos do território brasileiro), a navegação interior (em hidrovias), o apoio portuário, o apoio marítimo e a travessia."
+  ],
+  [
+   "Quais são os três tipos de afretamento e o que muda entre eles?",
+   "São o afretamento a casco nu, por tempo e por viagem. No casco nu o afretador tem posse, uso e controle da embarcação e designa o comandante e a tripulação, enquanto no afretamento por viagem o fretador é quem coloca a embarcação, com tripulação, à disposição do afretador."
+  ]
+ ],
+ "007-cap02-portos-e-bens-da-uniao": [
+  [
+   "Quais bens da União interessam ao setor portuário e marítimo?",
+   "Entre os bens listados no art. 20 da Constituição estão rios e correntes de água em terrenos da União, as praias marítimas, as ilhas oceânicas e costeiras, o mar territorial, os terrenos de marinha e seus acrescidos e os recursos naturais da plataforma continental e da zona econômica exclusiva."
+  ],
+  [
+   "O que são terrenos de marinha e por que importam para um porto?",
+   "São a faixa de 33 metros contada para a parte da terra a partir da linha do preamar médio de 1831, nos locais onde se faz sentir a influência das marés. Grande parte da área de um porto fica sobre esses terrenos ou seus acrescidos, por isso ocupá-los ou explorá-los exige título da União."
+  ]
+ ],
+ "008-cap02-diretrizes-do-art-3o-da-lei-12-815-2": [
+  [
+   "Quais objetivos a lei estabelece para a exploração dos portos e das instalações portuárias?",
+   "O art. 3º da Lei 12.815/2013 traz seis diretrizes: infraestrutura, tarifas e direitos dos usuários, gestão e mão de obra, segurança da navegação, concorrência e acesso, e liberdade de preços. A liberdade de preços não é absoluta, pois a lei manda reprimir práticas prejudiciais à competição e o abuso do poder econômico."
+  ],
+  [
+   "Quem é o dono dos rios, das margens e do mar segundo o post?",
+   "Pertencem à União, entre outros, os rios que banham mais de um Estado, os terrenos marginais, as praias fluviais e o mar territorial. Já a Súmula 479 do STF diz que as margens dos rios navegáveis são de domínio público e, por isso, não geram indenização na desapropriação."
+  ]
+ ],
+ "009-cap03-poder-concedente-e-ministerio-de-por": [
+  [
+   "O que significa poder concedente no setor portuário?",
+   "Poder concedente é o titular do serviço ou do bem público que o outorga a um terceiro. No setor portuário, esse papel é da União, e o art. 16 da Lei 12.815/2013 lista suas atribuições, como planejar o setor e celebrar os contratos de concessão e arrendamento."
+  ],
+  [
+   "Qual órgão exerce hoje as funções que a lei atribuía à Secretaria de Portos?",
+   "Onde a Lei 12.815/2013 menciona a Secretaria de Portos da Presidência da República, deve-se entender o órgão federal competente, que hoje é o Ministério de Portos e Aeroportos, nos termos da Lei 14.600/2023. A estrutura federal mudou várias vezes desde a edição da lei."
+  ]
+ ],
+ "010-cap03-antaq-natureza-diretoria-e-atribuico": [
+  [
+   "A ANTAQ é um órgão do governo comum ou tem regime diferente?",
+   "A ANTAQ foi criada pela Lei 10.233/2001 e integra a administração federal indireta, sob regime autárquico especial. Esse regime se caracteriza por independência administrativa, autonomia financeira e funcional e mandato fixo dos dirigentes."
+  ],
+  [
+   "Em quais áreas a ANTAQ atua e o que ela faz no setor portuário?",
+   "Sua esfera de atuação inclui a navegação fluvial, lacustre, de cabotagem e de longo curso, os portos organizados e as instalações portuárias, entre outros. No setor portuário, ela realiza licitações de concessão e arrendamento, recebe pedidos de autorização e fiscaliza os titulares, podendo aplicar sanções, inclusive a cassação."
+  ]
+ ],
+ "011-cap03-autoridade-maritima-a-marinha-do-bra": [
+  [
+   "Quem é a chamada Autoridade Marítima no Brasil?",
+   "É o Comandante da Marinha, quando trata dos assuntos de segurança da navegação, da marinha mercante e de temas correlatos. A designação é funcional, isto é, vale para o exercício dessas atribuições."
+  ],
+  [
+   "Qual é a finalidade da atuação da Autoridade Marítima segundo a Lei 9.537/1997?",
+   "A lei lhe dá a missão de proteger a vida humana, garantir a segurança da navegação no mar aberto e nas hidrovias interiores e prevenir a poluição ambiental causada por embarcações, plataformas ou suas instalações de apoio."
+  ]
+ ],
+ "012-cap03-tribunal-maritimo": [
+  [
+   "Quem compõe o Tribunal Marítimo e qual é a natureza dele?",
+   "É um órgão autônomo, auxiliar do Poder Judiciário, com jurisdição em todo o território nacional. Tem sete juízes: o Presidente, dois juízes militares e quatro juízes civis, que ingressam por concurso de títulos e provas."
+  ],
+  [
+   "As decisões do Tribunal Marítimo podem ser revistas pela Justiça?",
+   "Sim. As decisões sobre matéria técnica de acidentes e fatos da navegação têm valor probatório e presumem-se certas, mas podem ser reexaminadas pelo Poder Judiciário. O tribunal é um órgão administrativo que julga a causa técnica do acidente."
+  ]
+ ],
+ "013-cap03-autoridades-dentro-do-porto": [
+  [
+   "Quem exerce a autoridade portuária e o que ela pode fazer?",
+   "Ela é exercida pela União, pela delegatária ou pela concessionária. Entre suas competências estão pré-qualificar operadores portuários, arrecadar tarifas, fiscalizar a operação, autorizar a entrada e a atracação de embarcações e organizar a guarda portuária."
+  ],
+  [
+   "Qual é o papel da autoridade aduaneira no porto?",
+   "A autoridade aduaneira, hoje a Receita Federal do Brasil, controla a mercadoria que entra ou sai do País, fiscaliza pessoas, veículos e cargas e faz o despacho aduaneiro. Ela reprime o contrabando e o descaminho e arrecada os tributos do comércio exterior, e a entrada e saída de mercadorias só podem ocorrer em portos alfandegados."
+  ]
+ ],
+ "014-cap03-coordenacao-entre-as-autoridades": [
+  [
+   "Por que a lei manda coordenar os órgãos públicos que atuam nos portos?",
+   "A Lei 12.815 determina que o órgão federal competente coordene a atuação integrada dos órgãos e entidades públicos nos portos, para garantir eficiência e qualidade. A ideia é evitar duplicidade de exigências e filas de vistorias."
+  ],
+  [
+   "O que faz o Conselho de Autoridade Portuária (CAP)?",
+   "O CAP é instituído em cada porto organizado e é órgão consultivo da administração do porto. Ele não delibera sobre a administração: dá pareceres e sugestões, e sua composição é paritária entre empresários e trabalhadores, com metade das vagas para o poder público."
+  ]
+ ],
+ "015-cap03-quem-fiscaliza-o-que-quadro-sintese": [
+  [
+   "Quem cuida da atracação e do tráfego de navios dentro do porto organizado?",
+   "Segundo o quadro do post, atracação, fundeio e tráfego de embarcações no porto organizado ficam com a administração do porto. Já balizamento, calado máximo e segurança da navegação envolvem a autoridade marítima."
+  ],
+  [
+   "Se uma carga vem do exterior, qual autoridade controla a entrada dela?",
+   "Descarga de contêiner vindo do exterior, regimes aduaneiros, contrabando e descaminho são assuntos da Receita Federal, como autoridade aduaneira. O quadro mostra que outros temas ficam com outros órgãos, como a Polícia Federal para passageiros e tripulantes estrangeiros e a Anvisa para a saúde a bordo."
+  ]
+ ],
+ "016-cap04-ambito-da-lei-e-conceitos-do-art-2o": [
+  [
+   "Como o porto organizado pode ser explorado, e como se explora uma instalação fora dele?",
+   "A exploração indireta do porto organizado e das instalações dentro dele se dá por concessão e arrendamento de bem público. Já as instalações portuárias fora da área do porto organizado são exploradas por autorização."
+  ],
+  [
+   "O que é um terminal de uso privado (TUP) e o que o diferencia de um arrendamento?",
+   "O TUP é uma instalação portuária explorada mediante autorização e localizada fora da área do porto organizado. O arrendamento, por sua vez, é a cessão onerosa de área e infraestrutura públicas localizadas dentro do porto organizado, por prazo determinado."
+  ]
+ ],
+ "017-cap04-concessao": [
+  [
+   "O que é a concessão de um porto organizado?",
+   "É a cessão onerosa do porto organizado para administrar e explorar a infraestrutura por prazo determinado. Ela é feita por contrato, sempre precedido de licitação."
+  ],
+  [
+   "O que acontece com os bens do porto quando termina o prazo da concessão?",
+   "Os bens vinculados à exploração do porto organizado revertem ao patrimônio da União, na forma do contrato. Por isso a cláusula de indenização pesa quando há bens ainda não amortizados."
+  ]
+ ],
+ "018-cap04-arrendamento": [
+  [
+   "O que é um arrendamento portuário e como ele é contratado?",
+   "É a cessão onerosa de área e infraestrutura públicas dentro do porto organizado para exploração por prazo determinado. Ele é feito por contrato, precedido de licitação."
+  ],
+  [
+   "A licitação do arrendamento pode ser dispensada, e como funciona o uso temporário de áreas?",
+   "A dispensa não é livre, pois exige um único interessado, comprovado por chamamento público, e área compatível com o plano de desenvolvimento e zoneamento do porto. No uso temporário, para cargas de mercado não consolidado, a administração do porto cede a área sem licitação por até 48 meses, sem prorrogação e sem indenização pelos investimentos."
+  ]
+ ],
+ "019-cap04-autorizacao-de-instalacao-portuaria": [
+  [
+   "Quais instalações portuárias podem ser exploradas por autorização fora do porto organizado?",
+   "A lei prevê quatro modalidades: terminal de uso privado, estação de transbordo de cargas, instalação portuária pública de pequeno porte e instalação portuária de turismo. A autorização é precedida de chamada ou anúncio públicos e, quando for o caso, de processo seletivo público."
+  ],
+  [
+   "Como é formalizada a autorização e por quanto tempo vale?",
+   "A autorização é formalizada por contrato de adesão e vale por até 25 anos, prorrogável por períodos sucessivos, desde que mantida a atividade e feitos os investimentos necessários. Se houver descumprimento, a ANTAQ pode exigir garantias e aplicar sanções, inclusive a cassação da autorização."
+  ]
+ ],
+ "020-cap04-administracao-do-porto-e-autoridade": [
+  [
+   "Quais são algumas das competências da administração do porto?",
+   "Ela cumpre e faz cumprir leis e contratos, pré-qualifica operadores portuários, arrecada tarifas, fiscaliza a operação portuária, autoriza a entrada, a atracação e o fundeio de embarcações e pode suspender operações que prejudiquem o porto. Também representa à ANTAQ quando há infrações."
+  ],
+  [
+   "O que é o Conselho de Autoridade Portuária e quem o compõe?",
+   "É um órgão consultivo da administração do porto, instituído em cada porto organizado. Sua composição é de 50% de representantes do poder público, 25% de empresários e 25% de trabalhadores."
+  ]
+ ],
+ "021-cap04-operador-portuario": [
+  [
+   "Como uma empresa se torna operador portuário?",
+   "Ela precisa ser pré-qualificada perante a administração do porto, que decide em 30 dias contados do pedido. Se o pedido for indeferido, cabe recurso em 15 dias ao órgão federal competente."
+  ],
+  [
+   "Perante quem o operador portuário responde por danos e obrigações?",
+   "Ele responde, por exemplo, perante a administração do porto pelos danos culposos à infraestrutura, perante o dono da mercadoria pelas perdas e danos durante as operações e perante o armador pelas avarias relacionadas às operações. Responde também pela remuneração e pelos encargos dos trabalhadores portuários."
+  ]
+ ],
+ "022-cap04-alfandegamento-e-autoridade-aduaneir": [
+  [
+   "Qualquer porto pode receber mercadorias vindas do exterior?",
+   "Não. A entrada ou saída de mercadorias procedentes do exterior ou a ele destinadas só pode ocorrer em portos ou instalações portuárias alfandegados. Os requisitos do alfandegamento ficam na legislação específica."
+  ],
+  [
+   "Que penas a lei prevê para infrações portuárias?",
+   "As penas são advertência, multa, proibição de ingresso na área do porto por 30 a 180 dias, suspensão da atividade de operador portuário por 30 a 180 dias e cancelamento do credenciamento. Elas podem ser aplicadas separada ou cumulativamente, conforme a gravidade da falta."
+  ]
+ ],
+ "023-cap05-por-que-o-porto-precisa-de-planejame": [
+  [
+   "Por que o porto precisa de planejamento?",
+   "Porque cais, retroárea, canal de acesso e calado são limitados, e sem planejamento haveria terminais disputando o mesmo canal, áreas ociosas e investimentos desperdiçados. Por isso o direito portuário trata o porto como política pública."
+  ],
+  [
+   "Quem planeja e regula o setor portuário no Brasil?",
+   "A política portuária é formulada pelo Ministério de Portos e Aeroportos, e o poder concedente é a União. A Antaq, agência reguladora, analisa transferências de titularidade e arbitra conflitos, entre outras atribuições."
+  ]
+ ],
+ "024-cap05-do-planejamento-ao-contrato-o-caminh": [
+  [
+   "O que precisa acontecer antes de licitar uma área portuária?",
+   "O poder concedente conduz estudos de viabilidade técnica, econômica e ambiental do objeto. Concessão, arrendamento e autorização também são precedidos de consulta à autoridade aduaneira e ao poder público municipal e de termo de referência para os estudos ambientais."
+  ],
+  [
+   "A licitação de uma área do porto pode ser dispensada?",
+   "A Lei 14.047/2020 admite que o regulamento dispense a licitação quando houver um único interessado, comprovado em chamamento público, e a área estiver em conformidade com o PDZ. Se aparecer um segundo interessado, a licitação passa a ser obrigatória."
+  ]
+ ],
+ "025-cap05-fora-do-porto-organizado-a-autorizac": [
+  [
+   "Quais instalações podem funcionar por autorização fora do porto organizado?",
+   "O post lista o terminal de uso privado (TUP), a estação de transbordo de carga (ETC), a instalação portuária pública de pequeno porte (IP4) e a instalação portuária de turismo. A autorização é formalizada por contrato de adesão."
+  ],
+  [
+   "Qual é o prazo da autorização e como ela é obtida?",
+   "O pedido é feito à ANTAQ a qualquer tempo, seguido de anúncio público de 30 dias e análise da viabilidade locacional. O prazo é de até 25 anos, prorrogável se mantida a atividade e feitos os investimentos, e se houver mais de uma proposta com impedimento locacional faz-se processo seletivo público."
+  ]
+ ],
+ "026-cap05-tup-x-porto-publico-e-o-debate-sobre": [
+  [
+   "A lei atual exige que o TUP movimente carga própria?",
+   "Não. A Lei 12.815/2013 definiu o TUP como instalação autorizada fora da área do porto organizado e não repetiu a distinção entre carga própria e de terceiros, de modo que ele pode movimentar carga de terceiros."
+  ],
+  [
+   "Por que se fala em assimetria regulatória entre os portos públicos e os TUPs?",
+   "Quem critica o modelo aponta que os arrendatários dentro do porto organizado passam por licitação, pagam outorga e têm obrigações de investimento, tarifa e mão de obra pelo OGMO. Já o TUP entra por autorização e concorre pela mesma carga, o que seria uma concorrência desigual, tese que convive com a defesa da livre iniciativa."
+  ]
+ ],
+ "027-cap05-cabotagem-e-a-lei-14-301-2022-br-do": [
+  [
+   "O que é cabotagem?",
+   "É a navegação entre pontos do território brasileiro, pela via marítima ou por esta e as vias navegáveis interiores. Na prática, é o transporte de carga entre portos nacionais, que usa o porto e alivia a rodovia."
+  ],
+  [
+   "O que é o programa BR do Mar?",
+   "É o Programa de Estímulo ao Transporte por Cabotagem, instituído pela Lei 14.301/2022. Seus objetivos incluem ampliar a oferta e a qualidade da cabotagem, estimular a concorrência, ampliar a frota e qualificar marítimos brasileiros."
+  ]
+ ],
+ "028-cap05-o-que-esta-em-movimento": [
+  [
+   "O marco legal dos portos está definitivamente fechado?",
+   "Não. O núcleo é estável, com a Lei 12.815/2013 e suas alterações, mas o marco segue em ajuste, e o post lista pontos em andamento ou de status a confirmar."
+  ],
+  [
+   "Que pontos o leitor deve acompanhar no marco regulatório portuário?",
+   "O post cita as alterações do Decreto 8.033/2013, a discussão legislativa de revisão do marco, com o PL 733/2025 na Câmara dos Deputados, e o debate sobre a Lei 14.301/2022 e a cabotagem. Cita também a atualização do planejamento por atos do ministério, cuja versão corrente deve ser consultada no órgão."
+  ]
+ ],
+ "029-cap06-natureza-juridica-o-que-e-o-contrato": [
+  [
+   "Qual é a diferença entre arrendamento e concessão no porto?",
+   "O arrendamento é a cessão onerosa de área e infraestrutura públicas dentro do porto organizado, por prazo determinado. A concessão tem outro objeto: é a cessão onerosa do próprio porto organizado, e a concessionária faz o papel de autoridade portuária."
+  ],
+  [
+   "O arrendamento portuário é uma concessão de serviço público?",
+   "A doutrina se divide: uns o veem como cessão de uso de bem público, outros como delegação de serviço público. A posição intermediária o trata como contrato administrativo sui generis, e a lei diferencia os dois institutos, por isso não convém chamá-lo de concessão de serviço sem ressalva."
+  ]
+ ],
+ "030-cap06-licitacao-e-escolha-do-contratado-e": [
+  [
+   "Quem fica impedido de celebrar ou prorrogar contratos de concessão e arrendamento?",
+   "Quem tiver decisão definitiva reconhecendo inadimplemento de tarifas ou de outras obrigações financeiras perante a administração do porto ou a ANTAQ. O impedimento também alcança empresas que controlem o devedor, sejam controladas por ele ou tenham o mesmo controlador."
+  ],
+  [
+   "O que o contrato de arrendamento portuário precisa conter?",
+   "O art. 5º-C lista doze cláusulas essenciais, entre elas objeto, área e prazo, valor com critérios de revisão e reajuste, investimentos obrigatórios, hipóteses de extinção, penalidades e foro. O contrato de concessão tem seu próprio rol, com dezoito cláusulas essenciais."
+  ]
+ ],
+ "031-cap06-bens-reversiveis-e-reajuste-revisao": [
+  [
+   "O que acontece com os bens do arrendamento quando o contrato termina?",
+   "Findo o prazo, os bens vinculados à concessão ou ao arrendamento revertem ao patrimônio da União, na forma do contrato. São os bens imprescindíveis à continuidade do serviço, como cais, píeres e equipamentos fixos de terminal, conforme a lista contratual."
+  ],
+  [
+   "Reajuste, revisão e reequilíbrio são a mesma coisa?",
+   "Não. O reajuste recompõe a perda monetária por índice previsto no contrato, a revisão ordinária reavalia parâmetros tarifários, e o reequilíbrio restabelece a proporção entre encargos e retribuição quando um evento imprevisível rompe a equação do contrato. Cada situação depende do contrato e dos fatos."
+  ]
+ ],
+ "032-cap06-prazo-prorrogacao-e-prorrogacao-ante": [
+  [
+   "Qual é o prazo máximo de uma concessão ou de um arrendamento portuário?",
+   "Segundo o Decreto 8.033/2013, a concessão de porto organizado pode durar até 70 anos, incluídas as prorrogações. O arrendamento tem vigência de até 35 anos, prorrogável até o máximo de 70 anos no total."
+  ],
+  [
+   "A prorrogação do contrato é um direito do arrendatário?",
+   "Não. Ela é tratada como exceção justificada e exige, entre outros requisitos, a justificativa de que prorrogar é mais vantajoso que licitar. O pedido também precisa respeitar antecedência mínima, de 90 meses na concessão e 60 meses no arrendamento."
+  ]
+ ],
+ "033-cap06-encerramento-do-contrato-e-a-relicit": [
+  [
+   "O que é a relicitação da Lei 13.448/2017?",
+   "É a extinção amigável do contrato e a celebração de novo ajuste para o mesmo empreendimento, com novo contratado, por meio de licitação. A lei trata de rodovias, ferrovias e aeroportos, e o post a usa como leitura comparativa."
+  ],
+  [
+   "A relicitação serve para encerrar um arrendamento portuário?",
+   "Segundo o post, o texto da lei não menciona portos, e a aplicação a eles exigiria previsão normativa específica. Sem relicitação, o arrendamento pode se encerrar, por exemplo, pelo fim do prazo, por inadimplemento ou por acordo, e cada caso depende dos fatos e do contrato."
+  ]
+ ],
+ "034-cap06-arbitragem-no-setor-portuario": [
+  [
+   "Disputas no setor portuário podem ser resolvidas por arbitragem?",
+   "Sim. A Lei 12.815/2013 admite arbitragem para controvérsias sobre débitos de tarifas e obrigações financeiras, e a Lei 14.133/2021 prevê meios alternativos como conciliação, mediação, comitê de disputas e arbitragem. O Decreto 10.025/2019 regulamenta a arbitragem de disputas envolvendo a União e entidades federais no setor."
+  ],
+  [
+   "Que tipo de questão pode ser levada à arbitragem nesse regime?",
+   "Apenas direitos patrimoniais disponíveis, como o restabelecimento do equilíbrio do contrato, o cálculo de indenização por extinção ou transferência e o inadimplemento contratual. A arbitragem deve ser de direito, não de equidade, e a controvérsia deve decorrer de decisão administrativa definitiva."
+  ]
+ ],
+ "035-cap06-controle-do-tcu-e-da-antaq": [
+  [
+   "O que o TCU controla nos contratos portuários?",
+   "O TCU fiscaliza a desestatização (estudos, edital e leilão), a prorrogação de contratos e a execução do arrendamento, por meio de acompanhamentos e auditorias. Suas decisões podem determinar ajustes de edital, impor condições a prorrogações e declarar irregulares cobranças portuárias."
+  ],
+  [
+   "Qual é o papel da ANTAQ no controle dos contratos de arrendamento?",
+   "A ANTAQ faz os editais, conduz os procedimentos, assina e acompanha os contratos, fiscaliza a manutenção e a devolução de bens federais, revisa e reajusta tarifas e aplica sanções. Já a AGU defende a União em arbitragens e credencia câmaras arbitrais."
+  ]
+ ],
+ "036-cap07-a-cadeia-logistica-portuaria": [
+  [
+   "Quais são as etapas de uma importação por contêiner dentro do porto?",
+   "O navio chega ao porto e atraca em um berço do cais, o contêiner é descarregado, conferido e armazenado no pátio do terminal. Ele aguarda o desembaraço aduaneiro e, liberado pela aduana, sai pelo portão rumo ao destinatário."
+  ],
+  [
+   "Quem pode ter a carga sob sua guarda ao longo dessa cadeia?",
+   "Em cada etapa uma pessoa diferente pode responder pela guarda: o armador até a descarga, o operador portuário ou o terminal durante a movimentação e o depósito, e a administração do porto quando a carga estiver em área sob seu controle. A aduana exerce vigilância e controle sobre as mercadorias sob controle aduaneiro."
+  ]
+ ],
+ "037-cap07-servicos-portuarios-e-operador-portu": [
+  [
+   "Quais são as atividades do trabalho portuário nos portos organizados?",
+   "São seis: capatazia, estiva, conferência de carga, conserto de carga, vigilância de embarcações e bloco. Elas estão definidas no art. 40, § 1º, da Lei 12.815/2013."
+  ],
+  [
+   "Como distinguir estiva de capatazia?",
+   "O critério é o local e o equipamento. A estiva é a movimentação de mercadorias nos conveses ou porões das embarcações, com equipamentos de bordo, e a capatazia ocorre nas instalações dentro do porto, com equipamentos de terra."
+  ]
+ ],
+ "038-cap07-tarifas-e-precos-portuarios": [
+  [
+   "Qual a diferença entre tarifa portuária e preço de serviço de terminal?",
+   "A tarifa é cobrada pela administração do porto pelo uso da infraestrutura pública e é regulada pela Antaq. O preço de serviço de terminal é cobrado pelo arrendatário ou titular do terminal pela movimentação e armazenagem e, em regra, é livre, com repressão ao abuso."
+  ],
+  [
+   "O que é a THC e qual a controvérsia sobre o serviço de segregação e entrega?",
+   "A THC é a remuneração do terminal pela movimentação da carga entre o costado do navio e o portão do terminal. O serviço de segregação e entrega, chamado de THC2, é cobrado na importação, em geral, para separar e entregar o contêiner, e a controvérsia é saber se ele já está incluído na THC ou pode ser cobrado à parte."
+  ]
+ ],
+ "039-cap07-praticagem-e-seu-preco": [
+  [
+   "O prático comanda o navio durante a manobra?",
+   "Não. A praticagem é uma atividade de assessoria ao comandante, exigida por peculiaridades locais que dificultam a movimentação segura da embarcação, e o comandante mantém a responsabilidade pela condução. A Lei 14.813/2024 qualificou a praticagem como atividade essencial, de natureza privada."
+  ],
+  [
+   "Como é definido o preço da praticagem?",
+   "No regime ordinário, os preços são livremente negociados entre prestadores e tomadores, vedado o abuso de poder econômico. Em caráter extraordinário, excepcional e temporário, a autoridade marítima pode fixar preços por até 12 meses, quando comprovado abuso de poder econômico ou defasagem de valores."
+  ]
+ ],
+ "040-cap07-terminais-de-uso-privado-operacao-e": [
+  [
+   "O terminal de uso privado fica sob a autoridade portuária do porto organizado?",
+   "Não. O TUP é uma instalação autorizada, localizada fora da área do porto organizado, e suas operações são regidas pelo titular, observadas as normas marítimas, aduaneiras, sanitárias, de saúde e de polícia marítima. A ANTAQ fiscaliza o contrato de adesão."
+  ],
+  [
+   "Até quando vai a responsabilidade do navio e a da entidade portuária pela carga, e em quanto tempo prescreve a ação por avaria?",
+   "O Decreto-Lei 116/1967 divide o tempo da carga: a entidade portuária responde da entrada da mercadoria nos armazéns ou pátios até a entrega ao navio ou ao consignatário, e o navio responde do recebimento a bordo até a entrega à entidade portuária. O prazo prescricional das ações por falta, perda, redução, extravio ou avaria da carga é de um ano, contado do término da descarga do navio."
+  ]
+ ],
+ "041-cap08-quem-e-o-trabalhador-portuario": [
+  [
+   "Qual é a diferença entre o trabalhador portuário com vínculo e o avulso?",
+   "O trabalhador com vínculo tem emprego por prazo indeterminado. O avulso presta serviço a vários tomadores, sem vínculo com nenhum, por intermédio de uma entidade que faz a escala, que no caso é o OGMO."
+  ],
+  [
+   "Quais atividades fazem parte do trabalho portuário segundo a Lei 12.815/2013?",
+   "O art. 40 lista seis atividades: capatazia, estiva, conferência de carga, conserto de carga, vigilância de embarcações e bloco. A contratação de empregados com vínculo por prazo indeterminado é feita exclusivamente entre os avulsos registrados."
+  ]
+ ],
+ "042-cap08-o-orgao-de-gestao-de-mao-de-obra-ogm": [
+  [
+   "Para que serve o OGMO?",
+   "Os operadores portuários constituem o OGMO em cada porto organizado para administrar o fornecimento de mão de obra do trabalhador portuário e do avulso. Ele também mantém o cadastro e o registro dos trabalhadores, além de treiná-los, habilitá-los e repassar remuneração e encargos."
+  ],
+  [
+   "O OGMO tem vínculo de emprego com o trabalhador avulso?",
+   "Não. O exercício das atribuições do OGMO não implica vínculo empregatício com o avulso. Ainda assim, o OGMO responde solidariamente com os operadores portuários pela remuneração do avulso e pelas indenizações de acidente de trabalho."
+  ]
+ ],
+ "043-cap08-cadastro-registro-e-negociacao-colet": [
+  [
+   "Qual a diferença entre cadastro e registro do trabalhador portuário avulso?",
+   "O cadastro exige habilitação profissional prévia, por treinamento em entidade indicada pelo OGMO. O registro exige seleção e inscrição no cadastro, respeitadas as vagas e a ordem cronológica, e o cadastrado funciona como reserva que entra na escala quando faltam registrados."
+  ],
+  [
+   "O que é negociado coletivamente no trabalho avulso e como é feita a escalação?",
+   "A remuneração, as funções, a composição dos ternos e a multifuncionalidade são negociadas entre as entidades dos trabalhadores e dos operadores portuários. A escalação segue rodízio determinado pelo OGMO e passou a ser eletrônica, com a vedação da escalação presencial."
+  ]
+ ],
+ "044-cap08-lei-9-719-1998-e-a-remuneracao-do-av": [
+  [
+   "Como o trabalhador portuário avulso recebe sua remuneração?",
+   "O operador portuário recolhe ao OGMO os valores em até 24 horas da realização do serviço, e o OGMO paga diretamente ao avulso em até 48 horas do término do serviço. Os valores de 13º salário e férias vão para contas individuais vinculadas."
+  ],
+  [
+   "Quem responde pelos encargos trabalhistas do avulso: o operador ou o OGMO?",
+   "Operador portuário e OGMO são solidariamente responsáveis pelos encargos trabalhistas, pelas contribuições previdenciárias e por outras obrigações, sem benefício de ordem. Isso significa que o credor pode cobrar a dívida inteira de qualquer um deles."
+  ]
+ ],
+ "045-cap08-terminais-autorizados-e-mao-de-obra": [
+  [
+   "Um terminal autorizado precisa contratar trabalhadores avulsos pelo OGMO?",
+   "Não. Nas instalações sujeitas a autorização, o titular pode contratar trabalhadores por prazo indeterminado, observados o contrato, a convenção ou o acordo coletivo, e a lei não o obriga a requisitar avulsos ao OGMO do porto organizado."
+  ],
+  [
+   "O adicional de risco é devido ao portuário de terminal privativo?",
+   "Pela OJ 402 da SDI-1 do TST, o adicional de risco da Lei 4.860/1965 é indevido aos portuários de terminal privativo e se aplica ao de porto organizado. O post lembra ainda o Tema 222 do STF, segundo o qual o adicional pago ao trabalhador permanente é devido ao avulso nos mesmos termos, e orienta fazer a leitura conjunta com cuidado."
+  ]
+ ],
+ "046-cap08-trabalhadores-aquaviarios-maritimos": [
+  [
+   "Quem é considerado aquaviário?",
+   "É quem tem habilitação certificada pela autoridade marítima para operar embarcações em caráter profissional. As categorias são definidas nas normas da própria autoridade marítima."
+  ],
+  [
+   "Como funciona a jornada do tripulante e por que a Súmula 96 do TST é importante?",
+   "O tripulante pode ser mantido em seu posto por 8 horas por dia, de modo contínuo ou intermitente, e o serviço além disso é extraordinário. A Súmula 96 diz que a permanência a bordo no repouso não presume tempo à disposição, que deve ser provado, pois o tripulante mora no navio."
+  ]
+ ],
+ "047-cap08-pratico-e-praticagem-visao-do-trabal": [
+  [
+   "O que é praticagem e quem pode exercê-la?",
+   "É o conjunto de atividades profissionais de assessoria ao comandante, exigidas por peculiaridades locais que dificultem a livre e segura movimentação da embarcação. É atividade essencial, de natureza privada, executada exclusivamente por práticos habilitados pela autoridade marítima."
+  ],
+  [
+   "Que lei vale para o tripulante no alto-mar?",
+   "No alto-mar, onde não há soberania territorial, o elemento de conexão tradicional é a lei do pavilhão, isto é, a da bandeira do navio. Já para o tripulante recrutado no Brasil para cruzeiro estrangeiro, o texto aponta a orientação do TST de aplicar a lei brasileira no que for mais favorável, com a ressalva de mudança posterior de lei. Cada caso depende dos fatos."
+  ]
+ ],
+ "048-cap08-mapa-mental": [
+  [
+   "Quais atividades fazem parte do trabalho portuário no porto organizado?",
+   "O mapa mental lista as atividades do art. 40: capatazia, estiva, conferência, conserto, vigilância e bloco. O vínculo é por prazo indeterminado, apenas entre avulsos registrados, ou de trabalho avulso por meio do OGMO."
+  ],
+  [
+   "O que muda para o trabalho em terminal autorizado, fora do porto organizado?",
+   "No terminal autorizado, a contratação a prazo indeterminado é facultada, conforme o art. 44. Dentro do porto organizado, o mapa indica que o trabalho temporário da Lei 6.019 é vedado."
+  ]
+ ],
+ "049-cap09-por-que-o-trabalho-portuario-e-regul": [
+  [
+   "Por que o trabalho no porto tem regras de segurança próprias?",
+   "Porque o risco é fragmentado: o comandante manda a bordo, o operador portuário organiza o serviço no cais e o OGMO fornece a mão de obra avulsa, e cada um conhece só uma parte do risco. A lei dividiu os deveres e ligou as responsabilidades, para que o trabalhador sempre tenha alguém a quem cobrar."
+  ],
+  [
+   "Qual é a diferença entre trabalho portuário e trabalho aquaviário?",
+   "Trabalho portuário é o executado no porto e nas instalações portuárias, a bordo ou em terra, por trabalhadores com vínculo ou avulsos, e é o campo da NR-29. Trabalho aquaviário é o executado por quem trabalha embarcado, como marítimos e práticos, e é o campo da NR-30."
+  ]
+ ],
+ "050-cap09-quem-responde-pelo-que-o-mapa-das-re": [
+  [
+   "Quem responde pela segurança e saúde no trabalho portuário?",
+   "O art. 9º da Lei 9.719/1998 diz que compete ao órgão gestor de mão de obra, ao operador portuário e ao empregador, conforme o caso, cumprir e fazer cumprir as normas. A ideia central é que quem tem o poder de controlar o risco responde por ele."
+  ],
+  [
+   "Qual é o papel do OGMO, do operador e do comandante do navio nesse mapa de responsabilidades?",
+   "O OGMO só pode escalar o avulso para a atividade em que ele esteja capacitado, sendo guardião da capacitação. O operador é dono da operação e responde por equipamento inseguro ou plano perigoso, e o comandante, dono do navio, deve garantir condições seguras de equipamentos e áreas de bordo antes de a operação começar."
+  ]
+ ],
+ "051-cap09-a-nr-29-por-dentro": [
+  [
+   "A quem se aplica a NR-29?",
+   "Aplica-se ao trabalho portuário a bordo e em terra e às demais atividades nos portos e instalações portuárias, públicas ou privadas, dentro ou fora da área do porto organizado. Nos terminais retroportuários, a aplicação é parcial."
+  ],
+  [
+   "O que a NR-29 exige de operadores e empregadores em matéria de gestão de riscos?",
+   "O operador portuário, o tomador de serviço e o empregador devem implementar o Programa de Gerenciamento de Riscos (PGR), seguindo a NR-01. A lógica é um ciclo de identificar perigos, avaliar riscos, adotar medidas de prevenção e acompanhar a eficácia."
+  ]
+ ],
+ "052-cap09-a-nr-30-seguranca-e-saude-no-trabalh": [
+  [
+   "A quem se aplica a NR-30?",
+   "Aplica-se aos trabalhos em embarcações comerciais de bandeira nacional e, nos termos das convenções internacionais ratificadas em vigor, às de bandeira estrangeira usadas no transporte de cargas ou de passageiros. Para embarcações de pesca comercial, aplica-se apenas o Anexo da norma."
+  ],
+  [
+   "O que é o PGRTA previsto na NR-30?",
+   "É o Programa de Gerenciamento de Riscos no Trabalho Aquaviário, elaborado por embarcação e revisado a cada três anos ou quando houver mudança relevante. Ele não dispensa o PGR dos estabelecimentos em terra."
+  ]
+ ],
+ "053-cap09-responsabilidade-solidaria-ogmo-e-op": [
+  [
+   "O OGMO e o operador portuário respondem juntos pela remuneração do trabalhador avulso?",
+   "Sim. A lei diz que o OGMO responde solidariamente com os operadores portuários pela remuneração do avulso e pelas indenizações por acidente do trabalho. Solidariedade significa que o trabalhador pode cobrar a dívida inteira de qualquer um dos dois, e quem pagar cobra depois a parte do outro."
+  ],
+  [
+   "O OGMO é empregador do trabalhador portuário avulso?",
+   "Não. A lei diz que o exercício das atribuições do OGMO não gera vínculo empregatício com o avulso, pois ele administra o trabalho sem ser empregador. Quanto ao acidente, o juiz examina os fatos de cada caso, como o cumprimento da NR-29 e a eventual culpa concorrente do trabalhador."
+  ]
+ ],
+ "054-cap09-competencia-da-justica-do-trabalho-e": [
+  [
+   "O que a Justiça do Trabalho julga em matéria portuária?",
+   "Segundo o art. 114 da Constituição, ela julga reclamações de avulsos contra OGMO e operadores, ações de indenização por acidente e recursos contra multas da fiscalização do trabalho. Não julga benefícios previdenciários de acidente, pagos pelo INSS."
+  ],
+  [
+   "O trabalhador avulso tem direito ao adicional de risco?",
+   "O STF, no Tema 222, decidiu que, quando o adicional de riscos é pago ao trabalhador com vínculo permanente, ele é devido nos mesmos termos ao avulso, com base na igualdade do art. 7º, XXXIV, da Constituição. Pela OJ 402 do TST, o adicional vale para portuários de porto organizado, e não de terminal privativo, e cada situação depende dos fatos."
+  ]
+ ],
+ "055-cap09-convencoes-internacionais": [
+  [
+   "O que é a Convenção sobre Trabalho Marítimo (MLC 2006) e como ela vale no Brasil?",
+   "É uma convenção assinada em Genebra em 2006, aprovada pelo Decreto Legislativo 65/2019 e promulgada pelo Decreto 10.671/2021. Ela entrou em vigor para o Brasil, no plano externo, em 7/5/2021."
+  ],
+  [
+   "Quais pontos da MLC costumam ser mais cobrados?",
+   "O post destaca a idade mínima de 16 anos, as regras de horas de trabalho e descanso, a repatriação com garantia financeira e a exigência de o navio ter a bordo o certificado e a declaração de conformidade do trabalho marítimo. A relação com cada norma interna depende do caso concreto."
+  ]
+ ],
+ "056-cap10-onde-esta-o-direito-maritimo": [
+  [
+   "Por que só a União pode legislar sobre direito marítimo?",
+   "Porque a Constituição, no art. 22, I, atribui à União a competência privativa para legislar sobre direito marítimo, e o art. 22, X, trata do regime dos portos e da navegação. Assim, estados e municípios não legislam sobre navegação."
+  ],
+  [
+   "O Brasil tem um código único de direito marítimo?",
+   "Não. O direito marítimo brasileiro está em camadas: a Lei 9.432/1997, a Parte Segunda do Código Comercial de 1850, o Código Civil, o CPC, leis específicas, tratados internacionais e também usos e costumes, que pesam muito na prática do afretamento."
+  ]
+ ],
+ "057-cap10-ambito-da-lei-9-432-1997-e-definicoe": [
+  [
+   "A quem se aplica a Lei 9.432/1997?",
+   "Aplica-se aos armadores, às empresas de navegação e às embarcações brasileiras, às embarcações estrangeiras afretadas por armadores brasileiros e às estrangeiras amparadas por acordos firmados pela União. Ficam de fora, por exemplo, navios de guerra, embarcações de esporte e recreio, de turismo, de pesca e de pesquisa."
+  ],
+  [
+   "O que é uma embarcação brasileira para essa lei?",
+   "É a que tem o direito de arvorar a bandeira brasileira, independentemente do local de construção ou da forma de incorporação à frota. Assim, uma embarcação construída no exterior também pode ser brasileira."
+  ]
+ ],
+ "058-cap10-bandeira-registro-e-tripulacao-arts": [
+  [
+   "Que embarcações têm direito de arvorar a bandeira brasileira?",
+   "São as inscritas no Registro de Propriedade Marítima e pertencentes a pessoa física residente no País ou a empresa brasileira, e as afretadas a casco nu por empresa brasileira de navegação, com suspensão provisória de bandeira no país de origem. A suspensão evita que o navio tenha duas bandeiras ao mesmo tempo."
+  ],
+  [
+   "Quem precisa ser brasileiro na tripulação de um navio de bandeira brasileira?",
+   "Segundo a Lei 9.432, são necessariamente brasileiros o comandante, o chefe de máquinas e dois terços da tripulação. O post registra ainda um debate sobre brasileiro nato ou naturalizado, em razão da CLT, e indica que a leitura segura em prova é a da Lei 9.432."
+  ]
+ ],
+ "059-cap10-abertura-de-mercado-e-reserva-de-cab": [
+  [
+   "Navios estrangeiros podem fazer transporte de longo curso para o Brasil?",
+   "Sim. A Lei 9.432/1997 abre o longo curso a armadores, empresas de navegação e embarcações de todos os países, observados os acordos firmados pela União e o princípio da reciprocidade."
+  ],
+  [
+   "O que é a reserva de mercado da cabotagem?",
+   "Embarcações estrangeiras só podem participar da cabotagem, da navegação interior de percurso nacional e do apoio portuário e marítimo quando afretadas por empresas brasileiras de navegação. O país reserva o mercado interno à empresa brasileira e admite o navio estrangeiro como insumo, por meio do afretamento."
+  ]
+ ],
+ "060-cap10-afretamento-arts-2o-8o-9o-10-e-10-a": [
+  [
+   "Qual a diferença entre afretamento a casco nu, por tempo e por viagem?",
+   "No casco nu, o afretador tem posse, uso e controle e designa comandante e tripulação. No afretamento por tempo, o afretador opera uma embarcação armada e tripulada, e no por viagem o fretador mantém o controle e a tripulação fica à disposição do afretador."
+  ],
+  [
+   "Quando o afretamento de embarcação estrangeira depende de autorização?",
+   "Para operar na navegação interior de percurso nacional, na cabotagem e nos apoios portuário e marítimo, depende de autorização do órgão competente e só pode ocorrer em casos como inexistência de embarcação brasileira adequada, interesse público justificado ou substituição de embarcação em construção em estaleiro brasileiro. Cada situação específica deve ser analisada conforme os fatos."
+  ]
+ ],
+ "061-cap10-registro-especial-brasileiro-benefic": [
+  [
+   "O que é o Registro Especial Brasileiro (REB)?",
+   "É o registro de embarcações brasileiras operadas por empresas brasileiras de navegação, previsto no art. 11 da Lei 9.432/1997. Ele é inscrito no Tribunal Marítimo, de forma complementar ao registro de propriedade marítima."
+  ],
+  [
+   "Que vantagens o REB oferece em relação à regra geral para embarcações brasileiras?",
+   "No REB, apenas o comandante e o chefe de máquinas precisam ser brasileiros, sem a exigência de dois terços da tripulação. Também fica assegurada a contratação de seguro e resseguro de cascos, máquinas e responsabilidade civil no mercado internacional."
+  ]
+ ],
+ "062-cap10-contrato-de-transporte-maritimo-e-re": [
+  [
+   "Qual é a diferença entre afretamento e contrato de transporte marítimo?",
+   "No afretamento, aluga-se o navio. No contrato de transporte, a carga é entregue ao transportador, que a leva ao destino e emite o conhecimento de embarque."
+  ],
+  [
+   "Há prazo para reclamar de dano na carga transportada?",
+   "O Código Civil prevê que o dano de avaria não perceptível deve ser denunciado em dez dias a contar da entrega. Para ação do transportador por informação falsa ou inexata do remetente, o prazo é de 120 dias da emissão do conhecimento, sob pena de decadência."
+  ]
+ ],
+ "063-cap11-o-que-e-navio-o-que-e-embarcacao": [
+  [
+   "Qual a diferença entre embarcação e navio?",
+   "Embarcação é o gênero, definida na Lei 9.537/1997 como a construção sujeita a inscrição na autoridade marítima, capaz de se locomover na água transportando pessoas ou cargas. Navio é a espécie, a embarcação de maior porte, apta à navegação em mar aberto."
+  ],
+  [
+   "O navio é bem móvel ou imóvel?",
+   "Prevalece que é bem móvel, mas a lei lhe dá tratamento de bem registrável, com transmissão solene, registro e possibilidade de hipoteca. Por isso se diz que é um bem móvel sujeito a registro e passível de hipoteca."
+  ]
+ ],
+ "064-cap11-os-atributos-que-individualizam-o-na": [
+  [
+   "Que atributos identificam um navio juridicamente?",
+   "O navio é individualizado por atributos como nome, nacionalidade (bandeira), porto de registro e inscrição, arqueação, tonelagem de porte bruto e documentos de bordo. Cada um tem sua base em lei, como o Código Comercial e as Leis 7.652/1988 e 9.432/1997."
+  ],
+  [
+   "O que é a nacionalidade do navio e qual a diferença entre arqueação e porte bruto?",
+   "A nacionalidade é o vínculo jurídico entre a embarcação e um Estado, que a protege, a regula e responde por ela no plano internacional, e a bandeira é o seu sinal externo. A arqueação mede o volume do navio, enquanto o porte bruto mede o peso que ele carrega."
+  ]
+ ],
+ "065-cap11-propriedade-e-registro-na-lei-7-652": [
+  [
+   "Onde deve ser registrada a propriedade de uma embarcação?",
+   "A inscrição é feita na Capitania dos Portos ou órgão subordinado, e o registro no Tribunal Marítimo é obrigatório se a embarcação tiver arqueação bruta superior a cem toneladas. A transmissão da propriedade só se consolida pelo registro."
+  ],
+  [
+   "O que acontece com direitos reais, como a hipoteca, se não forem registrados?",
+   "O registro dos direitos reais e demais ônus sobre embarcações brasileiras deve ser feito no Tribunal Marítimo, sob pena de não valerem contra terceiros. Enquanto não registrados, valem somente entre as partes."
+  ]
+ ],
+ "066-cap11-hipoteca-naval": [
+  [
+   "O que é a hipoteca naval?",
+   "É o direito real de garantia que grava a embarcação sem desapossamento: o devedor continua com o navio e o explora, e o credor tem preferência sobre o preço em caso de inadimplência. É apontada como a principal forma de financiar a compra e a construção de navios."
+  ],
+  [
+   "Quais são os requisitos práticos para constituir uma hipoteca naval?",
+   "É necessária escritura pública do contrato, com a descrição da embarcação e a declaração de seguro. Também é preciso registrar o ônus no Tribunal Marítimo, sem o que a hipoteca só vale entre as partes, e comunicar a Capitania para anotação."
+  ]
+ ],
+ "067-cap11-privilegios-maritimos": [
+  [
+   "O que é um privilégio marítimo?",
+   "É a preferência que a lei dá a certos créditos nascidos da exploração do navio, mesmo contra a hipoteca registrada. A razão é que quem presta serviços que mantêm o navio funcionando, como tripulação, reparos e salvamento, deve ser pago antes do banco."
+  ],
+  [
+   "Qual é a ordem de preferência em uma execução sobre o navio?",
+   "Em termos gerais, vêm primeiro as despesas de justiça e de conservação, depois os créditos privilegiados marítimos, a hipoteca naval e, por fim, os créditos quirografários. Essa hierarquia não está em um texto único, pois resulta da combinação de várias normas."
+  ]
+ ],
+ "068-cap11-arresto-penhora-e-venda-judicial-do": [
+  [
+   "Por que o arresto de navio exige cuidado especial?",
+   "Porque o navio tem alto valor e grande mobilidade, e o credor teme que ele saia da jurisdição. Ao mesmo tempo, imobilizá-lo gera custos altos e pode prejudicar terceiros, como carga, passageiros e tripulação, e por isso se buscam soluções como a substituição da garantia por fiança ou seguro."
+  ],
+  [
+   "O que acontece com o navio vendido em leilão judicial?",
+   "O adquirente recebe o navio livre dos ônus, e os créditos privilegiados passam para o preço, sendo pagos pela ordem de preferência. Para a venda ser eficaz, o ato deve ser levado a registro no Tribunal Marítimo."
+  ]
+ ],
+ "069-cap11-copropriedade-do-navio-codigo-comerc": [
+  [
+   "Como se decide algo sobre o navio quando ele tem vários donos?",
+   "Aplicam-se os arts. 484 a 495 do Código Comercial, e prevalece a maioria no valor dos interesses, com votos na proporção dos quinhões. O sócio dissidente deve vender o seu quinhão, e os demais compartes têm direito de preferência."
+  ],
+  [
+   "Se um dos coproprietários tiver uma dívida pessoal, o navio pode ser tomado?",
+   "Não por inteiro. Pela regra do art. 483 do Código Comercial, por dívida particular de um comparte só se executa o seu quinhão, e o navio continua operando."
+  ]
+ ],
+ "070-cap12-quem-esta-por-tras-do-navio-propriet": [
+  [
+   "Qual é a diferença entre proprietário e armador de um navio?",
+   "O proprietário é o titular do domínio, inscrito no registro de propriedade marítima. O armador é quem, em seu nome e sob sua responsabilidade, apresta a embarcação para uso, podendo ser ou não o proprietário."
+  ],
+  [
+   "Por que o armador é chamado de centro de imputação de responsabilidade?",
+   "Porque ele responde pelos atos do comandante e da tripulação em serviço, pelos contratos de transporte e pelos danos da exploração. Aprestar significa equipar e preparar o navio para navegar, o que inclui contratar tripulação, abastecer, segurar e obter certificados."
+  ]
+ ],
+ "071-cap12-comandante-autoridade-deveres-e-resp": [
+  [
+   "Quem é o comandante segundo a Lei 9.537/1997 e que poderes ele tem a bordo?",
+   "É o tripulante responsável pela operação e pela manutenção da embarcação. Para garantir a segurança, pode impor sanções disciplinares, ordenar o desembarque de pessoa, determinar detenção e ordenar o alijamento de carga, poderes excepcionais cujo exercício abusivo gera responsabilidade."
+  ],
+  [
+   "O comandante age em nome do armador?",
+   "Sim, o texto explica que o capitão age como preposto do armador, e seus atos dentro dos poderes legais obrigam o armador. O Código Comercial, em linguagem antiga, usa o termo capitão para o que hoje a lei chama de comandante."
+  ]
+ ],
+ "072-cap12-a-tripulacao-e-os-aquaviarios": [
+  [
+   "Quem é aquaviário e o prático faz parte da tripulação?",
+   "Aquaviário é a pessoa habilitada pela autoridade marítima para operar embarcações em caráter profissional. A tripulação é o conjunto de tripulantes embarcados, e o prático, ao contrário, não é tripulante."
+  ],
+  [
+   "Quantos brasileiros uma embarcação de bandeira brasileira precisa ter na tripulação?",
+   "Como regra geral, o comandante, o chefe de máquinas e dois terços da tripulação devem ser brasileiros. Para embarcação no REB, bastam o comandante e o chefe de máquinas."
+  ]
+ ],
+ "073-cap12-agente-maritimo-consignatario-e-figu": [
+  [
+   "O que faz o agente marítimo?",
+   "Ele é o representante, em terra, do armador ou do transportador marítimo e cuida do navio no porto. Contrata rebocadores, praticagem e abastecimento, trata com as autoridades e entrega a carga ao consignatário."
+  ],
+  [
+   "Consignatário é a mesma coisa em todos os contextos?",
+   "Não, a palavra tem dois sentidos. Consignatário da carga é o destinatário que retira a mercadoria mediante a apresentação do conhecimento de embarque, e consignatário do navio é o agente que recebe o navio no porto, sinônimo de agente marítimo."
+  ]
+ ],
+ "074-cap12-praticagem": [
+  [
+   "O que mudou na praticagem com a Lei 14.813/2024?",
+   "A lei alterou profundamente a Lei 9.537/1997, para dar segurança jurídica e estabilidade regulatória aos preços da praticagem. Entre outros pontos, passou a tratar o serviço como atividade essencial, de natureza privada, voltada à segurança da navegação e à proteção ambiental."
+  ],
+  [
+   "O que compreende o serviço de praticagem?",
+   "Compreende o prático, a lancha de prático e a atalaia, e a lei atribui aos práticos a implantação e a manutenção da infraestrutura e dos equipamentos, além do treinamento de colaboradores. O serviço deve estar permanentemente disponível, e cabe ao Estado garantir a adequada e livre prestação."
+  ]
+ ],
+ "075-cap12-a-autoridade-maritima-e-a-lesta": [
+  [
+   "O que é a LESTA e quem a executa?",
+   "LESTA é a sigla da Lei 9.537/1997, a Lei de Segurança do Tráfego Aquaviário, que trata da segurança do tráfego em águas sob jurisdição nacional. Sua execução cabe à autoridade marítima, a Marinha do Brasil, por meio da Diretoria de Portos e Costas, para proteger a vida humana, a segurança da navegação e o meio ambiente."
+  ],
+  [
+   "O que a LESTA prevê além das regras de segurança?",
+   "Ela trata do pessoal (habilitação dos aquaviários e atribuições do comandante), do serviço de praticagem, das medidas administrativas, como apreensão de certificados e embargos, e das penalidades, com processo administrativo, multa, suspensão e cancelamento."
+  ]
+ ],
+ "076-cap13-por-que-os-contratos-maritimos-tem-r": [
+  [
+   "Por que o contrato marítimo não é tratado como um transporte qualquer?",
+   "Por três particularidades: o risco do mar, a internacionalidade e a pluralidade de atores. A carga fica semanas fora do alcance do dono, passa por ordenamentos diferentes e envolve muitos participantes na mesma operação."
+  ],
+  [
+   "Quais normas formam a base dos contratos marítimos no Brasil?",
+   "As fontes incluem a Parte Segunda do Código Comercial de 1850, o Código Civil, o Decreto-Lei 116/1967, a Lei 9.432/1997, a Lei 7.203/1984, a Lei 15.040/2024 e convenções internacionais. Todas as normas internas são federais, porque a Constituição dá à União a competência privativa sobre direito marítimo."
+  ]
+ ],
+ "077-cap13-o-contrato-de-transporte-maritimo-de": [
+  [
+   "Quem são as partes de um contrato de transporte marítimo de mercadorias?",
+   "São o transportador, que assume a obrigação de levar a carga, o embarcador ou carregador, que a entrega para o transporte, e o destinatário ou consignatário, que a recebe no destino. O transportador pode ser o armador, o afretador ou uma empresa de navegação sem navio próprio."
+  ],
+  [
+   "Qual é a diferença entre transporte de linha e transporte por afretamento?",
+   "No transporte de linha, o navio faz rota regular e vários embarcadores dividem o espaço, com contrato provado pelo conhecimento de embarque. No afretamento, aluga-se o navio inteiro ou parte dele por viagem ou período, por meio da carta-partida."
+  ]
+ ],
+ "078-cap13-o-conhecimento-de-embarque": [
+  [
+   "Para que serve o conhecimento de embarque?",
+   "Ele tem três funções clássicas: recibo da carga, prova do contrato de transporte e título representativo da mercadoria. Por ser título representativo, quem o detém tem direito à entrega e ele pode ser negociado, endossado e dado em garantia."
+  ],
+  [
+   "Por que o armador só entrega a carga contra a apresentação do original?",
+   "Porque o conhecimento representa a carga, e entregá-la a quem não tem o original expõe o transportador a pagar duas vezes. A entrega indevida gera responsabilidade do transportador."
+  ]
+ ],
+ "079-cap13-regras-internacionais-sobre-transpor": [
+  [
+   "Quais são os principais conjuntos de regras internacionais sobre transporte marítimo de mercadorias?",
+   "São quatro: as Regras de Haia (1924), Haia-Visby (Protocolo de 1968), as Regras de Hamburgo (1978) e as Regras de Roterdã (2008). Elas diferem na ideia central e no fundamento da responsabilidade do transportador."
+  ],
+  [
+   "Essas convenções valem automaticamente no Brasil?",
+   "O post informa que não foi possível confirmar em fonte oficial a incorporação delas ao ordenamento brasileiro. No direito interno aplicam-se o Código Comercial, o Código Civil e o Decreto-Lei 116/1967, e as convenções valem principalmente quando o conhecimento de embarque as incorpora por cláusula paramount."
+  ]
+ ],
+ "080-cap13-afretamento-retomada-e-contraste": [
+  [
+   "Quem responde pela carga perante o embarcador nos contratos de afretamento?",
+   "O post explica que quem emite o conhecimento é quem se obriga perante o embarcador, e as cartas-partidas regulam depois o regresso entre armador e afretador. Em regra, no afretamento por tempo responde o afretador como transportador, e no por viagem o fretador, salvo disposição contratual."
+  ],
+  [
+   "O que são estadia e sobrestadia no afretamento por viagem?",
+   "Estadia (laytime) é o tempo que o afretador tem para carregar ou descarregar sem pagar adicional. Sobrestadia (demurrage) é a indenização diária pelo atraso do afretador além desse prazo, com valor e condições definidos na carta-partida."
+  ]
+ ],
+ "081-cap13-seguro-maritimo": [
+  [
+   "Quais são os seguros mais comuns no comércio marítimo?",
+   "São o seguro de casco e máquinas, que protege o navio, o seguro de carga, que protege a mercadoria transportada, e o seguro de responsabilidade civil do armador, o P&I, em geral por clubes mútuos."
+  ],
+  [
+   "O que é o abandono no seguro marítimo?",
+   "É a cessão dos restos salvados ao segurador, para que o segurado receba a indenização integral como se a perda fosse total. O Código Comercial o admite em casos como naufrágio que impeça a navegação, perda ou deterioração de pelo menos três quartos do valor e falta de notícia do navio."
+  ]
+ ],
+ "082-cap13-reboque": [
+  [
+   "O que é o reboque marítimo?",
+   "É o serviço de uso de rebocador para puxar, empurrar ou manobrar outra embarcação. Pode ser portuário, de alto-mar ou de apoio offshore."
+  ],
+  [
+   "Existe uma lei específica sobre o contrato de reboque?",
+   "Nos textos lidos, não há um estatuto geral do contrato de reboque. Ele é atípico e regulado pela vontade das partes, pelas condições gerais das empresas e pelo regime de responsabilidade civil, e cada caso depende dos fatos e das cláusulas."
+  ]
+ ],
+ "083-cap13-contrato-de-agencia-maritima-e-contr": [
+  [
+   "Como o agente marítimo se relaciona com o armador?",
+   "O agente atua em nome e por conta do armador, que lhe dá poderes, e na prática funciona como mandatário dele. Em regra, o agente que age em nome do armador não responde pessoalmente pelas obrigações dele, salvo excesso de poderes ou obrigação própria, e os tribunais têm decidido de modo variado quando o agente se apresentou como transportador."
+  ],
+  [
+   "O que são os incoterms e qual a sua força jurídica?",
+   "São termos de comércio da Câmara de Comércio Internacional, como FOB e CIF, que definem quem contrata o transporte, quem paga o frete e quem suporta o risco da carga. Não são lei: valem quando as partes os incorporam ao contrato de compra e venda."
+  ]
+ ],
+ "084-cap14-o-que-e-um-evento-de-navegacao-e-aba": [
+  [
+   "O que é um evento de navegação?",
+   "É algo que escapa à rotina da viagem e produz dano, risco ou obrigação, também chamado de sinistro, acidente ou fato da navegação. O Direito Marítimo cuida de quatro famílias: choques entre embarcações, sacrifício comum, socorro, e perda ou abandono da coisa."
+  ],
+  [
+   "Quem paga os danos em um abalroamento entre navios?",
+   "Pela regra do Código Comercial, o dano causado ao navio abalroado e à sua carga é pago por aquele que o causou por falta de observância do regulamento, imperícia ou negligência. A estimação do dano se faz por árbitros, e cada caso depende dos fatos."
+  ]
+ ],
+ "085-cap14-avaria": [
+  [
+   "O que significa avaria no Direito Marítimo?",
+   "Não é apenas a carga danificada do dia a dia. O Código Comercial define avarias como todas as despesas extraordinárias feitas a bem do navio ou da carga e todo dano acontecido ao navio e à carga desde o embarque e partida até a volta e descarga."
+  ],
+  [
+   "Qual é a diferença entre avaria grossa e avaria simples?",
+   "Avaria grossa é o sacrifício ou despesa deliberada e razoável, feita em perigo comum para salvar a expedição, e o prejuízo é rateado entre todos os que se salvaram. A avaria simples atinge apenas o navio ou a carga, sem benefício comum, e é suportada por quem sofreu o dano, salvo direito contra o culpado."
+  ]
+ ],
+ "086-cap14-assistencia-e-salvamento": [
+  [
+   "O que são assistência e salvamento no direito marítimo?",
+   "São os atos destinados a socorrer embarcação, coisas ou bens em perigo no mar, nos portos e nas vias navegáveis interiores. A Lei 7.203/1984 disciplina esses atos, inclusive os danos a terceiros e ao meio ambiente decorrentes do perigo."
+  ],
+  [
+   "Como é calculada a remuneração do salvador?",
+   "A remuneração deve ser ajustada entre as partes. Se houver resultado útil, é devida remuneração equitativa, que não pode exceder o valor dos bens salvos, e se não houver resultado mas os danos a terceiros ou ao meio ambiente foram evitados, o salvador tem direito ao reembolso das despesas."
+  ]
+ ],
+ "087-cap14-limitacao-de-responsabilidade-do-arm": [
+  [
+   "Por que o armador pode limitar sua responsabilidade?",
+   "O dano que um navio pode causar, como poluição ou colisão, pode superar em muito o valor do próprio navio. Por isso quase todas as ordens jurídicas permitem limitar a responsabilidade a um teto, em troca de segurar o risco, e esse benefício pode ser perdido em caso de dolo ou culpa grave do armador."
+  ],
+  [
+   "Como funciona a limitação de responsabilidade no direito brasileiro segundo o texto?",
+   "A regra de direito interno lida é a do abandono liberatório do Código Comercial: o proprietário entrega o navio e o frete e fica liberado. A limitação de valor por convenção internacional não está confirmada no direito brasileiro."
+  ]
+ ],
+ "088-cap14-naufragio-coisas-afundadas-e-remocao": [
+  [
+   "O que a Lei 7.542/1986 regula sobre bens afundados no mar?",
+   "Ela trata de coisas afundadas, submersas, encalhadas e perdidas em águas sob jurisdição nacional. A Autoridade Naval coordena e fiscaliza e pode exigir a remoção ou a demolição quando os bens forem perigo ou obstáculo à navegação."
+  ],
+  [
+   "O que acontece se o responsável não pedir licença para remover os destroços em cinco anos?",
+   "Passados 5 anos do evento sem pedido de licença de remoção ou demolição, presume-se a renúncia à propriedade, e os bens passam ao domínio da União. O direito de pedir a licença também prescreve em 5 anos, com suspensão nos casos previstos na lei."
+  ]
+ ],
+ "089-cap14-prescricao-o-quadro-dos-prazos": [
+  [
+   "Em quanto tempo prescreve a ação por falta ou avaria de carga transportada por via d'água?",
+   "O prazo é de 1 ano, contado do término da descarga, conforme o Decreto-Lei 116/1967, art. 8º. Já a remuneração do salvador prescreve em 2 anos, contados do término das operações."
+  ],
+  [
+   "O prazo de prescrição corre enquanto o Tribunal Marítimo não decide?",
+   "Segundo o post, a prescrição das ações decorrentes de acidente e fato da navegação não corre enquanto não houver decisão definitiva do Tribunal Marítimo, conforme a Lei 2.180/1954, art. 20. A lista de prazos não é exaustiva, e cada caso depende dos fatos."
+  ]
+ ],
+ "090-cap15-a-necessidade-de-um-orgao-tecnico-e": [
+  [
+   "Qual é a função do Tribunal Marítimo?",
+   "Apurar a verdade técnica sobre acidentes e fatos da navegação (causas, culpados e medidas de prevenção) e aplicar sanções administrativas a quem descumpriu normas da navegação. Ele não decide a indenização entre as partes, que cabe à Justiça comum ou à arbitragem."
+  ],
+  [
+   "O Tribunal Marítimo faz parte do Poder Judiciário?",
+   "Não. É um órgão administrativo, auxiliar do Judiciário na expressão legal, mas fora da sua estrutura, e seus julgadores não são magistrados. Suas decisões admitem reexame pelo Poder Judiciário."
+  ]
+ ],
+ "091-cap15-composicao-e-organizacao": [
+  [
+   "Como é composto o Tribunal Marítimo?",
+   "A Lei 2.180/1954 definiu a composição, que mudou várias vezes. Pelo texto citado, o Tribunal passou a ter sete juízes: presidente, dois juízes militares e quatro juízes civis, e há também suplentes."
+  ],
+  [
+   "Por que o texto recomenda cuidado ao afirmar números sobre o Tribunal Marítimo?",
+   "Porque o art. 2º da lei foi alterado várias vezes e o texto vigente tem alíneas extensas. Por isso o leitor deve manter a ideia geral e verificar a redação em vigor antes de afirmar números."
+  ]
+ ],
+ "092-cap15-competencia-e-jurisdicao": [
+  [
+   "Quais são as principais competências do Tribunal Marítimo?",
+   "Julgar os acidentes e fatos da navegação, definindo sua natureza e causas, indicando os responsáveis e propondo medidas preventivas e de segurança. Também manter o registro geral da propriedade naval, da hipoteca naval e dos armadores."
+  ],
+  [
+   "O Tribunal Marítimo julga acidentes com embarcações estrangeiras?",
+   "Sim, em certas hipóteses. A jurisdição alcança os acidentes com embarcações brasileiras, onde quer que estejam, e com embarcações estrangeiras em águas brasileiras, entre outras situações previstas na lei."
+  ]
+ ],
+ "093-cap15-acidente-da-navegacao-e-fato-da-nave": [
+  [
+   "Qual a diferença entre acidente da navegação e fato da navegação?",
+   "Acidente é o evento danoso que causa ou ameaça causar perda ou avaria, como naufrágio, encalhe, colisão e abalroação. Fato é a irregularidade ou falha que compromete a segurança da navegação, com ou sem dano, como mau aparelhamento ou alteração indevida de rota."
+  ],
+  [
+   "Quem apura e julga esses eventos?",
+   "A Lei 9.537/1997 determina que sejam apurados por inquérito administrativo instaurado pela autoridade marítima, para posterior julgamento pelo Tribunal Marítimo. A regra vale também para os eventos ocorridos em plataformas."
+  ]
+ ],
+ "094-cap15-o-processo-no-tribunal-maritimo": [
+  [
+   "Como começa o processo no Tribunal Marítimo?",
+   "Começa com o fato ou acidente da navegação, comunicado à capitania dos portos, que instaura o inquérito administrativo. Depois o caso é remetido ao Tribunal Marítimo, onde há representação, notificação do interessado, defesa, instrução e julgamento colegiado."
+  ],
+  [
+   "Quanto tempo a pessoa acusada tem para se defender?",
+   "Quem for representado ou acusado é notificado e tem quinze dias, a partir da notificação, para apresentar defesa escrita. O interessado pode ser defendido por advogado, e valem a ampla defesa e o contraditório."
+  ]
+ ],
+ "095-cap15-valor-da-decisao-e-relacao-com-a-jus": [
+  [
+   "A Justiça é obrigada a seguir a decisão do Tribunal Marítimo?",
+   "Não. As decisões valem como prova técnica relevante, com presunção relativa de certeza quanto à matéria técnica, mas podem ser reexaminadas na Justiça comum, que não fica vinculada ao que o Tribunal entendeu sobre a culpa."
+  ],
+  [
+   "Um mesmo acidente pode gerar processos em várias esferas?",
+   "Sim. O mesmo evento pode gerar discussão administrativa-marítima, cível, penal, trabalhista e ambiental, com relativa independência entre elas e troca de provas. O art. 20 da Lei 2.180/1954 prevê que a prescrição não corre contra os interessados enquanto não houver decisão definitiva do Tribunal, mas o alcance dessa regra depende do caso."
+  ]
+ ],
+ "096-cap15-competencia-da-justica-federal-estad": [
+  [
+   "Quando uma causa de direito marítimo vai para a Justiça Federal?",
+   "Em geral quando a União, uma autarquia ou uma empresa pública federal tem interesse, como em ações contra a Marinha ou a ANTAQ por atos relativos ao tráfego aquaviário. Também cabe a ela julgar os crimes cometidos a bordo de navios ou aeronaves, ressalvada a Justiça Militar."
+  ],
+  [
+   "Onde são julgadas as ações privadas entre armadores e donos de carga, como abalroamento ou avaria?",
+   "Quando não há interesse da União, elas se processam, em regra, na Justiça Estadual, pelas regras do Código de Processo Civil. Já as ações de marítimos e portuários avulsos sobre a relação de trabalho ficam na Justiça do Trabalho."
+  ]
+ ],
+ "097-cap15-como-o-tribunal-maritimo-se-encaixa": [
+  [
+   "Qual é o caminho de um acidente ou fato da navegação entre as instituições?",
+   "O esquema mostra três vias: a autoridade marítima, que faz o inquérito, o Tribunal Marítimo, que define natureza, causas, responsáveis e penas, e a Justiça, que trata de indenização, crimes e questões trabalhistas."
+  ],
+  [
+   "A decisão do Tribunal Marítimo pode ser reexaminada na Justiça?",
+   "Sim. O esquema indica que a decisão do tribunal serve como prova técnica para a Justiça, e que o reexame judicial é possível, conforme o art. 18."
+  ]
+ ],
+ "098-cap16-mapa-dos-espacos-maritimos": [
+  [
+   "Que poderes o Estado costeiro tem em cada espaço marítimo?",
+   "O poder varia com a função: no mar territorial, de 12 milhas, há soberania; na zona contígua, de 12 a 24 milhas, apenas fiscalização; na zona econômica exclusiva, até 200 milhas, direitos sobre recursos e jurisdição especial. Na plataforma continental há direitos sobre os recursos do leito e do subsolo."
+  ],
+  [
+   "Quem manda no alto-mar e na Área?",
+   "No alto-mar, além da zona econômica exclusiva, não há soberania de nenhum Estado e vigoram as liberdades. A Área, o leito e o subsolo além das jurisdições nacionais, é patrimônio comum da humanidade."
+  ]
+ ],
+ "099-cap16-linhas-de-base-e-aguas-interiores-e": [
+  [
+   "O que é a linha de base e para que ela serve?",
+   "É a linha de onde se mede todos os espaços marítimos. A regra normal é a linha de baixa-mar ao longo da costa e, onde o litoral é muito recortado, adotam-se linhas de base retas que unem pontos apropriados."
+  ],
+  [
+   "Qual a largura do mar territorial brasileiro e o que é passagem inocente?",
+   "O mar territorial tem doze milhas marítimas de largura, medidas da linha de baixa-mar. Passagem inocente é o direito de navios de todas as nacionalidades de passar pelo mar territorial sem prejudicar a paz, a boa ordem ou a segurança do Estado costeiro, de forma contínua e rápida."
+  ]
+ ],
+ "100-cap16-zona-contigua-e-zona-economica-exclu": [
+  [
+   "Até onde vão a zona contígua e a zona econômica exclusiva do Brasil?",
+   "A zona contígua compreende a faixa das 12 às 24 milhas marítimas, e a zona econômica exclusiva (ZEE) a faixa das 12 às 200 milhas, ambas contadas das linhas de base do mar territorial."
+  ],
+  [
+   "O Brasil tem soberania sobre a zona contígua e a ZEE?",
+   "Na zona contígua não há soberania, apenas competência de fiscalização em temas aduaneiros, fiscais, de imigração e sanitários. Na ZEE o Brasil tem direitos de soberania para explorar e gerir os recursos naturais e jurisdição sobre pesquisa científica, meio marinho e instalações, enquanto outros Estados mantêm as liberdades de navegação e sobrevoo."
+  ]
+ ],
+ "101-cap16-plataforma-continental": [
+  [
+   "O que é a plataforma continental no sentido jurídico?",
+   "Pelo art. 76 da CNUDM, ela compreende o leito e o subsolo das áreas submarinas além do mar territorial, até o bordo exterior da margem continental ou até 200 milhas das linhas de base, quando o bordo não alcança essa distância."
+  ],
+  [
+   "Que direitos o Estado costeiro tem sobre a plataforma continental?",
+   "O Estado costeiro exerce direitos de soberania para explorar e aproveitar os recursos naturais, que são os recursos minerais e outros não vivos do leito e do subsolo e os organismos vivos de espécies sedentárias. A plataforma trata apenas do leito e do subsolo, o que a diferencia da ZEE."
+  ]
+ ],
+ "102-cap16-alto-mar-e-a-area": [
+  [
+   "O que os Estados podem fazer no alto-mar?",
+   "O alto-mar está aberto a todos os Estados, costeiros ou sem litoral, e as liberdades incluem navegação, sobrevoo, cabos e dutos submarinos, pesca e investigação científica, nas condições da Convenção. Ele é usado para fins pacíficos e nenhum Estado pode submeter parte dele à sua soberania."
+  ],
+  [
+   "Qual lei vale a bordo de um navio no alto-mar?",
+   "No alto-mar o navio se submete à jurisdição exclusiva do Estado da bandeira, o que se chama lei da bandeira. Esse Estado deve exercer controle efetivo sobre questões administrativas, técnicas e sociais dos navios que arvoram sua bandeira."
+  ]
+ ],
+ "103-cap16-solucao-de-controversias-na-cnudm": [
+  [
+   "Como os Estados resolvem disputas sobre a Convenção do Direito do Mar?",
+   "A Convenção prevê um sistema obrigatório de solução de controvérsias, e o Estado pode escolher por declaração escrita entre o Tribunal Internacional do Direito do Mar, a Corte Internacional de Justiça e tribunais arbitrais. Se não fez declaração, considera-se que aceitou a arbitragem do Anexo VII."
+  ],
+  [
+   "A lei brasileira se aplica a crimes cometidos a bordo de navios?",
+   "Sim, em hipóteses previstas no Código Penal, como em embarcações brasileiras públicas ou a serviço do governo, em mercantes brasileiras no alto-mar e em embarcações estrangeiras privadas em porto ou mar territorial brasileiro. A Constituição fixa a competência da Justiça Federal para os crimes a bordo de navios, ressalvada a Justiça Militar."
+  ]
+ ],
+ "104-cap16-pesca-e-protecao-do-meio-marinho": [
+  [
+   "Um navio estrangeiro pode pescar na zona econômica exclusiva brasileira?",
+   "Na ZEE o Estado costeiro tem direitos de soberania sobre os recursos vivos e não vivos, e a pesca por estrangeiros depende do que o Brasil autoriza. A Lei 11.959/2009 admite, por exemplo, embarcações estrangeiras cobertas por acordos internacionais ou arrendadas por empresas brasileiras."
+  ],
+  [
+   "Pescar em período proibido é crime?",
+   "Sim, o art. 34 da Lei 9.605/1998 pune pescar em período no qual a pesca seja proibida ou em lugares interditados, com detenção de um a três anos, ou multa, ou ambas. O parágrafo único alcança também quem pesca espécies que devem ser preservadas ou usa métodos não permitidos."
+  ]
+ ],
+ "105-cap16-o-regime-maritimo-e-o-porto": [
+  [
+   "Por quais espaços marítimos passa um navio até chegar a um porto brasileiro?",
+   "De fora para dentro, ele atravessa o alto-mar, a ZEE, a zona contígua, o mar territorial e chega às águas interiores, onde está o porto."
+  ],
+  [
+   "Qual lei vale para o navio dentro do porto?",
+   "No porto, que fica em águas interiores sob soberania plena, o navio se sujeita à lei local, com as imunidades dos navios de guerra e de Estado."
+  ]
+ ],
+ "106-cap17-por-que-o-direito-do-mar-precisa-de": [
+  [
+   "Por que a CNUDM criou um sistema próprio de solução de controvérsias?",
+   "Porque o Direito do Mar é um ramo em que a vizinhança e a disputa por recursos entre Estados são permanentes. A Convenção não deixou as disputas apenas à diplomacia e criou, na Parte XV, procedimentos que em muitos casos vinculam o Estado a uma decisão."
+  ],
+  [
+   "Os Estados podem escolher como resolver uma disputa sobre a Convenção?",
+   "Sim. Os Estados são obrigados a resolver a disputa por meios pacíficos e podem escolher o meio. Se não resolverem, há um procedimento obrigatório com decisão vinculante, no foro escolhido em declaração do art. 287 ou, na falta dela, na arbitragem do Anexo VII."
+  ]
+ ],
+ "107-cap17-a-parte-xv-da-cnudm-o-desenho-do-sis": [
+  [
+   "Como a Parte XV da CNUDM trata as controvérsias entre Estados?",
+   "Os Estados devem resolver suas controvérsias por meios pacíficos e podem escolher o meio que preferirem. Se isso falhar, a controvérsia pode ser submetida, a pedido de qualquer das partes, à corte ou tribunal competente."
+  ],
+  [
+   "Quais foros um Estado pode escolher para resolver uma disputa sobre o direito do mar?",
+   "O Estado pode declarar por escrito sua escolha entre o Tribunal Internacional do Direito do Mar, a Corte Internacional de Justiça, um tribunal arbitral do Anexo VII ou um tribunal arbitral especial do Anexo VIII. Sem declaração em vigor, considera-se que aceitou a arbitragem do Anexo VII."
+  ]
+ ],
+ "108-cap17-os-foros-quem-decide-e-como": [
+  [
+   "O que é o Tribunal Internacional do Direito do Mar e onde fica?",
+   "É um órgão judicial criado pela própria Convenção, com sede em Hamburgo, na Alemanha. Tem 21 membros independentes, eleitos pelos Estados Partes, com mandato de nove anos."
+  ],
+  [
+   "Que tipos de pedido o Tribunal Internacional do Direito do Mar pode julgar?",
+   "Ele julga controvérsias sobre a interpretação ou aplicação da Convenção, decreta medidas provisórias e julga pedidos de pronta libertação de navios e tripulações. Também pode emitir pareceres consultivos."
+  ]
+ ],
+ "109-cap17-limites-e-excecoes-o-que-o-estado-co": [
+  [
+   "Toda disputa sobre a Convenção do Direito do Mar pode ser levada a um tribunal?",
+   "A regra é que qualquer controvérsia de interpretação ou aplicação, a pedido de qualquer parte, vai à corte ou tribunal competente. Há exceções nos arts. 297 e 298, como as controvérsias sobre direitos soberanos do Estado costeiro sobre os recursos vivos da ZEE."
+  ],
+  [
+   "O que é a Área e quem pode explorá-la?",
+   "A Área é o leito do mar, os fundos marinhos e seu subsolo além dos limites da jurisdição nacional, declarada patrimônio comum da humanidade. Nenhum Estado pode reivindicar soberania ou direitos de soberania sobre qualquer parte dela ou de seus recursos."
+  ]
+ ],
+ "110-cap17-a-plataforma-continental-estendida-e": [
+  [
+   "O que é a plataforma continental e até onde ela pode ir?",
+   "É o leito e o subsolo das áreas submarinas além do mar territorial, até o bordo exterior da margem continental ou até 200 milhas marítimas, quando o bordo não alcança essa distância. O limite exterior não deve exceder 350 milhas marítimas das linhas de base."
+  ],
+  [
+   "Qual é o papel da Comissão de Limites da Plataforma Continental?",
+   "É um órgão técnico que avalia os dados científicos apresentados pelo Estado costeiro e faz recomendações sobre o limite além das 200 milhas. Os limites fixados com base nessas recomendações são definitivos e obrigatórios, mas a Comissão não delimita fronteiras entre Estados."
+  ]
+ ],
+ "111-cap17-o-acordo-bbnj-e-o-alto-mar": [
+  [
+   "O que é o Acordo BBNJ?",
+   "É o Acordo no marco da CNUDM sobre a conservação e o uso sustentável da diversidade biológica marinha das áreas além da jurisdição nacional, também chamado de Tratado do Alto-Mar. Seus pilares incluem recursos genéticos marinhos, ferramentas de gestão por área, avaliação de impacto ambiental e capacitação."
+  ],
+  [
+   "Qual foi a ressalva do Brasil ao aprovar o Acordo?",
+   "O decreto legislativo condicionou a aprovação a uma declaração interpretativa: o Acordo deve ser aplicado em conformidade com a CNUDM, sem alterar os direitos soberanos dos Estados costeiros, especialmente quanto ao art. 76, que trata da plataforma continental."
+  ]
+ ],
+ "112-cap18-o-ponto-de-partida-jurisdicao-do-est": [
+  [
+   "O que diferencia o Estado da bandeira, o Estado costeiro e o Estado do porto?",
+   "O Estado da bandeira é aquele cuja nacionalidade o navio ostenta. O Estado costeiro é o que tem litoral onde o navio opera ou passa, e o Estado do porto é aquele em cujo porto o navio atraca, com soberania sobre as águas interiores."
+  ],
+  [
+   "Como a CNUDM define pirataria?",
+   "É o ato ilícito de violência, detenção ou depredação cometido para fins privados, pela tripulação ou por passageiros de um navio ou aeronave privados, dirigido contra outro navio ou aeronave, no alto-mar ou em lugar fora da jurisdição de qualquer Estado. Dentro do mar territorial ou das águas interiores, o fato é crime comum, de competência do Estado costeiro."
+  ]
+ ],
+ "113-cap18-direito-de-visita-e-perseguicao-cont": [
+  [
+   "Quando um navio de guerra pode abordar um navio estrangeiro no alto-mar?",
+   "Pelo direito de visita, só se houver motivo razoável para suspeitar de pirataria, tráfico de escravos, transmissões não autorizadas, ausência de nacionalidade ou mesma nacionalidade do navio de guerra. O rol é taxativo, e tráfico de drogas e migração irregular não constam dele."
+  ],
+  [
+   "O que é a perseguição contínua?",
+   "É o direito do Estado costeiro de perseguir, fora de suas águas, o navio estrangeiro que infringiu suas leis. A perseguição deve começar em águas sob a jurisdição do Estado, não pode ser interrompida e só se inicia depois de um sinal de parar, visual ou sonoro."
+  ]
+ ],
+ "114-cap18-busca-e-salvamento-o-dever-de-socorr": [
+  [
+   "O comandante de um navio é obrigado a socorrer quem está em perigo no mar?",
+   "Sim. Pelo art. 98 da CNUDM, o Estado deve exigir do capitão do navio de sua bandeira que preste assistência a quem esteja em perigo de desaparecer, desde que isso não implique grave perigo para o navio, a tripulação ou os passageiros. Em caso de abalroamento, ele também deve assistir o outro navio."
+  ],
+  [
+   "O que é a Convenção SAR de 1979?",
+   "É a Convenção Internacional sobre Busca e Salvamento Marítimos, que divide os oceanos em regiões de busca e salvamento, cada uma sob um Estado responsável, e organiza centros de coordenação. No Brasil foi promulgada pelo Decreto 85, de 1991."
+  ]
+ ],
+ "115-cap18-migrantes-e-refugiados-no-mar": [
+  [
+   "Quem é resgatado no mar pode pedir refúgio no Brasil?",
+   "Sim. A Lei 9.474/1997 permite que o estrangeiro que chegue ao território nacional manifeste a vontade de pedir refúgio a qualquer autoridade migratória, e o ingresso irregular não impede o pedido. Em nenhuma hipótese haverá deportação para fronteira onde sua vida ou liberdade estejam ameaçadas."
+  ],
+  [
+   "Quais três planos de proteção convivem no resgate de pessoas no mar?",
+   "O direito do mar e SAR, com o dever de resgatar e coordenar o desembarque em local seguro, o direito dos refugiados, e o direito migratório e penal, que trata do controle de entrada, da repatriação e da repressão ao tráfico de migrantes."
+  ]
+ ],
+ "116-cap18-a-imo-e-suas-convencoes-solas-marpol": [
+  [
+   "A IMO pode fiscalizar e punir navios diretamente?",
+   "Não, a IMO não tem poder de polícia. Ela edita convenções e resoluções, e a aplicação cabe aos Estados, pelo Estado da bandeira, que certifica e vistoria os navios, e pelo Estado do porto, que controla os navios estrangeiros."
+  ],
+  [
+   "Qual a diferença entre a SOLAS e a MARPOL?",
+   "A SOLAS é a Convenção para a Salvaguarda da Vida Humana no Mar e trata de construção, equipamentos, salvatagem, comunicações e segurança da navegação. A MARPOL trata da prevenção da poluição causada por navios, com Anexos para cada tipo de poluente, como óleo, esgoto e lixo."
+  ]
+ ],
+ "117-cap19-o-marco-normativo-e-lei-9-966-2000-c": [
+  [
+   "Que normas formam o marco do direito ambiental portuário?",
+   "Ele reúne camadas diferentes: convenções internacionais como a MARPOL e a CNUDM, a Constituição, a Lei 9.966/2000, a Lei 6.938/1981, a Lei 9.605/1998 e decretos sobre infrações e contingência. A Lei 9.966/2000 é especial para navios, portos e plataformas, e a Lei 9.605/1998 é geral."
+  ],
+  [
+   "O que a Lei 9.966/2000 regula?",
+   "Ela trata da prevenção, do controle e da fiscalização da poluição causada por lançamento de óleo e outras substâncias nocivas ou perigosas em águas sob jurisdição nacional. As substâncias nocivas a granel são classificadas em categorias A, B, C e D, sendo a A a de maior risco."
+  ]
+ ],
+ "118-cap19-deveres-de-prevencao": [
+  [
+   "Que deveres a Lei 9.966/2000 impõe a portos e instalações para prevenir a poluição?",
+   "Porto organizado, instalação portuária e plataforma devem ter meios para receber e tratar resíduos e combater a poluição, além de um manual de procedimento interno e planos de emergência individuais, aprovados pelo órgão ambiental. As instalações também devem fazer auditorias ambientais a cada dois anos."
+  ],
+  [
+   "Qual a diferença entre plano de emergência individual e plano de contingência?",
+   "O plano de emergência individual é do empreendimento. O plano de contingência é de área, local ou regional, e consolida os planos individuais, e o plano nacional se articula acima deles."
+  ]
+ ],
+ "119-cap19-descargas-proibidas-e-excecoes": [
+  [
+   "É permitido lançar substâncias nocivas ao mar em águas brasileiras?",
+   "Em regra não. A Lei 9.966/2000 proíbe a descarga de substâncias nocivas ou perigosas da categoria A, de óleo e misturas oleosas e de lixo em águas sob jurisdição nacional, salvo nas hipóteses autorizadas pela MARPOL."
+  ],
+  [
+   "Existem exceções à proibição de descarga?",
+   "Sim. A descarga pode ser excepcionalmente tolerada, nos termos do regulamento, para salvaguarda de vidas humanas, pesquisa ou segurança do navio. Em caso de incidente, a lei exige comunicação imediata ao órgão ambiental, à Capitania dos Portos e ao órgão regulador do petróleo."
+  ]
+ ],
+ "120-cap19-infracoes-sancoes-e-plano-de-conting": [
+  [
+   "Quais são as multas previstas na Lei 9.966 para quem descumpre os deveres sobre poluição por óleo?",
+   "O art. 25 prevê multas, que vão de R$ 7.000,00 a R$ 50.000.000,00, além de retenção do navio até a correção ou suspensão das atividades do transportador, conforme o artigo violado. As demais sanções administrativas, penais e civis permanecem preservadas."
+  ],
+  [
+   "Quem pode responder pela infração de poluição por óleo?",
+   "Podem responder o proprietário do navio, o armador ou operador, o concessionário ou empresa autorizada da indústria do petróleo, o comandante ou tripulante, o representante legal do porto, da instalação, plataforma, estaleiro ou marina, e o proprietário da carga."
+  ]
+ ],
+ "121-cap19-responsabilidade-ambiental-tres-esfe": [
+  [
+   "Em quais esferas quem polui pode ser responsabilizado?",
+   "Nas esferas administrativa, civil e penal, de modo independente e cumulativo. Isso significa que a responsabilização em uma esfera não exclui as outras."
+  ],
+  [
+   "A responsabilidade civil por dano ambiental depende de culpa?",
+   "Não. A Lei 6.938/1981 estabelece que o poluidor deve indenizar ou reparar os danos independentemente de culpa, e o STJ entende que a responsabilidade é objetiva, pela teoria do risco integral. Mesmo assim, o texto lembra que é preciso haver nexo causal entre a atividade e o dano, e cada caso depende dos fatos."
+  ]
+ ],
+ "122-cap19-seguranca-da-navegacao": [
+  [
+   "Quais são os objetivos da Lei 9.537/1997, a LESTA?",
+   "Ela regula a segurança do tráfego aquaviário em águas sob jurisdição nacional, com os objetivos de salvaguardar a vida humana, garantir a segurança da navegação e prevenir a poluição ambiental causada por embarcações, plataformas e suas instalações de apoio."
+  ],
+  [
+   "Quem fiscaliza o que a bordo: a autoridade marítima ou a inspeção do trabalho?",
+   "A autoridade marítima controla a segurança da navegação e a salvaguarda da vida humana, como certificados, vistorias e habilitação. As condições e a segurança do trabalho a bordo cabem à fiscalização trabalhista, e a fronteira entre as duas é fonte frequente de controvérsia."
+  ]
+ ],
+ "123-cap19-nocoes-aduaneiras-para-o-porto": [
+  [
+   "Quando surge o imposto de importação?",
+   "O imposto incide sobre mercadoria estrangeira, e seu fato gerador é a entrada no território nacional. Quando a mercadoria é despachada para consumo, o fato gerador é considerado ocorrido na data do registro da declaração de importação."
+  ],
+  [
+   "Quem pode ser chamado a responder por tributo e infração aduaneira no porto?",
+   "Além do importador, são responsáveis pelo imposto o transportador e o depositário, e o transportador marítimo e o operador do terminal podem responder por tributo e infrações ligadas à mercadoria sob sua guarda. A responsabilidade por infração independe da intenção do agente, e cada caso depende dos fatos."
+  ]
+ ],
+ "124-cap19-pesca-predatoria-poluicao-por-navio": [
+  [
+   "Qual a pena para pesca predatória segundo a Lei de Crimes Ambientais?",
+   "O art. 34 da Lei 9.605/1998 pune pescar em período proibido, em lugares interditados ou com explosivos, substâncias tóxicas ou métodos não permitidos, com detenção de 1 a 3 anos, ou multa, ou ambas. Cada caso depende dos fatos apurados."
+  ],
+  [
+   "Um navio estrangeiro em passagem inocente pode poluir sem consequências?",
+   "Não. A poluição intencional e grave desqualifica a passagem inocente, nos termos da CNUDM, e o Brasil pode fiscalizar e punir em suas águas. A Lei 9.966/2000 se aplica a navios estrangeiros em águas sob jurisdição nacional."
+  ]
+ ],
+ "125-cap20-quem-licencia-e-com-que-base": [
+  [
+   "O que é o licenciamento ambiental e por que ele se aplica ao porto?",
+   "É o procedimento administrativo pelo qual o órgão competente autoriza a localização, instalação, ampliação e operação de empreendimentos potencialmente poluidores. O porto se sujeita a ele porque envolve obra em área costeira, dragagem, movimentação de cargas perigosas e geração de resíduos e efluentes."
+  ],
+  [
+   "Quem licencia empreendimentos no mar?",
+   "Pela Lei Complementar 140/2011, cabe à União licenciar empreendimentos localizados ou desenvolvidos no mar territorial, na plataforma continental ou na ZEE. Cada empreendimento é licenciado por um só ente federativo, e, quando envolve áreas diferentes, o ente licenciador é definido pela análise do caso."
+  ]
+ ],
+ "126-cap20-a-lei-geral-do-licenciamento-ambient": [
+  [
+   "Quais são as licenças previstas na Lei Geral do Licenciamento Ambiental?",
+   "A lei prevê a Licença Prévia, a de Instalação, a de Operação, a Licença Ambiental Única, a Licença por Adesão e Compromisso, a de Operação Corretiva e a Licença Ambiental Especial. Cada uma tem uma função, como atestar a viabilidade, autorizar a instalação ou regularizar atividade já em funcionamento."
+  ],
+  [
+   "Grandes empreendimentos portuários precisam de estudo de impacto ambiental?",
+   "Sim. Novos portos, terminais de grande porte e novos canais de acesso exigem estudo prévio de impacto ambiental, com publicidade e audiência pública, por força da Constituição e da lei. Além disso, a Licença por Adesão e Compromisso é vedada no mar territorial."
+  ]
+ ],
+ "127-cap20-dragagem": [
+  [
+   "Qual é a diferença entre dragagem de implantação e de manutenção?",
+   "A de implantação cria ou aumenta a profundidade e a largura e depende de licenciamento completo. A de manutenção restabelece as dimensões já existentes, retirando o material depositado naturalmente."
+  ],
+  [
+   "A dragagem de manutenção sempre dispensa licenciamento ambiental?",
+   "A Lei 15.190/2025 prevê que as dragagens de manutenção não estão sujeitas a licenciamento ambiental, mas a dispensa não é carta branca. Em canais e bacias de instalações já licenciadas, ou em hidrovias, é exigido levantamento batimétrico prévio e não se pode ampliar a profundidade ou a largura originais."
+  ]
+ ],
+ "128-cap20-agua-de-lastro": [
+  [
+   "O que é água de lastro e por que ela preocupa?",
+   "É a água captada por um navio para manter sua estabilidade quando está sem carga. Ao ser lançada em outro porto, pode introduzir espécies exóticas invasoras e organismos patogênicos, o que afeta o ambiente, a saúde pública e a economia."
+  ],
+  [
+   "Quais são os dois padrões principais da Convenção BWM para a água de lastro?",
+   "O padrão D-1 trata da troca da água de lastro no mar, em regra a pelo menos 200 milhas náuticas da terra e 200 metros de profundidade. O padrão D-2 é o de desempenho e exige um sistema de tratamento a bordo, com limites para microrganismos indicadores."
+  ]
+ ],
+ "129-cap20-residuos-do-porto-e-a-convencao-de-b": [
+  [
+   "Que tipos de resíduos o porto gera e quais normas se aplicam?",
+   "O porto produz resíduos de navios, de operação e de obras. Os navios estão sujeitos à MARPOL e à Lei 9.966/2000, que exigem instalações de recebimento no porto, e a Política Nacional de Resíduos Sólidos (Lei 12.305/2010) acrescenta outras exigências, como o plano de gerenciamento de resíduos."
+  ],
+  [
+   "O que é a Convenção de Basileia?",
+   "É a convenção sobre o controle de movimentos transfronteiriços de resíduos perigosos, promulgada no Brasil pelo Decreto 875/1993. Funciona por consentimento prévio informado: o movimento entre países só ocorre com notificação e consentimento do Estado de importação."
+  ]
+ ],
+ "130-cap20-responsabilidade-civil-por-oleo-clc": [
+  [
+   "Por que existe um regime internacional de responsabilidade por poluição de óleo?",
+   "Porque, após acidentes com petroleiros, ficou claro que o direito comum não bastava: o armador podia ser uma sociedade de fachada e a reparação era lenta. A solução foi um regime de dois níveis, com a CLC, que responsabiliza o proprietário do navio com limite de valor e seguro obrigatório, e o Fundo Internacional de Indenização, que complementa a indenização."
+  ],
+  [
+   "Qual a situação da adesão do Brasil ao Protocolo de 1992 da CLC?",
+   "O Decreto Legislativo 64, de 28 de maio de 2026, aprovou a adesão ao Protocolo de 1992. O post informa que o depósito do instrumento, a entrada em vigor para o Brasil e o decreto de promulgação não foram confirmados em fonte oficial, e o tema deve ser tratado como em andamento."
+  ]
+ ],
+ "131-cap20-planos-de-emergencia-e-contingencia": [
+  [
+   "Quais são os três níveis do sistema de planos de emergência e contingência?",
+   "São o Plano de Emergência Individual (PEI), feito pelo empreendimento, o Plano de Área, local ou regional, e o Plano Nacional de Contingência. Os três se encadeiam."
+  ],
+  [
+   "Quem deve elaborar o Plano de Emergência Individual?",
+   "O PEI cabe a empreendimentos como o porto organizado, a instalação portuária e a plataforma, com base na Lei 9.966/2000 e na Resolução CONAMA 398/2008. Esta resolução trata do conteúdo mínimo do plano para incidentes de poluição por óleo."
+  ]
+ ],
+ "132-cap21-o-que-e-aduana-e-por-que-ela-importa": [
+  [
+   "O que é aduana e quais são seus objetivos?",
+   "É a atividade estatal de controle da entrada, da permanência e da saída de mercadorias, veículos e pessoas do território nacional. Tem dois objetivos: arrecadar os tributos do comércio exterior e proteger o país, por exemplo contra contrabando e riscos sanitários."
+  ],
+  [
+   "Por que a aduana importa para o Direito Portuário?",
+   "Porque o porto é a principal porta de entrada do comércio exterior brasileiro e recebe ao mesmo tempo três poderes: a autoridade portuária, a autoridade marítima e a autoridade aduaneira. A prova costuma cobrar a fronteira de competências entre elas."
+  ]
+ ],
+ "133-cap21-territorio-aduaneiro-zona-primaria-e": [
+  [
+   "O que é a zona primária e o que é a zona secundária?",
+   "O território aduaneiro é todo o território nacional, dividido em duas zonas. A zona primária inclui as faixas internas de portos e aeroportos, os recintos alfandegados e os pontos habilitados de fronteira, onde o controle é mais intenso, e a zona secundária é o restante, incluindo as águas territoriais."
+  ],
+  [
+   "Em que zona fica um navio que espera para atracar em um porto?",
+   "Um navio fundeado no mar territorial, fora do cais, está na zona secundária. Ao atracar em terminal dentro do porto alfandegado, a carga passa à zona primária."
+  ]
+ ],
+ "134-cap21-portos-e-recintos-alfandegados": [
+  [
+   "Por onde podem entrar e sair mercadorias do exterior?",
+   "Segundo o art. 23 da Lei 12.815/2013, a entrada ou a saída de mercadorias procedentes do exterior ou a ele destinadas somente pode ocorrer em portos ou instalações portuárias alfandegados. O Regulamento Aduaneiro repete a regra, com exceções como dutos e linhas de transmissão."
+  ],
+  [
+   "O que é alfandegamento?",
+   "É o ato declaratório pelo qual a autoridade aduaneira habilita um porto, aeroporto, ponto de fronteira ou recinto a operar sob controle aduaneiro. Não é concessão de serviço nem autorização de operação portuária, e sim o reconhecimento de que o local reúne condições para o controle fiscal."
+  ]
+ ],
+ "135-cap21-competencias-da-autoridade-aduaneira": [
+  [
+   "O que a autoridade aduaneira faz no porto?",
+   "Pelo art. 24 da Lei 12.815/2013, ela cumpre a legislação sobre entrada, permanência e saída de bens e mercadorias, fiscaliza pessoas, veículos e cargas, exerce a vigilância aduaneira, reprime contrabando e descaminho, arrecada tributos do comércio exterior e faz o despacho aduaneiro."
+  ],
+  [
+   "Como se dividem os focos das autoridades portuária, marítima, aduaneira e policial?",
+   "A portuária cuida de infraestrutura, tráfego e operação, a marítima de navegação, vida humana e poluição por navios, a aduaneira de mercadoria, tributos e controle de entrada e saída, e a Polícia Federal de segurança pública e proteção portuária."
+  ]
+ ],
+ "136-cap21-o-imposto-de-importacao-fato-gerador": [
+  [
+   "Quando ocorre o fato gerador do imposto de importação?",
+   "A regra geral é a entrada da mercadoria estrangeira no território nacional. Para a mercadoria despachada para consumo, considera-se ocorrido na data do registro da declaração na repartição aduaneira, o que fixa a alíquota e o regime aplicáveis."
+  ],
+  [
+   "Quem pode responder pelo imposto de importação no ambiente portuário?",
+   "O contribuinte é o importador, mas o transportador e o depositário são responsáveis tributários. Por isso o armador e o operador portuário ou terminal podem responder pelo tributo da mercadoria sob sua guarda, e o terminal só libera a carga com autorização eletrônica da aduana."
+  ]
+ ],
+ "137-cap21-despacho-aduaneiro-desembaraco-e-a-d": [
+  [
+   "Qual é a diferença entre despacho aduaneiro e desembaraço aduaneiro?",
+   "O despacho aduaneiro é o procedimento de verificar a exatidão dos dados declarados pelo importador em relação à mercadoria, aos documentos e à legislação. O desembaraço é o ato final, em que a mercadoria está liberada e pode ser entregue ao importador, depois de pagos os tributos."
+  ],
+  [
+   "O que é a DUIMP e o que ela muda?",
+   "A Declaração Única de Importação é registrada no Portal Único de Comércio Exterior e reúne as informações exigidas pelos diversos órgãos, substituindo a Licença de Importação e a DI. A mudança é de procedimento, e o fato gerador, a base de cálculo e a responsabilidade continuam os mesmos."
+  ]
+ ],
+ "138-cap21-infracoes-aduaneiras-responsabilidad": [
+  [
+   "A infração aduaneira depende de intenção do infrator?",
+   "Em regra não. Salvo disposição expressa em contrário, a responsabilidade por infração aduaneira independe da intenção do agente e dos efeitos do ato, o que a torna objetiva."
+  ],
+  [
+   "O que é a denúncia espontânea e quais são seus limites?",
+   "É a comunicação da infração pelo próprio infrator antes de ela ser descoberta, acompanhada do pagamento do imposto e dos acréscimos, e tem o efeito de excluir a penalidade correspondente. Ela não é espontânea se feita no curso do despacho aduaneiro ou depois do início de procedimento fiscal, e não afasta as penalidades aplicáveis à mercadoria sujeita a perdimento."
+  ]
+ ],
+ "139-cap21-regimes-aduaneiros-especiais": [
+  [
+   "O que é um regime aduaneiro especial?",
+   "É o tratamento que permite que a mercadoria entre, saia ou permaneça no território com suspensão ou isenção de tributos, por um propósito econômico determinado e sob controle aduaneiro. A suspensão tem prazo, que varia conforme o regime."
+  ],
+  [
+   "Quais são exemplos de regimes aduaneiros especiais?",
+   "Entre os principais estão o trânsito aduaneiro, a admissão temporária, o drawback, o entreposto aduaneiro, o Recof, a exportação temporária, o Repetro e o Reporto. Cada um tem uma finalidade, como incentivar a exportação ou modernizar a estrutura portuária."
+  ]
+ ],
+ "140-cap21-seguranca-portuaria-e-o-codigo-isps": [
+  [
+   "O que é o Código ISPS?",
+   "É o conjunto de medidas da IMO para proteger navios e instalações portuárias do comércio internacional contra atos ilícitos, como terrorismo e contrabando. Entrou em vigor em 1º de julho de 2004, sob o capítulo XI-2 da Convenção SOLAS."
+  ],
+  [
+   "O que o ISPS exige na prática?",
+   "Exige avaliação e plano de proteção para cada navio e instalação portuária, com um oficial de proteção, além de níveis de proteção de 1 a 3, Declaração de Proteção quando necessário, controle de acesso e vigilância de áreas restritas. No Brasil, a Conportos tem papel de coordenação da segurança pública nos portos, e instalação sem conformidade com o ISPS não deve operar comércio exterior."
+  ]
+ ]
+}
