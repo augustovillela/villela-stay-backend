@@ -1,1 +1,1012 @@
-{}
+{
+ "001-cap01-por-que-comecar-pela-ecologia-e-conc": [
+  [
+   "Por que um estudante de Direito Ambiental precisa saber ecologia?",
+   "Porque a lei ambiental usa conceitos de outras ciências, como vegetação nativa, bioma e processo ecológico essencial. Quem não entende o significado técnico desses termos erra na leitura da norma e na prova pericial."
+  ],
+  [
+   "O que vale quando a definição científica e a definição legal são diferentes?",
+   "Para fins de prova e de peça processual, vale a definição que consta em lei. As definições científicas do capítulo são didáticas, mas os conceitos jurídicos, como o de meio ambiente ou de poluição, prevalecem em juízo."
+  ]
+ ],
+ "002-cap01-do-utilitarismo-a-visao-sistemica-fa": [
+  [
+   "Como a doutrina divide a história da proteção ambiental no Brasil?",
+   "A doutrina costuma falar em três fases: uma tutela utilitarista e fragmentária, uma tutela setorial com as primeiras preocupações ecológicas e uma tutela sistêmica e autônoma. A divisão é didática, não está em texto de lei, e há variações entre autores."
+  ],
+  [
+   "Qual lei marca a fase em que o meio ambiente passa a ser protegido de forma sistêmica?",
+   "O marco é a Lei 6.938/1981, a Política Nacional do Meio Ambiente. Ela definiu conceitos amplos, criou o SISNAMA e o CONAMA, previu instrumentos como o licenciamento e adotou a responsabilidade objetiva do poluidor. A Constituição de 1988 depois consolidou esse sistema."
+  ]
+ ],
+ "003-cap01-a-dimensao-internacional-tres-marcos": [
+  [
+   "O que foi a Conferência de Estocolmo e por que ela importa para o Brasil?",
+   "Realizada em 1972, foi a primeira grande conferência mundial da ONU dedicada ao meio ambiente e resultou numa declaração de princípios comuns e num plano de ação. Suas ideias, como o meio ambiente equilibrado e a solidariedade entre gerações, influenciaram o Direito brasileiro."
+  ],
+  [
+   "O que significa desenvolvimento sustentável, conceito consagrado na Rio-92?",
+   "É o desenvolvimento que atende às necessidades do presente sem comprometer a capacidade das gerações futuras de atender às suas. A Declaração do Rio, que é fonte de vários princípios aplicados pelos tribunais, nasceu dessa conferência."
+  ]
+ ],
+ "004-cap01-estado-de-direito-ambiental": [
+  [
+   "O que significa dizer que vivemos em um Estado de Direito Ambiental?",
+   "Significa que a proteção do meio ambiente passa a ser objetivo permanente do Estado e critério de legitimidade de suas ações. O modelo evolui do Estado liberal e do Estado Social, e o meio ambiente é tratado como direito e também como dever fundamental."
+  ],
+  [
+   "Em um conflito, o meio ambiente sempre prevalece sobre outros direitos?",
+   "Não. Em caso de colisão com outros direitos fundamentais, como moradia, trabalho e propriedade, o intérprete usa a proporcionalidade e a ponderação, levando em conta que a Constituição qualificou o meio ambiente como bem de uso comum do povo. Cada caso depende dos fatos."
+  ]
+ ],
+ "005-cap01-direitos-da-natureza-e-o-direito-amb": [
+  [
+   "O que significa reconhecer direitos da natureza?",
+   "Significa atribuir a rios, florestas ou ecossistemas a condição de sujeitos de direitos, que podem ser representados em juízo e ter reconhecido o direito de existir e de manter seus ciclos. Alguns países, especialmente na América Latina, adotam essa ideia por texto constitucional, lei ou decisão judicial."
+  ],
+  [
+   "No Brasil a natureza é sujeito de direitos?",
+   "Segundo o post, a Constituição não atribui personalidade jurídica à natureza, que é objeto de tutela como bem de uso comum do povo. A defesa se faz por instrumentos como a ação civil pública, a ação popular e a ação penal ambiental, e a corrente que defende o reconhecimento é minoritária no cenário brasileiro."
+  ]
+ ],
+ "006-cap02-o-que-e-o-direito-ambiental-e-concei": [
+  [
+   "Para que serve o Direito Ambiental e por que ele é considerado transversal?",
+   "Ele reúne normas e princípios que disciplinam atividades capazes de afetar a qualidade do meio ambiente, para preservá-la, recuperá-la e compatibilizá-la com o desenvolvimento. É transversal porque atravessa outros ramos, como o Constitucional, o Administrativo, o Civil, o Penal e o Processual."
+  ],
+  [
+   "Poluição e degradação ambiental querem dizer a mesma coisa?",
+   "Não. Segundo o post, degradação é qualquer alteração adversa das características do meio ambiente, enquanto poluição é a degradação que resulta de atividades que prejudicam a saúde, a biota ou o bem-estar, entre outras hipóteses do art. 3º da Lei 6.938/1981."
+  ]
+ ],
+ "007-cap02-o-art-225-da-constituicao": [
+  [
+   "Quem tem direito ao meio ambiente ecologicamente equilibrado segundo o art. 225?",
+   "O texto diz que todos têm direito, o que inclui brasileiros, estrangeiros e pessoas jurídicas. O meio ambiente é bem de uso comum do povo e pertence à coletividade, de modo difuso, e a proteção vale para as presentes e futuras gerações."
+  ],
+  [
+   "De quem é o dever de defender e preservar o meio ambiente?",
+   "O dever é do Poder Público e da coletividade. É essa ideia que fundamenta o poder de polícia ambiental, a ação popular e a participação social."
+  ]
+ ],
+ "008-cap02-as-quatro-dimensoes-do-meio-ambiente": [
+  [
+   "Quais são as dimensões em que se divide o meio ambiente?",
+   "A doutrina fala em quatro dimensões: natural, artificial (espaço urbano construído), cultural e do trabalho. Todas têm apoio na Constituição, e o STF adota uma leitura ampla, que abrange as quatro."
+  ],
+  [
+   "O dono de um terreno é dono do equilíbrio ecológico que depende dele?",
+   "Não. O proprietário é dono do solo, mas o equilíbrio ecológico é um bem difuso, de uso comum do povo, que não pode ser apropriado nem vendido. Por isso a propriedade privada não permite degradar, e a obrigação de reparar segue o imóvel mesmo se ele for vendido."
+  ]
+ ],
+ "010-cap02-os-principios-do-direito-ambiental": [
+  [
+   "Qual é a diferença entre prevenção e precaução?",
+   "A prevenção se aplica quando o perigo é conhecido e comprovado cientificamente, e a lei impõe medidas para evitar o dano, como o licenciamento. A precaução se aplica quando há incerteza científica, mas indícios de risco de dano grave ou irreversível, e a falta de certeza não justifica a omissão."
+  ],
+  [
+   "O princípio do poluidor-pagador permite pagar para poluir?",
+   "Não. O princípio não legitima a poluição: ele apenas faz quem polui ou degrada arcar com os custos da prevenção e da reparação, internalizando o custo do dano. Cada caso depende dos fatos."
+  ]
+ ],
+ "011-cap02-jurisprudencia-chave-e-pontos-de-ate": [
+  [
+   "Quem constrói em área protegida e foi tolerado por muitos anos adquire o direito de permanecer?",
+   "Não. Pela Súmula 613 do STJ, não se admite o argumento do fato consumado. A lei pode, porém, criar regimes de transição e regularização, pois nesse caso o direito vem da norma e não da tolerância. Cada caso depende dos fatos."
+  ],
+  [
+   "O Estado responde quando deixa de fiscalizar e ocorre um dano ambiental?",
+   "O post explica que a responsabilidade do Estado por omissão de fiscalização é solidária, mas a execução é subsidiária. Primeiro se cobra o poluidor direto, e o Estado responde se aquele não puder reparar o dano."
+  ]
+ ],
+ "012-cap03-duas-competencias-dois-verbos-e-comp": [
+  [
+   "Qual a diferença entre competência legislativa e competência material em matéria ambiental?",
+   "A legislativa trata de legislar e está nos arts. 22 e 24 da Constituição, sendo privativa da União ou concorrente. A material, ou administrativa, trata de executar, fiscalizar, licenciar e proteger, e é comum à União, aos Estados, ao DF e aos Municípios (art. 23)."
+  ],
+  [
+   "Os Municípios podem legislar sobre meio ambiente?",
+   "Segundo o post, o Município não está no rol do art. 24, mas legisla sobre assuntos de interesse local e suplementa a legislação federal e a estadual no que couber (art. 30, I e II). Cada situação exige a análise do tema concreto."
+  ]
+ ],
+ "013-cap03-competencia-material-comum-art-23": [
+  [
+   "O que quer dizer competência comum em matéria ambiental?",
+   "Quer dizer que União, Estados, Distrito Federal e Municípios têm, ao mesmo tempo, o dever de agir para proteger o meio ambiente, combater a poluição e preservar florestas, fauna e flora, sem hierarquia entre si."
+  ],
+  [
+   "Qual o risco de todos os entes terem a mesma competência e como a lei tenta resolvê-lo?",
+   "O risco é a sobreposição, quando dois órgãos exigem licenças diferentes para a mesma obra, e o vazio, quando cada um acha que o problema é do outro. A Lei Complementar 140/2011 foi editada para enfrentar esses dois problemas."
+  ]
+ ],
+ "014-cap03-a-lei-complementar-140-2011": [
+  [
+   "Qual é o objetivo da Lei Complementar 140/2011?",
+   "Ela fixa normas para a cooperação entre União, Estados, Distrito Federal e Municípios nas ações administrativas de proteção do meio ambiente, decorrentes da competência comum prevista no art. 23 da Constituição. Entre seus objetivos estão harmonizar as ações e evitar a sobreposição de atuação entre os entes."
+  ],
+  [
+   "Quantos entes federativos licenciam um mesmo empreendimento?",
+   "A regra central do post é que cada empreendimento ou atividade é licenciado por um único ente federativo, conforme as atribuições definidas na própria lei complementar. Os critérios combinam a abrangência do impacto, a localização e a natureza da atividade."
+  ]
+ ],
+ "015-cap03-fiscalizacao-e-auto-de-infracao-art": [
+  [
+   "Qual órgão pode lavrar o auto de infração ambiental contra uma empresa licenciada?",
+   "Em regra, é o órgão responsável pelo licenciamento ou autorização da atividade que lavra o auto e instaura o processo administrativo. Os demais entes mantêm a competência comum de fiscalização, mas prevalece o auto do órgão licenciador."
+  ],
+  [
+   "Um Município pode multar uma empresa licenciada pelo Estado?",
+   "Ele pode agir diante do risco e exercer a fiscalização comum, mas o auto municipal não substitui o estadual. Se os dois forem lavrados pelo mesmo fato, prevalece o do órgão que licencia, e a multa não se cumula."
+  ]
+ ],
+ "018-cap04-por-que-estudar-tres-dimensoes-junta": [
+  [
+   "Quais são as dimensões do meio ambiente tratadas no post?",
+   "O post apresenta quatro dimensões: natural, artificial, cultural e do trabalho. O STF afirma que a defesa do meio ambiente, como princípio da ordem econômica, abrange todas elas."
+  ],
+  [
+   "Por que faz sentido estudar essas dimensões em conjunto?",
+   "Porque, embora os instrumentos mudem de uma dimensão para outra, a lógica é comum: o bem é de uso comum do povo, o dever de proteger é do Poder Público e da coletividade, e as esferas civil, administrativa e penal são independentes. Uma mesma ação civil pública pode, por exemplo, tratar de uma obra irregular, de um casarão tombado e da segurança de quem trabalha na obra."
+  ]
+ ],
+ "019-cap04-meio-ambiente-artificial": [
+  [
+   "O que é o meio ambiente artificial?",
+   "É o espaço urbano construído, como edificações, ruas, praças, equipamentos públicos e infraestrutura, incluindo parques e praças na medida em que integram a cidade. Sua base constitucional está na política urbana do art. 182."
+  ],
+  [
+   "O que é o plano diretor e quem deve ter um?",
+   "O plano diretor é a lei municipal que serve de instrumento básico da política de desenvolvimento e de expansão urbana, e deve ser revisto pelo menos a cada dez anos. O Estatuto da Cidade o torna obrigatório, por exemplo, para cidades com mais de vinte mil habitantes e para as de regiões metropolitanas."
+  ]
+ ],
+ "020-cap04-meio-ambiente-cultural": [
+  [
+   "O que é meio ambiente cultural?",
+   "É o conjunto de bens, materiais e imateriais, que expressam a identidade, a ação e a memória dos diferentes grupos formadores da sociedade brasileira, nos termos do art. 216 da Constituição. Inclui, por exemplo, formas de expressão, modos de criar, fazer e viver, edificações e sítios de valor histórico e paisagístico."
+  ],
+  [
+   "O patrimônio cultural se limita a prédios antigos e monumentos?",
+   "Não. O post explica que o patrimônio cultural também abrange o patrimônio imaterial, como saberes, celebrações e formas de expressão, e o patrimônio paisagístico, que une as dimensões natural e cultural."
+  ]
+ ],
+ "021-cap04-meio-ambiente-do-trabalho": [
+  [
+   "O que é o meio ambiente do trabalho?",
+   "É o local onde o trabalhador exerce suas atividades e o conjunto de condições físicas, químicas e psicológicas que afetam sua saúde e segurança. O foco está na saúde e na incolumidade do trabalhador, e não na proteção da natureza em si."
+  ],
+  [
+   "Quais são os deveres do empregador e do empregado quanto à segurança no trabalho?",
+   "A empresa deve, entre outros pontos, cumprir e fazer cumprir as normas de segurança e medicina do trabalho e instruir os empregados sobre como evitar acidentes e doenças ocupacionais. O empregado deve observar as normas e instruções, e a recusa injustificada em usar os equipamentos de proteção é ato faltoso."
+  ]
+ ],
+ "022-cap04-poluicao-sonora-e-poluicao-visual": [
+  [
+   "O que é poluição sonora e quais normas tratam dela?",
+   "É a emissão de ruído em níveis capazes de prejudicar a saúde, o sossego e a qualidade de vida. O post cita a Resolução CONAMA 1/1990, que remete às normas técnicas da ABNT para medição, e a Resolução CONAMA 2/1990, que instituiu o Programa Silêncio."
+  ],
+  [
+   "Quem pode legislar e fiscalizar o barulho em uma cidade?",
+   "A matéria é tipicamente de interesse local, então os Municípios legislam sobre horários, limites de som e funcionamento de estabelecimentos, sem contrariar normas federais e estaduais. A fiscalização é competência comum. A poluição sonora pode gerar, ainda, responsabilidade penal e civil, e cada caso depende dos fatos."
+  ]
+ ],
+ "023-cap04-jurisprudencia-e-temas-essenciais": [
+  [
+   "O empregador pode responder sem prova de culpa por acidentes em atividades de risco?",
+   "Segundo o quadro do post, o STF admite a responsabilidade objetiva do empregador em atividades de risco. O próprio texto adverte que o número do tema de repercussão geral não foi confirmado, então convém conferir o precedente atual."
+  ],
+  [
+   "Como se defendem em juízo os interesses coletivos ligados ao meio ambiente do trabalho e ao cultural?",
+   "Por instrumentos de tutela coletiva, que o post remete ao capítulo 15. A jurisprudência sobre dano moral coletivo em matéria cultural e laboral é vasta, mas varia por tribunal e por caso."
+  ]
+ ],
+ "024-cap05-a-politica-nacional-do-meio-ambiente": [
+  [
+   "O que é o SISNAMA?",
+   "É o Sistema Nacional do Meio Ambiente, formado pelos órgãos e entidades da União, dos Estados, do Distrito Federal, dos Territórios e dos Municípios, além das fundações instituídas pelo Poder Público, responsáveis pela proteção e melhoria da qualidade ambiental. Ele é o executor da Política Nacional do Meio Ambiente."
+  ],
+  [
+   "A Política Nacional do Meio Ambiente vale só para o governo?",
+   "Não. As diretrizes orientam a ação dos governos, mas as atividades empresariais, públicas ou privadas, também devem ser exercidas em consonância com elas. Assim, a lei vincula o Estado e o setor privado."
+  ]
+ ],
+ "025-cap05-competencias-do-conama-art-8o": [
+  [
+   "Quem compõe o CONAMA e que atos ele edita?",
+   "O CONAMA é composto por representantes dos entes federados, de órgãos setoriais, da sociedade civil, de entidades empresariais e de outros segmentos. Ele edita resoluções, moções, recomendações e outros atos."
+  ],
+  [
+   "Uma resolução do CONAMA pode contrariar a lei?",
+   "Não. As resoluções são atos infralegais, ou seja, normas regulamentares, e não podem inovar sobre a lei nem contrariá-la. O post lembra que a alteração ou supressão de espaços protegidos exige lei."
+  ]
+ ],
+ "026-cap05-os-instrumentos-da-pnma-art-9o": [
+  [
+   "O que são os instrumentos da Política Nacional do Meio Ambiente?",
+   "São os meios listados no art. 9º da Lei 6.938/1981 para executar a política, como padrões de qualidade, zoneamento, avaliação de impactos, licenciamento e penalidades. O post sugere agrupá-los em categorias, como comando e controle, planejamento, informação e econômico."
+  ],
+  [
+   "Como memorizar os instrumentos do art. 9º?",
+   "O post recomenda agrupá-los por categoria, por exemplo preventivos (avaliação de impactos e licenciamento), de informação e econômicos. Isso também ajuda a responder questões de classificação."
+  ]
+ ],
+ "027-cap05-licenciamento-publicidade-e-informac": [
+  [
+   "Quais atividades precisam de licenciamento ambiental prévio?",
+   "Conforme o art. 10 da Lei 6.938/1981, a construção, instalação, ampliação e funcionamento de estabelecimentos e atividades que utilizam recursos ambientais e são efetiva ou potencialmente poluidores, ou capazes de causar degradação ambiental. Os pedidos, as renovações e as concessões devem ser publicados."
+  ],
+  [
+   "Qualquer pessoa pode pedir informações ambientais a um órgão público?",
+   "Sim. Pela Lei 10.650/2003, qualquer indivíduo tem acesso, sem precisar provar interesse específico, mediante requerimento escrito em que assume a obrigação de não usar as informações para fins comerciais. A informação deve ser prestada em até trinta dias, ressalvados os sigilos protegidos por lei."
+  ]
+ ],
+ "028-cap05-cadastros-e-tcfa": [
+  [
+   "Quais são os dois cadastros do IBAMA previstos no art. 17 da Lei 6.938/1981?",
+   "Um é o Cadastro Técnico Federal de Atividades e Instrumentos de Defesa Ambiental, de quem presta serviços e consultoria ambiental ou comercializa equipamentos de controle. O outro é o Cadastro Técnico Federal de Atividades Potencialmente Poluidoras ou Utilizadoras de Recursos Ambientais, de quem exerce atividades potencialmente poluidoras ou lida com produtos perigosos ou da fauna, flora e pesca."
+  ],
+  [
+   "A TCFA autoriza a degradar ou quita um dano ambiental?",
+   "Não. A Taxa de Controle e Fiscalização Ambiental é uma taxa de poder de polícia do IBAMA, não é licença nem preço de autorização. Ela, assim como a taxa de licenciamento, não quita dano, e a multa tem caráter punitivo, com a reparação sendo outra obrigação."
+  ]
+ ],
+ "029-cap05-sancoes-administrativas-e-responsabi": [
+  [
+   "Quais penalidades o art. 14 da Lei 6.938 prevê para quem descumpre as medidas de preservação ou correção?",
+   "Prevê multa simples ou diária, perda ou restrição de incentivos fiscais, perda ou suspensão de linhas de financiamento em estabelecimentos oficiais de crédito e suspensão da atividade. Tudo isso sem prejuízo das penalidades previstas na legislação federal, estadual e municipal."
+  ],
+  [
+   "O poluidor precisa ter culpa para ser obrigado a reparar o dano?",
+   "Não. O § 1º do art. 14 prevê que o poluidor deve indenizar ou reparar os danos ao meio ambiente e a terceiros independentemente de culpa, o que se chama responsabilidade objetiva. O post indica que o STJ a qualifica como baseada na teoria do risco integral."
+  ]
+ ],
+ "030-cap05-leitura-de-conjunto-o-que-mudou-nos": [
+  [
+   "Que mudanças recentes o estudante deve ter em mente ao ler a Lei 6.938/1981?",
+   "O post destaca, entre outras, a inclusão do ICMBio no art. 6º, as alterações dos arts. 10 e 11 pela LC 140/2011, o art. 9º-A e a decisão do STF na ADPF 623 sobre a composição do CONAMA. Também cita normas de 2025 e 2026 que alteraram dispositivos da lei."
+  ],
+  [
+   "Como a multa federal se relaciona com a multa aplicada por outro ente?",
+   "Segundo o roteiro do post, a multa federal não é cobrada se já tiver sido aplicada por outro ente. Cada caso concreto depende dos fatos e da norma aplicável."
+  ]
+ ],
+ "038-cap07-comando-e-controle-instrumentos-econ": [
+  [
+   "Qual a diferença entre comando e controle e instrumentos econômicos?",
+   "O comando e controle proíbe, limita, exige licença e pune, como no licenciamento, no embargo e na multa. Os instrumentos econômicos alteram custos e benefícios das escolhas, como tributos, incentivos fiscais, pagamento por serviço e cotas negociáveis."
+  ],
+  [
+   "O pagamento por serviços ambientais dispensa quem recebe de cumprir a Reserva Legal ou a APP?",
+   "Não. A Lei 14.119/2021 diz que os pagamentos são complementares às normas de comando e controle, e os imóveis que os recebem devem cumprir a legislação ambiental. Os instrumentos econômicos complementam, e não substituem, os de comando e controle."
+  ]
+ ],
+ "039-cap07-a-base-constitucional-e-legal": [
+  [
+   "O que a reforma tributária (EC 132/2023) trouxe para o meio ambiente?",
+   "Segundo o post, foi a primeira reforma em que a defesa do meio ambiente apareceu de modo expresso como diretriz do sistema tributário e como finalidade do imposto seletivo. Ela também previu regime fiscal favorecido para biocombustíveis e hidrogênio de baixa emissão de carbono."
+  ],
+  [
+   "Quais são exemplos de instrumentos econômicos da Política Nacional do Meio Ambiente?",
+   "O post cita, no art. 9º da Lei 6.938/1981, incentivos à produção de equipamentos e tecnologia para melhorar a qualidade ambiental, e instrumentos como concessão florestal, servidão ambiental e seguro ambiental. Também menciona a perda de incentivos fiscais e de linhas de crédito oficiais como sanção administrativa."
+  ]
+ ],
+ "041-cap07-pagamento-por-servicos-ambientais-ps": [
+  [
+   "O que é o pagamento por serviços ambientais?",
+   "É uma transação voluntária em que um pagador transfere recursos financeiros ou outra forma de remuneração a um provedor, nas condições acertadas, pelos serviços ambientais prestados. O pagador pode ser o poder público, uma organização da sociedade civil ou um agente privado."
+  ],
+  [
+   "Qual a diferença entre serviços ecossistêmicos e serviços ambientais?",
+   "Serviços ecossistêmicos são os benefícios que a sociedade obtém dos ecossistemas, em quatro categorias: provisão, suporte, regulação e culturais. Serviços ambientais são as atividades, individuais ou coletivas, que mantêm, recuperam ou melhoram esses serviços ecossistêmicos."
+  ]
+ ],
+ "042-cap07-servidao-ambiental-cota-de-reserva-a": [
+  [
+   "O que é servidão ambiental?",
+   "É a limitação do uso de toda a propriedade rural ou de parte dela, feita pelo proprietário ou possuidor para preservar, conservar ou recuperar recursos ambientais. Ela pode ser onerosa ou gratuita, temporária ou perpétua, e deve ser registrada na matrícula do imóvel."
+  ],
+  [
+   "A servidão ambiental vale para APP e Reserva Legal?",
+   "Não se aplica à APP nem à Reserva Legal mínima exigida, porque esses espaços já são obrigação legal. Além disso, a restrição deve ser, no mínimo, a mesma que a lei impõe à Reserva Legal."
+  ]
+ ],
+ "043-cap07-fundos-ambientais-e-mercados-e-instr": [
+  [
+   "O que são fundos ambientais?",
+   "São fundos que reúnem recursos vinculados a finalidades ambientais. O post cita o Fundo Nacional do Meio Ambiente (Lei 7.797/1989), voltado ao uso racional e sustentável de recursos naturais, e o Fundo Clima (Lei 12.114/2009), voltado a projetos de mitigação e adaptação à mudança do clima."
+  ],
+  [
+   "O que é o Sistema Brasileiro de Comércio de Emissões?",
+   "É o mercado regulado de emissões de gases de efeito estufa instituído pela Lei 15.042/2024, com ativos como a Cota Brasileira de Emissões e o crédito de carbono. O post informa que a regulamentação segue em implantação e recomenda evitar afirmações sobre prazos concretos."
+  ]
+ ],
+ "044-cap07-compras-e-contratacoes-publicas-sust": [
+  [
+   "Como a Lei 14.133/2021 trata a sustentabilidade nas contratações públicas?",
+   "A lei inclui o desenvolvimento nacional sustentável entre seus princípios e como objetivo da licitação. Também prevê, por exemplo, a descrição de impactos ambientais no estudo técnico preliminar e a possibilidade de margem de preferência para bens reciclados, recicláveis ou biodegradáveis."
+  ],
+  [
+   "O que é compliance ambiental?",
+   "É o conjunto de políticas, processos e controles pelos quais a empresa identifica, cumpre e demonstra o cumprimento das obrigações ambientais e previne ilícitos. O post esclarece que não é uma obrigação genérica de uma lei específica, mas uma resposta a riscos como multa, embargo, ação civil pública e dano reputacional."
+  ]
+ ],
+ "045-cap07-esg-divulgacao-de-sustentabilidade-e": [
+  [
+   "ESG é um conceito jurídico?",
+   "Não. Segundo o post, ESG é um acrônimo de mercado, e não um instituto jurídico. O que é jurídico são as normas que o tornam obrigatório em certos setores, como as que valem para companhias abertas e instituições financeiras."
+  ],
+  [
+   "O que é greenwashing e que consequência ele pode ter?",
+   "É a declaração ambiental enganosa. O post afirma que ela pode caracterizar publicidade enganosa, infração à legislação do consumidor e fraude de informação ao mercado. Cada situação depende dos fatos."
+  ]
+ ],
+ "046-cap08-espacos-territoriais-especialmente-p": [
+  [
+   "O que são espaços territoriais especialmente protegidos?",
+   "São espaços que a Constituição manda o Poder Público definir em todas as unidades da Federação, como as unidades de conservação, as APPs, as Reservas Legais e as terras indígenas. A alteração e a supressão só podem ocorrer por lei."
+  ],
+  [
+   "APP e unidade de conservação dependem do mesmo tipo de ato de criação?",
+   "Não. A unidade de conservação é criada por ato do Poder Público, enquanto a APP decorre da lei pela localização, sem ato de criação. As proteções podem se sobrepor, e as regras mais protetivas se somam."
+  ]
+ ],
+ "047-cap08-os-dois-grupos-e-suas-categorias": [
+  [
+   "Qual a diferença entre unidades de conservação de proteção integral e de uso sustentável?",
+   "As de proteção integral têm por objetivo básico preservar a natureza, admitindo apenas o uso indireto dos recursos naturais, salvo exceções da lei. As de uso sustentável buscam compatibilizar a conservação da natureza com o uso sustentável de parte de seus recursos."
+  ],
+  [
+   "A RPPN e a Reserva de Fauna são unidades de proteção integral?",
+   "Não. Segundo o post, ambas estão no grupo de uso sustentável, apesar de o nome da Reserva de Fauna poder induzir ao erro. A RPPN é uma área privada, gravada com perpetuidade por termo de compromisso averbado no registro de imóveis."
+  ]
+ ],
+ "048-cap08-criacao-ampliacao-transformacao-redu": [
+  [
+   "Como se cria uma unidade de conservação?",
+   "Ela é criada por ato do Poder Público, isto é, por lei ou decreto, precedido de estudos técnicos e de consulta pública. A consulta não é obrigatória para a criação de Estação Ecológica ou Reserva Biológica."
+  ],
+  [
+   "Por que reduzir os limites de uma unidade de conservação exige lei?",
+   "O post traz a regra de bolso de que proteger mais admite o mesmo ato, mas proteger menos exige lei específica. A exigência decorre da Constituição, que permite alterar e suprimir esses espaços somente por meio de lei."
+  ]
+ ],
+ "050-cap08-compensacao-ambiental-art-36": [
+  [
+   "Quando o empreendedor precisa pagar a compensação ambiental do art. 36?",
+   "Quando o empreendimento causa significativo impacto ambiental, assim considerado pelo órgão ambiental competente com base em EIA/RIMA. Nesse caso, o empreendedor deve apoiar a implantação e a manutenção de unidade de conservação do Grupo de Proteção Integral."
+  ],
+  [
+   "A compensação ambiental é uma multa ou um tributo?",
+   "Não. O post explica que ela não é sanção nem tributo, mas uma compensação prévia por impacto não mitigável de empreendimento lícito, ligada ao princípio do poluidor-pagador. Sanção pressupõe ilícito."
+  ]
+ ],
+ "051-cap08-reserva-da-biosfera-e-populacoes-tra": [
+  [
+   "A Reserva da Biosfera é uma categoria de unidade de conservação?",
+   "Não. É um modelo internacional de gestão integrada, participativa e sustentável dos recursos naturais, formado por áreas-núcleo, zonas de amortecimento e zonas de transição. Pode abrigar unidades de conservação existentes, que mantêm o regime de suas categorias."
+  ],
+  [
+   "O zoneamento ambiental gera indenização ao proprietário?",
+   "Para a doutrina, o zoneamento é uma limitação administrativa, geral e gratuita, e em regra não gera indenização, ao contrário da desapropriação. Cada caso pode apresentar particularidades."
+  ]
+ ],
+ "052-cap09-o-codigo-florestal-em-perspectiva-am": [
+  [
+   "O que é o Código Florestal e o que ele protege?",
+   "É a Lei 12.651/2012, também chamada de Lei da Vegetação Nativa, que substituiu o Código de 1965. Seus pilares incluem a proteção da vegetação nativa, com as APPs e a Reserva Legal, a exploração florestal, o controle da origem dos produtos e a prevenção de incêndios."
+  ],
+  [
+   "Qual a diferença entre APP e Reserva Legal?",
+   "A APP é uma área protegida, coberta ou não por vegetação nativa, com funções como preservar recursos hídricos, paisagem e biodiversidade. A Reserva Legal fica no interior de uma propriedade ou posse rural e assegura o uso econômico sustentável dos recursos naturais, além de conservar processos ecológicos e a biodiversidade."
+  ]
+ ],
+ "053-cap09-app-legal-onde-fica-art-4o": [
+  [
+   "O que são áreas de preservação permanente (APPs) segundo o art. 4º?",
+   "São áreas, em zonas rurais ou urbanas, como as margens de cursos d'água, o entorno de lagos e de nascentes, encostas muito inclinadas, manguezais e topos de morros. O post as apresenta em uma tabela com a largura ou o critério mínimo de cada uma."
+  ],
+  [
+   "Qual a largura da faixa de APP ao longo de um rio?",
+   "Depende da largura do curso d'água: de 30 metros, para rios com menos de 10 metros de largura, até 500 metros, para os com mais de 600 metros. A faixa é medida a partir da borda da calha do leito regular."
+  ]
+ ],
+ "054-cap09-regime-da-app-arts-7o-a-9o-11-e-61-a": [
+  [
+   "Quem compra um imóvel com APP degradada herda a obrigação de recompor?",
+   "Sim, segundo o post, a obrigação de recompor a APP tem natureza real e segue o imóvel, ainda que o novo dono não tenha dado causa à supressão. A Súmula 623 do STJ consolida esse entendimento."
+  ],
+  [
+   "Em que hipóteses é possível intervir ou suprimir vegetação em APP?",
+   "Só nas hipóteses de utilidade pública, interesse social ou baixo impacto ambiental. No caso de nascentes, dunas e restingas, a supressão da vegetação protetora só pode ser autorizada por utilidade pública. O post também afirma que não há direito à regularização de intervenções futuras em desacordo com a lei."
+  ]
+ ],
+ "055-cap09-reserva-legal-arts-12-a-18": [
+  [
+   "Qual o percentual mínimo de Reserva Legal de um imóvel rural?",
+   "Depende da localização. Na Amazônia Legal são 80% em área de florestas, 35% em cerrado e 20% em campos gerais, e nas demais regiões do País são 20%."
+  ],
+  [
+   "Pode-se contar a APP conservada dentro da Reserva Legal?",
+   "O post dá o exemplo de uma fazenda em que a APP conservada poderá ser computada na Reserva Legal, desde que atendidas as condições do art. 15. Mesmo assim, a APP não deixa de ser APP, e cada caso depende dos fatos."
+  ]
+ ],
+ "057-cap09-app-em-area-urbana-tema-1-010-do-stj": [
+  [
+   "Em área urbana, vale a faixa de 15 metros da lei do parcelamento do solo ou a do Código Florestal?",
+   "No Tema 1.010, o STJ decidiu que, em áreas urbanas consolidadas, a extensão não edificável ao longo de cursos d'água deve respeitar o art. 4º do Código Florestal, e não a faixa de 15 metros. Depois, a Lei 14.285/2021 permitiu que lei municipal ou distrital defina faixas distintas, se cumpridas certas condições."
+  ],
+  [
+   "A Lei 14.285/2021 já foi validada pelo STF?",
+   "Segundo o post, a lei é questionada no STF em ação direta e não foi localizada decisão de mérito, de modo que o tema deve ser tratado como pendente. Na prática, órgãos ambientais e o Ministério Público exigem o cumprimento estrito das condições legais antes de reconhecer faixa menor."
+  ]
+ ],
+ "058-cap10-supressao-de-vegetacao-nativa-para-u": [
+  [
+   "O que é uso alternativo do solo?",
+   "É a substituição da vegetação nativa por outras coberturas, como agropecuária, indústria, mineração, energia, transporte ou assentamentos urbanos. O post lembra que nem toda supressão é lícita e que o Código Florestal impõe condições."
+  ],
+  [
+   "O que é preciso para suprimir vegetação nativa legalmente?",
+   "Segundo o post, a supressão depende do cadastramento do imóvel no CAR e de prévia autorização do órgão estadual competente do SISNAMA. Se houver espécie ameaçada de extinção ou migratória, dependem também de medidas compensatórias e mitigadoras, e cada caso depende dos fatos."
+  ]
+ ],
+ "059-cap10-cadastro-ambiental-rural-car-arts-29": [
+  [
+   "O que é o Cadastro Ambiental Rural e quem precisa fazê-lo?",
+   "O CAR é um registro público eletrônico de âmbito nacional, obrigatório para todos os imóveis rurais. Ele integra as informações ambientais das propriedades e posses rurais para controle, monitoramento, planejamento e combate ao desmatamento."
+  ],
+  [
+   "A inscrição no CAR comprova que a pessoa é dona da terra?",
+   "Não. O § 2º do art. 29 diz que o cadastramento não é título para reconhecimento do direito de propriedade ou posse. O post também lembra que o CAR é condição para benefícios, como o crédito agrícola e a adesão ao PRA."
+  ]
+ ],
+ "060-cap10-programa-de-regularizacao-ambiental": [
+  [
+   "O que é o Programa de Regularização Ambiental (PRA)?",
+   "É o programa que União, Estados e DF devem implantar para adequar posses e propriedades rurais ao Código Florestal. A adesão exige inscrição no CAR e é seguida da assinatura de um termo de compromisso."
+  ],
+  [
+   "Quais são os efeitos de assinar o termo de compromisso do PRA?",
+   "Segundo o post, durante o cumprimento do termo o proprietário não pode ser autuado por certas infrações cometidas antes de 22/07/2008, e as sanções ficam suspensas. Cumpridas as obrigações, as multas são consideradas convertidas em serviços de preservação, melhoria e recuperação ambiental, e o termo também suspende a punibilidade de alguns crimes."
+  ]
+ ],
+ "061-cap10-regime-de-transicao-reserva-legal-e": [
+  [
+   "Quem tinha Reserva Legal menor que a exigida em 2008 precisa aderir ao PRA para se regularizar?",
+   "Não necessariamente. Quem detinha, em 22 de julho de 2008, Reserva Legal inferior ao percentual do art. 12 pode se regularizar sem adesão ao PRA, por recomposição, regeneração natural ou compensação, isoladas ou em conjunto. A obrigação é de natureza real e passa ao sucessor do imóvel."
+  ],
+  [
+   "Como funciona a regra para pequenos imóveis rurais?",
+   "Nos imóveis de até 4 módulos fiscais que, em 22/07/2008, tinham menos vegetação nativa que o percentual do art. 12, a Reserva Legal é constituída com a área de vegetação nativa existente naquela data, vedadas novas conversões para uso alternativo do solo. Cada caso depende dos fatos."
+  ]
+ ],
+ "062-cap10-cota-de-reserva-ambiental-cra-arts-4": [
+  [
+   "O que é a Cota de Reserva Ambiental (CRA)?",
+   "É um título nominativo representativo de área com vegetação nativa, existente ou em recuperação, como a área sob servidão ambiental ou a protegida como RPPN. Ela expressa, no Código Florestal, o princípio do protetor-recebedor: quem mantém vegetação além do dever legal recebe um título negociável."
+  ],
+  [
+   "Para que serve a CRA e quanto ela representa?",
+   "Ela só compensa Reserva Legal de imóvel rural no mesmo bioma da área vinculada ao título. Cada CRA corresponde a 1 hectare de vegetação nativa ou de área de recomposição com espécies nativas."
+  ]
+ ],
+ "063-cap10-florestas-publicas-gestao-e-concessa": [
+  [
+   "De que formas as florestas públicas podem ser geridas para produção sustentável?",
+   "O art. 4º prevê três formas: a criação e gestão direta de florestas nacionais, estaduais e municipais, a destinação às comunidades locais e a concessão florestal."
+  ],
+  [
+   "O que o STF decidiu sobre concessão florestal em territórios de povos tradicionais?",
+   "Na ADI 7.394, o STF deu interpretação conforme à Constituição a artigos da Lei 11.284/2006 e entendeu que a concessão florestal não pode incidir sobre territórios ocupados por povos indígenas, quilombolas e comunidades tradicionais."
+  ]
+ ],
+ "064-cap10-biomas-e-leis-especificas": [
+  [
+   "Quais biomas a Constituição declara patrimônio nacional?",
+   "O art. 225, § 4º, indica a Floresta Amazônica brasileira, a Mata Atlântica, a Serra do Mar, o Pantanal Mato-Grossense e a Zona Costeira. Cerrado e Caatinga não constam desse rol."
+  ],
+  [
+   "Como a lei protege a Mata Atlântica?",
+   "A Lei 11.428/2006 protege os remanescentes de vegetação nativa em escada, conforme o estágio de regeneração. Quanto mais avançado o estágio, mais restritas são as hipóteses de supressão."
+  ]
+ ],
+ "066-cap11-onde-este-capitulo-se-encaixa": [
+  [
+   "De quem são as águas no Brasil: da União, dos Estados ou do dono do terreno?",
+   "A Constituição divide o domínio das águas apenas entre União e Estados, incluído o Distrito Federal. Em regra, rio que nasce e morre no mesmo Estado é estadual, e o que cruza a divisa ou serve de fronteira é federal; não há águas municipais nem particulares."
+  ],
+  [
+   "A outorga de uso da água substitui a licença ambiental de uma obra hídrica?",
+   "Não. A outorga é um ato distinto da licença ambiental, e ambos podem ser exigidos para a mesma obra, como uma barragem, uma captação ou uma estação de tratamento."
+  ]
+ ],
+ "067-cap11-politica-nacional-de-recursos-hidric": [
+  [
+   "O consumo humano sempre tem prioridade no uso da água?",
+   "Não. Pela Lei 9.433/1997, o consumo humano e a dessedentação de animais são prioritários apenas em situações de escassez. Em condições normais vale o uso múltiplo das águas, sem hierarquia fixa entre os usos."
+  ],
+  [
+   "Quais são os instrumentos da Política Nacional de Recursos Hídricos?",
+   "São seis: os Planos de Recursos Hídricos, o enquadramento dos corpos de água em classes, a outorga dos direitos de uso, a cobrança pelo uso, a compensação a municípios e o Sistema de Informações sobre Recursos Hídricos. O enquadramento fixa a qualidade que se pretende manter ou alcançar, conforme o uso preponderante."
+  ]
+ ],
+ "069-cap11-cobranca-pelo-uso-da-agua-e-o-sistem": [
+  [
+   "A cobrança pelo uso da água é um tributo?",
+   "Não. O post explica que se trata de preço público pelo uso de bem público, fixado com a participação dos comitês de bacia, e fundamentado no princípio do usuário-pagador. Ela é diferente da tarifa paga ao prestador do serviço de saneamento."
+  ],
+  [
+   "Para que servem os valores arrecadados com a cobrança pelo uso da água?",
+   "Eles são aplicados prioritariamente na bacia hidrográfica em que foram gerados, no financiamento de estudos, programas, projetos e obras previstos nos planos. Também podem custear a administração dos órgãos do sistema, dentro do limite de 7,5% do total arrecadado."
+  ]
+ ],
+ "070-cap11-saneamento-basico-lei-11-445-2007-re": [
+  [
+   "O que é saneamento básico segundo a Lei 11.445/2007?",
+   "É o conjunto de serviços públicos, infraestruturas e instalações de abastecimento de água potável, esgotamento sanitário, limpeza urbana e manejo de resíduos sólidos, e drenagem e manejo das águas pluviais urbanas. O Novo Marco Legal, a Lei 14.026/2020, reescreveu grande parte da lei."
+  ],
+  [
+   "Quem é o titular dos serviços de saneamento?",
+   "Os Municípios e o Distrito Federal exercem a titularidade quando há interesse local, e o Estado atua em conjunto com os Municípios que compartilham as mesmas instalações operacionais. A União fixa as diretrizes nacionais."
+  ]
+ ],
+ "072-cap12-onde-este-capitulo-se-encaixa-e-polu": [
+  [
+   "O que a lei considera poluição?",
+   "A Lei da Política Nacional do Meio Ambiente define poluição como a degradação da qualidade ambiental resultante de atividades que, direta ou indiretamente, prejudiquem a saúde, a segurança e o bem-estar da população, afetem a biota, as condições estéticas ou sanitárias ou lancem matéria ou energia em desacordo com os padrões. Isso inclui ruído, calor e radiação."
+  ],
+  [
+   "Poluir é crime mesmo que não se ultrapasse um padrão numérico?",
+   "A poluição, no conceito legal, não depende de superar um padrão numérico. O crime do art. 54 da Lei 9.605/1998 exige poluição em níveis que resultem ou possam resultar em dano à saúde humana, ou que provoquem mortandade de animais ou destruição significativa da flora. Cada caso depende dos fatos."
+  ]
+ ],
+ "073-cap12-poluicao-das-aguas-do-ar-e-sonora": [
+  [
+   "Lançar esgoto ou efluentes em um rio exige autorização?",
+   "Sim, o lançamento de esgotos e efluentes em corpo de água para diluição depende de outorga. O lançamento fora dos padrões pode gerar respostas administrativa, civil e penal."
+  ],
+  [
+   "Barulho de bar ou de igreja é crime ambiental?",
+   "Não automaticamente. O ruído é poluição, e a resposta jurídica pode ser cível, contravencional ou penal. Só será crime do art. 54 quando provados, com laudo ou medição, níveis capazes de causar dano à saúde, e cada caso depende dos fatos."
+  ]
+ ],
+ "074-cap12-residuos-solidos-lei-12-305-2010": [
+  [
+   "O que é logística reversa?",
+   "É um instrumento caracterizado por ações, procedimentos e meios que viabilizam a coleta e a restituição dos resíduos sólidos ao setor empresarial, para reaproveitamento em seu ciclo ou em outros ciclos produtivos, ou outra destinação final ambientalmente adequada."
+  ],
+  [
+   "Qual é a ordem de prioridade na gestão de resíduos sólidos?",
+   "A ordem prevista no art. 9º é: não geração, redução, reutilização, reciclagem, tratamento dos resíduos sólidos e disposição final ambientalmente adequada dos rejeitos."
+  ]
+ ],
+ "075-cap12-produtos-e-rejeitos-perigosos-o-crim": [
+  [
+   "O que o art. 56 da Lei 9.605/1998 pune?",
+   "Pune quem produz, processa, embala, importa, exporta, comercializa, transporta, armazena ou usa produto ou substância tóxica, perigosa ou nociva em desacordo com as exigências legais ou regulamentares. A pena é de reclusão de um a quatro anos e multa, com previsão também de modalidade culposa."
+  ],
+  [
+   "O que significa dizer que esse crime é de perigo abstrato e de norma penal em branco?",
+   "Perigo abstrato quer dizer que a lei presume o risco do descumprimento das exigências. Norma penal em branco significa que o complemento do crime está em leis e regulamentos, como a legislação de produtos químicos e de transporte de cargas perigosas."
+  ]
+ ],
+ "077-cap12-oleo-substancias-nocivas-e-perigosas": [
+  [
+   "O que a Lei 9.966/2000 regula?",
+   "Ela estabelece os princípios básicos para a movimentação de óleo e outras substâncias nocivas ou perigosas em portos organizados, instalações portuárias, plataformas e navios em águas sob jurisdição nacional. Aplica-se também a navios estrangeiros em águas nacionais."
+  ],
+  [
+   "É permitido despejar óleo no mar em águas brasileiras?",
+   "Em regra, não: é proibida a descarga de óleo, misturas oleosas e lixo em águas sob jurisdição nacional, exceto nas situações permitidas pela convenção Marpol 73/78 e com procedimentos aprovados pelo órgão ambiental. A lei veda qualquer tipo de plástico, e as infrações são punidas conforme a Lei 9.605/1998."
+  ]
+ ],
+ "078-cap12-mineracao-garimpo-e-usurpacao": [
+  [
+   "O dono do terreno pode explorar os minerais do subsolo?",
+   "Não. Os recursos minerais, inclusive os do subsolo, são bens da União, e o proprietário do solo não é dono do subsolo mineral. A lavra depende de título, como concessão, autorização ou permissão de lavra garimpeira, conforme o regime."
+  ],
+  [
+   "Qual a diferença entre lavra sem autorização e usurpação de bens da União?",
+   "O post explica que as duas condutas se distinguem pelo bem jurídico protegido: a lavra sem título protege o meio ambiente e a usurpação protege o patrimônio da União. Quando a mesma conduta atinge os dois bens, as duas figuras podem concorrer."
+  ]
+ ],
+ "079-cap12-barragens-lei-12-334-2010": [
+  [
+   "A construção de barragens de mineração pelo método a montante é permitida?",
+   "Não. O art. 2º-A proíbe a construção ou o alteamento de barragem de mineração pelo método a montante. A lei foi profundamente reformada pela Lei 14.066/2020, editada depois dos rompimentos de Mariana e Brumadinho."
+  ],
+  [
+   "Quem fiscaliza a segurança das barragens no Brasil?",
+   "Depende do objeto da barragem. Pode ser a entidade que outorga o uso da água, a que autoriza o uso do potencial hidráulico, a que regula a mineração, o órgão licenciador ou o órgão de energia nuclear. Por isso a ANM fiscaliza apenas as barragens de mineração."
+  ]
+ ],
+ "080-cap13-onde-este-capitulo-se-encaixa-e-base": [
+  [
+   "Quais temas o capítulo sobre patrimônio genético, biossegurança e fauna reúne?",
+   "Reúne o patrimônio genético e o conhecimento tradicional associado (Lei 13.123/2015), a biossegurança e os organismos geneticamente modificados (Lei 11.105/2005) e a fauna. Os dois primeiros regulam o acesso e o uso de material biológico, e o terceiro protege contra captura, comércio e crueldade."
+  ],
+  [
+   "O que a Constituição determina quanto à fauna?",
+   "O art. 225, § 1º, VII, manda proteger a fauna e a flora, vedadas as práticas que coloquem em risco sua função ecológica, provoquem a extinção de espécies ou submetam os animais a crueldade. O § 7º, acrescido pela EC 96/2017, trata de práticas desportivas para fins dessa vedação."
+  ]
+ ],
+ "081-cap13-patrimonio-genetico-e-conhecimento-t": [
+  [
+   "O que é patrimônio genético e conhecimento tradicional associado?",
+   "Patrimônio genético é a informação de origem genética de espécies vegetais, animais, microbianas ou de outra natureza. Conhecimento tradicional associado é a informação ou prática de população indígena, comunidade tradicional ou agricultor tradicional sobre as propriedades ou usos do patrimônio genético."
+  ],
+  [
+   "Pode-se acessar o patrimônio genético livremente para pesquisa?",
+   "Não. O acesso para pesquisa ou desenvolvimento tecnológico e a exploração econômica do produto só ocorrem mediante cadastro, autorização ou notificação, com fiscalização, restrições de uso e repartição de benefícios. A lei não se aplica ao patrimônio genético humano."
+  ]
+ ],
+ "082-cap13-biosseguranca-e-ogm-lei-11-105-2005": [
+  [
+   "O que a Lei de Biossegurança regula?",
+   "Ela estabelece normas de segurança e mecanismos de fiscalização sobre atividades com organismos geneticamente modificados (OGM) e seus derivados, como cultivo, produção, transporte, pesquisa, comercialização e descarte. Suas diretrizes incluem o estímulo ao avanço científico, a proteção da vida e da saúde e a observância do princípio da precaução."
+  ],
+  [
+   "Qual é o papel da CTNBio?",
+   "É uma instância colegiada multidisciplinar, consultiva e deliberativa, que dá apoio técnico e analisa o risco caso a caso. Sua decisão técnica vincula os demais órgãos quanto à biossegurança do OGM, e ela decide sobre a necessidade de licenciamento ambiental."
+  ]
+ ],
+ "083-cap13-fauna-regime-constitucional-e-lei-5": [
+  [
+   "A fauna silvestre pertence a quem?",
+   "Pela Lei 5.197/1967, os animais silvestres são propriedade do Estado. O post esclarece que a fauna não consta do rol de bens da União e é um bem difuso, de uso comum do povo, sob a gestão do Estado."
+  ],
+  [
+   "Pode-se comercializar animais silvestres?",
+   "Em regra, não. A lei proíbe o comércio de espécimes da fauna silvestre e de produtos que impliquem sua caça, perseguição, destruição ou apanha, com exceção dos espécimes oriundos de criadouros autorizados."
+  ]
+ ],
+ "084-cap13-tutela-penal-da-fauna-na-lei-9-605-1": [
+  [
+   "O que mudou no crime do art. 29 da Lei 9.605/1998 com a lei de dezembro de 2026?",
+   "Segundo o post, a pena passou a ser de reclusão de dois a cinco anos e multa, antes de detenção de seis meses a um ano e multa. A mudança retira o crime do rol das infrações de menor potencial ofensivo."
+  ],
+  [
+   "A nova pena vale para fatos ocorridos antes da nova lei?",
+   "O post informa que fatos praticados antes de 16/12/2026 continuam regidos pela redação anterior quando a nova for mais grave. A aplicação concreta depende dos fatos de cada caso."
+  ]
+ ],
+ "085-cap13-crueldade-e-cultura-competencia": [
+  [
+   "Práticas como a vaquejada são permitidas?",
+   "O STF considerou inconstitucional uma lei estadual que regulamentava a vaquejada, por entender que havia crueldade. Em resposta, a EC 96/2017 passou a não considerar cruéis as práticas desportivas com animais que sejam manifestações culturais registradas como patrimônio imaterial, desde que regulamentadas por lei específica que assegure o bem-estar dos animais."
+  ],
+  [
+   "Quem julga os crimes contra a fauna: a Justiça estadual ou a federal?",
+   "Em regra, a Justiça estadual, pois a fauna não é bem da União. A competência federal exige lesão a bem, serviço ou interesse da União, como crime em unidade de conservação federal, ou caráter transnacional do crime. O post ressalta que há divergência entre os critérios, então convém conferir o precedente atual."
+  ]
+ ],
+ "086-cap14-onde-este-capitulo-se-encaixa-e-terr": [
+  [
+   "O que significa dizer que os direitos indígenas sobre as terras são originários?",
+   "Significa que a posse indígena é anterior à formação do Estado, de modo que o ato de demarcação declara o direito, e não o constitui. Por isso a terra indígena já existe e a demarcação apenas a revela, diferentemente de uma unidade de conservação, que nasce do decreto."
+  ],
+  [
+   "Quais terras são consideradas tradicionalmente ocupadas pelos indígenas?",
+   "A Constituição inclui as habitadas em caráter permanente, as usadas para atividades produtivas, as imprescindíveis à preservação dos recursos ambientais necessários ao bem-estar e as necessárias à reprodução física e cultural. São bens da União, com usufruto exclusivo dos povos indígenas sobre as riquezas do solo, dos rios e dos lagos."
+  ]
+ ],
+ "088-cap14-terras-quilombolas": [
+  [
+   "Como é definida uma comunidade remanescente de quilombo?",
+   "Pelo Decreto 4.887/2003, são grupos étnico-raciais definidos por autoatribuição, com trajetória histórica própria e relações territoriais específicas. A caracterização é atestada pela autodefinição da própria comunidade, em harmonia com a Convenção 169 da OIT."
+  ],
+  [
+   "Quem cuida da titulação das terras quilombolas e o decreto é constitucional?",
+   "A identificação, o reconhecimento, a delimitação, a demarcação e a titulação competem ao INCRA, sem prejuízo da competência concorrente de Estados, DF e Municípios. O STF julgou a ADI 3239 em 2018 e considerou o decreto constitucional, por maioria."
+  ]
+ ],
+ "089-cap14-povos-e-comunidades-tradicionais-e-a": [
+  [
+   "Quem são os povos e comunidades tradicionais?",
+   "São grupos culturalmente diferenciados que se reconhecem como tais, têm formas próprias de organização social e usam territórios e recursos naturais como condição de sua reprodução cultural, social, religiosa, ancestral e econômica. O post cita seringueiros, ribeirinhos, quebradeiras de coco babaçu e comunidades de terreiro, entre outros."
+  ],
+  [
+   "O que a Convenção 169 da OIT prevê sobre consulta?",
+   "O art. 6º prevê consulta prévia, livre e informada: os governos devem consultar os povos interessados, por meio de suas instituições representativas, sempre que forem previstas medidas legislativas ou administrativas que os afetem. A autoidentificação é o critério fundamental para definir os grupos protegidos."
+  ]
+ ],
+ "090-cap14-justica-ambiental-racismo-ambiental": [
+  [
+   "O que é justiça ambiental?",
+   "É o conceito segundo o qual nenhum grupo social, étnico, racial ou de classe deve suportar parcela desproporcional das consequências ambientais negativas de operações econômicas ou decisões políticas. Tem uma dimensão distributiva, sobre quem suporta danos e quem recebe benefícios, e uma participativa, sobre quem decide."
+  ],
+  [
+   "Racismo ambiental é um crime previsto em lei?",
+   "Não. O post explica que a expressão não é tipo penal nem categoria legal autônoma. Ela funciona como critério de análise e é invocada em ações civis públicas e em decisões sobre reparação."
+  ]
+ ],
+ "091-cap14-refugiados-climaticos-e-deslocados-a": [
+  [
+   "Existe o status jurídico de refugiado climático?",
+   "Não. A expressão é usada pela imprensa e pela doutrina, mas não é categoria jurídica reconhecida no regime internacional do refúgio, que exige perseguição por motivos como raça, religião ou opiniões políticas. No Brasil, a proteção possível se dá por acolhida humanitária e visto temporário."
+  ],
+  [
+   "O que são deslocados ambientais?",
+   "São pessoas que deixam seu lugar de residência por degradação ou desastre ambiental, como secas, enchentes, elevação do nível do mar e tempestades. Os deslocados internos têm proteção na legislação de proteção e defesa civil e no direito à moradia."
+  ]
+ ],
+ "092-cap15-onde-este-capitulo-se-encaixa-e-resp": [
+  [
+   "O mesmo dano ambiental pode gerar reparação civil, multa e pena criminal ao mesmo tempo?",
+   "Sim. O post explica que vale a independência das esferas: o mesmo fato pode gerar reparação civil, sanção administrativa e pena, sem bis in idem, porque os fundamentos, as finalidades e os sujeitos são distintos."
+  ],
+  [
+   "Quem pode ser considerado poluidor indireto?",
+   "É quem contribui para o dano sem executá-lo, como quem financia, quem se beneficia economicamente ou quem tem o dever de impedir e se omite. O alcance de cada categoria é objeto de decisões casuísticas, então cada caso depende dos fatos."
+  ]
+ ],
+ "093-cap15-natureza-propter-rem-e-o-adquirente": [
+  [
+   "Quem compra um imóvel com degradação ambiental pode ser cobrado pela recuperação?",
+   "Segundo o post, sim: pela Súmula 623 do STJ as obrigações ambientais são propter rem, e o adquirente responde pela degradação anterior à compra, mesmo sem tê-la causado. O alienante também continua responsável, e o credor pode escolher de quem cobrar."
+  ],
+  [
+   "A multa administrativa ambiental passa para quem compra o imóvel?",
+   "Não. De acordo com o post, a multa administrativa tem natureza punitiva e personalíssima, não é propter rem e não se transmite ao adquirente. Cada caso depende dos fatos."
+  ]
+ ],
+ "094-cap15-cumulacao-de-pedidos-dano-interino-e": [
+  [
+   "Em dano ambiental, é possível ser condenado a reparar e também a indenizar?",
+   "Sim. Pela Súmula 629 do STJ, é admitida a condenação à obrigação de fazer ou de não fazer cumulada com a de indenizar. A lógica é a reparação integral, que prioriza a recomposição do ambiente e usa a indenização em dinheiro, por exemplo, para o dano do período entre a lesão e a recuperação."
+  ],
+  [
+   "Uma ocupação antiga ou uma licença irregular podem tornar a degradação um direito adquirido?",
+   "Não. A Súmula 613 do STJ não admite a teoria do fato consumado em matéria ambiental, e a ocupação antiga, a licença irregular e a tolerância administrativa não convertem a degradação em direito adquirido. Cada caso depende dos fatos."
+  ]
+ ],
+ "095-cap15-onus-da-prova-e-o-estado-omisso": [
+  [
+   "O que diz a Súmula 618 do STJ?",
+   "Ela estabelece que a inversão do ônus da prova se aplica às ações de degradação ambiental, com base no princípio da precaução e na hipossuficiência técnica do autor coletivo. A inversão deve ser decidida de forma fundamentada, em regra no saneamento, e não retira do autor o dever de demonstrar os fatos mínimos da sua pretensão."
+  ],
+  [
+   "O Estado responde por dano ambiental quando deixa de fiscalizar?",
+   "Pela Súmula 652 do STJ, a responsabilidade da Administração por omissão no dever de fiscalização é solidária, mas de execução subsidiária: o credor deve se voltar primeiro contra o degradador direto. Quem paga tem direito de regresso contra ele, e cada caso depende dos fatos."
+  ]
+ ],
+ "096-cap15-prescricao-reparacao-punicao": [
+  [
+   "A reparação civil de dano ambiental prescreve?",
+   "Não. O STF fixou, no Tema 999, a tese de que é imprescritível a pretensão de reparação civil de dano ambiental. O post lembra que isso não alcança pretensões individuais patrimoniais, como a de um vizinho que pede indenização por prejuízo próprio."
+  ],
+  [
+   "A multa ambiental também é imprescritível?",
+   "Não. A pretensão punitiva administrativa prescreve em cinco anos, e a execução da multa também em cinco anos, contados do fim do processo administrativo. Mesmo prescrita a multa, a obrigação de reparar o dano continua."
+  ]
+ ],
+ "099-cap16-onde-este-capitulo-se-encaixa-e-infr": [
+  [
+   "As esferas civil, administrativa e penal dependem umas das outras?",
+   "Não, são independentes. O post explica que a absolvição criminal por falta de dolo não impede a multa administrativa, e que pagar a multa não dispensa a recuperação da área."
+  ],
+  [
+   "Qual a diferença entre a responsabilidade civil e a administrativa ambiental?",
+   "Segundo o post, a responsabilidade civil é objetiva, enquanto a administrativa, para o STJ, é subjetiva. A sanção administrativa é aplicada pelo órgão ambiental, sem necessidade de processo judicial."
+  ]
+ ],
+ "100-cap16-as-sancoes-do-art-72-da-lei-9-605-19": [
+  [
+   "O que a autoridade considera ao escolher a sanção administrativa ambiental?",
+   "Considera a gravidade do fato, com seus motivos e consequências para a saúde pública e o meio ambiente, os antecedentes do infrator quanto ao cumprimento da legislação e, no caso de multa, a sua situação econômica."
+  ],
+  [
+   "A advertência precisa vir antes da multa?",
+   "Não. O post explica que a advertência não é pré-requisito e que a jurisprudência do STJ, no Tema 1.159, dispensa advertência prévia. O art. 72 também permite aplicar várias sanções ao mesmo tempo quando há mais de uma infração."
+  ]
+ ],
+ "101-cap16-processo-administrativo-ambiental": [
+  [
+   "Quais são os prazos do processo administrativo por infração ambiental?",
+   "Pelo art. 71 da Lei 9.605/1998, são de 20 dias para a defesa, 30 dias para o julgamento do auto, 20 dias para o recurso e 5 dias para o pagamento da multa. O post resume em 20-30-20-5 e alerta para a troca frequente entre o prazo de defesa e o de julgamento."
+  ],
+  [
+   "Como funciona o processo no plano federal?",
+   "O post descreve etapas como o auto de infração, a defesa, a instrução, as alegações finais, o julgamento e, depois, o pagamento ou o recurso. Em regra, o recurso não tem efeito suspensivo, salvo quanto à multa, e a multa não paga é inscrita para cobrança."
+  ]
+ ],
+ "102-cap16-prescricao-tres-prazos-que-nao-se-co": [
+  [
+   "Quais são os prazos de prescrição na esfera administrativa ambiental?",
+   "A punitiva é de cinco anos, a intercorrente é de três anos de processo paralisado pendente de julgamento ou despacho, e a executória, para cobrar a multa, é de cinco anos contados do término do processo administrativo."
+  ],
+  [
+   "Se a infração também for crime, qual prazo de prescrição vale?",
+   "Segundo o art. 21, § 3º do decreto citado no post, a prescrição da ação administrativa segue o prazo previsto na lei penal. Além disso, a prescrição da punição não elimina o dever de reparar o dano."
+  ]
+ ],
+ "103-cap16-natureza-subjetiva-da-responsabilida": [
+  [
+   "O que o STJ decidiu sobre a responsabilidade administrativa ambiental?",
+   "Nos EREsp 1.318.051/RJ, a Primeira Seção consolidou que ela é subjetiva: a Administração precisa demonstrar que o autuado praticou a conduta e que há nexo causal com o dano. No caso concreto, anulou-se o auto de infração contra a empresa dona do óleo diesel derramado, por falta de prova de sua participação direta no acidente."
+  ],
+  [
+   "A multa ambiental pode ser cobrada de quem não a cometeu?",
+   "Segundo o post, não: a obrigação de reparar o dano pode ser propter rem, mas a sanção é pessoal. A doutrina ambientalista critica a mudança, mas nas provas e nos tribunais prevalece a posição do STJ."
+  ]
+ ],
+ "104-cap16-no-distrito-federal": [
+  [
+   "Por que o Distrito Federal merece atenção especial na execução de multas ambientais?",
+   "Segundo o post, em concursos do Distrito Federal a organização judiciária local pode afetar a execução das multas ambientais. Por isso vale conhecer essa particularidade na preparação."
+  ],
+  [
+   "Esse ponto interessa só a quem estuda para concursos do DF?",
+   "O post o apresenta como relevante em concursos do Distrito Federal, no contexto da preparação. O texto é breve e não detalha como a organização judiciária local atua, então convém consultar a norma local."
+  ]
+ ],
+ "105-cap17-onde-este-capitulo-se-encaixa-e-conc": [
+  [
+   "O diretor de uma empresa responde sempre pelo crime ambiental da empresa?",
+   "Não. O dirigente só responde pela omissão se tinha cargo de gestão ou controle, sabia da conduta criminosa e podia concretamente impedi-la. Sem prova de conhecimento, não se pune, pois a lei não autoriza responsabilidade objetiva do dirigente."
+  ],
+  [
+   "Quando a pessoa jurídica pode ser responsabilizada penalmente?",
+   "Quando a infração é cometida por decisão de seu representante legal ou contratual, ou de seu órgão colegiado, e no interesse ou benefício da entidade. Isso não exclui a responsabilidade das pessoas físicas autoras, coautoras ou partícipes do mesmo fato."
+  ]
+ ],
+ "106-cap17-aplicacao-da-pena-arts-6o-a-20": [
+  [
+   "Que critérios o juiz usa para fixar a pena em crime ambiental?",
+   "A autoridade observa a gravidade do fato, com seus motivos e consequências para a saúde pública e o meio ambiente, os antecedentes do infrator quanto ao cumprimento da legislação ambiental e, no caso de multa, a situação econômica do infrator."
+  ],
+  [
+   "Quando a pena de prisão pode ser substituída por penas restritivas de direitos?",
+   "Quando o crime é culposo ou a pena privativa de liberdade aplicada é inferior a quatro anos, e desde que culpabilidade, antecedentes, conduta social, personalidade, motivos e circunstâncias indiquem que a substituição é suficiente. A análise depende dos fatos de cada caso."
+  ]
+ ],
+ "107-cap17-penas-da-pessoa-juridica-arts-21-a-2": [
+  [
+   "Que penas uma empresa pode receber por crime ambiental?",
+   "Podem ser aplicadas, isolada, cumulativa ou alternativamente, multa, penas restritivas de direitos e prestação de serviços à comunidade. As restritivas incluem suspensão de atividades, interdição temporária e proibição de contratar com o Poder Público."
+  ],
+  [
+   "O que é a liquidação forçada da pessoa jurídica?",
+   "É a pena aplicável à pessoa jurídica constituída ou utilizada, preponderantemente, para permitir, facilitar ou ocultar a prática de crime ambiental. Seu patrimônio é considerado instrumento do crime e é perdido em favor do Fundo Penitenciário Nacional."
+  ]
+ ],
+ "109-cap17-ordenamento-urbano-patrimonio-cultur": [
+  [
+   "Pichar um prédio ou monumento é crime ambiental?",
+   "Sim, o art. 65 pune pichar ou conspurcar edificação ou monumento urbano com detenção de 3 meses a 1 ano e multa, com pena maior se for monumento ou coisa tombada. Não é crime o grafite que valoriza o patrimônio, desde que consentido pelo proprietário ou autorizado pelo órgão público, em bem público."
+  ],
+  [
+   "Qual a diferença entre os crimes dos arts. 66 e 67 da Lei 9.605/1998?",
+   "O art. 66 pune o funcionário público que faz afirmação falsa ou enganosa, omite a verdade ou sonega informações no licenciamento, ou seja, crime de falsidade ou omissão. O art. 67 pune quem concede dolosamente licença em desacordo com as normas ambientais, ou seja, crime de concessão."
+  ]
+ ],
+ "110-cap17-competencia-e-questoes-de-aplicacao": [
+  [
+   "Crime ambiental é julgado pela Justiça estadual ou federal?",
+   "A regra é a competência da Justiça estadual. A Justiça federal julga as infrações cometidas em detrimento de bens, serviços ou interesse da União, e o interesse ambiental, por si só, não desloca a causa."
+  ],
+  [
+   "Uma absolvição criminal impede multa administrativa ou indenização?",
+   "O post explica que as esferas são independentes: o mesmo fato pode gerar pena, multa administrativa e reparação. A absolvição penal por ausência de dolo não impede a sanção administrativa nem a condenação civil, e cada caso depende dos fatos."
+  ]
+ ],
+ "111-cap18-por-que-um-capitulo-sobre-litigancia": [
+  [
+   "O que é litigância climática?",
+   "São os casos em que o Judiciário é chamado a decidir quando as políticas voltadas à mudança do clima falham. O post explica que a mudança do clima resulta de emissões difusas e cumulativas e depende de políticas públicas contínuas."
+  ],
+  [
+   "O que costuma ser pedido nas ações climáticas?",
+   "O pedido costuma ser de fazer, como executar política pública, alocar recursos ou apresentar planos, e não de indenizar. O post indica que a petição se apoia na Constituição, na lei ordinária e nos tratados, respeitando a discricionariedade na escolha dos meios."
+  ]
+ ],
+ "112-cap18-adpf-708-o-fundo-clima": [
+  [
+   "O que o STF decidiu na ADPF 708?",
+   "Em julgamento de 2022, o Plenário julgou a ação procedente, por maioria, reconhecendo a omissão da União na alocação dos recursos do Fundo Clima de 2019. Determinou que a União faça o fundo funcionar e vedou o contingenciamento de suas receitas."
+  ],
+  [
+   "Por que a ADPF 708 é considerada um marco do constitucionalismo climático?",
+   "O post a descreve como o primeiro grande precedente brasileiro nesse tema, pois tratou a proteção do clima como dever constitucional vinculante. O STF não escolheu os projetos a financiar, apenas ordenou o cumprimento do instrumento legal."
+  ]
+ ],
+ "113-cap18-adpf-760-e-ado-54-desmatamento-na-am": [
+  [
+   "O que o STF decidiu na ADPF 760 sobre o desmatamento na Amazônia?",
+   "Em março de 2024, o Plenário julgou parcialmente procedentes os pedidos, reconheceu falhas estruturais na política ambiental de proteção da Amazônia e determinou que a União assuma um compromisso significativo contra o desmatamento ilegal. Exigiu planos, fortalecimento dos órgãos ambientais e relatórios periódicos."
+  ],
+  [
+   "O STF declarou o estado de coisas inconstitucional na Amazônia?",
+   "Segundo resumos de jurisprudência citados no post, não: o Tribunal reconheceu as falhas estruturais e adotou remédios estruturais, mas não declarou o estado de coisas inconstitucional. Os dados de redução do desmatamento vêm de notas do Governo e do Prodes/INPE, e não de decisão judicial."
+  ]
+ ],
+ "114-cap18-processo-estrutural-do-conceito-as-f": [
+  [
+   "O que é um processo estrutural?",
+   "É aquele em que o juiz enfrenta um problema complexo, multipolar e contínuo, decorrente do funcionamento de uma instituição ou de uma política pública, e que exige ordens graduais, flexíveis e fiscalizadas. O alvo é a estrutura que produz a violação, e não apenas um ato isolado."
+  ],
+  [
+   "Como a ação civil pública se encaixa no processo estrutural ambiental?",
+   "A ação civil pública é a via natural, por reunir legitimados coletivos, tutela de fazer e não fazer e execução flexível. O pedido costuma combinar a declaração de omissão, a obrigação de elaborar e executar um plano com metas, a prestação de contas periódica e a reparação do dano coletivo."
+  ]
+ ],
+ "115-cap18-acordos-e-termos-de-ajustamento-em-g": [
+  [
+   "Como os grandes desastres socioambientais são tratados por acordos?",
+   "O Estado e os legitimados coletivos firmam termos de ajustamento de conduta ou acordos judiciais com as empresas responsáveis, com homologação do juiz. Os casos mais conhecidos citados no post são os de Mariana e Brumadinho, em Minas Gerais."
+  ],
+  [
+   "O que mudou com o acordo de repactuação do caso Mariana?",
+   "O acordo firmado em 25 de outubro de 2024 extinguiu a Fundação Renova e o Comitê Interfederativo, e a execução passou a ser descentralizada entre os signatários. O post cita ainda R$ 100 bilhões adicionais a serem pagos em até 20 anos e a homologação pelo STF."
+  ]
+ ],
+ "116-cap18-tac-e-acordos-quadro-de-conceitos": [
+  [
+   "O que é o TAC ambiental e que efeito ele tem?",
+   "É um negócio jurídico extrajudicial firmado entre os órgãos públicos legitimados e o infrator. Tem natureza de título executivo extrajudicial e encerra a controvérsia nos limites do que foi ajustado, sem afastar a reparação do que não foi tratado."
+  ],
+  [
+   "Qual a diferença entre o TAC e o acordo judicial?",
+   "O TAC é extrajudicial, enquanto o acordo judicial é uma transação homologada no processo entre as partes da ação coletiva, sendo título executivo judicial e sujeito ao controle do juiz."
+  ]
+ ],
+ "117-cap19-onde-este-capitulo-se-encaixa-e-poli": [
+  [
+   "Qual a diferença entre mitigação e adaptação à mudança do clima?",
+   "Mitigar é reduzir emissões e ampliar sumidouros, como florestas em crescimento que removem gases de efeito estufa da atmosfera. Adaptar é reduzir a vulnerabilidade dos sistemas naturais e humanos aos efeitos da mudança do clima."
+  ],
+  [
+   "Quais princípios orientam a Política Nacional sobre Mudança do Clima?",
+   "A Lei 12.187/2009 observa os princípios da precaução, da prevenção, da participação cidadã, do desenvolvimento sustentável e o das responsabilidades comuns, porém diferenciadas, este último no âmbito internacional."
+  ]
+ ],
+ "118-cap19-o-mercado-regulado-de-carbono-sbce-l": [
+  [
+   "Como funciona o mercado regulado de carbono previsto na Lei 15.042/2024?",
+   "O modelo é o de teto e comércio (cap and trade): fixa-se um limite agregado de emissões, distribuem-se ou leiloam-se cotas de emissão e os operadores podem negociá-las para cumprir seus limites. A lei institui o SBCE e se aplica a atividades, fontes e instalações no território nacional que emitam ou possam emitir gases de efeito estufa."
+  ],
+  [
+   "A produção agropecuária está sujeita ao SBCE?",
+   "Segundo o post, a produção primária agropecuária e as benfeitorias e infraestrutura diretamente associadas, em imóveis rurais, não são atividades reguladas. As emissões indiretas da produção de insumos agropecuários também não entram nas obrigações do SBCE."
+  ]
+ ],
+ "119-cap19-energia-e-mineracao": [
+  [
+   "A quem pertencem os recursos minerais e o potencial de energia hidráulica?",
+   "Pertencem à União, em propriedade distinta da do solo, e a pesquisa e a lavra dependem de autorização ou concessão da União. O concessionário tem a propriedade do produto da lavra, e o proprietário do solo participa dos resultados."
+  ],
+  [
+   "Quem explora recursos minerais tem de recuperar o dano ambiental?",
+   "Sim. A Constituição, no art. 225, § 2º, obriga quem explora recursos minerais a recuperar o meio ambiente degradado, conforme a solução técnica exigida pelo órgão público competente."
+  ]
+ ],
+ "120-cap19-pagamento-por-servicos-ambientais-le": [
+  [
+   "O que é o pagamento por serviços ambientais (PSA)?",
+   "Segundo a Lei 14.119/2021, é uma transação de natureza voluntária em que um pagador transfere recursos financeiros ou outra remuneração a um provedor. O provedor mantém, recupera ou melhora os serviços ecossistêmicos."
+  ],
+  [
+   "Quem pode ser pagador e quem pode ser provedor no PSA?",
+   "O pagador pode ser o poder público, uma organização da sociedade civil ou um agente privado, nacional ou internacional. O provedor pode ser pessoa física ou jurídica, de direito público ou privado, ou grupo familiar ou comunitário que mantém ou melhora as condições ambientais."
+  ]
+ ],
+ "121-cap19-direito-ambiental-internacional-font": [
+  [
+   "Quais são as fontes do direito internacional ambiental?",
+   "São os tratados, que vinculam quem os ratifica, o costume internacional, os princípios gerais e a soft law, formada por declarações e resoluções sem força de tratado que orientam a interpretação e a formação de normas."
+  ],
+  [
+   "As declarações de Estocolmo e do Rio obrigam os países como um tratado?",
+   "Em geral, não. O post informa que essas declarações costumam ser classificadas como soft law, ou seja, sem força de tratado, mas servem de orientação. A Declaração do Rio, por exemplo, traz princípios como a precaução e o poluidor-pagador."
+  ]
+ ],
+ "122-cap20-como-ler-jurisprudencia-para-concurs": [
+  [
+   "Qual a diferença entre súmula do STJ e tese de repercussão geral?",
+   "A súmula do STJ resume entendimento reiterado da Corte e é persuasiva, não vinculante em sentido estrito. A tese de repercussão geral é fixada pelo STF em recurso extraordinário e tem eficácia ampla sobre processos idênticos, e não deve ser confundida com súmula vinculante."
+  ],
+  [
+   "Por que é importante decorar a tese com precisão?",
+   "Porque uma palavra muda o resultado: dizer que é imprescritível a pretensão de reparação civil não é o mesmo que dizer que a multa administrativa é imprescritível. A primeira é objeto de tese do STF, e a segunda está sujeita a prazo."
+  ]
+ ]
+}
