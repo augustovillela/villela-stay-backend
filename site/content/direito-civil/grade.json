@@ -137,7 +137,7 @@
    "n": 23,
    "chave": "023-cap04-curatela-e-tomada-de-decisao-apoiada",
    "titulo": "Curatela e tomada de decisão apoiada",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 24,
@@ -167,13 +167,13 @@
    "n": 28,
    "chave": "028-cap05-nome-e-registro-civil-das-pessoas-na",
    "titulo": "Nome e registro civil das pessoas naturais",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 29,
    "chave": "029-cap05-ausencia-arts-22-a-39",
    "titulo": "Ausência (arts. 22 a 39)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 30,
@@ -203,7 +203,7 @@
    "n": 34,
    "chave": "034-cap06-inicio-registro-administracao-e-fim",
    "titulo": "Pessoa jurídica: início, registro, administração e fim",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 35,
@@ -275,7 +275,7 @@
    "n": 46,
    "chave": "046-cap07-temas-de-fronteira",
    "titulo": "Temas de fronteira: herança digital e outros",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 47,
@@ -311,7 +311,7 @@
    "n": 52,
    "chave": "052-cap08-bem-de-familia-convencional-cc-arts",
    "titulo": "Bem de família convencional (CC, arts. 1.711 a 1.722)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 53,
@@ -347,7 +347,7 @@
    "n": 58,
    "chave": "058-cap09-vontade-boa-fe-e-interpretacao-arts",
    "titulo": "Vontade, boa-fé e interpretação do negócio (arts. 110 a 114)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 59,
@@ -467,7 +467,7 @@
    "n": 78,
    "chave": "078-cap11-prazos-de-prescricao-visao-geral-e-p",
    "titulo": "Prazos de prescrição e prescrição intercorrente (art. 206-A)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 79,
@@ -611,7 +611,7 @@
    "n": 102,
    "chave": "102-cap15-perdas-e-danos-arts-402-a-405",
    "titulo": "Perdas e danos (arts. 402 a 405)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 103,
@@ -629,7 +629,7 @@
    "n": 105,
    "chave": "105-cap15-arras-ou-sinal-arts-417-a-420",
    "titulo": "Arras ou sinal (arts. 417 a 420)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 106,
@@ -665,7 +665,7 @@
    "n": 111,
    "chave": "111-cap16-caso-de-abertura-e-o-mapa-por-que-es",
    "titulo": "Teoria geral das obrigações: o caso da câmara fria e o mapa",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 112,
@@ -695,7 +695,7 @@
    "n": 116,
    "chave": "116-cap16-obrigacoes-propter-rem-ou-ambulatori",
    "titulo": "Obrigações propter rem, ou ambulatórias",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 117,
@@ -809,19 +809,19 @@
    "n": 135,
    "chave": "135-cap18-troca-e-contrato-estimatorio-e-doaca",
    "titulo": "Troca, contrato estimatório e doação",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 136,
    "chave": "136-cap18-locacao-de-coisas",
    "titulo": "Locação de coisas",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 137,
    "chave": "137-cap18-comodato-e-mutuo",
    "titulo": "Comodato e mútuo",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 138,
@@ -845,13 +845,13 @@
    "n": 141,
    "chave": "141-cap19-deposito",
    "titulo": "Depósito",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 142,
    "chave": "142-cap19-mandato",
    "titulo": "Mandato",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 143,
@@ -875,7 +875,7 @@
    "n": 146,
    "chave": "146-cap19-transporte",
    "titulo": "Transporte",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 147,
@@ -887,7 +887,7 @@
    "n": 148,
    "chave": "148-cap20-caso-de-abertura-e-seguro-o-novo-mar",
    "titulo": "Seguro e o novo marco legal: o caso do prêmio atrasado",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 149,
@@ -911,7 +911,7 @@
    "n": 152,
    "chave": "152-cap20-compromisso-e-arbitragem-e-contratos",
    "titulo": "Compromisso, arbitragem, contratos bancários e garantias fiduciárias",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 153,
@@ -953,7 +953,7 @@
    "n": 159,
    "chave": "159-cap21-titulos-de-credito-nocoes-gerais-art",
    "titulo": "Títulos de crédito: noções gerais (arts. 887 a 903)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 160,
@@ -971,7 +971,7 @@
    "n": 162,
    "chave": "162-cap22-caso-de-abertura-e-ambito-da-lei-art",
    "titulo": "Lei do Inquilinato: o caso do imóvel vendido durante a locação",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 163,
@@ -1007,7 +1007,7 @@
    "n": 168,
    "chave": "168-cap22-penalidades-e-nulidades-arts-43-a-45",
    "titulo": "Penalidades, nulidades e locação residencial (arts. 43 a 47)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 169,
@@ -1025,7 +1025,7 @@
    "n": 171,
    "chave": "171-cap22-a-fazenda-publica-e-a-locacao-e-pont",
    "titulo": "A Fazenda Pública e a locação",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 172,
@@ -1109,7 +1109,7 @@
    "n": 185,
    "chave": "185-cap25-responsabilidade-civil-e-fazenda-pub",
    "titulo": "Responsabilidade civil e Fazenda Pública: visão de conjunto",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 186,
@@ -1121,7 +1121,7 @@
    "n": 187,
    "chave": "187-cap26-caso-de-abertura-e-a-regra-da-repara",
    "titulo": "Reparação integral (art. 944): o caso da arquiteta atropelada",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 188,
@@ -1229,7 +1229,7 @@
    "n": 205,
    "chave": "205-cap28-caso-de-abertura-e-direitos-reais-em",
    "titulo": "Direitos reais em geral: o caso da casa de campo emprestada",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 206,
@@ -1247,7 +1247,7 @@
    "n": 208,
    "chave": "208-cap28-aquisicao-transmissao-e-perda-da-pos",
    "titulo": "Aquisição, perda e proteção possessória (arts. 1.204 a 1.213)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 209,
@@ -1259,13 +1259,13 @@
    "n": 210,
    "chave": "210-cap28-as-acoes-possessorias-cpc-arts-554-a",
    "titulo": "Ações possessórias no CPC (arts. 554 a 568)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 211,
    "chave": "211-cap28-pegadinhas-certo-ou-errado",
    "titulo": "Posse e direitos reais: pegadinhas de certo ou errado",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 212,
@@ -1295,7 +1295,7 @@
    "n": 216,
    "chave": "216-cap29-usucapiao-extrajudicial-lei-6-015-19",
    "titulo": "Usucapião extrajudicial (Lei 6.015/1973, art. 216-A)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 217,
@@ -1337,7 +1337,7 @@
    "n": 223,
    "chave": "223-cap30-condominio-geral-arts-1-314-a-1-330",
    "titulo": "Condomínio geral (arts. 1.314 a 1.330)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 224,
@@ -1379,13 +1379,13 @@
    "n": 230,
    "chave": "230-cap31-condominio-de-lotes-e-condominio-urb",
    "titulo": "Condomínio de lotes e condomínio urbano simples",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 231,
    "chave": "231-cap31-multipropriedade-arts-1-358-b-a-1-35",
    "titulo": "Multipropriedade (arts. 1.358-B a 1.358-U)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 232,
@@ -1409,7 +1409,7 @@
    "n": 235,
    "chave": "235-cap32-caso-de-abertura-e-mapa-do-capitulo",
    "titulo": "Propriedade resolúvel e fiduciária: o caso do carro financiado",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 236,
@@ -1421,7 +1421,7 @@
    "n": 237,
    "chave": "237-cap32-propriedade-fiduciaria-no-codigo-civ",
    "titulo": "Propriedade fiduciária no Código Civil (arts. 1.361 a 1.368-B)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 238,
@@ -1433,19 +1433,19 @@
    "n": 239,
    "chave": "239-cap32-alienacao-fiduciaria-de-coisa-imovel",
    "titulo": "Alienação fiduciária de coisa imóvel (Lei 9.514/1997)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 240,
    "chave": "240-cap32-marco-legal-das-garantias-lei-14-711",
    "titulo": "Marco Legal das Garantias (Lei 14.711/2023)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 241,
    "chave": "241-cap32-artigos-chave-em-sequencia-lei-seca",
    "titulo": "Propriedade resolúvel e fiduciária: artigos-chave",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 242,
@@ -1457,7 +1457,7 @@
    "n": 243,
    "chave": "243-cap33-caso-de-abertura-e-mapa-do-capitulo",
    "titulo": "Direitos reais sobre coisa alheia: o caso da casa doada com reserva",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 244,
@@ -1487,7 +1487,7 @@
    "n": 248,
    "chave": "248-cap33-direito-real-de-laje-arts-1-510-a-a",
    "titulo": "Direito real de laje (arts. 1.510-A a 1.510-E)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 249,
@@ -1505,13 +1505,13 @@
    "n": 251,
    "chave": "251-cap34-caso-de-abertura-e-mapa-do-capitulo",
    "titulo": "Direitos reais de garantia: o caso da fazenda hipotecada",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 252,
    "chave": "252-cap34-disposicoes-gerais-arts-1-419-a-1-43",
    "titulo": "Garantias reais: disposições gerais (arts. 1.419 a 1.430)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 253,
@@ -1523,7 +1523,7 @@
    "n": 254,
    "chave": "254-cap34-hipoteca-arts-1-473-a-1-505",
    "titulo": "Hipoteca (arts. 1.473 a 1.505)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 255,
@@ -1709,7 +1709,7 @@
    "n": 285,
    "chave": "285-cap39-alimentos",
    "titulo": "Alimentos",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 286,
@@ -1721,7 +1721,7 @@
    "n": 287,
    "chave": "287-cap39-curatela-e-tomada-de-decisao-apoiada",
    "titulo": "Curatela e tomada de decisão apoiada na família",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 288,
@@ -1763,7 +1763,7 @@
    "n": 294,
    "chave": "294-cap40-prisao-civil-por-alimentos",
    "titulo": "Prisão civil por alimentos",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 295,
@@ -1775,13 +1775,13 @@
    "n": 296,
    "chave": "296-cap40-abandono-afetivo",
    "titulo": "Abandono afetivo",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 297,
    "chave": "297-cap40-planejamento-familiar-e-esterilizaca",
    "titulo": "Planejamento familiar e esterilização voluntária",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 298,
@@ -1913,7 +1913,7 @@
    "n": 319,
    "chave": "319-cap43-formas-ordinarias",
    "titulo": "Testamentos ordinários: público, cerrado e particular",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 320,
@@ -1931,25 +1931,25 @@
    "n": 322,
    "chave": "322-cap43-legados",
    "titulo": "Legados",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 323,
    "chave": "323-cap43-direito-de-acrescer-e-substituicoes",
    "titulo": "Direito de acrescer e substituições",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 324,
    "chave": "324-cap43-deserdacao-e-reducao-revogacao-rompi",
    "titulo": "Deserdação, redução, revogação, rompimento e caducidade do testamento",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 325,
    "chave": "325-cap43-testamenteiro-e-cumprimento-do-testa",
    "titulo": "Testamenteiro e cumprimento do testamento",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 326,
@@ -1985,19 +1985,19 @@
    "n": 331,
    "chave": "331-cap44-colacao",
    "titulo": "Colação",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 332,
    "chave": "332-cap44-sonegados-e-dividas",
    "titulo": "Sonegados e dívidas do espólio",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 333,
    "chave": "333-cap44-partilha-invalidade-e-sobrepartilha",
    "titulo": "Partilha, invalidade e sobrepartilha",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 334,
@@ -2021,7 +2021,7 @@
    "n": 337,
    "chave": "337-cap45-doacao-em-vida",
    "titulo": "Doação em vida",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 338,
@@ -2039,7 +2039,7 @@
    "n": 340,
    "chave": "340-cap45-seguro-de-vida",
    "titulo": "Seguro de vida no planejamento sucessório",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 341,
@@ -2063,13 +2063,13 @@
    "n": 344,
    "chave": "344-cap46-caso-de-abertura-e-notarios-e-regist",
    "titulo": "Notários e registradores: o caso das 60 famílias em lotes irregulares",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 345,
    "chave": "345-cap46-registro-de-imoveis",
    "titulo": "Registro de imóveis: registro, averbação e matrícula",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 346,
@@ -2099,7 +2099,7 @@
    "n": 350,
    "chave": "350-cap46-reurb-regularizacao-fundiaria-urbana",
    "titulo": "Reurb: regularização fundiária urbana (Lei 13.465/2017)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 351,
@@ -2123,7 +2123,7 @@
    "n": 354,
    "chave": "354-cap48-leis-recentes-que-mexeram-no-codigo",
    "titulo": "Leis recentes que mudaram o Código: três estudos de vigência",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 355,
@@ -2141,7 +2141,7 @@
    "n": 357,
    "chave": "357-cap48-reforma-e-prova-riscos-e-metodo",
    "titulo": "Reforma do Código Civil e prova: riscos e método",
-   "tem_artigo": false
+   "tem_artigo": true
   }
  ]
 }
