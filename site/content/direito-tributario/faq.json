@@ -1,1 +1,1282 @@
-{}
+{
+ "001-cap01-o-que-e-direito-tributario": [
+  [
+   "Quais são os três planos que o estudo do Direito Tributário costuma separar?",
+   "O post separa o poder de tributar (a competência para criar tributos por lei), a relação jurídico-tributária (o vínculo concreto entre o Fisco e o contribuinte quando ocorre o fato gerador) e o procedimento e processo (fiscalização, lançamento, defesa e cobrança)."
+  ],
+  [
+   "Qual a diferença entre Direito Tributário e Direito Financeiro?",
+   "O Direito Financeiro estuda toda a atividade financeira do Estado: receita, despesa, orçamento e dívida pública. O Direito Tributário cuida de apenas uma das fontes de receita, a tributária."
+  ]
+ ],
+ "002-cap01-estado-fiscal-tributacao-e-cidadania": [
+  [
+   "O que significa dizer que vivemos em um Estado fiscal?",
+   "Significa que a maior parte das despesas públicas, como saúde, educação, segurança, justiça e previdência, é financiada por tributos. Em vez de viver do patrimônio do governante ou de empréstimos permanentes, o Estado vive da parcela da riqueza privada que a lei lhe atribui."
+  ],
+  [
+   "Pagar tributo é só uma obrigação ou tem relação com cidadania?",
+   "O texto trata o tributo como dever fundamental de solidariedade, pois financia direitos de todos, inclusive os sociais. Esse dever tem limites: o poder de tributar não é poder de destruir, e o contribuinte tem garantias, além de deveres como declarar e emitir documentos fiscais."
+  ]
+ ],
+ "005-cap01-a-relacao-juridico-tributaria": [
+  [
+   "Qual é a diferença entre hipótese de incidência e fato gerador?",
+   "A hipótese de incidência é a descrição abstrata, feita pela lei, da situação que gera o tributo. O fato gerador é a ocorrência concreta dessa situação, e é dele que nasce a obrigação tributária."
+  ],
+  [
+   "O que é obrigação acessória e ela depende do pagamento do tributo?",
+   "A obrigação acessória tem objeto instrumental, ou seja, fazer, não fazer ou tolerar algo, como emitir nota, entregar declaração ou permitir a fiscalização. Ela é independente da obrigação principal, que é pagar o tributo, e uma pode ser exigida ainda que a outra seja descumprida."
+  ]
+ ],
+ "008-cap02-conceito-de-tributo-ctn-art-3o": [
+  [
+   "Como o CTN define o que é tributo?",
+   "O CTN define tributo como toda prestação pecuniária compulsória, em moeda ou valor equivalente, que não seja sanção de ato ilícito, instituída em lei e cobrada mediante atividade administrativa plenamente vinculada. Cada expressão da definição cumpre uma função própria."
+  ],
+  [
+   "Por que a multa não é considerada tributo?",
+   "Porque o tributo não pode constituir sanção de ato ilícito: sua hipótese de incidência é lícita. A multa é cobrada junto com o crédito, mas não é tributo."
+  ]
+ ],
+ "009-cap02-especies-de-competencia-tributaria": [
+  [
+   "O que significa competência tributária privativa?",
+   "Significa que cada ente tem os impostos que a Constituição lhe discriminou: a União os do art. 153, os Estados e o DF os do art. 155 e os Municípios os do art. 156. O intérprete não pode usar analogia para criar outros impostos."
+  ],
+  [
+   "Quem pode instituir impostos que a Constituição não previu?",
+   "Apenas a União, por lei complementar, e desde que o imposto seja não cumulativo e não tenha fato gerador ou base de cálculo próprios dos impostos já discriminados. É a chamada competência residual."
+  ]
+ ],
+ "010-cap02-indelegabilidade-e-capacidade-tribut": [
+  [
+   "O ente federativo pode transferir a outro o poder de criar um tributo?",
+   "Não. Segundo o post, a competência tributária é indelegável, ou seja, quem pode criar o tributo não pode passar esse poder a outro ente."
+  ],
+  [
+   "O que pode ser delegado, então, em matéria de tributos?",
+   "Pode ser delegada a capacidade tributária ativa, isto é, as funções de arrecadar ou fiscalizar tributos e executar leis e atos administrativos em matéria tributária, entre pessoas jurídicas de direito público. Essa atribuição pode ser revogada a qualquer tempo por quem a concedeu."
+  ]
+ ],
+ "011-cap02-legislar-sobre-direito-tributario-co": [
+  [
+   "Quem pode fazer leis sobre direito tributário no Brasil?",
+   "O direito tributário é matéria de competência concorrente da União, dos Estados e do Distrito Federal, cabendo à União fixar normas gerais e aos Estados suplementá-las. Na prática, cada ente legisla sobre os seus próprios tributos, e os Municípios legislam sobre assuntos de interesse local."
+  ],
+  [
+   "Para que serve a lei complementar em matéria tributária?",
+   "Ela dispõe sobre conflitos de competência entre os entes, regula as limitações ao poder de tributar e estabelece normas gerais, como a definição de tributos, obrigação, lançamento, prescrição e decadência. Quando a Constituição exige lei complementar, como no ICMS e no ISS, a atuação de Estados e Municípios fica limitada pelo teor dessa lei."
+  ]
+ ],
+ "012-cap02-distrito-federal-e-territorios-e-con": [
+  [
+   "Que impostos o Distrito Federal pode instituir?",
+   "Segundo o post, o DF institui tanto os impostos estaduais quanto os municipais, como ICMS, IPVA, ITCMD, IPTU, ITBI e ISS. Isso ocorre porque o DF não pode ser dividido em Municípios."
+  ],
+  [
+   "Qual a diferença entre bitributação e bis in idem?",
+   "Na bitributação, entes diferentes cobram tributos sobre o mesmo fato gerador. No bis in idem, o mesmo ente repete a cobrança sobre o mesmo fato ou base, o que é inválido se invadir competência alheia, mas admitido quando a Constituição autoriza."
+  ]
+ ],
+ "013-cap02-fiscalidade-extrafiscalidade-e-paraf": [
+  [
+   "Qual a diferença entre um tributo fiscal e um extrafiscal?",
+   "O tributo fiscal tem como finalidade principal arrecadar recursos para custear a despesa pública. O extrafiscal busca induzir ou desestimular comportamentos e corrigir distorções econômicas, sociais ou ambientais."
+  ],
+  [
+   "O tributo extrafiscal fica fora das regras que protegem o contribuinte?",
+   "Não. A classificação descreve apenas a finalidade predominante e não altera a espécie do tributo, que continua sujeito à legalidade, à anterioridade (com as exceções constitucionais) e ao não confisco."
+  ]
+ ],
+ "014-cap03-o-que-sao-fontes-do-direito-tributar": [
+  [
+   "Qual a diferença entre fontes materiais e fontes formais do Direito Tributário?",
+   "As fontes materiais são os fatos sociais, econômicos e políticos que provocam a edição da norma. As fontes formais são os veículos que a norma assume, como a lei e o decreto."
+  ],
+  [
+   "Legislação tributária e lei são a mesma coisa?",
+   "Não. Segundo o post, \"legislação tributária\" é mais ampla e inclui leis, tratados, decretos e normas complementares, enquanto \"lei\", quando o CTN usa o termo, é só a lei em sentido formal."
+  ]
+ ],
+ "017-cap03-resolucoes-do-senado-decretos-legisl": [
+  [
+   "Qual é o papel da resolução do Senado em matéria de tributos?",
+   "A resolução do Senado fixa alíquotas nas hipóteses que a Constituição enumera, como as alíquotas interestaduais do ICMS e as máximas do ITCMD. O Senado não legisla sobre fato gerador nem base de cálculo."
+  ],
+  [
+   "Como são concedidos benefícios fiscais no ICMS?",
+   "Pelos convênios celebrados entre os Estados e o Distrito Federal, que deliberam sobre a concessão e a revogação de isenções, incentivos e benefícios. Para conceder, o post indica decisão unânime dos Estados representados."
+  ]
+ ],
+ "018-cap03-tratados-internacionais": [
+  [
+   "Um tratado internacional pode mudar as regras de tributos no Brasil?",
+   "Pelo art. 98 do CTN, os tratados e convenções internacionais revogam ou modificam a legislação tributária interna e devem ser observados pela que vier depois. Eles são fonte do direito tributário, por exemplo, nas convenções para evitar a dupla tributação da renda e nos acordos comerciais que reduzem tributos."
+  ],
+  [
+   "Um tratado pode criar um novo tributo?",
+   "Não, porque tributo só nasce por lei. O tratado apenas limita ou desonera, e a leitura doutrinária corrente entende que ele não viola a proibição de a União conceder isenção de tributos de outros entes, já que é firmado pela República Federativa do Brasil."
+  ]
+ ],
+ "019-cap03-decretos-e-normas-complementares-e-p": [
+  [
+   "Um decreto pode criar um tributo ou uma nova obrigação?",
+   "Não. O decreto serve para regulamentar a lei, e seu conteúdo e alcance se restringem aos da lei que ele regulamenta. O decreto que inova, criando obrigação, tributo ou penalidade, é ilegal."
+  ],
+  [
+   "O que acontece com quem segue as normas complementares da administração tributária?",
+   "A observância dessas normas exclui a imposição de penalidades, a cobrança de juros de mora e a atualização monetária da base de cálculo. O tributo devido continua exigível, mas sem esses acréscimos."
+  ]
+ ],
+ "021-cap04-panorama-garantias-do-contribuinte-e": [
+  [
+   "O que são as limitações constitucionais ao poder de tributar?",
+   "Formam o chamado estatuto do contribuinte, enumerado no art. 150 e seguintes da Constituição. A lista não é exaustiva, pois a própria Constituição ressalva outras garantias asseguradas ao contribuinte."
+  ],
+  [
+   "O que diz o princípio da legalidade tributária?",
+   "O art. 150, I, veda exigir ou aumentar tributo sem lei que o estabeleça. O CTN detalha essa reserva de lei, indicando o que somente a lei pode fazer, como instituir tributos, majorá-los ou reduzi-los e definir o fato gerador."
+  ]
+ ],
+ "022-cap04-anterioridade-anual-e-nonagesimal": [
+  [
+   "Se uma lei aumentar um tributo, quando ele pode começar a ser cobrado?",
+   "A regra geral exige respeitar duas esperas ao mesmo tempo: não cobrar no mesmo exercício financeiro da publicação da lei e não cobrar antes de decorridos noventa dias. Vale o prazo que terminar depois, mas existem exceções previstas na Constituição, e cada caso depende dos fatos."
+  ],
+  [
+   "As anterioridades anual e nonagesimal valem uma no lugar da outra?",
+   "Não, elas são cumulativas. O tributo só pode ser cobrado depois de superados os dois prazos, e vale o que terminar depois."
+  ]
+ ],
+ "025-cap04-liberdade-de-trafego-uniformidade-e": [
+  [
+   "O que a Constituição proíbe em relação à liberdade de tráfego?",
+   "Proíbe limitar o tráfego de pessoas ou bens por meio de tributos interestaduais ou intermunicipais. A exceção expressa é o pedágio pela utilização de vias conservadas pelo Poder Público."
+  ],
+  [
+   "O que significa a vedação à isenção heterônoma?",
+   "Significa que a União não pode conceder isenção de tributos que são de competência dos Estados, do Distrito Federal ou dos Municípios. A isenção é, por natureza, concedida pelo ente que tem competência para instituir o tributo."
+  ]
+ ],
+ "026-cap04-imunidade-isencao-e-nao-incidencia": [
+  [
+   "Qual é a diferença entre imunidade e isenção?",
+   "A imunidade é uma limitação constitucional: só a Constituição a concede e retira do ente o poder de tributar certas pessoas, bens ou situações. A isenção é concedida por lei do ente competente; o fato gerador ocorre, mas a lei afasta a cobrança."
+  ],
+  [
+   "O que é não incidência e como ela se difere da alíquota zero?",
+   "Na não incidência, o fato simplesmente não está descrito na lei como hipótese de tributação, então não há fato gerador. Na alíquota zero, o fato ocorre, mas o valor devido é zero porque a alíquota foi fixada nesse patamar."
+  ]
+ ],
+ "027-cap05-conceito-natureza-e-funcao-da-imunid": [
+  [
+   "Qual a diferença entre imunidade e isenção tributária?",
+   "Na imunidade, a Constituição exclui a situação do campo da tributação e nem chega a nascer a obrigação tributária. Na isenção, o fato gerador ocorre, mas a lei dispensa o pagamento."
+  ],
+  [
+   "Para que servem as imunidades tributárias?",
+   "Elas protegem valores que a Constituição considerou superiores à arrecadação, como a liberdade religiosa, a educação, a liberdade de expressão e o acesso à cultura. Por isso costumam ser interpretadas de forma ampla, buscando a finalidade protegida."
+  ]
+ ],
+ "028-cap05-imunidade-reciproca-art-150-vi-a": [
+  [
+   "O que é a imunidade recíproca?",
+   "É a vedação de a União, os Estados, o DF e os Municípios instituírem impostos sobre o patrimônio, a renda ou os serviços uns dos outros. Seu fundamento é o federalismo e a igualdade entre os entes."
+  ],
+  [
+   "A imunidade recíproca vale para taxas e para qualquer atividade do ente público?",
+   "Não. Ela alcança impostos, e não taxas nem contribuições, e protege só o patrimônio, a renda e os serviços ligados às finalidades essenciais da pessoa jurídica de direito público. Ela também não se aplica, por exemplo, a atividades econômicas regidas pelas normas de empreendimentos privados ou quando há pagamento de preço ou tarifa pelo usuário."
+  ]
+ ],
+ "029-cap05-templos-e-entidades-religiosas-art-1": [
+  [
+   "A imunidade dos templos protege só o prédio da igreja?",
+   "Não. O texto vedou impostos sobre entidades religiosas e templos de qualquer culto, inclusive suas organizações assistenciais e beneficentes. Alcança patrimônio, renda e serviços relacionados com as finalidades essenciais da entidade."
+  ],
+  [
+   "Igreja que aluga o imóvel onde funciona o templo paga IPTU?",
+   "Segundo o post, o IPTU não incide sobre templos de qualquer culto, ainda que a entidade seja apenas locatária do imóvel. Essa regra foi incluída pela EC 116/2022."
+  ]
+ ],
+ "030-cap05-partidos-sindicatos-educacao-e-assis": [
+  [
+   "Quais entidades têm imunidade de impostos sobre patrimônio, renda e serviços nesse caso?",
+   "Os partidos políticos e suas fundações, os sindicatos de trabalhadores, e as instituições de educação e de assistência social sem fins lucrativos. Os sindicatos patronais não estão incluídos."
+  ],
+  [
+   "Que requisitos essas entidades precisam cumprir para manter a imunidade?",
+   "Pelo art. 14 do CTN, não distribuir parcela de seu patrimônio ou rendas, aplicar integralmente no País seus recursos nos objetivos institucionais e manter escrituração de receitas e despesas. Se não cumprirem, a autoridade pode suspender o benefício, e cada caso depende dos fatos."
+  ]
+ ],
+ "031-cap05-entidades-beneficentes-de-assistenci": [
+  [
+   "Entidades beneficentes de assistência social pagam contribuições para a seguridade social?",
+   "Pelo art. 195, § 7º, da Constituição, as entidades beneficentes que atendam às exigências legais são \"isentas\" dessas contribuições, mas a natureza do benefício é de imunidade. O texto lembra que a Constituição usa o termo isenção de forma imprópria."
+  ],
+  [
+   "Que lei define as exigências para essas entidades terem o benefício?",
+   "Segundo o Tema 32 do STF, a lei complementar é necessária para definir o modo beneficente de atuação, especialmente as contrapartidas exigidas. A lei ordinária pode tratar de aspectos procedimentais, como certificação e fiscalização, e a LC 187/2021 regulamentou a certificação e os requisitos."
+  ]
+ ],
+ "033-cap05-imunidades-especificas-fora-do-art-1": [
+  [
+   "As exportações têm imunidade tributária?",
+   "Sim, o post mostra imunidades ligadas a exportações, como a do IPI sobre produtos industrializados destinados ao exterior e a do ICMS sobre exportações. Também há regras para contribuições sociais, ISS e IBS, cada uma com suas observações sobre créditos."
+  ],
+  [
+   "O que é a chamada imunidade imprópria?",
+   "É a regra pela qual, em operações com energia, telecomunicações, petróleo, combustíveis e minerais, nenhum outro imposto pode incidir além dos listados na Constituição, como o ICMS e os de importação e exportação. Ela veda outros impostos, mas permite os expressamente ressalvados."
+  ]
+ ],
+ "034-cap05-imunidade-e-tributos-indiretos-contr": [
+  [
+   "Uma entidade imune não paga ICMS ao comprar uma mercadoria?",
+   "Em regra, a imunidade subjetiva protege quem é contribuinte de direito, que no ICMS é o vendedor. Como o vendedor não é imune, o imposto incide na venda, e a entidade, que apenas suporta o encargo econômico, não pode invocar a imunidade para afastá-lo."
+  ],
+  [
+   "Qual a diferença entre contribuinte de direito e contribuinte de fato?",
+   "Contribuinte de direito é quem a lei obriga a pagar o tributo, como o vendedor. Contribuinte de fato é quem suporta o ônus econômico, como o consumidor."
+  ]
+ ],
+ "035-cap06-reserva-de-lei-art-97": [
+  [
+   "Um decreto pode criar ou aumentar um tributo?",
+   "Em regra, não: somente a lei pode instituir, extinguir, majorar ou reduzir tributos, entre outras matérias do art. 97 do CTN. Há ressalvas que permitem ao Executivo alterar alíquotas de certos impostos de função regulatória."
+  ],
+  [
+   "Alterar a base de cálculo por decreto pode ser considerado aumento de tributo?",
+   "Pode. O § 1º equipara à majoração a modificação da base de cálculo que torne o tributo mais oneroso, o que exige lei. Já a simples atualização monetária da base não é majoração, segundo o § 2º."
+  ]
+ ],
+ "037-cap06-vigencia-no-espaco-e-no-tempo-arts-1": [
+  [
+   "A lei tributária de um Estado ou Município vale fora do seu território?",
+   "Em regra não, pois a lei estadual ou municipal tem eficácia territorial. A extraterritorialidade é excepcional e depende de convênio ou de normas gerais da União."
+  ],
+  [
+   "Quando entram em vigor leis que criam ou aumentam impostos sobre patrimônio ou renda?",
+   "Segundo o art. 104 do CTN, no primeiro dia do exercício seguinte àquele em que a lei for publicada. O post lembra que essa regra do CTN não se confunde com as anterioridades constitucionais."
+  ]
+ ],
+ "040-cap06-integracao-da-legislacao-tributaria": [
+  [
+   "O que fazer quando não existe norma tributária expressa sobre um caso?",
+   "É o caso de integração, isto é, o preenchimento de lacuna. O art. 108 do CTN manda a autoridade usar, sucessivamente e nesta ordem, a analogia, os princípios gerais de direito tributário, os princípios gerais de direito público e a equidade."
+  ],
+  [
+   "Qual a diferença entre elisão, evasão e elusão fiscal?",
+   "Elisão é a escolha lícita, antes do fato gerador, da forma jurídica real menos onerosa. Evasão é ilícita e envolve omissão, fraude ou sonegação, e a elusão usa atos aparentemente lícitos, sem propósito negocial, para dissimular o fato gerador, podendo ser desconsiderada pela autoridade."
+  ]
+ ],
+ "044-cap07-o-art-116-paragrafo-unico-do-ctn": [
+  [
+   "O que permite o parágrafo único do art. 116 do CTN?",
+   "Ele permite que a autoridade administrativa desconsidere atos ou negócios praticados com a finalidade de dissimular a ocorrência do fato gerador ou a natureza dos elementos da obrigação tributária. Isso deve observar os procedimentos a serem estabelecidos em lei ordinária."
+  ],
+  [
+   "O STF considerou essa norma constitucional?",
+   "Segundo o post, na ADI 2446 o STF julgou o pedido improcedente, por maioria, em 2022, mantendo a constitucionalidade do dispositivo. Cada caso, porém, depende dos fatos e da prova."
+  ]
+ ],
+ "045-cap07-proposito-negocial-substancia-sobre": [
+  [
+   "O que significa propósito negocial?",
+   "É o exame de saber se a operação tem uma razão econômica além da economia de tributo. A ausência de propósito negocial é indício de artificialidade, mas, sozinha, não é necessariamente fundamento suficiente para desconsiderar o ato."
+  ],
+  [
+   "Propósito negocial, substância sobre forma e abuso de direito são a mesma coisa?",
+   "Não, embora apareçam juntos nas decisões. O primeiro examina a razão econômica da operação, o segundo faz prevalecer a realidade econômica sobre a roupagem jurídica, e o terceiro trata do exercício de um direito além dos limites do seu fim econômico ou social, previsto no Código Civil."
+  ]
+ ],
+ "046-cap07-planejamento-tributario-abusivo-quan": [
+  [
+   "Como distinguir planejamento tributário lícito de abusivo?",
+   "O post aponta sinais, como a substância econômica: no planejamento lícito a operação muda a realidade, enquanto no abusivo ela só existe no papel. Também contam o momento, as partes envolvidas, o preço, a documentação e o propósito da operação."
+  ],
+  [
+   "O que são preços de transferência?",
+   "São as regras que disciplinam o preço praticado em transações entre partes relacionadas, como empresas do mesmo grupo. Servem para evitar que o grupo desloque lucro para locais de menor tributação por meio de preços artificiais, com base no princípio arm's length."
+  ]
+ ],
+ "047-cap07-tratados-e-planejamento-internaciona": [
+  [
+   "O que vale mais: um tratado contra a dupla tributação ou a lei interna?",
+   "O post explica que os tratados para evitar a dupla tributação revogam ou modificam a legislação tributária interna, e a lei posterior deve observá-los. Assim, o tratado prevalece no que for específico, mas não afasta a Constituição."
+  ],
+  [
+   "O que acontece quando o planejamento tributário internacional é abusivo?",
+   "Se for provada simulação ou dissimulação, a autoridade lança o tributo sobre o ato verdadeiro, com os acréscimos legais, e havendo dolo aplica multa agravada. Para se defender, o contribuinte deve documentar o propósito do ato e garantir substância à estrutura, e cada caso depende dos fatos."
+  ]
+ ],
+ "049-cap08-por-que-a-especie-importa": [
+  [
+   "Por que importa saber qual é a espécie de um tributo?",
+   "Porque a espécie decide a reserva de lei, as anterioridades, o regime de competência, a prescrição aplicável e até o juízo competente. Por isso é preciso descobrir a natureza da cobrança, e não apenas olhar o nome que a lei lhe deu."
+  ],
+  [
+   "O nome dado pela lei ao tributo define a sua natureza?",
+   "Não. Pelo art. 4º do CTN, a natureza jurídica do tributo é determinada pelo fato gerador da obrigação, sendo irrelevantes a denominação e a destinação legal da arrecadação. Para contribuições e empréstimos compulsórios, porém, a Constituição inclui a finalidade no regime da cobrança."
+  ]
+ ],
+ "050-cap08-impostos-e-taxas": [
+  [
+   "O que caracteriza um imposto?",
+   "Imposto é o tributo cujo fato gerador é uma situação independente de qualquer atividade estatal específica relativa ao contribuinte. O contribuinte paga por ter praticado um ato, auferido renda ou possuir patrimônio, e o produto custeia as despesas gerais."
+  ],
+  [
+   "A receita dos impostos pode ser destinada a uma despesa específica?",
+   "Em regra, não: o produto dos impostos não pode ser vinculado a órgão, fundo ou despesa. O post informa que existem exceções previstas na Constituição."
+  ]
+ ],
+ "051-cap08-taxa-tarifa-e-preco-publico": [
+  [
+   "Qual a diferença entre taxa e tarifa?",
+   "A taxa é tributo: nasce da lei, é compulsória e se submete às limitações ao poder de tributar. A tarifa, ou preço público, remunera serviço prestado em regra por concessionária, decorre de relação contratual e o usuário pode deixar de contratar."
+  ],
+  [
+   "O pedágio é taxa ou preço público?",
+   "Segundo o post, na ADI 800 o STF decidiu que o pedágio cobrado pela efetiva utilização de rodovias tem natureza de preço público, e não de taxa, porque falta a compulsoriedade."
+  ]
+ ],
+ "052-cap08-custas-e-emolumentos-e-contribuicao": [
+  [
+   "Custas judiciais e emolumentos são tributos?",
+   "O STF os trata como taxas, pois são pagos compulsoriamente pelo uso de serviço público específico e divisível. As custas e emolumentos se destinam ao custeio dos serviços afetos às atividades específicas da Justiça."
+  ],
+  [
+   "Quais são os limites da contribuição de melhoria?",
+   "Há dois: o total, que é a despesa realizada com a obra, e o individual, que é o acréscimo de valor que a obra gerou para cada imóvel beneficiado. Sem valorização, não há contribuição de melhoria."
+  ]
+ ],
+ "053-cap08-emprestimo-compulsorio": [
+  [
+   "Quem pode instituir empréstimo compulsório e por qual instrumento?",
+   "Somente a União, por lei complementar. Estados, Distrito Federal e Municípios não têm essa competência."
+  ],
+  [
+   "Em que situações o empréstimo compulsório pode ser criado?",
+   "Nas hipóteses do art. 148 da Constituição: despesas extraordinárias de calamidade pública, guerra externa ou sua iminência, e investimento público urgente e de relevante interesse nacional. Os recursos devem ser aplicados na despesa que justificou a instituição, e há restituição futura ao contribuinte."
+  ]
+ ],
+ "054-cap08-fator-de-distincao-entre-especies-ma": [
+  [
+   "Como distinguir imposto de taxa pelo fato gerador?",
+   "No imposto, o fato gerador é uma situação do contribuinte, independente de atividade estatal específica. Na taxa, ele é o exercício regular do poder de polícia ou um serviço específico e divisível prestado pelo Estado."
+  ],
+  [
+   "Qual é um roteiro simples para classificar uma cobrança?",
+   "O texto sugere seis perguntas, começando pelo fato gerador real e não pelo nome dado pela lei. Depois, verifica-se se a cobrança é compulsória, se há poder de polícia ou serviço específico e divisível, se a base de cálculo é própria de imposto, se o ente tem atribuição sobre a atividade e se foram observadas a reserva de lei e as anterioridades."
+  ]
+ ],
+ "056-cap09-seguridade-social-o-art-195": [
+  [
+   "O que compreende a seguridade social e quem a financia?",
+   "A seguridade social compreende saúde, previdência e assistência. É financiada por toda a sociedade, de forma direta e indireta, com recursos dos orçamentos públicos e das contribuições sociais do art. 195."
+  ],
+  [
+   "Quais contribuições sociais são previstas no art. 195?",
+   "O post lista as contribuições do empregador e da empresa, do trabalhador e demais segurados, da receita de concursos de prognósticos, do importador e a incidente sobre bens e serviços, que é a base constitucional da CBS. Essas contribuições seguem a noventena, sem anterioridade anual."
+  ]
+ ],
+ "057-cap09-pis-cofins-e-csll": [
+  [
+   "Quais são os regimes de cobrança do PIS e da COFINS?",
+   "Há o regime cumulativo, em cascata e sem créditos, que se aplica, por exemplo, às empresas do lucro presumido. Há também o não cumulativo, que incide sobre o total das receitas do mês e dá direito a créditos sobre itens que a lei elenca."
+  ],
+  [
+   "O ICMS entra na base de cálculo do PIS e da COFINS?",
+   "Não. O post informa que o STF fixou, no Tema 69, que o ICMS não compõe a base de cálculo do PIS e da COFINS."
+  ]
+ ],
+ "058-cap09-cide": [
+  [
+   "O que é a CIDE?",
+   "É a contribuição de intervenção no domínio econômico, instrumento com que a União atua sobre um setor da economia. O fato gerador se liga à atividade sobre a qual se intervém, e o produto financia a intervenção."
+  ],
+  [
+   "Quais são as exigências doutrinárias para a CIDE?",
+   "O post cita três: atuação estatal efetiva no domínio econômico, referibilidade entre os contribuintes e a atividade, e destinação do produto à finalidade que justificou a contribuição."
+  ]
+ ],
+ "059-cap09-contribuicoes-corporativas-e-parafis": [
+  [
+   "A anuidade dos conselhos profissionais é tributo?",
+   "Segundo o post, sim. O STF entendeu, em controle concentrado, que a fiscalização das profissões regulamentadas é atividade típica do Estado, e por isso as anuidades têm natureza tributária. A OAB teve tratamento próprio."
+  ],
+  [
+   "A contribuição sindical e a confederativa podem ser cobradas de qualquer trabalhador?",
+   "Não. A contribuição confederativa não é tributo e só pode ser exigida dos filiados ao sindicato. Já o desconto da contribuição sindical, depois da Lei 13.467/2017, depende de autorização prévia e expressa do trabalhador."
+  ]
+ ],
+ "060-cap09-cosip-contribuicao-para-o-custeio-da": [
+  [
+   "Por que a iluminação pública não pode ser cobrada por taxa?",
+   "Porque o serviço é indivisível, conforme a Súmula Vinculante 41. Para resolver a situação, a EC 39/2002 criou o art. 149-A, que permite aos Municípios e ao Distrito Federal instituir uma contribuição para o custeio do serviço."
+  ],
+  [
+   "Quem pode instituir a COSIP e ela precisa respeitar a legalidade?",
+   "Somente os Municípios e o Distrito Federal podem instituí-la, e não os Estados nem a União. A COSIP se submete à legalidade e às anterioridades, e a concessionária que a cobra na fatura de energia apenas arrecada, pois o sujeito ativo é o ente que a criou."
+  ]
+ ],
+ "061-cap09-jurisprudencia-essencial": [
+  [
+   "Quem é obrigado a pagar a contribuição confederativa?",
+   "De acordo com a Súmula Vinculante 40 citada no post, a contribuição confederativa só é exigível dos filiados ao sindicato respectivo."
+  ],
+  [
+   "Pode-se cobrar taxa pelo serviço de iluminação pública?",
+   "Não. A Súmula Vinculante 41 diz que o serviço de iluminação pública não pode ser remunerado mediante taxa, e isso é o fundamento da COSIP."
+  ]
+ ],
+ "062-cap10-por-que-classificar-e-criterios-para": [
+  [
+   "Por que é importante classificar os tributos?",
+   "Porque a classificação decide quais regras se aplicam a cada cobrança, como a reserva de lei complementar, as anterioridades, as imunidades, a competência e o prazo prescricional. Diante de uma cobrança nova, a análise começa pela classificação."
+  ],
+  [
+   "O nome que a lei dá ao tributo define a sua natureza?",
+   "Não. Segundo o CTN, a natureza jurídica específica do tributo é determinada pelo fato gerador, sendo irrelevantes a denominação e a destinação legal do produto da arrecadação. A base de cálculo ajuda a confirmar essa natureza."
+  ]
+ ],
+ "063-cap10-as-teorias-sobre-as-especies": [
+  [
+   "O que defende a teoria tripartida dos tributos?",
+   "Ela divide os tributos em impostos, taxas e contribuições de melhoria, como no art. 5º do CTN e no art. 145 da Constituição. Para seus defensores, empréstimos compulsórios e contribuições especiais não são espécies autônomas."
+  ],
+  [
+   "Quais são as cinco espécies na teoria pentapartida?",
+   "São impostos, taxas, contribuições de melhoria, empréstimos compulsórios e contribuições especiais. O post informa que essa teoria acolhe a ordem constitucional de 1988 e que o STF a adotou em seus julgados."
+  ]
+ ],
+ "064-cap10-aplicacao-como-classificar-uma-cobra": [
+  [
+   "Como saber se uma cobrança é taxa ou imposto?",
+   "O post sugere olhar o fato gerador: se ele é uma atividade estatal específica ligada ao contribuinte, como um serviço divisível ou o poder de polícia, trata-se de taxa. Se é uma situação do contribuinte, como renda ou patrimônio, é imposto."
+  ],
+  [
+   "Qual é o roteiro prático para classificar um tributo?",
+   "Identificar o fato gerador, confirmar com a base de cálculo que o mede e, conforme o caso, enquadrar como taxa, contribuição de melhoria, imposto, empréstimo compulsório ou contribuição. Depois verifica-se a competência e o instrumento normativo da espécie."
+  ]
+ ],
+ "065-cap10-outras-classificacoes": [
+  [
+   "Qual é a diferença entre tributo direto e indireto?",
+   "No tributo direto, o ônus econômico é suportado pelo próprio contribuinte, como no imposto de renda, no IPTU e no IPVA. No indireto, o ônus pode ser repassado a um terceiro, o contribuinte de fato, em regra pelo preço, como ocorre com ICMS, ISS e IPI."
+  ],
+  [
+   "Quem pode pedir restituição de um tributo indireto pago a mais?",
+   "Pelo art. 166 do CTN, a restituição de tributos que comportem transferência do encargo só é feita a quem prove ter assumido o encargo ou, se o transferiu, tenha autorização expressa do terceiro para recebê-la. O texto informa que o tema gerou intenso debate no STJ e no STF sobre a legitimidade do contribuinte de fato."
+  ]
+ ],
+ "067-cap11-hipotese-de-incidencia-e-fato-gerado": [
+  [
+   "O que significa a expressão pecunia non olet no direito tributário?",
+   "Significa que o dinheiro não tem cheiro: se o fato descrito na lei ocorreu, o tributo é devido, ainda que o ato seja nulo ou anulável. Pelo art. 118, a interpretação do fato gerador abstrai da validade jurídica dos atos praticados e dos seus efeitos."
+  ],
+  [
+   "Quais são os cinco aspectos da norma de incidência?",
+   "O post cita os aspectos material, espacial, temporal, pessoal e quantitativo. Eles respondem, respectivamente, ao que o contribuinte faz ou tem, onde, quando, quem são os sujeitos e quanto se paga."
+  ]
+ ],
+ "068-cap11-o-aspecto-temporal-quando-o-fato-ger": [
+  [
+   "Quando se considera ocorrido o fato gerador, segundo o art. 116 do CTN?",
+   "Salvo lei em contrário, nas situações de fato, desde o momento em que se verificam as circunstâncias materiais necessárias a que produza os efeitos normais. Nas situações jurídicas, desde o momento em que estão definitivamente constituídas."
+  ],
+  [
+   "Mudar o prazo de pagamento do tributo exige respeitar a anterioridade?",
+   "Não. O post informa que, pela Súmula Vinculante 50, norma legal que altera o prazo de recolhimento de obrigação tributária não se sujeita ao princípio da anterioridade. O momento do pagamento não é aspecto temporal do fato gerador."
+  ]
+ ],
+ "069-cap11-sujeicao-ativa-e-sujeicao-passiva": [
+  [
+   "Quem é o sujeito ativo da obrigação tributária?",
+   "É a pessoa jurídica de direito público titular da competência para exigir o cumprimento da obrigação, em regra o ente político que instituiu o tributo. Pode também ser uma entidade a que a lei atribua a capacidade ativa, como conselhos profissionais."
+  ],
+  [
+   "Qual a diferença entre contribuinte e responsável?",
+   "O contribuinte tem relação pessoal e direta com a situação que constitui o fato gerador, como o proprietário no IPTU. O post dá o exemplo do empregador que retém o imposto de renda: ele não é contribuinte, é responsável pela retenção."
+  ]
+ ],
+ "070-cap11-solidariedade-tributaria": [
+  [
+   "O que significa solidariedade tributária?",
+   "É a situação em que duas ou mais pessoas respondem pela totalidade da dívida. Pelo CTN, são solidárias as pessoas com interesse comum no fato gerador e as designadas expressamente por lei, sem benefício de ordem, de modo que o Fisco pode cobrar de qualquer uma."
+  ],
+  [
+   "Fazer parte do mesmo grupo econômico gera solidariedade automaticamente?",
+   "Em regra, não. O post informa que, segundo a jurisprudência do STJ, o interesse comum é o jurídico, isto é, a participação conjunta no fato gerador, e a existência de grupo econômico, por si só, não gera solidariedade. Cada caso depende dos fatos."
+  ]
+ ],
+ "072-cap12-a-regra-geral-art-128": [
+  [
+   "Uma terceira pessoa pode ser responsabilizada por um tributo que não é dela?",
+   "Sim, mas só se a lei atribuir essa responsabilidade de modo expresso e se o terceiro tiver vínculo com o fato gerador. Contrato, regulamento ou portaria não criam essa responsabilidade, conforme o art. 128 do CTN."
+  ],
+  [
+   "Qual a diferença entre responsabilidade por substituição e por transferência?",
+   "Na substituição, o terceiro ocupa o lugar do contribuinte desde o nascimento da obrigação, como na substituição tributária. Na transferência, a obrigação nasce para o contribuinte e se desloca a outro por um fato posterior, como na sucessão, na responsabilidade de terceiros e nas infrações."
+  ]
+ ],
+ "073-cap12-substituicao-tributaria": [
+  [
+   "O que é substituição tributária?",
+   "É a situação em que a lei determina que um terceiro, o substituto, seja o sujeito passivo da obrigação e recolha o tributo em lugar do substituído. O post descreve três formas: para trás, concomitante e para frente."
+  ],
+  [
+   "Como funciona a substituição tributária para frente?",
+   "A lei atribui a um sujeito passivo a responsabilidade pelo imposto cujo fato gerador deve ocorrer depois, calculado sobre uma base presumida. Se o fato gerador presumido não se realizar, a Constituição assegura a imediata e preferencial restituição da quantia paga."
+  ]
+ ],
+ "074-cap12-responsabilidade-dos-sucessores-arts": [
+  [
+   "Quem compra um imóvel responde pelas dívidas de tributos do imóvel?",
+   "Em regra, sim: os créditos relativos a impostos, taxas e contribuições de melhoria ligados ao imóvel passam ao adquirente, salvo quando conste do título a prova de quitação. Cada caso depende dos fatos."
+  ],
+  [
+   "O que é a sucessão tributária?",
+   "É a situação em que um terceiro assume a posição do devedor por fato posterior ao fato gerador, como aquisição de bem, falecimento, reorganização societária ou compra de estabelecimento. O sucessor responde pelos tributos cujo fato gerador ocorreu até o ato de sucessão, ainda que o lançamento seja posterior."
+  ]
+ ],
+ "075-cap12-responsabilidade-de-terceiros-arts-1": [
+  [
+   "Quem responde pelo tributo quando o contribuinte não pode pagar?",
+   "Pelo art. 134 do CTN, respondem solidariamente, nos atos em que intervierem ou pelas omissões de que forem responsáveis, pessoas como os pais, tutores, curadores, administradores de bens de terceiros e o inventariante. Na prática, a responsabilidade funciona como subsidiária."
+  ],
+  [
+   "O art. 134 se aplica a qualquer multa?",
+   "Não. O parágrafo único limita o artigo, em matéria de penalidades, às de caráter moratório. Cada caso depende dos fatos e da situação de quem é cobrado."
+  ]
+ ],
+ "077-cap12-mapa-de-distincoes-que-a-prova-cobra": [
+  [
+   "Qual a diferença entre substituição e transferência de responsabilidade tributária?",
+   "Na substituição, um terceiro ocupa o lugar do contribuinte desde o início, como no ICMS por substituição tributária. Na transferência, a obrigação se desloca por um fato posterior, como ocorre com o adquirente de imóvel ou o sucessor causa mortis."
+  ],
+  [
+   "A responsabilidade por infrações exige sempre intenção?",
+   "Não. Segundo o quadro do post, a responsabilidade por infrações é objetiva, salvo lei em contrário, como na multa pela falta de nota fiscal. A responsabilidade pessoal do agente aparece em casos como crime e dolo específico."
+  ]
+ ],
+ "078-cap13-obrigacao-e-credito-dois-momentos-do": [
+  [
+   "Qual a diferença entre obrigação tributária e crédito tributário?",
+   "A obrigação surge com a ocorrência do fato gerador, mas o Fisco ainda não pode cobrar porque falta apurar quanto e de quem. O crédito tributário é a obrigação já formalizada, líquida e exigível, o que acontece por meio do lançamento."
+  ],
+  [
+   "O lançamento cria a obrigação de pagar tributo?",
+   "Não: segundo a doutrina majoritária, o lançamento declara a obrigação, que já nasceu com o fato gerador, e constitui o crédito. Por isso o texto resume que a obrigação surge no fato gerador e o crédito é constituído pelo lançamento."
+  ]
+ ],
+ "081-cap13-conversao-de-moeda-e-lei-aplicavel-a": [
+  [
+   "Qual câmbio vale quando o tributo é expresso em moeda estrangeira?",
+   "Em regra, o lançamento converte o valor em moeda nacional ao câmbio do dia da ocorrência do fato gerador, salvo lei em contrário. No exemplo do post, o imposto de importação usa a taxa do dia do fato gerador, e não a do dia do lançamento."
+  ],
+  [
+   "Uma lei nova pode alcançar fatos geradores passados?",
+   "Em regra, o lançamento se rege pela lei vigente na data do fato gerador. Há exceções para leis que criam novos critérios de apuração ou processos de fiscalização, ampliam poderes de investigação ou dão maiores garantias ao crédito, mas leis que mudam alíquota ou base de cálculo não retroagem."
+  ]
+ ],
+ "084-cap13-decadencia-do-lancamento-visao-de-co": [
+  [
+   "O que é decadência tributária?",
+   "É a perda do direito de constituir o crédito tributário por decurso de prazo. Ela é causa de extinção do crédito e, por tratar de normas gerais, depende de lei complementar."
+  ],
+  [
+   "Qual o prazo de decadência quando houve pagamento antecipado, ainda que parcial?",
+   "Em tributo por homologação, sem dolo, o prazo é de cinco anos contados do fato gerador. Se houver dolo, fraude ou simulação, aplica-se a regra do art. 173, I, e cada situação depende dos fatos."
+  ]
+ ],
+ "088-cap15-exclusao-do-credito-tributario-ctn-a": [
+  [
+   "Quais são as formas de exclusão do crédito tributário?",
+   "Segundo o art. 175 do CTN, são a isenção e a anistia. A exclusão impede que o crédito se aperfeiçoe como exigível, embora o fato gerador tenha ocorrido."
+  ],
+  [
+   "Quem tem isenção ainda precisa cumprir obrigações acessórias?",
+   "Sim. O parágrafo único do art. 175 diz que a exclusão não dispensa o cumprimento das obrigações acessórias, como manter escrituração e entregar declarações."
+  ]
+ ],
+ "090-cap15-garantias-do-credito-tributario-arts": [
+  [
+   "Quais bens respondem pela dívida tributária?",
+   "Responde a totalidade dos bens e rendas do devedor, inclusive os gravados com ônus real ou cláusula de inalienabilidade ou impenhorabilidade. Ficam de fora apenas os bens que a lei declare absolutamente impenhoráveis."
+  ],
+  [
+   "Quando a venda de bens por quem deve ao Fisco é considerada fraude?",
+   "Presume-se fraudulenta a alienação ou oneração de bens por devedor com crédito tributário inscrito em dívida ativa. A presunção cai se o devedor reservou bens suficientes para pagar a dívida inscrita."
+  ]
+ ],
+ "091-cap15-preferencias-do-credito-tributario-a": [
+  [
+   "O crédito tributário tem preferência sobre outros créditos?",
+   "Em regra, sim: ele prefere a qualquer outro, seja qual for sua natureza ou o tempo de sua constituição, salvo os créditos trabalhistas e de acidente de trabalho. Na falência, ele cede ainda diante de créditos extraconcursais, restituições e créditos com garantia real, no limite do bem gravado."
+  ],
+  [
+   "A cobrança de tributo entra no concurso de credores de uma falência?",
+   "Não. Pelo art. 187 do CTN, a cobrança judicial do crédito tributário não se sujeita a concurso de credores nem a habilitação em falência, recuperação judicial, inventário ou arrolamento. O STF, na ADPF 357, declarou não recepcionada a regra de preferência entre União, Estados e Municípios."
+  ]
+ ],
+ "093-cap15-parcelamentos-e-programas-de-recuper": [
+  [
+   "O parcelamento de débitos tributários suspende a cobrança?",
+   "Sim, o parcelamento suspende a exigibilidade do crédito tributário e é concedido por lei específica. Ele não é pagamento e, em regra, não exclui juros e multas, salvo lei em contrário."
+  ],
+  [
+   "Quem pede parcelamento e tem o pedido negado interrompe a prescrição?",
+   "Conforme a Súmula 653 do STJ citada no post, o pedido de parcelamento, ainda que indeferido, interrompe a prescrição. Os programas especiais têm regras próprias, definidas em lei, e cada situação deve ser analisada no caso concreto."
+  ]
+ ],
+ "095-cap17-sigilo-fiscal-e-sigilo-bancario": [
+  [
+   "O que é o sigilo fiscal previsto no CTN?",
+   "É a vedação de a Fazenda Pública e seus servidores divulgarem informação, obtida em razão do ofício, sobre a situação econômica ou financeira do contribuinte ou de terceiros e sobre a natureza e o estado de seus negócios ou atividades."
+  ],
+  [
+   "O sigilo fiscal tem exceções?",
+   "Sim. Entre elas estão a requisição de autoridade judiciária no interesse da justiça e a solicitação de autoridade administrativa, desde que comprovado processo administrativo regular para investigar o contribuinte. Também há a assistência mútua entre Fazendas e a troca de informações com Estados estrangeiros."
+  ]
+ ],
+ "099-cap18-o-mapa-do-contencioso-federal-e-do-i": [
+  [
+   "Qual o prazo para impugnar um auto de infração federal?",
+   "Segundo o post, a impugnação deve ser apresentada em 20 dias úteis e suspende a exigibilidade do crédito. O prazo é contado conforme as regras do processo administrativo fiscal federal."
+  ],
+  [
+   "Como é a ordem das instâncias no processo administrativo fiscal federal?",
+   "A primeira instância é a DRJ. Depois, cabe recurso voluntário em 20 dias úteis ao CARF, e há recurso especial, em caso de divergência, à Câmara Superior de Recursos Fiscais."
+  ]
+ ],
+ "105-cap19-do-ajuizamento-a-citacao-arts-6o-a-8": [
+  [
+   "O que o devedor deve fazer depois de citado na execução fiscal?",
+   "Ele é citado para, em cinco dias, pagar a dívida com juros, multa de mora e encargos da CDA, ou garantir a execução. Caso contrário, o despacho prevê a penhora ou o arresto de bens."
+  ],
+  [
+   "Como é feita a citação e o que ela provoca em relação à prescrição?",
+   "A regra é a citação pelo correio, com aviso de recepção. Se isso não funcionar, ela é feita por oficial de justiça ou por edital. O despacho do juiz que ordena a citação interrompe a prescrição."
+  ]
+ ],
+ "108-cap19-expropriacao-preferencia-extincao-e": [
+  [
+   "O que acontece com a execução fiscal se a inscrição em dívida ativa for cancelada?",
+   "Se o cancelamento ocorrer antes da decisão de primeira instância, a execução é extinta sem ônus para as partes. Depois da sentença, aplicam-se as regras comuns de sucumbência."
+  ],
+  [
+   "A Fazenda precisa entrar na falência ou no inventário para cobrar a dívida ativa?",
+   "Não, porque a cobrança judicial da dívida ativa não se sujeita a concurso de credores nem a habilitação em falência, liquidação, inventário ou arrolamento. Respondem pelo pagamento todos os bens e rendas do devedor, exceto os que a lei declara absolutamente impenhoráveis."
+  ]
+ ],
+ "111-cap19-medida-cautelar-fiscal-lei-8-397-199": [
+  [
+   "Para que serve a medida cautelar fiscal?",
+   "Ela protege a futura execução, evitando que o devedor esvazie o patrimônio antes de a Fazenda cobrar a dívida. Seu efeito central é a indisponibilidade de bens."
+  ],
+  [
+   "Em que situações a medida cautelar fiscal pode ser requerida?",
+   "O post lista hipóteses como o devedor que tenta ausentar-se ou alienar bens, que está em insolvência e aliena bens, ou que, notificado para pagar, não paga ou põe bens em nome de terceiros. Outra hipótese é a de débitos que somados superam trinta por cento do patrimônio conhecido."
+  ]
+ ],
+ "115-cap20-consignacao-em-pagamento-ctn-art-164": [
+  [
+   "Quando o contribuinte pode consignar em juízo o valor do tributo?",
+   "Nos casos do art. 164 do CTN: recusa de recebimento ou subordinação dele ao pagamento de outro tributo, penalidade ou obrigação acessória; exigências administrativas sem fundamento legal; e cobrança do mesmo tributo, sobre o mesmo fato gerador, por mais de um ente público."
+  ],
+  [
+   "A consignação em pagamento serve para discutir o valor do tributo?",
+   "Não. Ela só pode tratar do crédito que o contribuinte se propõe a pagar, e quem consigna reconhece a dívida ao menos na parte oferecida. A discussão do valor cabe a outras vias, como a ação anulatória, a declaratória ou o mandado de segurança."
+  ]
+ ],
+ "116-cap20-mandado-de-seguranca-lei-12-016-2009": [
+  [
+   "Quando cabe mandado de segurança em matéria tributária?",
+   "Cabe para proteger direito líquido e certo, não amparado por habeas corpus ou habeas data, diante de violação ou justo receio dela por ato ilegal ou abusivo de autoridade. O justo receio permite a via preventiva, sem que o lançamento tenha sido feito."
+  ],
+  [
+   "O que significa direito líquido e certo?",
+   "É o direito que se prova de plano, com documentos, sem dilação probatória. Por isso o mandado de segurança serve à tese de direito e à prova documental, enquanto questões de fato complexas pedem ação ordinária."
+  ]
+ ],
+ "118-cap21-conceitos-restituicao-ressarcimento": [
+  [
+   "Qual a diferença entre restituição e ressarcimento?",
+   "A restituição é a devolução do que foi pago indevidamente ou a maior. O ressarcimento é a devolução de créditos escriturais acumulados no regime não cumulativo, como no IPI."
+  ],
+  [
+   "O que é compensação tributária?",
+   "É o encontro de contas entre o crédito do contribuinte contra a Fazenda e o débito dele, extinguindo ambos até o limite do menor. Está prevista no CTN como uma das formas de extinção do crédito tributário."
+  ]
+ ],
+ "120-cap21-o-limite-mensal-para-creditos-judici": [
+  [
+   "Existe limite para compensar créditos obtidos na Justiça com tributos federais?",
+   "Sim. O art. 74-A da Lei 9.430/1996 prevê um limite mensal, definido em ato do Ministro da Fazenda, para compensar créditos de decisões transitadas em julgado. O limite não pode ser inferior a 1/60 do valor total do crédito e não pode ser fixado para créditos inferiores a R$ 10 milhões."
+  ],
+  [
+   "Como se pede restituição ou compensação à Receita Federal?",
+   "Em regra, o pedido de restituição, o de ressarcimento e a declaração de compensação são feitos pelo programa PER/DCOMP, conforme a Instrução Normativa RFB 2.055/2021. O texto lembra que a norma foi alterada ao longo do tempo e que se deve consultar a versão consolidada, pois cada caso depende dos fatos."
+  ]
+ ],
+ "123-cap22-o-mapa-do-art-153-e-a-regra-de-ouro": [
+  [
+   "Quais impostos a União pode instituir segundo o art. 153 da Constituição?",
+   "O post lista os impostos sobre importação, exportação, renda, produtos industrializados, operações financeiras, propriedade territorial rural, grandes fortunas e o imposto seletivo, incluído pela EC 132/2023. Além disso, o art. 154 permite impostos residuais e extraordinários de guerra."
+  ],
+  [
+   "Como o post sugere estudar os impostos da União?",
+   "Pela chamada regra de ouro: cada imposto tem fato gerador próprio, definido na Constituição e detalhado no CTN. Assim, convém estudar cada imposto separadamente."
+  ]
+ ],
+ "124-cap22-os-impostos-extrafiscais-regra-do-1o": [
+  [
+   "Quais impostos o Executivo pode ter autorização para alterar por alíquota?",
+   "Os impostos de importação, exportação, IPI e IOF, que servem principalmente para regular a economia. O Executivo pode alterar suas alíquotas atendidas as condições e os limites da lei, sem ultrapassar o teto fixado por ela."
+  ],
+  [
+   "O Executivo também pode mudar a base de cálculo desses impostos?",
+   "Segundo o post, a Constituição só menciona alíquotas, e por isso a tendência é seguir a Constituição: o Executivo altera alíquotas, e a base de cálculo continua sob reserva de lei. O CTN fala em alíquotas ou bases de cálculo, mas deve ser lido à luz da Constituição."
+  ]
+ ],
+ "125-cap22-imposto-de-importacao-ii-e-imposto-d": [
+  [
+   "Qual é o fato gerador do imposto de importação?",
+   "É a entrada, no território nacional, de produtos estrangeiros (CTN, art. 19). Para mercadoria despachada para consumo, o momento é o do registro da declaração de importação, conforme indicado no post."
+  ],
+  [
+   "O que é tributado pelo imposto de exportação?",
+   "Incide sobre a saída do território nacional de produto nacional ou nacionalizado. Produto estrangeiro que apenas sai do país não é fato gerador do imposto de exportação."
+  ]
+ ],
+ "126-cap22-imposto-sobre-produtos-industrializa": [
+  [
+   "Quais são as quatro regras constitucionais do IPI?",
+   "O IPI é seletivo conforme a essencialidade do produto, não cumulativo, não incide sobre produtos industrializados destinados ao exterior e tem impacto reduzido na aquisição de bens de capital."
+  ],
+  [
+   "Quando surge o fato gerador do IPI?",
+   "Segundo o CTN, no desembaraço aduaneiro de produto de procedência estrangeira, na saída do produto do estabelecimento do importador, industrial, comerciante ou arrematante, e na arrematação em leilão de produto apreendido ou abandonado."
+  ]
+ ],
+ "127-cap22-imposto-sobre-operacoes-financeiras": [
+  [
+   "Quando nasce o IOF nas operações de crédito e de câmbio?",
+   "Nas operações de crédito, o fato gerador é a efetivação da operação pela entrega total ou parcial do valor ou sua colocação à disposição do interessado. No câmbio, é a efetivação pela entrega de moeda nacional ou estrangeira, ou de documento que a represente, ou sua colocação à disposição."
+  ],
+  [
+   "O governo pode alterar as alíquotas do IOF e quem é o contribuinte?",
+   "Sim, o Poder Executivo pode alterar as alíquotas para ajustar o imposto aos objetivos da política monetária, conforme o art. 65 do CTN. O contribuinte é qualquer das partes na operação tributada, como dispuser a lei."
+  ]
+ ],
+ "128-cap22-imposto-sobre-a-propriedade-territor": [
+  [
+   "Quando ocorre o fato gerador do ITR?",
+   "O fato gerador é a propriedade, o domínio útil ou a posse de imóvel por natureza localizado fora da zona urbana do Município. A Lei 9.393/1996 fixa a apuração anual e a ocorrência em 1º de janeiro de cada ano."
+  ],
+  [
+   "Pequenas propriedades rurais pagam ITR?",
+   "A Constituição prevê que o ITR não incide sobre pequenas glebas rurais, definidas em lei, quando exploradas pelo proprietário que não possua outro imóvel. O tamanho considerado pequeno varia conforme a localização, e cada caso depende dos fatos."
+  ]
+ ],
+ "129-cap22-imposto-sobre-grandes-fortunas-igf-e": [
+  [
+   "O imposto sobre grandes fortunas já pode ser cobrado?",
+   "A Constituição dá à União competência para instituí-lo, nos termos de lei complementar. Sem essa lei complementar o imposto não pode ser cobrado, e, segundo o curso, não há lei complementar que o institua."
+  ],
+  [
+   "O que é o Imposto Seletivo?",
+   "É um imposto, incluído pela EC 132/2023, que permite tributar a produção, a extração, a comercialização ou a importação de bens e serviços prejudiciais à saúde ou ao meio ambiente, nos termos de lei complementar. Ele incide uma única vez sobre o bem ou serviço e não incide sobre exportações."
+  ]
+ ],
+ "130-cap22-imposto-de-renda-visao-geral": [
+  [
+   "Quais critérios a Constituição manda seguir no imposto de renda?",
+   "A generalidade, a universalidade e a progressividade, na forma da lei (art. 153, § 2º, I)."
+  ],
+  [
+   "O empregador que retém o imposto de renda é o contribuinte?",
+   "Não. Contribuinte é o titular da disponibilidade da renda; o empregador que retém é responsável pela retenção e pelo recolhimento."
+  ]
+ ],
+ "132-cap23-pessoa-juridica-irpj": [
+  [
+   "Como se calcula o IRPJ da empresa no lucro real?",
+   "A alíquota é de 15% sobre o lucro, mais adicional de 10% sobre a parcela que exceder R$ 20.000,00 multiplicados pelo número de meses do período. Em um trimestre, o limite do adicional é R$ 60.000,00."
+  ],
+  [
+   "O IRPJ é apurado por qual período?",
+   "Em regra, por períodos trimestrais, encerrados em 31 de março, 30 de junho, 30 de setembro e 31 de dezembro. A empresa no lucro real pode optar por pagar mensalmente por estimativa, com apuração anual, e a forma escolhida é irretratável para o ano-calendário."
+  ]
+ ],
+ "133-cap23-lucro-real": [
+  [
+   "O que é o lucro real?",
+   "É o lucro líquido do período, apurado contabilmente e ajustado por adições, exclusões e compensações previstas ou autorizadas pela legislação. Esse regime exige escrituração completa, transmitida à Receita Federal na ECF."
+  ],
+  [
+   "A empresa pode usar todo o prejuízo acumulado para zerar o lucro de um ano?",
+   "Não. Os prejuízos fiscais só podem ser compensados até o limite de 30% do lucro líquido ajustado em cada período. No exemplo do texto, com lucro ajustado de R$ 200.000,00, a compensação máxima é de R$ 60.000,00, e o restante do prejuízo fica para períodos futuros."
+  ]
+ ],
+ "137-cap23-pessoa-fisica-verbas-e-isencoes-e-ga": [
+  [
+   "Todas as verbas recebidas do empregador sofrem imposto de renda?",
+   "Não. Segundo o post, por exemplo, férias e licença-prêmio não gozadas por necessidade do serviço, indenização por adesão a programa de demissão voluntária e indenização por danos morais não sofrem incidência, enquanto horas extras sofrem."
+  ],
+  [
+   "Como é tributado o ganho de capital da pessoa física?",
+   "O ganho com a venda de bens e direitos fica sujeito ao imposto de renda em alíquotas progressivas, que variam de 15% a 22,5% conforme o valor do ganho. Se o mesmo bem é vendido em partes, os ganhos da segunda alienação em diante são somados aos anteriores nas condições descritas no post."
+  ]
+ ],
+ "139-cap24-o-mapa-dos-impostos-locais": [
+  [
+   "Quais impostos os Estados e os Municípios podem instituir?",
+   "Somente os que a Constituição lhes entregou, em lista fechada. Aos Estados e ao DF cabem ITCMD, ICMS e IPVA, e aos Municípios e ao DF cabem IPTU, ITBI e ISS."
+  ],
+  [
+   "Por que o Distrito Federal cobra os seis impostos locais?",
+   "Porque o DF não pode ser dividido em Municípios e acumula as competências estaduais e municipais. Assim, a resposta completa sobre quem pode instituir o ISS, por exemplo, é Municípios e Distrito Federal."
+  ]
+ ],
+ "140-cap24-icms-incidencia": [
+  [
+   "Sobre o que incide o ICMS?",
+   "Incide sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, conforme o art. 155, II, da Constituição. Incide também sobre a entrada de mercadoria importada do exterior."
+  ],
+  [
+   "Circular mercadoria significa apenas movê-la de lugar?",
+   "Não. Para o post, circular é mudar a titularidade jurídica, não apenas mover fisicamente, e a natureza jurídica da operação é irrelevante para o fato gerador."
+  ]
+ ],
+ "141-cap24-icms-as-regras-do-art-155-2o-da-cons": [
+  [
+   "O que a não cumulatividade significa no ICMS?",
+   "Significa que se compensa o que é devido em cada operação com o montante cobrado nas operações anteriores, pelo mesmo ou por outro Estado ou pelo Distrito Federal."
+  ],
+  [
+   "Quem fixa as alíquotas interestaduais do ICMS?",
+   "O Senado Federal, por resolução. O post indica que o Senado também pode fixar alíquotas mínimas internas e, para resolver conflito entre Estados, máximas."
+  ]
+ ],
+ "143-cap24-icms-beneficios-fiscais-e-deliberaca": [
+  [
+   "Um Estado pode conceder benefício de ICMS sozinho?",
+   "Não. A Constituição exige que os benefícios fiscais de ICMS sejam concedidos por deliberação dos Estados e do Distrito Federal, na forma da LC 24/1975, por convênios. A inobservância acarreta a nulidade do ato e a ineficácia do crédito fiscal do adquirente da mercadoria."
+  ],
+  [
+   "O IPVA incide sobre barcos e aviões?",
+   "Após a EC 132/2023, a Constituição passou a prever a incidência sobre veículos terrestres, aquáticos e aéreos, com exceções. Entre elas estão, por exemplo, aeronaves agrícolas, embarcações usadas em transporte aquaviário ou na pesca e tratores e máquinas agrícolas."
+  ]
+ ],
+ "146-cap24-itbi": [
+  [
+   "Sobre quais operações incide o ITBI?",
+   "O ITBI incide sobre a transmissão inter vivos, por ato oneroso, de bens imóveis e de direitos reais sobre imóveis, exceto os de garantia, e sobre a cessão de direitos a sua aquisição. Não incide sobre transmissão causa mortis nem sobre doação, que são do ITCMD."
+  ],
+  [
+   "O ITBI incide quando um imóvel é usado para integralizar capital de uma empresa?",
+   "Em regra, a Constituição afasta o ITBI nessa hipótese e nas operações de fusão, incorporação, cisão ou extinção de pessoa jurídica. A exceção ocorre quando a atividade preponderante do adquirente for a compra e venda desses bens, a locação de imóveis ou o arrendamento mercantil."
+  ]
+ ],
+ "147-cap24-iss": [
+  [
+   "Sobre o que incide o ISS?",
+   "O ISS incide sobre serviços de qualquer natureza não compreendidos no ICMS, definidos em lei complementar, que é a LC 116/2003. O fato gerador é a prestação de serviços constantes da lista anexa, ainda que não sejam a atividade preponderante do prestador."
+  ],
+  [
+   "A lista de serviços do ISS pode ser interpretada de forma ampla?",
+   "A lista é taxativa, mas admite interpretação extensiva dos itens para abranger serviços congêneres e inerentes. Esse é o entendimento corrente nos tribunais superiores, segundo o post."
+  ]
+ ],
+ "148-cap25-por-que-a-nao-cumulatividade-importa": [
+  [
+   "O que é o efeito cascata nos tributos?",
+   "É quando o imposto incide sobre o imposto das etapas anteriores da cadeia, porque cada venda seria tributada por inteiro. Quanto mais longa a cadeia, mais pesado fica o tributo."
+  ],
+  [
+   "Como a não cumulatividade resolve esse problema?",
+   "O imposto devido em cada operação é compensado com o montante cobrado nas operações anteriores, e cada contribuinte paga apenas sobre o valor que agregou. A soma recolhida por todos equivale à alíquota aplicada ao preço final."
+  ]
+ ],
+ "149-cap25-o-credito-direito-vedacoes-e-estorno": [
+  [
+   "O que é o direito de crédito no ICMS?",
+   "A LC 87 assegura ao contribuinte o direito de se creditar do imposto cobrado anteriormente nas operações em que houve entrada de mercadoria no estabelecimento, além de certos serviços de transporte e de comunicação. Há vedações e regras específicas, como o aproveitamento em parcelas dos bens do ativo permanente."
+  ],
+  [
+   "Quando o contribuinte precisa estornar o crédito?",
+   "Deve estornar, isto é, anular o crédito, por exemplo quando a mercadoria entrada é objeto de saída não tributada ou isenta e isso era imprevisível na entrada. O post lembra que não se estornam créditos de mercadorias destinadas ao exterior."
+  ]
+ ],
+ "151-cap25-base-de-calculo-por-dentro-e-o-tema": [
+  [
+   "O que significa dizer que o ICMS é calculado \"por dentro\"?",
+   "Significa que o montante do próprio imposto integra a sua base de cálculo. Pela fórmula do texto, o preço com imposto é o valor líquido dividido por (1 menos a alíquota); com alíquota de 20% e valor líquido de R$ 80, o preço é R$ 100 e o imposto é R$ 20."
+  ],
+  [
+   "O ICMS entra na base de cálculo do PIS e da Cofins?",
+   "Não. No Tema 69, o STF fixou a tese de que o ICMS não compõe a base do PIS e da Cofins, e o ICMS a excluir é o destacado na nota fiscal. Os efeitos foram modulados a partir de 15 de março de 2017, ressalvadas as ações e procedimentos administrativos protocolados até essa data."
+  ]
+ ],
+ "153-cap25-energia-combustiveis-transporte-e-ou": [
+  [
+   "A alíquota do ICMS sobre energia e combustíveis pode ser mais alta que a geral?",
+   "Segundo o post, a LC 194/2022 classificou combustíveis, gás natural, energia elétrica, comunicações e transporte coletivo como bens e serviços essenciais, que não podem ter alíquota superior à das operações em geral."
+  ],
+  [
+   "O ICMS incide sobre transporte?",
+   "Sim, o ICMS incide sobre o transporte interestadual e intermunicipal, e o transporte municipal puro é objeto do ISS. O fato gerador ocorre no início da prestação."
+  ]
+ ],
+ "154-cap25-guerra-fiscal-no-iss-e-a-transicao-p": [
+  [
+   "O que é a guerra fiscal no ISS?",
+   "É a situação em que Municípios reduzem alíquotas, livres entre zero e 5%, para atrair prestadores de serviço. A LC 116, art. 8º-A, fixou a alíquota mínima de 2% e vedou incentivos que reduzam a carga abaixo desse piso, com algumas exceções."
+  ],
+  [
+   "O que acontece com o ICMS e o ISS na transição para o IBS?",
+   "Em 2026 continuam sendo cobrados normalmente, em ano de teste do IBS e da CBS, e de 2029 a 2032 têm as alíquotas reduzidas gradualmente. A extinção está prevista para 2033."
+  ]
+ ],
+ "155-cap26-por-que-uma-reforma-e-o-desenho-iva": [
+  [
+   "Por que a tributação do consumo precisava de reforma?",
+   "Porque era fragmentada entre PIS, Cofins, IPI, ICMS e ISS, cada um com legislação, base e regras de crédito próprias. O post cita problemas como guerra fiscal, disputas entre mercadoria e serviço, créditos represados e custo de conformidade elevado."
+  ],
+  [
+   "O que significa IVA dual?",
+   "Significa que dois tributos, IBS e CBS, com dois sujeitos ativos, seguem as mesmas regras materiais. A Constituição impõe essa uniformidade no art. 149-B."
+  ]
+ ],
+ "156-cap26-o-ibs-na-constituicao-art-156-a": [
+  [
+   "O que é o IBS e quem tem competência sobre ele?",
+   "É o imposto sobre bens e serviços previsto no art. 156-A da Constituição, instituído por lei complementar e de competência compartilhada entre Estados, Distrito Federal e Municípios. Ele acaba com a divisão entre ICMS e ISS."
+  ],
+  [
+   "Onde o IBS é cobrado e ele incide nas exportações?",
+   "O imposto é cobrado no destino, onde o bem ou serviço é consumido, pelo somatório das alíquotas do Estado e do Município de destino. Não incide na exportação, e o exportador mantém e aproveita seus créditos."
+  ]
+ ],
+ "157-cap26-a-cbs-e-o-imposto-seletivo": [
+  [
+   "O que é a CBS?",
+   "É a contribuição social da União sobre bens e serviços, prevista no art. 195, V, da Constituição, com a mesma estrutura do IBS. Sua alíquota é fixada pela União por lei ordinária, e o PIS e a Cofins são extintos em 2027."
+  ],
+  [
+   "O que é o Imposto Seletivo e sobre o que ele incide?",
+   "É um imposto da União sobre a produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente. Ele não incide sobre exportações nem sobre energia elétrica e telecomunicações, incide uma única vez sobre o bem ou serviço e passa a ser cobrado a partir de 2027."
+  ]
+ ],
+ "158-cap26-os-elementos-da-lc-214-2025": [
+  [
+   "O que a LC 214 instituiu e sobre quais operações incide?",
+   "A LC 214 instituiu o IBS e a CBS. A incidência recai sobre operações onerosas com bens ou serviços, isto é, qualquer fornecimento com contraprestação."
+  ],
+  [
+   "As exportações pagam IBS e CBS?",
+   "Segundo o post, as exportações de bens e serviços são imunes. A imunidade de entidades como templos e partidos vale quando elas fornecem, mas não alcança as aquisições que fazem."
+  ]
+ ],
+ "159-cap26-o-comite-gestor-do-ibs": [
+  [
+   "O que faz o Comitê Gestor do IBS?",
+   "Exerce, de forma integrada e em nome de Estados, DF e Municípios, competências como editar o regulamento único do imposto, arrecadar e distribuir o produto aos entes e decidir o contencioso administrativo."
+  ],
+  [
+   "Como é composto o Conselho Superior do Comitê Gestor?",
+   "Tem 54 membros titulares: 27 representantes dos Estados e do DF e 27 dos Municípios e do DF. As deliberações exigem, cumulativamente, maioria absoluta dos representantes dos Estados e do DF que corresponda a mais de 50% da população do País e maioria absoluta dos representantes dos Municípios e do DF."
+  ]
+ ],
+ "160-cap26-contencioso-do-ibs-e-da-cbs-e-repart": [
+  [
+   "Onde corre o processo administrativo do IBS?",
+   "Corre no Comitê Gestor e foi disciplinado pela LC 227/2026. A impugnação tem prazo de 20 dias contados da intimação do lançamento, e os prazos são contados em dias úteis."
+  ],
+  [
+   "Quem julga conflitos entre entes federativos sobre IBS e CBS?",
+   "Conflitos entre entes federativos, ou entre eles e o Comitê, são julgados originariamente pelo STJ, segundo o post."
+  ]
+ ],
+ "161-cap26-transicao-a-linha-do-tempo": [
+  [
+   "O que acontece em 2026 na transição para o IBS e a CBS?",
+   "É o ano de teste: o IBS é cobrado à alíquota estadual de 0,1% e a CBS à de 0,9%, compensáveis com o PIS e a Cofins devidos. Na prática, o período é informativo, desde que cumpridas as obrigações acessórias."
+  ],
+  [
+   "Quando ICMS e ISS deixam de existir?",
+   "Pelo cronograma do post, em 2033, quando o IBS passa a ser o imposto estadual-municipal sobre o consumo. De 2029 a 2032, as alíquotas do ICMS e do ISS caem gradualmente."
+  ]
+ ],
+ "162-cap26-decisoes-e-normas-essenciais": [
+  [
+   "Quais normas criaram e regulamentaram o IBS, a CBS e o Imposto Seletivo?",
+   "A EC 132/2023 criou o IBS, a CBS e o IS, e a LC 214/2025 os instituiu. A LC 227/2026 trouxe alterações, como o CGIBS e o processo administrativo do IBS, o Decreto 12.955/2026 regulamenta a CBS e a Resolução CGIBS nº 6/2026 traz o regulamento do IBS."
+  ],
+  [
+   "Já existe jurisprudência consolidada do STF sobre a EC 132?",
+   "Segundo o texto, não havia, até a data de referência, jurisprudência consolidada do STF sobre a EC 132 que dispense a consulta de cada tema no portal do tribunal. Por isso é recomendável acompanhar cada assunto separadamente."
+  ]
+ ],
+ "163-cap27-por-que-o-direito-aduaneiro-e-um-sub": [
+  [
+   "Por que o direito aduaneiro é tratado como um subsistema?",
+   "Porque, ao cruzar a fronteira, a mercadoria envolve três preocupações do Estado: a fiscal, a econômica e a de segurança e controle. Por isso o controle aduaneiro não se confunde com o lançamento tributário comum."
+  ],
+  [
+   "O que a autoridade aduaneira pode fazer com mercadorias?",
+   "A Receita Federal fiscaliza veículos, cargas, pessoas e mercadorias, e pode reter mercadorias, aplicar multas específicas e aplicar a pena de perdimento, algo sem paralelo nos demais tributos."
+  ]
+ ],
+ "164-cap27-imposto-de-importacao-ii": [
+  [
+   "Qual o fato gerador do imposto de importação?",
+   "É a entrada da mercadoria estrangeira no território nacional, segundo o Decreto-Lei 37/1966 e o Regulamento Aduaneiro. O imposto incide sobre mercadoria estrangeira, inclusive bagagem, presentes e amostras."
+  ],
+  [
+   "Por que o imposto de importação é chamado de extrafiscal?",
+   "Porque é instrumento de política econômica e de proteção do mercado interno, e não apenas de arrecadação. Por isso o Poder Executivo é autorizado a alterar as alíquotas, atendidas as condições e os limites da lei."
+  ]
+ ],
+ "165-cap27-tributos-que-acompanham-a-importacao": [
+  [
+   "Que tributos podem incidir numa importação além do imposto de importação?",
+   "O post cita o ICMS, o IPI, o PIS e a Cofins na importação, o IOF-câmbio quando há remessa para pagamento, e o IBS e a CBS no calendário da reforma."
+  ],
+  [
+   "O ICMS na importação é cobrado de quem não é contribuinte habitual?",
+   "Sim. A Constituição determina a incidência sobre a entrada de bem ou mercadoria importados por pessoa física ou jurídica, ainda que não seja contribuinte habitual. O imposto cabe ao Estado do domicílio ou estabelecimento do destinatário."
+  ]
+ ],
+ "166-cap27-valoracao-aduaneira": [
+  [
+   "O que é o valor aduaneiro e como ele é, em regra, definido?",
+   "É a base de cálculo do imposto de importação ad valorem. A regra central é o valor de transação, isto é, o preço efetivamente pago ou a pagar pela mercadoria vendida para exportação ao País, com os ajustes do Acordo."
+  ],
+  [
+   "Os métodos de valoração aduaneira podem ser escolhidos livremente?",
+   "Não. Eles são aplicados em ordem sucessiva, e só se passa ao método seguinte quando o anterior não puder ser aplicado. O último recurso usa critérios razoáveis com base em dados disponíveis no País."
+  ]
+ ],
+ "167-cap27-regimes-aduaneiros-especiais-e-outro": [
+  [
+   "O que são regimes aduaneiros especiais?",
+   "São regimes em que a mercadoria entra, permanece ou sai do País com suspensão ou isenção de tributos, para fins econômicos específicos e sujeita a controle, finalidade e prazo. Exemplos citados são trânsito aduaneiro, admissão temporária, drawback e entreposto aduaneiro."
+  ],
+  [
+   "A suspensão de tributos nesses regimes significa perdão da dívida?",
+   "Não. Se a condição não é cumprida, como quando a mercadoria não é reexportada ou o produto não é exportado, o tributo suspenso torna-se exigível, com os acréscimos. No drawback, por exemplo, só a pessoa jurídica habilitada pela SECEX pode usar a suspensão."
+  ]
+ ],
+ "168-cap27-zona-franca-de-manaus": [
+  [
+   "O que é a Zona Franca de Manaus?",
+   "É uma área de livre comércio de importação e de exportação e de incentivos fiscais especiais, criada pelo Decreto-Lei 288/1967. Sua finalidade é criar no interior da Amazônia um centro industrial, comercial e agropecuário."
+  ],
+  [
+   "Vender produtos nacionais para a Zona Franca de Manaus equivale a exportar?",
+   "Segundo o post, a venda de produtos de origem nacional para consumo ou industrialização na ZFM, ou para reexportação ao estrangeiro, é equiparada, para todos os efeitos fiscais, a uma exportação brasileira. Há exclusões, como petróleo, lubrificantes e combustíveis."
+  ]
+ ],
+ "170-cap28-ideia-central-competencia-nao-e-titu": [
+  [
+   "Quem institui o tributo sempre fica com toda a receita?",
+   "Não. A Constituição, nos arts. 157 a 162, manda que parte do produto seja entregue a outro ente. Essa repartição corrige desequilíbrios, já que a União concentra a arrecadação e Estados e Municípios concentram as despesas."
+  ],
+  [
+   "A repartição de receitas transfere a competência para outro ente?",
+   "Não. Continua a ser o ente instituidor quem legisla, lança e cobra. O ente beneficiário passa a ter um direito constitucional de receber, que não pode ser frustrado por ato do ente arrecadador."
+  ]
+ ],
+ "171-cap28-o-que-pertence-aos-municipios-art-15": [
+  [
+   "Que parcela do ITR pertence aos Municípios?",
+   "Pertencem aos Municípios 50% do ITR dos imóveis situados em seu território. Será 100% se o Município optar por fiscalizar e cobrar o imposto."
+  ],
+  [
+   "Qual parcela do ICMS e do IPVA fica com os Municípios?",
+   "Ficam com 25% do ICMS e 50% do IPVA dos veículos automotores licenciados em seu território. Há também 25% da parcela do IBS distribuída aos Estados."
+  ]
+ ],
+ "172-cap28-o-que-a-uniao-entrega-arts-159-e-159": [
+  [
+   "Quanto da arrecadação do imposto de renda e do IPI a União entrega aos fundos de participação?",
+   "A União entrega 50% do produto, distribuídos entre o FPE (21,5%), o FPM (22,5%), programas de financiamento das regiões Norte, Nordeste e Centro-Oeste (3%) e três parcelas adicionais do FPM de 1% cada."
+  ],
+  [
+   "Por que os Estados exportadores recebem parte do IPI?",
+   "Porque 10% do IPI são entregues aos Estados e ao Distrito Federal proporcionalmente às exportações de produtos industrializados. A lógica é compensar os entes exportadores, já que as exportações são imunes ao ICMS."
+  ]
+ ],
+ "173-cap28-garantias-e-transparencia-arts-160-a": [
+  [
+   "A União pode reter o dinheiro que deve repassar a Estados e Municípios?",
+   "Em regra, não: o art. 160 veda a retenção ou qualquer restrição à entrega dos recursos atribuídos aos Estados, ao DF e aos Municípios. A exceção permite que União e Estados condicionem a entrega ao pagamento de seus créditos e à aplicação mínima em ações e serviços públicos de saúde."
+  ],
+  [
+   "Como é garantida a transparência da arrecadação e do repasse?",
+   "Pelo art. 162, União, Estados, DF e Municípios divulgam, até o último dia do mês seguinte ao da arrecadação, os valores arrecadados, os recursos recebidos e entregues e os critérios de rateio. Os dados da União são discriminados por Estado e Município, e os dos Estados, por Município."
+  ]
+ ],
+ "175-cap28-o-regime-tributos-abrangidos-e-forma": [
+  [
+   "Quais tributos são pagos pelo Simples Nacional?",
+   "O Simples Nacional unifica o recolhimento mensal, em documento único, de IRPJ, IPI, CSLL, Cofins, PIS/Pasep, Contribuição Patronal Previdenciária, ICMS e ISS. Há ressalvas, como IOF, imposto de importação e ITR, que não estão no regime."
+  ],
+  [
+   "A opção pelo Simples Nacional pode ser desfeita durante o ano?",
+   "Segundo o post, a opção é irretratável para todo o ano-calendário, e o enquadramento considera a receita bruta do ano anterior. Os prazos de opção devem ser conferidos nas normas vigentes."
+  ]
+ ],
+ "180-cap29-vinculacao-de-receitas-e-destino-do": [
+  [
+   "Por que a receita de impostos não pode ser vinculada a uma despesa específica?",
+   "Porque o imposto é um tributo não vinculado a atividade estatal específica, e a vedação garante que o Parlamento decida a cada exercício, pela lei orçamentária, para onde vai o dinheiro. É a regra do art. 167, IV, da Constituição."
+  ],
+  [
+   "Existem exceções à vedação de vincular a receita de impostos?",
+   "Sim. Entre elas estão a repartição prevista nos arts. 158 e 159, as ações e serviços públicos de saúde, a manutenção e o desenvolvimento do ensino, as atividades da administração tributária e as garantias a operações de crédito por antecipação de receita."
+  ]
+ ],
+ "181-cap29-reparticao-de-receitas-tributarias-e": [
+  [
+   "O repasse de receitas tributárias aos Municípios e Estados é um favor da União?",
+   "Não. Segundo o post, os valores repassados são transferências obrigatórias, não dependem de convênio e não são favor da União."
+  ],
+  [
+   "A dívida pública é um tributo?",
+   "Não. É receita de capital e gera obrigação futura. O empréstimo compulsório, por outro lado, é tributo e não é dívida pública no sentido de operação de crédito."
+  ]
+ ],
+ "182-cap29-precatorios-compensacao-e-o-dever-do": [
+  [
+   "Quem escolhe entre receber o indébito por precatório ou por compensação?",
+   "O contribuinte. Pela Súmula 461 do STJ, citada no post, ele pode optar por receber o indébito reconhecido em sentença declaratória transitada em julgado por precatório ou por compensação, e a escolha não é da Fazenda."
+  ],
+  [
+   "Como os precatórios são pagos?",
+   "Os débitos da Fazenda decorrentes de sentença transitada em julgado são pagos pela ordem cronológica de apresentação, com dotações orçamentárias, salvo as obrigações de pequeno valor. O regime foi alterado por emendas constitucionais, então convém consultar o texto atual da Constituição."
+  ]
+ ],
+ "183-cap30-do-ilicito-administrativo-ao-crime": [
+  [
+   "Infração tributária e crime tributário são a mesma coisa?",
+   "Não. A infração administrativa leva ao lançamento do tributo e à multa, em regra com responsabilidade objetiva, apurada em procedimento administrativo. O crime exige conduta tipificada em lei penal, dolo, em regra, e processo penal próprio, com pena de prisão e/ou multa penal."
+  ],
+  [
+   "Qual a Justiça competente para julgar crimes contra a ordem tributária?",
+   "Os crimes contra tributos da União são de competência da Justiça Federal. Os relativos a tributos estaduais, distritais e municipais, como ICMS, IPVA e ISS, são julgados pela Justiça comum estadual."
+  ]
+ ],
+ "184-cap30-crimes-materiais-contra-a-ordem-trib": [
+  [
+   "O que é crime contra a ordem tributária segundo o art. 1º?",
+   "Constitui crime suprimir ou reduzir tributo, ou contribuição social e qualquer acessório, por condutas como omitir informação, prestar declaração falsa, fraudar a fiscalização ou falsificar nota fiscal. A pena é de reclusão de 2 a 5 anos, e multa."
+  ],
+  [
+   "Basta fraudar para o crime do art. 1º se consumar?",
+   "Não, segundo o post: o crime é de resultado (material), e sem redução ou supressão do tributo a conduta fraudulenta, isoladamente, não consuma o crime. Isso se liga ao momento do lançamento definitivo."
+  ]
+ ],
+ "185-cap30-crimes-formais-art-2o-funcionais-art": [
+  [
+   "O que são os crimes do art. 2º da Lei 8.137?",
+   "São condutas como fazer declaração falsa ou omitir declaração para eximir-se de tributo, deixar de recolher tributo descontado ou cobrado e usar programa que permita contabilidade diversa da informada à Fazenda. A pena é de detenção de 6 meses a 2 anos, e multa."
+  ],
+  [
+   "Por que esses crimes são chamados de formais?",
+   "Porque a lei descreve a conduta e dispensa o resultado, que seria a supressão do tributo. Por isso, segundo o post, a Súmula Vinculante 24 não se aplica a eles."
+  ]
+ ],
+ "187-cap30-crimes-previdenciarios-codigo-penal": [
+  [
+   "Qual a diferença entre apropriação indébita previdenciária e sonegação de contribuição previdenciária?",
+   "Na apropriação indébita previdenciária (art. 168-A do CP), há omissão, sem fraude: deixar de repassar contribuições recolhidas. Na sonegação (art. 337-A), há supressão ou redução da contribuição mediante fraude."
+  ],
+  [
+   "Qual a pena prevista para esses dois crimes?",
+   "O quadro do post indica reclusão de 2 a 5 anos e multa para ambos. Os tipos foram incluídos pela Lei 9.983/2000, e o caso concreto depende dos fatos."
+  ]
+ ],
+ "188-cap30-representacao-fiscal-parcelamento-e": [
+  [
+   "Quando a representação fiscal para fins penais é enviada ao Ministério Público?",
+   "Depois de proferida a decisão final, na esfera administrativa, sobre a exigência do crédito tributário. Havendo parcelamento, só é encaminhada após a exclusão do devedor do parcelamento."
+  ],
+  [
+   "O parcelamento afeta a punição criminal?",
+   "Segundo o post, a pretensão punitiva fica suspensa enquanto a pessoa estiver no parcelamento, se o pedido foi formalizado antes do recebimento da denúncia, e a punibilidade se extingue com o pagamento integral. Há exceções, como o devedor contumaz, e cada caso depende dos fatos."
+  ]
+ ],
+ "189-cap30-descaminho-contrabando-e-continuidad": [
+  [
+   "Qual a diferença entre descaminho e contrabando?",
+   "O descaminho é iludir o pagamento de direito ou imposto devido sobre mercadoria permitida, protegendo o erário, com pena de reclusão de 1 a 4 anos. O contrabando é importar ou exportar mercadoria proibida, com pena de reclusão de 2 a 5 anos."
+  ],
+  [
+   "O princípio da insignificância vale para o descaminho?",
+   "O STJ admite a insignificância no descaminho quando o débito tributário não ultrapassar R$ 20.000,00, mas em 2024 firmou que a reiteração da conduta a impede, independentemente do valor. No contrabando, a orientação geral é afastá-la, e cada caso depende dos fatos."
+  ]
+ ],
+ "190-cap31-metodo-a-pergunta-ponte-e-tributacao": [
+  [
+   "Como o post propõe analisar um problema entre a tributação e outro ramo do direito?",
+   "Com três perguntas, nesta ordem: o que aconteceu, qualificando o fato pelas regras do ramo de origem; se há norma tributária específica; e se há conflito entre elas. A lei tributária pode escolher o fato como hipótese de incidência, declará-lo isento ou imune, ou atribuir responsabilidade a terceiro."
+  ],
+  [
+   "Quais tributos costumam incidir quando o empregador paga verbas ao empregado?",
+   "O post cita as contribuições previdenciárias e o imposto de renda retido na fonte, além do FGTS, que não é tributo, mas depósito de natureza trabalhista e social. A pergunta central é se a verba remunera o trabalho ou repara uma perda."
+  ]
+ ],
+ "191-cap31-tributacao-e-direito-ambiental": [
+  [
+   "Como o tributo pode ser usado na política ambiental?",
+   "De duas maneiras: pela indução negativa, em que quem polui paga mais, e pela indução positiva, em que quem preserva paga menos, por meio de isenções, reduções, créditos e diferimentos. É uma forma de extrafiscalidade."
+  ],
+  [
+   "O que mudou com a EC 132/2023 em matéria ambiental?",
+   "A defesa do meio ambiente passou a figurar entre os princípios que o Sistema Tributário Nacional deve observar, e o Imposto Seletivo pode alcançar bens e serviços prejudiciais à saúde ou ao meio ambiente, nos termos de lei complementar. Os parâmetros e as alíquotas dependem da legislação complementar e ordinária."
+  ]
+ ],
+ "192-cap31-tributacao-e-direito-penal-e-tributa": [
+  [
+   "O que diz a Súmula Vinculante 24 sobre crimes tributários?",
+   "Segundo o post, o crime material depende do lançamento definitivo, de modo que a esfera penal depende da conclusão da esfera administrativa tributária. Segundo notícias oficiais do STF, a regra pode ser mitigada conforme as peculiaridades do caso."
+  ],
+  [
+   "Responsabilidade tributária e responsabilidade penal são a mesma coisa?",
+   "Não. A tributária é patrimonial e pode alcançar terceiros, enquanto a penal é pessoal, exige culpabilidade e não se presume."
+  ]
+ ],
+ "194-cap31-tributacao-e-direito-do-consumidor": [
+  [
+   "O consumidor paga tributo no preço dos produtos?",
+   "Nos tributos indiretos, como ICMS, IPI e ISS, o ônus econômico é repassado ao consumidor, embora o sujeito passivo seja o comerciante ou industrial. A Lei 12.741/2012 exige informar ao consumidor os tributos embutidos no preço."
+  ],
+  [
+   "O consumidor pode pedir restituição de tributo indireto pago a mais?",
+   "Em regra, o STJ firmou que o contribuinte de fato não tem legitimidade para a ação de repetição de indébito, embora haja exceções, como no caso de tarifas de energia elétrica. O post recomenda confirmar o precedente em cada caso."
+  ]
+ ],
+ "195-cap31-outros-pontos-de-fronteira-visao-rap": [
+  [
+   "Com quais outros ramos do direito o direito tributário se relaciona?",
+   "O texto lista o direito civil, o administrativo, o constitucional, o processual civil, o internacional e o financeiro. Cada um tem seus pontos de contato, como contratos e heranças (ITCMD e ITBI), processo administrativo, controle de constitucionalidade e execução fiscal."
+  ],
+  [
+   "Para ser sujeito passivo de tributo é preciso ter capacidade civil?",
+   "Não. O art. 126 do CTN dispensa a capacidade civil para ser sujeito passivo, segundo o texto. Isso ilustra como o direito civil se liga ao tributário, sem que os conceitos sejam idênticos."
+  ]
+ ],
+ "196-cap32-como-ler-a-jurisprudencia-tributaria": [
+  [
+   "O que muda entre súmula vinculante e súmula do STJ?",
+   "A súmula vinculante do STF vincula os demais órgãos do Judiciário e a administração pública, e sujeita-se a reclamação. A súmula do STJ sintetiza a jurisprudência dominante e serve de orientação forte, mas não é vinculante."
+  ],
+  [
+   "Uma tese sobre um tributo vale automaticamente para outro tributo?",
+   "Não. Segundo o post, a tese sobre PIS/Cofins não se estende automaticamente a outro tributo, e a tese sobre IRPJ e CSLL não se estende, por si só, a PIS e Cofins. Convém verificar o que foi decidido, a data e o tributo coberto."
+  ]
+ ]
+}
