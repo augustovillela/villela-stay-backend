@@ -1,1 +1,1412 @@
-{}
+{
+ "001-cap01-o-que-e-o-direito-internacional-publ": [
+  [
+   "Qual é a diferença entre Direito Internacional Público e Direito Internacional Privado?",
+   "O Direito Internacional Público disciplina as relações entre os sujeitos de direito internacional, como os Estados e as organizações internacionais. Já o Direito Internacional Privado resolve qual lei e qual juiz valem em relações privadas com elemento estrangeiro, como um contrato entre empresas de países diferentes."
+  ],
+  [
+   "Quem são os sujeitos de direito internacional?",
+   "São os titulares de direitos e deveres dados diretamente pela ordem internacional. O Estado é o sujeito originário, as organizações internacionais são sujeitos derivados, porque nascem da vontade dos Estados, e o indivíduo tem personalidade em medida limitada."
+  ]
+ ],
+ "002-cap01-natureza-do-dip-direito-de-coordenac": [
+  [
+   "Por que se diz que o direito internacional é um direito de coordenação?",
+   "Porque, na ordem internacional, os Estados são soberanos e iguais, e não existe um legislador mundial, um tribunal com jurisdição obrigatória universal nem uma polícia global. Por isso as relações são horizontais, e não de subordinação como no direito interno."
+  ],
+  [
+   "Sem uma sanção centralizada, o direito internacional pode ser considerado direito de verdade?",
+   "Segundo o post, a resposta tradicional é que os Estados invocam o DIP como direito e justificam seus atos em termos jurídicos, que a maior parte da vida internacional funciona por regras seguidas e que existem mecanismos de aplicação, descentralizados e, em alguns casos, centralizados."
+  ]
+ ],
+ "004-cap01-dip-e-direito-interno-monismo-e-dual": [
+  [
+   "Qual a diferença entre dualismo e monismo?",
+   "No dualismo, a ordem internacional e a ordem interna são duas ordens distintas, e o tratado só vale internamente depois de incorporado por ato do Estado. No monismo há uma só ordem jurídica, e o tratado em vigor integra automaticamente a ordem interna, sem ato de transformação."
+  ],
+  [
+   "Um país pode deixar de cumprir um tratado porque sua lei interna manda de outro modo?",
+   "Não. Segundo a regra da Convenção de Viena citada no post (art. 27), uma parte não pode invocar o direito interno para justificar o descumprimento de um tratado. Assim, o Estado responde pela violação ainda que a lei interna a determine."
+  ]
+ ],
+ "005-cap01-os-grandes-debates-teoricos-e-visao": [
+  [
+   "O que é o voluntarismo no direito internacional?",
+   "É a ideia de que o direito internacional deriva da vontade dos Estados, expressa em tratados (consentimento expresso) ou no costume (consentimento tácito). A dificuldade é explicar normas que obrigam sem consentimento, como o jus cogens."
+  ],
+  [
+   "O que significa a fragmentação do direito internacional?",
+   "É o debate gerado pela multiplicação de tribunais e regimes especializados, com o risco de decisões divergentes sobre uma mesma norma. A resposta usual é afirmar a unidade do sistema por meio da interpretação sistemática dos tratados."
+  ]
+ ],
+ "006-cap02-panorama-fontes-e-sujeitos-e-o-art-3": [
+  [
+   "O que significa dizer que uma norma tem uma fonte no Direito Internacional?",
+   "Fonte de direito é o modo pelo qual uma norma se forma e adquire validade. No Direito Internacional, que não tem um legislador central, as fontes refletem o consentimento dos Estados, no caso do tratado, e a prática, no caso do costume."
+  ],
+  [
+   "Quais fontes o Estatuto da Corte Internacional de Justiça manda a Corte aplicar?",
+   "O art. 38 do Estatuto manda a Corte aplicar as convenções internacionais, o costume internacional, os princípios gerais de direito e, como meio auxiliar, as decisões judiciárias e a doutrina dos publicistas mais qualificados. Cada caso depende dos fatos e das normas envolvidas."
+  ]
+ ],
+ "007-cap02-o-costume-internacional": [
+  [
+   "O que é preciso para existir um costume internacional?",
+   "O costume tem dois elementos: o material, que é a prática geral, constante e uniforme dos Estados, e o subjetivo, que é a convicção de que a prática é obrigatória porque o direito assim exige. É esse segundo elemento que o distingue da mera cortesia."
+  ],
+  [
+   "Como se prova um costume internacional diante de um juiz?",
+   "O juiz conhece o direito internacional, mas o conteúdo do costume precisa ser demonstrado por quem o invoca, mostrando a prática e a convicção. Podem servir de prova tratados, leis e decisões internas, atos diplomáticos e resoluções de organizações, sendo que uma resolução, sozinha, não é costume."
+  ]
+ ],
+ "008-cap02-principios-gerais-de-direito-decisoe": [
+  [
+   "As decisões de tribunais internacionais funcionam como precedentes obrigatórios?",
+   "Não. Como a decisão da Corte só é obrigatória para as partes e para o caso em questão, não existe stare decisis no direito internacional. Na prática, porém, a jurisprudência da CIJ tem grande peso persuasivo e os tribunais citam os precedentes uns dos outros."
+  ],
+  [
+   "O que é uma norma de jus cogens e que efeito ela tem sobre os tratados?",
+   "É uma norma imperativa de Direito Internacional geral, aceita pela comunidade internacional dos Estados como um todo, da qual nenhuma derrogação é permitida. Segundo o post, é nulo o tratado que, ao ser concluído, conflite com essa norma, e o tratado existente que entre em conflito com uma nova norma imperativa se extingue."
+  ]
+ ],
+ "009-cap02-soft-law-e-deliberacoes-de-organizac": [
+  [
+   "O que é soft law e para que serve numa decisão?",
+   "Soft law é o conjunto de declarações, resoluções recomendatórias, princípios e diretrizes sem força obrigatória própria. Na decisão, ela orienta a interpretação de norma obrigatória, evidencia costume em formação e fixa um padrão de cuidado esperado."
+  ],
+  [
+   "Quais requisitos um Estado precisa reunir para ser pessoa de direito internacional?",
+   "Pela Convenção de Montevidéu citada no post, o Estado deve ter população permanente, território determinado, governo e capacidade de entrar em relações com os demais Estados. O post explica que não se exige número mínimo de habitantes nem fronteiras totalmente definidas."
+  ]
+ ],
+ "010-cap02-territorio-e-aquisicao-e-faixa-de-fr": [
+  [
+   "O que é território para o direito internacional e como um Estado pode adquiri-lo?",
+   "Território é o espaço sobre o qual o Estado exerce soberania, do solo ao espaço aéreo, passando pelas águas interiores e pelo mar territorial. Entre os modos clássicos de aquisição estão a ocupação, a cessão, a acessão e a prescrição aquisitiva, enquanto a conquista pela força é ilícita."
+  ],
+  [
+   "O que é a faixa de fronteira no Brasil?",
+   "É a faixa de até cento e cinquenta quilômetros de largura ao longo das fronteiras terrestres, considerada fundamental para a defesa do território nacional. Sua ocupação e utilização são reguladas em lei, e certos atos nela exigem assentimento prévio do órgão competente de defesa."
+  ]
+ ],
+ "011-cap02-o-art-4o-da-constituicao-e-a-jurispr": [
+  [
+   "Qual é a ligação entre o art. 4º da Constituição e a imunidade de jurisdição dos Estados estrangeiros?",
+   "A igualdade entre os Estados e a não intervenção são o fundamento clássico da imunidade de jurisdição. Já a prevalência dos direitos humanos orienta a escolha da norma mais protetiva."
+  ],
+  [
+   "O que o STF decidiu no Tema 944 sobre a imunidade de Estados estrangeiros?",
+   "O STF fixou que atos ilícitos praticados por Estados estrangeiros em violação a direitos humanos, dentro do território nacional, não gozam de imunidade de jurisdição. O caso envolvia ação contra a Alemanha por ataque de submarino na Segunda Guerra, e cada situação depende dos seus fatos."
+  ]
+ ],
+ "012-cap03-personalidade-juridica-internacional": [
+  [
+   "O que significa ter personalidade jurídica internacional?",
+   "É a aptidão para ser titular de direitos e deveres na ordem internacional e para agir nela, por exemplo celebrando tratados, reclamando reparação ou podendo ser responsabilizado. Não há uma lista fechada de sujeitos, pois o direito internacional reconhece personalidade a quem a prática e o direito positivo reconhecem."
+  ],
+  [
+   "A personalidade internacional é igual para Estados, organizações e indivíduos?",
+   "Não. O Estado tem personalidade plena e originária, as organizações internacionais têm personalidade derivada e funcional, limitada aos fins do seu tratado constitutivo, e o indivíduo tem personalidade limitada."
+  ]
+ ],
+ "013-cap03-o-individuo": [
+  [
+   "A pessoa física pode levar um caso diretamente à Corte Interamericana de Direitos Humanos?",
+   "Não diretamente. No sistema interamericano, a legitimidade para submeter um caso à Corte é da Comissão e dos Estados partes, e a vítima participa do processo. Por isso se diz que a capacidade processual do indivíduo no direito internacional é limitada e variável."
+  ],
+  [
+   "Como mudou o papel do indivíduo no direito internacional depois de 1945?",
+   "Antes, o indivíduo era visto como mero objeto, protegido apenas pela proteção diplomática do Estado de nacionalidade. Depois de 1945, passou a ser titular de direitos em tratados de direitos humanos, a ter acesso a mecanismos internacionais e a responder diretamente por crimes internacionais."
+  ]
+ ],
+ "014-cap03-empresas-transnacionais": [
+  [
+   "As empresas transnacionais são sujeitos plenos do direito internacional?",
+   "Não. Em regra elas não celebram tratados como partes de direito internacional público, e sua responsabilidade é tradicionalmente a do direito interno de cada Estado em que atuam. Ainda assim, o direito internacional lida com elas em eixos como investimentos e direitos humanos."
+  ],
+  [
+   "Os Princípios Orientadores da ONU sobre empresas e direitos humanos obrigam as empresas?",
+   "Eles são soft law, ou seja, não têm força obrigatória própria. Estruturam-se em três pilares: o dever do Estado de proteger, a responsabilidade das empresas de respeitar e o acesso das vítimas a remédios. O post informa que há negociação de um tratado vinculante na ONU, ainda não concluído."
+  ]
+ ],
+ "015-cap03-santa-se-estado-da-cidade-do-vatican": [
+  [
+   "A Santa Sé e o Vaticano são a mesma coisa?",
+   "Doutrinariamente são duas realidades: a Santa Sé é o governo central da Igreja Católica e o sujeito que age na maioria das relações internacionais, enquanto o Estado da Cidade do Vaticano é o Estado de território e população reduzidos. Na prática, é a Santa Sé quem assina tratados e acredita núncios."
+  ],
+  [
+   "Como é a relação entre o Brasil e a Santa Sé?",
+   "O Brasil e a Santa Sé celebraram em 2008 um acordo sobre o estatuto jurídico da Igreja Católica no Brasil, promulgado pelo Decreto 7.107/2010. Ele prevê representantes diplomáticos dos dois lados, e a personalidade da Igreja no Brasil é matéria de direito interno, apenas reafirmada no tratado."
+  ]
+ ],
+ "017-cap03-3-7-a-outros-atores-ongs-povos-human": [
+  [
+   "As ONGs são sujeitos de direito internacional?",
+   "Não. As ONGs são associações privadas de direito interno que atuam em escala internacional e continuam sujeitas ao direito do Estado em que se constituem. Mesmo assim, têm participação reconhecida, como o status consultivo junto a órgãos de organizações internacionais."
+  ],
+  [
+   "Como as ONGs participam do sistema internacional na prática?",
+   "Elas podem obter status consultivo, apresentar amicus curiae e informes a comitês e cortes e litigar nos sistemas regionais como peticionárias em nome de vítimas. Sua importância é política e processual, pois ampliam o acesso à justiça internacional e fornecem prova."
+  ]
+ ],
+ "018-cap04-conceito-e-escopo-e-poder-de-celebra": [
+  [
+   "O nome do documento muda o fato de ele ser um tratado?",
+   "Não. Tratado é o acordo internacional escrito entre Estados e regido pelo Direito Internacional, qualquer que seja sua denominação. Convenção, pacto, protocolo, acordo e carta, entre outros, são tratados, pois o que importa é a intenção de criar obrigações regidas pelo direito internacional."
+  ],
+  [
+   "A Convenção de Viena de 1969 vale para tratados com organizações internacionais?",
+   "A Convenção de 1969 rege os tratados entre Estados. Os tratados com organizações internacionais, ou entre organizações, são objeto da Convenção de Viena de 1986, que, segundo o post, ainda não entrou em vigor."
+  ]
+ ],
+ "019-cap04-efeitos-gerais-do-tratado-e-reservas": [
+  [
+   "Um Estado pode deixar de cumprir um tratado alegando que seu direito interno não permite?",
+   "Em regra, não. O post explica que a parte não pode invocar disposições de seu direito interno para justificar o descumprimento do tratado (art. 27 da Convenção de Viena), ressalvado o art. 46."
+  ],
+  [
+   "O que é uma reserva a um tratado e em que ela difere de uma declaração interpretativa?",
+   "Reserva é a declaração unilateral de um Estado que busca excluir ou modificar o efeito jurídico de certas disposições do tratado em sua aplicação a ele. A declaração interpretativa apenas esclarece o sentido que o Estado atribui ao tratado, sem alterar seus efeitos jurídicos."
+  ]
+ ],
+ "020-cap04-vicios-do-consentimento-e-nulidade": [
+  [
+   "Um Estado pode alegar que seu tratado é inválido porque violou regras internas de competência para concluí-lo?",
+   "Em regra não. O post explica que o Estado só pode alegar a violação se ela for manifesta e disser respeito a norma de importância fundamental. É manifesta a violação objetivamente evidente para qualquer Estado que proceda de boa-fé."
+  ],
+  [
+   "Quais são as consequências quando um tratado é declarado nulo por um vício?",
+   "A nulidade priva de eficácia as disposições do tratado, mas os atos praticados de boa-fé antes da alegação não se tornam ilícitos por causa dela. Quem invoca o vício deve notificar as demais partes e, havendo objeção, buscar solução pelos meios pacíficos de solução de controvérsias."
+  ]
+ ],
+ "023-cap04-duplo-controle-e-dialogo-entre-corte": [
+  [
+   "O que é o duplo controle de constitucionalidade e convencionalidade?",
+   "É o exame em que a norma interna passa por dois filtros: a compatibilidade com a Constituição e a compatibilidade com os tratados de direitos humanos incorporados. Passar no primeiro filtro não esgota o exame, pois a norma pode falhar no segundo."
+  ],
+  [
+   "A jurisprudência da Corte Interamericana subordina os juízes brasileiros?",
+   "O texto explica que o diálogo com a Corte Interamericana não é subordinação: a jurisprudência da Corte é parâmetro, e a sentença obriga o Estado no caso em que ele é parte. O Conselho Nacional de Justiça orienta o Judiciário a observar os tratados de direitos humanos e essa jurisprudência."
+  ]
+ ],
+ "024-cap04-acordo-executivo-e-como-ler-e-aplica": [
+  [
+   "O que é um acordo executivo?",
+   "É o acordo concluído pelo Poder Executivo e vigente sem nova resolução do Congresso. A prática admite esse tipo de acordo para ajustes de execução de tratado já aprovado e para a rotina diplomática."
+  ],
+  [
+   "Qual é o limite para o acordo executivo?",
+   "O limite é o encargo gravoso: o ajuste que o imponha sem aprovação do Congresso sofre controle difuso de constitucionalidade. Isso não afasta a responsabilidade internacional do Estado."
+  ]
+ ],
+ "029-cap06-o-que-o-capitulo-cobre-e-responsabil": [
+  [
+   "O que acontece quando um Estado viola uma norma internacional?",
+   "Depois que a norma primária é violada, nasce uma norma secundária: o dever de cessar a violação e de reparar. É a chamada responsabilidade internacional do Estado, que pode decorrer de um ato ou de uma omissão."
+  ],
+  [
+   "Como o indivíduo é protegido quando o Estado falha?",
+   "O capítulo trata dessa proteção nos sistemas global e interamericano de direitos humanos. A análise de cada situação depende dos fatos e do sistema aplicável."
+  ]
+ ],
+ "030-cap06-a-clausula-federal-e-o-papel-dos-ent": [
+  [
+   "Quem é o sujeito de direito internacional no Brasil: a União, os Estados ou os Municípios?",
+   "O sujeito de direito internacional é a República Federativa do Brasil, e quem fala por ela é a União. Estados, Distrito Federal e Municípios têm autonomia interna, mas não personalidade internacional, e seus atos geram responsabilidade do Brasil."
+  ],
+  [
+   "O Brasil pode se defender dizendo que a matéria é estadual e que a União não responde?",
+   "Segundo o post, esse tipo de defesa é rejeitado pela Corte. A cláusula federal da Convenção Americana apenas organiza o modo de cumprir a obrigação e não a reduz: o governo nacional deve tomar imediatamente as medidas pertinentes para que as autoridades competentes cumpram a Convenção."
+  ]
+ ],
+ "031-cap06-reparacao-e-suas-especies": [
+  [
+   "Quais são as formas de reparação plena segundo a orientação da ONU?",
+   "O post lista cinco formas: restituição, compensação, reabilitação, satisfação e garantias de não repetição. Cada uma tem conteúdo próprio, como restabelecer a situação anterior, pagar por danos economicamente aferíveis ou promover mudanças estruturais."
+  ],
+  [
+   "Como a Corte Interamericana pode agir quando há risco de dano irreparável?",
+   "Em casos de extrema gravidade e urgência, quando for preciso evitar danos irreparáveis, a Corte pode tomar medidas provisórias. Se o assunto ainda não estiver na Corte, ela atua a pedido da Comissão, conforme o art. 63.2 da Convenção Americana citado no post."
+  ]
+ ],
+ "032-cap06-cumprimento-das-decisoes-da-corte-in": [
+  [
+   "A sentença da Corte Interamericana admite recurso?",
+   "Não, a sentença é definitiva e inapelável. Havendo divergência sobre seu sentido ou alcance, a Corte a interpreta a pedido de qualquer das partes, em até noventa dias da notificação."
+  ],
+  [
+   "A sentença da Corte Interamericana precisa ser homologada pelo STJ no Brasil?",
+   "Não, porque é sentença internacional e não sentença estrangeira, e por isso dispensa homologação pelo Superior Tribunal de Justiça. A execução da indenização ocorre contra o Estado, pelo processo interno de execução de sentenças contra a Fazenda, ou seja, por precatórios e requisições de pequeno valor."
+  ]
+ ],
+ "033-cap06-sancoes-internacionais-e-responsabil": [
+  [
+   "Por que se diz que a palavra sanção pode causar confusão no Direito Internacional?",
+   "Porque ela cobre três planos diferentes: as sanções institucionais, as unilaterais e as adotadas em blocos. Misturá-los é um erro frequente."
+  ],
+  [
+   "Qual é a diferença entre retorsão e contramedida?",
+   "A retorsão é um ato lícito, apenas inamistoso, e não exige condição especial. A contramedida é ilícita em si e só é admitida como reação proporcional a um ilícito prévio, para fazer cessar a violação, e nunca autoriza violar jus cogens."
+  ]
+ ],
+ "034-cap06-o-sistema-global-de-direitos-humanos": [
+  [
+   "Qual a diferença entre mecanismos extraconvencionais e convencionais da ONU?",
+   "Os extraconvencionais se baseiam na Carta da ONU, alcançam todos os Estados membros e não dependem de ratificação de tratado. Os convencionais nascem de um tratado e vinculam só os Estados partes, por meio de comitês de peritos independentes."
+  ],
+  [
+   "As recomendações da Revisão Periódica Universal obrigam o Estado?",
+   "Não. A Revisão Periódica Universal é um exame entre pares, cooperativo e não contencioso, que termina em recomendações. O Estado pode aceitá-las ou apenas registrá-las, e elas não têm força obrigatória."
+  ]
+ ],
+ "035-cap06-a-convencao-americana-por-dentro-dir": [
+  [
+   "Qual é o status da Convenção Americana de Direitos Humanos no direito brasileiro?",
+   "No julgamento do RE 466.343, o Supremo Tribunal Federal conferiu à Convenção o status de norma supralegal, ou seja, abaixo da Constituição e acima da lei. Isso fundamentou a Súmula Vinculante 25, sobre a ilicitude da prisão civil de depositário infiel."
+  ],
+  [
+   "Quais são as duas cláusulas estruturais da Convenção Americana?",
+   "O art. 1.1 impõe respeitar e garantir os direitos, sem discriminação. O art. 2 obriga a adotar medidas legislativas ou de outra natureza para tornar efetivos os direitos, e dele a Corte extraiu o controle de convencionalidade."
+  ]
+ ],
+ "036-cap06-jurisprudencia-e-decisoes-essenciais": [
+  [
+   "O que decidiu o STF sobre a prisão civil do depositário infiel?",
+   "Conforme a ficha do post, o RE 466.343 (Tema 60) reconheceu que a Convenção Americana tem status supralegal e fundamenta a Súmula Vinculante 25. Essa súmula afirma ser ilícita a prisão civil de depositário infiel, qualquer que seja a modalidade de depósito."
+  ],
+  [
+   "Qual a importância do caso Velásquez Rodríguez na Corte Interamericana?",
+   "A ficha do post o apresenta como marco dos deveres de respeitar e garantir direitos, tendo como tema o desaparecimento forçado. É um dos casos listados como essenciais ao lado de Lagos del Campo, Brasil Verde, Fábrica de Fogos, Gomes Lund e Herzog."
+  ]
+ ],
+ "037-cap07-o-que-o-capitulo-cobre-e-a-onu-orige": [
+  [
+   "O que caracteriza uma organização internacional?",
+   "É a entidade criada por tratado entre Estados, com personalidade jurídica própria, órgãos permanentes e finalidades comuns. Três traços a distinguem de uma simples conferência: o tratado constitutivo, a permanência dos órgãos e a vontade própria, distinta da de cada membro."
+  ],
+  [
+   "Quais são os propósitos da ONU?",
+   "Segundo o art. 1 da Carta, a ONU busca manter a paz e a segurança internacionais, desenvolver relações amistosas fundadas na igualdade de direitos e na autodeterminação dos povos, promover a cooperação internacional e o respeito aos direitos humanos e ser centro de harmonização da ação das nações."
+  ]
+ ],
+ "038-cap07-os-seis-orgaos-principais-art-7": [
+  [
+   "Quais são os órgãos principais da ONU?",
+   "São seis: a Assembleia Geral, o Conselho de Segurança, o Conselho Econômico e Social (ECOSOC), o Conselho de Tutela, a Corte Internacional de Justiça e o Secretariado. Órgãos subsidiários podem ser criados conforme a necessidade."
+  ],
+  [
+   "Como o Conselho de Segurança toma decisões?",
+   "O Conselho tem 15 membros, sendo 5 permanentes e 10 não permanentes. As questões processuais exigem nove votos e as demais exigem nove votos incluídos os votos afirmativos dos permanentes, o que dá origem ao veto."
+  ]
+ ],
+ "039-cap07-tipos-de-deliberacao-e-sua-forca-e-a": [
+  [
+   "Toda decisão do Conselho de Segurança da ONU obriga os Estados?",
+   "Em regra, a decisão do Conselho de Segurança no Capítulo VII obriga os Membros e prevalece sobre acordos conflitantes. Já a recomendação do Conselho no Capítulo VI apenas orienta e não obriga."
+  ],
+  [
+   "Uma resolução da Assembleia Geral da ONU é obrigatória?",
+   "A resolução da Assembleia é, em regra, uma recomendação, com peso político, e pode servir de prova de costume. Os atos internos da Assembleia, como orçamento e cotas, obrigam por força da Carta."
+  ]
+ ],
+ "040-cap07-poder-normativo-e-implementacao-no-b": [
+  [
+   "As normas do Mercosul valem automaticamente no Brasil?",
+   "Não. Segundo o post, o Mercosul é intergovernamental: suas normas exigem incorporação por procedimento próprio e não têm, por si, efeito direto no Brasil, e a jurisprudência do STF exigiu a internalização das normas do bloco por ato interno."
+  ],
+  [
+   "Como as sanções do Conselho de Segurança da ONU são cumpridas no Brasil?",
+   "A Lei 13.810/2019 disciplina o cumprimento dessas sanções, inclusive a indisponibilidade de ativos. As resoluções sancionatórias têm executoriedade imediata no Brasil, e é vedado descumprir as sanções, por ação ou omissão, em benefício dos sancionados."
+  ]
+ ],
+ "041-cap07-acordo-de-sede-e-imunidade-das-organ": [
+  [
+   "O que é o acordo de sede de uma organização internacional?",
+   "É o tratado entre a organização e o Estado anfitrião que fixa o estatuto jurídico dela no território, incluindo capacidade jurídica, privilégios e imunidades. No caso da ONU, a Carta já assegura essa capacidade, esses privilégios e essas imunidades."
+  ],
+  [
+   "Um organismo internacional pode ser processado na Justiça brasileira?",
+   "Segundo a tese do Tema 947 do STF, o organismo que tenha imunidade de jurisdição garantida em tratado firmado e internalizado pelo Brasil não pode ser demandado, salvo renúncia expressa. O critério é o que diz o tratado, e cada caso depende dos fatos e do texto aplicável."
+  ]
+ ],
+ "042-cap07-a-oea-e-o-sistema-interamericano": [
+  [
+   "Por meio de quais órgãos a OEA realiza seus fins?",
+   "Pela Assembleia Geral, pela Reunião de Consulta dos Ministros das Relações Exteriores, pelos Conselhos, pela Comissão Jurídica Interamericana, pela Comissão Interamericana de Direitos Humanos, pela Secretaria-Geral, pelas Conferências Especializadas e pelos Organismos Especializados."
+  ],
+  [
+   "Um membro da OEA pode ser suspenso?",
+   "Sim. O membro cujo governo democraticamente constituído seja deposto pela força pode ser suspenso por dois terços dos Estados membros, em período extraordinário de sessões da Assembleia, depois de infrutíferas as gestões diplomáticas. A suspensão não libera o Estado das obrigações para com a Organização."
+  ]
+ ],
+ "043-cap07-a-defensoria-publica-no-sistema-inte": [
+  [
+   "Quem pode apresentar uma petição ao sistema interamericano?",
+   "O peticionário não precisa ser a vítima nem ter a nacionalidade do Estado denunciado. O Regulamento da Comissão também permite que ele indique advogado ou outra pessoa para representá-lo."
+  ],
+  [
+   "Quais são alguns requisitos para a petição ser admitida?",
+   "Entre os requisitos estão o esgotamento dos recursos internos, a apresentação em seis meses contados da notificação da decisão definitiva e a ausência de outro processo internacional sobre a mesma matéria. Há exceções para o esgotamento e o prazo, e cada caso depende dos fatos."
+  ]
+ ],
+ "044-cap07-do-caso-a-prova-o-que-o-juiz-federal": [
+  [
+   "O que se deve verificar diante de um ato de organização internacional?",
+   "O roteiro do post pede que se verifique a fonte do ato (tratado constitutivo ou decisão de órgão), sua força (se obriga ou apenas orienta), a internalização, a imunidade e a competência. Cada caso depende dos fatos."
+  ],
+  [
+   "Uma organização internacional com imunidade prevista em tratado pode ser processada no Brasil?",
+   "Segundo o Tema 947 do STF, o organismo com imunidade garantida em tratado internalizado não pode ser demandado, salvo renúncia expressa, sem distinção entre atos de império e de gestão."
+  ]
+ ],
+ "045-cap08-por-que-este-capitulo-existe-e-class": [
+  [
+   "De que formas as organizações internacionais podem ser classificadas?",
+   "O post cita critérios como abrangência geográfica (universais e regionais), finalidade (fins gerais e específicos), poder dos órgãos (cooperação e integração), vínculo com a ONU (agências especializadas e independentes) e acesso (abertas e fechadas)."
+  ],
+  [
+   "O que é supranacionalidade e como ela distingue a União Europeia do Mercosul?",
+   "É a característica da organização cujos órgãos podem editar normas que vinculam diretamente os Estados e seus cidadãos, com primazia sobre o direito interno e efeito direto, sem internalização individual. É o que distingue a União Europeia do Mercosul, que, no Brasil, exige incorporação pelo rito próprio."
+  ]
+ ],
+ "046-cap08-a-onu-e-seu-sistema-o-mapa-das-agenc": [
+  [
+   "O que são as entidades especializadas da ONU?",
+   "São organizações criadas por acordos intergovernamentais, com amplas responsabilidades internacionais nos campos econômico, social, cultural, educacional, sanitário e conexos, vinculadas à ONU por acordo. O post destaca que são organizações autônomas, com tratado, membros e orçamento próprios."
+  ],
+  [
+   "Qual a diferença entre o FMI e o Banco Mundial?",
+   "O FMI cuida de estabilidade monetária e de balanço de pagamentos, com empréstimos condicionados a programas de ajuste, enquanto o Banco Mundial financia desenvolvimento e redução da pobreza. Ambos nasceram em Bretton Woods e têm voto ponderado pelas cotas, e não um Estado, um voto."
+  ]
+ ],
+ "047-cap08-foros-de-concertacao-g20-e-brics": [
+  [
+   "O G20 pode adotar decisões que obriguem seus membros?",
+   "Não, pois o G20 não tem tratado constitutivo nem personalidade jurídica própria e não adota decisões vinculantes. Suas declarações são soft law, com forte efeito político e de coordenação de políticas econômicas."
+  ],
+  [
+   "O BRICS é uma organização internacional?",
+   "Segundo o texto, o BRICS é um mecanismo de concertação política, com cúpulas anuais e presidência rotativa, sem tratado constitutivo e sem poder normativo sobre os membros. Instituições que o grupo venha a criar, como bancos de desenvolvimento, é que têm tratado e personalidade."
+  ]
+ ],
+ "049-cap08-como-a-presidencia-rotativa-e-o-acor": [
+  [
+   "O que é o acordo de sede de uma organização internacional?",
+   "É o tratado com o Estado anfitrião que fixa a sede das organizações com personalidade e regula suas imunidades. Os foros sem personalidade não têm acordo de sede."
+  ],
+  [
+   "Como funciona a presidência rotativa de foros como o G20 e o BRICS?",
+   "O país que exerce a presidência hospeda as cúpulas e define a agenda do ano, sem que haja secretariado permanente. Esses foros informais não têm imunidade de organização."
+  ]
+ ],
+ "050-cap08-jurisprudencia-e-decisoes-essenciais": [
+  [
+   "O que decidiu o STF no Tema 947?",
+   "O post resume o Tema 947 como a imunidade de organização internacional com tratado internalizado. Ele aparece em ficha, como consulta rápida, e remete ao capítulo 7."
+  ],
+  [
+   "As normas do Mercosul valem diretamente no Brasil?",
+   "Segundo a jurisprudência do STF indicada no post, as normas do Mercosul exigem incorporação e não têm efeito direto. Cada caso depende dos fatos."
+  ]
+ ],
+ "052-cap09-sistemas-de-protecao-o-que-cada-um-d": [
+  [
+   "Qual a diferença de força jurídica entre uma sentença de corte e a manifestação de um comitê da ONU?",
+   "Segundo o post, a sentença de corte vincula, enquanto a manifestação de comitê não. Os comitês da ONU produzem recomendações, observações finais, comentários gerais e opiniões em petições individuais, sem força executiva."
+  ],
+  [
+   "A violação de direitos humanos é responsabilidade só de quem a praticou diretamente?",
+   "Não. O post explica que a violação de direitos humanos é, antes de tudo, ilícito internacional do Estado, e que o dever de investigar, punir e reparar existe ainda que o autor material seja um particular."
+  ]
+ ],
+ "054-cap09-classificacao-dos-conflitos-armados": [
+  [
+   "Como se distingue um conflito armado internacional de um não internacional?",
+   "O conflito internacional envolve dois ou mais Estados (e ocupação militar). O não internacional opõe um Estado a grupos armados organizados, ou grupos entre si, no território de um Estado. Distúrbios internos e atos isolados de violência não são conflitos armados."
+  ],
+  [
+   "Quais são os princípios que orientam a condução das hostilidades no DIH?",
+   "O post resume três normas: distinção entre civis e combatentes e entre bens civis e objetivos militares, proporcionalidade e precaução. Elas são cercadas pelos valores de humanidade e necessidade militar, e proíbem-se os males supérfluos e o sofrimento desnecessário."
+  ]
+ ],
+ "055-cap09-dih-e-direito-internacional-dos-dire": [
+  [
+   "Qual a diferença entre o DIH e o direito internacional dos direitos humanos?",
+   "O DIH se aplica em conflito armado e traz regras específicas sobre hostilidades, enquanto os direitos humanos se aplicam sempre, em paz e em guerra, como proteção geral da pessoa. Pela tese majoritária, os dois ramos se aplicam ao mesmo tempo e se complementam."
+  ],
+  [
+   "Quem responde pela violação grave do DIH?",
+   "A violação grave do DIH gera responsabilidade do Estado e também responsabilidade penal individual. O Estatuto de Roma define como crimes da competência do TPI o genocídio, os crimes contra a humanidade, os crimes de guerra e o crime de agressão."
+  ]
+ ],
+ "056-cap09-refugiados-deslocados-e-a-ponte-com": [
+  [
+   "O Direito Internacional Humanitário e o Direito dos Refugiados são a mesma coisa?",
+   "Não. O DIH protege a população civil deslocada pelo conflito, enquanto o Direito Internacional dos Refugiados é outro ramo, com regime próprio, a partir da Convenção de 1951 e do Protocolo de 1967."
+  ],
+  [
+   "O que significa o princípio da não devolução?",
+   "Também chamado de non-refoulement, ele diz que ninguém deve ser devolvido a país em que sofra perseguição ou grave violação de direitos. É a ponte conceitual entre o DIH e o Direito dos Refugiados."
+  ]
+ ],
+ "057-cap10-o-que-o-capitulo-cobre-e-solucao-pac": [
+  [
+   "Quais meios podem ser usados para resolver pacificamente uma controvérsia entre Estados?",
+   "O art. 33 da Carta da ONU enumera negociação, inquérito, mediação, conciliação, arbitragem, solução judicial, recurso a entidades ou acordos regionais e qualquer outro meio pacífico escolhido pelas partes. A classificação tradicional os agrupa em três famílias, entre elas os meios diplomáticos."
+  ],
+  [
+   "A solução pacífica de conflitos é um princípio para o Brasil?",
+   "Sim. A Constituição repete o princípio da solução pacífica dos conflitos entre os que regem as relações internacionais do Brasil (art. 4º, VII), em linha com a Carta da ONU."
+  ]
+ ],
+ "058-cap10-a-corte-internacional-de-justica": [
+  [
+   "Quem pode ser parte em um processo na Corte Internacional de Justiça?",
+   "Somente Estados. Indivíduos, empresas e organizações internacionais não litigam na CIJ, embora as organizações possam pedir pareceres consultivos e fornecer informações."
+  ],
+  [
+   "Se um país é membro da ONU, ele está obrigado a se submeter à jurisdição da CIJ?",
+   "Não. Todos os Membros da ONU são partes do Estatuto da Corte, mas isso não lhes impõe jurisdição obrigatória: a competência é consensual e pode ser aceita por compromisso, por cláusula compromissória em tratado ou pela cláusula facultativa de jurisdição obrigatória."
+  ]
+ ],
+ "059-cap10-uso-da-forca-e-acao-coercitiva": [
+  [
+   "Em que situações o uso da força é considerado lícito segundo a Carta da ONU?",
+   "O post indica três vias: a ação do Conselho de Segurança com base no Capítulo VII, a legítima defesa individual ou coletiva em caso de ataque armado (art. 51) e a ação regional autorizada pelo Conselho (art. 53). A regra geral é a proibição da ameaça ou do uso da força."
+  ],
+  [
+   "Quais os requisitos da legítima defesa pelo art. 51 da Carta?",
+   "O post aponta três requisitos: ataque armado prévio, comunicação imediata ao Conselho de Segurança e caráter provisório, até que o Conselho tome as medidas necessárias."
+  ]
+ ],
+ "060-cap10-imunidade-de-jurisdicao-do-estado": [
+  [
+   "O que é a imunidade de jurisdição do Estado estrangeiro?",
+   "É a impossibilidade de submeter um Estado estrangeiro, contra sua vontade, ao processo de conhecimento perante o juiz de outro Estado. Funda-se na igualdade soberana, expressa na ideia de que iguais não têm império entre si."
+  ],
+  [
+   "Um Estado estrangeiro sempre tem imunidade em processos no Brasil?",
+   "Não, a imunidade hoje é relativa: os atos de império, como os diplomáticos e militares, gozam de imunidade, mas os atos de gestão, como contratar empregado local, não. O STF afastou a imunidade em causas trabalhistas e, no Tema 944, em atos ilícitos de Estados estrangeiros que violem direitos humanos em território nacional."
+  ]
+ ],
+ "061-cap10-imunidade-de-execucao-e-relacoes-dip": [
+  [
+   "A renúncia à imunidade de jurisdição permite também executar a sentença contra o Estado?",
+   "Não. A imunidade de execução é autônoma e mais ampla que a de jurisdição, e a renúncia a uma não implica renúncia à outra. Para a execução é necessária nova renúncia."
+  ],
+  [
+   "Os locais de uma missão diplomática podem ser penhorados?",
+   "Os locais da missão, seu mobiliário e demais bens e os meios de transporte não podem ser objeto de busca, requisição, embargo ou medida de execução, segundo a Convenção de Viena de 1961. Quanto aos demais bens, o STF tem mantido a imunidade executória como regra, e cada caso depende dos fatos."
+  ]
+ ],
+ "062-cap10-relacoes-consulares-convencao-de-vie": [
+  [
+   "Quais são as principais funções de um consulado?",
+   "O objetivo consular é mais prático e administrativo do que político. Entre as funções estão proteger os nacionais, expedir passaportes e vistos, prestar assistência aos nacionais e atuar como notário e oficial de registro civil, desde que não contrarie as leis locais."
+  ],
+  [
+   "O funcionário consular tem as mesmas imunidades do agente diplomático?",
+   "Não. A imunidade do funcionário consular é funcional, ou seja, cobre os atos realizados no exercício das funções consulares, e tem exceções. A do agente diplomático tem como fundamento a representação política do Estado."
+  ]
+ ],
+ "063-cap10-resolvendo-a-prova-roteiro-e-jurispr": [
+  [
+   "Um Estado estrangeiro tem imunidade de jurisdição em causas trabalhistas no Brasil?",
+   "Segundo as fichas do post, a imunidade não alcança causas trabalhistas contra Estado estrangeiro, por serem atos de gestão (ACi 9.696 e RE 222.368, do STF). Cada caso depende de seus fatos."
+  ],
+  [
+   "Atos ilícitos de um Estado estrangeiro contra direitos humanos dentro do Brasil gozam de imunidade?",
+   "Não. O Tema 944 do STF (ARE 954.858) afirma que atos ilícitos de Estados estrangeiros em violação a direitos humanos, dentro do território nacional, não gozam de imunidade de jurisdição."
+  ]
+ ],
+ "064-cap11-por-que-ha-tantos-tribunais": [
+  [
+   "Existe hierarquia entre os tribunais internacionais?",
+   "Não. A ordem internacional é horizontal, e a CIJ não é instância superior da Corte IDH, do TEDH nem do TIDM. Cada corte aplica o seu tratado e o direito geral à sua clientela, e a resposta à divergência é o diálogo entre cortes."
+  ],
+  [
+   "Um Estado pode ser levado a qualquer tribunal internacional sem concordar?",
+   "Não, pois a jurisdição depende de aceitação. O consentimento pode vir de cláusula compromissória em tratado, de acordo especial para o caso, de declaração unilateral de aceitação ou de conduta processual que a Corte reconheça como aceitação."
+  ]
+ ],
+ "065-cap11-corte-internacional-de-justica-cij": [
+  [
+   "Quem pode ser parte em um processo na Corte Internacional de Justiça?",
+   "Apenas Estados, pois, segundo o art. 34 do Estatuto, só os Estados podem ser partes em questões perante a Corte. Organizações internacionais, empresas e indivíduos não litigam na CIJ."
+  ],
+  [
+   "Como é composta a CIJ?",
+   "A CIJ é o principal órgão judiciário da ONU e se compõe de quinze membros, sem dois da mesma nacionalidade. Os juízes são eleitos por nove anos, com renovação por terços a cada três anos, e a sede é em Haia."
+  ]
+ ],
+ "066-cap11-tribunal-internacional-do-direito-do": [
+  [
+   "O que é o Tribunal Internacional do Direito do Mar e onde fica?",
+   "O TIDM foi criado pela Convenção das Nações Unidas sobre o Direito do Mar (Montego Bay, 1982), em vigor para o Brasil em 16 de novembro de 1994. Tem sede em Hamburgo, na Alemanha."
+  ],
+  [
+   "O TIDM é um órgão da ONU e substitui a Corte Internacional de Justiça?",
+   "Não. O TIDM não é órgão da ONU, e sim órgão da Convenção sobre o Direito do Mar, e não substitui a CIJ: os dois convivem."
+  ]
+ ],
+ "068-cap11-tribunal-europeu-de-direitos-humanos": [
+  [
+   "O indivíduo pode processar diretamente um Estado no Tribunal Europeu de Direitos Humanos?",
+   "Sim. O indivíduo, assim como organizações e grupos de particulares, pode demandar o Estado diretamente, depois de esgotar os recursos internos. Essa é a grande diferença em relação ao sistema interamericano."
+  ],
+  [
+   "O Tribunal Penal Internacional julga Estados?",
+   "Não. O TPI julga pessoas físicas pelos crimes mais graves, como genocídio, crimes contra a humanidade, crimes de guerra e agressão. Ele não substitui a justiça nacional, pois só atua quando o Estado não investiga ou processa de forma genuína."
+  ]
+ ],
+ "070-cap11-o-brasil-perante-as-cortes": [
+  [
+   "Desde quando o Brasil aceita a competência contenciosa da Corte Interamericana de Direitos Humanos?",
+   "O Brasil reconheceu a competência contenciosa da Corte IDH em 2002, para fatos posteriores a 10 de dezembro de 1998, conforme o Decreto 4.463/2002."
+  ],
+  [
+   "O Brasil é parte do Tribunal Penal Internacional e da OMC?",
+   "Sim. Segundo o quadro do post, o Brasil é Estado Parte do TPI (Decreto 4.388/2002) e membro da OMC, na qual demanda e é demandado (Decreto 1.355/1994)."
+  ]
+ ],
+ "071-cap12-onde-este-capitulo-se-encaixa-e-a-co": [
+  [
+   "Quais temas o capítulo sobre espaços internacionais abrange?",
+   "O post divide o assunto em quatro blocos: o mar, o espaço aéreo e o extra-atmosférico, os rios que cruzam fronteiras e a responsabilidade por risco, que nasce de atividades lícitas e perigosas."
+  ],
+  [
+   "O que é a Convenção de Montego Bay e como ela se relaciona com a lei brasileira?",
+   "A CNUDM, concluída em 10 de dezembro de 1982, é chamada de constituição dos oceanos por reunir espaços marítimos, navegação, pesca e outros temas. O Decreto 1.530/1995 declara sua vigência para o Brasil, e a Lei 8.617/1993 já fixava os espaços marítimos nacionais, reproduzindo em larga medida a Convenção."
+  ]
+ ],
+ "072-cap12-os-espacos-maritimos-brasileiros-lei": [
+  [
+   "Quais são os direitos do Brasil no mar territorial e na zona contígua?",
+   "No mar territorial, de até 12 milhas marítimas, o Brasil tem soberania, que alcança o espaço aéreo sobrejacente, o leito e o subsolo. Na zona contígua, das 12 às 24 milhas, há poder de fiscalização para evitar e reprimir infrações, mas sem soberania."
+  ],
+  [
+   "O que o Brasil pode fazer na zona econômica exclusiva?",
+   "Na ZEE, das 12 às 200 milhas, o Brasil tem direitos de soberania sobre os recursos naturais, vivos e não vivos. Tem também jurisdição exclusiva para regular pesquisa científica marinha, proteção do meio marinho e ilhas artificiais, instalações e estruturas."
+  ]
+ ],
+ "074-cap12-alto-mar-liberdade-bandeira-e-pirata": [
+  [
+   "O que é o alto-mar e algum Estado pode ter soberania sobre ele?",
+   "O alto-mar é o espaço além da zona econômica exclusiva. Nenhum Estado pode legitimamente pretender submeter qualquer parte dele à sua soberania, e o regime visa a fins pacíficos."
+  ],
+  [
+   "O que é pirataria segundo a Convenção sobre o Direito do Mar?",
+   "É o ato ilícito de violência, detenção ou depredação, cometido para fins privados pela tripulação ou por passageiros de navio ou aeronave privados contra outro navio ou aeronave. Por isso o motim a bordo, por si só, não é pirataria."
+  ]
+ ],
+ "076-cap12-rios-internacionais-e-responsabilida": [
+  [
+   "Como o direito internacional regula o uso de rios que passam por mais de um país?",
+   "O regime vem de tratados de bacia, que costumam combinar liberdade de navegação aos ribeirinhos, uso equitativo e razoável do recurso e dever de não causar dano sensível aos demais. A prática reconhece ainda o dever de notificação, consulta prévia e cooperação."
+  ],
+  [
+   "Pode haver dever de reparar mesmo sem ato ilícito e sem culpa?",
+   "Sim, em atividades lícitas e úteis, mas muito perigosas, como as espaciais e as nucleares, o dever de reparar nasce sem ilícito e sem culpa. No espaço, quem responde é o Estado lançador. No regime nuclear, é o operador da instalação, com o Estado garantidor."
+  ]
+ ],
+ "077-cap13-por-que-o-meio-ambiente-e-tema-de-di": [
+  [
+   "Por que o meio ambiente é tema de direito internacional?",
+   "Porque a poluição não respeita fronteira: chuva ácida, rios transfronteiriços, oceanos, camada de ozônio e clima afetam vários Estados, e um Estado sozinho não consegue proteger a atmosfera. Isso justifica regras convencionais e costumeiras."
+  ],
+  [
+   "Um Estado pode explorar livremente os recursos naturais de seu território?",
+   "Pode explorá-los conforme sua política, mas sem causar dano ao ambiente de outros Estados ou de áreas além da jurisdição nacional. É o dever de prevenção de dano transfronteiriço, que o post descreve como regra costumeira."
+  ]
+ ],
+ "079-cap13-o-regime-do-clima": [
+  [
+   "Qual a principal diferença entre o Protocolo de Quioto e o Acordo de Paris?",
+   "Quioto fixou metas quantificadas e vinculantes de redução para os países desenvolvidos, numa lógica de cima para baixo. O Acordo de Paris adota contribuições nacionalmente determinadas (NDC), em que cada Estado define sua meta, com transparência e balanço global periódico."
+  ],
+  [
+   "O Acordo de Paris prevê sanção para quem descumpre suas metas?",
+   "Não. O post explica que o Acordo vincula as Partes a apresentar NDC e adotar medidas domésticas, mas não há sanção por descumprimento. Há um mecanismo de facilitação e cumprimento, que não é punitivo."
+  ]
+ ],
+ "080-cap13-as-conferencias-das-partes-belem-cop": [
+  [
+   "O que a COP30, em Belém, decidiu?",
+   "Segundo o relatório da Presidência divulgado pela Convenção-Quadro, a COP30 adotou 56 decisões por consenso. O texto central, o mutirão global, reuniu vários temas, como a convocação para triplicar o financiamento de adaptação até 2035, e criou-se também o Acelerador Global de Implementação e a Missão de Belém para 1,5 °C."
+  ],
+  [
+   "O mapa do caminho para afastar-se dos combustíveis fósseis foi aprovado na COP30?",
+   "Não. Mais de oitenta países apoiaram o mapa do caminho, mas o texto final não o incluiu, e a Presidência da COP30 comprometeu-se a conduzi-lo fora do texto formal."
+  ]
+ ],
+ "082-cap13-regimes-de-espacos-polares": [
+  [
+   "O que o Tratado da Antártida determina sobre o uso militar da região?",
+   "O art. I prevê fins pacíficos e proíbe medidas militares como bases, fortificações, manobras e testes de armas. Pessoal e equipamento militar podem ser usados em pesquisa científica."
+  ],
+  [
+   "Ártico e Antártida têm o mesmo regime jurídico?",
+   "Não. A Antártida é um continente com tratado próprio, enquanto o Ártico é em grande parte oceano, ao qual se aplicam a Convenção sobre o Direito do Mar e o regime da plataforma continental. No Ártico, a cooperação ocorre em foro intergovernamental, o Conselho do Ártico, sem poder normativo vinculante."
+  ]
+ ],
+ "083-cap13-democracia-ambiental-o-acordo-de-esc": [
+  [
+   "O Brasil já está obrigado pelo Acordo de Escazú?",
+   "Segundo o post, o Brasil assinou o acordo em 2018, mas não o ratificou. Assinar não é se vincular: a incorporação exige aprovação do Congresso por decreto legislativo, ratificação e promulgação."
+  ],
+  [
+   "Quando um Estado responde por dano ambiental que atravessa a fronteira?",
+   "O dever de não causar dano transfronteiriço significativo leva à responsabilidade internacional do Estado quando há descumprimento do dever de devida diligência. Em alguns regimes setoriais, a técnica é a responsabilidade por risco ou a responsabilidade civil canalizada no operador."
+  ]
+ ],
+ "085-cap14-o-que-o-direito-internacional-econom": [
+  [
+   "O que estuda o Direito Internacional Econômico?",
+   "Estuda as normas que regulam as relações econômicas entre Estados e organizações internacionais em três frentes: comércio, moeda e finanças, e investimentos. Soma-se a integração regional, em que um grupo de Estados reduz barreiras entre si."
+  ],
+  [
+   "Qual a diferença entre o FMI e o Banco Mundial?",
+   "A distinção é de objeto. O FMI cuida da estabilidade monetária e cambial e do balanço de pagamentos, enquanto o BIRD, do Banco Mundial, cuida da reconstrução e do desenvolvimento, com financiamento de longo prazo."
+  ]
+ ],
+ "089-cap14-integracao-regional-especies-e-merco": [
+  [
+   "Quais são as espécies de integração regional?",
+   "Pelo grau de aprofundamento, o post lista: zona de preferências tarifárias, zona de livre comércio, união aduaneira, mercado comum, união econômica e monetária e integração política. O Mercosul é descrito como união aduaneira imperfeita."
+  ],
+  [
+   "As normas do Mercosul valem diretamente para o particular?",
+   "Não. As normas dos órgãos decisórios são obrigatórias, mas devem ser incorporadas pelos procedimentos de cada país. Por isso, segundo o post, não há efeito direto nem primazia automática sobre a lei nacional."
+  ]
+ ],
+ "090-cap14-direito-comunitario-x-integracao-int": [
+  [
+   "Qual a diferença entre integração intergovernamental e supranacional?",
+   "Na intergovernamental, como o Mercosul, as decisões saem por consenso e a norma depende de incorporação. Na supranacional, como a União Europeia, decide-se por maioria em diversas matérias, com órgãos independentes, efeito direto e primazia sobre o direito nacional."
+  ],
+  [
+   "O que prevê o Protocolo de Olivos para as controvérsias do Mercosul?",
+   "Ele se aplica às controvérsias entre Estados Partes sobre a interpretação, aplicação ou descumprimento das normas do bloco. O percurso começa por negociações diretas, em regra por até 15 dias, e segue com a intervenção facultativa do GMC e o Tribunal Arbitral Ad Hoc."
+  ]
+ ],
+ "093-cap15-duas-ideias-de-regionalismo-e-protec": [
+  [
+   "A palavra regionalismo tem um único significado nesse contexto?",
+   "Não, ela serve a dois fenômenos. Um é a integração regional, em que um grupo de Estados cria instituições comuns e reduz barreiras, como no Mercosul. O outro são os acordos preferenciais de comércio e investimento entre blocos ou Estados."
+  ],
+  [
+   "O que é investimento estrangeiro e por que o direito internacional se preocupa com ele?",
+   "É o aporte de capital, tecnologia ou bens em Estado diferente do de origem, com vocação de permanência, o que o distingue do mero comércio de bens. Os Estados querem atrair capital e os investidores querem segurança jurídica, e o direito internacional tenta equilibrar ambos."
+  ]
+ ],
+ "094-cap15-arbitragem-investidor-estado-e-o-cia": [
+  [
+   "O que é a arbitragem investidor-Estado?",
+   "É o modelo em que o tratado de investimento permite que o investidor de uma Parte demande diretamente a outra Parte perante um tribunal arbitral internacional, sem depender do apoio diplomático do seu Estado de origem. Um dos foros típicos é o CIADI, instituição do Grupo Banco Mundial."
+  ],
+  [
+   "O Brasil faz parte da Convenção do CIADI?",
+   "Segundo o post, na lista oficial ICSID/3 de 6/3/2026 o Brasil não consta, ou seja, não é parte da Convenção, e o modelo brasileiro foi desenhado sem o recurso à arbitragem investidor-Estado."
+  ]
+ ],
+ "095-cap15-o-modelo-brasileiro-o-acfi": [
+  [
+   "O que é o ACFI, modelo brasileiro de acordo de investimentos?",
+   "É o Acordo de Cooperação e Facilitação de Investimentos, que o Brasil firma desde 2015 e que foi desenhado para ser diferente dos APPRI tradicionais. Seus pilares são a facilitação e cooperação, a mitigação de riscos e prevenção de controvérsias, a solução de controvérsias entre Estados e a agenda de responsabilidade social e ambiental."
+  ],
+  [
+   "O ACFI prevê arbitragem entre o investidor e o Estado?",
+   "Não. O post explica que o ACFI prevê a solução de controvérsias entre Estados, depois de esgotadas as etapas de diálogo, sem arbitragem investidor-Estado, ao contrário do APPRI clássico."
+  ]
+ ],
+ "097-cap15-direito-da-integracao-e-o-tribunal-p": [
+  [
+   "Qual a diferença entre direito da integração e direito comunitário?",
+   "O direito da integração, como o do Mercosul, é obrigatório mas depende de incorporação, sem efeito direto nem primazia automática. O direito comunitário da União Europeia tem órgãos supranacionais, primazia sobre o direito nacional e efeito direto."
+  ],
+  [
+   "Qual o papel do Tribunal Permanente de Revisão do Mercosul?",
+   "Instituído pelo Protocolo de Olivos e com sede em Assunção, ele revisa laudos de tribunais ad hoc (só em questões de direito), pode atuar como instância única por acordo das partes, emite opiniões consultivas não vinculantes e pode adotar medidas excepcionais de urgência."
+  ]
+ ],
+ "098-cap15-15-7-a-vias-de-protecao-do-investido": [
+  [
+   "Quais caminhos tem o investidor para reclamar de uma medida de um Estado estrangeiro?",
+   "O texto lista a ação no Judiciário local, a arbitragem contratual, a arbitragem investidor-Estado, a proteção diplomática, a solução Estado-Estado e os mecanismos de prevenção. Cada via tem fundamento e características próprias, e a disponibilidade de cada uma depende do caso."
+  ],
+  [
+   "Qual a diferença entre proteção diplomática e arbitragem investidor-Estado?",
+   "Na proteção diplomática, o Estado de origem exerce direito próprio ao proteger seu nacional e decide se e como agir. Na arbitragem investidor-Estado, o investidor é parte, e o tratado dispensa o intermediário."
+  ]
+ ],
+ "100-cap16-o-que-e-o-direito-internacional-pena": [
+  [
+   "O que é o direito internacional penal?",
+   "É o ramo do direito internacional que define crimes de interesse da comunidade internacional e prevê a responsabilidade penal individual pela sua prática. Quem os pratica responde como pessoa, ainda que tenha agido em nome do Estado."
+  ],
+  [
+   "A responsabilização de uma pessoa por crime internacional afasta a responsabilidade do Estado?",
+   "Não. O Estatuto de Roma dispõe que a responsabilidade criminal individual em nada afetará a responsabilidade dos Estados perante o direito internacional. O mesmo fato pode gerar processo penal contra o agente e responsabilidade do Estado."
+  ]
+ ],
+ "101-cap16-o-tpi-e-a-constituicao-brasileira": [
+  [
+   "O Brasil se submete ao Tribunal Penal Internacional?",
+   "Sim. O Estatuto de Roma foi promulgado pelo Decreto 4.388/2002, e a Emenda Constitucional 45/2004 acrescentou o § 4º ao art. 5º da Constituição, segundo o qual o Brasil se submete à jurisdição de Tribunal Penal Internacional a cuja criação tenha manifestado adesão."
+  ],
+  [
+   "Quais crimes o TPI pode julgar?",
+   "A competência material cobre genocídio, crimes contra a humanidade, crimes de guerra e agressão, em rol taxativo. O post destaca que terrorismo e tráfico não estão nesse rol, e que o TPI julga pessoas físicas, não Estados nem empresas."
+  ]
+ ],
+ "102-cap16-complementaridade-art-17-e-ne-bis-in": [
+  [
+   "O que significa dizer que o Tribunal Penal Internacional atua por complementaridade?",
+   "Significa que a primazia de julgar é do Estado, e o Tribunal só atua de forma subsidiária. Pelo art. 17, o caso é inadmissível quando já é objeto de inquérito ou procedimento por Estado com jurisdição, salvo se este não tiver vontade ou capacidade de conduzi-lo."
+  ],
+  [
+   "Quem já foi julgado por outro tribunal pode ser julgado novamente pelo TPI?",
+   "Em regra, não. O ne bis in idem do art. 20 impede novo julgamento, salvo se o processo anterior tiver sido conduzido para subtrair a pessoa à responsabilidade ou não tiver sido imparcial ou independente, as chamadas sentenças de fachada."
+  ]
+ ],
+ "103-cap16-principios-do-estatuto-de-roma": [
+  [
+   "A ordem de um superior isenta alguém de responsabilidade perante o Tribunal Penal Internacional?",
+   "Em regra não. Só exime se havia obrigação legal de obedecer, o agente não sabia que a ordem era ilegal e a ordem não era manifestamente ilegal. As ordens para cometer genocídio ou crimes contra a humanidade são sempre manifestamente ilegais."
+  ],
+  [
+   "Um chefe militar responde pelos crimes de seus subordinados?",
+   "Pode responder, conforme o art. 28 citado no post, se os crimes foram cometidos por forças sob seu comando e controle efetivos e ele sabia ou, pelas circunstâncias, deveria saber e não adotou as medidas necessárias para prevenir ou reprimir. Cada caso depende dos fatos."
+  ]
+ ],
+ "105-cap16-procedimento-penas-e-execucao-e-coop": [
+  [
+   "Quais são as penas previstas no Tribunal Penal Internacional?",
+   "O Estatuto prevê prisão por até 30 anos, ou perpétua quando justificada pela extrema gravidade do crime e pelas condições pessoais do condenado, podendo-se acrescer multa e perda de bens originados do crime. O Estatuto não prevê pena de morte."
+  ],
+  [
+   "Por que a entrega ao TPI não é extradição?",
+   "O texto trata a entrega ao Tribunal como instituto distinto da extradição, e a diferença é objeto de um esquema de contraste com a extradição do direito brasileiro. Os Estados Partes têm o dever de cooperar plenamente com o Tribunal."
+  ]
+ ],
+ "106-cap16-protecao-penal-dos-direitos-humanos": [
+  [
+   "Que deveres o Estado assume ao ratificar a Convenção Americana de Direitos Humanos?",
+   "Assume o dever de respeitar e garantir os direitos e de adotar as medidas internas necessárias. Do dever de garantir decorre o dever de prevenir, investigar, punir e reparar as violações."
+  ],
+  [
+   "O que são os mandados de criminalização da Constituição?",
+   "São determinações expressas da Constituição para que a lei puna certas condutas, como a discriminação, o racismo, a tortura, o terrorismo e a ação de grupos armados contra a ordem constitucional. Cada uma tem lei de cumprimento própria, como a Lei 7.716/1989 para o racismo."
+  ]
+ ],
+ "107-cap16-competencia-interna-justica-federal": [
+  [
+   "Quem julga os crimes da Lei 13.260/2016 no Brasil?",
+   "Esses crimes são considerados praticados contra o interesse da União. A investigação cabe à Polícia Federal, em inquérito, e o processo e julgamento à Justiça Federal."
+  ],
+  [
+   "O que é o incidente de deslocamento de competência?",
+   "Foi criado pela EC 45/2004: em caso de grave violação de direitos humanos, o Procurador-Geral da República pode suscitar, perante o STJ, o deslocamento da competência para a Justiça Federal. Só o PGR pode suscitar, e não o MP estadual, a vítima ou o juiz."
+  ]
+ ],
+ "108-cap17-linha-do-tempo-dos-tribunais-penais": [
+  [
+   "Quais crimes o Tribunal de Nuremberg julgava?",
+   "Pelo art. 6º da Carta do Tribunal, julgava três categorias: crimes contra a paz, crimes de guerra e crimes contra a humanidade."
+  ],
+  [
+   "Como o post organiza a evolução dos tribunais penais internacionais?",
+   "Em uma linha do tempo que vai de Nuremberg (1945-1948) e Tóquio (1946-1948) aos tribunais ad hoc para a ex-Iugoslávia e para Ruanda, ao Mecanismo Residual, aos tribunais híbridos e ao TPI, tribunal permanente criado por tratado e de caráter complementar."
+  ]
+ ],
+ "109-cap17-o-crime-de-agressao-e-as-emendas-de": [
+  [
+   "Qual a diferença entre ato de agressão e crime de agressão?",
+   "O ato de agressão é do Estado e pertence ao direito do uso da força e da responsabilidade internacional do Estado. O crime de agressão é do indivíduo, conceito de direito penal internacional que responsabiliza pessoas em posição de comando, e pressupõe o ato de agressão."
+  ],
+  [
+   "Quando o Tribunal Penal Internacional passou a poder julgar o crime de agressão?",
+   "As emendas foram adotadas em Campala, em 2010. Depois de alcançadas as trinta ratificações exigidas, a Assembleia dos Estados Partes ativou a competência do Tribunal sobre a agressão a partir de 17 de julho de 2018."
+  ]
+ ],
+ "110-cap17-extradicao-passiva": [
+  [
+   "O que é extradição passiva?",
+   "Pelo art. 81 da Lei de Migração, extradição é a medida de cooperação pela qual se concede ou solicita a entrega de pessoa condenada criminalmente em definitivo ou que deva responder a processo penal. É passiva quando o Brasil recebe o pedido de um Estado estrangeiro, e ativa quando o Brasil pede a entrega."
+  ],
+  [
+   "Quando a extradição não se concede?",
+   "O art. 82 lista as vedações, entre elas o caso de brasileiro nato, o fato que não seja crime no Brasil ou no Estado requerente, a pena de prisão inferior a dois anos na lei brasileira e a prescrição. A Constituição também veda a extradição de estrangeiro por crime político ou de opinião, e cada caso depende dos fatos."
+  ]
+ ],
+ "111-cap17-transferencia-de-execucao-da-pena-e": [
+  [
+   "Quais são alguns requisitos para a transferência de execução da pena?",
+   "Entre eles, o condenado ser nacional ou ter vínculo no Brasil, a sentença ser definitiva, faltar pelo menos um ano de pena a cumprir, o fato ser crime nos dois países e haver tratado ou promessa de reciprocidade. O pedido passa pelo Poder Executivo e o STJ decide sobre a homologação."
+  ],
+  [
+   "Qual é a diferença entre transferência de execução da pena e transferência de pessoa condenada?",
+   "A primeira envolve homologação judicial da sentença pelo STJ para que a pena seja cumprida no Brasil. A segunda é a mudança do preso para cumprir pena em seu país de origem, com o consentimento dele, e ambas dependem de tratado ou reciprocidade."
+  ]
+ ],
+ "112-cap17-entrega-ao-tpi-e-extradicao-pontos-d": [
+  [
+   "Qual a diferença entre entrega ao TPI e extradição?",
+   "A entrega é cooperação vertical, do Estado ao Tribunal, enquanto a extradição é cooperação horizontal, de Estado a Estado."
+  ],
+  [
+   "O que ocorre se o TPI e outro Estado pedem a mesma pessoa?",
+   "Segundo o Estatuto de Roma, o Estado requerido notifica ambos. Se o requerente da extradição é Estado Parte, o Tribunal tem prioridade quando já decidiu pela admissibilidade. Se não é Parte, o Tribunal tem prioridade, salvo obrigação internacional de extraditar."
+  ]
+ ],
+ "113-cap18-o-que-e-o-direito-internacional-priv": [
+  [
+   "O Direito Internacional Privado é um direito de fonte internacional?",
+   "Não necessariamente. Apesar do nome, o DIPr brasileiro é, na maior parte, direito interno, presente na LINDB, no CPC e em leis esparsas, e só em parte vem de tratados. O adjetivo internacional se refere ao objeto, e não à fonte."
+  ],
+  [
+   "Em que situações o Direito Internacional Privado entra em cena?",
+   "Quando há um elemento de estraneidade relevante, como nacionalidade, domicílio ou residência de uma das partes, sede de pessoa jurídica, lugar de celebração ou execução do contrato ou situação do bem. Sem esse elemento, o juiz aplica o direito interno."
+  ]
+ ],
+ "114-cap18-metodos-do-dipr-e-as-conexoes-da-lin": [
+  [
+   "O que é o método conflitual no direito internacional privado?",
+   "É o método em que a norma não resolve o mérito do caso, mas indica a lei aplicável por meio de um elemento de conexão, como o domicílio. Pode ser unilateral, quando diz apenas quando se aplica a lei do foro, ou bilateral, quando indica a lei de qualquer país."
+  ],
+  [
+   "Que lei rege a capacidade e o direito de família segundo a LINDB?",
+   "Conforme o quadro do post, o art. 7º, caput, da LINDB manda aplicar a lei do país de domicílio da pessoa ao começo e fim da personalidade, ao nome, à capacidade e aos direitos de família."
+  ]
+ ],
+ "115-cap18-qualificacao-e-reenvio-art-16": [
+  [
+   "O que é qualificação no direito internacional privado?",
+   "É enquadrar a relação jurídica numa categoria de conexão, como saber se o bem é móvel ou imóvel ou se a questão é de capacidade ou de forma. A resposta determina qual regra de conflito se aplica."
+  ],
+  [
+   "O Brasil admite o reenvio?",
+   "Não. Pelo art. 16, quando a regra brasileira indica a lei estrangeira, aplica-se a disposição desta, sem considerar qualquer remissão que ela faça a outra lei, e o juiz aplica sempre a regra material da lei indicada."
+  ]
+ ],
+ "116-cap18-prova-e-aplicacao-do-direito-estrang": [
+  [
+   "Quem precisa provar o direito estrangeiro num processo no Brasil?",
+   "Se o juiz não conhece a lei estrangeira, poderá exigir de quem a invoca a prova do texto e da vigência. Já o direito brasileiro o juiz presume conhecer."
+  ],
+  [
+   "O que a ordem pública significa para a eficácia de leis e sentenças estrangeiras no Brasil?",
+   "Pelo art. 17 da LINDB, leis, atos e sentenças de outro país não têm eficácia no Brasil quando ofendem a soberania nacional, a ordem pública e os bons costumes. A ordem pública funciona como cláusula de reserva e o juiz controla o resultado concreto, caso a caso."
+  ]
+ ],
+ "117-cap18-principio-do-favorecimento-e-direito": [
+  [
+   "O que é o princípio do favorecimento no Direito Internacional Privado?",
+   "É a orientação da conexão ou da solução em favor da parte vulnerável ou do resultado mais protetivo. Um exemplo é a sucessão de bens de estrangeiros situados no Brasil, em que a lei brasileira pode ser aplicada em benefício do cônjuge e dos filhos brasileiros, se mais favorável que a lei pessoal."
+  ],
+  [
+   "A LINDB é uma lei de direito civil?",
+   "Não. A LINDB é norma sobre normas, ou lei de sobredireito, que disciplina a vigência, a revogação, a interpretação, a integração e a aplicação no tempo e no espaço de todas as leis."
+  ]
+ ],
+ "118-cap19-por-que-estudar-os-metodos-e-da-anti": [
+  [
+   "O que foi a escola dos estatutários?",
+   "Foi a primeira teoria sistemática do conflito de leis, desenvolvida por juristas medievais, especialmente do norte da Itália. Ela classificava a lei, chamada de estatuto, segundo seu objeto: pessoal, real ou misto."
+  ],
+  [
+   "Por que o post diz que o estudo dos métodos importa para as provas?",
+   "Porque o DIPr é uma disciplina de teoria densa, em que a mesma pergunta, qual lei se aplica, recebe respostas diferentes conforme o método, e a doutrina costuma ser citada como fundamento de decisões e de questões discursivas."
+  ]
+ ],
+ "119-cap19-savigny-a-relacao-juridica-e-sua-sed": [
+  [
+   "O que Savigny propôs para resolver conflitos de leis?",
+   "Ele mudou o eixo do problema: em vez de classificar leis, perguntou qual é a sede, o centro de gravidade, de cada relação jurídica. A ideia inspira a LINDB, cujas regras dos arts. 7º a 11 são bilaterais e escolhem uma conexão natural para cada categoria."
+  ],
+  [
+   "Qual a diferença entre nacionalidade e domicílio como critério do estatuto pessoal?",
+   "Pela nacionalidade, defendida por Mancini, a pessoa mantém o vínculo com o Estado de origem. Pelo domicílio, ela se integra à ordem jurídica do lugar em que vive. O post indica que cada critério tem vantagens e desvantagens, como dificuldade com apátridas no primeiro e conceito variável no segundo."
+  ]
+ ],
+ "120-cap19-story-a-escola-anglo-americana-e-a-c": [
+  [
+   "Quem foi Joseph Story e qual sua contribuição?",
+   "Foi um juiz e professor norte-americano que sistematizou, em obra clássica, a doutrina de conflito de leis nos Estados Unidos. Combinou a herança dos holandeses, a cortesia (comity), com a tradição da common law."
+  ],
+  [
+   "Por que a lei estrangeira é aplicada, segundo Story?",
+   "Para ele, a lei estrangeira é aplicada por cortesia, e não por obrigação, e jamais contra a política pública do foro. A regra geral é a lei do lugar do ato, em contraste com o domicílio como conexão de estatuto pessoal."
+  ]
+ ],
+ "121-cap19-a-escola-moderna-e-a-pluralidade-de": [
+  [
+   "O que é a Escola Moderna do Direito Internacional Privado?",
+   "É a doutrina do século XX que abandona a pretensão de um único método e aceita que o DIPr opere por vários instrumentos. Entre eles estão o método conflitual aperfeiçoado, os métodos materiais e as normas de aplicação imediata."
+  ],
+  [
+   "No que consiste o método do reconhecimento?",
+   "Nele o foro reconhece situações já constituídas no exterior, como casamento, filiação e nome, em lugar de reaplicar a regra de conflito. Seu ponto forte é a continuidade das relações pessoais."
+  ]
+ ],
+ "122-cap19-autonomia-da-vontade-lex-mercatoria": [
+  [
+   "As partes de um contrato internacional podem escolher a lei aplicável?",
+   "A LINDB não prevê essa escolha expressamente, e a doutrina se divide em três linhas: restritiva, permissiva e intermediária. Na arbitragem, a Lei 9.307/1996 permite escolher livremente as regras de direito, desde que não haja violação aos bons costumes e à ordem pública."
+  ],
+  [
+   "O que é a lex mercatoria?",
+   "É a escolha de regras não estatais, como princípios comerciais e usos, para reger o contrato. Na arbitragem, as partes podem convencionar que ela se baseie em princípios gerais de direito, usos e costumes e regras internacionais de comércio."
+  ]
+ ],
+ "123-cap19-a-conferencia-da-haia-de-direito-int": [
+  [
+   "O que é a Conferência da Haia de Direito Internacional Privado?",
+   "É uma organização intergovernamental cujo mandato é a unificação progressiva das regras de direito internacional privado. Sua primeira sessão ocorreu em Haia, em 1893, e o Estatuto, adotado em 1951, a tornou uma organização permanente."
+  ],
+  [
+   "Quais convenções da Haia o Brasil integra, segundo o post?",
+   "O post cita a Convenção de 1980 sobre aspectos civis do sequestro internacional de crianças, a de 2007 sobre cobrança internacional de alimentos e a de 1961 sobre a Apostila, que substitui a legalização consular por um certificado único."
+  ]
+ ],
+ "125-cap19-a-lindb-e-as-propostas-de-reforma": [
+  [
+   "A LINDB ainda tem as regras de direito internacional privado de 1942?",
+   "Em essência, sim. O post informa que a LINDB foi renomeada pela Lei 12.376/2010 e recebeu normas de direito público pela Lei 13.655/2018, mas as regras de DIPr permanecem, em essência, as de 1942."
+  ],
+  [
+   "Quais críticas se fazem à LINDB nessa matéria?",
+   "O post cita o silêncio sobre a autonomia da vontade nos contratos internacionais, a ficção do art. 9º, § 2º, a ausência de regras sobre temas contemporâneos como contratos eletrônicos e consumidor internacional, e a dispersão de fontes entre LINDB, CPC, tratados e leis especiais."
+  ]
+ ],
+ "126-cap20-onde-este-capitulo-se-encaixa": [
+  [
+   "Que tipo de questão o capítulo sobre nacionalidade e estrangeiros examina?",
+   "As relações de direito público com elemento de estraneidade, ou seja, a pessoa e o Estado. A pergunta é anterior à escolha da lei aplicável: quem é nacional, quem é estrangeiro e que tratamento o Estado deve a cada um."
+  ],
+  [
+   "Quais são as camadas normativas dessa matéria no Brasil?",
+   "São três: a Constituição, a lei (como a Lei de Migração e a Lei 9.474/1997, sobre refugiados) e os tratados (como a Convenção de 1951 sobre refugiados e o Acordo de Residência do Mercosul)."
+  ]
+ ],
+ "127-cap20-conceitos-basicos-e-brasileiros-nato": [
+  [
+   "Qual é a diferença entre nacionalidade, cidadania e naturalidade?",
+   "Nacionalidade é o vínculo político e jurídico entre a pessoa e o Estado. Cidadania, em sentido estrito, é o gozo dos direitos políticos, e naturalidade é o lugar de nascimento."
+  ],
+  [
+   "Quais são os critérios para atribuir a nacionalidade originária?",
+   "Os dois grandes critérios são o jus soli, em que é nacional quem nasce no território, e o jus sanguinis, em que é nacional quem descende de nacionais. Cada Estado decide quem são seus nacionais, respeitados os limites do direito internacional."
+  ]
+ ],
+ "128-cap20-brasileiros-naturalizados-cf-art-12": [
+  [
+   "Quais são as modalidades de naturalização previstas na Lei 13.445/2017?",
+   "São quatro: a ordinária, a extraordinária, a especial e a provisória. Cada uma tem seus requisitos, como residência mínima de quatro anos na ordinária e mais de quinze anos ininterruptos, sem condenação penal, na extraordinária."
+  ],
+  [
+   "A naturalização é concedida automaticamente?",
+   "Não. A naturalização é ato do Poder Executivo, mediante requerimento do interessado, e não há naturalização de ofício. Cada caso depende do preenchimento dos requisitos da modalidade."
+  ]
+ ],
+ "129-cap20-perda-da-nacionalidade-cf-art-12-4o": [
+  [
+   "O brasileiro que se naturaliza em outro país perde a nacionalidade brasileira?",
+   "Segundo o post, não mais por essa razão. Com a Emenda Constitucional 131, de 2023, o brasileiro que se naturaliza em outro país não perde, só por isso, a nacionalidade brasileira. Cada caso depende de seus fatos."
+  ],
+  [
+   "Em quais casos a Constituição prevê hoje a perda da nacionalidade?",
+   "Há duas hipóteses: o cancelamento da naturalização por sentença judicial, em virtude de fraude no processo de naturalização ou de atentado contra a ordem constitucional e o Estado Democrático, e o pedido expresso de perda da nacionalidade, ressalvadas situações que acarretem apatridia."
+  ]
+ ],
+ "130-cap20-apatridia-e-protecao-do-apatrida": [
+  [
+   "Quem é considerado apátrida?",
+   "Pela Convenção de 1954, apátrida é a pessoa que nenhum Estado considera seu nacional, segundo sua legislação. O Brasil promulgou a Convenção pelo Decreto 4.246/2002, e a Lei 13.445/2017 inclui o apátrida entre as categorias que regula."
+  ],
+  [
+   "O apátrida tem alguma proteção especial contra a devolução ou expulsão?",
+   "Segundo o post, a pessoa que pede reconhecimento da apatridia não pode ser devolvida a país onde haja risco, e a Lei 13.445 veda a repatriação do apátrida e só admite deportação com autorização prévia. A Convenção de 1954 admite expulsão do apátrida em situação regular apenas por segurança nacional ou ordem pública, com devido processo."
+  ]
+ ],
+ "131-cap20-entrada-vistos-e-permanencia": [
+  [
+   "Ter um visto garante a entrada no Brasil?",
+   "Não. O visto dá a seu titular apenas expectativa de ingresso, e a entrada efetiva depende do controle migratório na fronteira, exercido pela Polícia Federal. Cada situação depende dos fatos."
+  ],
+  [
+   "Quais são os tipos de visto previstos na lei?",
+   "A lei prevê cinco tipos: visita, temporário, diplomático, oficial e de cortesia. O visto de visita é para estada de curta duração e veda atividade remunerada, enquanto o temporário serve a quem quer estabelecer residência por tempo determinado."
+  ]
+ ],
+ "132-cap20-saida-compulsoria-repatriacao-deport": [
+  [
+   "Quais são as formas de saída compulsória previstas na lei?",
+   "A saída compulsória é o gênero e tem três espécies: repatriação, deportação e expulsão. Elas têm regras comuns e diferenças marcantes quanto a quem atingem e ao procedimento."
+  ],
+  [
+   "Alguma dessas medidas pode ser coletiva ou pôr a vida da pessoa em risco?",
+   "Não. Nenhuma pode ser coletiva e nenhuma pode ser executada se houver razões para crer que a medida colocará em risco a vida ou a integridade pessoal da pessoa, o que consagra o non-refoulement em sentido amplo."
+  ]
+ ],
+ "133-cap20-asilo-politico-e-refugio-lei-9-474-1": [
+  [
+   "Qual a diferença entre asilo político e refúgio?",
+   "O asilo político é ato discricionário do Estado, diplomático ou territorial, e quem o recebe não é, só por isso, refugiado. O refúgio é instituto do direito internacional dos refugiados, regulado no Brasil pela Lei 9.474/1997, e exige, por exemplo, fundados temores de perseguição ou grave e generalizada violação de direitos humanos."
+  ],
+  [
+   "O Brasil pode negar asilo a alguém?",
+   "Sim, pois o asilo é ato político e discricionário, e o Estado não é obrigado a concedê-lo. A lei também veda o asilo a quem tenha cometido genocídio, crime contra a humanidade, crime de guerra ou crime de agressão."
+  ]
+ ],
+ "134-cap20-o-principio-da-nao-devolucao-non-ref": [
+  [
+   "O que proíbe o princípio da não devolução (non-refoulement)?",
+   "Proíbe devolver, expulsar ou entregar uma pessoa a território em que sua vida, liberdade ou integridade estejam ameaçadas."
+  ],
+  [
+   "Quem é protegido pelo non-refoulement no direito brasileiro?",
+   "A regra vale para o solicitante de refúgio, ainda sem decisão, e para o refugiado reconhecido, para o apátrida e, pelo art. 62 da Lei 13.445, para toda e qualquer pessoa diante de razões para crer em risco à vida ou à integridade pessoal."
+  ]
+ ],
+ "135-cap20-jurisprudencia-essencial-em-ficha": [
+  [
+   "Casar com brasileira ou ter filho brasileiro impede a extradição?",
+   "Não, segundo a Súmula 421 do STF citada na ficha. O vínculo familiar com brasileiro protege da expulsão, conforme a Lei 13.445, mas não da extradição. Cada caso depende dos fatos."
+  ],
+  [
+   "O que diz a Opinião Consultiva 18/2003 da Corte Interamericana sobre migrantes?",
+   "Ela afirma que igualdade e não discriminação são jus cogens e que o migrante irregular conserva direitos humanos, inclusive trabalhistas. O post esclarece que não é sentença contra o Brasil, mas interpretação da Convenção Americana usada como parâmetro por tribunais."
+  ]
+ ],
+ "136-cap21-onde-este-capitulo-se-encaixa-e-auxi": [
+  [
+   "Qual a diferença entre cooperação jurídica ativa e passiva?",
+   "Na cooperação ativa, a autoridade brasileira pede a um Estado estrangeiro um ato, como citar um réu ou ouvir uma testemunha. Na passiva, a autoridade estrangeira pede ao Brasil um ato ou quer que uma decisão sua produza efeitos aqui."
+  ],
+  [
+   "Quando cabe o auxílio direto e como ele difere da carta rogatória?",
+   "O auxílio direto cabe quando a medida não decorre diretamente de decisão de autoridade jurisdicional estrangeira a ser submetida a juízo de deliberação no Brasil. O Brasil processa o pedido como seu, aplicando a lei brasileira, ao passo que na carta rogatória há um ato judicial estrangeiro a ser autorizado pelo STJ."
+  ]
+ ],
+ "137-cap21-carta-rogatoria": [
+  [
+   "Quem concede o exequatur a uma carta rogatória passiva no Brasil?",
+   "A concessão do exequatur é do STJ, e na etapa de concessão o procedimento é conduzido pelo Presidente do Tribunal. Depois de concedido, os juízes federais cumprem a carta."
+  ],
+  [
+   "Os tribunais brasileiros podem rever o mérito da decisão estrangeira na carta rogatória?",
+   "Não. A defesa se restringe a discutir se os requisitos para que o pronunciamento estrangeiro produza efeitos no Brasil foram atendidos, e é vedada a revisão do mérito pela autoridade judiciária brasileira."
+  ]
+ ],
+ "138-cap21-homologacao-de-decisao-estrangeira-c": [
+  [
+   "Uma sentença estrangeira vale automaticamente no Brasil?",
+   "Em regra, não. A decisão estrangeira só tem eficácia no Brasil após a homologação, de competência do STJ, ou a concessão de exequatur às cartas rogatórias, salvo disposição em sentido contrário de lei ou tratado. O STJ verifica os requisitos formais e a ordem pública, sem rever o mérito."
+  ],
+  [
+   "O divórcio feito no exterior precisa ser homologado pelo STJ?",
+   "O divórcio consensual simples, que apenas dissolve o casamento, produz efeitos no Brasil sem homologação do STJ. Havendo disposição sobre guarda, alimentos ou partilha, a homologação continua necessária."
+  ]
+ ],
+ "139-cap21-sentenca-arbitral-estrangeira-lei-9": [
+  [
+   "O que torna uma sentença arbitral estrangeira para o direito brasileiro?",
+   "O critério é territorial: é estrangeira a sentença arbitral proferida fora do território nacional, e não importa a nacionalidade das partes ou dos árbitros."
+  ],
+  [
+   "Que tribunal homologa a sentença arbitral estrangeira no Brasil?",
+   "O Superior Tribunal de Justiça. A sentença arbitral estrangeira está sujeita unicamente à homologação do STJ, e a Lei 13.129/2015 alterou o texto, que antes se referia ao STF."
+  ]
+ ],
+ "140-cap21-prova-no-exterior-e-comunicacao-dos": [
+  [
+   "Como se prova um fato ocorrido no exterior em um processo brasileiro?",
+   "A prova rege-se pela lei do país onde o fato ocorreu, quanto ao ônus e aos meios de produzi-la, mas os tribunais brasileiros não admitem provas que a lei brasileira desconheça (LINDB, art. 13). Quem invoca lei estrangeira deve provar seu teor e vigência, se o juiz determinar."
+  ],
+  [
+   "Como se colhe prova ou se faz citação no exterior?",
+   "A colheita de prova faz-se por carta rogatória ativa ou auxílio direto. A citação no exterior faz-se por carta rogatória ou conforme tratado, como o Protocolo de Las Leñas no Mercosul. O post lembra que a autoridade central é órgão administrativo e não advoga pela parte."
+  ]
+ ],
+ "141-cap21-cooperacao-penal-pela-otica-da-defes": [
+  [
+   "Quem julga a extradição passiva e o que a defesa pode alegar?",
+   "A extradição passiva é julgada pelo STF, e nenhuma é concedida sem seu prévio pronunciamento sobre a legalidade e a procedência. A defesa tem dez dias e pode tratar da identidade da pessoa reclamada, de defeito de forma de documento ou da ilegalidade da extradição."
+  ],
+  [
+   "O refúgio interfere no pedido de extradição?",
+   "Segundo o texto, o refúgio reconhecido obsta pedido pelos mesmos fatos, e a solicitação de refúgio suspende a extradição pendente. Cada caso depende dos fatos e da análise das autoridades competentes."
+  ]
+ ],
+ "142-cap21-jurisprudencia-essencial-em-ficha-e": [
+  [
+   "O que diz a Súmula 420 do STF sobre sentença estrangeira?",
+   "Ela diz que não se homologa sentença proferida no estrangeiro sem prova do trânsito em julgado. O STJ mantém a exigência de prova da definitividade, com exceções como a urgência e o divórcio consensual."
+  ],
+  [
+   "Ter cônjuge ou filho brasileiro impede a extradição?",
+   "Segundo a Súmula 421 do STF, não impede a extradição a circunstância de ser o extraditando casado com brasileira ou ter filho brasileiro. O vínculo familiar protege da expulsão, não da extradição, e cada caso depende dos fatos."
+  ]
+ ],
+ "143-cap22-onde-este-capitulo-se-encaixa-e-tres": [
+  [
+   "O que é competência internacional?",
+   "É o poder do Estado de decidir a causa, antes de se perguntar qual vara ou comarca é a competente. A pergunta central é se o juiz brasileiro pode julgar o caso, e o CPC regula o tema nos arts. 21 a 25."
+  ],
+  [
+   "Quando a autoridade judiciária brasileira é competente, segundo a LINDB?",
+   "Segundo o art. 12 da LINDB, ela é competente quando o réu é domiciliado no Brasil ou quando aqui tiver de ser cumprida a obrigação."
+  ]
+ ],
+ "144-cap22-competencia-concorrente-cpc-arts-21": [
+  [
+   "O que significa competência concorrente da justiça brasileira?",
+   "Significa que a autoridade brasileira pode julgar sem excluir a competência da autoridade estrangeira. A ação pode correr nos dois lugares, e a decisão estrangeira, para valer no Brasil, deve ser homologada."
+  ],
+  [
+   "Uma empresa estrangeira com filial no Brasil pode ser processada aqui?",
+   "Sim. Pelo parágrafo único do art. 21, considera-se domiciliada no Brasil a pessoa jurídica estrangeira que nele tiver agência, filial ou sucursal. Cada caso depende dos fatos."
+  ]
+ ],
+ "145-cap22-competencia-exclusiva-art-23-e-acao": [
+  [
+   "Quando só a Justiça brasileira pode julgar uma causa?",
+   "Pelo art. 23, é exclusiva a competência brasileira para ações sobre imóveis situados no Brasil, para inventário e partilha de bens situados no Brasil em matéria de sucessão e para a partilha de bens situados no Brasil em divórcio, separação ou dissolução de união estável. Decisão estrangeira sobre essas matérias não se homologa."
+  ],
+  [
+   "Uma ação no exterior impede que a mesma causa seja julgada no Brasil?",
+   "Em regra não. A ação proposta perante tribunal estrangeiro não induz litispendência, ressalvados tratados e acordos em vigor. O post explica que podem correr duas ações idênticas em Estados diferentes, e a decisão definitiva e eficaz que vier primeiro prevalece pela coisa julgada."
+  ]
+ ],
+ "146-cap22-da-jurisdicao-a-lei-aplicavel-intern": [
+  [
+   "A lei brasileira vale para empresa de internet sediada no exterior?",
+   "Pelo art. 11 do Marco Civil da Internet, a lei brasileira se aplica quando ao menos um dos atos de coleta, armazenamento, guarda ou tratamento de dados ocorra em território nacional. Aplica-se mesmo a empresa sediada no exterior, desde que ofereça serviço ao público brasileiro ou algum integrante do mesmo grupo econômico tenha estabelecimento no Brasil."
+  ],
+  [
+   "Quais sanções o Marco Civil prevê para quem descumpre o art. 11?",
+   "As infrações aos arts. 10 e 11 sujeitam, isolada ou cumulativamente, a advertência, multa de até 10% do faturamento do grupo econômico no Brasil, suspensão temporária das atividades e proibição do exercício das atividades. Em caso de empresa estrangeira, sua filial ou estabelecimento no País responde solidariamente pela multa."
+  ]
+ ],
+ "147-cap22-jurisdicao-penal-em-resumo-codigo-pe": [
+  [
+   "A lei penal brasileira vale apenas para crimes cometidos no Brasil?",
+   "A regra é a territorialidade temperada, que aplica a lei brasileira ao crime cometido no território nacional. Há também a extraterritorialidade, em que a lei brasileira alcança certos crimes cometidos fora do país, de forma incondicionada ou condicionada."
+  ],
+  [
+   "Onde se considera praticado um crime que começa no exterior e termina no Brasil?",
+   "Pela ubiquidade, o crime é considerado praticado no lugar da ação ou omissão, no todo ou em parte, e também onde se produziu ou deveria produzir-se o resultado. Assim, o crime que começa no exterior e termina no Brasil é crime praticado no Brasil."
+  ]
+ ],
+ "148-cap22-jurisdicao-acao-e-pressupostos-o-qua": [
+  [
+   "O que restou das condições da ação no CPC de 2015?",
+   "O CPC/2015 não usa mais a expressão como categoria autônoma nem fala em carência de ação, e eliminou a possibilidade jurídica do pedido. Restam o interesse e a legitimidade, e a falta de um deles leva à extinção sem resolução do mérito."
+  ],
+  [
+   "Quais são os elementos da ação e para que servem?",
+   "São as partes, a causa de pedir e o pedido. Eles identificam a demanda e servem para a litispendência e a coisa julgada."
+  ]
+ ],
+ "149-cap22-jurisprudencia-essencial-em-ficha-e": [
+  [
+   "Uma ação em andamento no exterior impede que a justiça brasileira julgue o mesmo caso?",
+   "Segundo o roteiro do post, não: a ação lá fora não impede a daqui, conforme o art. 24."
+  ],
+  [
+   "Um foro de eleição estrangeiro sempre afasta a justiça brasileira?",
+   "Não. Segundo o post, a cláusula de foro estrangeiro só afasta a jurisdição brasileira se for arguida na contestação, em contrato internacional, sem abusividade e sem matéria de competência exclusiva."
+  ]
+ ],
+ "150-cap23-onde-este-capitulo-se-encaixa-e-a-co": [
+  [
+   "Que lei rege um contrato internacional segundo o art. 9º da LINDB?",
+   "A regra geral é a lei do país em que as obrigações se constituírem. O contrato reputa-se constituído no lugar em que residir o proponente, não importando onde foi assinado nem onde a proposta foi aceita."
+  ],
+  [
+   "As partes podem escolher a lei aplicável ao contrato internacional?",
+   "O post explica que a LINDB não prevê a escolha da lei pelas partes, e a doutrina é dividida sobre a autonomia da vontade para o juiz estatal. Na arbitragem, porém, a escolha é expressamente admitida."
+  ]
+ ],
+ "151-cap23-tratados-codigo-de-bustamante-e-dire": [
+  [
+   "O Código de Bustamante vale para todos os contratos internacionais?",
+   "Não. Ele só se aplica aos Estados contratantes e aos que a ele aderirem (art. 2º), e o Brasil o promulgou com reservas. Por isso o Código não rege todo contrato internacional, apenas os celebrados entre Estados contratantes."
+  ],
+  [
+   "O que é direito uniforme?",
+   "É o conjunto de normas materiais comuns, criadas por tratado, que regulam diretamente a relação, sem passar pela regra de conexão. É o método direto, em contraste com o método indireto, em que a regra de conexão aponta a lei aplicável."
+  ]
+ ],
+ "152-cap23-limites-a-autonomia-e-a-lei-estrange": [
+  [
+   "Quando uma lei ou sentença estrangeira deixa de ter eficácia no Brasil?",
+   "Quando ofende a soberania nacional, a ordem pública e os bons costumes, conforme o art. 17 da LINDB. A ordem pública é uma cláusula geral de conteúdo variável, que funciona como filtro da lei estrangeira."
+  ],
+  [
+   "O que é fraude à lei no Direito Internacional Privado?",
+   "É a manipulação do elemento de conexão, como mudança artificial de sede, de bandeira ou de domicílio, para escapar da lei normalmente aplicável. O ato fica ineficaz quanto ao efeito pretendido."
+  ]
+ ],
+ "153-cap23-clausula-de-foro-convencao-de-arbitr": [
+  [
+   "Qual a diferença entre cláusula de foro e convenção de arbitragem?",
+   "A cláusula de eleição de foro exclusivo estrangeiro escolhe um juízo estatal estrangeiro. A convenção de arbitragem afasta o Judiciário, em regra, e submete o litígio a árbitros. Ambas devem ser alegadas na contestação, pois não são conhecidas de ofício."
+  ],
+  [
+   "Quem pode se submeter à arbitragem pela Lei 9.307/1996?",
+   "Pessoas capazes de contratar, em litígios relativos a direitos patrimoniais disponíveis. A convenção de arbitragem pode ser cláusula compromissória, para litígios futuros, ou compromisso arbitral, para litígio existente."
+  ]
+ ],
+ "154-cap23-arbitragem-com-a-administracao-publi": [
+  [
+   "A Administração Pública pode usar arbitragem?",
+   "Sim, a administração direta e indireta pode usar a arbitragem para conflitos relativos a direitos patrimoniais disponíveis, conforme a Lei 9.307 com as alterações da Lei 13.129/2015. Essa arbitragem é sempre de direito e respeita o princípio da publicidade."
+  ],
+  [
+   "Em contrato internacional com ente público brasileiro, pode haver arbitragem de equidade ou sigilosa?",
+   "Segundo o post, não: nesses contratos não se admite arbitragem de equidade, nem lei estrangeira como direito material do contrato administrativo, nem sigilo."
+  ]
+ ],
+ "155-cap23-como-resolver-e-jurisprudencia-e-ori": [
+  [
+   "Qual roteiro o post sugere para resolver um caso de contrato internacional?",
+   "Verificar primeiro se há tratado de direito uniforme em vigor, como a CISG, depois o Código de Bustamante entre Estados contratantes e, na falta deles, o art. 9º da LINDB. Na arbitragem, a escolha das regras de direito é livre, limitada pela ordem pública, e há ainda os limites de aplicação imediata, ordem pública e fraude à lei."
+  ],
+  [
+   "Uma sentença arbitral estrangeira precisa de homologação no Brasil?",
+   "Segundo o roteiro do post, a decisão proferida no exterior, judicial ou arbitral, depende de homologação no STJ. A ficha menciona os arts. 34 a 40 da Lei 9.307, que tratam do tema com rol taxativo."
+  ]
+ ],
+ "156-cap24-onde-este-capitulo-se-encaixa-e-fami": [
+  [
+   "Qual lei rege a família em casos com elemento estrangeiro?",
+   "Pelo art. 7º da LINDB, a lei do país em que domiciliada a pessoa determina o começo e o fim da personalidade, o nome, a capacidade e os direitos de família. A conexão é o domicílio, e não a nacionalidade."
+  ],
+  [
+   "E o casamento celebrado no Brasil?",
+   "Aplica-se a lei brasileira quanto aos impedimentos dirimentes e às formalidades da celebração. Já o regime de bens segue a lei do país do domicílio dos nubentes ou, se diverso, a do primeiro domicílio conjugal, e cada caso depende dos fatos."
+  ]
+ ],
+ "157-cap24-sucessoes-lindb-art-10-cpc-art-23-ii": [
+  [
+   "Que lei rege a sucessão quando o falecido era domiciliado no exterior?",
+   "A sucessão por morte obedece à lei do país em que era domiciliado o defunto, qualquer que seja a natureza e a situação dos bens. É o sistema da unidade e universalidade da sucessão, com uma só lei para todo o patrimônio."
+  ],
+  [
+   "O inventário de bens no Brasil de um estrangeiro pode correr em outro país?",
+   "Não. A confirmação de testamento particular, o inventário e a partilha de bens situados no Brasil são da autoridade brasileira, com exclusão de qualquer outra. Lei aplicável e juiz competente são perguntas diferentes, e cada caso depende dos fatos."
+  ]
+ ],
+ "159-cap24-sequestro-internacional-de-criancas": [
+  [
+   "Qual é o objetivo da Convenção de Haia de 1980 sobre sequestro internacional de crianças?",
+   "É assegurar o retorno imediato das crianças ilicitamente transferidas para qualquer Estado contratante ou nele retidas indevidamente, e fazer respeitar os direitos de guarda e de visita. No Brasil, foi promulgada pelo Decreto 3.413/2000."
+  ],
+  [
+   "O retorno da criança é sempre obrigatório?",
+   "Não. Quem se opõe ao retorno pode provar, por exemplo, que a pessoa que cuidava da criança não exercia efetivamente a guarda, ou que há risco grave de perigo físico ou psíquico. A autoridade pode também recusar o retorno se a criança se opuser, tendo idade e maturidade para isso, e cada caso depende dos fatos."
+  ]
+ ],
+ "160-cap24-adocao-internacional-convencao-da-ha": [
+  [
+   "Quais são os objetivos da Convenção de Haia de 1993 sobre adoção internacional?",
+   "Garantir que a adoção atenda ao interesse superior da criança e ao respeito a seus direitos fundamentais, instaurar um sistema de cooperação entre Estados contra o sequestro, a venda ou o tráfico, e assegurar o reconhecimento das adoções feitas segundo a Convenção."
+  ],
+  [
+   "Como uma adoção feita em outro país contratante é tratada pelos demais?",
+   "A adoção certificada pela autoridade competente do Estado onde ocorreu é reconhecida de pleno direito pelos demais Estados contratantes. O reconhecimento só pode ser recusado se a adoção for manifestamente contrária à ordem pública, levando em conta o interesse superior da criança."
+  ]
+ ],
+ "161-cap24-consumo-com-estraneidade-e-jurisprud": [
+  [
+   "A Justiça brasileira pode julgar uma ação de consumo contra fornecedor estrangeiro?",
+   "O post explica que a jurisdição brasileira é concorrente nas ações de consumo quando o consumidor tem domicílio ou residência no Brasil. O fornecedor estrangeiro que dirige a oferta ao consumidor brasileiro atrai a jurisdição brasileira, mas a execução contra empresa sem bens no Brasil depende de cooperação ou de ação no exterior."
+  ],
+  [
+   "Vale a cláusula de foro exclusivo estrangeiro em contrato de consumo?",
+   "Ela é controlada como abusiva, conforme o CPC citado no post. Na internet, é nula a cláusula de adesão que não ofereça o foro brasileiro para serviços prestados no Brasil. Cada caso depende dos fatos e do contrato."
+  ]
+ ],
+ "162-cap24-como-resolver": [
+  [
+   "Qual lei se aplica à sucessão com elemento estrangeiro?",
+   "A sucessão segue a lei do domicílio do falecido (art. 10). Para bens de estrangeiros aqui, aplica-se a lei brasileira se for mais favorável ao cônjuge ou aos filhos brasileiros, e o inventário e a partilha de bens no Brasil cabem ao juiz brasileiro."
+  ],
+  [
+   "O que vale para uma criança levada ao exterior?",
+   "Aplica-se a Convenção de Haia de 1980, com ação da União na Justiça Federal. O retorno não decide a guarda, e quem se opõe pode invocar as exceções do art. 13."
+  ]
+ ],
+ "163-cap25-como-pensar-um-problema-de-dipr-fora": [
+  [
+   "Como analisar um problema de Direito Internacional Privado com elemento estrangeiro?",
+   "O texto propõe um método de quatro perguntas: há elemento de estraneidade, qual é o foro, qual é a lei aplicável e que efeito tem a decisão ou o ato estrangeiro. Seguir essa lista ajuda a encontrar a resposta mesmo sem lembrar de todos os dispositivos."
+  ],
+  [
+   "O que é o elemento de estraneidade?",
+   "É o dado que liga o caso a mais de um ordenamento, como nacionalidade ou domicílio de parte no exterior, bem situado fora, ato praticado ou obrigação a cumprir em outro país, ou sociedade constituída lá fora. Sem ele, trata-se de direito interno puro."
+  ]
+ ],
+ "164-cap25-falencia-e-insolvencia-transnacional": [
+  [
+   "O que é insolvência transnacional?",
+   "É a situação de uma empresa devedora com estabelecimentos e credores em vários países. Sem cooperação, cada país abriria seu processo isoladamente, o que gera processos paralelos, risco de decisões contraditórias e tratamento desigual entre credores."
+  ],
+  [
+   "O Brasil adota o territorialismo ou o universalismo?",
+   "Segundo o post, o Brasil adotou o universalismo modificado, com processo principal e processos não principais. A Lei 14.112/2020 incluiu na Lei 11.101/2005 o Capítulo VI-A, sobre insolvência transnacional."
+  ]
+ ],
+ "165-cap25-propriedade-intelectual-internaciona": [
+  [
+   "Uma patente brasileira protege a invenção em outros países?",
+   "Não. A propriedade industrial é, em regra, territorial: o direito é concedido por cada Estado e produz efeitos apenas no seu território, então uma patente brasileira não protege a invenção na Argentina, por exemplo."
+  ],
+  [
+   "O direito de autor precisa de registro para ser protegido em outros países?",
+   "Em geral, não. O direito de autor nasce com a criação da obra e é protegido em muitos países sem registro, graças a tratados, como a Convenção de Berna, que impõem proteção recíproca, automática e sem formalidades."
+  ]
+ ],
+ "166-cap25-direito-do-trabalho-internacional": [
+  [
+   "Qual lei se aplica ao brasileiro contratado no Brasil e enviado para trabalhar no exterior?",
+   "Segundo o post, após o cancelamento da Súmula 207 do TST, aplica-se a norma mais favorável na forma da Lei 7.064/1982, e não mais, de forma absoluta, a lei do local da prestação do serviço. O regime vale para quem foi contratado no Brasil ou transferido por seu empregador."
+  ],
+  [
+   "O cancelamento da Súmula 207 significa que a lei brasileira rege todo contrato executado no exterior?",
+   "Não. O post esclarece que o trabalhador contratado diretamente no exterior, por empregador estrangeiro, para trabalhar lá, segue em regra a lei do local. Cada caso depende dos fatos."
+  ]
+ ],
+ "167-cap25-bens-e-conexao-real-e-internet-e-pro": [
+  [
+   "Que lei se aplica aos bens em casos com elemento estrangeiro?",
+   "A regra clássica é a lex rei sitae, a lei do lugar onde o bem está situado, e o art. 8º da LINDB manda aplicá-la para qualificar os bens e regular as relações a eles concernentes. Ações sobre imóveis situados no Brasil são de competência exclusiva da autoridade brasileira."
+  ],
+  [
+   "Por que a internet desafia o direito internacional privado?",
+   "Porque serviços digitais são prestados em lugar nenhum e em todo lugar: o servidor está em um país, a empresa em outro e o usuário em um terceiro. A localização do fato, que tradicionalmente fixa foro e lei, torna-se incerta, e o legislador brasileiro respondeu com critérios amplos de aplicação territorial."
+  ]
+ ],
+ "168-cap25-trusts": [
+  [
+   "O que é um trust?",
+   "É uma figura dos sistemas de common law em que o instituidor (settlor) transfere bens a outra pessoa, o trustee, para que os administre em benefício de terceiros ou de um fim determinado. O traço característico é a separação entre a titularidade formal e o benefício econômico, com deveres fiduciários do trustee."
+  ],
+  [
+   "Por que o trust é um problema para o jurista brasileiro?",
+   "Porque o direito brasileiro não tem um instituto idêntico, apenas figuras próximas, e há dúvidas sobre como qualificá-lo. Sem decisão obrigatória do STF ou do STJ, a abordagem usual reconhece efeitos do trust válido pela lei estrangeira se não ofender a ordem pública, preservando normas imperativas brasileiras, e cada caso depende dos fatos."
+  ]
+ ],
+ "169-cap25-jurisprudencia-e-orientacoes-em-fich": [
+  [
+   "Por que o TST cancelou a Súmula 207?",
+   "O cancelamento, em abril de 2012, retirou a regra de que a relação trabalhista se regia pelas leis do país da prestação do serviço. Segundo o post, isso abre caminho para aplicar a norma mais favorável ao empregado contratado ou transferido pelo Brasil, nos termos da Lei 7.064/1982."
+  ],
+  [
+   "Estados estrangeiros têm imunidade de jurisdição em casos de violação de direitos humanos no Brasil?",
+   "Pelo Tema 944 do STF, Estados estrangeiros não gozam de imunidade de jurisdição em casos de atos ilícitos praticados em violação a direitos humanos dentro do território nacional."
+  ]
+ ]
+}
