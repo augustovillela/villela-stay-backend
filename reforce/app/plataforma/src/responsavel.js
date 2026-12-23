@@ -9,7 +9,8 @@ import { problemasDoEstudante } from './problemas.js';
 export const estudantesDoResponsavel = (db, responsavelId) =>
   db
     .prepare(
-      `SELECT c.id, c.login, c.nome_exibicao AS nome, m.serie_id, s.rotulo AS serie
+      `SELECT c.id, c.login, c.nome_exibicao AS nome, m.serie_id, s.rotulo AS serie,
+              (c.academy_id IS NOT NULL OR c.convite_hash IS NOT NULL) AS por_academia, (c.academy_id IS NOT NULL) AS ligada
          FROM vinculos v JOIN contas c ON c.id = v.estudante_id
          LEFT JOIN matriculas m ON m.estudante_id = c.id LEFT JOIN series s ON s.id = m.serie_id
         WHERE v.responsavel_id = ? ORDER BY c.nome_exibicao`

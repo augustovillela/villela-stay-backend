@@ -6,10 +6,10 @@ const crypto = require('crypto');
 
 const derivarChave = (jwtSecret) => crypto.createHmac('sha256', String(jwtSecret)).update('reforce-sso-v1').digest('hex');
 
-function criarPasse(chave, { uid, nome, email, verificado }, agora = Date.now()) {
+function criarPasse(chave, { uid, nome, email, verificado, temCurso }, agora = Date.now()) {
   // `h`: marca (SHA-256) do e-mail, só se a Academia já o confirmou — é o que reconhece o estudante convidado pelo responsável
   const h = verificado && email ? crypto.createHash('sha256').update(String(email).trim().toLowerCase()).digest('hex') : undefined;
-  const corpo = Buffer.from(JSON.stringify({ h, u: String(uid), nome: String(nome || '').slice(0, 80), n: crypto.randomBytes(12).toString('base64url'), e: agora + 60_000 })).toString('base64url');
+  const corpo = Buffer.from(JSON.stringify({ h, c: temCurso ? 1 : 0, u: String(uid), nome: String(nome || '').slice(0, 80), n: crypto.randomBytes(12).toString('base64url'), e: agora + 60_000 })).toString('base64url');
   const sig = crypto.createHmac('sha256', chave).update(`passe.${corpo}`).digest('base64url');
   return `passe.${corpo}.${sig}`;
 }
@@ -37,9 +37,9 @@ function registrar(app, { jwtSecret, resolver, temCurso = () => true }) {
     res.setHeader('Cache-Control', 'no-store');
     const s = resolver(req);
     if (!s) return res.status(200).type('html').send(PAGINA_ENTRAR);
-    // a sala de treino é de quem tem o curso Reforce na Academia; quem não tem vai para a página do curso
-    if (!temCurso(s.usuario)) return res.redirect(302, '/academy/cursos/reforce');
-    const passe = criarPasse(chave, { uid: s.usuario.id, nome: s.usuario.nome, email: s.usuario.email, verificado: !!s.usuario.email_verificado });
+    // Uma conta só: o passe diz se a pessoa TEM o curso (`c`). Quem decide o que fazer com isso é o Reforce:
+    // responsável exige o curso; estudante convidado pelo responsável entra sem comprar nada.
+    const passe = criarPasse(chave, { uid: s.usuario.id, nome: s.usuario.nome, email: s.usuario.email, verificado: !!s.usuario.email_verificado, temCurso: !!temCurso(s.usuario) });
     res.redirect(302, `https://${destino}/sso?t=${encodeURIComponent(passe)}`);
   });
 }

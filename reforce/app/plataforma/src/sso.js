@@ -51,6 +51,16 @@ export const urlAcademia = (req) => {
   return /^reforce\./i.test(host) ? `https://${host.replace(/^reforce\./i, 'academia.')}/academy/reforce/entrar` : null;
 };
 
+export const urlCursoAcademia = (req) => {
+  const host = String(req.headers.host || '');
+  return /^reforce\./i.test(host) ? `https://${host.replace(/^reforce\./i, 'academia.')}/academy/cursos/reforce` : null;
+};
+
+/** A conta da Academy é válida, mas não tem o curso e não foi convidada por um responsável. */
+export const paginaSemCurso = (req) => pagina({ titulo: 'Falta o curso', trilha: [{ nome: 'Início', href: '/' }, { nome: 'Entrar' }], corpo: `<div class="caixa"><p>Esta conta da Villela Academy ainda não tem o curso Reforce.</p>
+<p><strong>Se você é estudante:</strong> peça ao responsável para cadastrar o seu e-mail aqui no Reforce e confirme o e-mail na Academy (o link chega na caixa de entrada quando você cria a conta). Depois toque de novo em “Entrar com a conta da Academy”.</p>
+<p><strong>Se você é responsável:</strong> ${urlCursoAcademia(req) ? `<a href="${esc(urlCursoAcademia(req))}">veja o curso Reforce na Academy</a>` : 'veja o curso Reforce na Academy'}.</p></div>` });
+
 export const botaoAcademia = (req) => (chaveSso() && urlAcademia(req)
   ? `<p class="grande"><a class="botao grande" href="${esc(urlAcademia(req))}">Entrar com a conta da Academy</a></p><p class="recado">Mesmo e-mail e senha da Villela Academy, onde fica o curso.</p>`
   : '');

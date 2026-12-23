@@ -9,7 +9,7 @@ import { recomendar, abrirPercurso, contextoDoEstudante } from './percursos.js';
 import { jornada } from './trilha.js';
 import { postIt, todasHtml, ligarDicas } from './dicas.js';
 import { configR2 } from './r2.js';
-import { chaveSso, criarToken, lerToken, consumir, contaDaAcademy, criarResponsavelDaAcademy, botaoAcademia, paginaPasseInvalido, paginaVincular, paginaEntrando } from './sso.js';
+import { chaveSso, criarToken, lerToken, consumir, contaDaAcademy, criarResponsavelDaAcademy, botaoAcademia, paginaPasseInvalido, paginaVincular, paginaEntrando, paginaSemCurso } from './sso.js';
 import { tratarEstudante, tratarProfessor, ehProfessor, convidarProfessor, removerProfessor, professoresHtml, jornadaHtml, servirVideo, servirAudio } from './rotas-trilha.js';
 import { estudantesDoResponsavel, podeVer, painel, exportar } from './responsavel.js';
 import { ESTADOS } from './dominio.js';
@@ -111,10 +111,13 @@ export async function tratarApp(db, req, res, url, { agora = () => new Date().to
     if (!ehPost && r[1] === undefined) {
       const d = lerToken(chaveS, 'passe', url.searchParams.get('t'), agoraS);
       if (!d || !consumir(db, d, agoraS)) { html(res, 400, paginaPasseInvalido(req)); return true; }
+      // Uma conta só: o passe diz se a pessoa tem o curso (`c`). Responsável e demais papéis exigem o curso;
+      // o estudante, convidado pelo responsável, entra sem ele.
       const conta = contaDaAcademy(db, d.u);
-      if (conta) { entrar(conta); return true; }
+      if (conta) { if (conta.papel !== 'estudante' && !d.c) { html(res, 200, paginaSemCurso(req)); return true; } entrar(conta); return true; }
       const convidada = d.h && db.prepare("SELECT id, papel FROM contas WHERE convite_hash = ? AND academy_id IS NULL").get(d.h);
       if (convidada) { db.prepare('UPDATE contas SET academy_id = ?, convite_hash = NULL WHERE id = ?').run(d.u, convidada.id); entrar(convidada); return true; }
+      if (!d.c) { html(res, 200, paginaSemCurso(req)); return true; }
       html(res, 200, paginaVincular(req, criarToken(chaveS, 'vinc', { u: d.u, nome: d.nome }, agoraS, 15 * 60000), d.nome));
       return true;
     }
@@ -148,7 +151,7 @@ export async function tratarApp(db, req, res, url, { agora = () => new Date().to
   if (raiz === 'entrar') {
     if (!ehPost) {
       if (api) { json(res, 405, { erro: 'use POST' }); return true; }
-      html(res, 200, pagina({ titulo: 'Entrar', trilha: [{ nome: 'Início', href: '/' }, { nome: 'Entrar' }], corpo: `<div class="caixa"><p>Entre para ver a sua próxima atividade.</p><form method="post" action="/entrar"><p><label>Usuário <input name="login" autocomplete="username" autocapitalize="none" required></label></p><p><label>Senha <input name="senha" type="password" autocomplete="current-password" required></label></p><p class="grande"><button>Entrar</button></p></form></div>${botaoAcademia(req)}<p class="recado">Contas de crianças são criadas e mantidas pelo responsável. Esqueceu a senha? Peça ajuda a ele.</p>` }));
+      html(res, 200, pagina({ titulo: 'Entrar', trilha: [{ nome: 'Início', href: '/' }, { nome: 'Entrar' }], corpo: `${botaoAcademia(req) ? `<div class="caixa"><p>Entre com o e-mail e a senha da Villela Academy. É uma conta só, para responsável e estudante.</p>${botaoAcademia(req)}</div><details class="caixa"><summary>Tenho um usuário antigo do Reforce</summary><form method="post" action="/entrar"><p><label>Usuário <input name="login" autocomplete="username" autocapitalize="none" required></label></p><p><label>Senha <input name="senha" type="password" autocomplete="current-password" required></label></p><p class="grande"><button>Entrar</button></p></form></details>` : `<div class="caixa"><p>Entre para ver a sua próxima atividade.</p><form method="post" action="/entrar"><p><label>Usuário <input name="login" autocomplete="username" autocapitalize="none" required></label></p><p><label>Senha <input name="senha" type="password" autocomplete="current-password" required></label></p><p class="grande"><button>Entrar</button></p></form></div>`}<p class="recado">Contas de estudantes são cadastradas pelo responsável, com o e-mail do estudante.</p>` }));
       return true;
     }
     const ip = ipDoPedido(req, confiarProxy);
@@ -222,7 +225,7 @@ export async function tratarApp(db, req, res, url, { agora = () => new Date().to
         try {
           const novo = criarEstudante(db, { responsavelId: rid, apelido: corpo.apelido, serieId: corpo.serie_id, senha: corpo.senha, email: corpo.email, consentimento: corpo.consentimento, agora: agora() });
           if (api) { json(res, 201, novo); return true; }
-          html(res, 201, pagina({ titulo: 'Conta criada', trilha: [{ nome: 'Início', href: '/' }, { nome: 'Responsável', href: '/responsavel' }, { nome: 'Conta criada' }], corpo: `<p>A conta de <strong>${esc(novo.apelido)}</strong> foi criada.</p>${novo.convidado ? '<p>Peça a ele para criar a conta na Villela Academy com o e-mail informado, confirmar o e-mail e, no curso Reforce, apertar “Entrar na sala de estudo”. Na primeira entrada a conta é reconhecida sozinha.</p>' : `<p>Usuário para entrar: <strong>${esc(novo.login)}</strong>. A senha é a que você definiu e não é exibida de novo.</p>`}<p><a href="/responsavel">Voltar</a></p>` }));
+          html(res, 201, pagina({ titulo: 'Conta criada', trilha: [{ nome: 'Início', href: '/' }, { nome: 'Responsável', href: '/responsavel' }, { nome: 'Conta criada' }], corpo: `<p>A conta de <strong>${esc(novo.apelido)}</strong> foi criada.</p>${novo.convidado ? '<p><strong>Um e-mail e uma senha só.</strong> O estudante entra com a conta da Villela Academy, a mesma do Academy e do Reforce. Se ele ainda não tem conta, peça para criá-la em <a href="/entrar">“Entrar com a conta da Academy”</a> (o link “Ainda não tenho conta”), com o e-mail que você informou, e confirmar o e-mail. Depois é só tocar em “Entrar com a conta da Academy” aqui no Reforce: a conta é reconhecida sozinha, sem pagar nada.</p>' : `<p>Usuário para entrar: <strong>${esc(novo.login)}</strong>. A senha é a que você definiu e não é exibida de novo.</p>`}<p><a href="/responsavel">Voltar</a></p>` }));
         } catch (e) { erro(res, e); }
         return true;
       }
@@ -232,12 +235,11 @@ export async function tratarApp(db, req, res, url, { agora = () => new Date().to
       const form = `<h2>Cadastrar estudante</h2><form method="post" action="/responsavel/estudantes"><input type="hidden" name="csrf" value="${esc(sessao.csrf)}">
 <p><label>Apelido (não use o nome completo) <input name="apelido" maxlength="30" required></label></p>
 <p><label>Série em que está matriculado <select name="serie_id">${series.map((s) => `<option value="${esc(s.id)}">${esc(s.etapa === 'Ensino Médio' ? 'Médio' : 'Fundamental')} · ${esc(s.rotulo)}</option>`).join('')}</select></label></p>
-<p><label>E-mail do estudante na Villela Academy (entra pela conta da Academy) <input name="email" type="email" maxlength="254" autocomplete="off"></label></p>
-<p class="recado">O Reforce não guarda o e-mail, só uma marca dele para reconhecer o estudante quando ele entrar pela Academy. Sem e-mail, defina uma senha:</p>
-<p><label>Senha do estudante (8 caracteres ou mais) <input name="senha" type="password" minlength="8" autocomplete="new-password"></label></p>
+<p><label>E-mail do estudante na Villela Academy <input name="email" type="email" maxlength="254" autocomplete="off" required></label></p>
+<p class="recado">O estudante entra com este e-mail e a senha da Villela Academy, a mesma do Academy e do Reforce: não existe senha separada. O Reforce não guarda o e-mail, só uma marca dele para reconhecer o estudante. Se ele não tem e-mail, crie um para ele (por exemplo, o seu e-mail com “+nome”: seunome+pedro@gmail.com chega na sua caixa).</p>
 <p class="aviso">${esc(TEXTO_CONSENTIMENTO)}</p>
 <p><label><input type="checkbox" name="consentimento" value="true" required> Li e autorizo.</label></p><button>Criar conta</button></form>`;
-      html(res, 200, pagina({ titulo: 'Estudantes que você acompanha', trilha: [{ nome: 'Início', href: '/' }, { nome: 'Responsável' }], corpo: `${postIt(db, sessao, 'responsavel', agora())}<ul class="grade">${lista.map((e) => `<li><a class="cartao" href="/responsavel/estudante/${esc(e.id)}"><strong>${esc(e.nome)}</strong><span>${esc(e.serie || 'sem matrícula')}</span><span>Usuário para entrar: ${esc(e.login)}</span></a></li>`).join('')}</ul>${form}<p><a href="/conta/senha">Trocar minha senha</a></p>${logout(sessao)}` }));
+      html(res, 200, pagina({ titulo: 'Estudantes que você acompanha', trilha: [{ nome: 'Início', href: '/' }, { nome: 'Responsável' }], corpo: `${postIt(db, sessao, 'responsavel', agora())}<ul class="grade">${lista.map((e) => `<li><a class="cartao" href="/responsavel/estudante/${esc(e.id)}"><strong>${esc(e.nome)}</strong><span>${esc(e.serie || 'sem matrícula')}</span><span>${e.por_academia ? (e.ligada ? 'Entra com a conta da Academy' : 'Aguardando a primeira entrada pela Academy') : `Usuário para entrar: ${esc(e.login)}`}</span></a></li>`).join('')}</ul>${form}<p><a href="/conta/senha">Trocar minha senha</a></p>${logout(sessao)}` }));
       return true;
     }
     if (r[1] === 'estudante' && r[2]) {
