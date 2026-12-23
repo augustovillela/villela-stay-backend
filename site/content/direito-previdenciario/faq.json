@@ -1,1 +1,1312 @@
-{}
+{
+ "001-cap01-por-que-estudar-a-historia-de-uma-ma": [
+  [
+   "Por que a história importa tanto para quem estuda benefícios previdenciários?",
+   "Porque, em regra, o benefício é regido pela lei vigente quando os requisitos foram cumpridos. Quem cumpriu os requisitos em épocas diferentes pode estar sob leis diferentes, então é preciso saber datar cada fato e o que mudou entre uma data e outra."
+  ],
+  [
+   "Quais são os três estágios da proteção social descritos no post?",
+   "São a assistência, o seguro social e a seguridade social. A assistência ajuda quem precisa sem contribuição prévia, o seguro social liga a contribuição de quem trabalha ao direito a prestações, e a seguridade é o modelo adotado pela Constituição de 1988."
+  ]
+ ],
+ "002-cap01-a-linha-do-tempo-brasileira": [
+  [
+   "Por que a Lei Eloy Chaves, de 1923, é considerada o marco inicial da previdência brasileira?",
+   "O Decreto 4.682/1923 mandou criar, em cada empresa de estrada de ferro, uma caixa de aposentadoria e pensões para os empregados. A proteção era obrigatória, contributiva (com participação de empregados e empresa) e organizada por empresa."
+  ],
+  [
+   "O que mudou na organização da previdência a partir dos anos 1930?",
+   "A organização por empresa foi substituída pela organização por categoria profissional, com os Institutos de Aposentadorias e Pensões (bancários, comerciários, industriários e outros). O modelo ampliou a cobertura, mas gerou desigualdade, pois cada instituto tinha regras, receitas e benefícios próprios."
+  ]
+ ],
+ "003-cap01-reparticao-e-capitalizacao": [
+  [
+   "Qual é a diferença entre repartição simples e capitalização?",
+   "Na repartição simples, as contribuições de quem trabalha hoje pagam os benefícios de quem já está aposentado. Na capitalização, cada participante forma uma reserva individual, que é investida e depois convertida em benefício."
+  ],
+  [
+   "Qual desses modelos é usado pelo INSS e qual é o da previdência complementar?",
+   "O Regime Geral de Previdência Social é descrito pela doutrina como de repartição simples, tendo a solidariedade como princípio central. A previdência complementar segue a lógica da capitalização, é facultativa e autônoma em relação ao regime geral."
+  ]
+ ],
+ "004-cap01-por-que-as-reformas-acontecem-e-glos": [
+  [
+   "Quais são as causas mais comuns das reformas da previdência?",
+   "O post aponta quatro: a mudança demográfica (mais expectativa de vida e menos natalidade), a pressão financeira sobre o regime, a diferença de regras entre regimes e as mudanças no mundo do trabalho, como a informalidade e o trabalho por conta própria."
+  ],
+  [
+   "Por que existem as regras de transição quando a lei previdenciária muda?",
+   "Porque cada reforma precisa respeitar o direito adquirido e oferecer transição a quem já estava no sistema. Dessas regras de transição nasce a importância de conhecer o histórico de datas."
+  ]
+ ],
+ "005-cap02-o-que-e-a-seguridade-social": [
+  [
+   "Quais áreas a seguridade social abrange e qual delas exige contribuição?",
+   "A seguridade social reúne saúde, previdência e assistência social. Só a previdência é contributiva: saúde e assistência não exigem contribuição."
+  ],
+  [
+   "O BPC é um benefício previdenciário, já que é pago pelo INSS?",
+   "Não. O BPC é benefício da assistência social, destinado ao idoso e à pessoa com deficiência que comprovem não ter meios de se manter, e não depende de contribuição. Cada caso depende dos requisitos legais e dos fatos."
+  ]
+ ],
+ "006-cap02-os-objetivos-do-art-194-paragrafo-un": [
+  [
+   "Quais são os objetivos da seguridade social previstos no parágrafo único do art. 194?",
+   "São sete: universalidade da cobertura e do atendimento; uniformidade e equivalência entre populações urbanas e rurais; seletividade e distributividade; irredutibilidade do valor dos benefícios; equidade no custeio; diversidade da base de financiamento; e caráter democrático e descentralizado da administração."
+  ],
+  [
+   "Uniformidade entre rurais e urbanos quer dizer que não pode haver nenhuma diferença?",
+   "Não. A palavra equivalência indica benefícios de valor correspondente, não necessariamente idênticos, e a própria Constituição admite diferenças justificadas, como a idade reduzida do trabalhador rural."
+  ]
+ ],
+ "007-cap02-como-a-seguridade-e-financiada-art-1": [
+  [
+   "Quem financia a seguridade social segundo a Constituição?",
+   "O art. 195 diz que a seguridade é financiada por toda a sociedade, de forma direta e indireta, nos termos da lei. Isso ocorre com recursos dos orçamentos da União, dos Estados, do Distrito Federal e dos Municípios e com contribuições sociais."
+  ],
+  [
+   "Pode um benefício da seguridade ser criado sem indicar de onde vem o dinheiro?",
+   "Não. Pelo § 5º do art. 195, nenhum benefício ou serviço da seguridade pode ser criado, majorado ou estendido sem a correspondente fonte de custeio total, regra conhecida como contrapartida."
+  ]
+ ],
+ "008-cap02-a-previdencia-social-no-art-201": [
+  [
+   "O que significa dizer que a previdência é contributiva e de filiação obrigatória?",
+   "Contributivo quer dizer que, sem contribuição (ou sem a presunção legal dela, no caso de empregados), não há tempo de contribuição nem benefício programado. Filiação obrigatória quer dizer que quem exerce atividade remunerada se filia ao regime, queira ou não."
+  ],
+  [
+   "Quais riscos a previdência social cobre segundo o art. 201?",
+   "O texto lista incapacidade temporária ou permanente e idade avançada, maternidade, desemprego involuntário, salário-família e auxílio-reclusão para dependentes de segurados de baixa renda, e pensão por morte. Os detalhes de cada benefício dependem da lei e do caso concreto."
+  ]
+ ],
+ "009-cap02-regimes-de-previdencia-e-a-posicao-d": [
+  [
+   "Quem é protegido pelo RGPS e quem é protegido pelos regimes próprios?",
+   "O RGPS protege quem exerce atividade remunerada e não está em regime próprio, e é gerido pelo INSS. Os regimes próprios protegem os servidores titulares de cargo efetivo, e os militares têm sistema de proteção próprio."
+  ],
+  [
+   "O servidor público pode contribuir também para o RGPS?",
+   "O participante de regime próprio não pode ser segurado facultativo do RGPS. Porém, se o servidor efetivo exerce ao mesmo tempo outra atividade abrangida pelo RGPS, como professor também empregado em escola privada, ele é segurado obrigatório quanto a essa atividade."
+  ]
+ ],
+ "010-cap02-principios-proprios-da-previdencia-s": [
+  [
+   "O empregado perde o benefício se a empresa não recolher a contribuição dele?",
+   "Em regra, não. Pela automaticidade das prestações, presume-se feito o desconto do empregado, e ele tem direito aos benefícios mesmo que o empregador tenha sido omisso. Essa proteção não alcança o contribuinte individual nem o facultativo, que recolhem por conta própria."
+  ],
+  [
+   "O aposentado que volta a trabalhar precisa contribuir e ganha nova aposentadoria?",
+   "Ele é segurado obrigatório e contribui, mas só tem direito às prestações restritas previstas em lei, como salário-família e reabilitação profissional (esta quando empregado). A desaposentação, que é renunciar à aposentadoria para obter outra mais vantajosa, não é admitida sem previsão legal, segundo o STF."
+  ]
+ ],
+ "011-cap02-origem-e-evolucao-resumo": [
+  [
+   "Qual sequência de evolução vale guardar para provas sobre a previdência?",
+   "Guarde a sequência assistência, seguro social e seguridade. No Brasil, ela passa pelas caixas de aposentadoria (1923), pelos institutos, pelo INPS e pelo INSS (1990), até a Constituição de 1988, que introduziu a seguridade."
+  ],
+  [
+   "O que o post diz sobre a Convenção 102 da OIT?",
+   "Ela é a norma mínima de seguridade social. Segundo o post, a ratificação foi depositada em 2009 e a convenção foi promulgada no direito interno em 2026."
+  ]
+ ],
+ "012-cap03-as-contribuicoes-do-art-195-e-a-sua": [
+  [
+   "As contribuições sociais do art. 195 são tributos?",
+   "Sim. O post explica que as contribuições sociais são tributos, de competência da União, e por isso se submetem a princípios tributários, exigem lei para serem instituídas ou aumentadas e seguem as normas gerais do Código Tributário Nacional."
+  ],
+  [
+   "A Justiça do Trabalho pode cobrar contribuição previdenciária de todo o período de um vínculo reconhecido?",
+   "Não. Conforme a Súmula Vinculante 53, a Justiça do Trabalho executa de ofício apenas as contribuições ligadas à condenação em pecúnia ou ao acordo homologado. O salário pago durante todo o vínculo apenas declarado na sentença é apurado pela Receita Federal."
+  ]
+ ],
+ "013-cap03-quem-contribui-e-salario-de-contribu": [
+  [
+   "Quem são os segurados obrigatórios do RGPS?",
+   "São o empregado, o empregado doméstico, o contribuinte individual, o trabalhador avulso e o segurado especial. O facultativo é diferente, pois se filia e contribui por vontade própria."
+  ],
+  [
+   "O que é considerado empresa para fins previdenciários?",
+   "A lei define empresa de forma ampla: a firma individual ou a sociedade que assume o risco de atividade econômica urbana ou rural, com ou sem fins lucrativos, inclusive órgãos da administração pública. Equiparam-se a ela, por exemplo, o contribuinte individual e a pessoa física que contratam segurado, além de cooperativas e associações."
+  ]
+ ],
+ "015-cap03-arrecadacao-recolhimento-e-retencao": [
+  [
+   "Até quando a empresa e o contribuinte individual devem recolher a contribuição?",
+   "Segundo o post, a empresa desconta a contribuição do empregado e recolhe até o dia 20 do mês seguinte ao da competência. O contribuinte individual e o facultativo recolhem por conta própria até o dia 15 do mês seguinte."
+  ],
+  [
+   "O que é a retenção de 11% na contratação de serviços?",
+   "É o valor que a empresa contratante de serviços com cessão de mão de obra deve reter da nota fiscal ou fatura e recolher em nome da empresa prestadora. O post lembra que a Súmula 425 do STJ afasta essa retenção das empresas optantes pelo Simples Nacional."
+  ]
+ ],
+ "016-cap03-imunidade-isencao-e-certidao-negativ": [
+  [
+   "Qual a diferença entre imunidade e isenção?",
+   "Imunidade é uma limitação prevista na própria Constituição, que afasta a incidência do tributo. Isenção é um favor da lei, que dispensa o pagamento de um tributo devido, depende de lei específica e se interpreta literalmente."
+  ],
+  [
+   "O que acontece se um ato que exige a certidão negativa de débito for praticado sem ela?",
+   "O ato praticado sem a certidão exigida, ou o seu registro, é nulo para todos os efeitos e gera responsabilidade solidária dos contratantes e do oficial que o lavrou ou registrou. A lei admite a intervenção dos órgãos competentes quando o débito for pago ou garantido."
+  ]
+ ],
+ "017-cap03-inadimplemento-e-execucao-trabalhist": [
+  [
+   "O que acontece com contribuições não pagas no prazo legal?",
+   "Elas recebem multa de mora e juros de mora, nos termos do art. 61 da Lei 9.430/1996. No lançamento de ofício aplica-se o art. 44 dessa mesma lei, e o post não reproduz os percentuais."
+  ],
+  [
+   "Na execução trabalhista, quando se considera ocorrido o fato gerador das contribuições?",
+   "Na data da prestação do serviço, e não na da sentença ou do acordo. As contribuições são apuradas mês a mês, com as alíquotas e os limites vigentes em cada competência."
+  ]
+ ],
+ "018-cap03-responsabilidade-e-decadencia-e-pres": [
+  [
+   "O empregado deixa de pagar sua parte da contribuição se o empregador não recolheu?",
+   "Segundo o post, o empregador é responsável pelo recolhimento, mas a culpa dele não exime o empregado de suportar a sua cota-parte, conforme a Súmula 368, II, do TST. Cada caso depende dos fatos."
+  ],
+  [
+   "Qual é hoje o prazo para a cobrança de contribuições previdenciárias?",
+   "Como o STF declarou inconstitucionais os arts. 45 e 46 da Lei 8.212, aplicam-se as regras do CTN: cinco anos para constituir o crédito (decadência) e cinco anos para cobrá-lo (prescrição)."
+  ]
+ ],
+ "019-cap03-crimes-contra-a-previdencia-social": [
+  [
+   "O que é apropriação indébita previdenciária?",
+   "É o crime de deixar de repassar à previdência social as contribuições recolhidas dos contribuintes, no prazo e na forma legal ou convencional. A pena é de reclusão de 2 a 5 anos e multa."
+  ],
+  [
+   "A punição pode ser afastada se a pessoa pagar o que devia?",
+   "O texto prevê que a punibilidade se extingue se o agente, espontaneamente, declara, confessa e paga as contribuições e presta as informações antes do início da ação fiscal. Há ainda a possibilidade de perdão judicial ou só multa, em hipóteses específicas, e cada caso depende dos fatos."
+  ]
+ ],
+ "020-cap04-por-que-um-capitulo-so-sobre-fontes": [
+  [
+   "Por que a data é tão importante em um caso previdenciário?",
+   "Porque a mesma pessoa, em momentos diferentes da vida, esteve sob normas diferentes, e um erro de data muda o resultado. Por isso quase todo caso envolve saber qual norma vale e de que época."
+  ],
+  [
+   "Qual é a ordem de hierarquia das normas da previdência?",
+   "O post apresenta uma escada: Constituição e emendas, lei complementar quando a Constituição exige, lei ordinária, decreto regulamentar e atos normativos do INSS e da Receita. Em paralelo correm os precedentes, como súmulas e teses, que orientam como as normas são lidas."
+  ]
+ ],
+ "021-cap04-o-principio-tempus-regit-actum": [
+  [
+   "Qual lei vale para conceder um benefício previdenciário?",
+   "Em regra, vale a lei vigente na data em que os requisitos foram preenchidos. Na pensão por morte, por exemplo, aplica-se a lei da data do óbito do segurado."
+  ],
+  [
+   "A data da filiação ao INSS congela a lei que vai valer para a aposentadoria?",
+   "Não. Esse é apontado como o erro mais comum: a filiação serve para saber se a pessoa se enquadra em uma regra de transição, mas não fixa a lei do benefício. Quem não cumpriu os requisitos até a reforma tem direito, se for o caso, à regra de transição."
+  ]
+ ],
+ "022-cap04-direito-adquirido-expectativa-de-dir": [
+  [
+   "Para ter direito adquirido, é preciso ter pedido o benefício antes da lei nova?",
+   "Não. Direito adquirido é aquele cujos requisitos já estavam cumpridos quando a lei nova entrou em vigor, ainda que o titular não o tenha exercido, e o art. 3º da EC 103/2019 reconhece isso expressamente."
+  ],
+  [
+   "Qual a diferença entre direito adquirido e expectativa de direito?",
+   "Na expectativa de direito, a pessoa ainda não cumpriu os requisitos da lei antiga quando a lei nova veio, e não há direito adquirido a regime jurídico. O que protege essa situação são as regras de transição, e cada caso depende dos fatos e das datas."
+  ]
+ ],
+ "023-cap04-marcos-temporais-classicos": [
+  [
+   "Quais são os principais marcos de datas usados na prática previdenciária?",
+   "O post destaca a Constituição de 5/10/1988, as Leis 8.212 e 8.213 de 1991, a EC 20 de 1998, a Lei 9.876 de 1999, as ECs 41 e 47 e a EC 103, publicada em 13/11/2019, entre outros. Cada marco importa por mudar requisitos, cálculo ou regras de transição."
+  ],
+  [
+   "A EC 20 é de 15 ou de 16 de dezembro de 1998?",
+   "A data da emenda é 15/12/1998 e a publicação ocorreu em 16/12/1998. O post orienta seguir o enunciado do exercício e, se a questão pedir a data, citar 15/12/1998 esclarecendo a publicação em 16/12."
+  ]
+ ],
+ "024-cap04-roteiro-de-cinco-passos-para-qualque": [
+  [
+   "Por onde começar a resolver um caso previdenciário?",
+   "O primeiro passo é identificar o benefício e o fato gerador, como a data do óbito, do parto ou do início da incapacidade. O fato gerador determina a lei que se aplica ao benefício."
+  ],
+  [
+   "Para que serve a linha do tempo no roteiro?",
+   "Ela reúne as datas importantes, como filiação, contribuições, perda e retomada da qualidade de segurado, preenchimento de requisitos e requerimento. Com ela, verifica-se qual norma valia em cada momento e se havia direito adquirido ou regra de transição aplicável."
+  ]
+ ],
+ "025-cap05-filiacao-e-inscricao": [
+  [
+   "Qual é a diferença entre filiação e inscrição na previdência?",
+   "Filiação é o vínculo jurídico com o regime, que faz a pessoa ser segurada. Inscrição é o ato formal de cadastro. Por isso alguém pode estar filiado sem estar inscrito, como o empregado cuja carteira não foi anotada, desde que prove a atividade."
+  ],
+  [
+   "Dá para recolher contribuições depois da morte para gerar pensão?",
+   "Não. O post explica que não se admite inscrição post mortem de contribuinte individual e de facultativo, ou seja, não é possível recolher contribuições depois do falecimento para gerar pensão."
+  ]
+ ],
+ "026-cap05-segurados-obrigatorios": [
+  [
+   "Quais são os segurados obrigatórios do INSS?",
+   "A lista inclui o empregado, o empregado doméstico, o contribuinte individual, o trabalhador avulso e o segurado especial. Empresário e autônomo foram absorvidos pela categoria do contribuinte individual."
+  ],
+  [
+   "Como saber se alguém é empregado ou autônomo?",
+   "Observam-se critérios como subordinação, habitualidade, remuneração e pessoalidade: o empregado cumpre ordens e trabalha de forma continuada, enquanto o autônomo organiza o próprio trabalho. A prova decisiva está nos fatos, e não no rótulo do contrato, por isso cada caso depende de suas circunstâncias."
+  ]
+ ],
+ "027-cap05-mapa-das-categorias-e-o-segurado-esp": [
+  [
+   "Quais são as categorias de segurados obrigatórios do RGPS?",
+   "O mapa do post traz o empregado, o doméstico, o contribuinte individual, o avulso e o segurado especial. Há ainda o segurado facultativo, que contribui por vontade própria, e ficam de fora o servidor efetivo e o militar com regime próprio."
+  ],
+  [
+   "Quem pode ser considerado segurado especial?",
+   "É a pessoa física que vive no imóvel rural ou perto dele e trabalha individualmente ou em regime de economia familiar como produtor, pescador artesanal ou assemelhado, ou como cônjuge, companheiro ou filho maior de 16 anos que trabalhe com o grupo familiar. No caso do produtor, a área é de até 4 módulos fiscais."
+  ]
+ ],
+ "028-cap05-o-segurado-facultativo": [
+  [
+   "Quem pode ser segurado facultativo da Previdência?",
+   "Segundo o art. 13 da Lei 8.213, é o maior de 14 anos que se filia ao RGPS mediante contribuição, desde que não esteja incluído no art. 11. São exemplos o estudante, a dona de casa e o desempregado."
+  ],
+  [
+   "Quem se inscreve como facultativo depois de ficar doente tem direito ao auxílio por incapacidade?",
+   "Em regra não. A filiação do facultativo depende da inscrição e do primeiro recolhimento e não retroage, de modo que a incapacidade anterior à filiação afasta o benefício. Cada caso depende dos fatos."
+  ]
+ ],
+ "029-cap05-dependentes": [
+  [
+   "Qual a diferença entre segurado e dependente?",
+   "Beneficiário é o gênero, do qual segurado e dependente são espécies. O dependente não contribui, mas é protegido por causa da relação com o segurado, tendo direito principalmente à pensão por morte e ao auxílio-reclusão."
+  ],
+  [
+   "Todos os dependentes recebem juntos?",
+   "Não. A existência de dependente de uma classe exclui os das classes seguintes: havendo cônjuge ou filho (classe I), os pais e os irmãos nada recebem. A dependência econômica da classe I é presumida, enquanto a dos pais e irmãos deve ser comprovada."
+  ]
+ ],
+ "030-cap05-o-cnis-e-a-prova-da-filiacao": [
+  [
+   "O que é o CNIS e para que ele serve?",
+   "O CNIS reúne os dados dos segurados, como vínculos, remunerações e contribuições. Pelo Decreto 3.048/1999, esses dados valem como prova de filiação, de tempo de contribuição e dos salários de contribuição."
+  ],
+  [
+   "O que fazer quando um vínculo de trabalho não aparece no CNIS?",
+   "Quando faltam informações ou há dúvida, o período só é confirmado por documentos da época dos fatos, como carteira de trabalho, contratos, recibos e guias de recolhimento. Declarações posteriores sem documentos e testemunhas isoladas não bastam, e cada caso depende dos fatos."
+  ]
+ ],
+ "031-cap06-tres-exigencias-que-nao-se-confundem": [
+  [
+   "Qual a diferença entre qualidade de segurado, carência e tempo de contribuição?",
+   "A qualidade de segurado indica se a pessoa estava protegida pelo RGPS na data do fato, como a incapacidade ou a morte. A carência é o número mínimo de contribuições mensais exigido para o benefício, e o tempo de contribuição é a duração total do histórico contributivo."
+  ],
+  [
+   "O que é o período de graça?",
+   "É o tempo em que a pessoa mantém a qualidade de segurado mesmo sem contribuir, para não ficar desprotegida logo após a última contribuição. Em regra, quem deixa de exercer atividade remunerada mantém a qualidade por até 12 meses, e o prazo varia conforme a situação prevista na lei."
+  ]
+ ],
+ "032-cap06-carencia-conceito-e-o-quadro-de-care": [
+  [
+   "O que é carência na previdência social?",
+   "Segundo o art. 24 da Lei 8.213/1991, é o número mínimo de contribuições mensais indispensáveis para que o beneficiário tenha direito ao benefício. Ela é contada por competência, isto é, por mês, e não por dias ou anos."
+  ],
+  [
+   "Qual a carência para o auxílio por incapacidade temporária e para a aposentadoria programada?",
+   "O quadro do post indica 12 contribuições mensais para o auxílio por incapacidade temporária e para a aposentadoria por incapacidade permanente, e 180 contribuições para a aposentadoria programada, por idade do trabalhador rural e especial. Cada caso depende dos fatos e do benefício pedido."
+  ]
+ ],
+ "033-cap06-prestacoes-que-independem-de-carenci": [
+  [
+   "Quais benefícios dispensam carência pelo art. 26 da Lei 8.213?",
+   "O art. 26 dispensa a carência, entre outros, para pensão por morte, salário-família e auxílio-acidente. Dispensa também a reabilitação profissional, o serviço social e o salário-maternidade da empregada, da avulsa e da doméstica."
+  ],
+  [
+   "Uma doença grave da lista sempre dispensa a carência?",
+   "Não. A expressão decisiva é após filiar-se: a doença só dispensa a carência se surgiu depois da filiação ao RGPS. Quem já se filia com a doença não é beneficiado, para evitar a filiação oportunista."
+  ]
+ ],
+ "034-cap06-computo-da-carencia-e-nova-filiacao": [
+  [
+   "A partir de quando se conta a carência?",
+   "Para empregado e trabalhador avulso, conta-se desde a filiação ao RGPS. Para contribuinte individual, segurado especial e facultativo, conta-se a partir do pagamento da primeira contribuição sem atraso."
+  ],
+  [
+   "Contribuições pagas em atraso contam para a carência?",
+   "Para contribuinte individual, especial e facultativo, as contribuições em atraso referentes a competências anteriores à primeira contribuição paga sem atraso não contam. A regra impede a compra tardia de carência para um benefício já necessário."
+  ]
+ ],
+ "035-cap06-prova-do-tempo-e-dos-vinculos": [
+  [
+   "Posso provar tempo de trabalho só com testemunhas?",
+   "Em regra, não. A lei exige início de prova material contemporânea dos fatos e veda a prova exclusivamente testemunhal, salvo força maior ou caso fortuito. Na atividade rural, a Súmula 149 do STJ também diz que a prova só testemunhal não basta."
+  ],
+  [
+   "Quais documentos servem para comprovar um vínculo que falta no CNIS?",
+   "O post cita a carteira de trabalho, o contrato individual de trabalho, o extrato do FGTS, os recibos de pagamento e o contrato social, entre outros. Eles devem trazer as datas de início e de término, e as cópias podem ser simples."
+  ]
+ ],
+ "036-cap07-o-mapa-antes-dos-casos": [
+  [
+   "Quem recolhe a contribuição de cada tipo de segurado?",
+   "Para o empregado, o empregador desconta e recolhe, e para o doméstico recolhe o empregador doméstico. O contribuinte individual e o facultativo recolhem por conta própria, e o segurado especial contribui sobre a comercialização da produção."
+  ],
+  [
+   "Quais são as alíquotas do contribuinte individual e do facultativo?",
+   "A alíquota geral é de 20% sobre o salário de contribuição, com opções reduzidas de 11% e de 5% em hipóteses específicas previstas na lei. O post lembra que os percentuais podem mudar por lei."
+  ]
+ ],
+ "037-cap07-empregado-o-caso-mais-simples-e-suas": [
+  [
+   "Quem é considerado empregado para a Previdência?",
+   "É quem presta serviço de natureza urbana ou rural à empresa, de forma não eventual, sob subordinação e mediante remuneração. A lei também equipara a ele casos como o trabalhador temporário e o ocupante de cargo em comissão sem vínculo efetivo."
+  ],
+  [
+   "Se a empresa descontou a contribuição e não recolheu, o empregado perde o direito ao benefício?",
+   "Não. Quem deve a contribuição é o empregador, e o empregado não perde carência, tempo ou direito ao benefício, porque a presunção de recolhimento o protege. Já o vínculo sem registro precisa ser reconhecido, por sentença trabalhista com prova ou por documentos da época."
+  ]
+ ],
+ "038-cap07-trabalhador-avulso-e-contribuinte-in": [
+  [
+   "O que caracteriza o trabalhador avulso?",
+   "O avulso presta serviço a diversas empresas, sem vínculo empregatício, com intermediação de sindicato ou órgão gestor de mão de obra, como no caso dos portuários. A contribuição é recolhida pelo intermediador."
+  ],
+  [
+   "Quem contribui com alíquota reduzida conta esse tempo para a aposentadoria por tempo de contribuição?",
+   "Em regra não. O período com alíquota reduzida conta para a carência, mas não como tempo de contribuição, salvo se houver complementação da diferença até 20%, com juros."
+  ]
+ ],
+ "039-cap07-mei-e-a-fronteira-com-o-empregado-e": [
+  [
+   "O MEI tem direito a benefícios previdenciários?",
+   "O texto diz que o MEI contribui de forma reduzida, com 5% do limite mínimo do salário de contribuição, e em regra tem direito a aposentadoria por idade, benefícios por incapacidade, salário-maternidade, pensão e auxílio-reclusão. A aposentadoria por tempo de contribuição exige complementação."
+  ],
+  [
+   "Quem trabalha como MEI, mas na prática é subordinado, pode ser reconhecido como empregado?",
+   "Pode. Pelo princípio da primazia da realidade, o rótulo do contrato cede diante dos fatos, e o enquadramento como empregado pode ser reconhecido por sentença trabalhista, com efeitos previdenciários retroativos. Cada caso depende das provas."
+  ]
+ ],
+ "040-cap07-atividade-concomitante": [
+  [
+   "Quem trabalha em duas atividades contribui nas duas?",
+   "Sim. Quem exerce mais de uma atividade remunerada sujeita ao RGPS é filiado obrigatório em relação a cada uma. A soma dos salários de contribuição, porém, não pode ultrapassar o limite máximo."
+  ],
+  [
+   "Duas atividades no mesmo mês contam como duas carências?",
+   "Não. O post explica que uma competência é uma competência: duas atividades no mesmo mês geram uma única unidade de carência."
+  ]
+ ],
+ "041-cap07-o-servidor-de-regime-proprio-com-ati": [
+  [
+   "O servidor de cargo efetivo que também trabalha na iniciativa privada contribui ao INSS?",
+   "Sim. A exclusão do RGPS vale pelo cargo, mas, se ele exercer ao mesmo tempo uma atividade abrangida pelo RGPS, torna-se segurado obrigatório em relação a essa atividade. Assim, pode ter dois regimes, cada um com tempo e benefício próprios."
+  ],
+  [
+   "O aposentado do INSS que volta a trabalhar tem direito a uma nova aposentadoria?",
+   "Ele contribui como segurado obrigatório, mas, em regra, não adquire nova aposentadoria pela atividade posterior; a lei ressalva apenas o salário-família e a reabilitação profissional, esta somente quando empregado. O STF, no Tema 503, entendeu que não há previsão legal da desaposentação."
+  ]
+ ],
+ "042-cap08-tempo-de-servico-tempo-de-contribuic": [
+  [
+   "Qual a diferença entre tempo de serviço e tempo de contribuição?",
+   "Antes da EC 20/1998, bastava ter trabalhado, o que era o tempo de serviço. Depois dela, o critério passou a ser o tempo de contribuição, em que é preciso ter contribuído ou ter o tempo equiparado por lei."
+  ],
+  [
+   "Um período pode contar como tempo de contribuição e não contar como carência?",
+   "Sim. O exemplo do post é o tempo rural anterior à Lei 8.213/1991, que conta como tempo, mas não como carência."
+  ]
+ ],
+ "043-cap08-como-se-prova-o-tempo-a-escada-da-pr": [
+  [
+   "O que fazer quando um vínculo de trabalho não aparece no CNIS?",
+   "Segundo o art. 19-B do Decreto 3.048/1999, o período só é confirmado por documentos contemporâneos dos fatos, com datas de início e término, como carteira de trabalho, contrato, recibos de pagamento e extrato do FGTS. Cada caso depende dos fatos."
+  ],
+  [
+   "Posso provar tempo de trabalho só com testemunhas?",
+   "Não. O post explica que a justificação só produz efeito quando baseada em início de prova material contemporânea dos fatos, sendo vedada a prova exclusivamente testemunhal. A exceção é a força maior ou caso fortuito notório, como incêndio ou inundação."
+  ]
+ ],
+ "044-cap08-tempo-rural": [
+  [
+   "O tempo rural anterior à Lei 8.213/1991 conta para aposentadoria?",
+   "Conta como tempo de serviço sem exigir contribuição, mesmo sem registro em carteira, mas não vale para efeito de carência. É o que diz o art. 55, § 2º, confirmado pela Súmula 24 da TNU."
+  ],
+  [
+   "Só testemunhas bastam para provar o trabalho rural?",
+   "Segundo a Súmula 149 do STJ, a prova exclusivamente testemunhal não basta. Documentos que atestem a condição de trabalhador rural, como a certidão de casamento, podem servir de início razoável de prova material."
+  ]
+ ],
+ "045-cap08-tempo-especial-o-ponto-de-contato-co": [
+  [
+   "O tempo especial pode ser convertido em tempo comum?",
+   "Pode, para o tempo cumprido até 13/11/2019, data de entrada em vigor da EC 103, desde que haja prova de exposição efetiva a condições que prejudiquem a saúde. O tempo especial posterior a essa data conta como tempo comum, sem acréscimo."
+  ],
+  [
+   "O que é contagem recíproca e a Certidão de Tempo de Contribuição?",
+   "Contagem recíproca é a soma do tempo do RGPS com o tempo de regime próprio, e vice-versa, com compensação financeira entre os regimes. O instrumento é a Certidão de Tempo de Contribuição, emitida pelo regime em que o tempo foi cumprido."
+  ]
+ ],
+ "046-cap08-aposentadoria-da-pessoa-com-deficien": [
+  [
+   "Quanto tempo de contribuição a pessoa com deficiência precisa para se aposentar por tempo?",
+   "Depende do grau da deficiência. Para o homem são 25, 29 ou 33 anos (grave, moderada ou leve), e para a mulher, 20, 24 ou 28 anos."
+  ],
+  [
+   "Como funciona a aposentadoria por idade da pessoa com deficiência?",
+   "Exigem-se 60 anos de idade para o homem ou 55 para a mulher, com 15 anos de contribuição cumpridos na condição de pessoa com deficiência, independentemente do grau. O grau é avaliado por perícia do INSS, e cada caso depende de sua prova."
+  ]
+ ],
+ "047-cap08-o-controle-do-tribunal-de-contas-sob": [
+  [
+   "Por que a aposentadoria de servidor de regime próprio passa pelo Tribunal de Contas?",
+   "Porque a concessão inicial de aposentadoria, reforma ou pensão é um ato administrativo complexo, que só se aperfeiçoa com o registro pelo Tribunal de Contas, conforme o art. 71, III, da Constituição."
+  ],
+  [
+   "Há prazo para o Tribunal de Contas julgar a legalidade desse ato?",
+   "Sim. No Tema 445 da repercussão geral, o STF fixou o prazo de cinco anos, contado da chegada do processo à Corte de Contas, em atenção à segurança jurídica e à confiança legítima."
+  ]
+ ],
+ "048-cap09-conceito-e-fundamento": [
+  [
+   "Para que serve a aposentadoria especial?",
+   "Ela é prevista no art. 57 da Lei 8.213 para quem trabalhou sujeito a condições especiais que prejudiquem a saúde ou a integridade física, durante 15, 20 ou 25 anos, conforme a lei. O fundamento é que o trabalho em condições nocivas desgasta o trabalhador mais rápido."
+  ],
+  [
+   "O que dá direito à aposentadoria especial: a profissão ou a exposição ao agente nocivo?",
+   "Em regra é a exposição ao agente nocivo, como ruído, calor ou agentes químicos, e não a profissão em si. Essa exposição deve ser efetiva e permanente, não ocasional nem intermitente."
+  ]
+ ],
+ "049-cap09-os-tres-caminhos-do-tempo-especial-e": [
+  [
+   "Quais são os três caminhos do tempo especial?",
+   "São a aposentadoria especial, concedida com tempo integralmente especial de 15, 20 ou 25 anos, a conversão de tempo especial em comum, e a soma de atividades especiais diferentes. A conversão vale para tempo cumprido até 13/11/2019."
+  ],
+  [
+   "Qual lei vale para reconhecer a atividade especial?",
+   "O reconhecimento obedece à lei vigente na época do trabalho. Por isso as exigências mudam conforme o período, como enquadramento por categoria até 28/04/1995 e comprovação da exposição por formulário depois."
+  ]
+ ],
+ "050-cap09-a-prova-ltcat-ppp-e-outros-documento": [
+  [
+   "Qual é a diferença entre o LTCAT e o PPP?",
+   "O LTCAT é o laudo técnico das condições ambientais do trabalho, uma espécie de perícia do ambiente, feito por médico do trabalho ou engenheiro de segurança. O PPP é o resumo individual do trabalhador, o documento histórico-laboral que reproduz as informações do laudo."
+  ],
+  [
+   "O trabalhador tem direito a receber o PPP?",
+   "Segundo o post, a empresa deve manter o perfil profissiográfico atualizado e fornecer ao trabalhador cópia autêntica quando houver a rescisão do contrato. O trabalhador também pode pedir a retificação de dados que não correspondam à realidade."
+  ]
+ ],
+ "051-cap09-o-epi-quando-afasta-e-quando-nao-afa": [
+  [
+   "O uso de EPI eficaz sempre impede o reconhecimento da atividade especial?",
+   "Não. Em regra, se o EPI realmente neutralizar a nocividade, não há aposentadoria especial, mas no caso de ruído acima do limite a eficácia do EPI não descaracteriza o tempo especial. Para outros agentes, a eficácia também não afasta o período anterior a 03/12/1998."
+  ],
+  [
+   "Quem decide se o EPI era realmente eficaz?",
+   "A eficácia do EPI é questão de prova. O PPP traz um campo sobre isso, mas o que a empresa preencheu pode ser contestado, por exemplo pela falta de certificado de aprovação, de treinamento ou de fiscalização do uso."
+  ]
+ ],
+ "052-cap09-o-ruido-em-profundidade": [
+  [
+   "Qual o limite de ruído para a atividade especial?",
+   "Segundo o post, o limite é de 90 dB entre 06/03/1997 e 18/11/2003 e de 85 dB a partir de 19/11/2003. O STJ, no Tema 694, decidiu que o decreto de 2003 não retroage."
+  ],
+  [
+   "Como se mede o ruído quando ele varia durante a jornada?",
+   "Conforme o Tema 1.083 do STJ, deve-se usar o Nível de Exposição Normalizado (NEN), e a média aritmética simples dos níveis não é critério adequado. Se o PPP ou o laudo não trouxerem o NEN, pode-se adotar o nível máximo, desde que a perícia judicial comprove a habitualidade e a permanência da exposição."
+  ]
+ ],
+ "053-cap09-o-vigilante-e-outras-atividades-por": [
+  [
+   "O tempo de vigilante conta como especial até 1995?",
+   "Até 28/04/1995, a atividade de guarda e vigilante era reconhecida por categoria profissional, e a Súmula 26 da TNU equipara a de vigilante à de guarda. Cada caso depende dos fatos e das provas."
+  ],
+  [
+   "O que mudou para o vigilante depois de 28/04/1995?",
+   "Depois dessa data, o debate é sobre a periculosidade. O post informa que o STF, no Tema 1.209, concluiu que a atividade de vigilante, mesmo com arma de fogo, não é especial por exposição a perigo, e os efeitos da decisão dependem do julgamento dos embargos."
+  ]
+ ],
+ "054-cap09-conversao-de-tempo-especial-em-comum": [
+  [
+   "Como funciona a conversão de tempo especial em comum?",
+   "O tempo especial é multiplicado por um fator, que depende do tempo especial exigido e do sexo, para virar tempo comum. No exemplo do texto, 10 anos especiais com um fator hipotético de 1,4 viram 14 anos comuns."
+  ],
+  [
+   "Dá para converter o tempo especial trabalhado depois da reforma?",
+   "Não. Para o tempo cumprido depois de 13/11/2019, a conversão é vedada pelo art. 25, § 2º, da EC 103. Esse tempo conta apenas como tempo comum, sem acréscimo."
+  ]
+ ],
+ "055-cap09-aposentadoria-especial-requisitos-e": [
+  [
+   "Quais são os requisitos da aposentadoria especial pela regra permanente?",
+   "Pelo Decreto, são 55 anos de idade com 15 anos de atividade especial, 58 anos com 20 anos ou 60 anos com 25 anos, além de carência de 180 contribuições. A regra de transição da EC 103 usa pontos para quem era filiado antes da emenda."
+  ],
+  [
+   "Quem volta a trabalhar exposto a agentes nocivos pode perder a aposentadoria especial?",
+   "O post informa que o segurado que voltar a trabalhar exposto aos agentes nocivos, ou permanecer nessa atividade, sofre a cessação da aposentadoria especial, após notificação. Ele também menciona que o STF analisou a constitucionalidade dessa regra em repercussão geral."
+  ]
+ ],
+ "056-cap09-passo-a-passo-como-analisar-um-ppp": [
+  [
+   "Quais dados do PPP devem ser conferidos logo de início?",
+   "Os dados do trabalhador e do vínculo, como nome e datas de admissão e rescisão, devem coincidir com o CNIS e a CTPS. Depois, cada cargo ou função é analisado em seu período próprio, lendo-se a descrição das atividades."
+  ],
+  [
+   "O que fazer se o PPP estiver omisso ou contraditório?",
+   "Pode-se pedir a retificação à empresa, que é um direito do trabalhador, ou recorrer à perícia judicial. Em caso de dúvida, também é possível pedir o laudo (LTCAT) em que o formulário deve se basear."
+  ]
+ ],
+ "057-cap10-quatro-perguntas-nesta-ordem-e-salar": [
+  [
+   "Quais são as quatro perguntas para calcular um benefício, e em que ordem?",
+   "A ordem é: qual lei vale, qual média, qual coeficiente e quais limites. Os limites incluem piso, teto, reajuste e acumulação."
+  ],
+  [
+   "Qual lei vale para a pensão por morte?",
+   "Aplica-se a lei vigente na data do óbito do segurado, conforme a Súmula 340 do STJ. Para os demais benefícios, o post indica considerar quando os requisitos foram atingidos, e cada caso depende dos fatos."
+  ]
+ ],
+ "058-cap10-o-salario-de-beneficio": [
+  [
+   "O que é o salário de benefício?",
+   "É a média dos salários de contribuição do período básico de cálculo. A forma da média varia conforme a regra aplicável: a antiga do art. 29 da Lei 8.213, a transição da Lei 9.876/1999 ou a regra da EC 103/2019."
+  ],
+  [
+   "Como funciona a média pela regra permanente da EC 103/2019?",
+   "O art. 26 da Emenda usa a média aritmética simples dos salários de contribuição correspondentes a 100% do período contributivo desde julho de 1994 ou desde o início da contribuição, se posterior. A média é limitada ao teto do RGPS."
+  ]
+ ],
+ "059-cap10-do-salario-de-beneficio-a-renda-mens": [
+  [
+   "O que é a renda mensal inicial (RMI)?",
+   "É o valor do benefício no primeiro mês, obtido aplicando-se ao salário de benefício o percentual definido para cada espécie de benefício."
+  ],
+  [
+   "Todos os benefícios pagam o mesmo percentual da média?",
+   "Não. O percentual varia conforme o benefício: por exemplo, o auxílio por incapacidade temporária é de 91% do salário de benefício, o auxílio-acidente de 50%, e a aposentadoria programada parte de 60% da média com acréscimos. O valor de cada caso depende dos fatos e da regra aplicável."
+  ]
+ ],
+ "060-cap10-o-fator-previdenciario-e-reajuste": [
+  [
+   "Como funciona o fator previdenciário?",
+   "É um multiplicador que considera a idade, a expectativa de sobrevida e o tempo de contribuição do segurado na data da aposentadoria. Quanto mais cedo a pessoa se aposenta, menor o fator e menor a renda. A EC 103 o manteve apenas em hipóteses de transição."
+  ],
+  [
+   "Como os benefícios são reajustados todo ano?",
+   "Os benefícios em manutenção são reajustados anualmente, na mesma data do reajuste do salário mínimo, de forma proporcional às datas de início ou do último reajuste, com base no INPC do IBGE. Nenhum benefício reajustado pode passar do limite máximo do salário de benefício."
+  ]
+ ],
+ "061-cap10-acumulacao-de-beneficios": [
+  [
+   "Quais benefícios do INSS não podem ser recebidos ao mesmo tempo?",
+   "O art. 124 da Lei 8.213 veda, salvo direito adquirido, o recebimento conjunto de aposentadoria e auxílio-doença, de mais de uma aposentadoria, de aposentadoria e abono de permanência em serviço e de salário-maternidade e auxílio-doença, entre outros casos listados."
+  ],
+  [
+   "É possível acumular pensão por morte e aposentadoria?",
+   "A EC 103/2019 admite a acumulação entre regimes, com pagamento do benefício mais vantajoso de forma integral e de apenas uma parte do outro, em faixas decrescentes. A regra não se aplica a quem adquiriu o direito antes da emenda, e o resultado depende do caso concreto."
+  ]
+ ],
+ "063-cap11-as-quatro-perguntas-na-ordem-e-tabel": [
+  [
+   "Como é calculada a média dos salários de contribuição pela regra da EC 103?",
+   "É a média aritmética simples dos salários de contribuição corrigidos, de 100% do período desde julho de 1994, limitada ao teto. Não há mais descarte dos 20% menores salários."
+  ],
+  [
+   "Como funciona o coeficiente de 60% mais 2 pontos por ano?",
+   "A regra geral dá 60% da média e acrescenta 2 pontos percentuais por ano de contribuição que exceder 20 anos para o homem ou 15 para a mulher. Quem tem menos que isso fica em 60%."
+  ]
+ ],
+ "064-cap11-as-15-simulacoes": [
+  [
+   "Como se calcula a renda da aposentadoria programada de um homem pela regra permanente?",
+   "No exemplo do post, o homem filiado após 13/11/2019, com 65 anos e 20 de contribuição, tem coeficiente de 60% sobre a média. Com média hipotética de R$ 3.000,00, a renda seria R$ 1.800,00. São valores didáticos."
+  ],
+  [
+   "Por que a mulher e o homem com o mesmo tempo de contribuição recebem coeficientes diferentes?",
+   "Porque, para a mulher, os acréscimos de 2 pontos percentuais por ano contam a partir do 15º ano de contribuição e, para o homem, a partir do 20º (art. 26, § 5º). Com 25 anos, a mulher chega a 80% e o homem a 70%."
+  ]
+ ],
+ "065-cap11-erros-mais-comuns-e-planilha-modelo": [
+  [
+   "Quais são alguns erros comuns no cálculo de benefícios?",
+   "Entre eles estão descartar os 20% menores salários, que é regra antiga, aplicar o fator previdenciário às regras de pontos e de idade, e esquecer o teto e o piso depois do coeficiente. Também é erro arredondar cedo demais, pois o arredondamento deve ser feito só no final."
+  ],
+  [
+   "Para que serve a planilha-modelo?",
+   "Ela organiza o cálculo em perguntas simples, como idade, tempo de contribuição, regra testada, média, coeficiente e renda. Para comparar regras, repetem-se as linhas para cada regra e confronta-se o resultado com o simulador oficial."
+  ]
+ ],
+ "066-cap11-11-5-a-roteiro-de-revisao-antes-de-f": [
+  [
+   "Quais perguntas conferir antes de fechar o cálculo de um benefício?",
+   "O roteiro sugere confirmar a regra aplicável, as datas de filiação e do requerimento, os números do ano, o sexo no coeficiente, o percentual de cada benefício, o limite próprio, o teto e o piso, e a existência de acumulação."
+  ],
+  [
+   "Por que conferir a data de filiação e a do requerimento primeiro?",
+   "Porque, segundo o post, um erro nessas datas contamina tudo o que vem depois no cálculo. Quem confere as perguntas na ordem raramente erra a conta."
+  ]
+ ],
+ "067-cap12-o-marco-de-13-11-2019-e-o-direito-ad": [
+  [
+   "Quais regras valem para quem se aposenta depois da reforma de 2019?",
+   "Depende da situação do segurado: quem já cumpria todos os requisitos até 13/11/2019 tem direito adquirido, quem era filiado até essa data sem requisitos completos segue as regras de transição, e quem se filiou depois segue a regra permanente."
+  ],
+  [
+   "Quem reúne requisitos de várias regras de transição pode escolher a melhor?",
+   "Em regra, sim, pode pedir a que lhe der o melhor resultado, mas não pode misturar requisitos de regras diferentes, como a idade de uma e o tempo de outra. Por isso se calcula cada regra e se comparam as rendas."
+  ]
+ ],
+ "068-cap12-a-regra-permanente-aposentadoria-pro": [
+  [
+   "Quais são os requisitos da regra permanente de aposentadoria programada?",
+   "Para quem se filiou ao RGPS depois de 13/11/2019, são 62 anos de idade e 15 de contribuição para a mulher, e 65 anos de idade e 20 de contribuição para o homem. Também se exige a carência de 180 contribuições mensais."
+  ],
+  [
+   "Se a Lei 8.213 ainda traz regras antigas, qual prevalece?",
+   "Segundo o post, esses dispositivos permanecem no texto da lei, mas foram superados em larga medida pela EC 103. Havendo conflito, prevalece a Emenda, por força hierárquica."
+  ]
+ ],
+ "069-cap12-as-regras-de-transicao-para-quem-era": [
+  [
+   "Quem pode usar as regras de transição da EC 103?",
+   "As transições exigem filiação ao RGPS até 13/11/2019. O post compara as cinco mais cobradas: pontos, idade mínima progressiva, pedágio de 50%, pedágio de 100% e aposentadoria por idade de transição."
+  ],
+  [
+   "Como funciona a regra de pontos?",
+   "Os pontos são a soma da idade com o tempo de contribuição, e o segurado precisa ter também o mínimo de 30 anos (mulher) ou 35 (homem) de contribuição. Em 2019 eram 86 pontos para a mulher e 96 para o homem, com aumento de 1 ponto a cada ano a partir de 2020, até 100 e 105."
+  ]
+ ],
+ "070-cap12-trabalhador-rural-professor-e-hibrid": [
+  [
+   "Qual a idade para a aposentadoria por idade rural?",
+   "O texto informa que o art. 48, § 1º, da Lei 8.213 reduz os limites para 60 anos (homem) e 55 anos (mulher), exigindo comprovação de atividade rural, ainda que descontínua, no período imediatamente anterior ao requerimento, por tempo igual ao da carência."
+  ],
+  [
+   "O que é a aposentadoria híbrida?",
+   "É a aposentadoria por idade em que o trabalhador rural soma períodos rurais e urbanos para completar a carência. Nesse caso, a idade exigida é de 65 anos (homem) e 60 anos (mulher), e não as idades rurais reduzidas."
+  ]
+ ],
+ "071-cap12-a-aposentadoria-especial": [
+  [
+   "A profissão por si só garante a aposentadoria especial?",
+   "Não. A partir da EC 103, a Constituição veda a caracterização da atividade especial por categoria profissional ou ocupação. O que vale é a efetiva exposição a agente nocivo, e não ser, por exemplo, motorista ou vigilante."
+  ],
+  [
+   "Como se comprova a exposição a agentes nocivos?",
+   "O trabalho deve ser permanente, não ocasional nem intermitente. A comprovação se faz por formulário, o PPP, emitido pela empresa com base em laudo técnico de médico do trabalho ou engenheiro de segurança."
+  ]
+ ],
+ "072-cap12-a-aposentadoria-da-pessoa-com-defici": [
+  [
+   "Qual lei rege a aposentadoria da pessoa com deficiência depois da EC 103?",
+   "O art. 22 da EC 103 manda aplicar a Lei Complementar 142/2013, inclusive quanto aos critérios de cálculo, até que outra lei discipline a matéria."
+  ],
+  [
+   "Como é provada a deficiência e o que muda se ela surgir depois da filiação?",
+   "A avaliação é médica e funcional, e o INSS atesta o grau (leve, moderado ou grave) por perícia. Se a deficiência surgir depois da filiação ou o grau mudar, os parâmetros são ajustados proporcionalmente aos anos trabalhados com e sem deficiência."
+  ]
+ ],
+ "073-cap12-qual-coeficiente-acompanha-cada-regr": [
+  [
+   "Como se chega ao salário de benefício pela regra do art. 26 da EC 103?",
+   "É a média aritmética simples dos salários de contribuição e das remunerações, corrigidos, de 100% do período desde julho de 1994 (ou desde o início da contribuição, se posterior), limitada ao teto do RGPS. A partir dela, o coeficiente varia conforme o tipo de aposentadoria."
+  ],
+  [
+   "É possível excluir contribuições que reduzem a média?",
+   "O § 6º do art. 26 permite excluir contribuições que reduzam o valor, desde que mantido o tempo mínimo de contribuição. O tempo excluído não pode ser usado para nenhum fim, e cada caso depende dos fatos."
+  ]
+ ],
+ "074-cap12-a-perda-da-qualidade-de-segurado-e-b": [
+  [
+   "Quem perdeu a qualidade de segurado perde o direito à aposentadoria?",
+   "Pela Lei 10.666/2003, art. 3º, a perda da qualidade de segurado não é considerada para as aposentadorias por tempo de contribuição e especial. Na aposentadoria por idade, também é irrelevante se houver tempo de contribuição equivalente à carência na data do requerimento."
+  ],
+  [
+   "Essa regra vale para benefícios por incapacidade e pensão?",
+   "Não. O post explica que a regra não serve para esses benefícios, que exigem qualidade de segurado na data do evento. Cada caso depende dos fatos."
+  ]
+ ],
+ "075-cap13-a-logica-das-transicoes-e-tabela-de": [
+  [
+   "Quem tem direito às regras de transição da EC 103/2019?",
+   "Quem era filiado antes da reforma, mas ainda não tinha cumprido todos os requisitos em 13/11/2019, escolhe uma das portas de transição. Quem se filiou depois dessa data não tem transição e segue a regra permanente."
+  ],
+  [
+   "Como funciona a tabela de pontos?",
+   "A soma de idade e tempo de contribuição, ambos em dias, deve atingir o número exigido, e ao mesmo tempo é preciso cumprir o tempo mínimo de contribuição. O número exigido sobe 1 ponto por ano, a partir de 1º/1/2020, até um limite."
+  ]
+ ],
+ "076-cap13-tabela-da-idade-minima-progressiva-a": [
+  [
+   "Como funciona a idade mínima progressiva da regra de transição?",
+   "A idade sobe 6 meses a cada ano a partir de 2020, e o segurado precisa de 30 anos de contribuição, se mulher, ou 35, se homem. Pela tabela do post, em 2026 a idade é de 59 anos e 6 meses para a mulher e 64 anos e 6 meses para o homem."
+  ],
+  [
+   "Qual é a idade exigida na transição por idade do art. 18?",
+   "O art. 18 exige 15 anos de contribuição para ambos os sexos e idade de 60 anos para a mulher e 65 para o homem. A idade da mulher cresce 6 meses por ano a partir de 2020, até chegar a 62 anos em 2023."
+  ]
+ ],
+ "077-cap13-os-pedagios-em-tabela-comparativa": [
+  [
+   "Qual a principal diferença entre o pedágio de 50% e o de 100%?",
+   "O pedágio de 50% exige mais de 28 anos (mulher) ou 33 anos (homem) de contribuição em 13/11/2019, não tem idade mínima e calcula a renda com fator previdenciário. O de 100% não tem faixa de entrada, exige 57 anos (mulher) ou 60 (homem) e paga 100% da média."
+  ],
+  [
+   "Como se calcula o tempo adicional do pedágio?",
+   "Subtrai-se do tempo exigido (30 anos para a mulher, 35 para o homem) o tempo de contribuição que a pessoa tinha em 13/11/2019, e o resultado, chamado de faltante, é multiplicado por 0,5 ou por 1, conforme o pedágio. Os exemplos do post são hipotéticos, e cada caso depende dos fatos."
+  ]
+ ],
+ "078-cap13-atividade-especial-regra-permanente": [
+  [
+   "Como a regra permanente da atividade especial difere da transição por pontos?",
+   "Na regra permanente, exige-se idade mínima conforme o tempo de atividade especial: 55, 58 ou 60 anos para 15, 20 ou 25 anos de exposição. Na transição do art. 21, usa-se a soma de pontos de idade e contribuição, e o tempo de exposição é um requisito separado."
+  ],
+  [
+   "A pessoa com deficiência segue o mesmo quadro?",
+   "Não. O art. 22 manda aplicar a LC 142/2013 até que lei disponha sobre a matéria, com regras próprias por grau de deficiência."
+  ]
+ ],
+ "079-cap13-casos-resolvidos-com-calculos-numero": [
+  [
+   "Os valores dos casos resolvidos são reais?",
+   "Não. O post esclarece que usa valores hipotéticos de média salarial, para fins didáticos, com requerimento em dezembro de 2026. A conclusão em cada situação real depende da média e do fator reais."
+  ],
+  [
+   "Um segurado que cumpre mais de uma regra deve escolher qual?",
+   "O post mostra, no Caso A, que o segurado cumpre três regras e compara as rendas de cada uma, concluindo que a regra de pontos rendeu mais naquele exemplo hipotético. A escolha depende da média, do fator e dos fatos de cada caso."
+  ]
+ ],
+ "080-cap13-comparacao-servidor-federal-e-regime": [
+  [
+   "As regras de transição do servidor federal são iguais às do INSS?",
+   "Em parte. Algumas transições se aplicam também ao servidor público federal, mas com exigências adicionais, como 20 anos de serviço público e 5 anos no cargo. O pedágio de 50% do art. 17 não se aplica ao servidor."
+  ],
+  [
+   "Qual é a regra permanente do servidor federal?",
+   "Segundo o texto, está no art. 10 da Emenda: 62 anos (mulher) e 65 (homem), com 25 anos de contribuição, 10 de serviço público e 5 no cargo. As regras de Estados e Municípios dependem de suas próprias leis."
+  ]
+ ],
+ "081-cap14-dois-nomes-para-os-mesmos-beneficios": [
+  [
+   "Auxílio-doença e auxílio por incapacidade temporária são benefícios diferentes?",
+   "Não, são os mesmos benefícios com nomes diferentes. O mesmo vale para aposentadoria por invalidez e aposentadoria por incapacidade permanente, e a prova usa os dois pares de nomes."
+  ],
+  [
+   "Qual a diferença entre incapacidade comum e acidentária?",
+   "Na incapacidade comum a carência é de 12 contribuições e a aposentadoria tem renda de 60% mais acréscimos. Na acidentária a carência é dispensada e a renda da aposentadoria é de 100% da média. Cada caso depende dos fatos."
+  ]
+ ],
+ "082-cap14-o-auxilio-por-incapacidade-temporari": [
+  [
+   "Quais são os requisitos do auxílio por incapacidade temporária?",
+   "É preciso estar incapacitado para o trabalho ou para a atividade habitual por mais de 15 dias consecutivos, ter qualidade de segurado e cumprir a carência de 12 contribuições, salvo dispensa. A incapacidade deve ser comprovada por perícia, e a doença, em regra, não pode ser anterior à filiação, salvo agravamento ou progressão."
+  ],
+  [
+   "A partir de quando o benefício é pago e quanto vale?",
+   "Para o empregado, é devido a partir do 16º dia de afastamento, pois os 15 primeiros são pagos pela empresa; para os demais segurados, a partir do início da incapacidade. A renda é de 91% do salário de benefício, limitada à média dos últimos 12 salários de contribuição."
+  ]
+ ],
+ "083-cap14-a-aposentadoria-por-incapacidade-per": [
+  [
+   "Toda incapacidade total leva à aposentadoria por incapacidade permanente?",
+   "Não. O segurado só se aposenta quando é considerado incapaz e insusceptível de reabilitação. Se a reabilitação for possível, a regra é manter o auxílio-doença até o final do processo."
+  ],
+  [
+   "O aposentado por incapacidade permanente pode ser chamado para reavaliação?",
+   "Pode ser convocado, mas a Lei 15.157/2025 dispensa de reavaliação quem tem incapacidade permanente em geral, salvo suspeita fundamentada de fraude ou erro, e dispensa da avaliação os portadores de certas doenças citadas no post. Cada caso depende dos fatos."
+  ]
+ ],
+ "084-cap14-o-auxilio-acidente-e-reabilitacao-pr": [
+  [
+   "Para que serve o auxílio-acidente?",
+   "Segundo o art. 86, é uma indenização paga quando, depois da consolidação das lesões de um acidente de qualquer natureza, ficam sequelas que reduzem a capacidade para o trabalho habitual. Ele não substitui o salário."
+  ],
+  [
+   "Quem recebe auxílio-acidente pode continuar trabalhando?",
+   "Sim. O § 3º do art. 86 diz que o recebimento de salário ou de outro benefício, exceto aposentadoria, não prejudica o auxílio-acidente. A acumulação com qualquer aposentadoria é vedada."
+  ]
+ ],
+ "085-cap14-o-acidente-do-trabalho-conceito-espe": [
+  [
+   "O que a lei considera acidente do trabalho típico?",
+   "É o que ocorre pelo exercício do trabalho a serviço de empresa ou de empregador doméstico, ou pelo trabalho do segurado especial, e causa lesão ou perturbação funcional que leve à morte ou à perda ou redução, permanente ou temporária, da capacidade para o trabalho."
+  ],
+  [
+   "Qual a diferença entre doença profissional e doença do trabalho?",
+   "A doença profissional é produzida pelo trabalho peculiar a determinada atividade e consta da relação oficial. A doença do trabalho é adquirida em função de condições especiais em que o trabalho é realizado e diretamente relacionada a ele, e o texto exclui, por exemplo, a doença degenerativa."
+  ]
+ ],
+ "086-cap14-a-estabilidade-acidentaria-art-118": [
+  [
+   "Quem sofre acidente do trabalho tem estabilidade no emprego?",
+   "Sim. O art. 118 garante a manutenção do contrato por no mínimo doze meses após a cessação do auxílio-doença acidentário. A jurisprudência do TST condiciona a estabilidade ao afastamento superior a 15 dias e ao recebimento desse auxílio."
+  ],
+  [
+   "O que é a ação regressiva do INSS?",
+   "É a ação em que a Previdência cobra dos responsáveis o que gastou com o benefício, em casos como a negligência com as normas de segurança do trabalho e a violência doméstica e familiar contra a mulher. Ela tem natureza ressarcitória e não exclui a responsabilidade civil."
+  ]
+ ],
+ "087-cap15-quem-sao-os-dependentes-lei-8-213-ar": [
+  [
+   "Quem são os dependentes do segurado e há ordem entre eles?",
+   "O art. 16 da Lei 8.213 organiza os dependentes em três classes: cônjuge, companheiro e filhos nas condições da lei; os pais; e o irmão nas mesmas condições do filho. A existência de dependente de uma classe exclui os das classes seguintes."
+  ],
+  [
+   "Como se prova a união estável para fins de dependência?",
+   "A lei exige início de prova material contemporânea, produzida em período não superior a 24 meses antes do óbito ou da prisão, sendo vedada a prova exclusivamente testemunhal, salvo força maior ou caso fortuito. Contas conjuntas, certidão de filhos e endereço comum são exemplos citados no post."
+  ]
+ ],
+ "088-cap15-a-pensao-por-morte-requisitos-e-inic": [
+  [
+   "A pensão por morte exige carência?",
+   "Não, ela não tem carência, mas o falecido precisava ter qualidade de segurado na data do óbito. A Súmula 416 do STJ admite a pensão se ele já tinha preenchido os requisitos para a aposentadoria até o óbito, mesmo tendo perdido a qualidade de segurado."
+  ],
+  [
+   "A partir de quando a pensão por morte é devida?",
+   "Ela é devida desde o óbito se requerida em até 180 dias para filhos menores de 16 anos, ou em até 90 dias para os demais dependentes. Fora desses prazos, conta-se a partir do requerimento."
+  ]
+ ],
+ "089-cap15-o-valor-da-pensao-o-art-75-esta-supe": [
+  [
+   "Como é calculado o valor da pensão por morte após a EC 103?",
+   "Para óbitos a partir de 13/11/2019, a pensão é uma cota familiar de 50% do valor da aposentadoria do segurado, ou da que ele teria direito por incapacidade permanente, mais 10 pontos percentuais por dependente, até 100%."
+  ],
+  [
+   "Quando um dependente perde a condição, a cota dele passa para os outros?",
+   "Não. As cotas por dependente não são reversíveis: cessam com a perda da condição de dependente. No exemplo do post, quando um filho completa 21 anos, o total cai de 80% para 70% da aposentadoria."
+  ]
+ ],
+ "091-cap15-ex-conjuge-acumulacao-de-pensoes-e-a": [
+  [
+   "O ex-cônjuge pode receber pensão por morte?",
+   "O texto afirma que o cônjuge divorciado ou separado que recebia pensão de alimentos concorre à pensão em igualdade de condições com os dependentes da classe I. Se os alimentos eram temporários, a pensão é devida pelo prazo remanescente."
+  ],
+  [
+   "É possível acumular pensão com aposentadoria?",
+   "O art. 24 da EC 103 veda mais de uma pensão por morte de cônjuge ou companheiro no mesmo regime, mas admite outras acumulações, como pensão com aposentadoria. Nesses casos, assegura-se o valor do benefício mais vantajoso e uma parte dos demais, em faixas."
+  ]
+ ],
+ "093-cap16-tres-prestacoes-tres-logicas-e-salar": [
+  [
+   "O salário-maternidade é um salário trabalhista?",
+   "Não. Ele é um benefício previdenciário que substitui a remuneração da segurada no afastamento por parto, adoção ou guarda judicial para fins de adoção. Para a empregada, é pago pela empresa e compensado depois."
+  ],
+  [
+   "Qual a diferença entre salário-maternidade, salário-família e seguro-desemprego?",
+   "Os dois primeiros são benefícios previdenciários, e o seguro-desemprego é assistencial e trabalhista, fora do RGPS, pago pela União por meio do FAT. O post sugere sempre perguntar quem é o segurado, que benefício ele pede e quem paga."
+  ]
+ ],
+ "094-cap16-salario-paternidade-lei-15-371-2026": [
+  [
+   "Quando o salário-paternidade passa a valer?",
+   "A Lei 15.371/2026 vale a partir de 1º de janeiro de 2027, de modo que, na data de referência do post (dezembro de 2026), o benefício ainda não era devido. A duração é de 10 dias em 2027, 15 em 2028 e 20 em 2029, esta última condicionada à meta fiscal."
+  ],
+  [
+   "Quem recebe o salário-paternidade e quem paga?",
+   "O empregado recebe pela empresa, que é reembolsada pela Previdência, enquanto avulso, empregado de MEI, doméstico, contribuinte individual, facultativo, desempregado e segurado especial recebem diretamente da Previdência. O valor varia conforme a categoria, com piso de um salário mínimo, proporcional à duração."
+  ]
+ ],
+ "096-cap16-seguro-desemprego": [
+  [
+   "O seguro-desemprego é um benefício previdenciário?",
+   "Não. Ele não está no rol do art. 18 da Lei 8.213, e sua base é constitucional, com custeio pelo PIS/Pasep e pelo FAT, regulado pela Lei 7.998/1990."
+  ],
+  [
+   "Quem tem direito ao seguro-desemprego?",
+   "Em geral, o trabalhador dispensado sem justa causa, inclusive na dispensa indireta, que atenda aos requisitos legais, como ter recebido salários por determinado número de meses. Pedido de demissão e dispensa por justa causa não dão direito, e cada caso depende dos fatos."
+  ]
+ ],
+ "097-cap16-salario-familia-salario-educacao-pis": [
+  [
+   "O que é o salário-família e quem tem direito?",
+   "O post descreve o salário-família como a cota previdenciária por filho de baixa renda. Pelo art. 65 da Lei 8.213, é devido ao segurado empregado, inclusive o doméstico, e ao trabalhador avulso, na proporção do número de filhos ou equiparados."
+  ],
+  [
+   "Salário-educação, PIS/Pasep e seguro-desemprego são a mesma coisa que salário-família?",
+   "Não. O salário-educação é contribuição da empresa que financia a educação básica pública, o PIS/Pasep sustenta o abono salarial e o seguro-desemprego, e o seguro-desemprego é assistência financeira temporária paga pela União, pelo FAT."
+  ]
+ ],
+ "098-cap17-como-ler-o-sistema-as-quatro-pergunt": [
+  [
+   "Quais são as quatro perguntas para resolver uma questão de benefício?",
+   "Quem é o segurado ou dependente, qual é o evento coberto, se a carência e o tempo foram cumpridos, e qual é o valor e por quanto tempo é pago. Elas devem ser respondidas sempre nessa ordem."
+  ],
+  [
+   "Como o art. 18 da Lei 8.213 organiza os benefícios?",
+   "Ele divide as prestações em três grupos: as devidas ao segurado, como aposentadorias e auxílios, as devidas ao dependente, que são a pensão por morte e o auxílio-reclusão, e as devidas a ambos, que são a reabilitação profissional e o serviço social."
+  ]
+ ],
+ "099-cap17-tabela-mestre-das-prestacoes": [
+  [
+   "Como usar a tabela mestre das prestações?",
+   "A tabela mostra a regra geral para quem se filiou ao RGPS depois da EC 103/2019, ou seja, depois de 13/11/2019. Quem já era segurado também pode ter regras de transição, e quem cumpriu os requisitos antes da emenda tem direito adquirido."
+  ],
+  [
+   "Quais são os requisitos da aposentadoria por idade programada?",
+   "Pela regra geral, são 62 anos para a mulher e 65 para o homem, com 15 anos de contribuição para a mulher e 20 para o homem. A carência é de 180 contribuições, e o valor é de 60% da média, com 2 pontos por ano que exceder 20 anos de contribuição, ou 15 para a mulher."
+  ]
+ ],
+ "100-cap17-quem-se-filiou-antes-de-13-11-2019-a": [
+  [
+   "Como funciona a regra de transição por pontos?",
+   "Exige 30 anos de contribuição e 86 pontos para a mulher, e 35 anos e 96 pontos para o homem, com mais um ponto por ano a partir de 1º/1/2020, até 100 e 105 pontos."
+  ],
+  [
+   "Quem tinha os requisitos completos antes da reforma precisa seguir uma regra de transição?",
+   "Não. Quem tinha todos os requisitos de uma regra antiga até 13/11/2019 pode se aposentar a qualquer tempo, pela regra vigente quando os cumpriu. Cada caso depende do histórico do segurado."
+  ]
+ ],
+ "101-cap17-carencia-o-filtro-de-decisao-e-como": [
+  [
+   "Quais benefícios não exigem carência?",
+   "Segundo o quadro do post, entre eles estão a pensão por morte, o salário-família, o auxílio-acidente e o salário-maternidade da empregada, avulsa e doméstica. Também ficam sem carência os benefícios por incapacidade decorrentes de acidente e de doenças da lista oficial."
+  ],
+  [
+   "Carência, tempo de contribuição e qualidade de segurado são a mesma coisa?",
+   "Não. O post diz que são conceitos diferentes e que confundi-los é a causa mais frequente de erro de resolução."
+  ]
+ ],
+ "103-cap17-beneficios-extintos-ou-fechados-e-co": [
+  [
+   "O que aconteceu com a aposentadoria por tempo de serviço?",
+   "Foi substituída pela aposentadoria por tempo de contribuição pela EC 20/1998. A EC 103 fechou a modalidade para novos filiados e a manteve apenas nas transições."
+  ],
+  [
+   "Os pecúlios e o abono de permanência no RGPS ainda existem?",
+   "Segundo o post, os pecúlios foram revogados pela Lei 9.032/1995, e o abono de permanência em serviço do RGPS foi revogado pela Lei 8.870/1994. O abono de permanência dos servidores, do art. 40, § 19, da Constituição, é outra figura."
+  ]
+ ],
+ "104-cap17-dispositivos-centrais-sintese-do-tex": [
+  [
+   "Qual é a carência para os benefícios segundo o art. 25 da Lei 8.213?",
+   "O texto cita 12 contribuições para incapacidade, 180 para aposentadorias, 10 para salário-maternidade das seguradas dos arts. 11, V e VII, e 13, e 24 para auxílio-reclusão. O art. 26 lista benefícios que independem de carência."
+  ],
+  [
+   "Existe prazo para pedir a revisão de um benefício?",
+   "O art. 103 prevê decadência de 10 anos para a revisão e prescrição quinquenal das parcelas. A aplicação a cada situação depende dos fatos do caso."
+  ]
+ ],
+ "105-cap18-a-assistencia-social-na-constituicao": [
+  [
+   "É preciso ter contribuído para receber o BPC?",
+   "Não. A assistência social é prestada a quem dela necessitar, independentemente de contribuição, por isso no BPC não se pergunta por qualidade de segurado, carência nem tempo de contribuição."
+  ],
+  [
+   "Qual o benefício que a Constituição garante a idosos e pessoas com deficiência?",
+   "O art. 203 garante um salário mínimo de benefício mensal à pessoa com deficiência e ao idoso que comprovem não ter meios de prover a própria manutenção nem de tê-la provida pela família. Cada caso depende dos fatos."
+  ]
+ ],
+ "107-cap18-revisao-suspensao-cessacao-e-retomad": [
+  [
+   "Com que frequência o BPC é revisto e quando ele cessa?",
+   "A revisão ocorre a cada 2 anos, para avaliar se as condições continuam. O pagamento cessa quando as condições são superadas ou com a morte do beneficiário, e o benefício é cancelado se houver irregularidade na concessão ou na utilização."
+  ],
+  [
+   "Trabalhar faz o beneficiário perder o BPC para sempre?",
+   "O BPC da pessoa com deficiência é suspenso quando ela exerce atividade remunerada, inclusive como microempreendedor individual. Encerrada a relação de trabalho ou empreendedora, a retomada ocorre sem nova perícia, e a contratação como aprendiz não suspende o benefício, com limite de 2 anos de recebimento conjunto."
+  ]
+ ],
+ "108-cap18-auxilio-inclusao-loas-arts-26-a-a-26": [
+  [
+   "Quem tem direito ao auxílio-inclusão?",
+   "É a pessoa com deficiência moderada ou grave que recebe BPC e passa a exercer atividade remunerada de até 2 salários mínimos como segurada obrigatória. Também são exigidos CadÚnico atualizado, CPF regular e o atendimento dos critérios de manutenção do BPC."
+  ],
+  [
+   "Qual o valor do auxílio-inclusão e ele pode ser acumulado?",
+   "O valor é de 50% do BPC vigente, devido desde o requerimento. Não se acumula com BPC, aposentadoria, pensão, benefício por incapacidade de qualquer regime nem seguro-desemprego."
+  ]
+ ],
+ "109-cap18-competencia-e-processo-e-dispositivo": [
+  [
+   "Onde corre a ação contra o INSS para pedir o BPC?",
+   "O BPC é pago pela União por meio do INSS, e a ação corre na Justiça Federal e, até o valor de alçada, no juizado especial federal. A prova é feita por laudos do médico e do assistente social."
+  ],
+  [
+   "É preciso ter contribuído para receber o BPC?",
+   "Não. O art. 203 da Constituição e a Lei 8.742/1993 tratam a assistência social como política não contributiva. O BPC garante um salário mínimo à pessoa com deficiência e ao idoso com 65 anos ou mais que comprovem não ter meios de se manter nem de tê-los providos pela família. Cada caso depende dos fatos."
+  ]
+ ],
+ "110-cap19-o-regime-proprio-na-constituicao-art": [
+  [
+   "Quem pertence ao regime próprio de previdência (RPPS)?",
+   "Pertencem ao RPPS os titulares de cargo efetivo. Quem ocupa exclusivamente cargo em comissão, cargo temporário, mandato eletivo ou emprego público é do RGPS."
+  ],
+  [
+   "Aposentados e pensionistas do regime próprio também contribuem?",
+   "Sim. O regime próprio tem caráter contributivo e solidário, com contribuição do ente, dos servidores ativos, dos aposentados e dos pensionistas, nos termos do art. 40 e da lei do ente."
+  ]
+ ],
+ "111-cap19-aposentadoria-do-servidor-federal-de": [
+  [
+   "Quem cumpriu os requisitos antes da reforma ainda pode usar a regra antiga?",
+   "Sim. O art. 3º da EC 103 assegura a aposentadoria e a pensão, a qualquer tempo, a quem cumpriu os requisitos até a entrada em vigor da emenda. Quem completou os requisitos antes de 13/11/2019 pode se aposentar mais tarde pela regra antiga."
+  ],
+  [
+   "Quais os requisitos da aposentadoria voluntária do servidor da União pela regra permanente?",
+   "Pelo art. 10, são 62 anos para a mulher e 65 para o homem, 25 anos de contribuição, 10 anos de efetivo exercício no serviço público e 5 anos no cargo efetivo em que a aposentadoria for concedida."
+  ]
+ ],
+ "112-cap19-lei-9-717-1998-normas-gerais-dos-rpp": [
+  [
+   "O que a Lei 9.717/1998 exige dos regimes próprios de previdência?",
+   "Exige que sejam organizados com base em normas gerais de contabilidade e atuária, para garantir o equilíbrio financeiro e atuarial. Entre os critérios estão a avaliação atuarial, o uso das contribuições apenas para pagar benefícios e a cobertura exclusiva de servidores efetivos e militares."
+  ],
+  [
+   "Um regime próprio pode conceder benefícios diferentes dos do INSS?",
+   "Em regra, não: o art. 5º veda aos regimes próprios conceder benefícios distintos dos do Regime Geral, salvo disposição constitucional."
+  ]
+ ],
+ "113-cap19-militares-da-uniao": [
+  [
+   "Os militares das Forças Armadas se aposentam?",
+   "Não. Eles passam à inatividade pela reserva remunerada, a pedido ou de ofício, ou pela reforma. A Lei 13.954/2019 criou o Sistema de Proteção Social dos Militares."
+  ],
+  [
+   "Qual lei rege a pensão militar?",
+   "A pensão militar é regida pela Lei 3.765/1960, com contribuição obrigatória dos militares e também dos pensionistas. O post lembra que a EC 103 não é a norma central dos militares das Forças Armadas, que foram tratados por lei própria."
+  ]
+ ],
+ "114-cap19-rpps-e-rgps-lado-a-lado-e-previdenci": [
+  [
+   "Quem é segurado do regime próprio e quem é do regime geral?",
+   "O RPPS cobre os titulares de cargo efetivo. O RGPS abrange empregado, doméstico, avulso, contribuinte individual, segurado especial e facultativo, e também comissionado, temporário, mandato eletivo e emprego público."
+  ],
+  [
+   "O que é a previdência complementar?",
+   "É o regime privado, de caráter complementar, organizado de forma autônoma em relação ao RGPS, facultativo e baseado na constituição de reservas que garantam o benefício contratado. É regulada por lei complementar (CF, art. 202)."
+  ]
+ ],
+ "115-cap19-dispositivos-centrais-sintese-do-tex": [
+  [
+   "Qual é o caráter do regime próprio dos servidores segundo o art. 40 da Constituição?",
+   "É contributivo e solidário, com contribuição do ente, dos servidores ativos, dos aposentados e dos pensionistas, observados critérios que preservem o equilíbrio financeiro e atuarial."
+  ],
+  [
+   "O servidor pode ter previdência complementar?",
+   "Sim. Os §§ 14 a 16 do art. 40 preveem a previdência complementar do servidor, de contribuição definida, mediante opção, com limitação dos benefícios ao teto do RGPS."
+  ]
+ ],
+ "116-cap20-base-constitucional-e-fontes-normati": [
+  [
+   "Quais são as características da previdência complementar?",
+   "O post resume em quatro adjetivos: complementar, autônoma em relação ao RGPS, facultativa e capitalizada, isto é, baseada em reservas que garantam o benefício contratado. A lei complementar a regula."
+  ],
+  [
+   "Qual a diferença entre o RGPS e a previdência complementar quanto ao modelo de financiamento?",
+   "O RGPS funciona, em regra, por repartição simples, e a previdência complementar funciona por capitalização, com formação de reservas."
+  ]
+ ],
+ "117-cap20-quem-faz-o-que-estado-regulacao-e-fi": [
+  [
+   "Qual a diferença entre entidades fechadas e abertas de previdência complementar?",
+   "As fechadas (EFPC) não têm fins lucrativos e atendem empregados e servidores de patrocinadores ou associados de instituidores. As abertas (EAPC) são sociedades anônimas, podem visar a lucro e oferecem planos a qualquer pessoa, como PGBL e VGBL."
+  ],
+  [
+   "Quem regula e quem fiscaliza cada tipo de entidade?",
+   "Nas entidades fechadas, o regulador é o CNPC e o fiscalizador é a Previc. Nas abertas, o regulador é o CNSP e o fiscalizador é a Susep."
+  ]
+ ],
+ "118-cap20-entidades-fechadas-efpc": [
+  [
+   "Qual a diferença entre patrocinador e instituidor em uma entidade fechada de previdência complementar?",
+   "Patrocinador é a empresa, o grupo de empresas ou o ente público que oferece o plano a seus empregados ou servidores e contribui para ele. Instituidor é a pessoa jurídica de caráter profissional, classista ou setorial, como sindicato ou associação, cujos membros participam do plano, e ele não contribui como patrocinador."
+  ],
+  [
+   "A adesão a um plano de entidade fechada é obrigatória?",
+   "Não. Os planos devem ser oferecidos a todos os empregados dos patrocinadores ou associados dos instituidores, mas a adesão é facultativa."
+  ]
+ ],
+ "119-cap20-entidades-abertas-eapc": [
+  [
+   "Quais são as diferenças entre PGBL e VGBL no imposto de renda?",
+   "No PGBL, o imposto incide sobre o valor total resgatado ou recebido (principal e rendimentos), e as contribuições são dedutíveis nos limites da lei. No VGBL, o imposto incide apenas sobre os rendimentos, e não há dedução."
+  ],
+  [
+   "Que tipo de empresa pode ser entidade aberta de previdência complementar?",
+   "As entidades abertas são constituídas unicamente sob a forma de sociedade anônima (LC 109, art. 36). Elas operam planos acessíveis a quaisquer pessoas físicas, individuais ou coletivos."
+  ]
+ ],
+ "120-cap20-planos-de-beneficios": [
+  [
+   "Quais são as modalidades de planos de previdência complementar?",
+   "São benefício definido, em que o valor do benefício é pré-estabelecido, contribuição definida, em que a contribuição é fixa e o benefício depende do saldo e da rentabilidade, e contribuição variável, que mistura as duas lógicas."
+  ],
+  [
+   "Qual a diferença entre participante, assistido e beneficiário?",
+   "Participante é a pessoa que adere ao plano. Assistido é o participante ou beneficiário que já recebe benefício de prestação continuada, e beneficiário é quem é indicado para receber na falta do participante, como na pensão."
+  ]
+ ],
+ "121-cap20-institutos-obrigatorios-lc-109-arts": [
+  [
+   "O que é portabilidade e o que é resgate no plano de previdência complementar?",
+   "Portabilidade é transferir o direito acumulado para outro plano, de outra entidade, sem que os recursos passem pelo participante, e não é resgate. Resgate é receber em dinheiro as contribuições do participante, descontadas as parcelas do custeio administrativo."
+  ],
+  [
+   "O que é autopatrocínio e o que é benefício proporcional diferido?",
+   "Autopatrocínio é a faculdade de manter o valor da contribuição própria e a do patrocinador quando há perda parcial ou total da remuneração. O benefício proporcional diferido permite que o participante que deixa o plano receba mais tarde um benefício proporcional ao que acumulou."
+  ]
+ ],
+ "122-cap20-tributacao-lei-11-053-2004": [
+  [
+   "Como funciona o regime regressivo do imposto de renda na previdência privada?",
+   "O imposto é retido na fonte com alíquota que diminui conforme o prazo de acumulação, de 35% (até 2 anos) a 10% (acima de 10 anos). A retenção é definitiva, e a opção é do participante e irretratável."
+  ],
+  [
+   "Até quando se pode optar pelo regime regressivo?",
+   "Pela redação atual da lei, a opção pode ser feita até o momento da obtenção do benefício ou da requisição do primeiro resgate. Quem não opta fica no regime progressivo, com retenção de 15% na fonte nos resgates, como antecipação do imposto."
+  ]
+ ],
+ "123-cap20-previdencia-complementar-do-servidor": [
+  [
+   "Como funciona a previdência complementar do servidor federal?",
+   "A Lei 12.618/2012 instituiu o regime para os servidores titulares de cargo efetivo da União, com três entidades: Funpresp-Exe, Funpresp-Leg e Funpresp-Jud. O plano é de contribuição definida, e as contribuições incidem sobre a parcela da remuneração que excede o teto do RGPS."
+  ],
+  [
+   "O servidor que ingressou depois da criação do regime é inscrito automaticamente?",
+   "Se tiver remuneração acima do teto, sim, mas ele pode cancelar a inscrição. O cancelamento dá direito à restituição integral das contribuições corrigidas se pedido em até 90 dias. Cada caso depende dos fatos."
+  ]
+ ],
+ "124-cap20-lc-108-2001-patrocinador-publico-e-r": [
+  [
+   "A que se aplica a LC 108/2001?",
+   "Ela regula a relação entre União, Estados, DF e Municípios, incluídas autarquias, fundações, sociedades de economia mista e empresas controladas, como patrocinadores de entidades fechadas de previdência complementar, e essas entidades."
+  ],
+  [
+   "A contribuição do patrocinador público pode ser maior que a do participante?",
+   "Não. Pela regra da paridade de custeio, a contribuição normal do patrocinador não excede a do participante (art. 6º, § 1º)."
+  ]
+ ],
+ "125-cap20-contrato-de-trabalho-prescricao-e-co": [
+  [
+   "O plano de previdência complementar faz parte do contrato de trabalho?",
+   "Não. Pelo art. 68 da LC 109, as contribuições do empregador, os benefícios e as condições do plano não integram o contrato de trabalho nem a remuneração, exceto benefícios já concedidos. Por isso a ação de complementação tem natureza previdenciária civil."
+  ],
+  [
+   "Qual é o prazo para cobrar prestações não pagas e que justiça decide?",
+   "O art. 75 prevê que as prestações não reclamadas prescrevem em cinco anos. Segundo o Tema 190 do STF, a competência para ações de complementação contra entidades privadas é da Justiça comum, com ressalva por modulação para causas já sentenciadas até 20/2/2013."
+  ]
+ ],
+ "126-cap21-visao-geral-as-fases-do-processo": [
+  [
+   "O que é a DER e por que ela importa?",
+   "DER é a data de entrada do requerimento, o dia do protocolo. Em regra, é a partir dela que o benefício é devido e que se contam os efeitos financeiros. Se o INSS demorar a decidir, os atrasados retroagem à DER."
+  ],
+  [
+   "Quais são as etapas do processo administrativo no INSS?",
+   "O caminho típico passa por atendimento ou agendamento, requerimento, análise e carta de exigência, decisão, recurso ao Conselho de Recursos ou novo pedido, e por fim a via judicial."
+  ]
+ ],
+ "127-cap21-o-requerimento-e-a-carta-de-exigenci": [
+  [
+   "O INSS pode recusar um pedido só porque falta documento?",
+   "Não. O Regulamento estabelece que a documentação incompleta não é, por si só, motivo para recusar o requerimento. Faltando documento, o INSS deve emitir carta de exigência, concedendo prazo para a juntada."
+  ],
+  [
+   "O que acontece se o segurado não apresentar o documento no prazo?",
+   "O INSS reconhece o direito, se os elementos do processo forem suficientes, ou arquiva o processo sem análise de mérito. O arquivamento não impede novo pedido, mas o novo requerimento produz efeitos a partir da nova data, e não da data original."
+  ]
+ ],
+ "129-cap21-recurso-administrativo-o-conselho-de": [
+  [
+   "É obrigatório recorrer ao CRPS antes de ir à Justiça?",
+   "Não. O STF afastou a exigência de esgotar a via administrativa, mas exige o requerimento prévio. Havendo ação judicial com o mesmo objeto, o recurso administrativo é, em regra, prejudicado."
+  ],
+  [
+   "O INSS pode suspender ou cessar um benefício sem avisar?",
+   "Não. O poder de revisar existe, mas é limitado pelo contraditório e pela ampla defesa, e o beneficiário deve ser notificado para apresentar defesa. A suspensão é provisória e a cessação é a extinção do benefício."
+  ]
+ ],
+ "132-cap21-acumulacao-de-beneficios-e-abono-anu": [
+  [
+   "Posso acumular aposentadoria e pensão por morte?",
+   "A EC 103/2019 passou a admitir a acumulação de pensão com aposentadoria, com pagamento do benefício mais vantajoso por inteiro e de parte do outro, por faixas. Cada caso depende dos fatos e do regime envolvido."
+  ],
+  [
+   "Quem tem direito ao abono anual, o chamado 13º do beneficiário?",
+   "É devido a quem recebeu, durante o ano, auxílio por incapacidade, auxílio-acidente, aposentadoria, pensão ou auxílio-reclusão. O salário-maternidade não consta do rol do art. 40 da Lei 8.213."
+  ]
+ ],
+ "133-cap21-principios-do-processo-administrativ": [
+  [
+   "Quais princípios regem o processo administrativo previdenciário?",
+   "A Lei 9.784 traz princípios como legalidade, motivação, razoabilidade, contraditório, ampla defesa, segurança jurídica e eficiência. No processo previdenciário, têm grande aplicação o contraditório, a ampla defesa, a motivação e a segurança jurídica."
+  ],
+  [
+   "Um benefício pode ser suspenso sem aviso ao segurado?",
+   "Segundo o texto, nenhum benefício se suspende sem notificação e oportunidade de defesa. Além disso, um indeferimento sem fundamentação adequada é nulo."
+  ]
+ ],
+ "134-cap22-competencia-onde-a-acao-previdenciar": [
+  [
+   "Qual justiça julga a ação contra o INSS?",
+   "A regra é a Justiça Federal, porque o INSS é autarquia federal. A exceção é a ação acidentária, baseada em acidente ou doença ocupacional equiparada, que é da Justiça estadual."
+  ],
+  [
+   "Onde o segurado pode ajuizar a ação contra o INSS?",
+   "Segundo a Súmula 689 do STF, citada no post, o segurado pode ajuizar a ação no juízo federal do seu domicílio ou nas varas federais da capital do Estado. Na prática, ele propõe a ação onde mora, o que facilita o acesso."
+  ]
+ ],
+ "135-cap22-o-juizado-especial-federal-lei-10-25": [
+  [
+   "Até que valor uma ação pode tramitar no Juizado Especial Federal?",
+   "O limite é de sessenta salários mínimos. Em benefício de trato sucessivo, o valor da causa soma as parcelas vencidas e doze parcelas vincendas."
+  ],
+  [
+   "O que muda no JEF em comparação com a vara federal comum?",
+   "O JEF tem rito simplificado, oralidade, ausência de custas em primeiro grau e celeridade, e sua competência é absoluta onde houver Vara do JEF. O pagamento dos valores devidos se dá por RPV em 60 dias, sem precatório."
+  ]
+ ],
+ "136-cap22-interesse-de-agir-o-requerimento-pre": [
+  [
+   "É preciso pedir o benefício ao INSS antes de entrar com ação judicial?",
+   "Em regra, sim. No Tema 350, o STF decidiu que a concessão depende de requerimento do interessado, o que não exige esgotar os recursos administrativos. O interesse de agir surge com o indeferimento ou com o excesso do prazo legal para a decisão."
+  ],
+  [
+   "Se a ação foi proposta sem requerimento prévio, o processo é extinto?",
+   "Segundo o post, o processo é suspenso, e não extinto, para que o autor formule o requerimento. Em regra, também não se exige requerimento nos pedidos de revisão, restabelecimento ou manutenção de benefício já concedido, e cada caso depende dos fatos."
+  ]
+ ],
+ "137-cap22-prova-pericia-e-honorarios-periciais": [
+  [
+   "Por que a perícia médica é tão importante nas ações de incapacidade?",
+   "Nos benefícios por incapacidade e no BPC da pessoa com deficiência, a perícia médica é a prova central. No JEF, o juiz nomeia pessoa habilitada, e as partes têm dez dias para apresentar quesitos e indicar assistentes técnicos."
+  ],
+  [
+   "Quem paga os honorários do perito nessas ações?",
+   "Pela Lei 13.876/2019, art. 1º, o ônus fica a cargo do vencido. O beneficiário da gratuidade, se vencido, não paga de imediato, e o INSS, se vencido, arca com o custo. Cada caso depende dos fatos."
+  ]
+ ],
+ "138-cap22-a-sentenca-e-a-execucao": [
+  [
+   "O que a sentença previdenciária procedente costuma determinar?",
+   "Costuma conter duas ordens: uma obrigação de fazer, que é implantar ou restabelecer o benefício, e uma obrigação de pagar os atrasados, com correção e juros. A obrigação de fazer não depende de precatório."
+  ],
+  [
+   "Qual a diferença entre RPV e precatório?",
+   "A RPV é a requisição de pequeno valor, paga em sessenta dias sem precatório, com limite igual ao da competência do JEF Cível, de sessenta salários mínimos. Acima desse limite, o pagamento é por precatório, podendo o credor renunciar ao valor excedente para receber por RPV."
+  ]
+ ],
+ "139-cap22-a-atuacao-da-defensoria-publica-da-u": [
+  [
+   "Assistência jurídica gratuita e gratuidade da justiça são a mesma coisa?",
+   "Não. A assistência jurídica integral e gratuita é um serviço prestado pela Defensoria, e a gratuidade da justiça é a isenção de despesas processuais, concedida pelo juiz mediante pedido. Uma figura não gera a outra automaticamente."
+  ],
+  [
+   "O defensor público tem prazo em dobro no juizado especial federal?",
+   "A lei complementar prevê a contagem em dobro, mas o art. 9º da Lei 10.259 diz que pessoas jurídicas de direito público não têm prazo diferenciado, e um enunciado do FONAJEF nega a dobra no JEF. Segundo o post, é enunciado sem força de lei, e a recomendação prática é protocolar no prazo simples."
+  ]
+ ],
+ "140-cap22-a-fazenda-publica-em-juizo-pontos-de": [
+  [
+   "A Fazenda Pública tem prazo em dobro nas ações previdenciárias?",
+   "Nas varas federais comuns, aplicam-se à Fazenda Pública as prerrogativas do CPC, como o prazo em dobro, em regra. No JEF, essas prerrogativas não se aplicam, conforme o art. 9º da Lei 10.259/2001."
+  ],
+  [
+   "Qual o prazo de prescrição das parcelas devidas pelo INSS?",
+   "O post cita a prescrição quinquenal do Decreto 20.910/1932 para dívidas contra a Fazenda, o que dialoga com o parágrafo único do art. 103 da Lei 8.213, que prevê cinco anos para as parcelas. Cada caso depende dos fatos e das datas envolvidas."
+  ]
+ ],
+ "147-cap23-consectarios-correcao-juros-e-honora": [
+  [
+   "O que são consectários legais nas ações previdenciárias?",
+   "São a atualização monetária e os juros das parcelas atrasadas, além dos honorários advocatícios contra a Fazenda. O estudante deve saber que há três camadas: correção monetária, juros de mora e honorários."
+  ],
+  [
+   "Quais índices de correção e juros o post indica?",
+   "Nenhum. O livro não conseguiu confirmar em fonte oficial os temas e emendas aplicáveis e por isso não fixa índices nem datas, orientando aplicar o que a sentença e o manual de cálculos da Justiça Federal indicarem."
+  ]
+ ]
+}
