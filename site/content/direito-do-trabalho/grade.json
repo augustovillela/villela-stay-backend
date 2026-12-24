@@ -167,7 +167,7 @@
    "n": 28,
    "chave": "028-cap05-caso-de-abertura-e-o-empregador",
    "titulo": "Caso de abertura e o empregador",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 29,
@@ -317,7 +317,7 @@
    "n": 53,
    "chave": "053-cap09-caso-de-abertura-e-mapa-do-capitulo",
    "titulo": "Caso de abertura e mapa do capítulo e regra de leitura e empregado doméstico (LC 150/2015)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 54,
@@ -515,13 +515,13 @@
    "n": 86,
    "chave": "086-cap14-readaptacao-e-suspensao-para-qualifi",
    "titulo": "Readaptação e suspensão para qualificação (art. 476-A)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 87,
    "chave": "087-cap14-efeitos-do-afastamento-sobre-as-feri",
    "titulo": "Efeitos do afastamento sobre as férias",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 88,
@@ -875,7 +875,7 @@
    "n": 146,
    "chave": "146-cap24-caso-de-abertura-e-a-inspecao-do-tra",
    "titulo": "Caso de abertura e a inspeção do trabalho",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 147,
