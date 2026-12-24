@@ -71,7 +71,7 @@
    "n": 12,
    "chave": "012-cap03-empresario-individual-sociedade-empr",
    "titulo": "Empresário individual, sociedade empresária e o fim da EIRELI",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 13,
@@ -89,7 +89,7 @@
    "n": 15,
    "chave": "015-cap03-conjuges-regime-de-bens-e-empresa",
    "titulo": "Cônjuges, regime de bens e empresa",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 16,
@@ -167,7 +167,7 @@
    "n": 28,
    "chave": "028-cap06-mapa-do-processo-e-etapa-1-escolher",
    "titulo": "Mapa do processo e etapa 1: escolher o modelo",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 29,
@@ -209,7 +209,7 @@
    "n": 35,
    "chave": "035-cap07-caso-de-abertura-e-teoria-geral-cont",
    "titulo": "Caso de abertura e teoria geral: contrato de sociedade",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 36,
@@ -269,7 +269,7 @@
    "n": 45,
    "chave": "045-cap08-sociedade-limitada-unipessoal-slu-e",
    "titulo": "Sociedade limitada unipessoal (SLU) e fim da EIRELI",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 46,
@@ -323,7 +323,7 @@
    "n": 54,
    "chave": "054-cap09-desconsideracao-da-personalidade-jur",
    "titulo": "Desconsideração da personalidade jurídica",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 55,
@@ -353,7 +353,7 @@
    "n": 59,
    "chave": "059-cap10-valores-mobiliarios-e-o-papel-da-cvm",
    "titulo": "Valores mobiliários e o papel da CVM",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 60,
@@ -581,7 +581,7 @@
    "n": 97,
    "chave": "097-cap15-classificacao-e-letra-de-cambio",
    "titulo": "Classificação e letra de câmbio",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 98,
@@ -653,7 +653,7 @@
    "n": 109,
    "chave": "109-cap17-cda-e-warrant-agropecuario-lei-11-07",
    "titulo": "CDA e warrant agropecuário (Lei 11.076/2004) e cDCA, LCA e CRA",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 110,
@@ -671,7 +671,7 @@
    "n": 112,
    "chave": "112-cap17-debentures-lei-6-404-1976",
    "titulo": "Debêntures (Lei 6.404/1976)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 113,
@@ -689,7 +689,7 @@
    "n": 115,
    "chave": "115-cap18-acao-cambial-ou-de-execucao",
    "titulo": "Ação cambial ou de execução",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 116,
@@ -731,7 +731,7 @@
    "n": 122,
    "chave": "122-cap19-cessao-licenca-e-licenca-compulsoria",
    "titulo": "Cessão, licença e licença compulsória",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 123,
@@ -767,7 +767,7 @@
    "n": 128,
    "chave": "128-cap20-marca-nome-empresarial-e-titulo-de-e",
    "titulo": "Marca, nome empresarial e título de estabelecimento e indicações geográficas",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 129,
@@ -803,13 +803,13 @@
    "n": 134,
    "chave": "134-cap21-o-que-e-marca-e-como-se-adquire",
    "titulo": "O que é marca e como se adquire",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 135,
    "chave": "135-cap21-o-que-nao-se-registra-e-a-regra-da-e",
    "titulo": "O que não se registra e a regra da especialidade",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 136,
@@ -977,7 +977,7 @@
    "n": 163,
    "chave": "163-cap24-cessao-fiduciaria-penhor-mercantil-h",
    "titulo": "Cessão fiduciária, penhor mercantil, hipoteca extrajudicial e agente de garantia",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 164,
@@ -1007,7 +1007,7 @@
    "n": 168,
    "chave": "168-cap25-joint-venture",
    "titulo": "Joint venture",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 169,
@@ -1049,7 +1049,7 @@
    "n": 175,
    "chave": "175-cap26-caso-de-abertura-e-fundamento-consti",
    "titulo": "Caso de abertura e fundamento constitucional",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 176,
@@ -1085,7 +1085,7 @@
    "n": 181,
    "chave": "181-cap26-compromisso-de-cessacao-tcc-e-lenien",
    "titulo": "Compromisso de cessação (TCC) e leniência concorrencial",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 182,
@@ -1121,7 +1121,7 @@
    "n": 187,
    "chave": "187-cap27-o-procedimento-incidente-de-desconsi",
    "titulo": "O procedimento: incidente de desconsideração (CPC)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 188,
@@ -1151,13 +1151,13 @@
    "n": 192,
    "chave": "192-cap27-concorrencia-e-lei-anticorrupcao-e-s",
    "titulo": "Concorrência e Lei Anticorrupção e sociedade anônima: abuso do controlador",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 193,
    "chave": "193-cap27-grupos-economicos-quadro-unico",
    "titulo": "Grupos econômicos: quadro único",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 194,
@@ -1181,7 +1181,7 @@
    "n": 197,
    "chave": "197-cap28-do-pedido-ao-deferimento-do-processa",
    "titulo": "Do pedido ao deferimento do processamento",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 198,
@@ -1193,7 +1193,7 @@
    "n": 199,
    "chave": "199-cap28-o-plano-de-recuperacao-judicial",
    "titulo": "O plano de recuperação judicial",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 200,
@@ -1223,7 +1223,7 @@
    "n": 204,
    "chave": "204-cap28-fluxograma-da-recuperacao-judicial",
    "titulo": "Fluxograma da recuperação judicial",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 205,
@@ -1253,7 +1253,7 @@
    "n": 209,
    "chave": "209-cap29-efeitos-da-decretacao",
    "titulo": "Efeitos da decretação",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 210,
@@ -1271,7 +1271,7 @@
    "n": 212,
    "chave": "212-cap29-ineficacia-objetiva-e-acao-revocator",
    "titulo": "Ineficácia objetiva e ação revocatória",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 213,
@@ -1337,7 +1337,7 @@
    "n": 223,
    "chave": "223-cap30-quando-a-recuperacao-nao-e-o-caminho",
    "titulo": "Quando a recuperação não é o caminho: falência e autofalência",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 224,
@@ -1409,7 +1409,7 @@
    "n": 235,
    "chave": "235-cap32-credito-rural-e-a-dupla-face-do-agro",
    "titulo": "Crédito rural e a \"dupla face\" do agronegócio e cooperativas e agronegócio",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 236,

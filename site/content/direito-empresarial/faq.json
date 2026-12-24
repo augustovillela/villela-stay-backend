@@ -1648,5 +1648,295 @@
    "Existe no Brasil o tipo societário \"sociedade B\"?",
    "Não na legislação federal vigente. \"Empresa B\" é uma certificação privada concedida por organização independente, e a empresa continua sendo, juridicamente, limitada, anônima ou outro tipo."
   ]
+ ],
+ "012-cap03-empresario-individual-sociedade-empr": [
+  [
+   "O empresário individual é uma pessoa jurídica separada de quem abre o negócio?",
+   "Não. O empresário individual é pessoa natural, e o CNPJ é apenas uma inscrição cadastral que não cria outro sujeito. Por isso ele responde com todo o seu patrimônio pelas dívidas da atividade, observadas as regras de impenhorabilidade, como a do bem de família."
+  ],
+  [
+   "O que aconteceu com a EIRELI e o que usa hoje quem quer empreender sozinho com responsabilidade limitada?",
+   "A EIRELI deixou de existir: as que existiam foram transformadas em sociedades limitadas unipessoais, sem necessidade de alterar o ato constitutivo. Hoje, quem empreende sozinho e quer limitar a responsabilidade usa a sociedade limitada unipessoal (SLU). Cada caso depende dos fatos e do tipo escolhido."
+  ]
+ ],
+ "015-cap03-conjuges-regime-de-bens-e-empresa": [
+  [
+   "Cônjuges podem ser sócios na mesma sociedade?",
+   "Podem, desde que não tenham casado no regime da comunhão universal de bens nem no da separação obrigatória. A separação convencional de bens não impede a sociedade; só a separação obrigatória impede."
+  ],
+  [
+   "O empresário casado precisa da autorização do cônjuge para vender imóveis da empresa?",
+   "Não. O empresário casado pode, sem outorga conjugal e qualquer que seja o regime de bens, alienar os imóveis que integrem o patrimônio da empresa ou gravá-los de ônus real. Essa regra não alcança os imóveis pessoais do empresário."
+  ]
+ ],
+ "028-cap06-mapa-do-processo-e-etapa-1-escolher": [
+  [
+   "Quais são as etapas gerais para abrir uma empresa?",
+   "O roteiro passa por planejar a atividade, escolher o modelo, fazer a consulta prévia, elaborar o ato constitutivo, registrar na Junta Comercial ou no RCPJ, obter CNPJ e inscrições fiscais, cuidar do licenciamento conforme o risco e tomar as providências pós-abertura. A ordem e os detalhes dependem de cada negócio."
+  ],
+  [
+   "Que perguntas ajudam a escolher o modelo jurídico da empresa?",
+   "Ajuda saber quantas pessoas serão titulares, como se limita o risco, qual o porte e a receita, quem vai administrar, se haverá investidores e qual é o objeto da atividade. A escolha é uma decisão ao mesmo tempo jurídica e econômica."
+  ]
+ ],
+ "035-cap07-caso-de-abertura-e-teoria-geral-cont": [
+  [
+   "O que caracteriza um contrato de sociedade?",
+   "As pessoas se obrigam reciprocamente a contribuir, com bens ou serviços, para o exercício de uma atividade econômica e a partilha dos resultados entre si. Aparecem quatro elementos: pluralidade de contratantes, contribuição recíproca, atividade econômica e partilha de resultados."
+  ],
+  [
+   "Qual é a diferença entre sociedade e associação?",
+   "A associação reúne pessoas para fins não econômicos, enquanto a sociedade tem fim econômico e partilha de resultados. Igrejas, clubes e sindicatos são associações; escritórios, empresas e consultorias são sociedades."
+  ]
+ ],
+ "045-cap08-sociedade-limitada-unipessoal-slu-e": [
+  [
+   "A sociedade limitada unipessoal tem a mesma proteção patrimonial de uma limitada com vários sócios?",
+   "Sim. A SLU é uma limitada, com a mesma autonomia patrimonial, e suas obrigações são dela. O sócio só responde nas hipóteses legais de responsabilização ou de desconsideração."
+  ],
+  [
+   "A limitada que fica com um único sócio precisa ser dissolvida se não recompuser a pluralidade?",
+   "Não. O inciso que previa a dissolução após cento e oitenta dias com um só sócio foi revogado, de modo que a limitada pode ficar com um sócio sem prazo para recompor a pluralidade. Cada situação concreta deve ser analisada com seus fatos."
+  ]
+ ],
+ "054-cap09-desconsideracao-da-personalidade-jur": [
+  [
+   "O que significa desconsiderar a personalidade jurídica de uma empresa?",
+   "Significa suspender, em um caso concreto, a eficácia da separação entre o patrimônio da empresa e o dos sócios, para alcançar bens dos sócios ou administradores. A pessoa jurídica não é extinta."
+  ],
+  [
+   "O que a lei exige, pelo Código Civil, para que a desconsideração aconteça?",
+   "Exige abuso da personalidade jurídica, caracterizado pelo desvio de finalidade ou pela confusão patrimonial. A simples existência de grupo econômico, sem esses requisitos, não autoriza a desconsideração."
+  ]
+ ],
+ "059-cap10-valores-mobiliarios-e-o-papel-da-cvm": [
+  [
+   "Por que o conceito de valor mobiliário é importante?",
+   "Porque nenhuma emissão pública de valores mobiliários pode ser distribuída no mercado sem prévio registro na CVM. A autarquia fiscaliza a emissão, exige informações e busca evitar fraudes contra o público investidor."
+  ],
+  [
+   "Quem compra uma debênture vira sócio da companhia?",
+   "Não. A debênture dá ao titular um direito de crédito contra a companhia, nas condições da escritura de emissão, e o debenturista é credor, não sócio."
+  ]
+ ],
+ "097-cap15-classificacao-e-letra-de-cambio": [
+  [
+   "Qual é a diferença entre títulos de crédito livres e vinculados?",
+   "Os livres, como a letra de câmbio e a nota promissória, não exigem formulário obrigatório. Os vinculados, como o cheque e a duplicata, exigem modelo ou padrão."
+  ],
+  [
+   "O que acontece se uma letra de câmbio não trouxer a época de pagamento?",
+   "Nesse caso, a letra é pagável à vista. O texto também registra regras para a omissão do lugar de pagamento e do lugar de emissão, e, havendo diferença entre o valor em algarismos e o por extenso, prevalece o por extenso."
+  ]
+ ],
+ "109-cap17-cda-e-warrant-agropecuario-lei-11-07": [
+  [
+   "Para que servem o CDA e o warrant agropecuário?",
+   "O CDA representa a promessa de entrega do produto agropecuário depositado, e o warrant agropecuário representa promessa de pagamento em dinheiro, com penhor sobre o CDA e o produto. Assim, o produtor pode vender o CDA a um comprador e empenhar o warrant a um banco para obter crédito."
+  ],
+  [
+   "Qual é a diferença entre CDCA, LCA e CRA?",
+   "Os três representam promessa de pagamento em dinheiro ligada a direitos creditórios do agronegócio, e a diferença está no emissor. O CDCA é emitido por cooperativas e outras pessoas jurídicas do setor, a LCA por instituições financeiras e o CRA, em regra, por securitizadoras."
+  ]
+ ],
+ "112-cap17-debentures-lei-6-404-1976": [
+  [
+   "Para que a sociedade anônima emite debêntures?",
+   "É o instrumento pelo qual a S.A. toma recursos do mercado sem diluir o capital. Ela pode assegurar juros, participação nos lucros e prêmio de reembolso, e a debênture pode ser conversível em ações."
+  ],
+  [
+   "Que papel tem o agente fiduciário nas debêntures?",
+   "Nas debêntures distribuídas ou negociadas no mercado, ele representa a comunhão dos debenturistas. Entre outras funções, pode declarar vencidas antecipadamente as debêntures e executar garantias reais."
+  ]
+ ],
+ "115-cap18-acao-cambial-ou-de-execucao": [
+  [
+   "O que é um título executivo extrajudicial?",
+   "É um documento que a lei define como suficiente para pedir ao juiz que force o pagamento, sem passar por fase de conhecimento. O Código de Processo Civil lista entre eles a letra de câmbio, a nota promissória, a duplicata, a debênture e o cheque."
+  ],
+  [
+   "Qual é o prazo para apresentar um cheque e para executá-lo?",
+   "O cheque deve ser apresentado em trinta dias da emissão, se emitido na mesma praça em que deve ser pago, ou em sessenta dias, se emitido em outro lugar do país ou no exterior. A execução prescreve em seis meses, contados do fim do prazo de apresentação. Cada caso concreto depende dos fatos."
+  ]
+ ],
+ "122-cap19-cessao-licenca-e-licenca-compulsoria": [
+  [
+   "Para que a cessão ou a licença de uma patente valha perante terceiros, o que é preciso?",
+   "A cessão precisa ser anotada e a licença precisa ser averbada no INPI para produzir efeitos perante terceiros. O pedido e a patente podem ser cedidos, total ou parcialmente, e o titular pode celebrar contrato de licença para exploração."
+  ],
+  [
+   "O que é licença compulsória de patente?",
+   "É a licença imposta ao titular quando ele exerce mal o seu monopólio, como no abuso de direito ou de poder econômico ou na falta de exploração no território brasileiro. Há também hipóteses como emergência nacional ou interesse público, em que a licença é temporária e não exclusiva."
+  ]
+ ],
+ "128-cap20-marca-nome-empresarial-e-titulo-de-e": [
+  [
+   "Qual é a diferença entre marca e nome empresarial?",
+   "A marca identifica produto ou serviço, é registrada no INPI e vale em todo o País, no seu ramo. O nome empresarial identifica o empresário e é protegido pelo arquivamento na Junta Comercial, no âmbito do Estado."
+  ],
+  [
+   "Qual é a diferença entre indicação de procedência e denominação de origem?",
+   "A indicação de procedência é o nome geográfico que se tornou conhecido como centro de produção, com foco na fama do local. A denominação de origem designa produto ou serviço cujas qualidades se devem ao meio geográfico e exige requisito de qualidade."
+  ]
+ ],
+ "134-cap21-o-que-e-marca-e-como-se-adquire": [
+  [
+   "Como se adquire a propriedade de uma marca no Brasil?",
+   "Pelo registro validamente expedido pelo INPI, e não pelo uso. É o chamado sistema atributivo, em que o direito nasce do ato do INPI."
+  ],
+  [
+   "Por quanto tempo vale o registro de uma marca?",
+   "O registro vigora por dez anos, contados da concessão, e pode ser prorrogado por períodos iguais e sucessivos. Por isso a marca pode, em tese, durar indefinidamente, se for mantida em uso e renovada."
+  ]
+ ],
+ "135-cap21-o-que-nao-se-registra-e-a-regra-da-e": [
+  [
+   "O que significa o princípio da especialidade na proteção das marcas?",
+   "Significa que a proteção da marca vale, em regra, no ramo de atividade em que ela foi registrada. Segundo o exemplo do post, o mesmo nome usado para cerveja não impede, em princípio, seu uso para um hotel."
+  ],
+  [
+   "Qual é a diferença entre marca de alto renome e marca notoriamente conhecida?",
+   "A marca de alto renome exige registro vigente no Brasil e tem proteção especial em todos os ramos de atividade. A notoriamente conhecida dispensa registro ou depósito prévio e tem proteção especial em seu ramo de atividade."
+  ]
+ ],
+ "163-cap24-cessao-fiduciaria-penhor-mercantil-h": [
+  [
+   "O crédito garantido por cessão fiduciária entra na recuperação judicial?",
+   "Segundo o texto, o crédito do proprietário fiduciário não se submete à recuperação judicial. Durante o período de suspensão, veda-se apenas a retirada do estabelecimento do devedor dos bens de capital essenciais à atividade."
+  ],
+  [
+   "No penhor mercantil, as coisas empenhadas ficam com o credor?",
+   "Não, elas continuam com o devedor, que as guarda. Ele não pode alterar nem dispor delas sem consentimento escrito do credor, que pode inspecioná-las."
+  ]
+ ],
+ "168-cap25-joint-venture": [
+  [
+   "O que é uma joint venture?",
+   "É a associação de duas ou mais empresas, geralmente independentes, para realizar um projeto econômico específico, repartindo investimento, risco e resultado, sem que percam sua identidade. Não há lei brasileira que a defina como tipo contratual autônomo."
+  ],
+  [
+   "Qual é a diferença entre joint venture contratual e societária?",
+   "Na contratual, as partes fazem um contrato de colaboração sem criar nova pessoa jurídica. Na societária, as partes constituem uma sociedade da qual são sócias, e a disciplina dessa sociedade se aplica a ela."
+  ]
+ ],
+ "175-cap26-caso-de-abertura-e-fundamento-consti": [
+  [
+   "Qual é o fundamento constitucional da defesa da concorrência?",
+   "A livre concorrência é princípio da ordem econômica, e a Constituição determina que a lei reprima o abuso do poder econômico que vise à dominação dos mercados, à eliminação da concorrência e ao aumento arbitrário dos lucros."
+  ],
+  [
+   "O que a Lei 12.529/2011 faz em relação à concorrência?",
+   "Ela estrutura o SBDC e dispõe sobre a prevenção e a repressão às infrações contra a ordem econômica. Seus ditames incluem a liberdade de iniciativa, a livre concorrência, a defesa dos consumidores e a repressão ao abuso do poder econômico."
+  ]
+ ],
+ "181-cap26-compromisso-de-cessacao-tcc-e-lenien": [
+  [
+   "O que é o termo de compromisso de cessação perante o CADE?",
+   "É um compromisso de cessar a prática investigada ou seus efeitos lesivos, que o CADE pode tomar quando entender, de forma fundamentada, que atende aos interesses protegidos por lei. O termo é título executivo extrajudicial, e o processo fica suspenso em relação ao compromissário enquanto houver cumprimento."
+  ],
+  [
+   "Quais são os requisitos para um acordo de leniência?",
+   "Os requisitos são cumulativos: a empresa ser a primeira a se qualificar, cessar completamente seu envolvimento na infração, a Superintendência-Geral não ter provas suficientes para condenar e a empresa confessar e cooperar plena e permanentemente. Cada caso depende dos fatos e da análise do órgão."
+  ]
+ ],
+ "187-cap27-o-procedimento-incidente-de-desconsi": [
+  [
+   "Quem pode pedir o incidente de desconsideração da personalidade jurídica?",
+   "A parte ou o Ministério Público, quando lhe couber intervir. O incidente cabe em todas as fases do processo de conhecimento, no cumprimento de sentença e na execução de título extrajudicial."
+  ],
+  [
+   "O sócio tem direito de se defender antes de ter bens atingidos?",
+   "Sim. Instaurado o incidente, o sócio ou a pessoa jurídica é citado para se manifestar e requerer provas no prazo de 15 dias. O incidente garante contraditório prévio, pois antes o sócio podia ser surpreendido por uma penhora sem ser parte."
+  ]
+ ],
+ "192-cap27-concorrencia-e-lei-anticorrupcao-e-s": [
+  [
+   "Quem responde pela infração à ordem econômica segundo a Lei 12.529/2011?",
+   "A empresa e seus dirigentes respondem solidariamente pela infração. As empresas do grupo econômico também respondem solidariamente quando pelo menos uma delas pratica a infração."
+  ],
+  [
+   "A responsabilidade da empresa pela Lei Anticorrupção depende de culpa?",
+   "Não, a responsabilidade da pessoa jurídica é objetiva. Já a responsabilidade individual de dirigentes e autores é subjetiva, na medida da culpabilidade."
+  ]
+ ],
+ "193-cap27-grupos-economicos-quadro-unico": [
+  [
+   "A existência de um grupo econômico basta para desconsiderar a personalidade jurídica?",
+   "No ramo civil e empresarial, não: o grupo, por si, não autoriza a desconsideração, que exige abuso por desvio de finalidade ou confusão patrimonial. Outros ramos, como o trabalhista e o de defesa da concorrência, têm regras próprias sobre a solidariedade no grupo."
+  ],
+  [
+   "Por que o quadro compara vários ramos do direito sobre grupos econômicos?",
+   "Porque cada ramo traz uma regra diferente para o grupo, como o consumidor, o trabalho, a concorrência e o direito ambiental. O quadro reúne em um só lugar a regra, o fundamento e as observações de cada um."
+  ]
+ ],
+ "197-cap28-do-pedido-ao-deferimento-do-processa": [
+  [
+   "Deferir o processamento da recuperação judicial significa que a recuperação foi concedida?",
+   "Não. Deferir o processamento não concede a recuperação, que é concedida em fase posterior. No deferimento, o juiz nomeia o administrador judicial e ordena a suspensão de ações e execuções."
+  ],
+  [
+   "Por quanto tempo valem as suspensões após o deferimento do processamento?",
+   "Perduram por 180 dias contados do deferimento, prorrogáveis uma única vez, por igual período, em caráter excepcional, desde que o devedor não tenha concorrido para a superação do prazo. Cada caso depende dos fatos."
+  ]
+ ],
+ "199-cap28-o-plano-de-recuperacao-judicial": [
+  [
+   "Qual é o prazo para apresentar o plano de recuperação judicial?",
+   "O plano deve ser apresentado em 60 dias da publicação da decisão que deferir o processamento, prazo improrrogável. Se não for apresentado, o texto prevê a convolação em falência."
+  ],
+  [
+   "O plano pode prever qualquer prazo para pagar os créditos trabalhistas?",
+   "Não. O plano não pode prever prazo superior a um ano para pagar os créditos derivados da legislação do trabalho vencidos até o pedido. Esse prazo pode ser estendido em até dois anos, se cumpridas as condições legais."
+  ]
+ ],
+ "204-cap28-fluxograma-da-recuperacao-judicial": [
+  [
+   "Quais são as principais etapas da recuperação judicial, em resumo?",
+   "O fluxograma parte do pedido e do deferimento do processamento e passa pelo prazo de suspensão, pelo plano em 60 dias, pelo edital e pelas objeções. Segue com a eventual assembleia de credores e termina com a concessão, a fiscalização e o encerramento por sentença."
+  ],
+  [
+   "O que pode acontecer se os credores rejeitarem o plano?",
+   "Conforme o fluxograma, as saídas são o cram down, o plano alternativo dos credores ou a falência. A concessão, quando ocorre, gera novação e título executivo."
+  ]
+ ],
+ "209-cap29-efeitos-da-decretacao": [
+  [
+   "O que acontece com o falido quando a falência é decretada?",
+   "Ele fica inabilitado para qualquer atividade empresarial e perde o direito de administrar e dispor dos bens, que passam a ser geridos pelo administrador judicial. Seus representantes legais também têm deveres, como entregar livros e prestar informações."
+  ],
+  [
+   "A falência de uma sociedade limitada leva os sócios à falência automaticamente?",
+   "Não. A responsabilidade pessoal dos sócios de responsabilidade limitada só existe se houver base legal, como a desconsideração da personalidade jurídica ou a responsabilidade de administradores. Cada caso depende dos fatos."
+  ]
+ ],
+ "212-cap29-ineficacia-objetiva-e-acao-revocator": [
+  [
+   "Qual é a diferença entre ineficácia objetiva e ação revocatória na falência?",
+   "Na ineficácia, certos atos são ineficazes em relação à massa falida sem se investigar a má-fé do devedor ou do contratante. Na revocatória, são revogáveis os atos praticados com intenção de prejudicar credores, e é preciso provar o conluio fraudulento e o prejuízo da massa."
+  ],
+  [
+   "Quem pode propor a ação revocatória e em quanto tempo?",
+   "Ela pode ser proposta pelo administrador judicial, por qualquer credor ou pelo Ministério Público, no prazo de três anos da decretação da falência. Se procedente, os bens retornam à massa."
+  ]
+ ],
+ "223-cap30-quando-a-recuperacao-nao-e-o-caminho": [
+  [
+   "O que é autofalência e quando ela se aplica?",
+   "É o pedido de falência feito pelo próprio devedor que julga não atender aos requisitos da recuperação. Se a empresa não tem viabilidade, o texto indica que a liquidação ordenada é o melhor para credores e devedor."
+  ],
+  [
+   "Qual é a diferença entre crise de liquidez e crise de solvência?",
+   "Na crise de liquidez, o caixa está curto, mas o negócio é saudável. Na crise de solvência, o negócio não cobre seus custos, e a recuperação, nesse caso, exigiria profundas mudanças."
+  ]
+ ],
+ "235-cap32-credito-rural-e-a-dupla-face-do-agro": [
+  [
+   "Todo crédito do produtor rural entra na recuperação judicial?",
+   "Não necessariamente. A resposta depende da natureza do crédito, do documento que o comprova e da data da dívida. O crédito rural oficial, por exemplo, é parcialmente excluído da recuperação, e cada caso depende dos fatos."
+  ],
+  [
+   "A cooperativa agropecuária pode falir?",
+   "Segundo o texto, as cooperativas são sociedades de natureza civil não sujeitas a falência. O Código Civil as considera sociedades simples, e cada associado tem um voto, independentemente do capital."
+  ]
  ]
 }
