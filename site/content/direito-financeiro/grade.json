@@ -17,7 +17,7 @@
    "n": 3,
    "chave": "003-cap01-a-evolucao-do-orcamento-da-magna-car",
    "titulo": "A evolução do orçamento: da Magna Carta ao constitucionalismo",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 4,
@@ -167,7 +167,7 @@
    "n": 28,
    "chave": "028-cap05-caso-de-abertura-e-o-que-e-renuncia",
    "titulo": "Caso de abertura e o que é renúncia de receita",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 29,
@@ -221,7 +221,7 @@
    "n": 37,
    "chave": "037-cap06-recursos-naturais-e-ouro",
    "titulo": "Recursos naturais e ouro",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 38,
@@ -239,7 +239,7 @@
    "n": 40,
    "chave": "040-cap07-classificacoes-da-despesa",
    "titulo": "Classificações da despesa",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 41,
@@ -377,7 +377,7 @@
    "n": 63,
    "chave": "063-cap10-precatorios-e-divida-ponte-com-o-cap",
    "titulo": "Precatórios e dívida: ponte com o capítulo 8",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 64,
@@ -809,7 +809,7 @@
    "n": 135,
    "chave": "135-cap20-infracoes-administrativas-contra-as",
    "titulo": "Infrações administrativas contra as leis de finanças públicas (Lei 10.028/2000, art. 5º)",
-   "tem_artigo": false
+   "tem_artigo": true
   },
   {
    "n": 136,

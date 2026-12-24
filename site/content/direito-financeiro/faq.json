@@ -838,5 +838,65 @@
    "Qual o valor do parecer do TCU sobre as contas do Presidente da República?",
    "O parecer prévio, emitido em sessenta dias, é opinativo. O julgamento das contas de governo da União cabe ao Congresso Nacional."
   ]
+ ],
+ "003-cap01-a-evolucao-do-orcamento-da-magna-car": [
+  [
+   "Qual é a ideia central por trás do orçamento moderno?",
+   "O orçamento moderno nasceu de uma disputa de séculos entre quem cobra e quem paga. A ideia central é que quem paga deve consentir e quem recebe deve prestar contas. Isso dá os dois fundamentos políticos do orçamento: consentimento para a receita e controle para a despesa."
+  ],
+  [
+   "A Magna Carta de 1215 pode ser considerada um orçamento?",
+   "Não, em sentido técnico. A Magna Carta não é um orçamento nem uma regra geral de legalidade tributária. Ela é a referência histórica para a vinculação entre consentimento e tributação, pois sua cláusula 12 exigia o consentimento geral do reino para o scutage e o aid, salvo em três ocasiões específicas."
+  ]
+ ],
+ "028-cap05-caso-de-abertura-e-o-que-e-renuncia": [
+  [
+   "O que é renúncia de receita?",
+   "É quando o Estado, por lei, abre mão de parte da receita que previu em favor de determinados contribuintes ou setores. Também é chamada de gasto tributário ou benefício fiscal. O Estado deixa de arrecadar em troca de um objetivo de política pública."
+  ],
+  [
+   "Toda redução de tributo é renúncia de receita para fins da LRF?",
+   "Não. A isenção que beneficia todos os contribuintes, ou a redução geral de alíquota, se resolve na própria estimativa de receita. Só entram no conceito a isenção em caráter não geral e a redução discriminada, que favorecem alguns e geram tratamento diferenciado."
+  ]
+ ],
+ "037-cap06-recursos-naturais-e-ouro": [
+  [
+   "Como o ouro ativo financeiro é tributado e repartido?",
+   "Quando definido em lei como ativo financeiro ou instrumento cambial, o ouro sujeita-se exclusivamente ao imposto do inciso V (IOF), devido na operação de origem, com alíquota mínima de 1%. O produto é repartido assim: 30% ao Estado, DF ou Território de origem e 70% ao Município de origem."
+  ],
+  [
+   "O que é transferência voluntária e para que ela não pode ser usada?",
+   "É a entrega de recursos correntes ou de capital a outro ente, a título de cooperação, auxílio ou assistência financeira, que não decorra de determinação constitucional ou legal nem seja destinada ao SUS. Pelo art. 167, X, da Constituição, não pode pagar despesas com pessoal ativo, inativo e pensionista de Estados, DF e Municípios."
+  ]
+ ],
+ "040-cap07-classificacoes-da-despesa": [
+  [
+   "Qual é a diferença entre investimento e inversão financeira?",
+   "O investimento cria ou amplia a capacidade produtiva ou a estrutura do Estado, como construir uma escola ou comprar equipamentos hospitalares. A inversão financeira troca dinheiro por outro ativo já existente ou capitaliza empresa comercial ou financeira, como comprar um prédio pronto ou aumentar o capital do banco estatal."
+  ],
+  [
+   "Amortização da dívida é despesa corrente?",
+   "Não, e dizer isso é uma pegadinha clássica. Pela Lei 4.320, a amortização da dívida aparece entre as transferências de capital (art. 12, § 6º). Na prática orçamentária atual, juros e encargos da dívida e amortização da dívida são grupos de natureza próprios."
+  ]
+ ],
+ "063-cap10-precatorios-e-divida-ponte-com-o-cap": [
+  [
+   "Precatório não pago integra a dívida consolidada?",
+   "Sim. Os precatórios não pagos durante a execução do orçamento em que foram incluídos integram a dívida consolidada, conforme o art. 30, § 7º, da LRF. O ponto de ligação a guardar é que precatório vencido e não pago é dívida consolidada."
+  ],
+  [
+   "Quais efeitos o atraso de precatórios pode ter para o ente devedor?",
+   "O atraso consome o espaço de endividamento do ente e pode levar à restrição de crédito. Além disso, a EC 143/2026 criou o incidente de verificação prévia de regularidade pelo CNJ, a câmara de conciliação para precatórios de elevado valor e a compensação com débitos vencidos do ente devedor."
+  ]
+ ],
+ "135-cap20-infracoes-administrativas-contra-as": [
+  [
+   "Quais são as infrações administrativas previstas no art. 5º da Lei 10.028/2000?",
+   "São quatro. Deixar de divulgar ou enviar os relatórios da LRF nos prazos, propor LDO sem as metas fiscais, deixar de expedir ato de limitação de empenho e movimentação financeira e deixar de ordenar ou promover a redução da despesa total com pessoal que exceder a repartição por Poder."
+  ],
+  [
+   "Qual é a sanção e quem julga essas infrações?",
+   "A sanção é multa de 30% dos vencimentos anuais do agente que der causa à infração, paga por ele pessoalmente. Quem processa e julga é o Tribunal de Contas competente para fiscalizar a pessoa jurídica envolvida, ou seja, o TCU na União e o tribunal de contas estadual ou municipal nos demais entes."
+  ]
  ]
 }
