@@ -1268,5 +1268,85 @@
    "Quem pode cobrar a multa de uma condenação criminal e ela pode virar prisão?",
    "A multa não se converte em prisão, pois a conversão foi revogada pela Lei 9.268/1996. Segundo o STF, a legitimação prioritária para executá-la é do Ministério Público, e a Fazenda Pública tem legitimidade subsidiária se o titular não propuser a execução em 90 dias."
   ]
+ ],
+ "016-cap03-a-emenda-constitucional-142-2026-e-o": [
+  [
+   "O que é a Emenda Constitucional 142/2026 e por que ela interessa ao processo penal?",
+   "A EC 142, de 3 de dezembro de 2026, foi promulgada pelo Congresso Nacional e está em vigor desde a publicação. O texto a descreve como a mais relevante alteração constitucional em segurança pública das últimas décadas. Para o processo penal, ela mexe no art. 5º, no art. 15, no art. 49 e no art. 144, entre outros dispositivos."
+  ],
+  [
+   "A EC 142/2026 já restringe, por si só, a liberdade provisória de integrantes de organizações criminosas?",
+   "Não. O inciso XLVI-A do art. 5º diz que a lei definirá essas regras, então é norma de eficácia limitada. Enquanto não houver lei regulamentadora, aplicam-se as regras vigentes do CPP. A presunção de inocência e a exigência de fundamentação individualizada continuam valendo."
+  ]
+ ],
+ "055-cap08-cooperacao-jurisdicional-com-o-exter": [
+  [
+   "Quem homologa sentença estrangeira e concede exequatur às cartas rogatórias?",
+   "Desde a EC 45/2004, essas atribuições são do STJ, conforme o art. 105, I, alínea i, da Constituição. A execução, por sua vez, cabe aos juízes federais, nos termos do art. 109, X."
+  ],
+  [
+   "A carta rogatória ativa para citar acusado no exterior tem efeito sobre a prescrição?",
+   "Sim. A carta rogatória ativa, expedida para citar o acusado no exterior, suspende a prescrição, conforme o art. 368 do CPP. O tema é aprofundado no Capítulo 26 do livro."
+  ]
+ ],
+ "077-cap11-cartas-rogatorias-e-atos-de-cooperac": [
+  [
+   "Quem concede o exequatur às cartas rogatórias, apesar do que diz o art. 784 do CPP?",
+   "O texto do art. 784 é anterior à Constituição de 1988 e fala em exequatur do presidente do STF. A Constituição transferiu ao STJ a competência para conceder exequatur e homologar sentenças estrangeiras, e o cumprimento cabe ao juiz federal. A leitura segura é ler o CPP à luz da Constituição."
+  ],
+  [
+   "Uma sentença estrangeira pode produzir efeitos penais no Brasil sem homologação?",
+   "Não. Segundo o art. 787, as sentenças estrangeiras só produzem os efeitos do art. 7º do Código Penal, como reincidência, indenização e medida de segurança, se forem previamente homologadas. O art. 788 lista requisitos como trânsito em julgado, juiz competente, citação regular e tradução por intérprete público."
+  ]
+ ],
+ "079-cap11-mapa-do-capitulo": [
+  [
+   "Quais são as formas de citação previstas no mapa do capítulo 11?",
+   "O mapa indica a citação pessoal, que se faz por mandado, precatória, militar, de réu preso ou rogatória. Há também a citação por hora certa, quando o réu se oculta, e a por edital, quando o réu não é achado. A citação completa a formação do processo, conforme o art. 363."
+  ],
+  [
+   "Como o mapa resume as regras de intimação e de prazos?",
+   "O defensor constituído é intimado pela imprensa, com o nome do acusado, e o Ministério Público e o defensor nomeado são intimados pessoalmente. Os prazos são contínuos e peremptórios, excluem o dia do começo e se prorrogam para o dia útil. O recesso vai de 20/12 a 20/01, com exceções para réu preso, Maria da Penha e urgência."
+  ]
+ ],
+ "113-cap17-teoria-geral-das-cautelares-pessoais": [
+  [
+   "Quais são os pressupostos das cautelares pessoais e onde o CPP os reúne?",
+   "Os dois pressupostos clássicos são o fumus commissi delicti, que é a prova da existência do crime e o indício suficiente de autoria, e o periculum libertatis, que é o perigo gerado pelo estado de liberdade do imputado. O art. 312, caput, reúne os dois."
+  ],
+  [
+   "As cautelares pessoais podem ser aplicadas a qualquer infração, mesmo a punida só com multa?",
+   "Não. Segundo o art. 283, § 1º, as cautelares do Título IX não se aplicam à infração à qual não seja cominada pena privativa de liberdade, isolada, cumulativa ou alternativamente. Uma contravenção punida só com multa não admite preventiva nem as medidas do art. 319."
+  ]
+ ],
+ "120-cap17-recursos-e-remedios": [
+  [
+   "Como a defesa e a acusação impugnam decisões sobre a prisão preventiva?",
+   "Contra a decisão que decreta a preventiva ou impõe cautelar, a defesa usa o habeas corpus. Quando a decisão nega ou revoga a preventiva, a acusação recorre por recurso em sentido estrito, com base no art. 581, V. O prazo do RESE é de 5 dias, conforme o art. 586."
+  ],
+  [
+   "O que a Lei 15.358/2026 mudou no recurso em sentido estrito?",
+   "Ela acrescentou o § 4º ao art. 584 do CPP. Com isso, o recorrente pode pedir ao tribunal ad quem efeito suspensivo ou ativo ao recurso contra a decisão do art. 581, V, demonstrando relevância, plausibilidade e probabilidade de dano de difícil reparação. Isso é útil para a acusação, porque o RESE, em regra, não tem efeito suspensivo."
+  ]
+ ],
+ "124-cap18-fianca-quem-concede-quando-nao-cabe": [
+  [
+   "Quem pode conceder a fiança?",
+   "A autoridade policial só pode concedê-la quando a pena privativa de liberdade máxima da infração não for superior a 4 anos. Nos demais casos, a fiança é requerida ao juiz, que decide em 48 horas. Se a autoridade policial recusar ou retardar a concessão, o preso ou alguém por ele pode prestá-la por simples petição ao juiz."
+  ],
+  [
+   "Em quais crimes a fiança não é concedida?",
+   "O art. 323 veda a fiança nos crimes de racismo, de tortura, tráfico de drogas, terrorismo, nos crimes hediondos e nos cometidos por grupos armados contra a ordem constitucional e o Estado Democrático. O art. 324 também a veda a quem quebrou fiança no mesmo processo, em caso de prisão civil ou militar e quando presentes os motivos da prisão preventiva."
+  ]
+ ],
+ "126-cap18-recursos-e-remedios": [
+  [
+   "Qual é o recurso cabível contra decisões sobre fiança, preventiva e liberdade provisória?",
+   "Em regra, cabe recurso em sentido estrito, com base no art. 581, V. Ele alcança decisões que concedem, negam, arbitram ou cassam a fiança, que indeferem ou revogam a preventiva e que concedem, negam ou revogam a liberdade provisória. O prazo é de 5 dias, conforme o art. 586."
+  ],
+  [
+   "Como a defesa impugna a decretação da prisão preventiva ou temporária?",
+   "A via própria da defesa é o habeas corpus, previsto no art. 5º, LXVIII, da Constituição, que admite liminar. A conversão do flagrante em preventiva também é impugnada por habeas corpus, enquanto a revogação da preventiva ou a concessão de liberdade provisória é impugnada pela acusação por RESE."
+  ]
  ]
 }
