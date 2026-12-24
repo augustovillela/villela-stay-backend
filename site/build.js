@@ -5730,7 +5730,7 @@ ${cgApoio.map(d => `- [${d.titulo} (material de apoio)](${SITE_URL}/chatgpt/apoi
 <div class="cap">
   <section class="cap-hub-hero">
     <h1>O Locador Inteligente <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">na era da Inteligência Artificial · Claude AI na Prática para Hospedagens</span></h1>
-    <p>${lcGrade.subtitulo ? `${esc(lcGrade.subtitulo)}. ` : ''}São ${lcTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo e perguntas frequentes; o método inteiro está no livro e no curso, e o sistema que põe isso em prática é o Villela Stay Manager.</p>
+    <p>${lcGrade.subtitulo ? `${esc(lcGrade.subtitulo)}. ` : ''}São ${lcNoAr} artigos no ar, de ${lcTotal} previstos, um para cada videoaula do curso. Cada artigo abre com resumo e perguntas frequentes; o método inteiro está no livro e no curso, e o sistema que põe isso em prática é o Villela Stay Manager.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>O Locador Inteligente</span></nav>
   <div class="cap-faixa">${lcAnuncio('livro')}${lcAnuncio('curso')}</div>
@@ -5994,7 +5994,7 @@ ${lcArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
 <div class="cap">
   <section class="cap-hub-hero">
     <h1>Conexões de Sucesso <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Formação para o Mundo Real</span></h1>
-    <p>${csGrade.subtitulo ? `${esc(csGrade.subtitulo)}. ` : ''}São ${csTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo e perguntas frequentes e fecha com uma missão; o método inteiro está no livro e no curso.</p>
+    <p>${csGrade.subtitulo ? `${esc(csGrade.subtitulo)}. ` : ''}São ${csNoAr} artigos no ar, de ${csTotal} previstos, um para cada videoaula do curso. Cada artigo abre com resumo e perguntas frequentes e fecha com uma missão; o método inteiro está no livro e no curso.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Conexões de Sucesso</span></nav>
   <div class="cap-faixa">${csAnuncio('livro')}${csAnuncio('curso')}</div>
@@ -6261,7 +6261,7 @@ ${csArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
 <div class="cap">
   <section class="cap-hub-hero">
     <h1>A Segunda Onda da IA <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Do usuário ao arquiteto</span></h1>
-    <p>${soGrade.subtitulo ? `${esc(soGrade.subtitulo)}. ` : ''}São ${soTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <p>${soGrade.subtitulo ? `${esc(soGrade.subtitulo)}. ` : ''}São ${soNoAr} artigos no ar, de ${soTotal} previstos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>A Segunda Onda da IA</span></nav>
   <div class="cap-faixa">${soAnuncio('livro')}${soAnuncio('curso')}</div>
@@ -6528,7 +6528,7 @@ ${soArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
 <div class="cap">
   <section class="cap-hub-hero">
     <h1>Google AI na Prática <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Gemini e o ecossistema Google, com método</span></h1>
-    <p>${esc(gaGrade.subtitulo)}. São ${gaTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <p>${esc(gaGrade.subtitulo)}. São ${gaNoAr} artigos no ar, de ${gaTotal} previstos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Google AI na Prática</span></nav>
   <div class="cap-faixa">${gaAnuncio('livro')}${gaAnuncio('curso')}</div>
@@ -14399,7 +14399,7 @@ ${dpArtigos.map(a => `- [Post ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
 <div class="cap">
   <section class="cap-hub-hero">
     <h1>Grok AI na Prática <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Pesquisa, criação e agentes, com método</span></h1>
-    <p>${gkGrade.subtitulo ? `${esc(gkGrade.subtitulo)}. ` : ''}São ${gkTotal} artigos, um para cada aula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje. Série independente, sem vínculo com a empresa responsável pelo Grok.</p>
+    <p>${gkGrade.subtitulo ? `${esc(gkGrade.subtitulo)}. ` : ''}São ${gkNoAr} artigos no ar, de ${gkTotal} previstos, um para cada aula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje. Série independente, sem vínculo com a empresa responsável pelo Grok.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Grok AI na Prática</span></nav>
   <div class="cap-faixa">${gkAnuncio()}</div>
@@ -14620,7 +14620,7 @@ ${gkArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
 <div class="cap">
   <section class="cap-hub-hero">
     <h1>Inteligência Artificial Agêntica na Prática <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Delegar, controlar e comprovar</span></h1>
-    <p>${agGrade.subtitulo ? `${esc(agGrade.subtitulo)}. ` : ''}São ${agTotal} artigos, um para cada aula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje. Série independente, sem vínculo com as empresas das ferramentas citadas.</p>
+    <p>${agGrade.subtitulo ? `${esc(agGrade.subtitulo)}. ` : ''}São ${agNoAr} artigos no ar, de ${agTotal} previstos, um para cada aula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje. Série independente, sem vínculo com as empresas das ferramentas citadas.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Inteligência Artificial Agêntica na Prática</span></nav>
   <div class="cap-faixa">${agAnuncio()}</div>
@@ -14895,7 +14895,7 @@ ${agArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
 <div class="cap">
   <section class="cap-hub-hero">
     <h1>O Homem Contemporâneo <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Mente, corpo, valores, dinheiro e trabalho</span></h1>
-    <p>${hoGrade.subtitulo ? `${esc(hoGrade.subtitulo)}. ` : ''}São ${hoTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <p>${hoGrade.subtitulo ? `${esc(hoGrade.subtitulo)}. ` : ''}São ${hoNoAr} artigos no ar, de ${hoTotal} previstos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>O Homem Contemporâneo</span></nav>
   <div class="cap-faixa">${hoAnuncio('curso')}</div>
@@ -15177,7 +15177,7 @@ ${hoArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
 <div class="cap">
   <section class="cap-hub-hero">
     <h1>O Homem Essencial <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Caráter, domínio de si e o que realmente importa</span></h1>
-    <p>Os grandes pensadores, pelo nome, a serviço de uma vida com caráter. São ${heTotal} artigos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <p>Os grandes pensadores, pelo nome, a serviço de uma vida com caráter. São ${heNoAr} artigos no ar, de ${heTotal} previstos, um para cada videoaula do curso. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>O Homem Essencial</span></nav>
   <div class="cap-faixa">${heAnuncio('livro')}${heAnuncio('curso')}</div>
@@ -15818,7 +15818,7 @@ ${heArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
 <div class="cap">
   <section class="cap-hub-hero">
     <h1>Piscineiro na Prática <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Operação, limpeza e manutenção de piscinas em chácaras e hospedagens</span></h1>
-    <p>Da coleção <strong>Viver de Chácara</strong>. São ${piTotal} artigos, um para cada aula do curso: o circuito da água, a segurança, a rotina da visita, a medição, o diagnóstico e o plano escrito. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje. Conteúdo educacional: não habilita profissionalmente, e toda quantidade de produto é a do rótulo.</p>
+    <p>Da coleção <strong>Viver de Chácara</strong>. São ${piNoAr} artigos no ar, de ${piTotal} previstos, um para cada aula do curso: o circuito da água, a segurança, a rotina da visita, a medição, o diagnóstico e o plano escrito. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje. Conteúdo educacional: não habilita profissionalmente, e toda quantidade de produto é a do rótulo.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Piscineiro na Prática</span></nav>
   <div class="cap-faixa">${piAnuncio('curso')}</div>
@@ -16128,7 +16128,7 @@ ${piArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
 <div class="cap">
   <section class="cap-hub-hero">
     <h1>Paisagismo na Prática <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Jardins, acessos, áreas de lazer e hospedagem em chácaras do Cerrado</span></h1>
-    <p>Da coleção <strong>Viver de Chácara</strong>. São ${paTotal} artigos, um para cada aula do curso: a leitura do lugar, o briefing e o croqui, a escolha das plantas, o solo, a implantação na ordem certa, a manutenção e as contas. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje. Conteúdo educacional: não habilita profissionalmente; adubo, calcário e defensivo seguem a análise de solo e o rótulo, e a referência é o Cerrado.</p>
+    <p>Da coleção <strong>Viver de Chácara</strong>. São ${paNoAr} artigos no ar, de ${paTotal} previstos, um para cada aula do curso: a leitura do lugar, o briefing e o croqui, a escolha das plantas, o solo, a implantação na ordem certa, a manutenção e as contas. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje. Conteúdo educacional: não habilita profissionalmente; adubo, calcário e defensivo seguem a análise de solo e o rótulo, e a referência é o Cerrado.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Paisagismo na Prática</span></nav>
   <div class="cap-faixa">${paAnuncio('curso')}</div>
@@ -16473,7 +16473,7 @@ ${paArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
 <div class="cap">
   <section class="cap-hub-hero">
     <h1>Pedreiro Completo na Prática <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Alvenaria, revestimentos, áreas externas e pequenos reparos</span></h1>
-    <p>Da coleção <strong>Viver de Chácara</strong>. São ${peTotal} artigos, um para cada aula do curso: a ordem de uma obra pequena, a medida e a leitura da planta, a parede, o revestimento, o contrapiso e o piso, os reparos, o orçamento e o aceite, sempre na reforma de um depósito de chácara. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje. Conteúdo educacional: não habilita profissionalmente; estrutura, elétrica, hidráulica, altura e demolição ficam com profissional habilitado, e nesses pontos o curso mostra o que pedir e o que conferir.</p>
+    <p>Da coleção <strong>Viver de Chácara</strong>. São ${peNoAr} artigos no ar, de ${peTotal} previstos, um para cada aula do curso: a ordem de uma obra pequena, a medida e a leitura da planta, a parede, o revestimento, o contrapiso e o piso, os reparos, o orçamento e o aceite, sempre na reforma de um depósito de chácara. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje. Conteúdo educacional: não habilita profissionalmente; estrutura, elétrica, hidráulica, altura e demolição ficam com profissional habilitado, e nesses pontos o curso mostra o que pedir e o que conferir.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Pedreiro Completo na Prática</span></nav>
   <div class="cap-faixa">${peAnuncio('curso')}</div>
@@ -16847,7 +16847,7 @@ ${peArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
 <div class="cap">
   <section class="cap-hub-hero">
     <h1>Construção com Contêineres na Prática <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Planejamento, contratação e fiscalização de casas, studios e pequenas villas</span></h1>
-    <p>Da coleção <strong>Viver de Chácara</strong>. São ${ctTotal} artigos, um para cada aula do curso: o uso e o programa da unidade, a consulta ao órgão de licenciamento do município, a equipe e os documentos, o ponto e o acesso da carga, a vistoria e a compra da caixa, o orçamento e o contrato, e depois cada etapa da obra, da preparação do terreno à entrega, sempre em uma mesma obra de exemplo: um studio para duas pessoas em uma chácara. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje. Conteúdo educacional: é um guia de decisão, de contratação e de fiscalização, não é formação profissional nem substitui projeto. Fundação, apoios, cortes, reforços, içamento, instalações e cobertura ficam com projeto e responsável técnico, e nesses pontos o curso mostra o que pedir e o que conferir. O contêiner usado passa por um processo de higienização profissional, contratado e com comprovante, antes de qualquer outro serviço.</p>
+    <p>Da coleção <strong>Viver de Chácara</strong>. São ${ctNoAr} artigos no ar, de ${ctTotal} previstos, um para cada aula do curso: o uso e o programa da unidade, a consulta ao órgão de licenciamento do município, a equipe e os documentos, o ponto e o acesso da carga, a vistoria e a compra da caixa, o orçamento e o contrato, e depois cada etapa da obra, da preparação do terreno à entrega, sempre em uma mesma obra de exemplo: um studio para duas pessoas em uma chácara. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje. Conteúdo educacional: é um guia de decisão, de contratação e de fiscalização, não é formação profissional nem substitui projeto. Fundação, apoios, cortes, reforços, içamento, instalações e cobertura ficam com projeto e responsável técnico, e nesses pontos o curso mostra o que pedir e o que conferir. O contêiner usado passa por um processo de higienização profissional, contratado e com comprovante, antes de qualquer outro serviço.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Construção com Contêineres na Prática</span></nav>
   <div class="cap-faixa">${ctAnuncio('curso')}</div>
@@ -17233,7 +17233,7 @@ ${ctArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
 <div class="cap">
   <section class="cap-hub-hero">
     <h1>Decoração de Interiores na Prática <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Como decorar a casa, o chalé ou o estúdio da chácara que recebe hóspedes</span></h1>
-    <p>Da coleção <strong>Viver de Chácara</strong>. São ${dcTotal} artigos, um para cada aula do curso: o que muda quando se decora para hóspedes, os lugares de dormir, a segurança e os limites de quem decora, proporção, escala e ponto focal, o estilo, a medição e o inventário, o quarto em planta, a paleta, os materiais e os tecidos, a suíte, a sala-quarto, o banheiro, a cozinha, a iluminação em camadas, as cortinas e os tapetes, o enxoval, o pátio com plantas, a compra por etapas, a montagem, a fotografia e a conservação, sempre em um mesmo exemplo: um núcleo de hospedagem com dois quartos gêmeos, cozinha comum e pátio com piscina. Cada artigo abre com resumo, uma imagem, índice e perguntas frequentes e fecha com o que aplicar hoje; o bloco "Decorar na prática" mostra a decisão no ambiente. As fotos de proposta são imagens conceituais geradas por IA, e as de antes mostram o ambiente como estava. Conteúdo educacional: não é projeto de arquitetura nem de interiores. Quem decora mede, escolhe e arruma o que é solto; fixação em parede, elétrica, hidráulica, gás e marcenaria fixa ficam com contratado ou profissional, e nesses pontos o curso mostra o que pedir e o que conferir.</p>
+    <p>Da coleção <strong>Viver de Chácara</strong>. São ${dcNoAr} artigos no ar, de ${dcTotal} previstos, um para cada aula do curso: o que muda quando se decora para hóspedes, os lugares de dormir, a segurança e os limites de quem decora, proporção, escala e ponto focal, o estilo, a medição e o inventário, o quarto em planta, a paleta, os materiais e os tecidos, a suíte, a sala-quarto, o banheiro, a cozinha, a iluminação em camadas, as cortinas e os tapetes, o enxoval, o pátio com plantas, a compra por etapas, a montagem, a fotografia e a conservação, sempre em um mesmo exemplo: um núcleo de hospedagem com dois quartos gêmeos, cozinha comum e pátio com piscina. Cada artigo abre com resumo, uma imagem, índice e perguntas frequentes e fecha com o que aplicar hoje; o bloco "Decorar na prática" mostra a decisão no ambiente. As fotos de proposta são imagens conceituais geradas por IA, e as de antes mostram o ambiente como estava. Conteúdo educacional: não é projeto de arquitetura nem de interiores. Quem decora mede, escolhe e arruma o que é solto; fixação em parede, elétrica, hidráulica, gás e marcenaria fixa ficam com contratado ou profissional, e nesses pontos o curso mostra o que pedir e o que conferir.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Decoração de Interiores na Prática</span></nav>
   <div class="cap-faixa">${dcAnuncio('curso')}</div>
@@ -17613,7 +17613,7 @@ ${dcArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
 <div class="cap">
   <section class="cap-hub-hero">
     <h1>Horta na Prática <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Ervas em manilhas, folhas e legumes em canteiros: a horta sem agrotóxico da chácara que recebe hóspedes</span></h1>
-    <p>Da coleção <strong>Viver de Chácara</strong>. São ${htTotal} artigos, um para cada aula do curso: para quem se planta, a segurança e o alimento limpo, sol, solo e água, o ano no Cerrado, as ferramentas, a manilha, a semente e a muda, o lugar e a amostra de solo, o desenho e a quantidade, o calendário, o composto, os canteiros, o plantio das ervas, a visita, a colheita, o hóspede na horta, a prevenção sem agrotóxico, a casa vazia, o diagnóstico, o excedente, o que consultar antes de vender e o projeto da horta, sempre em um mesmo exemplo: a área de hóspedes da Chácara-Modelo. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje. Conteúdo educacional: não é recomendação agronômica nem orientação nutricional, sanitária, contábil ou jurídica. Corretivo e adubo seguem a análise do solo e o agrônomo, e o que é pesado, enterrado, elétrico ou de ponto de água fica com contratado ou profissional.</p>
+    <p>Da coleção <strong>Viver de Chácara</strong>. São ${htNoAr} artigos no ar, de ${htTotal} previstos, um para cada aula do curso: para quem se planta, a segurança e o alimento limpo, sol, solo e água, o ano no Cerrado, as ferramentas, a manilha, a semente e a muda, o lugar e a amostra de solo, o desenho e a quantidade, o calendário, o composto, os canteiros, o plantio das ervas, a visita, a colheita, o hóspede na horta, a prevenção sem agrotóxico, a casa vazia, o diagnóstico, o excedente, o que consultar antes de vender e o projeto da horta, sempre em um mesmo exemplo: a área de hóspedes da Chácara-Modelo. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje. Conteúdo educacional: não é recomendação agronômica nem orientação nutricional, sanitária, contábil ou jurídica. Corretivo e adubo seguem a análise do solo e o agrônomo, e o que é pesado, enterrado, elétrico ou de ponto de água fica com contratado ou profissional.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Horta na Prática</span></nav>
   <div class="cap-faixa">${htAnuncio('livro')}${htAnuncio('curso')}</div>
@@ -17987,7 +17987,7 @@ ${htArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
 <div class="cap">
   <section class="cap-hub-hero">
     <h1>Pintura na Prática <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Preparar, pintar e conservar paredes, portas, janelas e grades da chácara, com os pés no chão</span></h1>
-    <p>Da coleção <strong>Viver de Chácara</strong>. São ${pnTotal} artigos, um para cada aula do curso: para que se pinta, a regra do chão e quando parar, a tinta antiga com chumbo e o amianto, ventilação e descarte, a superfície e a umidade, ferramentas e embalagem, a conferência da parede, as medidas, o calendário, o plano, o preparo de parede, madeira e metal, a aplicação, o teto, a fachada térrea, portas, janelas e grades, a limpeza e a sobra, os defeitos, a conservação, a contratação e o projeto integrador, sempre em um mesmo exemplo: o depósito da Chácara-Modelo. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje. Conteúdo educacional: não é formação de pintor, nem laudo ou parecer técnico, jurídico ou contábil. O serviço de quem lê é só do chão; tinta antiga de história desconhecida, que pode ter chumbo, não se lixa, não se raspa e não se aquece; material que possa ter amianto não se toca; e fio ao alcance manda parar.</p>
+    <p>Da coleção <strong>Viver de Chácara</strong>. São ${pnNoAr} artigos no ar, de ${pnTotal} previstos, um para cada aula do curso: para que se pinta, a regra do chão e quando parar, a tinta antiga com chumbo e o amianto, ventilação e descarte, a superfície e a umidade, ferramentas e embalagem, a conferência da parede, as medidas, o calendário, o plano, o preparo de parede, madeira e metal, a aplicação, o teto, a fachada térrea, portas, janelas e grades, a limpeza e a sobra, os defeitos, a conservação, a contratação e o projeto integrador, sempre em um mesmo exemplo: o depósito da Chácara-Modelo. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje. Conteúdo educacional: não é formação de pintor, nem laudo ou parecer técnico, jurídico ou contábil. O serviço de quem lê é só do chão; tinta antiga de história desconhecida, que pode ter chumbo, não se lixa, não se raspa e não se aquece; material que possa ter amianto não se toca; e fio ao alcance manda parar.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Pintura na Prática</span></nav>
   <div class="cap-faixa">${pnAnuncio('livro')}${pnAnuncio('curso')}</div>
@@ -18397,7 +18397,7 @@ ${pnArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
 <div class="cap">
   <section class="cap-hub-hero">
     <h1>Eletricista na Prática <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Entender, inspecionar e contratar bem a elétrica da chácara</span></h1>
-    <p>Da coleção <strong>Viver de Chácara</strong>. São ${elTotal} artigos: o caminho da energia, o que fazer numa emergência, os sinais de perigo e quando parar, os nomes que ajudam a conversar, as proteções, os materiais e os papéis, a inspeção sem abrir, o mapa elétrico, o que cobrar antes de alguém mexer, como pedir e conferir os serviços comuns, o quadro visto por fora, a área molhada, o que está fora de casa, a manutenção, a contratação e o projeto integrador, com a Chácara-Modelo como exemplo. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <p>Da coleção <strong>Viver de Chácara</strong>. São ${elNoAr} artigos no ar, de ${elTotal} previstos: o caminho da energia, o que fazer numa emergência, os sinais de perigo e quando parar, os nomes que ajudam a conversar, as proteções, os materiais e os papéis, a inspeção sem abrir, o mapa elétrico, o que cobrar antes de alguém mexer, como pedir e conferir os serviços comuns, o quadro visto por fora, a área molhada, o que está fora de casa, a manutenção, a contratação e o projeto integrador, com a Chácara-Modelo como exemplo. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
     <p><strong>Esta série não ensina a instalar, consertar nem trocar nada: serviço elétrico é do eletricista.</strong> Não forma eletricista, não dá habilitação nem autorização, não é projeto elétrico e não substitui o eletricista habilitado, o engenheiro eletricista nem a distribuidora.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Eletricista na Prática</span></nav>
@@ -18795,7 +18795,7 @@ ${elArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
 <div class="cap">
   <section class="cap-hub-hero">
     <h1>Serralheria e Solda na Prática <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Entender, inspecionar, planejar e contratar o metal da chácara</span></h1>
-    <p>Da coleção <strong>Viver de Chácara</strong>. São ${slTotal} artigos: o metal visto peça por peça, o que é seu e o que se contrata, quando parar, os riscos da solda, material, uniões e ferramentas pelo nome, portões, grades, corrimãos e suportes olhados sem mover, o caderno do metal, o desenho no papel, o que decidir e conferir antes de qualquer serviço, o que exigir do soldador, ferrugem, calendário de conservação, contratação, recebimento e o projeto integrador, com a Chácara-Modelo como exemplo. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <p>Da coleção <strong>Viver de Chácara</strong>. São ${slNoAr} artigos no ar, de ${slTotal} previstos: o metal visto peça por peça, o que é seu e o que se contrata, quando parar, os riscos da solda, material, uniões e ferramentas pelo nome, portões, grades, corrimãos e suportes olhados sem mover, o caderno do metal, o desenho no papel, o que decidir e conferir antes de qualquer serviço, o que exigir do soldador, ferrugem, calendário de conservação, contratação, recebimento e o projeto integrador, com a Chácara-Modelo como exemplo. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
     <p><strong>Esta série não ensina a soldar nem a usar ferramenta ou máquina.</strong> Não forma nem habilita serralheiro ou soldador, não é projeto e não substitui o serralheiro, o soldador, o engenheiro nem o eletricista.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Serralheria e Solda na Prática</span></nav>
@@ -19189,7 +19189,7 @@ ${slArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
 <div class="cap">
   <section class="cap-hub-hero">
     <h1>Marcenaria na Prática <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Entender a madeira da chácara, reconhecer riscos, planejar no papel, contratar e receber</span></h1>
-    <p>Da coleção <strong>Viver de Chácara</strong>. São ${mrTotal} artigos: a madeira peça por peça, quando parar, maciça e chapas, origem e madeira tratada, cupim e umidade, ferramentas e máquinas pelo nome, ferragens e colas, o caderno da madeira, o desenho e a lista de corte, o que não se fura nem se lixa, o que ler no acabamento, uma estante que fica no papel, o que é de carpinteiro, conservação, encomenda, recebimento e o projeto integrador, com a Chácara-Modelo como exemplo. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <p>Da coleção <strong>Viver de Chácara</strong>. São ${mrNoAr} artigos no ar, de ${mrTotal} previstos: a madeira peça por peça, quando parar, maciça e chapas, origem e madeira tratada, cupim e umidade, ferramentas e máquinas pelo nome, ferragens e colas, o caderno da madeira, o desenho e a lista de corte, o que não se fura nem se lixa, o que ler no acabamento, uma estante que fica no papel, o que é de carpinteiro, conservação, encomenda, recebimento e o projeto integrador, com a Chácara-Modelo como exemplo. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
     <p><strong>Esta série não ensina a usar ferramenta nem máquina.</strong> Não forma nem habilita marceneiro ou carpinteiro, não é projeto e não substitui o marceneiro, o carpinteiro nem o engenheiro.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Marcenaria na Prática</span></nav>
@@ -19588,7 +19588,7 @@ ${mrArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
 <div class="cap">
   <section class="cap-hub-hero">
     <h1>Bombeiro Hidráulico na Prática <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Entender as águas da chácara, observar do chão, anotar e contratar</span></h1>
-    <p>Da coleção <strong>Viver de Chácara</strong>. São ${bhTotal} artigos: as águas da chácara, o que é seu e o que se contrata, quando parar, a água que se bebe, pressão e vazão em linguagem simples, esgoto e chuva, as peças pelo nome, os registros, o mapa das águas, as duas redes (concessionária e poço), a caixa-d'água vista do chão, testes e diagnóstico sem quebrar nada, as condições antes de qualquer reparo, fossa, calha, água quente, bombas, o plano para quando faltar água, calendário de manutenção, contratação, recebimento e o projeto integrador, com a Chácara-Modelo como exemplo. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
+    <p>Da coleção <strong>Viver de Chácara</strong>. São ${bhNoAr} artigos no ar, de ${bhTotal} previstos: as águas da chácara, o que é seu e o que se contrata, quando parar, a água que se bebe, pressão e vazão em linguagem simples, esgoto e chuva, as peças pelo nome, os registros, o mapa das águas, as duas redes (concessionária e poço), a caixa-d'água vista do chão, testes e diagnóstico sem quebrar nada, as condições antes de qualquer reparo, fossa, calha, água quente, bombas, o plano para quando faltar água, calendário de manutenção, contratação, recebimento e o projeto integrador, com a Chácara-Modelo como exemplo. Cada artigo abre com resumo, índice e perguntas frequentes e fecha com o que aplicar hoje.</p>
     <p><strong>Esta série não traz passo de reparo hidráulico nem de gás.</strong> Não forma bombeiro hidráulico nem encanador, não dá autorização para executar serviço, não é projeto e não substitui o bombeiro hidráulico, o engenheiro, o eletricista nem a concessionária.</p>
   </section>
   <nav class="cap-trilha cap-trilha-hub" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <span>Bombeiro Hidráulico na Prática</span></nav>
