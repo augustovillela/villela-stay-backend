@@ -53,6 +53,10 @@ ${CORES.map((c, i) => `.mus-k${i}{--c:${c}}`).join('\n')}
 .mus-card{border-top:4px solid var(--c);background:#fff}
 .mus-card .n{color:var(--c);font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:13px}
 .mus-card:hover{box-shadow:0 8px 22px rgba(15,26,43,.12)}
+.cap-faixa.mus-tres{flex-wrap:nowrap}
+.cap-faixa.mus-tres .cap-ad{flex:1 1 0;min-width:0;flex-direction:column;align-items:flex-start;gap:8px}
+.cap-faixa.mus-tres .cap-ad-btn{white-space:normal}
+@media (max-width:760px){.cap-faixa.mus-tres{flex-wrap:wrap}.cap-faixa.mus-tres .cap-ad{flex:1 1 100%}}
 .mus-tit{color:var(--c);border-bottom:3px solid var(--c);padding-bottom:6px;margin-top:40px}
 .mus-sumario summary{background:linear-gradient(90deg,#c8623c,#6d28d9,#0f766e);color:#fff;padding:10px 16px;border-radius:12px;cursor:pointer;font-weight:700;list-style:none}
 .mus-sumario summary::-webkit-details-marker{display:none}
@@ -163,15 +167,14 @@ function anuncioCurso(s, min, total) {
           <span class="cap-ad-btn">Ver o curso →</span></a>`;
 }
 
-function anuncioMusique() {
-  return `<a class="cap-ad cap-ad-musique" href="${MUSIQUE}/music?${UTM}" target="_blank" rel="noopener">
+function anuncioMusique(min) {
+  return `<a class="cap-ad cap-ad-musique${min ? ' cap-ad-min' : ''}" href="${MUSIQUE}/music?${UTM}" target="_blank" rel="noopener">
           <span class="cap-ad-icone">🎵</span>
-          <span class="cap-ad-txt"><strong>Musique: academia musical e sala de prática</strong><span>Trilhas de exercícios, livros e cifras, além de ferramentas gratuitas (afinador, metrônomo e gerador de tons), para violão, guitarra, bateria, piano e outros instrumentos.</span></span>
+          <span class="cap-ad-txt"><strong>Musique: academia musical e sala de prática</strong><span>Trilhas de exercícios, livros, cifras e ferramentas gratuitas, para violão, guitarra, bateria, piano e outros instrumentos.</span></span>
           <span class="cap-ad-btn">Conhecer o Musique →</span></a>`;
 }
 
-const faixaTopo = (s, total) => `<div class="cap-faixa">${anuncioLivro(s, true)}${anuncioCurso(s, true, total)}</div>`;
-const faixaFim = () => `<div class="cap-faixa">${anuncioMusique()}</div>`;
+const faixaAnuncios = (s, total) => `<div class="cap-faixa mus-tres">${anuncioLivro(s, true)}${anuncioCurso(s, true, total)}${anuncioMusique(true)}</div>`;
 
 // Card de capítulo, no mesmo formato dos cards de Conexões de Sucesso, com a cor da parte.
 const cardCapitulo = a => `<a class="cap-card mus-card mus-k${a.k}" href="${a.caminho}">
@@ -200,8 +203,8 @@ function gerarBlogMusique({ layout, img, serieImagem, SITE_URL, ORG_ID, outDir, 
   }
   // @import precisa vir no topo da folha: tira do desenho de Conexões e põe na frente.
   const artigo = fs.readFileSync(origemArtigo, 'utf8');
-  const imports = (artigo.match(/^@import[^;]+;/gm) || []).join('\n');
-  const artigoSemImport = artigo.replace(/^@import[^;]+;/gm, '');
+  const imports = (artigo.match(/^@import url\([^)]*\);/gm) || []).join('\n');
+  const artigoSemImport = artigo.replace(/^@import url\([^)]*\);/gm, '');
   fs.writeFileSync(path.join(outDir, 'musique-blog.css'), [
     imports,
     escoparCss(fs.readFileSync(origemLivro, 'utf8')), // CSS do livro, só dentro de .mus-corpo
@@ -274,13 +277,13 @@ function gerarBlogMusique({ layout, img, serieImagem, SITE_URL, ORG_ID, outDir, 
     ${a.meta.subtitulo ? `<p class="sub">${a.meta.subtitulo}</p>` : ''}
     <div class="meta">${a.meta.meta || ''}</div>
   </div></header>
-  ${faixaTopo(s, total)}
+  ${faixaAnuncios(s, total)}
   <section class="cap-publico">
     ${resumo}
     ${indice}
   </section>
   <div class="cap-corpo mus-corpo">${a.corpoHtml}</div>
-  ${faixaFim()}
+  ${faixaAnuncios(s, total)}
   ${irmaos}
   ${sumario(partes, a)}
   <p class="cap-aviso">Texto gratuito do livro <strong>${esc(s.livro)}</strong>, de Augusto Villela. Conteúdo educacional: não habilita profissionalmente.</p>
@@ -314,9 +317,9 @@ function gerarBlogMusique({ layout, img, serieImagem, SITE_URL, ORG_ID, outDir, 
   <section class="cap-hub-hero"><h1>${esc(s.livro)} <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Blog gratuito</span></h1>
     <p>${total} capítulos do livro, de graça, na ordem do livro. Os textos são os mesmos do livro. Para estudar com exercícios guiados, há o curso na Villela Academy; para as ferramentas e os outros instrumentos, o Musique.</p>
   </section>
-  ${faixaTopo(s, total)}
+  ${faixaAnuncios(s, total)}
   ${partes.map(p => `<h2 class="cap-secao-tit mus-tit mus-k${p.k}">${esc(p.nome)}</h2><div class="cap-grade">${p.caps.map(cardCapitulo).join('')}</div>`).join('')}
-  ${faixaFim()}
+  ${faixaAnuncios(s, total)}
 </div>`;
     const hubLd = [{
       '@context': 'https://schema.org', '@type': 'Blog', '@id': `${SITE_URL}/${slug}/#serie`,
