@@ -101,7 +101,7 @@ function montar(app, injected = {}) {
   // ADR-0009 (revisão da Q2) e ADR-0010 em docs/music/DECISIONS.
   require('./cifras').montar(app, { requireUsuario: sessaoDoModulo.requireUsuario, requireAuth, requireAdmin,
     buscarContaPorEmail, buscarContaPorId });
-  // ASSINATURA (28/09/2026): R$ 250,00/mês no Mercado Pago; dá cortesia dos
+  // ASSINATURA (28/09/2026; planos a partir de R$ 39,00/mês, ADR-0014, no Mercado Pago); dá cortesia dos
   // cursos de música da Academia pelo mesmo e-mail enquanto estiver ativa.
   const assinatura = require('./assinatura');
   const cobranca = assinatura.configurar({ mpFetch, cortesia: academiaVillela.cortesia, avisar: alertaAugusto,
