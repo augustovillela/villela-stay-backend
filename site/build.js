@@ -15873,7 +15873,7 @@ ${piArtigos.map(a => `- [Aula ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho})
   // O selo por aula continua fora (o hub não precisa dele quando todas estão no ar).
   // Blog Musique gratuito: textos abertos do livro, uma série por instrumento (só PT).
   if (LANG === 'pt') {
-    const mu = musique.gerarBlogMusique({ layout, img, serieImagem, SITE_URL, ORG_ID, outDir: od, contentDir: path.join(__dirname, 'content') });
+    const mu = musique.gerarBlogMusique({ layout, img, serieImagem, SITE_URL, ORG_ID, outDir: od, contentDir: path.join(__dirname, 'content'), capCss: CAP_CSS_EXTRA, capHoje: capHojeISO });
     MU_PATHS = mu.paths; MU_LLMS = mu.llms; MU_CARDS = mu.cards;
   }
   const PA_DIR = path.join(__dirname, 'content', 'vdc-paisagismo');

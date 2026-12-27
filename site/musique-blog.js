@@ -1,13 +1,14 @@
 // Blog Musique: séries GRATUITAS de Augusto Villela (textos abertos).
 //
-// Diferente das séries de curso (camada pública + camada protegida "Para aplicar hoje"),
-// aqui o texto do capítulo é público. Decisão do Augusto: o blog tem os textos gratuitos;
-// a versão completa (livro, videoaulas, ferramentas de música e os outros instrumentos)
-// fica no Musique.
+// Mesmo desenho das séries de Conexões de Sucesso (hub com faixa de anúncios e cards por parte;
+// capítulo com resumo, "Neste capítulo", corpo, faixa de anúncios, navegação e sumário), mas sem a
+// camada protegida: o texto do capítulo é público. Decisão do Augusto: o blog tem os textos de graça;
+// o livro (Livraria), o curso (Villela Academy) e o Musique são as propagandas de cada página.
 //
 // Entrada: content/musique-<instrumento>/NN-*.html (META + corpo HTML), gerados por
 // dados/music/colecao/gerar_blog_musica.py e copiados por exportar_site.py --gratuito.
-// O estilo do livro vem de content/musique-blog/estilo-livro.css (o mesmo do PDF), escopado aqui.
+// Estilo: content/musique-blog/artigo.css (o desenho de Conexões de Sucesso) + o CSS do livro
+// (content/musique-blog/estilo-livro.css), este último escopado em .mus-corpo.
 //
 // Saída para o build.js (chamada dentro do laço de idiomas, só em PT):
 //   paths  -> rotas do sitemap
@@ -20,52 +21,51 @@ const fs = require('fs');
 const path = require('path');
 
 const MUSIQUE = 'https://musique.villelastay.com.br';
+const LIVRARIA = 'https://livros.villelastay.com.br/livros';
+const ACADEMIA = 'https://academia.villelastay.com.br/academy/cursos';
+const UTM = 'utm_source=villelastay&utm_medium=blog-musica';
 
-// Ordem do hub = ordem pedida pelo Augusto. `curso` é a página do curso no Musique.
+// Ordem do hub = ordem pedida pelo Augusto. Os slugs e títulos são os das páginas no ar
+// (Livraria e Villela Academy, conferidos em 27/12/2026).
 const SERIES = [
-  { instr: 'teoria', nome: 'Teoria musical', livro: 'Teoria Musical do Zero ao Avançado', curso: '/music/curso/teoria' },
-  { instr: 'violao', nome: 'Violão', livro: 'Violão do Zero ao Avançado', curso: '/music/curso-violao' },
-  { instr: 'guitarra', nome: 'Guitarra', livro: 'Guitarra do Zero ao Avançado', curso: '/music/curso/guitarra' },
-  { instr: 'bateria', nome: 'Bateria', livro: 'Bateria do Zero ao Avançado', curso: '/music/curso/bateria' },
-  { instr: 'piano', nome: 'Piano', livro: 'Piano do Zero ao Avançado', curso: '/music/curso/piano' },
-  { instr: 'contrabaixo', nome: 'Contrabaixo', livro: 'Contrabaixo do Zero ao Avançado', curso: '/music/curso/contrabaixo' },
-  { instr: 'cavaquinho', nome: 'Cavaquinho', livro: 'Cavaquinho do Zero ao Avançado', curso: '/music/curso/cavaquinho' },
-  { instr: 'ukulele', nome: 'Ukulele', livro: 'Ukulele: do Zero ao Avançado', curso: '/music/curso/ukulele' },
-  { instr: 'bandolim', nome: 'Bandolim', livro: 'Bandolim do Zero ao Avançado', curso: '/music/curso/bandolim' },
+  { instr: 'teoria', nome: 'Teoria musical', livro: 'Teoria Musical: do Zero ao Avançado', livroSlug: 'teoria-musical-do-zero-ao-avancado', academiaSlug: 'teoria-musical-do-zero-ao-avancado' },
+  { instr: 'violao', nome: 'Violão', livro: 'Violão: do Zero ao Avançado', livroSlug: 'violao-do-zero-ao-avancado', academiaSlug: 'violao-do-zero-ao-avancado' },
+  { instr: 'guitarra', nome: 'Guitarra', livro: 'Guitarra: do Zero ao Avançado', livroSlug: 'guitarra-do-zero-ao-avancado', academiaSlug: 'guitarra-do-zero-ao-avancado' },
+  { instr: 'bateria', nome: 'Bateria', livro: 'Bateria: do Zero ao Avançado', livroSlug: 'bateria-do-zero-ao-avancado', academiaSlug: 'bateria-do-zero-ao-avancado' },
+  { instr: 'piano', nome: 'Piano', livro: 'Piano: do Zero ao Avançado', livroSlug: 'piano-do-zero-ao-avancado', academiaSlug: 'piano-do-zero-ao-avancado' },
+  { instr: 'contrabaixo', nome: 'Contrabaixo', livro: 'Contrabaixo Elétrico: do Zero ao Avançado', livroSlug: 'contrabaixo-eletrico', academiaSlug: 'contrabaixo-eletrico-do-zero-ao-avancado' },
+  { instr: 'cavaquinho', nome: 'Cavaquinho', livro: 'Cavaquinho: do Zero ao Avançado', livroSlug: 'cavaquinho-do-zero-ao-avancado', academiaSlug: 'cavaquinho-do-zero-ao-avancado' },
+  { instr: 'ukulele', nome: 'Ukulele', livro: 'Ukulele: do Zero ao Avançado', livroSlug: 'ukulele-do-zero-ao-avancado', academiaSlug: 'ukulele-do-zero-ao-avancado' },
+  { instr: 'bandolim', nome: 'Bandolim', livro: 'Bandolim Brasileiro: do Zero ao Avançado', livroSlug: 'bandolim-brasileiro-do-zero-ao-avancado', academiaSlug: 'bandolim-brasileiro-do-zero-ao-avancado' },
 ];
 
-// Estilo próprio das páginas (o do livro entra escopado em .mus-corpo, em cima disto).
-const CSS_BLOG = `
-.mus{max-width:780px;margin:0 auto;padding:24px 18px 56px;color:#1d2433;font-family:Inter,system-ui,sans-serif;line-height:1.6}
-.mus-trilha{font-size:.9rem;color:#5b6474;margin-bottom:10px}
-.mus-trilha a{color:#1B2A4A}
-.mus h1{font-size:2rem;line-height:1.2;color:#1B2A4A;margin:.2em 0 .3em}
-.mus-sub{font-size:1.1rem;color:#3d4556;margin:0 0 .6em}
-.mus-info{font-size:.9rem;color:#5b6474;display:flex;flex-wrap:wrap;gap:4px 16px;margin:0}
-.mus-resumo,.mus-indice,.mus-cta{background:#f4f6fa;border-left:4px solid #1B2A4A;border-radius:6px;padding:14px 18px;margin:22px 0}
-.mus-resumo h2,.mus-indice h2,.mus-cta h2{font-size:1.05rem;margin:0 0 8px;color:#1B2A4A}
-.mus-resumo ul,.mus-resumo ol{margin:0;padding-left:20px}
-.mus-indice ol{margin:0;padding-left:20px;columns:2}
-.mus-indice a{color:#1B2A4A}
-.mus-cta p{margin:0 0 10px}
-.mus-btn{display:inline-block;background:#1B2A4A;color:#fff;padding:10px 16px;border-radius:6px;text-decoration:none;font-weight:600}
-.mus-corpo{margin-top:24px;text-align:left}
-.mus-corpo h2{color:#1B2A4A;font-family:Inter,system-ui,sans-serif;font-size:1.4rem;margin:1.8em 0 .5em;scroll-margin-top:90px}
-.mus-corpo svg{max-width:100%;height:auto}
-.mus-irmaos{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin:32px 0 20px}
-.mus-irmao{border:1px solid #d7dde8;border-radius:8px;padding:12px;text-decoration:none;color:#1B2A4A;display:flex;flex-direction:column;gap:2px}
-.mus-irmao .rot{font-size:.8rem;color:#5b6474}
-.mus-irmao .tit{font-weight:600;font-size:.95rem}
-.mus-rodape{font-size:.85rem;color:#5b6474;border-top:1px solid #e3e7ef;padding-top:14px}
-.mus-lista{margin:26px 0}
-.mus-lista h2{font-size:1.2rem;color:#1B2A4A;margin:0 0 8px}
-.mus-lista ol{list-style:none;margin:0;padding:0}
-.mus-lista li{border-bottom:1px solid #eef1f6;padding:10px 0}
-.mus-lista li a{color:#1d2433;text-decoration:none;font-weight:600}
-.mus-lista .num{color:#1B2A4A;margin-right:6px}
-.mus-lista .min{font-size:.85rem;color:#5b6474;margin-left:8px}
-.mus-lista li p{margin:4px 0 0;font-size:.95rem;color:#3d4556}
-@media (max-width:600px){.mus-irmaos{grid-template-columns:1fr}.mus-indice ol{columns:1}.mus h1{font-size:1.6rem}}
+// Cores das partes do livro (cada parte ganha uma; repete se houver mais partes que cores).
+const CORES = ['#c8623c', '#1f5f6b', '#b7791f', '#6d28d9', '#0f766e', '#be185d'];
+
+// Estilo próprio, por cima do desenho de Conexões: anúncios, cores por parte, sumário colorido.
+const CSS_MUSIQUE = `
+.cap-ad-livro{background:linear-gradient(135deg,#0f1a2b,#1f3b5c)}
+.cap-ad-curso{background:linear-gradient(135deg,#1f5f6b,#0f766e)}
+.cap-ad-musique{background:linear-gradient(135deg,#4c1d95,#7c3aed)}
+${CORES.map((c, i) => `.mus-k${i}{--c:${c}}`).join('\n')}
+.cap-indice a{color:inherit;text-decoration:none}
+.cap-indice a:hover{text-decoration:underline}
+.mus-card{border-top:4px solid var(--c);background:#fff}
+.mus-card .n{color:var(--c);font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:13px}
+.mus-card:hover{box-shadow:0 8px 22px rgba(15,26,43,.12)}
+.mus-tit{color:var(--c);border-bottom:3px solid var(--c);padding-bottom:6px;margin-top:40px}
+.mus-sumario summary{background:linear-gradient(90deg,#c8623c,#6d28d9,#0f766e);color:#fff;padding:10px 16px;border-radius:12px;cursor:pointer;font-weight:700;list-style:none}
+.mus-sumario summary::-webkit-details-marker{display:none}
+.mus-sumario-parte{margin:14px 0 0;padding:10px 14px;border-left:5px solid var(--c);background:#fff;border-radius:10px}
+.mus-sumario-parte h3{margin:0 0 6px;font:700 16px/1.3 Fredoka,Inter,sans-serif;color:var(--c)}
+.mus-sumario li b{display:inline-block;min-width:30px;text-align:center;border-radius:999px;background:var(--c);color:#fff;font-size:13px;padding:1px 6px;margin-right:6px}
+.mus-sumario li.aqui a{font-weight:700}
+.mus-sumario li.aqui b{box-shadow:0 0 0 3px rgba(15,26,43,.25)}
+.cap-sumario-lista{list-style:none;margin:0;padding:0}
+.cap-sumario-lista li{padding:4px 0}
+.cap-sumario-lista a{color:#1c1a17;text-decoration:none}
+.cap-sumario-lista a:hover{text-decoration:underline}
+@media (min-width:700px){.mus-sumario-lista{columns:2}}
 `;
 
 const ENTS = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ldquo: '\u201c', rdquo: '\u201d', lsquo: '\u2018', rsquo: '\u2019', mdash: '\u2014', ndash: '\u2013', hellip: '\u2026' };
@@ -104,7 +104,7 @@ function lerCapitulos(dir, instr) {
     });
 }
 
-// Coloca id em cada <h2> (âncora do "Neste capítulo") e devolve a lista de seções.
+// Coloca id em cada <h2> (âncora do "Neste capítulo" e do sumário) e devolve a lista de seções.
 function comIdsNasSecoes(corpo) {
   const secoes = [];
   const html = corpo.replace(/<h2(\s[^>]*)?>([\s\S]*?)<\/h2>/g, (m, attrs, inner) => {
@@ -148,20 +148,67 @@ function escoparCss(css) {
   });
 }
 
-function ctaCurso(s) {
-  return `<aside class="mus-cta"><h2>A versão completa está no Musique</h2>
-    <p>Este texto é gratuito. O curso completo, no Musique, reúne o livro, as videoaulas, as ferramentas de música e os outros instrumentos.</p>
-    <a class="mus-btn" href="${MUSIQUE}${s.curso}">Conhecer o curso de ${esc(s.nome)} no Musique</a>
-  </aside>`;
+// Anúncios: o mesmo formato (cap-ad) das séries de Conexões de Sucesso.
+function anuncioLivro(s, min) {
+  return `<a class="cap-ad cap-ad-livro${min ? ' cap-ad-min' : ''}" href="${LIVRARIA}/${s.livroSlug}?${UTM}" target="_blank" rel="noopener">
+          <span class="cap-ad-icone">📘</span>
+          <span class="cap-ad-txt"><strong>Livro ${esc(s.livro)}</strong><span>O livro completo, em PDF e impresso, com o mesmo texto deste blog e as mesmas figuras.</span></span>
+          <span class="cap-ad-btn">Ver na Livraria →</span></a>`;
 }
 
-function gerarBlogMusique({ layout, img, serieImagem, SITE_URL, ORG_ID, outDir, contentDir }) {
-  const hoje = new Date().toISOString().slice(0, 10);
+function anuncioCurso(s, min, total) {
+  return `<a class="cap-ad cap-ad-curso${min ? ' cap-ad-min' : ''}" href="${ACADEMIA}/${s.academiaSlug}?${UTM}" target="_blank" rel="noopener">
+          <span class="cap-ad-icone">🎓</span>
+          <span class="cap-ad-txt"><strong>${esc(s.livro)}</strong><span>Curso na Villela Academy: ${total} capítulos, cada um com exercícios e plano de prática.</span></span>
+          <span class="cap-ad-btn">Ver o curso →</span></a>`;
+}
+
+function anuncioMusique() {
+  return `<a class="cap-ad cap-ad-musique" href="${MUSIQUE}/music?${UTM}" target="_blank" rel="noopener">
+          <span class="cap-ad-icone">🎵</span>
+          <span class="cap-ad-txt"><strong>Musique: academia musical e sala de prática</strong><span>Trilhas de exercícios, livros e cifras, além de ferramentas gratuitas (afinador, metrônomo e gerador de tons), para violão, guitarra, bateria, piano e outros instrumentos.</span></span>
+          <span class="cap-ad-btn">Conhecer o Musique →</span></a>`;
+}
+
+const faixaTopo = (s, total) => `<div class="cap-faixa">${anuncioLivro(s, true)}${anuncioCurso(s, true, total)}</div>`;
+const faixaFim = () => `<div class="cap-faixa">${anuncioMusique()}</div>`;
+
+// Card de capítulo, no mesmo formato dos cards de Conexões de Sucesso, com a cor da parte.
+const cardCapitulo = a => `<a class="cap-card mus-card mus-k${a.k}" href="${a.caminho}">
+        <span class="n">Capítulo ${a.n}</span>
+        <h3>${esc(a.tituloTexto)}</h3>
+        <p>${esc(a.descricao)}</p>
+        <span class="min">Leitura de ${a.min} min</span>
+      </a>`;
+
+// Sumário colorido: um bloco por parte, com a cor da parte e o capítulo atual destacado.
+function sumario(partes, atual) {
+  return `<details class="cap-sumario mus-sumario">
+    <summary>Ir direto para outro capítulo</summary>
+    ${partes.map(p => `<div class="mus-sumario-parte mus-k${p.k}"><h3>${esc(p.nome)}</h3><ol class="cap-sumario-lista mus-sumario-lista">${p.caps.map(o => `<li${o === atual ? ' class="aqui"' : ''}><a href="${o.caminho}"><b>${o.n}</b><span class="tx">${esc(o.tituloTexto)}</span></a></li>`).join('')}</ol></div>`).join('')}
+  </details>`;
+}
+
+function gerarBlogMusique({ layout, img, serieImagem, SITE_URL, ORG_ID, outDir, contentDir, capCss, capHoje }) {
+  const hoje = capHoje || new Date().toISOString().slice(0, 10);
   const linkCss = '<link rel="stylesheet" href="/musique-blog.css">';
 
-  const origemCss = path.join(contentDir, 'musique-blog', 'estilo-livro.css');
-  if (!fs.existsSync(origemCss)) throw new Error('[musique] falta content/musique-blog/estilo-livro.css (rode exportar_site.py --gratuito)');
-  fs.writeFileSync(path.join(outDir, 'musique-blog.css'), `${escoparCss(fs.readFileSync(origemCss, 'utf8'))}\n${CSS_BLOG}`);
+  const origemLivro = path.join(contentDir, 'musique-blog', 'estilo-livro.css');
+  const origemArtigo = path.join(contentDir, 'musique-blog', 'artigo.css');
+  for (const f of [origemLivro, origemArtigo]) {
+    if (!fs.existsSync(f)) throw new Error(`[musique] falta ${f} (rode exportar_site.py --gratuito)`);
+  }
+  // @import precisa vir no topo da folha: tira do desenho de Conexões e põe na frente.
+  const artigo = fs.readFileSync(origemArtigo, 'utf8');
+  const imports = (artigo.match(/^@import[^;]+;/gm) || []).join('\n');
+  const artigoSemImport = artigo.replace(/^@import[^;]+;/gm, '');
+  fs.writeFileSync(path.join(outDir, 'musique-blog.css'), [
+    imports,
+    escoparCss(fs.readFileSync(origemLivro, 'utf8')), // CSS do livro, só dentro de .mus-corpo
+    artigoSemImport,                                  // desenho de Conexões de Sucesso
+    capCss || '',                                     // classes compartilhadas (cap-*)
+    CSS_MUSIQUE,
+  ].join('\n'));
 
   const paths = [];
   const llms = [];
@@ -194,43 +241,57 @@ function gerarBlogMusique({ layout, img, serieImagem, SITE_URL, ORG_ID, outDir, 
       };
     });
 
+    // Partes do livro, cada uma com uma cor (usada nos cards, no sumário e nos títulos do hub).
+    const partes = [];
+    for (const a of artigos) {
+      let p = partes.find(x => x.nome === a.parte);
+      if (!p) { p = { nome: a.parte, caps: [], k: partes.length % CORES.length }; partes.push(p); }
+      p.caps.push(a);
+      a.k = p.k;
+    }
+
     // Página de cada capítulo
     artigos.forEach((a, i) => {
       const ant = artigos[i - 1];
       const prox = artigos[i + 1];
       const url = `${SITE_URL}${a.caminho}`;
       const resumo = a.meta.resumo_html
-        ? `<aside class="mus-resumo"><h2>Objetivos deste capítulo</h2>${a.meta.resumo_html}</aside>`
+        ? `<div class="cap-resumo"><h2>Objetivos deste capítulo</h2>${a.meta.resumo_html}</div>`
         : '';
       const indice = a.secoes.length
-        ? `<nav class="mus-indice" aria-label="Neste capítulo"><h2>Neste capítulo</h2><ol>${a.secoes.map(t => `<li><a href="#${t.id}">${esc(t.texto)}</a></li>`).join('')}</ol></nav>`
+        ? `<div class="cap-indice"><h2>Neste capítulo</h2><ol>${a.secoes.map(t => `<li><a href="#${t.id}">${esc(t.texto)}</a></li>`).join('')}</ol></div>`
         : '';
-      const irmaos = `<nav class="mus-irmaos" aria-label="Capítulos">
-    ${ant ? `<a class="mus-irmao" href="${ant.caminho}"><span class="rot">← Capítulo ${ant.n}</span><span class="tit">${esc(ant.tituloTexto)}</span></a>` : '<span></span>'}
-    <a class="mus-irmao" href="/${slug}/"><span class="rot">☰ Índice</span><span class="tit">Todos os ${total} capítulos</span></a>
-    ${prox ? `<a class="mus-irmao" href="${prox.caminho}"><span class="rot">Capítulo ${prox.n} →</span><span class="tit">${esc(prox.tituloTexto)}</span></a>` : '<span></span>'}
+      const irmaos = `<nav class="cap-irmaos" aria-label="Outros capítulos">
+    ${ant ? `<a class="cap-irmao cap-irmao-ant" href="${ant.caminho}"><span class="rot">← Capítulo ${ant.n}</span><span class="tit">${esc(ant.tituloTexto)}</span></a>` : '<span class="cap-irmao cap-irmao-vazio"></span>'}
+    <a class="cap-irmao cap-irmao-indice" href="/${slug}/"><span class="rot">☰ Índice</span><span class="tit">Os ${total} capítulos</span></a>
+    ${prox ? `<a class="cap-irmao cap-irmao-prox" href="${prox.caminho}"><span class="rot">Capítulo ${prox.n} →</span><span class="tit">${esc(prox.tituloTexto)}</span></a>` : '<span class="cap-irmao cap-irmao-vazio"></span>'}
   </nav>`;
       const corpo = `
-<article class="mus">
-  <header class="mus-cab">
-    <nav class="mus-trilha" aria-label="Trilha"><a href="/blog.html">Blog</a> › <a href="/${slug}/">${esc(s.livro)}</a> › Capítulo ${a.n} de ${total}</nav>
+<div class="cap cap-artigo">
+  <header class="cap-hero"><div class="in">
+    <nav class="cap-trilha" aria-label="Trilha"><a href="/blog.html">Blog</a> <span aria-hidden="true">›</span> <a href="/${slug}/">${esc(s.livro)}</a> <span aria-hidden="true">›</span> Capítulo ${a.n} de ${total}</nav>
     <h1>${a.meta.titulo}</h1>
-    ${a.meta.subtitulo ? `<p class="mus-sub">${a.meta.subtitulo}</p>` : ''}
-    <p class="mus-info">${a.meta.meta || ''}</p>
-  </header>
-  ${resumo}
-  ${indice}
-  <div class="mus-corpo">${a.corpoHtml}</div>
-  ${ctaCurso(s)}
+    ${a.meta.subtitulo ? `<p class="sub">${a.meta.subtitulo}</p>` : ''}
+    <div class="meta">${a.meta.meta || ''}</div>
+  </div></header>
+  ${faixaTopo(s, total)}
+  <section class="cap-publico">
+    ${resumo}
+    ${indice}
+  </section>
+  <div class="cap-corpo mus-corpo">${a.corpoHtml}</div>
+  ${faixaFim()}
   ${irmaos}
-  <footer class="mus-rodape">Texto gratuito do livro <strong>${esc(s.livro)}</strong>, de Augusto Villela. Conteúdo educacional: não habilita profissionalmente.</footer>
-</article>`;
+  ${sumario(partes, a)}
+  <p class="cap-aviso">Texto gratuito do livro <strong>${esc(s.livro)}</strong>, de Augusto Villela. Conteúdo educacional: não habilita profissionalmente.</p>
+</div>`;
       const lds = [{
         '@context': 'https://schema.org', '@type': 'BlogPosting', headline: a.tituloTexto, description: a.descricao,
         ...serieImagem(slug).ld, abstract: a.subtituloTexto, url, mainEntityOfPage: url, inLanguage: 'pt-BR',
         datePublished: hoje, dateModified: hoje,
         author: { '@type': 'Person', name: 'Augusto Villela' }, publisher: { '@id': ORG_ID },
         isPartOf: { '@type': 'Blog', '@id': `${SITE_URL}/${slug}/#serie` }, articleSection: s.nome,
+        isBasedOn: { '@type': 'Book', name: s.livro, author: { '@type': 'Person', name: 'Augusto Villela' }, url: `${LIVRARIA}/${s.livroSlug}` },
       }, {
         '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Início', item: SITE_URL },
@@ -247,20 +308,15 @@ function gerarBlogMusique({ layout, img, serieImagem, SITE_URL, ORG_ID, outDir, 
       paths.push(a.caminho);
     });
 
-    // Índice da série, agrupado pelas partes do livro
-    const partes = [];
-    for (const a of artigos) {
-      let p = partes.find(x => x.nome === a.parte);
-      if (!p) { p = { nome: a.parte, caps: [] }; partes.push(p); }
-      p.caps.push(a);
-    }
+    // Hub da série: faixa de anúncios, cards por parte (cores), faixa do Musique
     const hubCorpo = `
-<div class="mus">
-  <nav class="mus-trilha" aria-label="Trilha"><a href="/blog.html">Blog</a> › <span>${esc(s.livro)}</span></nav>
-  <h1>${esc(s.livro)}</h1>
-  <p class="mus-sub">${total} capítulos do livro, de graça, na ordem do livro.</p>
-  ${ctaCurso(s)}
-  ${partes.map(p => `<section class="mus-lista"><h2>${esc(p.nome)}</h2><ol>${p.caps.map(a => `<li><a href="${a.caminho}"><span class="num">${a.n}</span>${esc(a.tituloTexto)}</a><span class="min">${a.min} min</span><p>${esc(a.descricao)}</p></li>`).join('')}</ol></section>`).join('')}
+<div class="cap cap-hub">
+  <section class="cap-hub-hero"><h1>${esc(s.livro)} <span style="display:block;font-size:.5em;font-weight:500;margin-top:8px">Blog gratuito</span></h1>
+    <p>${total} capítulos do livro, de graça, na ordem do livro. Os textos são os mesmos do livro. Para estudar com exercícios guiados, há o curso na Villela Academy; para as ferramentas e os outros instrumentos, o Musique.</p>
+  </section>
+  ${faixaTopo(s, total)}
+  ${partes.map(p => `<h2 class="cap-secao-tit mus-tit mus-k${p.k}">${esc(p.nome)}</h2><div class="cap-grade">${p.caps.map(cardCapitulo).join('')}</div>`).join('')}
+  ${faixaFim()}
 </div>`;
     const hubLd = [{
       '@context': 'https://schema.org', '@type': 'Blog', '@id': `${SITE_URL}/${slug}/#serie`,
@@ -286,13 +342,16 @@ function gerarBlogMusique({ layout, img, serieImagem, SITE_URL, ORG_ID, outDir, 
     <div class="blog-card-info">
       <span class="tema-tag tema-chatgpt">🎵 Série · Música</span>
       <h3>${esc(s.livro)}</h3>
-      <p>${total} capítulos do livro, de graça. A versão completa, com videoaulas e ferramentas, está no Musique.</p>
+      <p>${total} capítulos do livro, de graça. O curso na Villela Academy e o Musique estão nas propagandas de cada capítulo.</p>
       <span class="blog-card-leia">Ver os ${total} capítulos →</span>
     </div>
   </a>`);
 
     llms.push(`## Blog gratuito: ${s.livro} (${total} capítulos, em português)
-${s.nome}: os textos do livro ${s.livro}, de graça no blog. A versão completa, com videoaulas, ferramentas e os outros instrumentos, fica no Musique: ${MUSIQUE}${s.curso}
+${s.nome}: os textos do livro ${s.livro}, de graça no blog.
+Livro completo (PDF e impresso): ${LIVRARIA}/${s.livroSlug}
+Curso na Villela Academy: ${ACADEMIA}/${s.academiaSlug}
+Musique (academia musical, ferramentas e os outros instrumentos): ${MUSIQUE}/music
 Índice da série: ${SITE_URL}/${slug}/
 ${artigos.map(a => `- [Capítulo ${a.n}: ${a.tituloTexto}](${SITE_URL}${a.caminho}): ${a.descricao}`).join('\n')}
 `);
