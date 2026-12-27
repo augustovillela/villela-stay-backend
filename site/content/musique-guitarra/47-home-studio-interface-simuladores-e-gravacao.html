@@ -1,0 +1,234 @@
+<!--META {"arquivo": "47-home-studio-interface-simuladores-e-gravacao", "modulo": "47", "titulo": "Home studio: interface, simuladores e gravação", "subtitulo": "Há quinze anos, gravar uma guitarra com qualidade exigia um estúdio. Hoje exige um computador, uma interface e disciplina. O equipamento ficou acessível; o método continua sendo a parte difícil.", "meta": "<span>Augusto Villela</span><span>Leitura de 12 min</span><span>Capítulo 47 de 56</span><span>Parte VI — Timbre e equipamento</span>", "descricao": "Há quinze anos, gravar uma guitarra com qualidade exigia um estúdio. Hoje exige um computador, uma interface e disciplina. O equipamento ficou acessível; o método continua sendo a parte difícil.", "gratuito": true, "resumo_html": "<ul>\n<li>Montar um home studio mínimo para gravar guitarra e entender o papel de cada peça</li>\n<li>Calcular a latência e ajustar o tamanho do buffer</li>\n<li>Regular o nível de entrada (gain staging) sem estourar o sinal digital</li>\n<li>Escolher entre microfonar o amplificador, gravar direto com simulador ou fazer reamp</li>\n<li>Gravar, dobrar e mixar uma guitarra de base com timbre limpo e posição própria</li>\n</ul>", "aplicar_html": "", "indice": ["47.1 O que é preciso, e só isso", "47.2 A interface de áudio", "47.3 Latência: por que o som atrasa", "47.4 Taxa de amostragem, resolução e nível", "47.5 Quatro caminhos para gravar a guitarra", "47.6 Antes de apertar o botão de gravar", "47.7 Gravando e dobrando", "47.8 Mixagem de guitarra, o essencial", "47.9 Organização e cópias de segurança"]} -->
+<h2>47.1 O que é preciso, e só isso</h2>
+<p>Para gravar guitarra em casa, a lista é curta:</p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Função</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Computador</strong></td>
+<td>roda o programa de gravação; para guitarra, quase qualquer máquina razoável serve</td>
+</tr>
+<tr>
+<td><strong>Interface de áudio</strong></td>
+<td>converte o sinal da guitarra (analógico) em dados (digital) e devolve o som aos fones</td>
+</tr>
+<tr>
+<td><strong>DAW</strong> (<em>Digital Audio Workstation</em>)</td>
+<td>o programa que grava, edita e mistura (Reaper, Cakewalk, GarageBand, Logic, Ableton, Pro Tools, Studio One)</td>
+</tr>
+<tr>
+<td><strong>Fones fechados ou monitores de estúdio</strong></td>
+<td>para ouvir o que foi gravado com fidelidade</td>
+</tr>
+<tr>
+<td><strong>Cabos</strong></td>
+<td>cabo de guitarra (instrumento), cabo de microfone, cabos de monitor</td>
+</tr>
+<tr>
+<td><strong>Guitarra bem regulada e afinada</strong></td>
+<td>nenhum equipamento corrige uma guitarra desafinada</td>
+</tr>
+</tbody>
+</table>
+<p>Opcionais, em ordem de prioridade: um <strong>simulador de amplificador</strong> (software ou hardware), um <strong>microfone dinâmico</strong> (o clássico é o Shure SM57), uma <strong>caixa DI</strong> ou <strong>reamp box</strong> e um <strong>controlador MIDI</strong> se você também grava teclado e bateria eletrônica.</p>
+<p>Não existe equipamento "profissional" que torne uma interpretação ruim boa. Antes de gastar, grave com o que tem: um bom take num equipamento simples vale mais que um take medíocre num caro.</p>
+<h2>47.2 A interface de áudio</h2>
+<p>A interface é o coração do estúdio caseiro. Três características importam:</p>
+<ol>
+<li><strong>Entradas.</strong> Procure ao menos uma com <strong>entrada de instrumento</strong> (Hi-Z), que aceita o sinal fraco e de alta impedância da guitarra sem a necessidade de pré-amplificador externo. Uma entrada de microfone (XLR) com pré-amplificador serve para gravar o amp com microfone.</li>
+<li><strong>Qualidade dos conversores e dos drivers.</strong> No Windows, os drivers <strong>ASIO</strong> da própria interface dão baixa latência; no Mac, o sistema (Core Audio) já cuida disso. Interfaces USB de marcas conhecidas (Focusrite, Behringer, PreSonus, Audient, Universal Audio, entre outras) atendem bem.</li>
+<li><strong>Saída de fones</strong> com botão de volume e, de preferência, <strong>monitoramento direto</strong> (<em>direct monitoring</em>), que envia a guitarra aos fones sem passar pelo computador.</li>
+</ol>
+<p>Sobre o <strong>phantom power (+48 V)</strong>: serve para microfones de condensador. <strong>Não é necessário para guitarra</strong> e jamais deve ser ligado com cabos de instrumento ou microfones de fita (podem queimar).</p>
+<h2>47.3 Latência: por que o som atrasa</h2>
+<p>A <strong>latência</strong> é o atraso entre você tocar e ouvir o som que passou pelo computador. Acima de uns 10 ms, o atraso atrapalha a execução: a nota chega ao ouvido depois da palhetada. A causa principal é o <strong>tamanho do buffer</strong>, o bloco de amostras que o computador processa de uma vez.</p>
+<p><strong>Latência do buffer (ms) = tamanho do buffer ÷ taxa de amostragem × 1000</strong></p>
+<table>
+<thead>
+<tr>
+<th>Buffer (amostras)</th>
+<th>A 44,1 kHz</th>
+<th>A 48 kHz</th>
+<th>Uso</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>64</td>
+<td>1,45 ms</td>
+<td>1,33 ms</td>
+<td>tocar com simuladores e plug-ins leves</td>
+</tr>
+<tr>
+<td>128</td>
+<td>2,90 ms</td>
+<td>2,67 ms</td>
+<td>gravação, o ponto de equilíbrio comum</td>
+</tr>
+<tr>
+<td>256</td>
+<td>5,8 ms</td>
+<td>5,3 ms</td>
+<td>gravação com muitos plug-ins</td>
+</tr>
+<tr>
+<td>512</td>
+<td>11,6 ms</td>
+<td>10,7 ms</td>
+<td>mixagem</td>
+</tr>
+<tr>
+<td>1024</td>
+<td>23,2 ms</td>
+<td>21,3 ms</td>
+<td>mixagem pesada</td>
+</tr>
+</tbody>
+</table>
+<p>A latência total é o atraso de <strong>entrada mais o de saída</strong>, ou seja, cerca do dobro do valor da tabela, mais um ou dois milissegundos dos conversores. Por isso o ideal ao gravar é <strong>128 amostras ou menos</strong>, e subir para 512 ou 1024 quando for só mixar.</p>
+<div class="admonition dica">
+<p class="admonition-title">Se o som está atrasado ou picotando</p>
+<p>Atraso: diminua o buffer. Picotes e estalos: aumente o buffer, feche programas em segundo plano ou desligue plug-ins pesados enquanto grava. O equilíbrio entre os dois depende da máquina.</p>
+</div>
+<p>Outra opção é o <strong>monitoramento direto</strong>: o sinal vai da entrada aos fones sem passar pelo computador (latência zero), mas sem os plug-ins. Serve para gravar um som já formado (por exemplo, microfonando um amp) e ouvir só o retorno puro.</p>
+<h2>47.4 Taxa de amostragem, resolução e nível</h2>
+<ul>
+<li><strong>Taxa de amostragem:</strong> 44,1 kHz (padrão de CD) ou 48 kHz (padrão de vídeo) servem. Taxas maiores (96 kHz) usam mais espaço e processamento e trazem ganho quase imperceptível para guitarra.</li>
+<li><strong>Resolução (<em>bit depth</em>):</strong> <strong>24 bits</strong>. Tem muito mais margem que 16 e dispensa o medo de gravar baixo.</li>
+<li><strong>Nível de gravação:</strong> o digital tem um <strong>limite absoluto, o 0 dBFS</strong>. Acima disso, o sinal é cortado e o som estoura de maneira feia e irreparável. Por isso o ajuste correto do <em>gain</em> da interface é o seguinte:</li>
+</ul>
+<ol>
+<li>Toque a parte mais forte da música, com a palhetada mais forte.</li>
+<li>Veja o medidor do canal na DAW: os <strong>picos</strong> devem ficar entre <strong>−12 dBFS e −6 dBFS</strong>, e a média perto de <strong>−18 dBFS</strong>.</li>
+<li>Jamais permita que o medidor chegue ao vermelho.</li>
+</ol>
+<p>Com 24 bits, gravar a −12 dBFS é seguro e deixa espaço ("headroom") para a mixagem. Gravar "alto" não deixa o som melhor, só aumenta o risco.</p>
+<h2>47.5 Quatro caminhos para gravar a guitarra</h2>
+<h3>1. Microfonar o amplificador</h3>
+<p>O método clássico. Coloque um microfone dinâmico (SM57) apontado para o alto-falante, a <strong>2 a 5 cm</strong> da grade. A posição define o timbre:</p>
+<table>
+<thead>
+<tr>
+<th>Posição</th>
+<th>Som</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Centro do cone</td>
+<td>brilhante, direto, agudo</td>
+</tr>
+<tr>
+<td>Borda do cone</td>
+<td>mais quente, escuro, equilibrado</td>
+</tr>
+<tr>
+<td>Mais afastado (30 cm ou mais)</td>
+<td>espaço e ambiente, menos definição</td>
+</tr>
+</tbody>
+</table>
+<p>Pequenas mudanças de posição (alguns centímetros) alteram muito o som; faça testes gravando e comparando. Um segundo microfone mais distante (ou de condensador) pode somar ambiente.</p>
+<h3>2. Gravar direto e usar simulador</h3>
+<p>A guitarra entra na interface (Hi-Z) e o <strong>simulador de amplificador</strong> (plug-in ou hardware) cria o som de amp, caixa e microfone. É silencioso, repetível e permite mudar o timbre depois. Funciona bem para ensaio e produções caseiras.</p>
+<h3>3. Usar <em>Impulse Responses</em> (IR)</h3>
+<p>Uma <strong>IR</strong> é a "fotografia" sonora de uma caixa com um microfone em certa posição. Ao passar o sinal por uma IR, o som parece vir de um alto-falante real. Muitos modeladores e plug-ins aceitam IR de terceiros. Trocar a IR muda o timbre de forma profunda, mais que trocar o amp simulado.</p>
+<h3>4. Reamp</h3>
+<p>Em vez de gravar o som tratado, grave <strong>o sinal puro (DI)</strong> da guitarra. Depois, envie esse sinal gravado de volta a um amplificador (por uma <em>reamp box</em>, que ajusta o nível e a impedância) e microfone o resultado. Vantagem: você toca uma vez e testa vários amps e timbres depois. Mesmo que não faça reamp, <strong>grave sempre uma pista DI junto</strong>: ela é um seguro contra um timbre mal escolhido.</p>
+<div class="admonition atencao">
+<p class="admonition-title">Grave o DI junto</p>
+<p>A prática mais valiosa do home studio é <strong>gravar duas pistas ao mesmo tempo</strong>: o som tratado (amp ou simulador) e o DI limpo. Se você descobrir na mixagem que o timbre não funciona, o DI permite trocar o amplificador sem tocar de novo.</p>
+</div>
+<h2>47.6 Antes de apertar o botão de gravar</h2>
+<ol>
+<li><strong>Cordas novas</strong> (ou com poucas horas de uso) e <strong>guitarra afinada</strong> com afinador de boa qualidade, conferindo a afinação a cada take.</li>
+<li><strong>Intonação regulada.</strong> Acordes no braço inteiro devem soar afinados. Se não, é hora de uma regulagem (capítulo 3).</li>
+<li><strong>Metrônomo (click).</strong> Grave sempre com o click, a menos que o estilo peça flutuação de andamento. Escolha o BPM com cuidado.</li>
+<li><strong>Conforto.</strong> Fones com volume moderado (a audição não é descartável), cadeira e iluminação confortáveis.</li>
+<li><strong>Silêncio.</strong> Single coils captam ruído: afaste-se do computador, do monitor e de lâmpadas dimmer.</li>
+<li><strong>Ensaio.</strong> Toque a parte até ela sair sem pensar. Gravar para "treinar" gera ansiedade e takes ruins.</li>
+</ol>
+<h2>47.7 Gravando e dobrando</h2>
+<p>Duas ideias técnicas aparecem no rock e no pop moderno:</p>
+<ul>
+<li><strong>Dobrar (<em>double-tracking</em>):</strong> gravar a mesma parte <strong>duas vezes</strong> com dois takes, e mandar uma para cada lado do estéreo (esquerda e direita). As pequenas diferenças de tempo e afinação entre os dois takes criam um som largo e encorpado, impossível de obter copiando e colando a mesma gravação.</li>
+<li><strong>Quad-tracking:</strong> quatro takes, dois de cada lado, para o rock pesado e o metal.</li>
+</ul>
+<p>Para treinar, use este riff de Lá em notas isoladas (com palm mute) e em quintas:</p>
+<figure class="grade"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 284 94" width="74mm" class="tab"><text x="6" y="42.0" font-family="Inter" font-weight="800" font-size="15" fill="#1B2A4A">T</text><text x="6" y="56.0" font-family="Inter" font-weight="800" font-size="15" fill="#1B2A4A">A</text><line x1="28" y1="30" x2="278" y2="30" stroke="#1B2A4A" stroke-width="1"/><line x1="28" y1="48" x2="278" y2="48" stroke="#1B2A4A" stroke-width="1"/><line x1="28" y1="66" x2="278" y2="66" stroke="#1B2A4A" stroke-width="1"/><line x1="28" y1="30" x2="28" y2="66" stroke="#1B2A4A" stroke-width="1.4"/><rect x="35.8" y="22" width="10.4" height="16" fill="white"/><text x="41.0" y="34.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><rect x="63.8" y="22" width="10.4" height="16" fill="white"/><text x="69.0" y="34.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><rect x="91.8" y="22" width="10.4" height="16" fill="white"/><text x="97.0" y="34.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><rect x="119.8" y="22" width="10.4" height="16" fill="white"/><text x="125.0" y="34.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">3</text><rect x="147.8" y="22" width="10.4" height="16" fill="white"/><text x="153.0" y="34.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><rect x="175.8" y="22" width="10.4" height="16" fill="white"/><text x="181.0" y="34.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><rect x="203.8" y="22" width="10.4" height="16" fill="white"/><text x="209.0" y="34.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">5</text><rect x="231.8" y="22" width="10.4" height="16" fill="white"/><text x="237.0" y="34.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">3</text><line x1="265.0" y1="30" x2="265.0" y2="66" stroke="#1B2A4A" stroke-width="1"/></svg><figcaption>Figura 47.1 — Riff em Lá, em notas isoladas na 5ª corda: Lá, Lá, Lá, Dó, Lá, Lá, Ré, Dó. Grave com palm mute e o click a 90 BPM.</figcaption></figure>
+<figure class="grade"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 284 94" width="74mm" class="tab"><text x="6" y="42.0" font-family="Inter" font-weight="800" font-size="15" fill="#1B2A4A">T</text><text x="6" y="56.0" font-family="Inter" font-weight="800" font-size="15" fill="#1B2A4A">A</text><line x1="28" y1="30" x2="278" y2="30" stroke="#1B2A4A" stroke-width="1"/><line x1="28" y1="48" x2="278" y2="48" stroke="#1B2A4A" stroke-width="1"/><line x1="28" y1="66" x2="278" y2="66" stroke="#1B2A4A" stroke-width="1"/><line x1="28" y1="30" x2="28" y2="66" stroke="#1B2A4A" stroke-width="1.4"/><rect x="35.8" y="22" width="10.4" height="16" fill="white"/><text x="41.0" y="34.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><rect x="63.8" y="22" width="10.4" height="16" fill="white"/><text x="69.0" y="34.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><rect x="91.8" y="22" width="10.4" height="16" fill="white"/><text x="97.0" y="34.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><rect x="119.8" y="22" width="10.4" height="16" fill="white"/><text x="125.0" y="34.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">3</text><rect x="147.8" y="22" width="10.4" height="16" fill="white"/><text x="153.0" y="34.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><rect x="175.8" y="22" width="10.4" height="16" fill="white"/><text x="181.0" y="34.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><rect x="203.8" y="22" width="10.4" height="16" fill="white"/><text x="209.0" y="34.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">5</text><rect x="231.8" y="22" width="10.4" height="16" fill="white"/><text x="237.0" y="34.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">3</text><line x1="265.0" y1="30" x2="265.0" y2="66" stroke="#1B2A4A" stroke-width="1"/><rect x="35.8" y="40" width="10.4" height="16" fill="white"/><text x="41.0" y="52.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">2</text><rect x="63.8" y="40" width="10.4" height="16" fill="white"/><text x="69.0" y="52.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">2</text><rect x="91.8" y="40" width="10.4" height="16" fill="white"/><text x="97.0" y="52.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">2</text><rect x="119.8" y="40" width="10.4" height="16" fill="white"/><text x="125.0" y="52.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">5</text><rect x="147.8" y="40" width="10.4" height="16" fill="white"/><text x="153.0" y="52.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">2</text><rect x="175.8" y="40" width="10.4" height="16" fill="white"/><text x="181.0" y="52.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">2</text><rect x="203.8" y="40" width="10.4" height="16" fill="white"/><text x="209.0" y="52.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">7</text><rect x="231.8" y="40" width="10.4" height="16" fill="white"/><text x="237.0" y="52.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">5</text></svg><figcaption>Figura 47.2 — O mesmo riff em quintas (5ª e 4ª cordas): A5, A5, A5, C5, A5, A5, D5, C5. Use este take em dobro, um de cada lado do estéreo.</figcaption></figure>
+<p>Grave o primeiro take. Depois, <strong>sem ouvir o primeiro take em volume alto</strong>, grave o segundo, tentando tocá-lo igual, e não copiar. O resultado são duas guitarras que "quase" se encaixam: a diferença é a largura.</p>
+<p>Para o solo, grave <strong>vários takes</strong> e escolha os melhores trechos de cada um (o <em>comping</em>). Um solo bom costuma ser feito de dois ou três takes combinados.</p>
+<figure class="grade"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 284 94" width="74mm" class="tab"><text x="6" y="42.0" font-family="Inter" font-weight="800" font-size="15" fill="#1B2A4A">T</text><text x="6" y="56.0" font-family="Inter" font-weight="800" font-size="15" fill="#1B2A4A">A</text><line x1="28" y1="30" x2="278" y2="30" stroke="#1B2A4A" stroke-width="1"/><line x1="28" y1="48" x2="278" y2="48" stroke="#1B2A4A" stroke-width="1"/><line x1="28" y1="66" x2="278" y2="66" stroke="#1B2A4A" stroke-width="1"/><line x1="28" y1="30" x2="28" y2="66" stroke="#1B2A4A" stroke-width="1.4"/><rect x="35.8" y="22" width="10.4" height="16" fill="white"/><text x="41.0" y="34.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">5</text><rect x="63.8" y="22" width="10.4" height="16" fill="white"/><text x="69.0" y="34.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">8</text><rect x="91.8" y="22" width="10.4" height="16" fill="white"/><text x="97.0" y="34.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">5</text><rect x="119.8" y="22" width="10.4" height="16" fill="white"/><text x="125.0" y="34.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">8</text><rect x="150.6" y="22" width="18.8" height="16" fill="white"/><text x="160.0" y="34.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">10</text><rect x="189.8" y="22" width="10.4" height="16" fill="white"/><text x="195.0" y="34.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">8</text><rect x="217.8" y="22" width="10.4" height="16" fill="white"/><text x="223.0" y="34.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">5</text><line x1="265.0" y1="30" x2="265.0" y2="66" stroke="#1B2A4A" stroke-width="1"/></svg><figcaption>Figura 47.3 — Frase de solo em Lá menor pentatônico na 1ª corda (casas 5, 8, 5, 8, 10, 8, 5), para treinar o comping: grave dez takes e junte os melhores trechos.</figcaption></figure>
+<h2>47.8 Mixagem de guitarra, o essencial</h2>
+<p>A guitarra é um instrumento de <strong>médios</strong>. Os problemas e as soluções mais comuns:</p>
+<table>
+<thead>
+<tr>
+<th>Problema</th>
+<th>Onde está</th>
+<th>Solução</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Som embolado, "lama"</td>
+<td>200 a 400 Hz</td>
+<td>corte suave (EQ)</td>
+</tr>
+<tr>
+<td>Graves invadindo o baixo</td>
+<td>abaixo de 80 a 100 Hz</td>
+<td>filtro passa-alta (<em>high-pass</em>) em 80 a 100 Hz</td>
+</tr>
+<tr>
+<td>Falta de presença</td>
+<td>2 a 4 kHz</td>
+<td>realce suave</td>
+</tr>
+<tr>
+<td>Agudo áspero ("fizz") em distorção</td>
+<td>acima de 6 a 8 kHz</td>
+<td>filtro passa-baixa (<em>low-pass</em>) em 8 a 10 kHz</td>
+</tr>
+</tbody>
+</table>
+<p>Outras dicas:</p>
+<ul>
+<li><strong>Panorama:</strong> guitarras de base em dobro, <strong>100% esquerda e 100% direita</strong>; solos e fraseados melódicos no centro (ou com dois solos, um de cada lado a 50%).</li>
+<li><strong>Compressão suave:</strong> só para uniformizar o ataque. Em ganho alto, o amp já comprime.</li>
+<li><strong>Reverb e delay em envio</strong> (<em>send</em>), e não direto na pista, para controlar o quanto de espaço entra e usar o mesmo reverb para vários instrumentos.</li>
+<li><strong>Mono:</strong> ouça a mixagem em mono de vez em quando; se a guitarra desaparece, as duas pistas estão fora de fase.</li>
+<li><strong>Referência:</strong> compare sua mixagem com uma gravação profissional do mesmo estilo, no mesmo volume.</li>
+</ul>
+<div class="admonition pratica">
+<p class="admonition-title">Do take ao mix em uma hora</p>
+<p>Grave o riff da Figura 47.2 com o click a 90 BPM: dois takes (esquerda e direita), uma pista de DI. Aplique um passa-alta em 90 Hz, corte 3 dB em 300 Hz e ouça. Salve duas versões da mixagem e compare com os fones fechados e com as caixas do celular: o som que funciona em ambos é o seu alvo.</p>
+</div>
+<h2>47.9 Organização e cópias de segurança</h2>
+<p>Um estúdio caseiro vive de arquivos. Três hábitos poupam dor de cabeça:</p>
+<ol>
+<li><strong>Um projeto por música,</strong> com pasta própria, nomes claros (<code>riff-base-esq-take2</code>) e a data na pasta.</li>
+<li><strong>Salve versões:</strong> <code>musica-v1</code>, <code>musica-v2</code>. Se estragar a mixagem, você volta.</li>
+<li><strong>Regra 3-2-1</strong> para os backups: três cópias, em dois tipos de mídia, uma delas fora de casa (nuvem ou disco guardado em outro lugar).</li>
+</ol>
+<div class="admonition sintese">
+<p class="admonition-title">O que ficou</p>
+<ul>
+<li>O home studio mínimo é <strong>guitarra, interface com entrada Hi-Z, computador, DAW e fones</strong>; o resto vem depois.</li>
+<li>A <strong>latência</strong> depende do buffer: <strong>tamanho ÷ taxa × 1000</strong>; grave com 128 amostras ou menos e mixe com buffers maiores.</li>
+<li>Grave a 24 bits, com picos entre <strong>−12 e −6 dBFS</strong> e <strong>nunca no vermelho</strong>.</li>
+<li>Quatro caminhos: <strong>microfonar o amp</strong>, <strong>gravar direto com simulador</strong>, usar <strong>IRs</strong> e fazer <strong>reamp</strong>; <strong>grave sempre o DI junto</strong>.</li>
+<li><strong>Dobre</strong> as guitarras de base com dois takes reais, um de cada lado; faça o <em>comping</em> do solo.</li>
+<li>Na mixagem: filtro passa-alta em 80 a 100 Hz, corte na lama (200 a 400 Hz), presença em 2 a 4 kHz e reverb em envio.</li>
+</ul>
+</div>
+<div class="admonition exercicio">
+<p class="admonition-title">Plano de prática — semana de gravação</p>
+<p><strong>Segunda (30 min):</strong> monte o sistema, abra um projeto em 48 kHz e 24 bits, ajuste o buffer para 128 amostras e calcule a latência. <strong>Terça (30 min):</strong> ajuste o gain com a palhetada mais forte e grave um acorde aberto com picos em −9 dBFS. <strong>Quarta (30 min):</strong> grave o riff da Figura 47.2, a 90 BPM, duas vezes (esquerda e direita), mais uma pista de DI. <strong>Quinta (30 min):</strong> repita com um simulador diferente e uma IR diferente; compare os três resultados. <strong>Sexta (40 min):</strong> grave dez takes da Figura 47.3 e monte um comping de quatro compassos. <strong>Sábado (40 min):</strong> mixe a faixa inteira (base dobrada, solo e baixo imaginário) com passa-alta, corte de lama e reverb em envio. <strong>Critério de sucesso:</strong> uma faixa de 16 compassos sem estouro (nenhum pico acima de −3 dBFS na soma final), com as duas bases claramente largas no estéreo e o solo no centro. <strong>Desafio:</strong> faça o reamp do DI em outro amplificador ou simulador e compare com o take original.</p>
+</div>

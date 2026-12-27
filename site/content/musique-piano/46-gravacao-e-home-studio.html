@@ -1,0 +1,616 @@
+<!--META {"arquivo": "46-gravacao-e-home-studio", "modulo": "46", "titulo": "Gravação e home studio", "subtitulo": "O microfone não perdoa nem inventa: grava o que você tocou. Por isso, gravar é a forma mais honesta de estudar e a mais barata de ter um professor atento ao seu lado.", "meta": "<span>Augusto Villela</span><span>Leitura de 13 min</span><span>Capítulo 46 de 50</span><span>Parte VI — Prática</span>", "descricao": "O microfone não perdoa nem inventa: grava o que você tocou. Por isso, gravar é a forma mais honesta de estudar e a mais barata de ter um professor atento ao seu lado.", "gratuito": true, "resumo_html": "<ul>\n<li>Escolher entre os três caminhos de gravação do piano: áudio direto, MIDI e microfone</li>\n<li>Montar um home studio mínimo (interface, fones, DAW, monitores) e ajustar o ganho sem distorcer</li>\n<li>Gravar com click e pré-roll, fazer várias tomadas e montar a melhor</li>\n<li>Editar um take MIDI (quantização, velocity) sem destruir o fraseado</li>\n<li>Fazer uma mixagem básica (equilíbrio, equalização leve, compressão suave, reverb) e exportar corretamente</li>\n</ul>", "aplicar_html": "", "indice": ["46.1 Três caminhos para gravar o piano", "46.2 O equipamento mínimo", "46.3 O ganho: nem baixo, nem estourado", "46.4 Gravar com click e pré-roll", "46.5 Gravar e editar MIDI", "46.6 Gravar um piano acústico com microfones", "46.7 Mixagem básica", "46.8 Exportar e guardar", "46.9 Resumo", "46.10 Exercícios"]} -->
+<h2>46.1 Três caminhos para gravar o piano</h2>
+<p>Antes de comprar qualquer coisa, decida <strong>o que</strong> você vai gravar. Há três caminhos, e cada um resolve um problema diferente:</p>
+<table>
+<thead>
+<tr>
+<th>Caminho</th>
+<th>O que se grava</th>
+<th>Vantagem</th>
+<th>Limite</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Áudio direto (saída de linha ou USB de áudio do piano digital)</td>
+<td>o som que o piano digital produz</td>
+<td>simples, soa como o piano digital</td>
+<td>não dá para trocar o som depois</td>
+</tr>
+<tr>
+<td>MIDI</td>
+<td>as notas (qual tecla, quando, com que velocity), e não o som</td>
+<td>dá para corrigir nota por nota e trocar o piano depois</td>
+<td>o som final depende do instrumento virtual</td>
+</tr>
+<tr>
+<td>Microfone (piano acústico)</td>
+<td>o som no ambiente</td>
+<td>capta o instrumento e a sala</td>
+<td>exige microfones, boa sala e posicionamento</td>
+</tr>
+</tbody>
+</table>
+<p>O mais prático para quem começa em um piano digital é gravar <strong>os dois ao mesmo tempo</strong>: o áudio direto (como registro fiel) e o MIDI (para consertar, se precisar). Os caminhos não se excluem, e o MIDI ocupa quase nada.</p>
+<div class="admonition dica">
+<p class="admonition-title">Comece pelo celular</p>
+<p>Para estudar, não é preciso estúdio nenhum: o celular apoiado sobre o piano grava o suficiente para você ouvir pulso, notas erradas, dinâmica e pedal. O estúdio só entra quando a gravação deixa de ser ferramenta de estudo e vira produto.</p>
+</div>
+<h2>46.2 O equipamento mínimo</h2>
+<p>O <strong>home studio</strong> de piano precisa de pouca coisa:</p>
+<ol>
+<li><strong>Instrumento</strong>: piano digital ou teclado (saída de linha ou MIDI/USB) ou piano acústico com microfones.</li>
+<li><strong>Interface de áudio</strong>: converte o sinal analógico em digital (e o contrário). Tem entradas para microfone (com <strong>pré-amplificador</strong>) e para instrumento, saída para monitores e saída de fones. Para gravar um piano digital por USB, algumas vezes não é preciso interface, porque o próprio piano é uma.</li>
+<li><strong>Computador com uma DAW</strong> (<em>Digital Audio Workstation</em>): o programa onde se grava, edita e mixa. Há opções gratuitas e pagas; todas gravam áudio e MIDI.</li>
+<li><strong>Fones fechados</strong> para gravar (o som não vaza para o microfone) e, se possível, <strong>monitores</strong> de estúdio ou fones abertos para mixar.</li>
+<li><strong>Cabos e suportes</strong>: dois cabos de instrumento (P10) para as saídas de linha do piano, ou um cabo USB; suportes para microfones, se for o caso.</li>
+</ol>
+<p>Duas especificações merecem entendimento:</p>
+<ul>
+<li><strong>Taxa de amostragem</strong>: quantas vezes por segundo o som é medido. <strong>44,1 kHz</strong> (o padrão do CD) cobre até 22,05 kHz, mais que a audição humana e que o som do piano, cuja nota mais aguda, o Dó8, tem cerca de 4.186 Hz (a mais grave, o Lá0, 27,5 Hz). <strong>48 kHz</strong> é o padrão do vídeo. Escolha uma e use-a em todo o projeto.</li>
+<li><strong>Profundidade de bits</strong>: precisão de cada medida. <strong>24 bits</strong> dão cerca de 144 dB de faixa dinâmica (16 bits, 96 dB); grave sempre em 24 bits, porque dá folga para o ganho.</li>
+</ul>
+<figure class=""><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 212 122" class="tec"><rect x="1" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="16.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">261</text><rect x="31" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><text x="46.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">294</text><rect x="61" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><text x="76.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">330</text><rect x="91" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><text x="106.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">349</text><rect x="121" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><text x="136.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">392</text><rect x="151" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="166.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">440</text><rect x="181" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><text x="196.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">494</text><rect x="22" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="52" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="112" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="142" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="172" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><text x="16.0" y="116" text-anchor="middle" font-family="Inter" font-size="10" fill="#2E5E9E">Dó4</text></svg><figcaption>Figura 46.1 — As frequências aproximadas, em hertz, de uma oitava de teclas brancas a partir do Dó central (Dó4 = 261,6 Hz; Lá4 = 440 Hz). O piano inteiro vai de 27,5 Hz a 4.186 Hz.</figcaption></figure>
+<h2>46.3 O ganho: nem baixo, nem estourado</h2>
+<p>O erro mais comum de quem começa é gravar <strong>alto demais</strong>: o sinal passa do máximo que o sistema digital aceita (0 dBFS, "zero decibel em escala digital") e <strong>distorce</strong>, e distorção digital não tem conserto. O erro oposto, gravar baixinho, aumenta o ruído quando se levanta o volume depois.</p>
+<p>A regra prática se chama <strong>gain staging</strong> (ajuste de ganho):</p>
+<table>
+<thead>
+<tr>
+<th>Situação</th>
+<th>Nível dos picos (dBFS)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Alvo da gravação</td>
+<td>entre −12 e −6</td>
+</tr>
+<tr>
+<td>Zona de cuidado</td>
+<td>acima de −3</td>
+</tr>
+<tr>
+<td>Distorção digital</td>
+<td>0 (e o programa mostra "clip")</td>
+</tr>
+</tbody>
+</table>
+<p>Como ajustar: peça a um colega, ou toque você mesmo, o <strong>trecho mais forte</strong> da peça (o fortíssimo, o acorde final) e ajuste o ganho da entrada para que os picos fiquem por volta de −9 dBFS no medidor. No pianíssimo, o sinal ficará bem mais baixo, e tudo bem: 24 bits têm espaço de sobra. Se o medidor da DAW fica no vermelho em algum momento, <strong>regrave</strong>.</p>
+<h2>46.4 Gravar com click e pré-roll</h2>
+<p>O <strong>click</strong> (metrônomo da DAW) mantém o andamento e permite editar e combinar tomadas depois. Gravar peças expressivas, com rubato, com click às vezes engessa; nesses casos grave <strong>sem click</strong> e aceite que a edição será mais manual. Para estudo, grave <strong>com click</strong> na maior parte do tempo.</p>
+<p>O <strong>pré-roll</strong> (ou contagem inicial) é o compasso de clique antes de a gravação começar. Use pelo menos um compasso inteiro, o que dá tempo de se posicionar e entrar no tempo.</p>
+<figure class="pauta"><div style="width:100%;margin:0 auto"><svg viewBox="0 0 1700 225" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="visible" id="x1nd94fp">
+   <desc>Engraved by Verovio 6.4.1[undefined]</desc>
+   <defs>
+      <g id="E050-x1nd94fp">
+         <path transform="scale(1,-1)" d="M441 -245c-23 -4 -48 -6 -76 -6c-59 0 -102 7 -130 20c-88 42 -150 93 -187 154c-26 44 -43 103 -48 176c0 6 -1 13 -1 19c0 54 15 111 45 170c29 57 65 106 110 148s96 85 153 127c-3 16 -8 46 -13 92c-4 43 -5 73 -5 89c0 117 16 172 69 257c34 54 64 82 89 82 c21 0 43 -30 69 -92s39 -115 41 -159v-15c0 -109 -21 -162 -67 -241c-13 -20 -63 -90 -98 -118c-13 -9 -25 -19 -37 -29l31 -181c8 1 18 2 28 2c58 0 102 -12 133 -35c59 -43 92 -104 98 -184c1 -7 1 -15 1 -22c0 -123 -87 -209 -181 -248c8 -57 17 -110 25 -162 c5 -31 6 -58 6 -80c0 -30 -5 -53 -14 -70c-35 -64 -88 -99 -158 -103c-5 0 -11 -1 -16 -1c-37 0 -72 10 -108 27c-50 24 -77 59 -80 105v11c0 29 7 55 20 76c18 28 45 42 79 44h6c49 0 93 -42 97 -87v-9c0 -51 -34 -86 -105 -106c17 -24 51 -36 102 -36c62 0 116 43 140 85 c9 16 13 41 13 74c0 20 -1 42 -5 67c-8 53 -18 106 -26 159zM461 939c-95 0 -135 -175 -135 -286c0 -24 2 -48 5 -71c50 39 92 82 127 128c40 53 60 100 60 140v8c-4 53 -22 81 -55 81h-2zM406 119l54 -326c73 25 110 78 110 161c0 7 0 15 -1 23c-7 95 -57 142 -151 142h-12 zM382 117c-72 -2 -128 -47 -128 -120v-7c2 -46 43 -99 75 -115c-3 -2 -7 -5 -10 -10c-70 33 -116 88 -123 172v11c0 68 44 126 88 159c23 17 49 29 78 36l-29 170c-21 -13 -52 -37 -92 -73c-50 -44 -86 -84 -109 -119c-45 -69 -67 -130 -67 -182v-13c5 -68 35 -127 93 -176 s125 -73 203 -73c25 0 50 3 75 9c-19 111 -36 221 -54 331z" />
+      </g>
+      <g id="E084-x1nd94fp">
+         <path transform="scale(1,-1)" d="M20 -78c84 97 114 180 134 329h170c-13 -32 -82 -132 -99 -151l-84 -97c-33 -36 -59 -63 -80 -81h162v102l127 123v-225h57v-39h-57v-34c0 -43 19 -65 57 -65v-34h-244v36c48 0 60 26 60 70v27h-203v39z" />
+      </g>
+      <g id="E4E3-x1nd94fp">
+         <path transform="scale(1,-1)" d="M0 -115v105c0 9 1 10 10 10h280c9 0 10 -1 10 -10v-105c0 -9 -1 -10 -10 -10h-280c-9 0 -10 1 -10 10z" />
+      </g>
+      <g id="E0A4-x1nd94fp">
+         <path transform="scale(1,-1)" d="M0 -39c0 68 73 172 200 172c66 0 114 -37 114 -95c0 -84 -106 -171 -218 -171c-64 0 -96 30 -96 94z" />
+      </g>
+      <g id="E0A2-x1nd94fp">
+         <path transform="scale(1,-1)" d="M198 133c102 0 207 -45 207 -133c0 -92 -118 -133 -227 -133c-101 0 -178 46 -178 133c0 88 93 133 198 133zM293 -21c0 14 -3 29 -8 44c-7 20 -18 38 -33 54c-20 21 -43 31 -68 31l-20 -2c-15 -5 -27 -14 -36 -28c-4 -9 -6 -17 -8 -24s-3 -16 -3 -27c0 -15 3 -34 9 -57 s18 -41 34 -55c15 -15 36 -23 62 -23c4 0 10 1 18 2c19 5 32 15 40 30s13 34 13 55z" />
+      </g>
+   </defs>
+   <style type="text/css">#x1nd94fp g.ending, #x1nd94fp g.fing, #x1nd94fp g.reh, #x1nd94fp g.tempo {font-weight:bold;}#x1nd94fp g.dir, #x1nd94fp g.dynam, #x1nd94fp g.mNum {font-style:italic;}#x1nd94fp g.label {font-weight:normal;}#x1nd94fp ellipse, #x1nd94fp path, #x1nd94fp polygon, #x1nd94fp polyline, #x1nd94fp rect {stroke:currentColor}#x1nd94fp g.cursor {fill:dodgerblue; color:dodgerblue;}#x1nd94fp g.cursor.chord {fill:limegreen; color:limegreen;}#x1nd94fp g.placeholder {visibility:hidden}</style>
+   <svg class="definition-scale" color="black" font-family="Times, serif" viewBox="0 0 15450 2040">
+      <g class="page-margin" transform="translate(300, 300)">
+         <g id="yjokh2n" class="mdiv pageMilestone" />
+         <g id="zdbuqix" class="score pageMilestone" />
+         <g id="y1exe694" class="system">
+            <g id="section-L1F1" class="section placeholder systemMilestone">
+               <ellipse cx="0" cy="0" rx="90" ry="90" />
+            </g>
+            <g id="measure-L1" class="measure">
+               <g id="staff-L1F1" class="staff">
+                  <path d="M0 360 L2796 360" stroke-width="13" />
+                  <path d="M0 540 L2796 540" stroke-width="13" />
+                  <path d="M0 720 L2796 720" stroke-width="13" />
+                  <path d="M0 900 L2796 900" stroke-width="13" />
+                  <path d="M0 1080 L2796 1080" stroke-width="13" />
+                  <g id="g1qgjy6i" class="clef">
+                     <use xlink:href="#E050-x1nd94fp" transform="translate(90, 900) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="h1fl3d4p" class="keySig" />
+                  <g id="idjwbd4" class="meterSig">
+                     <use xlink:href="#E084-x1nd94fp" transform="translate(721, 540) scale(0.72, 0.72)" />
+                     <use xlink:href="#E084-x1nd94fp" transform="translate(721, 900) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="layer-L1F1N1" class="layer">
+                     <g id="mrest-L6F1" class="mRest">
+                        <use xlink:href="#E4E3-x1nd94fp" transform="translate(1828, 540) scale(0.72, 0.72)" />
+                     </g>
+                  </g>
+               </g>
+               <g id="v86c9mq" class="barLine">
+                  <path d="M2783 360 L2783 1080" stroke-width="27" />
+               </g>
+            </g>
+            <g id="measure-L7" class="measure">
+               <g id="staff-L7F1N1" class="staff">
+                  <path d="M2796 360 L5749 360" stroke-width="13" />
+                  <path d="M2796 540 L5749 540" stroke-width="13" />
+                  <path d="M2796 720 L5749 720" stroke-width="13" />
+                  <path d="M2796 900 L5749 900" stroke-width="13" />
+                  <path d="M2796 1080 L5749 1080" stroke-width="13" />
+                  <g class="ledgerLines below">
+                     <path d="M2928 1260 L3250 1260" stroke-width="22" />
+                  </g>
+                  <g id="layer-L7F1N1" class="layer">
+                     <g id="note-L8F1" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-x1nd94fp" transform="translate(2976, 1260) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="v113k2jx" class="stem">
+                           <path d="M3193 1232 L3193 630" stroke-width="18" />
+                        </g>
+                        <g id="accid-L8F1" class="accid" />
+                     </g>
+                     <g id="note-L9F1" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-x1nd94fp" transform="translate(3666, 1170) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="w1g4omuo" class="stem">
+                           <path d="M3883 1142 L3883 540" stroke-width="18" />
+                        </g>
+                        <g id="accid-L9F1" class="accid" />
+                     </g>
+                     <g id="note-L10F1" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-x1nd94fp" transform="translate(4356, 1080) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="x1lx8xv9" class="stem">
+                           <path d="M4573 1052 L4573 450" stroke-width="18" />
+                        </g>
+                        <g id="accid-L10F1" class="accid" />
+                     </g>
+                     <g id="note-L11F1" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-x1nd94fp" transform="translate(5046, 990) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="y7d0fin" class="stem">
+                           <path d="M5263 962 L5263 360" stroke-width="18" />
+                        </g>
+                        <g id="accid-L11F1" class="accid" />
+                     </g>
+                  </g>
+               </g>
+               <g id="h1fin0ki" class="barLine">
+                  <path d="M5736 360 L5736 1080" stroke-width="27" />
+               </g>
+            </g>
+            <g id="measure-L12" class="measure">
+               <g id="staff-L12F1N1" class="staff">
+                  <path d="M5749 360 L7694 360" stroke-width="13" />
+                  <path d="M5749 540 L7694 540" stroke-width="13" />
+                  <path d="M5749 720 L7694 720" stroke-width="13" />
+                  <path d="M5749 900 L7694 900" stroke-width="13" />
+                  <path d="M5749 1080 L7694 1080" stroke-width="13" />
+                  <g id="layer-L12F1N1" class="layer">
+                     <g id="note-L13F1" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A2-x1nd94fp" transform="translate(5929, 900) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="accid-L13F1" class="accid" />
+                     </g>
+                  </g>
+               </g>
+               <g id="ayaartv" class="barLine">
+                  <path d="M7519 360 L7519 1080" stroke-width="27" />
+                  <path d="M7649 360 L7649 1080" stroke-width="90" />
+               </g>
+            </g>
+            <g id="m9h914e" class="systemMilestoneEnd section-L1F1" />
+         </g>
+         <g id="n1y8qlh4" class="pageMilestoneEnd zdbuqix" />
+         <g id="o14oqlkh" class="pageMilestoneEnd yjokh2n" />
+      </g>
+   </svg>
+</svg>
+</div><figcaption>Figura 46.2 — A estrutura de um take: um compasso de pré-roll (quatro cliques, nenhuma nota), depois a peça. Se a DAW grava a partir do compasso 2, o &#x27;ataque&#x27; da primeira nota cai exatamente no tempo 1.</figcaption></figure>
+<p>Faça <strong>várias tomadas</strong> (<em>takes</em>), no mínimo três, e escute sem se corrigir enquanto toca. As DAWs permitem gravar em <strong>camadas</strong> (<em>comping</em>): você marca o melhor trecho de cada take e a DAW os junta em uma versão final. O que se aprende ao escutar o próprio <em>comping</em> é um bom estudo: os trechos que sempre ficam ruins são os que ainda precisam de estudo (capítulo 44).</p>
+<h2>46.5 Gravar e editar MIDI</h2>
+<p>Gravar MIDI é gravar a <strong>partitura de execução</strong>: a DAW guarda cada nota com início, duração e velocity. As vantagens são grandes:</p>
+<ul>
+<li><strong>Trocar o som</strong> depois: o mesmo take pode soar como piano de cauda, piano elétrico ou cordas;</li>
+<li><strong>Corrigir uma nota errada</strong> sem regravar;</li>
+<li><strong>Ajustar a dinâmica</strong> movendo o gráfico de velocity de cada nota;</li>
+<li><strong>Transpor</strong> para outro tom em um clique (capítulo 38);</li>
+<li><strong>Imprimir</strong> a partitura do que se tocou (com ressalvas: a gravação MIDI não sabe separar um mi bemol de um ré sustenido).</li>
+</ul>
+<p>A ferramenta de edição mais usada é a <strong>quantização</strong>: o programa puxa cada nota para a <strong>grade</strong> rítmica mais próxima (colcheia, semicolcheia, tercina). Cuidado: ela deixa a música <strong>tecnicamente certa e musicalmente morta</strong>, porque o fraseado humano mora nas pequenas diferenças de tempo. Use quantização <strong>parcial</strong> (por exemplo, 50% ou 70%) para corrigir sem endurecer, e escolha a grade correta: uma música em swing não pode ser quantizada em colcheias retas.</p>
+<figure class="pauta"><div style="width:100%;margin:0 auto"><svg viewBox="0 0 1700 237" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="visible" id="zu1pj9k">
+   <desc>Engraved by Verovio 6.4.1[undefined]</desc>
+   <defs>
+      <g id="E050-zu1pj9k">
+         <path transform="scale(1,-1)" d="M441 -245c-23 -4 -48 -6 -76 -6c-59 0 -102 7 -130 20c-88 42 -150 93 -187 154c-26 44 -43 103 -48 176c0 6 -1 13 -1 19c0 54 15 111 45 170c29 57 65 106 110 148s96 85 153 127c-3 16 -8 46 -13 92c-4 43 -5 73 -5 89c0 117 16 172 69 257c34 54 64 82 89 82 c21 0 43 -30 69 -92s39 -115 41 -159v-15c0 -109 -21 -162 -67 -241c-13 -20 -63 -90 -98 -118c-13 -9 -25 -19 -37 -29l31 -181c8 1 18 2 28 2c58 0 102 -12 133 -35c59 -43 92 -104 98 -184c1 -7 1 -15 1 -22c0 -123 -87 -209 -181 -248c8 -57 17 -110 25 -162 c5 -31 6 -58 6 -80c0 -30 -5 -53 -14 -70c-35 -64 -88 -99 -158 -103c-5 0 -11 -1 -16 -1c-37 0 -72 10 -108 27c-50 24 -77 59 -80 105v11c0 29 7 55 20 76c18 28 45 42 79 44h6c49 0 93 -42 97 -87v-9c0 -51 -34 -86 -105 -106c17 -24 51 -36 102 -36c62 0 116 43 140 85 c9 16 13 41 13 74c0 20 -1 42 -5 67c-8 53 -18 106 -26 159zM461 939c-95 0 -135 -175 -135 -286c0 -24 2 -48 5 -71c50 39 92 82 127 128c40 53 60 100 60 140v8c-4 53 -22 81 -55 81h-2zM406 119l54 -326c73 25 110 78 110 161c0 7 0 15 -1 23c-7 95 -57 142 -151 142h-12 zM382 117c-72 -2 -128 -47 -128 -120v-7c2 -46 43 -99 75 -115c-3 -2 -7 -5 -10 -10c-70 33 -116 88 -123 172v11c0 68 44 126 88 159c23 17 49 29 78 36l-29 170c-21 -13 -52 -37 -92 -73c-50 -44 -86 -84 -109 -119c-45 -69 -67 -130 -67 -182v-13c5 -68 35 -127 93 -176 s125 -73 203 -73c25 0 50 3 75 9c-19 111 -36 221 -54 331z" />
+      </g>
+      <g id="E084-zu1pj9k">
+         <path transform="scale(1,-1)" d="M20 -78c84 97 114 180 134 329h170c-13 -32 -82 -132 -99 -151l-84 -97c-33 -36 -59 -63 -80 -81h162v102l127 123v-225h57v-39h-57v-34c0 -43 19 -65 57 -65v-34h-244v36c48 0 60 26 60 70v27h-203v39z" />
+      </g>
+      <g id="E0A4-zu1pj9k">
+         <path transform="scale(1,-1)" d="M0 -39c0 68 73 172 200 172c66 0 114 -37 114 -95c0 -84 -106 -171 -218 -171c-64 0 -96 30 -96 94z" />
+      </g>
+      <g id="E883-zu1pj9k">
+         <path transform="scale(1,-1)" d="M161 326c52 0 94 -17 94 -68c0 -50 -40 -76 -82 -94c26 -21 39 -42 39 -64c0 -52 -56 -100 -118 -100h-12c-40 0 -82 23 -82 56c0 30 12 49 37 49c17 0 31 -16 34 -31c0 -5 -4 -12 -11 -21c-7 -5 -13 -10 -13 -21l11 -9l17 -4c21 0 40 12 56 37c13 21 19 45 19 70 c-9 30 -28 35 -66 35l6 23c34 0 60 4 77 13c20 11 30 35 30 70c0 28 -12 38 -39 40l-20 -3c-8 -3 -12 -9 -12 -16c2 -7 4 -11 5 -14l4 -11l3 -10l-3 -12c-5 -6 -11 -11 -20 -13c-2 0 -4 -1 -6 -1c-16 0 -30 13 -30 28c0 39 43 71 82 71z" />
+      </g>
+   </defs>
+   <style type="text/css">#zu1pj9k g.ending, #zu1pj9k g.fing, #zu1pj9k g.reh, #zu1pj9k g.tempo {font-weight:bold;}#zu1pj9k g.dir, #zu1pj9k g.dynam, #zu1pj9k g.mNum {font-style:italic;}#zu1pj9k g.label {font-weight:normal;}#zu1pj9k ellipse, #zu1pj9k path, #zu1pj9k polygon, #zu1pj9k polyline, #zu1pj9k rect {stroke:currentColor}#zu1pj9k g.cursor {fill:dodgerblue; color:dodgerblue;}#zu1pj9k g.cursor.chord {fill:limegreen; color:limegreen;}#zu1pj9k g.placeholder {visibility:hidden}</style>
+   <svg class="definition-scale" color="black" font-family="Times, serif" viewBox="0 0 15450 2150">
+      <g class="page-margin" transform="translate(300, 300)">
+         <g id="a1uqo5x1" class="mdiv pageMilestone" />
+         <g id="e13ve1oy" class="score pageMilestone" />
+         <g id="z1b4yiu2" class="system">
+            <g id="r1o5rzkg" class="section placeholder systemMilestone">
+               <ellipse cx="0" cy="-270" rx="90" ry="90" />
+            </g>
+            <g id="abcLine06" class="pb placeholder">
+               <ellipse cx="0" cy="0" rx="90" ry="90" />
+            </g>
+            <g id="g1evmoim" class="measure">
+               <g id="p1pt82ir" class="staff">
+                  <path d="M0 360 L4896 360" stroke-width="13" />
+                  <path d="M0 540 L4896 540" stroke-width="13" />
+                  <path d="M0 720 L4896 720" stroke-width="13" />
+                  <path d="M0 900 L4896 900" stroke-width="13" />
+                  <path d="M0 1080 L4896 1080" stroke-width="13" />
+                  <g id="h1s3pmhq" class="clef">
+                     <use xlink:href="#E050-zu1pj9k" transform="translate(90, 900) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="iu2mnj6" class="keySig" />
+                  <g id="jq2rg7r" class="meterSig">
+                     <use xlink:href="#E084-zu1pj9k" transform="translate(721, 540) scale(0.72, 0.72)" />
+                     <use xlink:href="#E084-zu1pj9k" transform="translate(721, 900) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="t7fxfdm" class="layer">
+                     <g id="w1j4urcg" class="beam">
+                        <polygon points="1283,1260 1751,1260 1751,1170 1283,1170" />
+                        <g id="u1jb7vdu" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-zu1pj9k" transform="translate(1283, 630) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="h11l5w1o" class="stem">
+                              <path d="M1292 658 L1292 1242" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="v1gzn1dz" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-zu1pj9k" transform="translate(1733, 630) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="i1efbuwe" class="stem">
+                              <path d="M1742 658 L1742 1242" stroke-width="18" />
+                           </g>
+                        </g>
+                     </g>
+                     <g id="z1g4t8ib" class="beam">
+                        <polygon points="2183,1260 2651,1260 2651,1170 2183,1170" />
+                        <g id="xks2baa" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-zu1pj9k" transform="translate(2183, 630) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="j85psob" class="stem">
+                              <path d="M2192 658 L2192 1242" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="y1tdr05p" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-zu1pj9k" transform="translate(2633, 630) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="ko4nyo0" class="stem">
+                              <path d="M2642 658 L2642 1242" stroke-width="18" />
+                           </g>
+                        </g>
+                     </g>
+                     <g id="c1jxa5hj" class="beam">
+                        <polygon points="3083,1260 3551,1260 3551,1170 3083,1170" />
+                        <g id="aa4k28f" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-zu1pj9k" transform="translate(3083, 630) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="ldy54h7" class="stem">
+                              <path d="M3092 658 L3092 1242" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="b1isk8pn" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-zu1pj9k" transform="translate(3533, 630) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="m13n4eae" class="stem">
+                              <path d="M3542 658 L3542 1242" stroke-width="18" />
+                           </g>
+                        </g>
+                     </g>
+                     <g id="f1jj3x2d" class="beam">
+                        <polygon points="3983,1260 4451,1260 4451,1170 3983,1170" />
+                        <g id="d1sp4gui" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-zu1pj9k" transform="translate(3983, 630) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="n1oh6zz7" class="stem">
+                              <path d="M3992 658 L3992 1242" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="e136qyp7" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-zu1pj9k" transform="translate(4433, 630) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="o1fm5mal" class="stem">
+                              <path d="M4442 658 L4442 1242" stroke-width="18" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="oxopyu7" class="barLine">
+                  <path d="M4883 360 L4883 1080" stroke-width="27" />
+               </g>
+            </g>
+            <g id="lbnkbwr" class="measure">
+               <g id="uagu4jm" class="staff">
+                  <path d="M4896 360 L9571 360" stroke-width="13" />
+                  <path d="M4896 540 L9571 540" stroke-width="13" />
+                  <path d="M4896 720 L9571 720" stroke-width="13" />
+                  <path d="M4896 900 L9571 900" stroke-width="13" />
+                  <path d="M4896 1080 L9571 1080" stroke-width="13" />
+                  <g id="q1aiql0r" class="layer">
+                     <g id="r12eflzp" class="tuplet">
+                        <g id="p1iti0rf" class="tupletNum">
+                           <use xlink:href="#E883-zu1pj9k" transform="translate(5400, 1557) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="via6y9x" class="beam">
+                           <polygon points="5076,1260 5814,1260 5814,1170 5076,1170" />
+                           <g id="scr4eop" class="note">
+                              <g class="notehead">
+                                 <use xlink:href="#E0A4-zu1pj9k" transform="translate(5076, 630) scale(0.72, 0.72)" />
+                              </g>
+                              <g id="q8ddhw2" class="stem">
+                                 <path d="M5085 658 L5085 1242" stroke-width="18" />
+                              </g>
+                           </g>
+                           <g id="t19indhc" class="note">
+                              <g class="notehead">
+                                 <use xlink:href="#E0A4-zu1pj9k" transform="translate(5436, 630) scale(0.72, 0.72)" />
+                              </g>
+                              <g id="r1dsmd77" class="stem">
+                                 <path d="M5445 658 L5445 1242" stroke-width="18" />
+                              </g>
+                           </g>
+                           <g id="ukqss6x" class="note">
+                              <g class="notehead">
+                                 <use xlink:href="#E0A4-zu1pj9k" transform="translate(5796, 630) scale(0.72, 0.72)" />
+                              </g>
+                              <g id="sy4pcbz" class="stem">
+                                 <path d="M5805 658 L5805 1242" stroke-width="18" />
+                              </g>
+                           </g>
+                        </g>
+                     </g>
+                     <g id="wif4ed9" class="tuplet">
+                        <g id="tlq0ywh" class="tupletNum">
+                           <use xlink:href="#E883-zu1pj9k" transform="translate(6480, 1557) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="a145es4i" class="beam">
+                           <polygon points="6156,1260 6894,1260 6894,1170 6156,1170" />
+                           <g id="x1o2iuux" class="note">
+                              <g class="notehead">
+                                 <use xlink:href="#E0A4-zu1pj9k" transform="translate(6156, 630) scale(0.72, 0.72)" />
+                              </g>
+                              <g id="u1h2i9xk" class="stem">
+                                 <path d="M6165 658 L6165 1242" stroke-width="18" />
+                              </g>
+                           </g>
+                           <g id="yesnhpu" class="note">
+                              <g class="notehead">
+                                 <use xlink:href="#E0A4-zu1pj9k" transform="translate(6516, 630) scale(0.72, 0.72)" />
+                              </g>
+                              <g id="v119h6up" class="stem">
+                                 <path d="M6525 658 L6525 1242" stroke-width="18" />
+                              </g>
+                           </g>
+                           <g id="z3wyee0" class="note">
+                              <g class="notehead">
+                                 <use xlink:href="#E0A4-zu1pj9k" transform="translate(6876, 630) scale(0.72, 0.72)" />
+                              </g>
+                              <g id="wmb8ic0" class="stem">
+                                 <path d="M6885 658 L6885 1242" stroke-width="18" />
+                              </g>
+                           </g>
+                        </g>
+                     </g>
+                     <g id="b1hlu3zh" class="tuplet">
+                        <g id="x169es9e" class="tupletNum">
+                           <use xlink:href="#E883-zu1pj9k" transform="translate(7560, 1557) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="fo3cuum" class="beam">
+                           <polygon points="7236,1260 7974,1260 7974,1170 7236,1170" />
+                           <g id="cw5rvwh" class="note">
+                              <g class="notehead">
+                                 <use xlink:href="#E0A4-zu1pj9k" transform="translate(7236, 630) scale(0.72, 0.72)" />
+                              </g>
+                              <g id="y1d6ea8o" class="stem">
+                                 <path d="M7245 658 L7245 1242" stroke-width="18" />
+                              </g>
+                           </g>
+                           <g id="d100od0q" class="note">
+                              <g class="notehead">
+                                 <use xlink:href="#E0A4-zu1pj9k" transform="translate(7596, 630) scale(0.72, 0.72)" />
+                              </g>
+                              <g id="zl9xz0o" class="stem">
+                                 <path d="M7605 658 L7605 1242" stroke-width="18" />
+                              </g>
+                           </g>
+                           <g id="elpjqgj" class="note">
+                              <g class="notehead">
+                                 <use xlink:href="#E0A4-zu1pj9k" transform="translate(7956, 630) scale(0.72, 0.72)" />
+                              </g>
+                              <g id="adp4249" class="stem">
+                                 <path d="M7965 658 L7965 1242" stroke-width="18" />
+                              </g>
+                           </g>
+                        </g>
+                     </g>
+                     <g id="g1kbaxdl" class="tuplet">
+                        <g id="ba0rbk1" class="tupletNum">
+                           <use xlink:href="#E883-zu1pj9k" transform="translate(8640, 1557) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="k1fn4t97" class="beam">
+                           <polygon points="8316,1260 9054,1260 9054,1170 8316,1170" />
+                           <g id="hiip6v7" class="note">
+                              <g class="notehead">
+                                 <use xlink:href="#E0A4-zu1pj9k" transform="translate(8316, 630) scale(0.72, 0.72)" />
+                              </g>
+                              <g id="cjxsl1z" class="stem">
+                                 <path d="M8325 658 L8325 1242" stroke-width="18" />
+                              </g>
+                           </g>
+                           <g id="ivofoix" class="note">
+                              <g class="notehead">
+                                 <use xlink:href="#E0A4-zu1pj9k" transform="translate(8676, 630) scale(0.72, 0.72)" />
+                              </g>
+                              <g id="d14709gb" class="stem">
+                                 <path d="M8685 658 L8685 1242" stroke-width="18" />
+                              </g>
+                           </g>
+                           <g id="j1933fc" class="note">
+                              <g class="notehead">
+                                 <use xlink:href="#E0A4-zu1pj9k" transform="translate(9036, 630) scale(0.72, 0.72)" />
+                              </g>
+                              <g id="e1x8xeai" class="stem">
+                                 <path d="M9045 658 L9045 1242" stroke-width="18" />
+                              </g>
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="t10a8ytl" class="barLine">
+                  <path d="M9396 360 L9396 1080" stroke-width="27" />
+                  <path d="M9526 360 L9526 1080" stroke-width="90" />
+               </g>
+            </g>
+            <g id="abcLine07" class="sb placeholder">
+               <ellipse cx="9571" cy="0" rx="90" ry="90" />
+            </g>
+            <g id="e1djvyzu" class="systemMilestoneEnd r1o5rzkg" />
+         </g>
+         <g id="f2pbn05" class="pageMilestoneEnd e13ve1oy" />
+         <g id="gc4x529" class="pageMilestoneEnd a1uqo5x1" />
+      </g>
+   </svg>
+</svg>
+</div><figcaption>Figura 46.3 — Duas grades de quantização: colcheias retas no compasso 1 e tercinas de colcheia (a base do swing e do compasso composto) no compasso 2. Quantizar uma música em tercinas na grade de colcheias achata o balanço.</figcaption></figure>
+<div class="admonition atencao">
+<p class="admonition-title">Velocity é fraseado</p>
+<p>Em um take MIDI, apagar a dinâmica (deixar todas as notas com a mesma velocity) é o jeito mais rápido de deixar o piano "de caixa de música". Se for editar, <strong>mexa nas notas erradas</strong>, e não no conjunto.</p>
+</div>
+<h2>46.6 Gravar um piano acústico com microfones</h2>
+<p>O piano acústico é um dos instrumentos mais difíceis de captar, porque o som sai de muitos pontos (cordas, tampo, madeira) e muda com a sala. Três técnicas básicas, com dois microfones:</p>
+<table>
+<thead>
+<tr>
+<th>Técnica</th>
+<th>Como</th>
+<th>Resultado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Par espaçado (AB)</td>
+<td>dois microfones separados (cerca de 40 a 80 cm) apontando para as cordas</td>
+<td>imagem larga; cuidado com cancelamentos de fase</td>
+</tr>
+<tr>
+<td>XY</td>
+<td>dois microfones cardioides cruzados, cápsulas juntas, em 90°</td>
+<td>imagem estável, mono compatível</td>
+</tr>
+<tr>
+<td>ORTF</td>
+<td>dois cardioides a 110°, afastados 17 cm</td>
+<td>equilíbrio entre largura e estabilidade</td>
+</tr>
+</tbody>
+</table>
+<p>Para um piano de cauda, os microfones ficam, em geral, a algumas dezenas de centímetros acima das cordas, com a tampa aberta. O piano vertical (de armário) pede microfones atrás ou em cima, ou diante do tampo, com a tampa frontal aberta. Dois cuidados valem para todos: <strong>teste a posição ouvindo</strong> (os fones ajudam a achar o ponto onde o piano soa melhor) e <strong>não grave o ruído do ambiente</strong>: ar-condicionado, geladeira e ventilador entram no microfone mais do que se imagina.</p>
+<div class="admonition curiosidade">
+<p class="admonition-title">A sala toca junto</p>
+<p>Uma sala com muito eco (paredes nuas, piso de cerâmica) cria reflexões que atrapalham as notas rápidas. Cortinas, tapetes, estantes de livros e sofás ajudam a "secar" o som. Em home studios, o tratamento acústico mais eficiente é o mais barato: cobrir as primeiras reflexões (as paredes e o teto próximos ao microfone) com material absorvente.</p>
+</div>
+<h2>46.7 Mixagem básica</h2>
+<p><strong>Mixar</strong> é equilibrar as trilhas e dar-lhes um espaço no som final. Para um piano solo, a mixagem é simples e deve ser <strong>discreta</strong>; o piano já soa bem sozinho. Quatro ferramentas bastam:</p>
+<ol>
+<li><strong>Volume e panorama</strong>: em gravação estéreo, não mexa; em MIDI com instrumento virtual, confira se o panorama imita o piano real (graves à esquerda, agudos à direita, do ponto de vista do pianista).</li>
+<li><strong>Equalização (EQ)</strong>: corte o que atrapalha e evite realçar o que já está bom. Um filtro <strong>passa-alta</strong> muito grave (abaixo de uns 25 Hz) tira o ruído que não faz parte do piano. Se o som está "embolado", um pequeno corte nos graves médios (200 a 400 Hz) costuma limpar; se está "fosco", um leve realce acima de 5 kHz traz o brilho.</li>
+<li><strong>Compressão</strong>: reduz a diferença entre sons fortes e fracos. No piano, use pouco (relação baixa, 2:1, reduzindo no máximo 2 a 3 dB nos picos), para não achatar a dinâmica que você estudou.</li>
+<li><strong>Reverberação</strong>: dá a sensação de espaço. Para piano, uma reverb de sala ou de câmara curta, com pouco volume, é o suficiente; reverb demais cobre o fraseado e esconde defeitos, que continuam lá.</li>
+</ol>
+<p>A ordem de trabalho: primeiro <strong>escute sem mexer</strong>; depois mude <strong>uma coisa por vez</strong> e compare com o original (a maioria das DAWs tem um botão "bypass" para isso). Se você não notar diferença, não deixe o efeito ligado.</p>
+<h2>46.8 Exportar e guardar</h2>
+<p>Quando a mixagem termina, <strong>exporte</strong> o resultado, um arquivo de áudio. Os formatos mais comuns:</p>
+<table>
+<thead>
+<tr>
+<th>Formato</th>
+<th>Uso</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>WAV (24 bits, a mesma taxa do projeto)</td>
+<td>arquivo "mestre", sem perda; guarde sempre</td>
+</tr>
+<tr>
+<td>MP3 (320 kbps) ou AAC</td>
+<td>envio, redes sociais, celular</td>
+</tr>
+<tr>
+<td>MIDI (.mid)</td>
+<td>partitura de execução; leve e editável</td>
+</tr>
+</tbody>
+</table>
+<p>Plataformas de streaming costumam <strong>normalizar</strong> o volume em torno de <strong>−14 LUFS</strong> (uma medida de volume percebido), e baixam o que estiver mais alto, então não adianta "esmagar" o som para ele parecer maior. Entregue um arquivo com picos <strong>abaixo de −1 dBFS</strong> e deixe a plataforma ajustar.</p>
+<p>Por fim, <strong>faça backup</strong>: o projeto (a pasta com áudio, MIDI e arquivos da DAW) em pelo menos dois lugares, um deles fora de casa (nuvem). Perder um take bom por falha de disco acontece mais do que se diz.</p>
+<h2>46.9 Resumo</h2>
+<div class="admonition sintese">
+<p class="admonition-title">O que ficou</p>
+<ul>
+<li>Três caminhos: <strong>áudio direto, MIDI e microfone</strong>; no digital, grave áudio e MIDI juntos.</li>
+<li>O equipamento mínimo é uma <strong>interface</strong> (ou piano com USB), uma <strong>DAW</strong> e <strong>fones</strong>; grave em <strong>24 bits</strong> e uma taxa fixa (44,1 ou 48 kHz).</li>
+<li><strong>Gain staging</strong>: picos entre −12 e −6 dBFS; nunca passar de 0 (distorção digital não tem conserto).</li>
+<li>Use <strong>click e pré-roll</strong>, faça <strong>vários takes</strong> e monte o melhor.</li>
+<li>No MIDI, a <strong>quantização</strong> deve ser parcial e na grade certa; a <strong>velocity</strong> é o fraseado.</li>
+<li>Microfonação: <strong>AB, XY, ORTF</strong>; a sala conta tanto quanto o microfone.</li>
+<li>Na mixagem, <strong>menos é mais</strong>: EQ leve, compressão suave, reverb curta.</li>
+<li>Exporte um <strong>WAV mestre</strong>, faça <strong>backup</strong> e escute em mais de um aparelho.</li>
+</ul>
+</div>
+<h2>46.10 Exercícios</h2>
+<div class="admonition exercicio">
+<p class="admonition-title">Exercício 1 — Nível de gravação</p>
+<p>Um medidor mostra picos de −2 dBFS no trecho mais forte e −30 dBFS no mais suave. O que você deve fazer com o ganho de entrada? Por que o trecho suave "baixo" não é problema em 24 bits?</p>
+</div>
+<div class="admonition exercicio">
+<p class="admonition-title">Exercício 2 — Faixa dinâmica</p>
+<p>Quantos decibéis de faixa dinâmica têm 16 bits e 24 bits? Use a aproximação de 6 dB por bit.</p>
+</div>
+<div class="admonition exercicio">
+<p class="admonition-title">Exercício 3 — A grade certa</p>
+<p>Uma peça de blues em swing (colcheias em tercinas) foi quantizada em colcheias retas e "ficou dura". Qual grade deveria ser usada, e por quê?</p>
+</div>
+<div class="admonition exercicio">
+<p class="admonition-title">Exercício 4 — Três takes</p>
+<p>Grave a Cantiga do Estudante (capítulo 44) três vezes, com click a 60 BPM e um compasso de pré-roll. Escute os três sem tocar. Anote, para cada take, o melhor compasso e o pior. Monte um quarto take juntando os melhores trechos.</p>
+</div>
+<div class="admonition exercicio">
+<p class="admonition-title">Exercício 5 — Plano de prática (semana 46)</p>
+<p>Todos os dias, 20 minutos: 5 minutos de ajuste de ganho (testar o trecho mais forte e deixar os picos em torno de −9 dBFS); 8 minutos gravando três takes de uma peça já estudada, com click; 5 minutos de escuta crítica, anotando os compassos a estudar; 2 minutos de exportar o melhor take em WAV e MP3. Critério de sucesso: um arquivo final sem distorção, com picos abaixo de −1 dBFS e sem erros audíveis de pulso.</p>
+</div>
+<p><strong>Respostas:</strong> (1) Reduza o ganho: um pico de −2 dBFS está perigosamente perto do zero, e a margem recomendada é de −12 a −6 dBFS. O trecho suave em −30 dBFS é aceitável em 24 bits, que têm cerca de 144 dB de faixa, de modo que ainda sobra muito espaço acima do ruído. (2) 16 x 6 = 96 dB; 24 x 6 = 144 dB. (3) A grade de <strong>tercinas de colcheia</strong>, porque o swing divide o tempo em três partes, e não em duas; a grade reta empurra as notas para posições que o músico nunca tocou. (4) Pessoal; se o pior compasso dos três takes for sempre o mesmo, ele é o próximo a estudar. (5) Pessoal.</p>

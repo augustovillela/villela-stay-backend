@@ -1,0 +1,969 @@
+<!--META {"arquivo": "44-gravacao-e-home-studio", "modulo": "44", "titulo": "Gravação e home studio", "subtitulo": "A gravação é uma lupa. Ela não esconde o que você toca, só mostra. Por isso gravar-se é o melhor professor que existe, e o mais honesto.", "meta": "<span>Augusto Villela</span><span>Leitura de 16 min</span><span>Capítulo 44 de 48</span><span>Parte VI — Equipamento e prática</span>", "descricao": "A gravação é uma lupa. Ela não esconde o que você toca, só mostra. Por isso gravar-se é o melhor professor que existe, e o mais honesto.", "gratuito": true, "resumo_html": "<ul>\n<li>Montar um home studio mínimo para gravar baixo, com interface, fones e programa de gravação</li>\n<li>Regular o nível de entrada com margem, evitar clipping e calcular a latência</li>\n<li>Gravar em linha (DI), com microfone ou com os dois, e alinhar as fases</li>\n<li>Gravar com click, fazer tomadas e escolher o melhor de cada uma</li>\n<li>Dar os primeiros passos na mixagem do baixo: filtro, compressor, equalização e convivência com o bumbo</li>\n</ul>", "aplicar_html": "", "indice": ["44.1 Por que o baixo é difícil de gravar", "44.2 O que você precisa", "44.3 Regular o nível: o ganho", "44.4 Gravar em linha (DI)", "44.5 Gravar o amplificador com microfone", "44.6 Gravar a performance: click, tomadas e escolha", "44.7 Edição e timing", "44.8 Mixagem do baixo: o básico", "44.9 Antes de apertar o botão de gravar"]} -->
+<h2>44.1 Por que o baixo é difícil de gravar</h2>
+<p>O baixo elétrico é, ao mesmo tempo, o instrumento mais simples de gravar (basta ligar um cabo na interface) e o mais difícil de gravar <strong>bem</strong>. Duas razões explicam isso.</p>
+<p>A primeira é física: as frequências graves são difíceis de controlar. Uma sala doméstica com paredes paralelas e sem tratamento acústico amplifica certas notas graves e engole outras, de modo que o que você ouve nos monitores não corresponde ao que está gravado. A segunda é musical: o baixo divide as frequências com o bumbo (capítulo 38), e quando os dois não se encaixam, a mixagem inteira fica sem chão.</p>
+<p>A boa notícia é que gravar o baixo é um processo que se aprende por etapas, e muita coisa pode ser feita com equipamento simples. Este capítulo percorre o caminho desde o primeiro cabo até a mixagem básica, com foco em decisões práticas.</p>
+<h2>44.2 O que você precisa</h2>
+<p>Para gravar um baixo em casa, o conjunto mínimo é:</p>
+<ul>
+<li><strong>O baixo, regulado e com cordas em bom estado</strong> (capítulo 3). Nenhuma mixagem corrige um baixo desafinado ou com trastes zumbindo.</li>
+<li><strong>Um cabo de qualidade</strong>, curto (3 metros bastam), sem falhas. Um cabo ruim gera estalos e ruído.</li>
+<li><strong>Uma interface de áudio</strong> com entrada para instrumento (também chamada de <strong>Hi-Z</strong>, de alta impedância). A interface converte o sinal analógico do baixo em dados digitais e devolve o áudio para os fones.</li>
+<li><strong>Fones de ouvido fechados</strong>, para monitorar sem que o som vaze para o microfone.</li>
+<li><strong>Um programa de gravação</strong> (DAW: <em>digital audio workstation</em>), que grava, edita e mixa. Há opções gratuitas e pagas, todas suficientes para começar.</li>
+<li><strong>Monitores de estúdio ou um bom par de fones abertos</strong>, para mixar. Caixas de som comuns exageram ou escondem o grave.</li>
+</ul>
+<p>Um detalhe técnico importante: no Windows, use o <strong>driver ASIO</strong> da interface, que garante baixa latência. No macOS, o sistema já oferece isso com o Core Audio.</p>
+<h3>Latência: o atraso que você sente</h3>
+<p><strong>Latência</strong> é o intervalo entre tocar a nota e ouvi-la nos fones. Ela depende do <strong>buffer</strong>, a quantidade de amostras que o computador processa de cada vez: quanto menor, menos atraso, mas mais esforço para o computador (e risco de estalos). A latência de uma direção, em milissegundos, é o tamanho do buffer dividido pela taxa de amostragem, multiplicado por mil:</p>
+<table>
+<thead>
+<tr>
+<th>Buffer (amostras)</th>
+<th>Latência a 48 kHz (uma direção)</th>
+<th>Uso típico</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>64</td>
+<td>1,3 ms</td>
+<td>Gravação, com monitoramento ao vivo</td>
+</tr>
+<tr>
+<td>128</td>
+<td>2,7 ms</td>
+<td>Gravação confortável</td>
+</tr>
+<tr>
+<td>256</td>
+<td>5,3 ms</td>
+<td>Limite para tocar sem incômodo</td>
+</tr>
+<tr>
+<td>512</td>
+<td>10,7 ms</td>
+<td>Mixagem (com tudo carregado)</td>
+</tr>
+<tr>
+<td>1024</td>
+<td>21,3 ms</td>
+<td>Mixagem pesada; inviável para tocar</td>
+</tr>
+</tbody>
+</table>
+<p>O atraso total, ida e volta (entrada, processamento e saída), é cerca do dobro, mais o das conversões. A regra é: <strong>grave com o buffer baixo</strong> (64 ou 128) e <strong>mixe com o buffer alto</strong>. Se ouvir estalos ao gravar, suba o buffer um nível. Algumas interfaces têm uma saída de <strong>monitoramento direto</strong>, que devolve o sinal da entrada aos fones sem passar pelo computador: latência zero.</p>
+<h2>44.3 Regular o nível: o ganho</h2>
+<p>O ganho de entrada é o controle mais importante da gravação. Se for <strong>baixo demais</strong>, o sinal fica próximo do ruído de fundo da interface, e ao subir o volume depois o chiado aparece. Se for <strong>alto demais</strong>, o sinal ultrapassa o limite do conversor e <strong>distorce</strong> (o <em>clipping</em>), um estrago irreversível.</p>
+<p>A boa prática, na gravação digital de 24 bits (que oferece uma margem enorme, de cerca de 144 dB em teoria), é gravar com os picos entre <strong>−12 e −6 dBFS</strong>, isto é, de 6 a 12 decibéis abaixo do limite, que é 0 dBFS. Não há ganho de qualidade em encostar no topo; há risco. A forma de regular:</p>
+<ol>
+<li>Toque a parte <strong>mais forte</strong> da música (um refrão, o slap mais agressivo).</li>
+<li>Ajuste o ganho até os picos do medidor ficarem em torno de −8 dBFS.</li>
+<li>Confira se o indicador de clipping (geralmente vermelho) <strong>nunca</strong> acende.</li>
+</ol>
+<div class="admonition atencao">
+<p class="admonition-title">Sample rate e profundidade</p>
+<p>Configure o projeto em <strong>48 kHz e 24 bits</strong> (ou 44,1 kHz, se o destino final for um CD). Taxas mais altas (96 kHz) consomem mais espaço e processamento, e as diferenças são mínimas para o ouvinte. O que mais importa é manter a mesma taxa do começo ao fim do projeto.</p>
+</div>
+<h2>44.4 Gravar em linha (DI)</h2>
+<p>A forma mais simples e prática é gravar o baixo <strong>em linha</strong>, ou <strong>DI</strong> (<em>direct injection</em>): o cabo vai do baixo para a entrada Hi-Z da interface, sem passar por amplificador nem microfone. O resultado é um sinal "cru", limpo, com todo o grave do instrumento e todos os detalhes da técnica, inclusive os erros.</p>
+<p>As vantagens são claras: é silencioso (ótimo em apartamento), não depende da acústica da sala e permite trabalhar o timbre depois, com simuladores de amplificador e caixa, ou até <strong>reamplificando</strong> o sinal gravado por um amplificador real (o <em>reamp</em>). A desvantagem é que o sinal DI sozinho costuma soar "chato" e sem personalidade, porque falta a resposta do amplificador e da caixa.</p>
+<p>Para planejar a mixagem, vale conhecer a faixa que o baixo ocupa. As frequências fundamentais das cordas soltas (som real) são:</p>
+<table>
+<thead>
+<tr>
+<th>Corda</th>
+<th>Nota</th>
+<th>Frequência</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5ª (Si, no baixo de 5 cordas)</td>
+<td>Si0</td>
+<td>30,9 Hz</td>
+</tr>
+<tr>
+<td>4ª</td>
+<td>Mi1</td>
+<td>41,2 Hz</td>
+</tr>
+<tr>
+<td>3ª</td>
+<td>Lá1</td>
+<td>55,0 Hz</td>
+</tr>
+<tr>
+<td>2ª</td>
+<td>Ré2</td>
+<td>73,4 Hz</td>
+</tr>
+<tr>
+<td>1ª</td>
+<td>Sol2</td>
+<td>98,0 Hz</td>
+</tr>
+</tbody>
+</table>
+<figure class=""><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 122" class="tec"><rect x="1" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="31" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="61" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="76.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Mi1</text><rect x="91" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="121" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="151" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="166.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Lá1</text><rect x="181" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="211" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="241" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="256.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Ré2</text><rect x="271" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="301" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="331" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="346.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Sol2</text><rect x="361" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="391" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="22" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="52" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="112" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="142" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="172" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="232" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="262" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="322" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="352" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="382" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><text x="16.0" y="116" text-anchor="middle" font-family="Inter" font-size="10" fill="#2E5E9E">Dó4</text><text x="226.0" y="116" text-anchor="middle" font-family="Inter" font-size="10" fill="#2E5E9E">Dó5</text></svg><figcaption>Figura 44.1 — Posição relativa das quatro cordas soltas (som real) num teclado de duas oitavas: Mi1 (41,2 Hz), Lá1 (55 Hz), Ré2 (73,4 Hz) e Sol2 (98 Hz). A numeração sob as teclas (Dó4, Dó5) é só a do desenho: no som real, o baixo está bem abaixo do Dó central. Na pauta, escreve-se uma oitava acima do som.</figcaption></figure>
+<p>Veja como o baixo vive nas regiões mais baixas do teclado: o Mi mais grave tem 41 Hz, abaixo do que os pequenos alto-falantes de celular e de notebook conseguem reproduzir. É por isso que o baixo mixado só em fones pequenos fica "sem corpo" em outros sistemas: parte da energia existe e ninguém a ouve. Mais adiante veremos como compensar.</p>
+<h2>44.5 Gravar o amplificador com microfone</h2>
+<p>Para ter o som real do amplificador, usa-se um <strong>microfone</strong> diante da caixa. O mais comum é um microfone <strong>dinâmico de diafragma grande</strong>, que aguenta pressão sonora alta e responde bem às frequências baixas. A posição afeta o timbre:</p>
+<ul>
+<li><strong>Perto do centro do cone</strong> (a "tampa de pó"): som mais brilhante e com mais ataque.</li>
+<li><strong>Na borda do cone</strong>: som mais encorpado e suave.</li>
+<li><strong>Mais distante da grade</strong> (10 a 30 cm): mais ar e menos "pancada", com maior influência da sala.</li>
+</ul>
+<p>Comece a 2 a 5 centímetros da grade, apontado para uma região entre o centro e a borda do cone, e experimente deslocar o microfone alguns centímetros, ouvindo as diferenças.</p>
+<h3>DI mais microfone</h3>
+<p>Muitos estúdios gravam as duas coisas ao mesmo tempo: o <strong>DI</strong> (que traz o grave limpo e o ataque nítido) e o <strong>microfone</strong> (que traz o caráter do amplificador). Na mixagem, os dois são combinados. Aqui surge um problema importante: a <strong>fase</strong>. O som leva tempo para ir da caixa ao microfone: a 343 m/s, cada centímetro de distância equivale a cerca de 0,03 ms, e 34 cm correspondem a 1 ms. O sinal DI chega ao computador instantaneamente. Os dois ficam levemente defasados, e as frequências graves podem se <strong>cancelar</strong> ao serem somadas, com o grave sumindo.</p>
+<p>A correção tem dois passos: <strong>inverter a polaridade</strong> de um dos dois canais (um botão, em geral marcado com o símbolo Ø) e ouvir qual das duas posições soa mais cheia; depois, <strong>alinhar no tempo</strong>, atrasando o DI em alguns milissegundos até coincidir com o microfone. O critério é um só: <strong>onde o grave fica maior, é o certo</strong>.</p>
+<h2>44.6 Gravar a performance: click, tomadas e escolha</h2>
+<p>Com o equipamento pronto, falta tocar. E aqui, o que decide o resultado é o <strong>método</strong>.</p>
+<ul>
+<li><strong>Grave com click.</strong> O click é o metrônomo do programa. Ele garante que o baixo fique no tempo, e que, depois, seja possível combinar com a bateria. Peça um <strong>compasso de pré-contagem</strong> (contagem de entrada) para ter o andamento no ouvido antes de tocar.</li>
+<li><strong>Monte uma mistura nos fones.</strong> Você precisa ouvir o click, a bateria (ou o loop), sua própria linha e, se houver, os demais instrumentos. Se não ouvir a bateria, o baixo correrá atrás do click sem saber onde o bumbo está.</li>
+<li><strong>Grave a música inteira</strong>, não os trechos. A pulsação de um baixista é contínua; gravar pedaços quebra a energia e a sensação de conjunto.</li>
+<li><strong>Faça várias tomadas.</strong> Três ou quatro tomadas completas dão material de sobra para escolher o melhor de cada seção (o processo de <em>comping</em>). Nomeie cada tomada ("baixo take 1", "take 2") para não perder o rastro.</li>
+</ul>
+<p>Como material de estudo, tome uma progressão simples em Lá, com a forma A – D – E – A. A primeira versão (tomada A) é econômica: tônica e quinta, em colcheias.</p>
+<figure class="grade"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 112" width="143mm" class="tab"><text x="6" y="51.0" font-family="Inter" font-weight="800" font-size="15" fill="#1B2A4A">T</text><text x="6" y="65.0" font-family="Inter" font-weight="800" font-size="15" fill="#1B2A4A">A</text><text x="6" y="79.0" font-family="Inter" font-weight="800" font-size="15" fill="#1B2A4A">B</text><line x1="28" y1="30" x2="544" y2="30" stroke="#1B2A4A" stroke-width="1"/><line x1="28" y1="48" x2="544" y2="48" stroke="#1B2A4A" stroke-width="1"/><line x1="28" y1="66" x2="544" y2="66" stroke="#1B2A4A" stroke-width="1"/><line x1="28" y1="84" x2="544" y2="84" stroke="#1B2A4A" stroke-width="1"/><line x1="28" y1="30" x2="28" y2="84" stroke="#1B2A4A" stroke-width="1.4"/><line x1="153.0" y1="30" x2="153.0" y2="84" stroke="#1B2A4A" stroke-width="1"/><line x1="279.0" y1="30" x2="279.0" y2="84" stroke="#1B2A4A" stroke-width="1"/><line x1="405.0" y1="30" x2="405.0" y2="84" stroke="#1B2A4A" stroke-width="1"/><line x1="531.0" y1="30" x2="531.0" y2="84" stroke="#1B2A4A" stroke-width="1"/><rect x="91.8" y="40" width="10.4" height="16" fill="white"/><text x="97.0" y="52.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">2</text><rect x="133.8" y="40" width="10.4" height="16" fill="white"/><text x="139.0" y="52.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">2</text><rect x="161.8" y="40" width="10.4" height="16" fill="white"/><text x="167.0" y="52.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><rect x="195.4" y="40" width="27.2" height="16" fill="white"/><text x="209.0" y="52.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">007</text><rect x="248.6" y="40" width="18.8" height="16" fill="white"/><text x="258.0" y="52.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">07</text><rect x="469.8" y="40" width="10.4" height="16" fill="white"/><text x="475.0" y="52.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">2</text><rect x="35.8" y="58" width="10.4" height="16" fill="white"/><text x="41.0" y="70.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><rect x="66.6" y="58" width="18.8" height="16" fill="white"/><text x="76.0" y="70.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">00</text><rect x="119.8" y="58" width="10.4" height="16" fill="white"/><text x="125.0" y="70.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><rect x="343.8" y="58" width="10.4" height="16" fill="white"/><text x="349.0" y="70.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">2</text><rect x="385.8" y="58" width="10.4" height="16" fill="white"/><text x="391.0" y="70.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">2</text><rect x="413.8" y="58" width="10.4" height="16" fill="white"/><text x="419.0" y="70.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><rect x="444.6" y="58" width="18.8" height="16" fill="white"/><text x="454.0" y="70.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">00</text><rect x="497.8" y="58" width="10.4" height="16" fill="white"/><text x="503.0" y="70.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><rect x="287.8" y="76" width="10.4" height="16" fill="white"/><text x="293.0" y="88.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><rect x="318.6" y="76" width="18.8" height="16" fill="white"/><text x="328.0" y="88.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">00</text><rect x="371.8" y="76" width="10.4" height="16" fill="white"/><text x="377.0" y="88.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><text x="41.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">1</text><text x="55.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text><text x="69.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">2</text><text x="83.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text><text x="97.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">3</text><text x="111.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text><text x="125.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">4</text><text x="139.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text><text x="167.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">1</text><text x="181.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text><text x="195.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">2</text><text x="209.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text><text x="223.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">3</text><text x="237.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text><text x="251.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">4</text><text x="265.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text><text x="293.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">1</text><text x="307.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text><text x="321.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">2</text><text x="335.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text><text x="349.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">3</text><text x="363.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text><text x="377.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">4</text><text x="391.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text><text x="419.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">1</text><text x="433.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text><text x="447.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">2</text><text x="461.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text><text x="475.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">3</text><text x="489.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text><text x="503.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">4</text><text x="517.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text></svg><figcaption>Figura 44.2 — Tomada A: tônica e quinta em colcheias sobre A, D, E e A. Compasso 1 (A): Lá solto e Mi na casa 2 da corda Ré. Compasso 2 (D): Ré solto e Lá na casa 7 da mesma corda. Compasso 3 (E): Mi solto e Si na casa 2 da corda Lá. Compasso 4: volta ao Lá.</figcaption></figure>
+<figure class="pauta"><div style="width:100%;margin:0 auto"><svg viewBox="0 0 1700 442" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="visible" id="y1c6bm9s">
+   <desc>Engraved by Verovio 6.4.1[undefined]</desc>
+   <defs>
+      <g id="E062-y1c6bm9s">
+         <path transform="scale(1,-1)" d="M582 -120c0 32 26 58 58 58s58 -26 58 -58s-26 -58 -58 -58s-58 26 -58 58zM582 120c0 32 26 58 58 58s58 -26 58 -58s-26 -58 -58 -58s-58 26 -58 58zM158 96c51 0 73 -14 88 -49l16 -39c0 -17 -2 -30 -7 -40c-3 -11 -10 -21 -19 -31c-17 -18 -49 -43 -84 -43 c-55 0 -77 13 -112 44c-24 21 -35 55 -35 100c0 46 14 81 32 112c30 52 71 79 137 93l36 6l26 2c154 0 235 -68 274 -182c11 -32 18 -68 18 -107c0 -103 -26 -182 -68 -250c-89 -145 -234 -230 -412 -288l-30 -5c-9 0 -14 3 -14 8c3 10 5 11 10 16c35 15 70 30 96 44l78 43 c96 57 162 136 197 258c9 33 17 60 22 100c3 22 5 35 6 39c-7 69 -16 115 -23 140s-4 22 -16 40c-8 12 -19 23 -31 34c-24 21 -62 44 -118 44c-48 0 -84 -8 -113 -28c-28 -19 -42 -44 -42 -73v-16c2 -5 3 -9 4 -11c24 22 52 39 84 39z" />
+      </g>
+      <g id="E262-y1c6bm9s">
+         <path transform="scale(1,-1)" d="M136 186v169h17v-164l44 14v-91l-44 -14v-165l44 12v-91l-44 -13v-155h-17v150l-76 -22v-155h-17v149l-43 -13v90l43 14v167l-43 -14v92l43 13v169h17v-163zM60 73v-167l76 22v168z" />
+      </g>
+      <g id="E084-y1c6bm9s">
+         <path transform="scale(1,-1)" d="M20 -78c84 97 114 180 134 329h170c-13 -32 -82 -132 -99 -151l-84 -97c-33 -36 -59 -63 -80 -81h162v102l127 123v-225h57v-39h-57v-34c0 -43 19 -65 57 -65v-34h-244v36c48 0 60 26 60 70v27h-203v39z" />
+      </g>
+      <g id="E0A4-y1c6bm9s">
+         <path transform="scale(1,-1)" d="M0 -39c0 68 73 172 200 172c66 0 114 -37 114 -95c0 -84 -106 -171 -218 -171c-64 0 -96 30 -96 94z" />
+      </g>
+   </defs>
+   <style type="text/css">#y1c6bm9s g.ending, #y1c6bm9s g.fing, #y1c6bm9s g.reh, #y1c6bm9s g.tempo {font-weight:bold;}#y1c6bm9s g.dir, #y1c6bm9s g.dynam, #y1c6bm9s g.mNum {font-style:italic;}#y1c6bm9s g.label {font-weight:normal;}#y1c6bm9s ellipse, #y1c6bm9s path, #y1c6bm9s polygon, #y1c6bm9s polyline, #y1c6bm9s rect {stroke:currentColor}#y1c6bm9s g.cursor {fill:dodgerblue; color:dodgerblue;}#y1c6bm9s g.cursor.chord {fill:limegreen; color:limegreen;}#y1c6bm9s g.placeholder {visibility:hidden}</style>
+   <svg class="definition-scale" color="black" font-family="Times, serif" viewBox="0 0 14780 3840">
+      <g class="page-margin" transform="translate(300, 300)">
+         <g id="zyli73p" class="mdiv pageMilestone" />
+         <g id="d17pgofd" class="score pageMilestone" />
+         <g id="zbfysse" class="system">
+            <g id="q5jaj3l" class="section placeholder systemMilestone">
+               <ellipse cx="0" cy="-270" rx="90" ry="90" />
+            </g>
+            <g id="abcLine07" class="pb placeholder">
+               <ellipse cx="0" cy="0" rx="90" ry="90" />
+            </g>
+            <g id="bvsz81v" class="measure">
+               <g id="k96bucv" class="staff">
+                  <path d="M0 360 L5936 360" stroke-width="13" />
+                  <path d="M0 540 L5936 540" stroke-width="13" />
+                  <path d="M0 720 L5936 720" stroke-width="13" />
+                  <path d="M0 900 L5936 900" stroke-width="13" />
+                  <path d="M0 1080 L5936 1080" stroke-width="13" />
+                  <g id="aargxpx" class="clef">
+                     <use xlink:href="#E062-y1c6bm9s" transform="translate(88, 540) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="bxcq5nf" class="keySig">
+                     <g id="c1e8xxld" class="keyAccid">
+                        <use xlink:href="#E262-y1c6bm9s" transform="translate(769, 540) scale(0.72, 0.72)" />
+                     </g>
+                     <g id="d1wy9i26" class="keyAccid">
+                        <use xlink:href="#E262-y1c6bm9s" transform="translate(947, 810) scale(0.72, 0.72)" />
+                     </g>
+                     <g id="ezmqbzv" class="keyAccid">
+                        <use xlink:href="#E262-y1c6bm9s" transform="translate(1125, 450) scale(0.72, 0.72)" />
+                     </g>
+                  </g>
+                  <g id="f1mnlh27" class="meterSig">
+                     <use xlink:href="#E084-y1c6bm9s" transform="translate(1432, 540) scale(0.72, 0.72)" />
+                     <use xlink:href="#E084-y1c6bm9s" transform="translate(1432, 900) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="s1p00bwu" class="layer">
+                     <g id="t1s2qgix" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-y1c6bm9s" transform="translate(2006, 990) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="d1j344mk" class="stem">
+                           <path d="M2223 962 L2223 360" stroke-width="18" />
+                        </g>
+                     </g>
+                     <g id="w1e27wag" class="beam">
+                        <polygon points="3064,360 3636,360 3636,450 3064,450" />
+                        <g id="up21shq" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-y1c6bm9s" transform="translate(2856, 990) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="e1y4xv5x" class="stem">
+                              <path d="M3073 962 L3073 378" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="v1auvnrn" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-y1c6bm9s" transform="translate(3410, 990) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="f1t8u2mo" class="stem">
+                              <path d="M3627 962 L3627 378" stroke-width="18" />
+                           </g>
+                        </g>
+                     </g>
+                     <g id="xwwmr1" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-y1c6bm9s" transform="translate(3965, 630) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="g1314q82" class="stem">
+                           <path d="M3974 658 L3974 1260" stroke-width="18" />
+                        </g>
+                     </g>
+                     <g id="af9qtx3" class="beam">
+                        <polygon points="5023,270 5595,90 5595,180 5023,360" />
+                        <g id="y13cch8q" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-y1c6bm9s" transform="translate(4815, 990) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="h95t4cs" class="stem">
+                              <path d="M5032 962 L5032 288" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="zvx71l4" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-y1c6bm9s" transform="translate(5369, 630) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="i68pp0h" class="stem">
+                              <path d="M5586 602 L5586 108" stroke-width="18" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="j1yfumbr" class="barLine">
+                  <path d="M5923 360 L5923 1080" stroke-width="27" />
+               </g>
+            </g>
+            <g id="u1nnivb3" class="measure">
+               <g id="dczyk63" class="staff">
+                  <path d="M5936 360 L10058 360" stroke-width="13" />
+                  <path d="M5936 540 L10058 540" stroke-width="13" />
+                  <path d="M5936 720 L10058 720" stroke-width="13" />
+                  <path d="M5936 900 L10058 900" stroke-width="13" />
+                  <path d="M5936 1080 L10058 1080" stroke-width="13" />
+                  <g id="l18eengk" class="layer">
+                     <g id="m1wm98zn" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-y1c6bm9s" transform="translate(6128, 720) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="j1lnyiv7" class="stem">
+                           <path d="M6137 748 L6137 1320" stroke-width="18" />
+                        </g>
+                     </g>
+                     <g id="pmsolgr" class="beam">
+                        <polygon points="6978,1305 7550,1305 7550,1215 6978,1215" />
+                        <g id="n15gzqrj" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-y1c6bm9s" transform="translate(6978, 720) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="k1o9gzdm" class="stem">
+                              <path d="M6987 748 L6987 1287" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="o1nil8zz" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-y1c6bm9s" transform="translate(7532, 720) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="lay2xkx" class="stem">
+                              <path d="M7541 748 L7541 1287" stroke-width="18" />
+                           </g>
+                        </g>
+                     </g>
+                     <g id="qjxze75" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-y1c6bm9s" transform="translate(8087, 360) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="mgt2d6e" class="stem">
+                           <path d="M8096 388 L8096 990" stroke-width="18" />
+                        </g>
+                     </g>
+                     <g id="t13w56k8" class="beam">
+                        <polygon points="8937,1305 9509,1125 9509,1035 8937,1215" />
+                        <g id="r1rj3t6t" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-y1c6bm9s" transform="translate(8937, 720) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="n7xw4u8" class="stem">
+                              <path d="M8946 748 L8946 1287" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="s1d47rmo" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-y1c6bm9s" transform="translate(9491, 360) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="o14gdyu5" class="stem">
+                              <path d="M9500 388 L9500 1107" stroke-width="18" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="ccnceq5" class="barLine">
+                  <path d="M10045 360 L10045 1080" stroke-width="27" />
+               </g>
+            </g>
+            <g id="n1p6u5it" class="measure">
+               <g id="w1qt19dz" class="staff">
+                  <path d="M10058 360 L14180 360" stroke-width="13" />
+                  <path d="M10058 540 L14180 540" stroke-width="13" />
+                  <path d="M10058 720 L14180 720" stroke-width="13" />
+                  <path d="M10058 900 L14180 900" stroke-width="13" />
+                  <path d="M10058 1080 L14180 1080" stroke-width="13" />
+                  <g class="ledgerLines below">
+                     <path d="M10202 1260 L10524 1260" stroke-width="22" />
+                     <path d="M11052 1260 L11374 1260" stroke-width="22" />
+                     <path d="M11606 1260 L11928 1260" stroke-width="22" />
+                     <path d="M13011 1260 L13333 1260" stroke-width="22" />
+                  </g>
+                  <g id="ehyid5o" class="layer">
+                     <g id="f1qjmci" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-y1c6bm9s" transform="translate(10250, 1260) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="p17u3x94" class="stem">
+                           <path d="M10467 1232 L10467 630" stroke-width="18" />
+                        </g>
+                     </g>
+                     <g id="i1ontsuh" class="beam">
+                        <polygon points="11308,675 11880,675 11880,765 11308,765" />
+                        <g id="g14zdsum" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-y1c6bm9s" transform="translate(11100, 1260) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="q1s3n2y3" class="stem">
+                              <path d="M11317 1232 L11317 693" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="h17abds6" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-y1c6bm9s" transform="translate(11654, 1260) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="rubzvd6" class="stem">
+                              <path d="M11871 1232 L11871 693" stroke-width="18" />
+                           </g>
+                        </g>
+                     </g>
+                     <g id="jvsgkzz" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-y1c6bm9s" transform="translate(12209, 900) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="s11ijhpv" class="stem">
+                           <path d="M12426 872 L12426 270" stroke-width="18" />
+                        </g>
+                     </g>
+                     <g id="m1p9utld" class="beam">
+                        <polygon points="13267,495 13839,315 13839,405 13267,585" />
+                        <g id="k37b148" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-y1c6bm9s" transform="translate(13059, 1260) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="t1e2ul2q" class="stem">
+                              <path d="M13276 1232 L13276 513" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="lrqwofn" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-y1c6bm9s" transform="translate(13613, 900) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="u15dn281" class="stem">
+                              <path d="M13830 872 L13830 333" stroke-width="18" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="vc5nwsu" class="barLine">
+                  <path d="M14167 360 L14167 1080" stroke-width="27" />
+               </g>
+            </g>
+         </g>
+         <g id="cxqs8v9" class="system">
+            <g id="e6rsgkn" class="measure">
+               <g id="nnj5eas" class="staff">
+                  <path d="M0 2160 L5158 2160" stroke-width="13" />
+                  <path d="M0 2340 L5158 2340" stroke-width="13" />
+                  <path d="M0 2520 L5158 2520" stroke-width="13" />
+                  <path d="M0 2700 L5158 2700" stroke-width="13" />
+                  <path d="M0 2880 L5158 2880" stroke-width="13" />
+                  <g id="s1mpb5aq" class="clef">
+                     <use xlink:href="#E062-y1c6bm9s" transform="translate(88, 2340) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="tqufg2b" class="keySig">
+                     <g id="u3yz378" class="keyAccid">
+                        <use xlink:href="#E262-y1c6bm9s" transform="translate(769, 2340) scale(0.72, 0.72)" />
+                     </g>
+                     <g id="vhy6av1" class="keyAccid">
+                        <use xlink:href="#E262-y1c6bm9s" transform="translate(947, 2610) scale(0.72, 0.72)" />
+                     </g>
+                     <g id="wsc20d7" class="keyAccid">
+                        <use xlink:href="#E262-y1c6bm9s" transform="translate(1125, 2250) scale(0.72, 0.72)" />
+                     </g>
+                  </g>
+                  <g id="x3149bh" class="layer">
+                     <g id="y5j6i5y" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-y1c6bm9s" transform="translate(1536, 2790) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="v1fftkj4" class="stem">
+                           <path d="M1753 2762 L1753 2160" stroke-width="18" />
+                        </g>
+                     </g>
+                     <g id="b1hqp4n0" class="beam">
+                        <polygon points="2545,2160 3085,2160 3085,2250 2545,2250" />
+                        <g id="z1btsfn1" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-y1c6bm9s" transform="translate(2337, 2790) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="wvwe8nn" class="stem">
+                              <path d="M2554 2762 L2554 2178" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="a1g3w6w8" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-y1c6bm9s" transform="translate(2859, 2790) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="xtk3hdp" class="stem">
+                              <path d="M3076 2762 L3076 2178" stroke-width="18" />
+                           </g>
+                        </g>
+                     </g>
+                     <g id="c1qhxu85" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-y1c6bm9s" transform="translate(3381, 2430) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="yiu6hcp" class="stem">
+                           <path d="M3390 2458 L3390 3060" stroke-width="18" />
+                        </g>
+                     </g>
+                     <g id="d7o4b7j" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-y1c6bm9s" transform="translate(4182, 2790) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="zj1d7nc" class="stem">
+                           <path d="M4399 2762 L4399 2160" stroke-width="18" />
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="m1qngfpm" class="barLine">
+                  <path d="M4983 2160 L4983 2880" stroke-width="27" />
+                  <path d="M5113 2160 L5113 2880" stroke-width="90" />
+               </g>
+            </g>
+            <g id="abcLine08" class="sb placeholder">
+               <ellipse cx="5158" cy="1800" rx="90" ry="90" />
+            </g>
+            <g id="x1qpahn6" class="systemMilestoneEnd q5jaj3l" />
+         </g>
+         <g id="y1qy7vly" class="pageMilestoneEnd d17pgofd" />
+         <g id="z1gmtsl5" class="pageMilestoneEnd zyli73p" />
+      </g>
+   </svg>
+</svg>
+</div><figcaption>Figura 44.2a — A tomada A em pauta. Escrita uma oitava acima do som real.</figcaption></figure>
+<p>A segunda versão (tomada B) acrescenta o desenho rítmico 3+3+2 do capítulo 39, com saltos de oitava:</p>
+<figure class="grade"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 998 112" width="165mm" class="tab"><text x="6" y="51.0" font-family="Inter" font-weight="800" font-size="15" fill="#1B2A4A">T</text><text x="6" y="65.0" font-family="Inter" font-weight="800" font-size="15" fill="#1B2A4A">A</text><text x="6" y="79.0" font-family="Inter" font-weight="800" font-size="15" fill="#1B2A4A">B</text><line x1="28" y1="30" x2="992" y2="30" stroke="#1B2A4A" stroke-width="1"/><line x1="28" y1="48" x2="992" y2="48" stroke="#1B2A4A" stroke-width="1"/><line x1="28" y1="66" x2="992" y2="66" stroke="#1B2A4A" stroke-width="1"/><line x1="28" y1="84" x2="992" y2="84" stroke="#1B2A4A" stroke-width="1"/><line x1="28" y1="30" x2="28" y2="84" stroke="#1B2A4A" stroke-width="1.4"/><rect x="119.8" y="22" width="10.4" height="16" fill="white"/><text x="125.0" y="34.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">2</text><line x1="265.0" y1="30" x2="265.0" y2="84" stroke="#1B2A4A" stroke-width="1"/><rect x="357.8" y="22" width="10.4" height="16" fill="white"/><text x="363.0" y="34.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">7</text><line x1="503.0" y1="30" x2="503.0" y2="84" stroke="#1B2A4A" stroke-width="1"/><line x1="741.0" y1="30" x2="741.0" y2="84" stroke="#1B2A4A" stroke-width="1"/><rect x="833.8" y="22" width="10.4" height="16" fill="white"/><text x="839.0" y="34.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">2</text><line x1="979.0" y1="30" x2="979.0" y2="84" stroke="#1B2A4A" stroke-width="1"/><rect x="217.8" y="40" width="10.4" height="16" fill="white"/><text x="223.0" y="52.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">2</text><rect x="273.8" y="40" width="10.4" height="16" fill="white"/><text x="279.0" y="52.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><rect x="315.8" y="40" width="10.4" height="16" fill="white"/><text x="321.0" y="52.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><rect x="385.8" y="40" width="10.4" height="16" fill="white"/><text x="391.0" y="52.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><rect x="427.8" y="40" width="10.4" height="16" fill="white"/><text x="433.0" y="52.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><rect x="455.8" y="40" width="10.4" height="16" fill="white"/><text x="461.0" y="52.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">7</text><rect x="595.8" y="40" width="10.4" height="16" fill="white"/><text x="601.0" y="52.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">2</text><rect x="35.8" y="58" width="10.4" height="16" fill="white"/><text x="41.0" y="70.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><rect x="77.8" y="58" width="10.4" height="16" fill="white"/><text x="83.0" y="70.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><rect x="147.8" y="58" width="10.4" height="16" fill="white"/><text x="153.0" y="70.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><rect x="189.8" y="58" width="10.4" height="16" fill="white"/><text x="195.0" y="70.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><rect x="693.8" y="58" width="10.4" height="16" fill="white"/><text x="699.0" y="70.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">2</text><rect x="749.8" y="58" width="10.4" height="16" fill="white"/><text x="755.0" y="70.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><rect x="791.8" y="58" width="10.4" height="16" fill="white"/><text x="797.0" y="70.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><rect x="861.8" y="58" width="10.4" height="16" fill="white"/><text x="867.0" y="70.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><rect x="511.8" y="76" width="10.4" height="16" fill="white"/><text x="517.0" y="88.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><rect x="553.8" y="76" width="10.4" height="16" fill="white"/><text x="559.0" y="88.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><rect x="623.8" y="76" width="10.4" height="16" fill="white"/><text x="629.0" y="88.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><rect x="665.8" y="76" width="10.4" height="16" fill="white"/><text x="671.0" y="88.5" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12.5" fill="#1B2A4A">0</text><text x="41.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">1</text><text x="55.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">e</text><text x="69.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text><text x="83.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">a</text><text x="97.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">2</text><text x="111.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">e</text><text x="125.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text><text x="139.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">a</text><text x="153.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">3</text><text x="167.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">e</text><text x="181.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text><text x="195.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">a</text><text x="209.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">4</text><text x="223.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">e</text><text x="237.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text><text x="251.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">a</text><text x="279.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">1</text><text x="293.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">e</text><text x="307.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text><text x="321.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">a</text><text x="335.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">2</text><text x="349.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">e</text><text x="363.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text><text x="377.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">a</text><text x="391.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">3</text><text x="405.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">e</text><text x="419.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text><text x="433.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">a</text><text x="447.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">4</text><text x="461.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">e</text><text x="475.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text><text x="489.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">a</text><text x="517.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">1</text><text x="531.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">e</text><text x="545.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text><text x="559.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">a</text><text x="573.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">2</text><text x="587.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">e</text><text x="601.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text><text x="615.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">a</text><text x="629.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">3</text><text x="643.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">e</text><text x="657.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text><text x="671.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">a</text><text x="685.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">4</text><text x="699.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">e</text><text x="713.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text><text x="727.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">a</text><text x="755.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">1</text><text x="769.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">e</text><text x="783.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text><text x="797.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">a</text><text x="811.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">2</text><text x="825.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">e</text><text x="839.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text><text x="853.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">a</text><text x="867.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">3</text><text x="881.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">e</text><text x="895.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text><text x="909.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">a</text><text x="923.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">4</text><text x="937.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">e</text><text x="951.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">&amp;</text><text x="965.0" y="108" text-anchor="middle" font-family="Inter" font-size="10.5" fill="#C9A227" font-weight="600">a</text></svg><figcaption>Figura 44.3 — Tomada B: a célula 3-3-2-3-2-3, com oitava (corda Sol, casa 2, no Lá; corda Sol, casa 7, no Ré; corda Ré, casa 2, no Mi) e quinta no fim de cada compasso. O último compasso termina numa nota longa.</figcaption></figure>
+<figure class="pauta"><div style="width:100%;margin:0 auto"><svg viewBox="0 0 1700 442" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="visible" id="h3su0ga">
+   <desc>Engraved by Verovio 6.4.1[undefined]</desc>
+   <defs>
+      <g id="E062-h3su0ga">
+         <path transform="scale(1,-1)" d="M582 -120c0 32 26 58 58 58s58 -26 58 -58s-26 -58 -58 -58s-58 26 -58 58zM582 120c0 32 26 58 58 58s58 -26 58 -58s-26 -58 -58 -58s-58 26 -58 58zM158 96c51 0 73 -14 88 -49l16 -39c0 -17 -2 -30 -7 -40c-3 -11 -10 -21 -19 -31c-17 -18 -49 -43 -84 -43 c-55 0 -77 13 -112 44c-24 21 -35 55 -35 100c0 46 14 81 32 112c30 52 71 79 137 93l36 6l26 2c154 0 235 -68 274 -182c11 -32 18 -68 18 -107c0 -103 -26 -182 -68 -250c-89 -145 -234 -230 -412 -288l-30 -5c-9 0 -14 3 -14 8c3 10 5 11 10 16c35 15 70 30 96 44l78 43 c96 57 162 136 197 258c9 33 17 60 22 100c3 22 5 35 6 39c-7 69 -16 115 -23 140s-4 22 -16 40c-8 12 -19 23 -31 34c-24 21 -62 44 -118 44c-48 0 -84 -8 -113 -28c-28 -19 -42 -44 -42 -73v-16c2 -5 3 -9 4 -11c24 22 52 39 84 39z" />
+      </g>
+      <g id="E262-h3su0ga">
+         <path transform="scale(1,-1)" d="M136 186v169h17v-164l44 14v-91l-44 -14v-165l44 12v-91l-44 -13v-155h-17v150l-76 -22v-155h-17v149l-43 -13v90l43 14v167l-43 -14v92l43 13v169h17v-163zM60 73v-167l76 22v168z" />
+      </g>
+      <g id="E084-h3su0ga">
+         <path transform="scale(1,-1)" d="M20 -78c84 97 114 180 134 329h170c-13 -32 -82 -132 -99 -151l-84 -97c-33 -36 -59 -63 -80 -81h162v102l127 123v-225h57v-39h-57v-34c0 -43 19 -65 57 -65v-34h-244v36c48 0 60 26 60 70v27h-203v39z" />
+      </g>
+      <g id="E0A4-h3su0ga">
+         <path transform="scale(1,-1)" d="M0 -39c0 68 73 172 200 172c66 0 114 -37 114 -95c0 -84 -106 -171 -218 -171c-64 0 -96 30 -96 94z" />
+      </g>
+      <g id="E241-h3su0ga">
+         <path transform="scale(1,-1)" d="M179 646c-4 8 -17 30 -18 33l-4 10c0 3 2 5 5 5s7 -2 13 -7c23 -33 46 -81 66 -132c22 -57 35 -125 35 -163c0 -104 -60 -183 -122 -241c-63 -59 -57 -53 -61 -56c-38 -34 -63 -95 -71 -95h-22v190c40 7 69 11 87 16c88 27 168 95 168 200c0 30 -12 89 -30 138 c-17 47 -31 73 -46 102z" />
+      </g>
+      <g id="E240-h3su0ga">
+         <path transform="scale(1,-1)" d="M179 -646c15 29 29 55 46 102c18 49 30 108 30 138c0 105 -80 173 -168 200c-18 5 -47 9 -87 16v190h22c8 0 33 -61 71 -95c4 -3 -2 3 61 -56c62 -58 122 -137 122 -241c0 -38 -13 -106 -35 -163c-20 -51 -43 -99 -66 -132c-6 -5 -10 -7 -13 -7s-5 2 -5 5l4 10 c1 3 14 25 18 33z" />
+      </g>
+      <g id="E0A3-h3su0ga">
+         <path transform="scale(1,-1)" d="M278 64c0 22 -17 39 -43 39c-12 0 -26 -3 -41 -10c-85 -43 -165 -94 -165 -156c5 -25 15 -32 49 -32c67 11 200 95 200 159zM0 -36c0 68 73 174 200 174c66 0 114 -39 114 -97c0 -84 -106 -173 -218 -173c-64 0 -96 32 -96 96z" />
+      </g>
+   </defs>
+   <style type="text/css">#h3su0ga g.ending, #h3su0ga g.fing, #h3su0ga g.reh, #h3su0ga g.tempo {font-weight:bold;}#h3su0ga g.dir, #h3su0ga g.dynam, #h3su0ga g.mNum {font-style:italic;}#h3su0ga g.label {font-weight:normal;}#h3su0ga ellipse, #h3su0ga path, #h3su0ga polygon, #h3su0ga polyline, #h3su0ga rect {stroke:currentColor}#h3su0ga g.cursor {fill:dodgerblue; color:dodgerblue;}#h3su0ga g.cursor.chord {fill:limegreen; color:limegreen;}#h3su0ga g.placeholder {visibility:hidden}</style>
+   <svg class="definition-scale" color="black" font-family="Times, serif" viewBox="0 0 14780 3840">
+      <g class="page-margin" transform="translate(300, 300)">
+         <g id="idpgab5" class="mdiv pageMilestone" />
+         <g id="m575nhk" class="score pageMilestone" />
+         <g id="zsrl5ag" class="system">
+            <g id="za4ttrq" class="section placeholder systemMilestone">
+               <ellipse cx="0" cy="-270" rx="90" ry="90" />
+            </g>
+            <g id="abcLine07" class="pb placeholder">
+               <ellipse cx="0" cy="0" rx="90" ry="90" />
+            </g>
+            <g id="kd7mrq4" class="measure">
+               <g id="t1yzy05c" class="staff">
+                  <path d="M0 366 L5936 366" stroke-width="13" />
+                  <path d="M0 546 L5936 546" stroke-width="13" />
+                  <path d="M0 726 L5936 726" stroke-width="13" />
+                  <path d="M0 906 L5936 906" stroke-width="13" />
+                  <path d="M0 1086 L5936 1086" stroke-width="13" />
+                  <g id="a1qecngs" class="clef">
+                     <use xlink:href="#E062-h3su0ga" transform="translate(88, 546) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="b15wzd47" class="keySig">
+                     <g id="c4dlsk6" class="keyAccid">
+                        <use xlink:href="#E262-h3su0ga" transform="translate(769, 546) scale(0.72, 0.72)" />
+                     </g>
+                     <g id="do8fgme" class="keyAccid">
+                        <use xlink:href="#E262-h3su0ga" transform="translate(947, 816) scale(0.72, 0.72)" />
+                     </g>
+                     <g id="e19eu01g" class="keyAccid">
+                        <use xlink:href="#E262-h3su0ga" transform="translate(1125, 456) scale(0.72, 0.72)" />
+                     </g>
+                  </g>
+                  <g id="f1dbjj5u" class="meterSig">
+                     <use xlink:href="#E084-h3su0ga" transform="translate(1432, 546) scale(0.72, 0.72)" />
+                     <use xlink:href="#E084-h3su0ga" transform="translate(1432, 906) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="bo5ur8c" class="layer">
+                     <g id="eciu52t" class="beam">
+                        <polygon points="2214,366 2938,366 2938,456 2214,456" />
+                        <g id="c1yel2qg" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-h3su0ga" transform="translate(2006, 996) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="m1snsot5" class="dots">
+                              <ellipse cx="2322" cy="996" rx="36" ry="36" />
+                           </g>
+                           <g id="l1yi3lqs" class="stem">
+                              <path d="M2223 968 L2223 384" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="dyzdcg" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-h3su0ga" transform="translate(2712, 996) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="o1ctyhfu" class="dots">
+                              <ellipse cx="3028" cy="996" rx="36" ry="36" />
+                           </g>
+                           <g id="nehwl8t" class="stem">
+                              <path d="M2929 968 L2929 384" stroke-width="18" />
+                           </g>
+                        </g>
+                     </g>
+                     <g id="f1srwmpa" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-h3su0ga" transform="translate(3418, 366) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="pzs3fix" class="stem">
+                           <path d="M3427 394 L3427 996" stroke-width="18" />
+                           <g id="q1gybx1o" class="flag">
+                              <use xlink:href="#E241-h3su0ga" transform="translate(3418, 996) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                     </g>
+                     <g id="i1ymdqe3" class="beam">
+                        <polygon points="4173,366 4897,366 4897,456 4173,456" />
+                        <g id="g1iakvgl" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-h3su0ga" transform="translate(3965, 996) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="s1cyiuc0" class="dots">
+                              <ellipse cx="4281" cy="996" rx="36" ry="36" />
+                           </g>
+                           <g id="r19gj0qy" class="stem">
+                              <path d="M4182 968 L4182 384" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="h11g6od9" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-h3su0ga" transform="translate(4671, 996) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="ttf05v4" class="stem">
+                              <path d="M4888 968 L4888 384" stroke-width="18" />
+                           </g>
+                        </g>
+                     </g>
+                     <g id="j1xp31ov" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-h3su0ga" transform="translate(5218, 636) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="v7rklf6" class="dots">
+                           <ellipse cx="5534" cy="636" rx="36" ry="36" />
+                        </g>
+                        <g id="u1t5zccu" class="stem">
+                           <path d="M5227 664 L5227 1266" stroke-width="18" />
+                           <g id="w1yzy4f5" class="flag">
+                              <use xlink:href="#E241-h3su0ga" transform="translate(5218, 1266) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="s1rt7zlv" class="barLine">
+                  <path d="M5923 366 L5923 1086" stroke-width="27" />
+               </g>
+            </g>
+            <g id="d2lsczq" class="measure">
+               <g id="mufivbd" class="staff">
+                  <path d="M5936 366 L10058 366" stroke-width="13" />
+                  <path d="M5936 546 L10058 546" stroke-width="13" />
+                  <path d="M5936 726 L10058 726" stroke-width="13" />
+                  <path d="M5936 906 L10058 906" stroke-width="13" />
+                  <path d="M5936 1086 L10058 1086" stroke-width="13" />
+                  <g class="ledgerLines above">
+                     <path d="M7492 186 L7814 186" stroke-width="22" />
+                  </g>
+                  <g id="up1s8ma" class="layer">
+                     <g id="xm6xicc" class="beam">
+                        <polygon points="6128,1311 6852,1311 6852,1221 6128,1221" />
+                        <g id="v1ydnnhi" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-h3su0ga" transform="translate(6128, 726) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="y1sdwqu9" class="dots">
+                              <ellipse cx="6444" cy="636" rx="36" ry="36" />
+                           </g>
+                           <g id="xngpcla" class="stem">
+                              <path d="M6137 754 L6137 1293" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="w17s0o65" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-h3su0ga" transform="translate(6834, 726) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="a17fzkf9" class="dots">
+                              <ellipse cx="7150" cy="636" rx="36" ry="36" />
+                           </g>
+                           <g id="z1qrt5l" class="stem">
+                              <path d="M6843 754 L6843 1293" stroke-width="18" />
+                           </g>
+                        </g>
+                     </g>
+                     <g id="y11dlbyt" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-h3su0ga" transform="translate(7540, 96) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="b2d2p66" class="stem">
+                           <path d="M7549 124 L7549 726" stroke-width="18" />
+                           <g id="c1yeq6nj" class="flag">
+                              <use xlink:href="#E241-h3su0ga" transform="translate(7540, 726) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                     </g>
+                     <g id="btro09u" class="beam">
+                        <polygon points="8087,1311 8811,1311 8811,1221 8087,1221" />
+                        <g id="zs3494d" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-h3su0ga" transform="translate(8087, 726) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="ezx30py" class="dots">
+                              <ellipse cx="8403" cy="636" rx="36" ry="36" />
+                           </g>
+                           <g id="dt5c161" class="stem">
+                              <path d="M8096 754 L8096 1293" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="at9ygx4" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-h3su0ga" transform="translate(8793, 726) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="fvnk4s6" class="stem">
+                              <path d="M8802 754 L8802 1293" stroke-width="18" />
+                           </g>
+                        </g>
+                     </g>
+                     <g id="c1ic5wa2" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-h3su0ga" transform="translate(9340, 366) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="hm9kuuh" class="dots">
+                           <ellipse cx="9656" cy="276" rx="36" ry="36" />
+                        </g>
+                        <g id="gsvflk8" class="stem">
+                           <path d="M9349 394 L9349 996" stroke-width="18" />
+                           <g id="ird17zg" class="flag">
+                              <use xlink:href="#E241-h3su0ga" transform="translate(9340, 996) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="l50p9lt" class="barLine">
+                  <path d="M10045 366 L10045 1086" stroke-width="27" />
+               </g>
+            </g>
+            <g id="w1pof0qa" class="measure">
+               <g id="f2ibzmb" class="staff">
+                  <path d="M10058 366 L14180 366" stroke-width="13" />
+                  <path d="M10058 546 L14180 546" stroke-width="13" />
+                  <path d="M10058 726 L14180 726" stroke-width="13" />
+                  <path d="M10058 906 L14180 906" stroke-width="13" />
+                  <path d="M10058 1086 L14180 1086" stroke-width="13" />
+                  <g class="ledgerLines below">
+                     <path d="M10202 1266 L10524 1266" stroke-width="22" />
+                     <path d="M10908 1266 L11230 1266" stroke-width="22" />
+                     <path d="M12161 1266 L12483 1266" stroke-width="22" />
+                     <path d="M12867 1266 L13189 1266" stroke-width="22" />
+                  </g>
+                  <g id="n1h17s2y" class="layer">
+                     <g id="q101rgjt" class="beam">
+                        <polygon points="10458,681 11182,681 11182,771 10458,771" />
+                        <g id="o1a30i5k" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-h3su0ga" transform="translate(10250, 1266) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="ktqktqh" class="dots">
+                              <ellipse cx="10566" cy="1176" rx="36" ry="36" />
+                           </g>
+                           <g id="jx0nef0" class="stem">
+                              <path d="M10467 1238 L10467 699" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="pxg91h9" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-h3su0ga" transform="translate(10956, 1266) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="m1uuwahz" class="dots">
+                              <ellipse cx="11272" cy="1176" rx="36" ry="36" />
+                           </g>
+                           <g id="llwrr46" class="stem">
+                              <path d="M11173 1238 L11173 699" stroke-width="18" />
+                           </g>
+                        </g>
+                     </g>
+                     <g id="r17829cl" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-h3su0ga" transform="translate(11662, 636) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="n18255un" class="stem">
+                           <path d="M11671 664 L11671 1266" stroke-width="18" />
+                           <g id="oxazl9i" class="flag">
+                              <use xlink:href="#E241-h3su0ga" transform="translate(11662, 1266) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                     </g>
+                     <g id="u1vh9la4" class="beam">
+                        <polygon points="12417,681 13141,681 13141,771 12417,771" />
+                        <g id="s1pocjf7" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-h3su0ga" transform="translate(12209, 1266) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="q151urv3" class="dots">
+                              <ellipse cx="12525" cy="1176" rx="36" ry="36" />
+                           </g>
+                           <g id="pthfor4" class="stem">
+                              <path d="M12426 1238 L12426 699" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="tytwc1f" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-h3su0ga" transform="translate(12915, 1266) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="rlcj1ls" class="stem">
+                              <path d="M13132 1238 L13132 699" stroke-width="18" />
+                           </g>
+                        </g>
+                     </g>
+                     <g id="vjt2k65" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-h3su0ga" transform="translate(13462, 906) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="t15d32f1" class="dots">
+                           <ellipse cx="13936" cy="816" rx="36" ry="36" />
+                        </g>
+                        <g id="s1esxp5a" class="stem">
+                           <path d="M13679 878 L13679 276" stroke-width="18" />
+                           <g id="u1kc0bbz" class="flag">
+                              <use xlink:href="#E240-h3su0ga" transform="translate(13670, 276) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="emh1j6p" class="barLine">
+                  <path d="M14167 366 L14167 1086" stroke-width="27" />
+               </g>
+            </g>
+         </g>
+         <g id="c1sgk9sd" class="system">
+            <g id="myiu16j" class="measure">
+               <g id="v1a4z17i" class="staff">
+                  <path d="M0 2166 L4752 2166" stroke-width="13" />
+                  <path d="M0 2346 L4752 2346" stroke-width="13" />
+                  <path d="M0 2526 L4752 2526" stroke-width="13" />
+                  <path d="M0 2706 L4752 2706" stroke-width="13" />
+                  <path d="M0 2886 L4752 2886" stroke-width="13" />
+                  <g id="sqb7nlk" class="clef">
+                     <use xlink:href="#E062-h3su0ga" transform="translate(88, 2346) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="tiya860" class="keySig">
+                     <g id="uhyx54i" class="keyAccid">
+                        <use xlink:href="#E262-h3su0ga" transform="translate(769, 2346) scale(0.72, 0.72)" />
+                     </g>
+                     <g id="vf0sd29" class="keyAccid">
+                        <use xlink:href="#E262-h3su0ga" transform="translate(947, 2616) scale(0.72, 0.72)" />
+                     </g>
+                     <g id="w1rzsmt7" class="keyAccid">
+                        <use xlink:href="#E262-h3su0ga" transform="translate(1125, 2256) scale(0.72, 0.72)" />
+                     </g>
+                  </g>
+                  <g id="gfkwctk" class="layer">
+                     <g id="jgk9br4" class="beam">
+                        <polygon points="1744,2166 2425,2166 2425,2256 1744,2256" />
+                        <g id="hm35gx8" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-h3su0ga" transform="translate(1536, 2796) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="wtt58t" class="dots">
+                              <ellipse cx="1852" cy="2796" rx="36" ry="36" />
+                           </g>
+                           <g id="v8bxdq7" class="stem">
+                              <path d="M1753 2768 L1753 2184" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="im1639k" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-h3su0ga" transform="translate(2199, 2796) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="y196ce26" class="dots">
+                              <ellipse cx="2515" cy="2796" rx="36" ry="36" />
+                           </g>
+                           <g id="x1wju7w0" class="stem">
+                              <path d="M2416 2768 L2416 2184" stroke-width="18" />
+                           </g>
+                        </g>
+                     </g>
+                     <g id="k1kc9bcn" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-h3su0ga" transform="translate(2862, 2166) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="z1c9kh0q" class="stem">
+                           <path d="M2871 2194 L2871 2796" stroke-width="18" />
+                           <g id="au8ia27" class="flag">
+                              <use xlink:href="#E241-h3su0ga" transform="translate(2862, 2796) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                     </g>
+                     <g id="l1pgpaul" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A3-h3su0ga" transform="translate(3376, 2796) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="b39injs" class="stem">
+                           <path d="M3593 2768 L3593 2166" stroke-width="18" />
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="uvt1dh" class="barLine">
+                  <path d="M4577 2166 L4577 2886" stroke-width="27" />
+                  <path d="M4707 2166 L4707 2886" stroke-width="90" />
+               </g>
+            </g>
+            <g id="abcLine08" class="sb placeholder">
+               <ellipse cx="4752" cy="1806" rx="90" ry="90" />
+            </g>
+            <g id="fhr7ris" class="systemMilestoneEnd za4ttrq" />
+         </g>
+         <g id="g18tlg4n" class="pageMilestoneEnd m575nhk" />
+         <g id="h1vphgfy" class="pageMilestoneEnd idpgab5" />
+      </g>
+   </svg>
+</svg>
+</div><figcaption>Figura 44.3a — A tomada B em pauta. Escrita uma oitava acima do som real.</figcaption></figure>
+<p>Grave as duas e ouça. A tomada A é mais segura e deixa a voz mais livre; a B tem mais energia e identidade. Na música real, você poderia usar a A nos versos e a B nos refrões. É assim que o <em>comping</em> funciona: escolher, de cada tomada, o que melhor serve a cada trecho.</p>
+<h2>44.7 Edição e timing</h2>
+<p>Depois de gravar, vem a edição. O objetivo é <strong>preservar a intenção musical</strong> e remover só o que atrapalha. Algumas práticas:</p>
+<ul>
+<li><strong>Ajuste o tempo com delicadeza.</strong> Se uma nota está levemente adiantada ou atrasada em relação ao bumbo, desloque-a. Mas <strong>não "quantize" tudo</strong>: um baixo tocado com pulso humano e pequeno balanço soa vivo; um baixo perfeito demais soa sem alma.</li>
+<li><strong>Alinhe o ataque com o bumbo.</strong> Dê zoom na forma de onda e veja se o início da nota do baixo coincide com o início do bumbo (capítulo 38). Uma diferença de poucos milissegundos já se ouve.</li>
+<li><strong>Corte o ruído entre as notas.</strong> Os cliques de trastes, o barulho das cordas soltas e o ruído de mão ficam audíveis nas pausas. Use <em>fades</em> curtos (de 5 a 20 ms) no início e no fim de cada trecho, para evitar estalos, e silencie as passagens vazias.</li>
+<li><strong>Controle o zumbido.</strong> Um zumbido constante de 60 Hz, o mais comum no Brasil, vem de instalação elétrica sem aterramento ou de interferência de dimmers e lâmpadas. Troque a tomada, afaste-se de transformadores ou use um cabo com blindagem melhor.</li>
+</ul>
+<h2>44.8 Mixagem do baixo: o básico</h2>
+<p>A mixagem é o último capítulo desta história, e merece um livro à parte. O que segue é o mínimo que um baixista deve saber para que seu som funcione ao lado dos outros instrumentos.</p>
+<ol>
+<li><strong>Filtro passa-alta suave, entre 20 e 30 Hz.</strong> Remove frequências abaixo do que o instrumento produz (o rumble) que só gastam energia da mixagem sem soar como música.</li>
+<li><strong>Compressor</strong> (veja o capítulo 43), para regularizar a dinâmica: razão de 3:1 a 4:1, ataque médio, redução de 3 a 6 dB.</li>
+<li><strong>Equalização.</strong> A tabela a seguir mostra as áreas de interesse (os valores são aproximados e variam com o instrumento):</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Faixa</th>
+<th>O que controla</th>
+<th>Ação usual</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>40 a 80 Hz</td>
+<td>Peso, sub-grave</td>
+<td>Reduzir se embolar com o bumbo</td>
+</tr>
+<tr>
+<td>80 a 200 Hz</td>
+<td>Corpo, "barriga"</td>
+<td>Realçar um pouco para encorpar</td>
+</tr>
+<tr>
+<td>200 a 500 Hz</td>
+<td>"Caixote", lama</td>
+<td>Reduzir se o som parecer abafado</td>
+</tr>
+<tr>
+<td>700 Hz a 1 kHz</td>
+<td>Definição, nota "falada"</td>
+<td>Realçar se o baixo sumir na mixagem</td>
+</tr>
+<tr>
+<td>2 a 4 kHz</td>
+<td>Ataque, estalo (slap, palheta)</td>
+<td>Realçar com moderação</td>
+</tr>
+</tbody>
+</table>
+<ol start="4">
+<li><strong>Divisão do grave com o bumbo.</strong> Escolha quem "manda" no sub-grave: ou o bumbo (e o baixo desce um pouco abaixo de 80 Hz) ou o baixo (e o bumbo fica mais seco). Reduza 2 a 3 dB do outro na região em disputa. Uma técnica avançada é o <strong>sidechain</strong>: o compressor do baixo "abaixa" levemente a cada pancada do bumbo, abrindo espaço para ele.</li>
+<li><strong>Distorção em paralelo.</strong> Para que o baixo seja ouvido em caixas pequenas (que não reproduzem o grave de 41 Hz), mistura-se uma <strong>cópia levemente distorcida</strong> do sinal, que gera harmônicos em frequências mais altas. O cérebro "reconstrói" a nota fundamental a partir deles. É o truque mais poderoso para que o baixo funcione em fones e celulares.</li>
+<li><strong>Mono no grave.</strong> O baixo deve ficar no centro. Abaixo de uns 120 Hz, o som deve ser <strong>mono</strong>, mesmo que a música seja estéreo: assim o grave é firme e não se perde na mistura.</li>
+<li><strong>Compare com uma referência.</strong> Escolha uma música profissional do mesmo estilo, ajuste o volume para igualar a sua e alterne entre as duas. O ouvido se calibra por comparação.</li>
+</ol>
+<div class="admonition dica">
+<p class="admonition-title">Ouça em mais de um lugar</p>
+<p>Ouça a mixagem nos fones, nas caixas, no carro, no celular e num som simples de sala. Se o baixo desaparecer em qualquer uma, volte e acrescente a distorção paralela ou realce a faixa de 700 Hz a 1 kHz. O baixo que "traduz" bem em vários sistemas é o que está bem mixado.</p>
+</div>
+<h2>44.9 Antes de apertar o botão de gravar</h2>
+<p>Uma lista curta para antes de cada sessão:</p>
+<ol>
+<li><strong>Cordas</strong> em bom estado: novas demais soam muito brilhantes, velhas demais, sem vida. Escolha conforme o estilo.</li>
+<li><strong>Afinação conferida</strong> (e reconferida a cada duas ou três tomadas).</li>
+<li><strong>Ganho regulado</strong>, sem clipping.</li>
+<li><strong>Click e mistura nos fones</strong> ajustados.</li>
+<li><strong>Nome e pasta do projeto</strong>, 48 kHz, 24 bits.</li>
+<li><strong>Cópia de segurança</strong>: salve o projeto a cada tomada e mantenha uma cópia em outro disco. Perder uma boa tomada por falha de arquivo é uma dor evitável.</li>
+</ol>
+<div class="admonition sintese">
+<p class="admonition-title">Resumo do capítulo</p>
+<ul>
+<li>Um home studio mínimo tem baixo regulado, cabo bom, interface com entrada Hi-Z, fones fechados e um programa de gravação.</li>
+<li>Latência é o buffer dividido pela taxa de amostragem: grave com buffer de 64 ou 128, mixe com buffer mais alto.</li>
+<li>Grave a 48 kHz e 24 bits, com picos entre −12 e −6 dBFS; clipping não tem volta.</li>
+<li>Gravar em DI é silencioso e flexível; o microfone na caixa traz o caráter do amplificador; ao combinar os dois, verifique a fase.</li>
+<li>Grave com click, a música inteira, em várias tomadas; escolha o melhor de cada seção.</li>
+<li>Na mixagem: filtro passa-alta, compressor, EQ pelas faixas, espaço negociado com o bumbo, distorção paralela e baixo em mono.</li>
+<li>Ouça em vários sistemas e salve cópias de segurança.</li>
+</ul>
+</div>
+<div class="admonition exercicio">
+<p class="admonition-title">Plano de prática da semana</p>
+<p><strong>Dia 1:</strong> monte o equipamento e grave 30 segundos de um riff, só para testar o ganho (picos em torno de −8 dBFS, sem clipping). <strong>Dia 2 (80 BPM):</strong> grave a tomada A da Figura 44.2 com click, 3 tomadas completas. <strong>Dia 3 (80 BPM):</strong> grave a tomada B da Figura 44.3, 3 tomadas. <strong>Dia 4:</strong> ouça as 6 tomadas e escolha as melhores seções (comping). <strong>Dia 5:</strong> corte o ruído entre as notas e alinhe os ataques com o bumbo de um loop. <strong>Dia 6:</strong> aplique filtro, compressor e EQ; compare com uma referência. <strong>Dia 7:</strong> ouça em três sistemas diferentes e corrija o que sumir. <strong>Critério de sucesso:</strong> uma gravação de 32 compassos, no tempo, sem clipping, sem ruído entre as notas, que seja audível nos fones, no carro e no celular.</p>
+</div>

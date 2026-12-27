@@ -1,0 +1,95 @@
+@font-face{font-family:Lora;font-weight:400 700;font-style:normal;src:url(fontes/Lora-VF.ttf)}
+@font-face{font-family:Lora;font-weight:400 700;font-style:italic;src:url(fontes/Lora-Italic-VF.ttf)}
+@font-face{font-family:Inter;font-weight:400;src:url(fontes/Inter-400.woff2)}
+@font-face{font-family:Inter;font-weight:500;src:url(fontes/Inter-500.woff2)}
+@font-face{font-family:Inter;font-weight:600;src:url(fontes/Inter-600.woff2)}
+@font-face{font-family:Inter;font-weight:700;src:url(fontes/Inter-700.woff2)}
+@font-face{font-family:Inter;font-weight:800;src:url(fontes/Inter-800.woff2)}
+:root{--navy:#1B2A4A;--ouro:#C9A227;--gelo:#F8F9FA;--azul:#2E5E9E;--fundo:#F3F5F9}
+@page{size:A4;margin:24mm 20mm 26mm 20mm;
+  @top-left{content:"VILLELA MUSIC · COLEÇÃO MUSIQUE";font:600 7.5pt Inter;letter-spacing:.14em;color:#8a93a6;padding-top:8mm}
+  @bottom-center{content:counter(page);font:600 9pt Inter;color:#1B2A4A}}
+@page abertura{margin:0;background:#1B2A4A;@top-left{content:none}@top-right{content:none}@bottom-center{content:none}}
+@page sem{@top-left{content:none}@top-right{content:none}@bottom-center{content:none}}
+html{font:10.4pt/1.52 Lora,Georgia,serif;color:#1d2433;hyphens:auto;text-align:justify}
+body{margin:0}
+p{margin:0 0 .62em;orphans:3;widows:3}
+strong{font-weight:700;color:var(--navy)}
+em{font-style:italic}
+/* aberturas */
+.cap-abre{page:abertura;break-before:page;height:296.5mm;width:210mm;overflow:hidden;color:var(--gelo);position:relative;text-align:left}
+.cap-abre .num{position:absolute;left:24mm;top:52mm;font:800 11pt Inter;letter-spacing:.34em;color:var(--ouro)}
+.cap-abre .num::after{content:"";display:block;width:26mm;height:1.2mm;background:var(--ouro);margin-top:6mm}
+.cap-abre .parte{position:absolute;left:24mm;top:28mm;font:600 9pt Inter;letter-spacing:.22em;color:#9fb0d0;text-transform:uppercase}
+.cap-abre h1{position:absolute;left:24mm;right:24mm;top:84mm;font:700 36pt/1.08 Lora;color:var(--gelo);margin:0;}
+.cap-abre .epi{position:absolute;left:24mm;right:34mm;top:150mm;font:italic 400 12.5pt/1.5 Lora;color:#d7deee}
+.cap-abre .obj{position:absolute;left:24mm;right:24mm;bottom:30mm;border-top:.4mm solid rgba(201,162,39,.6);padding-top:7mm}
+.cap-abre .obj b{display:block;font:700 8.5pt Inter;letter-spacing:.24em;color:var(--ouro);margin-bottom:3mm}
+.cap-abre .obj ul{margin:0;padding:0;list-style:none}
+.cap-abre .obj li{font:400 10.5pt/1.55 Inter;color:var(--gelo);padding-left:6mm;position:relative;margin-bottom:1.2mm}
+.cap-abre .obj li::before{content:"♪";position:absolute;left:0;color:var(--ouro)}
+.corpo{break-before:page;page:auto}
+/* títulos */
+h2{font:700 17pt/1.2 Lora;color:var(--navy);margin:1.4em 0 .5em;break-after:avoid;padding-bottom:2mm;border-bottom:.35mm solid var(--ouro)}
+h3{font:700 11.5pt/1.3 Inter;color:var(--azul);margin:1.2em 0 .35em;break-after:avoid}
+h4{font:700 9pt Inter;letter-spacing:.12em;text-transform:uppercase;color:#6a7691;margin:1em 0 .3em;break-after:avoid}
+/* listas */
+ul,ol{margin:.2em 0 .7em;padding-left:1.4em}
+li{margin-bottom:.25em}
+/* tabelas */
+table{width:100%;border-collapse:collapse;margin:.6em 0 1em;font:400 9pt/1.35 Inter;break-inside:auto}tr{break-inside:avoid}thead{display:table-header-group}
+th{background:var(--navy);color:var(--gelo);font-weight:600;text-align:left;padding:1.6mm 2.4mm;font-size:8.5pt}
+td{padding:1.5mm 2.4mm;border-bottom:.2mm solid #d5dae6}
+tr:nth-child(even) td{background:var(--fundo)}
+/* caixas */
+.admonition{margin:.9em 0 1.1em;padding:3.2mm 4.4mm 2.2mm;border-left:1.6mm solid var(--ouro);background:var(--fundo);break-inside:avoid;text-align:left;font:400 9.6pt/1.5 Lora}
+.admonition .admonition-title{font:700 8pt Inter;letter-spacing:.2em;text-transform:uppercase;color:var(--navy);margin:0 0 1.2mm}
+.admonition p{margin:0 0 .45em}
+.admonition.atencao{border-left-color:#b54a3a;background:#fbf0ee}
+.admonition.atencao .admonition-title{color:#b54a3a}
+.admonition.pratica{border-left-color:var(--azul);background:#eaf1fa}
+.admonition.pratica .admonition-title{color:var(--azul)}
+.admonition.ouca{border-left-color:#4a8a5a;background:#edf6ef}
+.admonition.ouca .admonition-title{color:#3b7a4b}
+.admonition.curiosidade{border-left-color:#8a63b0;background:#f3eef8}
+.admonition.curiosidade .admonition-title{color:#76509e}
+.admonition.sintese{border:none;border-top:.6mm solid var(--navy);background:var(--navy);color:var(--gelo);border-radius:1mm}
+.admonition.sintese .admonition-title{color:var(--ouro)}
+.admonition.sintese strong{color:var(--ouro)}
+.admonition.sintese li{color:var(--gelo)}
+.admonition.exercicio{border-left-color:var(--navy);background:white;border:.3mm solid #c9d0e0;border-left:1.6mm solid var(--navy)}
+/* figuras */
+figure{margin:.9em 0 1.1em;text-align:center;break-inside:avoid}
+figure svg{max-width:100%;height:auto}
+figcaption{font:italic 400 8.6pt/1.35 Lora;color:#5d6985;margin-top:1.4mm;text-align:center}
+figcaption b{font:700 8.4pt Inter;font-style:normal;color:var(--navy)}
+figure.pauta{background:white;border:.3mm solid #dde2ee;padding:2mm 3mm 1.5mm;border-radius:1mm}
+figure.grade{display:block}
+.fila{display:flex;justify-content:center;gap:5mm;flex-wrap:wrap;margin:.6em 0 1em;break-inside:avoid}
+.fila svg{width:30mm;height:auto}
+.fila.tab svg,.fila svg.tab{width:auto}
+svg.circ{width:105mm}
+svg.tec{width:100%}
+svg.bat,svg.tab{max-width:100%;height:auto}
+/* sumário */
+.toc{page:sem;break-before:page}
+.toc h1{font:700 26pt Lora;color:var(--navy);margin:0 0 8mm}
+.toc .parte{font:700 8.5pt Inter;letter-spacing:.2em;text-transform:uppercase;color:var(--ouro);margin:6mm 0 2mm}
+.toc .it{display:flex;font:500 10pt/1.8 Inter;color:#1d2433;text-align:left}
+.toc .it a{color:inherit;text-decoration:none;flex:1}
+.toc .it a{display:flex}.toc .it .pg{color:#8a93a6;font-weight:600}.toc .it .dots{flex:1;border-bottom:.3mm dotted #b6bdcc;margin:0 2mm 1.6mm}
+.toc .it .n{width:9mm;color:var(--ouro);font-weight:700}
+.ficha{page:sem;break-before:page;font:400 9pt/1.5 Inter;color:#444;text-align:left}
+.ficha h2{border:none;font:700 12pt Lora}
+
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.fila svg{width:30mm}
+
+figure.pauta svg{width:100%;height:auto;max-width:none}
+
+td,th{text-align:left}
+
+.armgrade{display:grid;grid-template-columns:repeat(4,1fr);gap:2mm 3mm;margin:.4em 0}
+.arm{background:white;border:.3mm solid #dde2ee;border-radius:1mm;padding:1.5mm 1mm 1mm;text-align:center}
+.arm svg{width:100%;height:auto}
+.armrot{font:600 8pt Inter;color:#2E5E9E;margin-top:.6mm}

@@ -1,0 +1,1482 @@
+<!--META {"arquivo": "48-teoria-no-teclado", "modulo": "48", "titulo": "Teoria no teclado", "subtitulo": "No teclado, a teoria deixa de ser uma ideia e vira um lugar: cada tecla é um semitom, cada intervalo é uma distância que a mão mede sozinha.", "meta": "<span>Augusto Villela</span><span>Leitura de 17 min</span><span>Capítulo 48 de 52</span><span>Parte VII — Aplicação</span>", "descricao": "No teclado, a teoria deixa de ser uma ideia e vira um lugar: cada tecla é um semitom, cada intervalo é uma distância que a mão mede sozinha.", "gratuito": true, "resumo_html": "<ul>\n<li>Usar o padrão de teclas brancas e pretas para localizar notas, tons e semitons sem pensar na pauta</li>\n<li>Construir escalas maiores e tríades contando teclas, e reconhecer inversões como desenhos da mão</li>\n<li>Dividir o trabalho entre as duas mãos: baixo à esquerda, harmonia e melodia à direita</li>\n<li>Tocar guia de acordes (shell voicings) e baixo de Alberti, e entender por que soam bem</li>\n<li>Transpor desenhos de uma tonalidade para outra deslocando a mão, e relacionar teclas com números MIDI</li>\n</ul>", "aplicar_html": "", "indice": ["48.1 Doze teclas, um padrão", "48.2 Escalas: contar teclas", "48.3 Intervalos que a mão sente", "48.4 Tríades e inversões como desenhos", "48.5 Duas mãos, dois papéis", "48.6 Guia de acordes: poucas notas, muito sentido", "48.7 Transposição: deslocar o desenho", "48.8 Teclas e números: MIDI", "48.9 Exercícios resolvidos"]} -->
+<h2>48.1 Doze teclas, um padrão</h2>
+<p>O teclado tem um traço que nenhum outro instrumento oferece de modo tão claro: <strong>todos os semitons estão à vista, lado a lado</strong>. Cada tecla, branca ou preta, fica a um semitom da vizinha. Entre uma tecla e a segunda seguinte há um tom. A pauta pode confundir, porque Dó e Dó♯ estão na mesma linha ou espaço; o teclado, não. Ali eles são duas teclas diferentes, uma ao lado da outra.</p>
+<p>As teclas pretas aparecem em <strong>grupos de duas e de três</strong>. Esse desenho se repete a cada oitava (doze teclas, sete brancas e cinco pretas) e é a sua bússola:</p>
+<ul>
+<li><strong>Dó</strong> é a tecla branca imediatamente à esquerda do grupo de <strong>duas</strong> pretas.</li>
+<li><strong>Fá</strong> é a tecla branca imediatamente à esquerda do grupo de <strong>três</strong> pretas.</li>
+<li><strong>Ré</strong> fica no meio das duas pretas; <strong>Sol</strong>, <strong>Lá</strong> e <strong>Si</strong> completam o grupo de três.</li>
+<li>Entre <strong>Mi e Fá</strong> e entre <strong>Si e Dó</strong> não há tecla preta: são os dois semitons "naturais" da escala de Dó maior.</li>
+</ul>
+<figure class=""><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 212 122" class="tec"><rect x="1" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><text x="16.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Dó</text><rect x="31" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><text x="46.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Ré</text><rect x="61" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><text x="76.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Mi</text><rect x="91" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><text x="106.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Fá</text><rect x="121" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><text x="136.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Sol</text><rect x="151" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><text x="166.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Lá</text><rect x="181" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><text x="196.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Si</text><rect x="22" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><text x="31" y="56" text-anchor="middle" font-family="Inter" font-weight="700" font-size="9" fill="#F8F9FA">Dó♯</text><rect x="52" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><text x="61" y="56" text-anchor="middle" font-family="Inter" font-weight="700" font-size="9" fill="#F8F9FA">Ré♯</text><rect x="112" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><text x="121" y="56" text-anchor="middle" font-family="Inter" font-weight="700" font-size="9" fill="#F8F9FA">Fá♯</text><rect x="142" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><text x="151" y="56" text-anchor="middle" font-family="Inter" font-weight="700" font-size="9" fill="#F8F9FA">Sol♯</text><rect x="172" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><text x="181" y="56" text-anchor="middle" font-family="Inter" font-weight="700" font-size="9" fill="#F8F9FA">Lá♯</text><text x="16.0" y="116" text-anchor="middle" font-family="Inter" font-size="10" fill="#2E5E9E">Dó4</text></svg><figcaption>Figura 48.1 — Uma oitava do teclado, de Dó a Si. Os grupos de duas e de três pretas dão a referência. Dó♯ e Ré♭ são a mesma tecla; aqui os acidentes aparecem em sustenidos.</figcaption></figure>
+<p>Um teclado de piano completo tem 88 teclas, de Lá0 a Dó8; muitos teclados e sintetizadores têm 61, 49 ou 76. Para aprender teoria, <strong>uma oitava basta</strong>: o resto é repetição.</p>
+<div class="admonition dica">
+<p class="admonition-title">Ache o Dó central pela marca</p>
+<p>No piano, o Dó central (Dó4) fica perto do centro do teclado, geralmente sob a marca do fabricante. No teclado de 61 teclas, é a terceira tecla Dó da esquerda para a direita. Os dois Dós vizinhos do Dó4 são Dó3 (abaixo) e Dó5 (acima).</p>
+</div>
+<h2>48.2 Escalas: contar teclas</h2>
+<p>A escala maior é uma sequência de <strong>tom, tom, semitom, tom, tom, tom, semitom</strong> (capítulo 9). No teclado, "tom" é <strong>pular uma tecla</strong> (qualquer cor) e "semitom" é a <strong>tecla vizinha</strong>. Começando no Dó, as teclas brancas formam a escala sozinhas:</p>
+<figure class=""><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 122" class="tec"><rect x="1" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="16.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Dó</text><rect x="31" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="46.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Ré</text><rect x="61" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="76.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Mi</text><rect x="91" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="106.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Fá</text><rect x="121" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="136.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Sol</text><rect x="151" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="166.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Lá</text><rect x="181" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="196.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Si</text><rect x="211" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="226.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Dó</text><rect x="241" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="271" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="301" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="331" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="361" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="391" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="22" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="52" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="112" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="142" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="172" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="232" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="262" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="322" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="352" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="382" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><text x="16.0" y="116" text-anchor="middle" font-family="Inter" font-size="10" fill="#2E5E9E">Dó4</text><text x="226.0" y="116" text-anchor="middle" font-family="Inter" font-size="10" fill="#2E5E9E">Dó5</text></svg><figcaption>Figura 48.2 — Escala de Dó maior: só teclas brancas. Os dois semitons (Mi–Fá e Si–Dó) são as únicas vezes em que as notas da escala ficam em teclas vizinhas.</figcaption></figure>
+<p>Em qualquer outro ponto de partida, a mesma fórmula exige teclas pretas. Em <strong>Sol maior</strong>, por exemplo, o Fá precisa subir meio tom (Fá♯), senão o último intervalo antes do Sol não seria um semitom:</p>
+<figure class=""><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 122" class="tec"><rect x="1" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="31" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="61" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="91" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="121" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="136.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Sol</text><rect x="151" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="166.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Lá</text><rect x="181" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="196.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Si</text><rect x="211" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="226.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Dó</text><rect x="241" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="256.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Ré</text><rect x="271" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="286.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Mi</text><rect x="301" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="331" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="346.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Sol</text><rect x="361" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="391" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="22" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="52" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="112" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="142" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="172" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="232" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="262" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="322" y="1" width="18" height="62" fill="#C9A227" stroke="#1B2A4A" stroke-width="1"/><text x="331" y="56" text-anchor="middle" font-family="Inter" font-weight="700" font-size="9" fill="#1B2A4A">Fá♯</text><rect x="352" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="382" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><text x="16.0" y="116" text-anchor="middle" font-family="Inter" font-size="10" fill="#2E5E9E">Dó4</text><text x="226.0" y="116" text-anchor="middle" font-family="Inter" font-size="10" fill="#2E5E9E">Dó5</text></svg><figcaption>Figura 48.3 — Escala de Sol maior: uma tecla preta, o Fá♯, logo antes da tônica final.</figcaption></figure>
+<p>Em <strong>Fá maior</strong>, é o Si que desce meio tom:</p>
+<figure class=""><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 122" class="tec"><rect x="1" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="31" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="61" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="91" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="106.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Fá</text><rect x="121" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="136.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Sol</text><rect x="151" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="166.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Lá</text><rect x="181" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="211" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="226.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Dó</text><rect x="241" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="256.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Ré</text><rect x="271" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="286.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Mi</text><rect x="301" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="316.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Fá</text><rect x="331" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="361" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="391" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="22" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="52" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="112" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="142" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="172" y="1" width="18" height="62" fill="#C9A227" stroke="#1B2A4A" stroke-width="1"/><text x="181" y="56" text-anchor="middle" font-family="Inter" font-weight="700" font-size="9" fill="#1B2A4A">Si♭</text><rect x="232" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="262" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="322" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="352" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="382" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><text x="16.0" y="116" text-anchor="middle" font-family="Inter" font-size="10" fill="#2E5E9E">Dó4</text><text x="226.0" y="116" text-anchor="middle" font-family="Inter" font-size="10" fill="#2E5E9E">Dó5</text></svg><figcaption>Figura 48.4 — Escala de Fá maior: uma tecla preta, o Si♭, no quarto grau.</figcaption></figure>
+<p>Perceba o que isso mostra. Na escala de Sol, o acidente aparece no <strong>sétimo</strong> grau (Fá♯, a sensível). Na de Fá, aparece no <strong>quarto</strong> (Si♭). Isso resume o círculo das quintas (capítulo 10): cada passo no sentido horário acrescenta um sustenido no sétimo grau da nova escala, e cada passo no outro sentido acrescenta um bemol no quarto.</p>
+<h3>O dedilhado como parte da teoria</h3>
+<p>O dedilhado da escala maior de Dó, na mão direita, é <strong>1–2–3–1–2–3–4–5</strong>: o polegar passa por baixo depois do dedo 3, e o grupo se reinicia. Na mão esquerda, subindo a partir do Dó grave, é <strong>5–4–3–2–1–3–2–1</strong>. As duas fórmulas têm a mesma lógica: a escala se divide em um grupo de três notas e outro de quatro, e o polegar entra por baixo da mão (ou a mão passa por cima dele) na junção dos dois grupos, para que os dedos longos caiam sempre nas mesmas notas.</p>
+<figure class="pauta"><div style="width:100%;margin:0 auto"><svg viewBox="0 0 1700 267" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="visible" id="p2mbmv1">
+   <desc>Engraved by Verovio 6.4.1[undefined]</desc>
+   <defs>
+      <g id="E050-p2mbmv1">
+         <path transform="scale(1,-1)" d="M441 -245c-23 -4 -48 -6 -76 -6c-59 0 -102 7 -130 20c-88 42 -150 93 -187 154c-26 44 -43 103 -48 176c0 6 -1 13 -1 19c0 54 15 111 45 170c29 57 65 106 110 148s96 85 153 127c-3 16 -8 46 -13 92c-4 43 -5 73 -5 89c0 117 16 172 69 257c34 54 64 82 89 82 c21 0 43 -30 69 -92s39 -115 41 -159v-15c0 -109 -21 -162 -67 -241c-13 -20 -63 -90 -98 -118c-13 -9 -25 -19 -37 -29l31 -181c8 1 18 2 28 2c58 0 102 -12 133 -35c59 -43 92 -104 98 -184c1 -7 1 -15 1 -22c0 -123 -87 -209 -181 -248c8 -57 17 -110 25 -162 c5 -31 6 -58 6 -80c0 -30 -5 -53 -14 -70c-35 -64 -88 -99 -158 -103c-5 0 -11 -1 -16 -1c-37 0 -72 10 -108 27c-50 24 -77 59 -80 105v11c0 29 7 55 20 76c18 28 45 42 79 44h6c49 0 93 -42 97 -87v-9c0 -51 -34 -86 -105 -106c17 -24 51 -36 102 -36c62 0 116 43 140 85 c9 16 13 41 13 74c0 20 -1 42 -5 67c-8 53 -18 106 -26 159zM461 939c-95 0 -135 -175 -135 -286c0 -24 2 -48 5 -71c50 39 92 82 127 128c40 53 60 100 60 140v8c-4 53 -22 81 -55 81h-2zM406 119l54 -326c73 25 110 78 110 161c0 7 0 15 -1 23c-7 95 -57 142 -151 142h-12 zM382 117c-72 -2 -128 -47 -128 -120v-7c2 -46 43 -99 75 -115c-3 -2 -7 -5 -10 -10c-70 33 -116 88 -123 172v11c0 68 44 126 88 159c23 17 49 29 78 36l-29 170c-21 -13 -52 -37 -92 -73c-50 -44 -86 -84 -109 -119c-45 -69 -67 -130 -67 -182v-13c5 -68 35 -127 93 -176 s125 -73 203 -73c25 0 50 3 75 9c-19 111 -36 221 -54 331z" />
+      </g>
+      <g id="E084-p2mbmv1">
+         <path transform="scale(1,-1)" d="M20 -78c84 97 114 180 134 329h170c-13 -32 -82 -132 -99 -151l-84 -97c-33 -36 -59 -63 -80 -81h162v102l127 123v-225h57v-39h-57v-34c0 -43 19 -65 57 -65v-34h-244v36c48 0 60 26 60 70v27h-203v39z" />
+      </g>
+      <g id="E0A4-p2mbmv1">
+         <path transform="scale(1,-1)" d="M0 -39c0 68 73 172 200 172c66 0 114 -37 114 -95c0 -84 -106 -171 -218 -171c-64 0 -96 30 -96 94z" />
+      </g>
+   </defs>
+   <style type="text/css">#p2mbmv1 g.ending, #p2mbmv1 g.fing, #p2mbmv1 g.reh, #p2mbmv1 g.tempo {font-weight:bold;}#p2mbmv1 g.dir, #p2mbmv1 g.dynam, #p2mbmv1 g.mNum {font-style:italic;}#p2mbmv1 g.label {font-weight:normal;}#p2mbmv1 ellipse, #p2mbmv1 path, #p2mbmv1 polygon, #p2mbmv1 polyline, #p2mbmv1 rect {stroke:currentColor}#p2mbmv1 g.cursor {fill:dodgerblue; color:dodgerblue;}#p2mbmv1 g.cursor.chord {fill:limegreen; color:limegreen;}#p2mbmv1 g.placeholder {visibility:hidden}</style>
+   <svg class="definition-scale" color="black" font-family="Times, serif" viewBox="0 0 14780 2320">
+      <g class="page-margin" transform="translate(300, 300)">
+         <g id="q1vpwnyb" class="mdiv pageMilestone" />
+         <g id="u240nbk" class="score pageMilestone" />
+         <g id="w12blsmx" class="system">
+            <g id="h1lnfgn5" class="section placeholder systemMilestone">
+               <ellipse cx="0" cy="-270" rx="90" ry="90" />
+            </g>
+            <g id="abcLine07" class="pb placeholder">
+               <ellipse cx="0" cy="0" rx="90" ry="90" />
+            </g>
+            <g id="y1ceozie" class="measure">
+               <g id="h1fb74h9" class="staff">
+                  <path d="M0 646 L4056 646" stroke-width="13" />
+                  <path d="M0 826 L4056 826" stroke-width="13" />
+                  <path d="M0 1006 L4056 1006" stroke-width="13" />
+                  <path d="M0 1186 L4056 1186" stroke-width="13" />
+                  <path d="M0 1366 L4056 1366" stroke-width="13" />
+                  <g id="efuxpee" class="clef">
+                     <use xlink:href="#E050-p2mbmv1" transform="translate(90, 1186) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="fcmj5io" class="keySig" />
+                  <g id="gxt559v" class="meterSig">
+                     <use xlink:href="#E084-p2mbmv1" transform="translate(721, 826) scale(0.72, 0.72)" />
+                     <use xlink:href="#E084-p2mbmv1" transform="translate(721, 1186) scale(0.72, 0.72)" />
+                  </g>
+                  <g class="ledgerLines below">
+                     <path d="M1235 1546 L1557 1546" stroke-width="22" />
+                  </g>
+                  <g id="j5b9yvj" class="layer">
+                     <g id="m1slyds2" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-p2mbmv1" transform="translate(1283, 1546) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="s1bxsrui" class="stem">
+                           <path d="M1500 1518 L1500 916" stroke-width="18" />
+                        </g>
+                        <g id="nh80dwt" class="accid" />
+                     </g>
+                     <g id="qieuspa" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-p2mbmv1" transform="translate(1973, 1456) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="tw5y97t" class="stem">
+                           <path d="M2190 1428 L2190 826" stroke-width="18" />
+                        </g>
+                     </g>
+                     <g id="touq4cd" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-p2mbmv1" transform="translate(2663, 1366) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="u1e32ylc" class="stem">
+                           <path d="M2880 1338 L2880 736" stroke-width="18" />
+                        </g>
+                     </g>
+                     <g id="wd6ndz7" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-p2mbmv1" transform="translate(3353, 1276) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="v1nz4ogp" class="stem">
+                           <path d="M3570 1248 L3570 646" stroke-width="18" />
+                        </g>
+                        <g id="x146asmt" class="accid" />
+                     </g>
+                  </g>
+               </g>
+               <g id="k17827d2" class="harm">
+                  <text x="1396" y="279" text-anchor="middle" font-size="0px">
+                     <tspan id="lqcuw48" class="text">
+                        <tspan font-size="405px">1</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="o1mda6tp" class="harm">
+                  <text x="2086" y="279" text-anchor="middle" font-size="0px">
+                     <tspan id="p1e0eaty" class="text">
+                        <tspan font-size="405px">2</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="r1j7l77l" class="harm">
+                  <text x="2776" y="279" text-anchor="middle" font-size="0px">
+                     <tspan id="s1tkjpgv" class="text">
+                        <tspan font-size="405px">3</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="u16o1bdy" class="harm">
+                  <text x="3466" y="279" text-anchor="middle" font-size="0px">
+                     <tspan id="v19uxsm7" class="text">
+                        <tspan font-size="405px">1</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="g1csofmt" class="barLine">
+                  <path d="M4043 646 L4043 1366" stroke-width="27" />
+               </g>
+            </g>
+            <g id="w15c16j2" class="measure">
+               <g id="f854rej" class="staff">
+                  <path d="M4056 646 L7171 646" stroke-width="13" />
+                  <path d="M4056 826 L7171 826" stroke-width="13" />
+                  <path d="M4056 1006 L7171 1006" stroke-width="13" />
+                  <path d="M4056 1186 L7171 1186" stroke-width="13" />
+                  <path d="M4056 1366 L7171 1366" stroke-width="13" />
+                  <g id="i1rzk61m" class="layer">
+                     <g id="l17ubvpo" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-p2mbmv1" transform="translate(4236, 1186) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="w5e22nv" class="stem">
+                           <path d="M4453 1158 L4453 556" stroke-width="18" />
+                        </g>
+                     </g>
+                     <g id="o1yvhauo" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-p2mbmv1" transform="translate(4926, 1096) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="xfwb5ol" class="stem">
+                           <path d="M5143 1068 L5143 466" stroke-width="18" />
+                        </g>
+                     </g>
+                     <g id="r1n520h3" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-p2mbmv1" transform="translate(5616, 1006) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="y1yvwkh7" class="stem">
+                           <path d="M5625 1034 L5625 1606" stroke-width="18" />
+                        </g>
+                     </g>
+                     <g id="u6hchrn" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-p2mbmv1" transform="translate(6306, 916) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="z3fgudn" class="stem">
+                           <path d="M6315 944 L6315 1546" stroke-width="18" />
+                        </g>
+                        <g id="v1lu1lto" class="accid" />
+                     </g>
+                  </g>
+               </g>
+               <g id="j1shevy6" class="harm">
+                  <text x="4349" y="279" text-anchor="middle" font-size="0px">
+                     <tspan id="k1lndtxv" class="text">
+                        <tspan font-size="405px">2</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="mjb0tgc" class="harm">
+                  <text x="5039" y="279" text-anchor="middle" font-size="0px">
+                     <tspan id="n1uog9dn" class="text">
+                        <tspan font-size="405px">3</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="p1sqhtwd" class="harm">
+                  <text x="5729" y="279" text-anchor="middle" font-size="0px">
+                     <tspan id="q1h268tt" class="text">
+                        <tspan font-size="405px">4</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="s5mr0qh" class="harm">
+                  <text x="6419" y="279" text-anchor="middle" font-size="0px">
+                     <tspan id="t18oou3b" class="text">
+                        <tspan font-size="405px">5</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="ejcsot3" class="barLine">
+                  <path d="M6996 646 L6996 1366" stroke-width="27" />
+                  <path d="M7126 646 L7126 1366" stroke-width="90" />
+               </g>
+            </g>
+            <g id="abcLine08" class="sb placeholder">
+               <ellipse cx="7171" cy="0" rx="90" ry="90" />
+            </g>
+            <g id="p1h404k" class="systemMilestoneEnd h1lnfgn5" />
+         </g>
+         <g id="q15jepk7" class="pageMilestoneEnd u240nbk" />
+         <g id="r1gnvpev" class="pageMilestoneEnd q1vpwnyb" />
+      </g>
+   </svg>
+</svg>
+</div><figcaption>Figura 48.5 — Escala de Dó maior para a mão direita, com o dedilhado 1-2-3-1-2-3-4-5 acima das notas.</figcaption></figure>
+<figure class="pauta"><div style="width:100%;margin:0 auto"><svg viewBox="0 0 1700 278" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="visible" id="vdmcbmh">
+   <desc>Engraved by Verovio 6.4.1[undefined]</desc>
+   <defs>
+      <g id="E062-vdmcbmh">
+         <path transform="scale(1,-1)" d="M582 -120c0 32 26 58 58 58s58 -26 58 -58s-26 -58 -58 -58s-58 26 -58 58zM582 120c0 32 26 58 58 58s58 -26 58 -58s-26 -58 -58 -58s-58 26 -58 58zM158 96c51 0 73 -14 88 -49l16 -39c0 -17 -2 -30 -7 -40c-3 -11 -10 -21 -19 -31c-17 -18 -49 -43 -84 -43 c-55 0 -77 13 -112 44c-24 21 -35 55 -35 100c0 46 14 81 32 112c30 52 71 79 137 93l36 6l26 2c154 0 235 -68 274 -182c11 -32 18 -68 18 -107c0 -103 -26 -182 -68 -250c-89 -145 -234 -230 -412 -288l-30 -5c-9 0 -14 3 -14 8c3 10 5 11 10 16c35 15 70 30 96 44l78 43 c96 57 162 136 197 258c9 33 17 60 22 100c3 22 5 35 6 39c-7 69 -16 115 -23 140s-4 22 -16 40c-8 12 -19 23 -31 34c-24 21 -62 44 -118 44c-48 0 -84 -8 -113 -28c-28 -19 -42 -44 -42 -73v-16c2 -5 3 -9 4 -11c24 22 52 39 84 39z" />
+      </g>
+      <g id="E084-vdmcbmh">
+         <path transform="scale(1,-1)" d="M20 -78c84 97 114 180 134 329h170c-13 -32 -82 -132 -99 -151l-84 -97c-33 -36 -59 -63 -80 -81h162v102l127 123v-225h57v-39h-57v-34c0 -43 19 -65 57 -65v-34h-244v36c48 0 60 26 60 70v27h-203v39z" />
+      </g>
+      <g id="E0A4-vdmcbmh">
+         <path transform="scale(1,-1)" d="M0 -39c0 68 73 172 200 172c66 0 114 -37 114 -95c0 -84 -106 -171 -218 -171c-64 0 -96 30 -96 94z" />
+      </g>
+   </defs>
+   <style type="text/css">#vdmcbmh g.ending, #vdmcbmh g.fing, #vdmcbmh g.reh, #vdmcbmh g.tempo {font-weight:bold;}#vdmcbmh g.dir, #vdmcbmh g.dynam, #vdmcbmh g.mNum {font-style:italic;}#vdmcbmh g.label {font-weight:normal;}#vdmcbmh ellipse, #vdmcbmh path, #vdmcbmh polygon, #vdmcbmh polyline, #vdmcbmh rect {stroke:currentColor}#vdmcbmh g.cursor {fill:dodgerblue; color:dodgerblue;}#vdmcbmh g.cursor.chord {fill:limegreen; color:limegreen;}#vdmcbmh g.placeholder {visibility:hidden}</style>
+   <svg class="definition-scale" color="black" font-family="Times, serif" viewBox="0 0 14780 2410">
+      <g class="page-margin" transform="translate(300, 300)">
+         <g id="w1z0dtlx" class="mdiv pageMilestone" />
+         <g id="arrypye" class="score pageMilestone" />
+         <g id="c1i3p42k" class="system">
+            <g id="n9mstz6" class="section placeholder systemMilestone">
+               <ellipse cx="0" cy="-270" rx="90" ry="90" />
+            </g>
+            <g id="abcLine07" class="pb placeholder">
+               <ellipse cx="0" cy="0" rx="90" ry="90" />
+            </g>
+            <g id="e1xan50g" class="measure">
+               <g id="n1mntr5k" class="staff">
+                  <path d="M0 733 L4090 733" stroke-width="13" />
+                  <path d="M0 913 L4090 913" stroke-width="13" />
+                  <path d="M0 1093 L4090 1093" stroke-width="13" />
+                  <path d="M0 1273 L4090 1273" stroke-width="13" />
+                  <path d="M0 1453 L4090 1453" stroke-width="13" />
+                  <g id="k6jbldk" class="clef">
+                     <use xlink:href="#E062-vdmcbmh" transform="translate(88, 913) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="l1wh7pjs" class="keySig" />
+                  <g id="m18b0uzk" class="meterSig">
+                     <use xlink:href="#E084-vdmcbmh" transform="translate(755, 913) scale(0.72, 0.72)" />
+                     <use xlink:href="#E084-vdmcbmh" transform="translate(755, 1273) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="p1ntioz4" class="layer">
+                     <g id="sh294xs" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vdmcbmh" transform="translate(1317, 1183) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="y11psivf" class="stem">
+                           <path d="M1534 1155 L1534 553" stroke-width="18" />
+                        </g>
+                        <g id="tatz298" class="accid" />
+                     </g>
+                     <g id="wxdsyu7" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vdmcbmh" transform="translate(2007, 1093) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="zhlev1q" class="stem">
+                           <path d="M2016 1121 L2016 1693" stroke-width="18" />
+                        </g>
+                     </g>
+                     <g id="zmxaqfx" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vdmcbmh" transform="translate(2697, 1003) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="ae2k8a6" class="stem">
+                           <path d="M2706 1031 L2706 1633" stroke-width="18" />
+                        </g>
+                     </g>
+                     <g id="c1ef6f7h" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vdmcbmh" transform="translate(3387, 913) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="buro0uc" class="stem">
+                           <path d="M3396 941 L3396 1543" stroke-width="18" />
+                        </g>
+                        <g id="d1ajlfvn" class="accid" />
+                     </g>
+                  </g>
+               </g>
+               <g id="qi35c1j" class="harm">
+                  <text x="1430" y="279" text-anchor="middle" font-size="0px">
+                     <tspan id="rfsjrsa" class="text">
+                        <tspan font-size="405px">5</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="u1b4ig2e" class="harm">
+                  <text x="2120" y="279" text-anchor="middle" font-size="0px">
+                     <tspan id="vurg759" class="text">
+                        <tspan font-size="405px">4</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="xu2ypg6" class="harm">
+                  <text x="2810" y="279" text-anchor="middle" font-size="0px">
+                     <tspan id="y1e98s2" class="text">
+                        <tspan font-size="405px">3</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="attiwf0" class="harm">
+                  <text x="3500" y="279" text-anchor="middle" font-size="0px">
+                     <tspan id="b9q1id4" class="text">
+                        <tspan font-size="405px">2</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="mxhwtdz" class="barLine">
+                  <path d="M4077 733 L4077 1453" stroke-width="27" />
+               </g>
+            </g>
+            <g id="c19qaxcb" class="measure">
+               <g id="l1mblxtc" class="staff">
+                  <path d="M4090 733 L7205 733" stroke-width="13" />
+                  <path d="M4090 913 L7205 913" stroke-width="13" />
+                  <path d="M4090 1093 L7205 1093" stroke-width="13" />
+                  <path d="M4090 1273 L7205 1273" stroke-width="13" />
+                  <path d="M4090 1453 L7205 1453" stroke-width="13" />
+                  <g class="ledgerLines above">
+                     <path d="M6292 553 L6614 553" stroke-width="22" />
+                  </g>
+                  <g id="ompm9g6" class="layer">
+                     <g id="r1ymdo8f" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vdmcbmh" transform="translate(4270, 823) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="c110m086" class="stem">
+                           <path d="M4279 851 L4279 1453" stroke-width="18" />
+                        </g>
+                     </g>
+                     <g id="u7unnkg" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vdmcbmh" transform="translate(4960, 733) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="d1jlp3m4" class="stem">
+                           <path d="M4969 761 L4969 1363" stroke-width="18" />
+                        </g>
+                     </g>
+                     <g id="x23hoob" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vdmcbmh" transform="translate(5650, 643) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="e6aqxmt" class="stem">
+                           <path d="M5659 671 L5659 1273" stroke-width="18" />
+                        </g>
+                     </g>
+                     <g id="a1i28z84" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vdmcbmh" transform="translate(6340, 553) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="f1g15vo9" class="stem">
+                           <path d="M6349 581 L6349 1183" stroke-width="18" />
+                        </g>
+                        <g id="bxiztga" class="accid" />
+                     </g>
+                  </g>
+               </g>
+               <g id="p9kg7sn" class="harm">
+                  <text x="4383" y="279" text-anchor="middle" font-size="0px">
+                     <tspan id="q17g2ub2" class="text">
+                        <tspan font-size="405px">1</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="s15g205y" class="harm">
+                  <text x="5073" y="279" text-anchor="middle" font-size="0px">
+                     <tspan id="t1gvdb9n" class="text">
+                        <tspan font-size="405px">3</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="vr6ypz9" class="harm">
+                  <text x="5763" y="279" text-anchor="middle" font-size="0px">
+                     <tspan id="w1l6renk" class="text">
+                        <tspan font-size="405px">2</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="yrwnbza" class="harm">
+                  <text x="6453" y="279" text-anchor="middle" font-size="0px">
+                     <tspan id="z10vt79w" class="text">
+                        <tspan font-size="405px">1</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="kbzab6f" class="barLine">
+                  <path d="M7030 733 L7030 1453" stroke-width="27" />
+                  <path d="M7160 733 L7160 1453" stroke-width="90" />
+               </g>
+            </g>
+            <g id="abcLine08" class="sb placeholder">
+               <ellipse cx="7205" cy="0" rx="90" ry="90" />
+            </g>
+            <g id="v27dxya" class="systemMilestoneEnd n9mstz6" />
+         </g>
+         <g id="wqx9uhi" class="pageMilestoneEnd arrypye" />
+         <g id="x1ywl8yp" class="pageMilestoneEnd w1z0dtlx" />
+      </g>
+   </svg>
+</svg>
+</div><figcaption>Figura 48.6 — Escala de Dó maior para a mão esquerda, em clave de fá, com o dedilhado 5-4-3-2 / 1-3-2-1.</figcaption></figure>
+<h2>48.3 Intervalos que a mão sente</h2>
+<p>Com o desenho das teclas, todo intervalo é uma distância física. Em Dó, os números mostram como os intervalos aparecem:</p>
+<table>
+<thead>
+<tr>
+<th>Intervalo</th>
+<th>Teclas de distância</th>
+<th>Exemplo a partir de Dó</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2ª menor</td>
+<td>1 (vizinhas)</td>
+<td>Dó–Dó♯</td>
+</tr>
+<tr>
+<td>2ª maior</td>
+<td>2</td>
+<td>Dó–Ré</td>
+</tr>
+<tr>
+<td>3ª menor</td>
+<td>3</td>
+<td>Dó–Mi♭</td>
+</tr>
+<tr>
+<td>3ª maior</td>
+<td>4</td>
+<td>Dó–Mi</td>
+</tr>
+<tr>
+<td>4ª justa</td>
+<td>5</td>
+<td>Dó–Fá</td>
+</tr>
+<tr>
+<td>Trítono</td>
+<td>6</td>
+<td>Dó–Fá♯</td>
+</tr>
+<tr>
+<td>5ª justa</td>
+<td>7</td>
+<td>Dó–Sol</td>
+</tr>
+<tr>
+<td>6ª menor</td>
+<td>8</td>
+<td>Dó–Lá♭</td>
+</tr>
+<tr>
+<td>6ª maior</td>
+<td>9</td>
+<td>Dó–Lá</td>
+</tr>
+<tr>
+<td>7ª menor</td>
+<td>10</td>
+<td>Dó–Si♭</td>
+</tr>
+<tr>
+<td>7ª maior</td>
+<td>11</td>
+<td>Dó–Si</td>
+</tr>
+<tr>
+<td>Oitava</td>
+<td>12</td>
+<td>Dó–Dó</td>
+</tr>
+</tbody>
+</table>
+<p>A grande vantagem do teclado é que <strong>a abertura da mão traduz o intervalo</strong>. Uma terça cabe entre o polegar e o dedo 3 em quase qualquer lugar. Uma quinta é o polegar e o dedo 5, estendidos, nas teclas brancas. Uma oitava é a mão toda. Com o tempo, você reconhece o intervalo antes de dar nome, pela sensação do músculo. Isso é a base da leitura à primeira vista (capítulo 45).</p>
+<div class="admonition curiosidade">
+<p class="admonition-title">O trítono é a metade da oitava</p>
+<p>Seis teclas separam Dó e Fá♯: exatamente metade das doze. Por isso o trítono é o único intervalo que, invertido, continua sendo trítono (Dó–Fá♯ vira Fá♯–Dó). Dó–Fá♯, Ré–Sol♯ e Mi–Lá♯ são exemplos: sempre seis teclas, para cima ou para baixo.</p>
+</div>
+<h2>48.4 Tríades e inversões como desenhos</h2>
+<p>Uma tríade maior é <strong>terça maior embaixo, terça menor em cima</strong>: quatro teclas e depois três. Dó maior, no teclado, é Dó–Mi–Sol: pule três teclas, toque Mi; pule duas, toque Sol. A mesma contagem, começando em Fá, dá Fá–Lá–Dó. Começando em Sol, Sol–Si–Ré. Em Ré, a contagem exige a tecla preta: Ré–Fá♯–Lá.</p>
+<figure class=""><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 122" class="tec"><rect x="1" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="31" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="46.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Ré</text><rect x="61" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="91" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="121" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="151" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="166.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Lá</text><rect x="181" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="211" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="241" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="271" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="301" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="331" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="361" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="391" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="22" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="52" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="112" y="1" width="18" height="62" fill="#C9A227" stroke="#1B2A4A" stroke-width="1"/><text x="121" y="56" text-anchor="middle" font-family="Inter" font-weight="700" font-size="9" fill="#1B2A4A">Fá♯</text><rect x="142" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="172" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="232" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="262" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="322" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="352" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="382" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><text x="16.0" y="116" text-anchor="middle" font-family="Inter" font-size="10" fill="#2E5E9E">Dó4</text><text x="226.0" y="116" text-anchor="middle" font-family="Inter" font-size="10" fill="#2E5E9E">Dó5</text></svg><figcaption>Figura 48.7 — Ré maior (Ré–Fá♯–Lá): quatro teclas do Ré ao Fá♯, três do Fá♯ ao Lá. É o mesmo desenho de Dó maior, deslocado dois semitons para a direita.</figcaption></figure>
+<p>A <strong>tríade menor</strong> é o inverso (três teclas e depois quatro). A tríade <strong>diminuta</strong> são duas terças menores (três e três); a <strong>aumentada</strong>, duas terças maiores (quatro e quatro). Cada tipo tem um desenho característico, e a mão aprende a identificá-lo.</p>
+<h3>Inversões</h3>
+<p>Uma inversão é a mesma tríade com outra nota no baixo. No teclado, a mão <strong>não precisa trocar de lugar</strong>: basta levar a nota mais grave para o topo.</p>
+<figure class=""><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 122" class="tec"><rect x="1" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="16.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Dó</text><rect x="31" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="61" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="76.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Mi</text><rect x="91" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="121" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="136.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Sol</text><rect x="151" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="181" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="211" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="241" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="271" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="301" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="331" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="361" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="391" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="22" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="52" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="112" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="142" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="172" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="232" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="262" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="322" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="352" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="382" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><text x="16.0" y="116" text-anchor="middle" font-family="Inter" font-size="10" fill="#2E5E9E">Dó4</text><text x="226.0" y="116" text-anchor="middle" font-family="Inter" font-size="10" fill="#2E5E9E">Dó5</text></svg><figcaption>Figura 48.8 — Dó maior em posição fundamental: Dó–Mi–Sol. Dedilhado da mão direita: 1–3–5.</figcaption></figure>
+<figure class=""><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 122" class="tec"><rect x="1" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="31" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="61" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="76.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Mi</text><rect x="91" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="121" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="136.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Sol</text><rect x="151" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="181" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="211" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="226.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Dó</text><rect x="241" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="271" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="301" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="331" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="361" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="391" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="22" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="52" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="112" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="142" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="172" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="232" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="262" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="322" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="352" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="382" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><text x="16.0" y="116" text-anchor="middle" font-family="Inter" font-size="10" fill="#2E5E9E">Dó4</text><text x="226.0" y="116" text-anchor="middle" font-family="Inter" font-size="10" fill="#2E5E9E">Dó5</text></svg><figcaption>Figura 48.9 — Primeira inversão (Mi–Sol–Dó): o Dó subiu uma oitava. Dedilhado: 1–2–5.</figcaption></figure>
+<figure class=""><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 122" class="tec"><rect x="1" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="31" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="61" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="91" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="121" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="136.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Sol</text><rect x="151" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="181" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="211" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="226.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Dó</text><rect x="241" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="271" y="1" width="30" height="100" fill="#C9A227" stroke="#1B2A4A" stroke-width="1.2"/><text x="286.0" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#1B2A4A">Mi</text><rect x="301" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="331" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="361" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="391" y="1" width="30" height="100" fill="white" stroke="#1B2A4A" stroke-width="1.2"/><rect x="22" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="52" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="112" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="142" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="172" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="232" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="262" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="322" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="352" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><rect x="382" y="1" width="18" height="62" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1"/><text x="16.0" y="116" text-anchor="middle" font-family="Inter" font-size="10" fill="#2E5E9E">Dó4</text><text x="226.0" y="116" text-anchor="middle" font-family="Inter" font-size="10" fill="#2E5E9E">Dó5</text></svg><figcaption>Figura 48.10 — Segunda inversão (Sol–Dó–Mi): agora o Mi também subiu. Dedilhado: 1–3–5.</figcaption></figure>
+<figure class="pauta"><div style="width:100%;margin:0 auto"><svg viewBox="0 0 1700 273" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="visible" id="b15haxox">
+   <desc>Engraved by Verovio 6.4.1[undefined]</desc>
+   <defs>
+      <g id="E050-b15haxox">
+         <path transform="scale(1,-1)" d="M441 -245c-23 -4 -48 -6 -76 -6c-59 0 -102 7 -130 20c-88 42 -150 93 -187 154c-26 44 -43 103 -48 176c0 6 -1 13 -1 19c0 54 15 111 45 170c29 57 65 106 110 148s96 85 153 127c-3 16 -8 46 -13 92c-4 43 -5 73 -5 89c0 117 16 172 69 257c34 54 64 82 89 82 c21 0 43 -30 69 -92s39 -115 41 -159v-15c0 -109 -21 -162 -67 -241c-13 -20 -63 -90 -98 -118c-13 -9 -25 -19 -37 -29l31 -181c8 1 18 2 28 2c58 0 102 -12 133 -35c59 -43 92 -104 98 -184c1 -7 1 -15 1 -22c0 -123 -87 -209 -181 -248c8 -57 17 -110 25 -162 c5 -31 6 -58 6 -80c0 -30 -5 -53 -14 -70c-35 -64 -88 -99 -158 -103c-5 0 -11 -1 -16 -1c-37 0 -72 10 -108 27c-50 24 -77 59 -80 105v11c0 29 7 55 20 76c18 28 45 42 79 44h6c49 0 93 -42 97 -87v-9c0 -51 -34 -86 -105 -106c17 -24 51 -36 102 -36c62 0 116 43 140 85 c9 16 13 41 13 74c0 20 -1 42 -5 67c-8 53 -18 106 -26 159zM461 939c-95 0 -135 -175 -135 -286c0 -24 2 -48 5 -71c50 39 92 82 127 128c40 53 60 100 60 140v8c-4 53 -22 81 -55 81h-2zM406 119l54 -326c73 25 110 78 110 161c0 7 0 15 -1 23c-7 95 -57 142 -151 142h-12 zM382 117c-72 -2 -128 -47 -128 -120v-7c2 -46 43 -99 75 -115c-3 -2 -7 -5 -10 -10c-70 33 -116 88 -123 172v11c0 68 44 126 88 159c23 17 49 29 78 36l-29 170c-21 -13 -52 -37 -92 -73c-50 -44 -86 -84 -109 -119c-45 -69 -67 -130 -67 -182v-13c5 -68 35 -127 93 -176 s125 -73 203 -73c25 0 50 3 75 9c-19 111 -36 221 -54 331z" />
+      </g>
+      <g id="E084-b15haxox">
+         <path transform="scale(1,-1)" d="M20 -78c84 97 114 180 134 329h170c-13 -32 -82 -132 -99 -151l-84 -97c-33 -36 -59 -63 -80 -81h162v102l127 123v-225h57v-39h-57v-34c0 -43 19 -65 57 -65v-34h-244v36c48 0 60 26 60 70v27h-203v39z" />
+      </g>
+      <g id="E0A2-b15haxox">
+         <path transform="scale(1,-1)" d="M198 133c102 0 207 -45 207 -133c0 -92 -118 -133 -227 -133c-101 0 -178 46 -178 133c0 88 93 133 198 133zM293 -21c0 14 -3 29 -8 44c-7 20 -18 38 -33 54c-20 21 -43 31 -68 31l-20 -2c-15 -5 -27 -14 -36 -28c-4 -9 -6 -17 -8 -24s-3 -16 -3 -27c0 -15 3 -34 9 -57 s18 -41 34 -55c15 -15 36 -23 62 -23c4 0 10 1 18 2c19 5 32 15 40 30s13 34 13 55z" />
+      </g>
+   </defs>
+   <style type="text/css">#b15haxox g.ending, #b15haxox g.fing, #b15haxox g.reh, #b15haxox g.tempo {font-weight:bold;}#b15haxox g.dir, #b15haxox g.dynam, #b15haxox g.mNum {font-style:italic;}#b15haxox g.label {font-weight:normal;}#b15haxox ellipse, #b15haxox path, #b15haxox polygon, #b15haxox polyline, #b15haxox rect {stroke:currentColor}#b15haxox g.cursor {fill:dodgerblue; color:dodgerblue;}#b15haxox g.cursor.chord {fill:limegreen; color:limegreen;}#b15haxox g.placeholder {visibility:hidden}</style>
+   <svg class="definition-scale" color="black" font-family="Times, serif" viewBox="0 0 14780 2370">
+      <g class="page-margin" transform="translate(300, 300)">
+         <g id="c1d2j3lv" class="mdiv pageMilestone" />
+         <g id="g4fewf3" class="score pageMilestone" />
+         <g id="fujb4o1" class="system">
+            <g id="tp7gdnw" class="section placeholder systemMilestone">
+               <ellipse cx="0" cy="-270" rx="90" ry="90" />
+            </g>
+            <g id="abcLine07" class="pb placeholder">
+               <ellipse cx="0" cy="0" rx="90" ry="90" />
+            </g>
+            <g id="dtxoi1j" class="measure">
+               <g id="m1u1ngr2" class="staff">
+                  <path d="M0 696 L3251 696" stroke-width="13" />
+                  <path d="M0 876 L3251 876" stroke-width="13" />
+                  <path d="M0 1056 L3251 1056" stroke-width="13" />
+                  <path d="M0 1236 L3251 1236" stroke-width="13" />
+                  <path d="M0 1416 L3251 1416" stroke-width="13" />
+                  <g id="nfiaknd" class="clef">
+                     <use xlink:href="#E050-b15haxox" transform="translate(90, 1236) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="olnmqw8" class="keySig" />
+                  <g id="p1cvjy9x" class="meterSig">
+                     <use xlink:href="#E084-b15haxox" transform="translate(721, 876) scale(0.72, 0.72)" />
+                     <use xlink:href="#E084-b15haxox" transform="translate(721, 1236) scale(0.72, 0.72)" />
+                  </g>
+                  <g class="ledgerLines below">
+                     <path d="M1235 1596 L1621 1596" stroke-width="22" />
+                  </g>
+                  <g id="vg5mjw0" class="layer">
+                     <g id="y1nwkuml" class="chord">
+                        <g id="zhunyun" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A2-b15haxox" transform="translate(1283, 1596) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="au23ucb" class="accid" />
+                        </g>
+                        <g id="b5zskic" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A2-b15haxox" transform="translate(1283, 1416) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="c87lupw" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A2-b15haxox" transform="translate(1283, 1236) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="wodz8e1" class="harm">
+                  <text x="1427" y="278" text-anchor="middle" font-size="0px">
+                     <tspan id="xbv7ra9" class="text">
+                        <tspan font-size="405px">fundamental</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="l1twkrhj" class="barLine">
+                  <path d="M3238 696 L3238 1416" stroke-width="27" />
+               </g>
+            </g>
+            <g id="vxe0zlt" class="measure">
+               <g id="e7tdcdo" class="staff">
+                  <path d="M3251 696 L5336 696" stroke-width="13" />
+                  <path d="M3251 876 L5336 876" stroke-width="13" />
+                  <path d="M3251 1056 L5336 1056" stroke-width="13" />
+                  <path d="M3251 1236 L5336 1236" stroke-width="13" />
+                  <path d="M3251 1416 L5336 1416" stroke-width="13" />
+                  <g id="nmvxl76" class="layer">
+                     <g id="qf2j5qg" class="chord">
+                        <g id="rm14thj" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A2-b15haxox" transform="translate(3431, 1416) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="ssh9k5q" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A2-b15haxox" transform="translate(3431, 1236) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="tetz6ev" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A2-b15haxox" transform="translate(3431, 966) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="up2ynyo" class="accid" />
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="o1dyoscz" class="harm">
+                  <text x="3575" y="278" text-anchor="middle" font-size="0px">
+                     <tspan id="pxm9yul" class="text">
+                        <tspan font-size="405px">1ª inversão</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="d126cyfr" class="barLine">
+                  <path d="M5323 696 L5323 1416" stroke-width="27" />
+               </g>
+            </g>
+            <g id="n1853p2o" class="measure">
+               <g id="w1htj9vj" class="staff">
+                  <path d="M5336 696 L7483 696" stroke-width="13" />
+                  <path d="M5336 876 L7483 876" stroke-width="13" />
+                  <path d="M5336 1056 L7483 1056" stroke-width="13" />
+                  <path d="M5336 1236 L7483 1236" stroke-width="13" />
+                  <path d="M5336 1416 L7483 1416" stroke-width="13" />
+                  <g id="f1fzzyn0" class="layer">
+                     <g id="i1h1brmt" class="chord">
+                        <g id="j1pin3da" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A2-b15haxox" transform="translate(5516, 1236) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="kche8ua" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A2-b15haxox" transform="translate(5516, 966) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="l1q1d5qv" class="accid" />
+                        </g>
+                        <g id="msexeae" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A2-b15haxox" transform="translate(5516, 786) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="g11mbr6f" class="harm">
+                  <text x="5661" y="278" text-anchor="middle" font-size="0px">
+                     <tspan id="h1g2m1gu" class="text">
+                        <tspan font-size="405px">2ª inversão</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="v1a1225z" class="barLine">
+                  <path d="M7470 696 L7470 1416" stroke-width="27" />
+               </g>
+            </g>
+            <g id="f1ta6rp1" class="measure">
+               <g id="olhl3di" class="staff">
+                  <path d="M7483 696 L9428 696" stroke-width="13" />
+                  <path d="M7483 876 L9428 876" stroke-width="13" />
+                  <path d="M7483 1056 L9428 1056" stroke-width="13" />
+                  <path d="M7483 1236 L9428 1236" stroke-width="13" />
+                  <path d="M7483 1416 L9428 1416" stroke-width="13" />
+                  <g id="xj9q0jr" class="layer">
+                     <g id="a1yqbjl6" class="chord">
+                        <g id="bthhkvb" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A2-b15haxox" transform="translate(7663, 966) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="cd32jot" class="accid" />
+                        </g>
+                        <g id="dtechh4" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A2-b15haxox" transform="translate(7663, 786) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="ezx0k6p" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A2-b15haxox" transform="translate(7663, 606) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="y40grbs" class="harm">
+                  <text x="7808" y="278" text-anchor="middle" font-size="0px">
+                     <tspan id="zrjflgn" class="text">
+                        <tspan font-size="405px">fundamental</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="n1ebbmot" class="barLine">
+                  <path d="M9253 696 L9253 1416" stroke-width="27" />
+                  <path d="M9383 696 L9383 1416" stroke-width="90" />
+               </g>
+            </g>
+            <g id="abcLine08" class="sb placeholder">
+               <ellipse cx="9428" cy="0" rx="90" ry="90" />
+            </g>
+            <g id="yduqqhc" class="systemMilestoneEnd tp7gdnw" />
+         </g>
+         <g id="z1o03m93" class="pageMilestoneEnd g4fewf3" />
+         <g id="a4rfyhs" class="pageMilestoneEnd c1d2j3lv" />
+      </g>
+   </svg>
+</svg>
+</div><figcaption>Figura 48.11 — As três posições de Dó maior na pauta (fundamental, primeira e segunda inversão) e a fundamental uma oitava acima, de onde o ciclo recomeça.</figcaption></figure>
+<p>Perceba que o desenho muda: a fundamental tem espaços de terça + terça; a primeira inversão, terça + quarta; a segunda, quarta + terça. Quem aprende a ver os espaços reconhece a inversão sem olhar o nome das notas (veja o capítulo 18). A inversão é útil por um motivo prático: ao trocar de acorde, você escolhe a inversão mais próxima da anterior e <strong>move a mão o mínimo possível</strong>. De Dó (Dó–Mi–Sol) para Fá, em vez de saltar para Fá–Lá–Dó, use a segunda inversão de Fá (Dó–Fá–Lá): duas notas se movem um grau, e o Dó fica parado.</p>
+<h2>48.5 Duas mãos, dois papéis</h2>
+<p>Em quase toda música para teclado, a teoria se divide em dois papéis. A mão esquerda, na clave de fá, cuida do <strong>baixo e da harmonia grave</strong>. A mão direita, na clave de sol, toca <strong>melodia e acordes acima</strong>. Esse esquema sustenta de baladas pop a sonatas de Mozart, e define o que se chama <strong>acompanhamento</strong>.</p>
+<p>Há três padrões básicos de mão esquerda:</p>
+<ol>
+<li><strong>Nota de baixo sozinha</strong>: a fundamental do acorde, na região grave. Funciona em qualquer estilo.</li>
+<li><strong>Baixo e quinta</strong> (fundamental mais quinta, na região grave): firme, aberto, comum no country e no rock.</li>
+<li><strong>Baixo de Alberti</strong>: a tríade em notas separadas, na ordem grave–aguda–média–aguda. É o acompanhamento clássico das sonatinas de Clementi e Mozart.</li>
+</ol>
+<figure class="pauta"><div style="width:100%;margin:0 auto"><svg viewBox="0 0 1700 463" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="visible" id="i153dk8j">
+   <desc>Engraved by Verovio 6.4.1[undefined]</desc>
+   <defs>
+      <g id="E062-i153dk8j">
+         <path transform="scale(1,-1)" d="M582 -120c0 32 26 58 58 58s58 -26 58 -58s-26 -58 -58 -58s-58 26 -58 58zM582 120c0 32 26 58 58 58s58 -26 58 -58s-26 -58 -58 -58s-58 26 -58 58zM158 96c51 0 73 -14 88 -49l16 -39c0 -17 -2 -30 -7 -40c-3 -11 -10 -21 -19 -31c-17 -18 -49 -43 -84 -43 c-55 0 -77 13 -112 44c-24 21 -35 55 -35 100c0 46 14 81 32 112c30 52 71 79 137 93l36 6l26 2c154 0 235 -68 274 -182c11 -32 18 -68 18 -107c0 -103 -26 -182 -68 -250c-89 -145 -234 -230 -412 -288l-30 -5c-9 0 -14 3 -14 8c3 10 5 11 10 16c35 15 70 30 96 44l78 43 c96 57 162 136 197 258c9 33 17 60 22 100c3 22 5 35 6 39c-7 69 -16 115 -23 140s-4 22 -16 40c-8 12 -19 23 -31 34c-24 21 -62 44 -118 44c-48 0 -84 -8 -113 -28c-28 -19 -42 -44 -42 -73v-16c2 -5 3 -9 4 -11c24 22 52 39 84 39z" />
+      </g>
+      <g id="E084-i153dk8j">
+         <path transform="scale(1,-1)" d="M20 -78c84 97 114 180 134 329h170c-13 -32 -82 -132 -99 -151l-84 -97c-33 -36 -59 -63 -80 -81h162v102l127 123v-225h57v-39h-57v-34c0 -43 19 -65 57 -65v-34h-244v36c48 0 60 26 60 70v27h-203v39z" />
+      </g>
+      <g id="E0A4-i153dk8j">
+         <path transform="scale(1,-1)" d="M0 -39c0 68 73 172 200 172c66 0 114 -37 114 -95c0 -84 -106 -171 -218 -171c-64 0 -96 30 -96 94z" />
+      </g>
+      <g id="E0A2-i153dk8j">
+         <path transform="scale(1,-1)" d="M198 133c102 0 207 -45 207 -133c0 -92 -118 -133 -227 -133c-101 0 -178 46 -178 133c0 88 93 133 198 133zM293 -21c0 14 -3 29 -8 44c-7 20 -18 38 -33 54c-20 21 -43 31 -68 31l-20 -2c-15 -5 -27 -14 -36 -28c-4 -9 -6 -17 -8 -24s-3 -16 -3 -27c0 -15 3 -34 9 -57 s18 -41 34 -55c15 -15 36 -23 62 -23c4 0 10 1 18 2c19 5 32 15 40 30s13 34 13 55z" />
+      </g>
+   </defs>
+   <style type="text/css">#i153dk8j g.ending, #i153dk8j g.fing, #i153dk8j g.reh, #i153dk8j g.tempo {font-weight:bold;}#i153dk8j g.dir, #i153dk8j g.dynam, #i153dk8j g.mNum {font-style:italic;}#i153dk8j g.label {font-weight:normal;}#i153dk8j ellipse, #i153dk8j path, #i153dk8j polygon, #i153dk8j polyline, #i153dk8j rect {stroke:currentColor}#i153dk8j g.cursor {fill:dodgerblue; color:dodgerblue;}#i153dk8j g.cursor.chord {fill:limegreen; color:limegreen;}#i153dk8j g.placeholder {visibility:hidden}</style>
+   <svg class="definition-scale" color="black" font-family="Times, serif" viewBox="0 0 14780 4020">
+      <g class="page-margin" transform="translate(300, 300)">
+         <g id="jrfmjop" class="mdiv pageMilestone" />
+         <g id="nbvimo9" class="score pageMilestone" />
+         <g id="ufuv8oy" class="system">
+            <g id="a1fgh96f" class="section placeholder systemMilestone">
+               <ellipse cx="0" cy="-270" rx="90" ry="90" />
+            </g>
+            <g id="abcLine07" class="pb placeholder">
+               <ellipse cx="0" cy="0" rx="90" ry="90" />
+            </g>
+            <g id="r1teuvlo" class="measure">
+               <g id="a19l7epw" class="staff">
+                  <path d="M0 452 L5485 452" stroke-width="13" />
+                  <path d="M0 632 L5485 632" stroke-width="13" />
+                  <path d="M0 812 L5485 812" stroke-width="13" />
+                  <path d="M0 992 L5485 992" stroke-width="13" />
+                  <path d="M0 1172 L5485 1172" stroke-width="13" />
+                  <g id="j1btfgys" class="clef">
+                     <use xlink:href="#E062-i153dk8j" transform="translate(88, 632) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="k1s5pmvf" class="keySig" />
+                  <g id="l1iddjvq" class="meterSig">
+                     <use xlink:href="#E084-i153dk8j" transform="translate(755, 632) scale(0.72, 0.72)" />
+                     <use xlink:href="#E084-i153dk8j" transform="translate(755, 992) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="cj5nz06" class="layer">
+                     <g id="kv7dubn" class="beam">
+                        <polygon points="1328,1442 2900,1262 2900,1172 1328,1352" />
+                        <g id="f172o36h" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-i153dk8j" transform="translate(1328, 902) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="f1fitspj" class="stem">
+                              <path d="M1337 930 L1337 1424" stroke-width="18" />
+                           </g>
+                           <g id="g75w79z" class="accid" />
+                        </g>
+                        <g id="h15tnaua" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-i153dk8j" transform="translate(1846, 542) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="gfih9bk" class="stem">
+                              <path d="M1855 570 L1855 1364" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="iq9ifq9" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-i153dk8j" transform="translate(2364, 722) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="h15zqu7b" class="stem">
+                              <path d="M2373 750 L2373 1304" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="jrydzob" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-i153dk8j" transform="translate(2882, 542) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="ig3wy5a" class="stem">
+                              <path d="M2891 570 L2891 1244" stroke-width="18" />
+                           </g>
+                        </g>
+                     </g>
+                     <g id="qhy27ah" class="beam">
+                        <polygon points="3400,1442 4972,1262 4972,1172 3400,1352" />
+                        <g id="l887wa3" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-i153dk8j" transform="translate(3400, 902) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="j13efskp" class="stem">
+                              <path d="M3409 930 L3409 1424" stroke-width="18" />
+                           </g>
+                           <g id="me3q7an" class="accid" />
+                        </g>
+                        <g id="n11a61oz" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-i153dk8j" transform="translate(3918, 542) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="kcef9k6" class="stem">
+                              <path d="M3927 570 L3927 1364" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="o150ekqz" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-i153dk8j" transform="translate(4436, 722) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="l1rtjvhy" class="stem">
+                              <path d="M4445 750 L4445 1304" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="ptxkr6b" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-i153dk8j" transform="translate(4954, 542) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="m1c4in7z" class="stem">
+                              <path d="M4963 570 L4963 1244" stroke-width="18" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="d1ab8o76" class="harm">
+                  <text x="1441" y="274" text-anchor="middle" font-size="0px">
+                     <tspan id="e11iphtx" class="text">
+                        <tspan font-size="405px">C</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="z1o17xi8" class="barLine">
+                  <path d="M5472 452 L5472 1172" stroke-width="27" />
+               </g>
+            </g>
+            <g id="u14vxinu" class="measure">
+               <g id="d9ugwfg" class="staff">
+                  <path d="M5485 452 L9833 452" stroke-width="13" />
+                  <path d="M5485 632 L9833 632" stroke-width="13" />
+                  <path d="M5485 812 L9833 812" stroke-width="13" />
+                  <path d="M5485 992 L9833 992" stroke-width="13" />
+                  <path d="M5485 1172 L9833 1172" stroke-width="13" />
+                  <g class="ledgerLines above">
+                     <path d="M6146 272 L6468 272" stroke-width="22" />
+                     <path d="M7182 272 L7504 272" stroke-width="22" />
+                     <path d="M8218 272 L8540 272" stroke-width="22" />
+                     <path d="M9254 272 L9576 272" stroke-width="22" />
+                  </g>
+                  <g id="b9uw5z9" class="layer">
+                     <g id="l17qy2i4" class="beam">
+                        <polygon points="5676,1262 7248,1082 7248,992 5676,1172" />
+                        <g id="eixdu0k" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-i153dk8j" transform="translate(5676, 632) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="nu4pq9j" class="stem">
+                              <path d="M5685 660 L5685 1244" stroke-width="18" />
+                           </g>
+                           <g id="f88c8ej" class="accid" />
+                        </g>
+                        <g id="gcmlbms" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-i153dk8j" transform="translate(6194, 272) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="o7b1lo5" class="stem">
+                              <path d="M6203 300 L6203 1184" stroke-width="18" />
+                           </g>
+                           <g id="hgw7wnu" class="accid" />
+                        </g>
+                        <g id="i1ppm27c" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-i153dk8j" transform="translate(6712, 452) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="p13qxly1" class="stem">
+                              <path d="M6721 480 L6721 1124" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="jgix08" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-i153dk8j" transform="translate(7230, 272) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="q1jdovmn" class="stem">
+                              <path d="M7239 300 L7239 1064" stroke-width="18" />
+                           </g>
+                           <g id="k1gjdmi" class="accid" />
+                        </g>
+                     </g>
+                     <g id="t25y9ec" class="beam">
+                        <polygon points="7748,1262 9320,1082 9320,992 7748,1172" />
+                        <g id="m1raey57" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-i153dk8j" transform="translate(7748, 632) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="r4ygxd0" class="stem">
+                              <path d="M7757 660 L7757 1244" stroke-width="18" />
+                           </g>
+                           <g id="n17rm79j" class="accid" />
+                        </g>
+                        <g id="o71qejf" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-i153dk8j" transform="translate(8266, 272) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="syly2fh" class="stem">
+                              <path d="M8275 300 L8275 1184" stroke-width="18" />
+                           </g>
+                           <g id="p1q4elaj" class="accid" />
+                        </g>
+                        <g id="qpu5opy" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-i153dk8j" transform="translate(8784, 452) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="tzv3t0v" class="stem">
+                              <path d="M8793 480 L8793 1124" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="rqlvz85" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-i153dk8j" transform="translate(9302, 272) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="u1m9ik2t" class="stem">
+                              <path d="M9311 300 L9311 1064" stroke-width="18" />
+                           </g>
+                           <g id="sss3o25" class="accid" />
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="c1t4t8xm" class="harm">
+                  <text x="5789" y="274" text-anchor="middle" font-size="0px">
+                     <tspan id="d1rw7j5c" class="text">
+                        <tspan font-size="405px">F</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="cqxc6z7" class="barLine">
+                  <path d="M9820 452 L9820 1172" stroke-width="27" />
+               </g>
+            </g>
+            <g id="r1rjlv4o" class="measure">
+               <g id="a1doedpz" class="staff">
+                  <path d="M9833 452 L14181 452" stroke-width="13" />
+                  <path d="M9833 632 L14181 632" stroke-width="13" />
+                  <path d="M9833 812 L14181 812" stroke-width="13" />
+                  <path d="M9833 992 L14181 992" stroke-width="13" />
+                  <path d="M9833 1172 L14181 1172" stroke-width="13" />
+                  <g class="ledgerLines above">
+                     <path d="M10494 272 L10816 272" stroke-width="22" />
+                     <path d="M11530 272 L11852 272" stroke-width="22" />
+                     <path d="M12566 272 L12888 272" stroke-width="22" />
+                     <path d="M13602 272 L13924 272" stroke-width="22" />
+                  </g>
+                  <g id="eszcsgr" class="layer">
+                     <g id="l1a9g5xi" class="beam">
+                        <polygon points="10024,1172 11596,992 11596,902 10024,1082" />
+                        <g id="h1arcnb4" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-i153dk8j" transform="translate(10024, 542) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="v7wiup8" class="stem">
+                              <path d="M10033 570 L10033 1154" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="i1kzeujz" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-i153dk8j" transform="translate(10542, 182) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="w8gr8d1" class="stem">
+                              <path d="M10551 210 L10551 1094" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="j4g9pl4" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-i153dk8j" transform="translate(11060, 362) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="x13ink9k" class="stem">
+                              <path d="M11069 390 L11069 1034" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="k101beov" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-i153dk8j" transform="translate(11578, 182) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="y1pdl21z" class="stem">
+                              <path d="M11587 210 L11587 974" stroke-width="18" />
+                           </g>
+                        </g>
+                     </g>
+                     <g id="q18hwwts" class="beam">
+                        <polygon points="12096,1172 13668,992 13668,902 12096,1082" />
+                        <g id="miw46fw" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-i153dk8j" transform="translate(12096, 542) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="z1i9ap2e" class="stem">
+                              <path d="M12105 570 L12105 1154" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="n1yrvb69" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-i153dk8j" transform="translate(12614, 182) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="as2eau7" class="stem">
+                              <path d="M12623 210 L12623 1094" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="o1sszmgq" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-i153dk8j" transform="translate(13132, 362) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="bcscm0d" class="stem">
+                              <path d="M13141 390 L13141 1034" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="pyb6u2z" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-i153dk8j" transform="translate(13650, 182) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="cv2vbes" class="stem">
+                              <path d="M13659 210 L13659 974" stroke-width="18" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="fs9texw" class="harm">
+                  <text x="10137" y="274" text-anchor="middle" font-size="0px">
+                     <tspan id="g18572pj" class="text">
+                        <tspan font-size="405px">G</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="zw4e6i8" class="barLine">
+                  <path d="M14168 452 L14168 1172" stroke-width="27" />
+               </g>
+            </g>
+         </g>
+         <g id="x150touj" class="system">
+            <g id="j5hxopo" class="measure">
+               <g id="s4e9f06" class="staff">
+                  <path d="M0 2344 L2766 2344" stroke-width="13" />
+                  <path d="M0 2524 L2766 2524" stroke-width="13" />
+                  <path d="M0 2704 L2766 2704" stroke-width="13" />
+                  <path d="M0 2884 L2766 2884" stroke-width="13" />
+                  <path d="M0 3064 L2766 3064" stroke-width="13" />
+                  <g id="mccuyaq" class="clef">
+                     <use xlink:href="#E062-i153dk8j" transform="translate(88, 2524) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="n5wlyht" class="keySig" />
+                  <g id="b1wners8" class="layer">
+                     <g id="eliml2n" class="chord">
+                        <g id="f5ieicd" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A2-i153dk8j" transform="translate(859, 2794) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="g4f6efi" class="accid" />
+                        </g>
+                        <g id="h189u56m" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A2-i153dk8j" transform="translate(859, 2614) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="i1g00gyl" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A2-i153dk8j" transform="translate(859, 2434) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="cl26tij" class="harm">
+                  <text x="1004" y="2166" text-anchor="middle" font-size="0px">
+                     <tspan id="d15bpyes" class="text">
+                        <tspan font-size="405px">C</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="r1cl7q6f" class="barLine">
+                  <path d="M2591 2344 L2591 3064" stroke-width="27" />
+                  <path d="M2721 2344 L2721 3064" stroke-width="90" />
+               </g>
+            </g>
+            <g id="abcLine08" class="sb placeholder">
+               <ellipse cx="2766" cy="1892" rx="90" ry="90" />
+            </g>
+            <g id="c1t3bdnc" class="systemMilestoneEnd a1fgh96f" />
+         </g>
+         <g id="dhzcubb" class="pageMilestoneEnd nbvimo9" />
+         <g id="e1lft0b1" class="pageMilestoneEnd jrfmjop" />
+      </g>
+   </svg>
+</svg>
+</div><figcaption>Figura 48.12 — Baixo de Alberti em Dó, Fá e Sol, em clave de fá. Em cada compasso, a ordem é fundamental–quinta–terça–quinta, repetida. No quarto compasso, o acorde final em notas longas.</figcaption></figure>
+<p>Cada compasso é a mesma tríade tocada em notas separadas. Perceba o desenho: nota 1 (baixo), nota 2 (a mais alta), nota 3 (a do meio), nota 4 (a mais alta de novo). Se você aprende o padrão em uma tonalidade, o desloca para as outras e leva a mão junto.</p>
+<div class="admonition pratica">
+<p class="admonition-title">Alberti com o metrônomo</p>
+<p>Toque a Figura 48.12 com a mão esquerda a 60 BPM, uma colcheia por nota (duas notas por pulso do metrônomo). Quando estiver limpa, acrescente a mão direita tocando a escala de Dó em semibreves por cima, uma nota por compasso. O objetivo é que a mão esquerda continue sem olhar enquanto a direita faz outra coisa.</p>
+</div>
+<h2>48.6 Guia de acordes: poucas notas, muito sentido</h2>
+<p>Num acorde de quatro notas, as que definem o caráter são a <strong>terça</strong> e a <strong>sétima</strong>. Se você toca só essas duas, o ouvido completa o resto. Esse truque, chamado de guia de acordes (guide tones) ou shell voicing, é o ponto de partida do acompanhamento de jazz e da bossa nova (capítulos 31 e 32).</p>
+<p>A progressão ii–V–I em Dó maior, em guia de acordes, é um ótimo exemplo:</p>
+<table>
+<thead>
+<tr>
+<th>Acorde</th>
+<th>Terça</th>
+<th>Sétima</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dm7</td>
+<td>Fá</td>
+<td>Dó</td>
+</tr>
+<tr>
+<td>G7</td>
+<td>Si</td>
+<td>Fá</td>
+</tr>
+<tr>
+<td>Cmaj7</td>
+<td>Mi</td>
+<td>Si</td>
+</tr>
+</tbody>
+</table>
+<p>Olhe para as notas. De Dm7 para G7, o <strong>Fá fica parado</strong> (terça do primeiro, sétima do segundo), e o Dó desce meio tom para o Si. De G7 para Cmaj7, o Si fica parado e o Fá desce meio tom para o Mi. É a "condução de vozes" do capítulo 35 num formato econômico: duas notas, e quase nada se move.</p>
+<figure class="pauta"><div style="width:100%;margin:0 auto"><svg viewBox="0 0 1700 245" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="visible" id="e1djh3ae">
+   <desc>Engraved by Verovio 6.4.1[undefined]</desc>
+   <defs>
+      <g id="E050-e1djh3ae">
+         <path transform="scale(1,-1)" d="M441 -245c-23 -4 -48 -6 -76 -6c-59 0 -102 7 -130 20c-88 42 -150 93 -187 154c-26 44 -43 103 -48 176c0 6 -1 13 -1 19c0 54 15 111 45 170c29 57 65 106 110 148s96 85 153 127c-3 16 -8 46 -13 92c-4 43 -5 73 -5 89c0 117 16 172 69 257c34 54 64 82 89 82 c21 0 43 -30 69 -92s39 -115 41 -159v-15c0 -109 -21 -162 -67 -241c-13 -20 -63 -90 -98 -118c-13 -9 -25 -19 -37 -29l31 -181c8 1 18 2 28 2c58 0 102 -12 133 -35c59 -43 92 -104 98 -184c1 -7 1 -15 1 -22c0 -123 -87 -209 -181 -248c8 -57 17 -110 25 -162 c5 -31 6 -58 6 -80c0 -30 -5 -53 -14 -70c-35 -64 -88 -99 -158 -103c-5 0 -11 -1 -16 -1c-37 0 -72 10 -108 27c-50 24 -77 59 -80 105v11c0 29 7 55 20 76c18 28 45 42 79 44h6c49 0 93 -42 97 -87v-9c0 -51 -34 -86 -105 -106c17 -24 51 -36 102 -36c62 0 116 43 140 85 c9 16 13 41 13 74c0 20 -1 42 -5 67c-8 53 -18 106 -26 159zM461 939c-95 0 -135 -175 -135 -286c0 -24 2 -48 5 -71c50 39 92 82 127 128c40 53 60 100 60 140v8c-4 53 -22 81 -55 81h-2zM406 119l54 -326c73 25 110 78 110 161c0 7 0 15 -1 23c-7 95 -57 142 -151 142h-12 zM382 117c-72 -2 -128 -47 -128 -120v-7c2 -46 43 -99 75 -115c-3 -2 -7 -5 -10 -10c-70 33 -116 88 -123 172v11c0 68 44 126 88 159c23 17 49 29 78 36l-29 170c-21 -13 -52 -37 -92 -73c-50 -44 -86 -84 -109 -119c-45 -69 -67 -130 -67 -182v-13c5 -68 35 -127 93 -176 s125 -73 203 -73c25 0 50 3 75 9c-19 111 -36 221 -54 331z" />
+      </g>
+      <g id="E084-e1djh3ae">
+         <path transform="scale(1,-1)" d="M20 -78c84 97 114 180 134 329h170c-13 -32 -82 -132 -99 -151l-84 -97c-33 -36 -59 -63 -80 -81h162v102l127 123v-225h57v-39h-57v-34c0 -43 19 -65 57 -65v-34h-244v36c48 0 60 26 60 70v27h-203v39z" />
+      </g>
+      <g id="E0A2-e1djh3ae">
+         <path transform="scale(1,-1)" d="M198 133c102 0 207 -45 207 -133c0 -92 -118 -133 -227 -133c-101 0 -178 46 -178 133c0 88 93 133 198 133zM293 -21c0 14 -3 29 -8 44c-7 20 -18 38 -33 54c-20 21 -43 31 -68 31l-20 -2c-15 -5 -27 -14 -36 -28c-4 -9 -6 -17 -8 -24s-3 -16 -3 -27c0 -15 3 -34 9 -57 s18 -41 34 -55c15 -15 36 -23 62 -23c4 0 10 1 18 2c19 5 32 15 40 30s13 34 13 55z" />
+      </g>
+   </defs>
+   <style type="text/css">#e1djh3ae g.ending, #e1djh3ae g.fing, #e1djh3ae g.reh, #e1djh3ae g.tempo {font-weight:bold;}#e1djh3ae g.dir, #e1djh3ae g.dynam, #e1djh3ae g.mNum {font-style:italic;}#e1djh3ae g.label {font-weight:normal;}#e1djh3ae ellipse, #e1djh3ae path, #e1djh3ae polygon, #e1djh3ae polyline, #e1djh3ae rect {stroke:currentColor}#e1djh3ae g.cursor {fill:dodgerblue; color:dodgerblue;}#e1djh3ae g.cursor.chord {fill:limegreen; color:limegreen;}#e1djh3ae g.placeholder {visibility:hidden}</style>
+   <svg class="definition-scale" color="black" font-family="Times, serif" viewBox="0 0 14780 2130">
+      <g class="page-margin" transform="translate(300, 300)">
+         <g id="fn10crw" class="mdiv pageMilestone" />
+         <g id="j1wpelfz" class="score pageMilestone" />
+         <g id="e121rh6" class="system">
+            <g id="wxutjlu" class="section placeholder systemMilestone">
+               <ellipse cx="0" cy="-270" rx="90" ry="90" />
+            </g>
+            <g id="abcLine07" class="pb placeholder">
+               <ellipse cx="0" cy="0" rx="90" ry="90" />
+            </g>
+            <g id="g1h8lb5e" class="measure">
+               <g id="plfkhc9" class="staff">
+                  <path d="M0 455 L2885 455" stroke-width="13" />
+                  <path d="M0 635 L2885 635" stroke-width="13" />
+                  <path d="M0 815 L2885 815" stroke-width="13" />
+                  <path d="M0 995 L2885 995" stroke-width="13" />
+                  <path d="M0 1175 L2885 1175" stroke-width="13" />
+                  <g id="m1rudio3" class="clef">
+                     <use xlink:href="#E050-e1djh3ae" transform="translate(90, 995) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="nbep50o" class="keySig" />
+                  <g id="ob62cua" class="meterSig">
+                     <use xlink:href="#E084-e1djh3ae" transform="translate(721, 635) scale(0.72, 0.72)" />
+                     <use xlink:href="#E084-e1djh3ae" transform="translate(721, 995) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="y1mptivj" class="layer">
+                     <g id="befkha5" class="chord">
+                        <g id="cda08dy" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A2-e1djh3ae" transform="translate(1283, 1085) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="dcenuhf" class="accid" />
+                        </g>
+                        <g id="erz57if" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A2-e1djh3ae" transform="translate(1283, 725) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="fgy14yf" class="accid" />
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="zpqv4pp" class="harm">
+                  <text x="1427" y="277" text-anchor="middle" font-size="0px">
+                     <tspan id="a1lj4rhs" class="text">
+                        <tspan font-size="405px">Dm7</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="o5w5gdo" class="barLine">
+                  <path d="M2872 455 L2872 1175" stroke-width="27" />
+               </g>
+            </g>
+            <g id="x16gjs2v" class="measure">
+               <g id="g172iw2w" class="staff">
+                  <path d="M2885 455 L4667 455" stroke-width="13" />
+                  <path d="M2885 635 L4667 635" stroke-width="13" />
+                  <path d="M2885 815 L4667 815" stroke-width="13" />
+                  <path d="M2885 995 L4667 995" stroke-width="13" />
+                  <path d="M2885 1175 L4667 1175" stroke-width="13" />
+                  <g id="qhhdkga" class="layer">
+                     <g id="t11a5vd8" class="chord">
+                        <g id="u1xu8khc" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A2-e1djh3ae" transform="translate(3065, 1085) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="v10j03fl" class="accid" />
+                        </g>
+                        <g id="wiuq0iy" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A2-e1djh3ae" transform="translate(3065, 815) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="rlexyqm" class="harm">
+                  <text x="3209" y="277" text-anchor="middle" font-size="0px">
+                     <tspan id="s10ig4lp" class="text">
+                        <tspan font-size="405px">G7</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="frfkv17" class="barLine">
+                  <path d="M4654 455 L4654 1175" stroke-width="27" />
+               </g>
+            </g>
+            <g id="n1rk9n5v" class="measure">
+               <g id="w1lv21ml" class="staff">
+                  <path d="M4667 455 L6611 455" stroke-width="13" />
+                  <path d="M4667 635 L6611 635" stroke-width="13" />
+                  <path d="M4667 815 L6611 815" stroke-width="13" />
+                  <path d="M4667 995 L6611 995" stroke-width="13" />
+                  <path d="M4667 1175 L6611 1175" stroke-width="13" />
+                  <g id="h4k2uan" class="layer">
+                     <g id="kvyg8jn" class="chord">
+                        <g id="l1m3e0fl" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A2-e1djh3ae" transform="translate(4847, 1175) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="m1o9nvnc" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A2-e1djh3ae" transform="translate(4847, 815) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="iff0ocg" class="harm">
+                  <text x="4991" y="277" text-anchor="middle" font-size="0px">
+                     <tspan id="jhlghdu" class="text">
+                        <tspan font-size="405px">Cmaj7</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="v19j34rf" class="barLine">
+                  <path d="M6436 455 L6436 1175" stroke-width="27" />
+                  <path d="M6566 455 L6566 1175" stroke-width="90" />
+               </g>
+            </g>
+            <g id="abcLine08" class="sb placeholder">
+               <ellipse cx="6611" cy="0" rx="90" ry="90" />
+            </g>
+            <g id="g1gvb572" class="systemMilestoneEnd wxutjlu" />
+         </g>
+         <g id="hf3bh3r" class="pageMilestoneEnd j1wpelfz" />
+         <g id="ixg8e6j" class="pageMilestoneEnd fn10crw" />
+      </g>
+   </svg>
+</svg>
+</div><figcaption>Figura 48.13 — ii–V–I em guia de acordes na mão direita: Dm7 (Fá e Dó), G7 (Fá e Si) e Cmaj7 (Mi e Si). A mão esquerda toca as fundamentais Ré, Sol e Dó, na oitava abaixo do Dó central.</figcaption></figure>
+<figure class="pauta"><div style="width:100%;margin:0 auto"><svg viewBox="0 0 1700 245" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="visible" id="z1hbah9c">
+   <desc>Engraved by Verovio 6.4.1[undefined]</desc>
+   <defs>
+      <g id="E062-z1hbah9c">
+         <path transform="scale(1,-1)" d="M582 -120c0 32 26 58 58 58s58 -26 58 -58s-26 -58 -58 -58s-58 26 -58 58zM582 120c0 32 26 58 58 58s58 -26 58 -58s-26 -58 -58 -58s-58 26 -58 58zM158 96c51 0 73 -14 88 -49l16 -39c0 -17 -2 -30 -7 -40c-3 -11 -10 -21 -19 -31c-17 -18 -49 -43 -84 -43 c-55 0 -77 13 -112 44c-24 21 -35 55 -35 100c0 46 14 81 32 112c30 52 71 79 137 93l36 6l26 2c154 0 235 -68 274 -182c11 -32 18 -68 18 -107c0 -103 -26 -182 -68 -250c-89 -145 -234 -230 -412 -288l-30 -5c-9 0 -14 3 -14 8c3 10 5 11 10 16c35 15 70 30 96 44l78 43 c96 57 162 136 197 258c9 33 17 60 22 100c3 22 5 35 6 39c-7 69 -16 115 -23 140s-4 22 -16 40c-8 12 -19 23 -31 34c-24 21 -62 44 -118 44c-48 0 -84 -8 -113 -28c-28 -19 -42 -44 -42 -73v-16c2 -5 3 -9 4 -11c24 22 52 39 84 39z" />
+      </g>
+      <g id="E084-z1hbah9c">
+         <path transform="scale(1,-1)" d="M20 -78c84 97 114 180 134 329h170c-13 -32 -82 -132 -99 -151l-84 -97c-33 -36 -59 -63 -80 -81h162v102l127 123v-225h57v-39h-57v-34c0 -43 19 -65 57 -65v-34h-244v36c48 0 60 26 60 70v27h-203v39z" />
+      </g>
+      <g id="E0A2-z1hbah9c">
+         <path transform="scale(1,-1)" d="M198 133c102 0 207 -45 207 -133c0 -92 -118 -133 -227 -133c-101 0 -178 46 -178 133c0 88 93 133 198 133zM293 -21c0 14 -3 29 -8 44c-7 20 -18 38 -33 54c-20 21 -43 31 -68 31l-20 -2c-15 -5 -27 -14 -36 -28c-4 -9 -6 -17 -8 -24s-3 -16 -3 -27c0 -15 3 -34 9 -57 s18 -41 34 -55c15 -15 36 -23 62 -23c4 0 10 1 18 2c19 5 32 15 40 30s13 34 13 55z" />
+      </g>
+   </defs>
+   <style type="text/css">#z1hbah9c g.ending, #z1hbah9c g.fing, #z1hbah9c g.reh, #z1hbah9c g.tempo {font-weight:bold;}#z1hbah9c g.dir, #z1hbah9c g.dynam, #z1hbah9c g.mNum {font-style:italic;}#z1hbah9c g.label {font-weight:normal;}#z1hbah9c ellipse, #z1hbah9c path, #z1hbah9c polygon, #z1hbah9c polyline, #z1hbah9c rect {stroke:currentColor}#z1hbah9c g.cursor {fill:dodgerblue; color:dodgerblue;}#z1hbah9c g.cursor.chord {fill:limegreen; color:limegreen;}#z1hbah9c g.placeholder {visibility:hidden}</style>
+   <svg class="definition-scale" color="black" font-family="Times, serif" viewBox="0 0 14780 2130">
+      <g class="page-margin" transform="translate(300, 300)">
+         <g id="aq48yak" class="mdiv pageMilestone" />
+         <g id="etroz4d" class="score pageMilestone" />
+         <g id="rpxibj1" class="system">
+            <g id="rcch16e" class="section placeholder systemMilestone">
+               <ellipse cx="0" cy="-270" rx="90" ry="90" />
+            </g>
+            <g id="abcLine07" class="pb placeholder">
+               <ellipse cx="0" cy="0" rx="90" ry="90" />
+            </g>
+            <g id="x1t404br" class="measure">
+               <g id="g1eat8sg" class="staff">
+                  <path d="M0 455 L2920 455" stroke-width="13" />
+                  <path d="M0 635 L2920 635" stroke-width="13" />
+                  <path d="M0 815 L2920 815" stroke-width="13" />
+                  <path d="M0 995 L2920 995" stroke-width="13" />
+                  <path d="M0 1175 L2920 1175" stroke-width="13" />
+                  <g id="z3202jw" class="clef">
+                     <use xlink:href="#E062-z1hbah9c" transform="translate(88, 635) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="a1pi3q7u" class="keySig" />
+                  <g id="bg7d6vb" class="meterSig">
+                     <use xlink:href="#E084-z1hbah9c" transform="translate(755, 635) scale(0.72, 0.72)" />
+                     <use xlink:href="#E084-z1hbah9c" transform="translate(755, 995) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="t11eapee" class="layer">
+                     <g id="wv5qk9v" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A2-z1hbah9c" transform="translate(1317, 815) scale(0.72, 0.72)" />
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="um1fvuu" class="harm">
+                  <text x="1462" y="277" text-anchor="middle" font-size="0px">
+                     <tspan id="v1jgmk4o" class="text">
+                        <tspan font-size="405px">Dm7</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="fxjf4y1" class="barLine">
+                  <path d="M2907 455 L2907 1175" stroke-width="27" />
+               </g>
+            </g>
+            <g id="l1137o4p" class="measure">
+               <g id="u1cuxald" class="staff">
+                  <path d="M2920 455 L4703 455" stroke-width="13" />
+                  <path d="M2920 635 L4703 635" stroke-width="13" />
+                  <path d="M2920 815 L4703 815" stroke-width="13" />
+                  <path d="M2920 995 L4703 995" stroke-width="13" />
+                  <path d="M2920 1175 L4703 1175" stroke-width="13" />
+                  <g id="h1uqewh4" class="layer">
+                     <g id="k1ecvb1y" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A2-z1hbah9c" transform="translate(3100, 545) scale(0.72, 0.72)" />
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="i2afe9o" class="harm">
+                  <text x="3245" y="277" text-anchor="middle" font-size="0px">
+                     <tspan id="jscxz8x" class="text">
+                        <tspan font-size="405px">G7</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="tvtexi" class="barLine">
+                  <path d="M4690 455 L4690 1175" stroke-width="27" />
+               </g>
+            </g>
+            <g id="adh5ef7" class="measure">
+               <g id="jgs5100" class="staff">
+                  <path d="M4703 455 L6648 455" stroke-width="13" />
+                  <path d="M4703 635 L6648 635" stroke-width="13" />
+                  <path d="M4703 815 L6648 815" stroke-width="13" />
+                  <path d="M4703 995 L6648 995" stroke-width="13" />
+                  <path d="M4703 1175 L6648 1175" stroke-width="13" />
+                  <g id="v1s9djw7" class="layer">
+                     <g id="y1444dhg" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A2-z1hbah9c" transform="translate(4883, 905) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="z1pvnjld" class="accid" />
+                     </g>
+                  </g>
+               </g>
+               <g id="w1bbwnz0" class="harm">
+                  <text x="5028" y="277" text-anchor="middle" font-size="0px">
+                     <tspan id="x1e5c9h3" class="text">
+                        <tspan font-size="405px">Cmaj7</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="i14fr30k" class="barLine">
+                  <path d="M6473 455 L6473 1175" stroke-width="27" />
+                  <path d="M6603 455 L6603 1175" stroke-width="90" />
+               </g>
+            </g>
+            <g id="abcLine08" class="sb placeholder">
+               <ellipse cx="6648" cy="0" rx="90" ry="90" />
+            </g>
+            <g id="tzcq5n7" class="systemMilestoneEnd rcch16e" />
+         </g>
+         <g id="uynvf03" class="pageMilestoneEnd etroz4d" />
+         <g id="vuuh8w" class="pageMilestoneEnd aq48yak" />
+      </g>
+   </svg>
+</svg>
+</div><figcaption>Figura 48.14 — As fundamentais do mesmo ii–V–I, para a mão esquerda: Ré, Sol e Dó. Perceba a descida de quinta em quinta (capítulo 31).</figcaption></figure>
+<p>Toque as duas mãos juntas: a esquerda cuida do baixo; a direita, das duas notas decisivas. Você acaba de acompanhar um standard com meia dúzia de teclas. Para dar mais cor, acrescente a nona (a segunda nota da escala, uma oitava acima) por cima, sem mexer no resto.</p>
+<h2>48.7 Transposição: deslocar o desenho</h2>
+<p>A transposição (capítulo 16) no teclado tem uma vantagem curiosa: <strong>o desenho da mão é o mesmo em todas as tonalidades</strong>; só a posição muda. Dó maior e Ré maior ocupam teclas diferentes, mas a escala maior em Ré tem exatamente o mesmo padrão tom–tom–semitom–tom–tom–tom–semitom, só que começando duas teclas à direita. O que muda para a mão é a cor das teclas: ela precisa trocar o conforto das teclas brancas pelo desenho de pretas e brancas alternadas.</p>
+<p>Vale tocar a mesma melodia em duas ou três tonalidades, para sentir a diferença. A escala de Si maior (cinco pretas, duas brancas) é, curiosamente, <strong>mais confortável</strong> para as mãos do que a de Dó, porque os dedos longos caem sobre as pretas, mais altas, e o polegar e o dedo 5 sobre as brancas. Alguns professores seguem essa ideia, atribuída a Chopin, e ensinam as escalas com pretas antes da de Dó.</p>
+<div class="admonition dica">
+<p class="admonition-title">Transponha pelo intervalo, não pelo nome</p>
+<p>Para levar uma melodia de Dó para Ré, não troque cada nota por seu "correspondente": mantenha o <strong>intervalo entre as notas</strong> e desloque a mão dois semitons. Se a primeira nota sobe uma terça maior, a nova também sobe uma terça maior, onde quer que esteja.</p>
+</div>
+<h2>48.8 Teclas e números: MIDI</h2>
+<p>O teclado eletrônico fala uma língua numérica, o <strong>MIDI</strong>: cada tecla tem um número de nota, de 0 a 127. Duas fixas bastam para se orientar: <strong>Dó central (Dó4) = 60</strong> e <strong>Lá4 = 69</strong>. Cada semitom soma 1. Logo, Dó♯4 é 61, Ré4 é 62, e assim por diante:</p>
+<table>
+<thead>
+<tr>
+<th>Nota</th>
+<th>Dó4</th>
+<th>Ré4</th>
+<th>Mi4</th>
+<th>Fá4</th>
+<th>Sol4</th>
+<th>Lá4</th>
+<th>Si4</th>
+<th>Dó5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Número MIDI</td>
+<td>60</td>
+<td>62</td>
+<td>64</td>
+<td>65</td>
+<td>67</td>
+<td>69</td>
+<td>71</td>
+<td>72</td>
+</tr>
+</tbody>
+</table>
+<p>Cuidado: alguns fabricantes (Yamaha, por exemplo) chamam o Dó central de Dó3 e outros de Dó4; o <strong>número 60</strong> é o mesmo, só o nome da oitava muda. A frequência de cada nota sai da fórmula</p>
+<blockquote>
+<p>f = 440 × 2^((n − 69) / 12)</p>
+</blockquote>
+<p>em que <em>n</em> é o número MIDI. Para o Dó4 (60), o expoente é −9/12, e a frequência é cerca de 261,63 Hz. Voltamos a essa conta no capítulo 50, quando tratarmos de afinação.</p>
+<h2>48.9 Exercícios resolvidos</h2>
+<ol>
+<li><strong>Quantas teclas separam Mi e Sol♯?</strong> Quatro (Mi–Fá–Fá♯–Sol–Sol♯: de Mi a Sol♯ são quatro semitons): uma terça maior. Mi–Sol♯–Si é uma tríade maior.</li>
+<li><strong>Escreva a escala de Mi♭ maior.</strong> Mi♭–Fá–Sol–Lá♭–Si♭–Dó–Ré–Mi♭. São três teclas pretas (Mi♭, Lá♭ e Si♭), e a armadura tem três bemóis.</li>
+<li><strong>Qual é a primeira inversão de Fá maior?</strong> Lá–Dó–Fá (a terça no baixo).</li>
+<li><strong>Que nota fica parada entre G7 e Cmaj7 em guia de acordes?</strong> O Si (sétima de Dó maior e terça do G7).</li>
+<li><strong>Que número MIDI tem o Mi5?</strong> Dó5 é 72; Mi5 é 4 semitons acima: 76.</li>
+</ol>
+<div class="admonition sintese">
+<p class="admonition-title">O que ficou</p>
+<ul>
+<li>O teclado mostra todos os semitons: cada tecla vizinha é um semitom, e pular uma tecla é um tom.</li>
+<li>As escalas maiores se constroem contando teclas; Sol maior acrescenta o Fá♯ e Fá maior, o Si♭.</li>
+<li>Tríades e inversões são desenhos da mão: a inversão é levar a nota do baixo para o topo.</li>
+<li>A mão esquerda cuida do baixo, e o baixo de Alberti é o padrão clássico de acompanhamento.</li>
+<li>Guia de acordes (terça e sétima) acompanha um ii–V–I com duas notas por acorde.</li>
+<li>A transposição desloca o desenho; o MIDI numera as teclas (Dó4 = 60, Lá4 = 69).</li>
+</ul>
+</div>
+<div class="admonition exercicio">
+<p class="admonition-title">Plano de prática da semana</p>
+<p><strong>Dia 1:</strong> toque as escalas de Dó, Sol e Fá, mãos separadas, a 60 BPM, com o dedilhado da seção 48.2. <strong>Dia 2:</strong> monte as 12 tríades maiores contando teclas (4 + 3), sem olhar a figura; 10 minutos. <strong>Dia 3:</strong> toque Dó maior em três posições (fundamental e as duas inversões), subindo e descendo. <strong>Dia 4:</strong> toque a progressão C – F – G – C com a menor distância possível entre os acordes (inversões). <strong>Dia 5:</strong> o baixo de Alberti da Figura 48.12, a 60 BPM e depois a 80. <strong>Dia 6:</strong> o ii–V–I em guia de acordes (Figura 48.13) em Dó, depois em Fá (Gm7 – C7 – Fmaj7). <strong>Dia 7:</strong> junte tudo: Alberti na esquerda e a escala de Dó na direita. <strong>Critério de sucesso:</strong> montar qualquer tríade maior ou menor em menos de 3 segundos; tocar o baixo de Alberti em Dó, Fá e Sol sem erro a 80 BPM; e tocar o ii–V–I em duas tonalidades com duas mãos.</p>
+</div>
