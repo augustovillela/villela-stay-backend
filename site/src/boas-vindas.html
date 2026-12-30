@@ -74,6 +74,37 @@
     opacity: 0.85;
   }
 
+  /* Instrução de uso da TV, em destaque */
+  .instrucao {
+    display: inline-flex;
+    align-items: center;
+    gap: 26px;
+    margin-top: 48px;
+    padding: 24px 32px;
+    max-width: 800px;
+    box-sizing: border-box;
+    border: 4px solid #e8c38a;
+    border-radius: 22px;
+    background: rgba(232, 195, 138, 0.16);
+  }
+  .instrucao .icone-casa {
+    flex: 0 0 auto;
+    width: 84px;
+    height: 84px;
+    fill: none;
+    stroke: #e8c38a;
+    stroke-width: 2.2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .instrucao p {
+    margin: 0;
+    font-size: 38px;
+    line-height: 1.3;
+    font-weight: 700;
+    color: #e8c38a;
+  }
+
   /* Cartão do Wi-Fi: lado direito */
   .cartao-wifi {
     position: absolute;
@@ -185,6 +216,14 @@
     <div class="filete"></div>
     <p class="casa" id="casa"></p>
     <p class="frase">Esta casa é sua pelos próximos dias. Fique à vontade e, se precisar de alguma coisa, é só nos chamar.</p>
+    <div class="instrucao">
+      <svg class="icone-casa" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 11.2 12 4l9 7.2"/>
+        <path d="M5.5 9.8V20h13V9.8"/>
+        <path d="M10 20v-5.5h4V20"/>
+      </svg>
+      <p>Para usar a TV aperte no ícone da casa duas vezes no controle</p>
+    </div>
   </section>
 
   <section class="cartao-wifi">
