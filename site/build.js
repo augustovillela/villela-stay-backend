@@ -154,6 +154,8 @@ fs.mkdirSync(path.join(DIST, 'hospedagem'), { recursive: true });
 fs.copyFileSync(path.join(__dirname, 'src', 'style.css'), path.join(DIST, 'style.css'));
 // Página de boas-vindas para as TVs dos quartos (HTML pronto, copiado como está)
 fs.copyFileSync(path.join(__dirname, 'src', 'boas-vindas.html'), path.join(DIST, 'boas-vindas.html'));
+fs.copyFileSync(path.join(__dirname, 'src', 'boas-vindas1.html'), path.join(DIST, 'boas-vindas1.html'));
+fs.copyFileSync(path.join(__dirname, 'src', 'boas-vindas2.html'), path.join(DIST, 'boas-vindas2.html'));
 // Hash do CSS = cache-buster do <link>. Sem ele, o service worker (stale-while-revalidate para
 // estáticos) entrega o HTML novo com o CSS velho na primeira visita depois de cada deploy, e a
 // página aparece quebrada para quem já conhece o site. Mesmo padrão do visualizador.js do tour.
