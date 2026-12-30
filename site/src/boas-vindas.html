@@ -163,34 +163,34 @@
     bottom: 0;
     height: 170px;
     box-sizing: border-box;
-    padding: 0 60px;
+    padding: 0 48px;
     display: flex;
     align-items: center;
-    justify-content: space-around;
+    justify-content: space-between;
     background: rgba(0, 0, 0, 0.28);
   }
   .item span {
     display: block;
-    font-size: 22px;
-    letter-spacing: 4px;
+    font-size: 20px;
+    letter-spacing: 2px;
     text-transform: uppercase;
     color: #e8c38a;
   }
   .item b {
     display: block;
     margin-top: 6px;
-    font-size: 40px;
+    font-size: 36px;
     font-weight: 400;
   }
   .guia {
     display: flex;
     align-items: center;
-    gap: 24px;
+    gap: 14px;
   }
   .guia .qr-guia {
-    width: 120px;
+    width: 104px;
     background: #fbf7ef;
-    padding: 8px;
+    padding: 6px;
     border-radius: 12px;
     box-sizing: content-box;
   }
@@ -200,8 +200,8 @@
     height: auto;
   }
   .guia span {
-    font-size: 22px;
-    letter-spacing: 4px;
+    font-size: 19px;
+    letter-spacing: 2px;
     text-transform: uppercase;
     color: #e8c38a;
   }
@@ -246,6 +246,10 @@
     <div class="guia" id="bloco-guia">
       <div class="qr-guia" id="qr-guia"></div>
       <span>Guia<br>da casa</span>
+    </div>
+    <div class="guia" id="bloco-links">
+      <div class="qr-guia" id="qr-links"></div>
+      <span>Todos os<br>links</span>
     </div>
   </footer>
 
@@ -2569,7 +2573,8 @@ const CONFIG = {
   silencio: "22h às 8h",            // horário de silêncio. Deixe "" para esconder
   contato: "(61) 99211-3000",         // telefone ou WhatsApp
   regrasUrl: "https://villelastay.com.br/regras.html", // regras da casa. Deixe "" para esconder o QR das regras
-  guiaUrl: "https://villelastay.com.br/ebooks/manual-villela-stay.pdf"                         // link do guia da casa. Deixe "" para esconder o QR do guia
+  guiaUrl: "https://villelastay.com.br/ebooks/manual-villela-stay.pdf",                        // link do guia da casa. Deixe "" para esconder o QR do guia
+  linktreeUrl: "https://villelastay.com.br/links.html"  // página com todos os links. Deixe "" para esconder o QR
 };
 /* ========================================================== */
 
@@ -2628,6 +2633,13 @@ function montarPagina() {
     document.getElementById("qr-guia").innerHTML = gerarQr(C.guiaUrl.trim());
   } else {
     document.getElementById("bloco-guia").style.display = "none";
+  }
+
+  // QR do linktree (opcional)
+  if (C.linktreeUrl && C.linktreeUrl.trim() !== "") {
+    document.getElementById("qr-links").innerHTML = gerarQr(C.linktreeUrl.trim());
+  } else {
+    document.getElementById("bloco-links").style.display = "none";
   }
 }
 
